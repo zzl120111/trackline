@@ -1,0 +1,15 @@
+/* Artist profiles only. */
+.artist-profile{display:grid;grid-template-columns:minmax(0,1fr);gap:.7rem;padding-block:1rem 1.35rem}
+.artist-profile>section{margin:0;min-width:0}
+.artist-profile>section:first-child{padding:.15rem 0 .25rem}
+.artist-profile>.artist-card{padding:clamp(.75rem,2.5vw,1rem)}
+.artist-profile>.artist-card>h2{margin:0 0 .45rem}
+.artist-profile>.artist-card>p,.artist-profile>.artist-card>dl,.artist-profile>.artist-card>ul{margin:.35rem 0}
+.artist-profile>.artist-card>ul:last-child{margin-bottom:0}
+.artist-profile #artist-releases>details{margin:.4rem 0 0;padding:.55rem .7rem}
+.artist-profile #artist-releases summary{display:flex;flex-flow:row wrap;align-items:baseline;gap:.15rem .45rem;min-height:2.75rem;align-content:center}
+.artist-profile #artist-releases summary strong{overflow-wrap:anywhere}
+.artist-profile #artist-releases summary .badge{flex:none;width:max-content;max-width:100%;padding:.05rem .4rem;line-height:1.45}
+.artist-profile .release-meta{color:var(--muted);font-size:.83rem;white-space:nowrap}
+.artist-profile #artist-releases details>h3,.artist-profile #artist-releases details>h4,.artist-profile #artist-releases details>p,.artist-profile #artist-releases details>ol{margin:.4rem 0}
+@media(max-width:720px){.artist-profile{gap:.6rem;padding-block:.8rem 1.1rem}}
