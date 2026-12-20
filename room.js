@@ -6,7 +6,7 @@ const link=(u,t)=>url(u)?'<a href="'+esc(url(u))+'" target="_blank" rel="noopene
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
 const label={day:'日榜',snapshot:'快照',archive:'日期存档',missing:'未核实'};
 const dateLocal=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
-const published=()=>D.charts.filter(x=>x.rows.length);
+const published=()=>D.charts.filter(x=>!x.referenceOnly&&x.rows.length);
 const delta=r=>Number.isInteger(r.delta)?r.delta:null;
 function move(r,t){if(r.movement==='new_entry')return '<span class="up">新进</span>';if(r.movement==='reentry')return '<span class="up">回榜</span>';if(t.movement&&delta(r)!==null){const n=delta(r);return '<span class="'+(n>0?'up':n<0?'down':'muted')+'">'+(n>0?'↑ '+n:n<0?'↓ '+(-n):'=')+'</span>'}return '<span class="muted" title="无可比数据">—</span>'}
 function identity(name){const k=norm(name);return D.artists.find(a=>norm(a.name)===k||a.fields.some(([key,v])=>key==='其他写法'&&v.split(/\s*[/／、]\s*/).some(x=>norm(x)===k)))}
