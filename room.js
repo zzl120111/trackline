@@ -19,7 +19,7 @@ q('#stats').innerHTML=[[published().length+'/'+D.charts.length,'音源分榜有�
 if(q('#charts')){
 let current=0;
 function renderPlatforms(){
- q('#platforms').innerHTML=D.charts.map((t,i)=>'<button type="button" data-chart="'+i+'" aria-pressed="'+(i===current)+'"><span>'+esc(t.name)+'</span><small>'+ (t.rows.length?fmt(t.rows.length)+' 名':'缺榜')+'</small></button>').join('');
+ q('#platforms').innerHTML=D.charts.map((t,i)=>'<button type="button" data-chart="'+i+'" aria-pressed="'+(i===current)+'"><span>'+esc(t.name)+'</span><small>'+ (t.rows.length?(t.referenceOnly?'参考 · ':'')+fmt(t.rows.length)+' 名':'缺榜')+'</small></button>').join('');
 }
 function chart(){
  const t=D.charts[current], query=norm(q('#chart-search').value),sort=q('#chart-sort').value;
