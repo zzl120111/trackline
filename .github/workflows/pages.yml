@@ -3,7 +3,6 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/pages.yml']
 permissions:
   contents: read
 concurrency:
@@ -14,29 +13,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Fetch and verify the approved public release
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare and check the same-domain site
         run: |
-          curl --fail --silent --show-error --retry 3 --max-time 60 -o trackline.zip https://trackline.resoluteaster128.chatgpt.site/releases/2026-12-19.zip
-          echo 'b7cc67cbc52dfc82366b48233a814b178932c20df3a5333d44cddf8d18351848  trackline.zip' | sha256sum -c
-          python - <<'PY'
-          import stat, zipfile
-          from pathlib import Path, PurePosixPath
-          output = Path('public')
-          output.mkdir()
-          with zipfile.ZipFile('trackline.zip') as bundle:
-              members = bundle.infolist()
-              assert len(members) < 4000
-              assert sum(x.file_size for x in members) < 40_000_000
-              for x in members:
-                  p = PurePosixPath(x.filename)
-                  assert not p.is_absolute() and not {'..','.git'}.intersection(p.parts) and '\\' not in x.filename
-                  assert not stat.S_ISLNK(x.external_attr >> 16)
-                  assert p.suffix in ('.html','.js','.json','.css','.svg')
-              bundle.extractall(output)
-          for page in ('index.html','charts.html','news.html','artists/index.html','calendar.html','history/index.html'):
-              assert (output / page).is_file(), page
-          assert 'chatgpt.site' not in (output / 'index.html').read_text()
-          PY
+          mkdir public
+          git archive HEAD | tar -x -C public
+          rm -rf public/.github public/README.md
+          for page in index.html charts.html news.html artists/index.html calendar.html history/index.html; do
+            test -s "public/$page"
+          done
+          ! grep -q 'chatgpt.site' public/index.html
+          node --check public/room.js
+          node --check public/following.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

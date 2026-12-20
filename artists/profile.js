@@ -1,0 +1,5 @@
+'use strict';
+const host=document.getElementById('profile-actions'), result=document.getElementById('pref-result'), key='seoul-tracks.preferences.v1', id=host.dataset.artist.normalize('NFKC').toLowerCase().trim();
+let p={};try{p=JSON.parse(localStorage.getItem(key)||'{}')??{}}catch{}
+for(const f of ['follow','hide','saved'])if(!Array.isArray(p[f]))p[f]=[];
+function draw(){host.replaceChildren();for(const [f,base,active] of [['follow','关注','取消关注'],['hide','不感兴趣','取消不感兴趣']]){const b=document.createElement('button'),on=p[f].includes(id);b.type='button';b.textContent=on?active:base;b.setAttribute('aria-pressed',String(on));b.onclick=()=>{if(on)p[f]=p[f].filter(x=>x!==id);else{p[f].push(id);const other=f==='follow'?'hide':'follow';p[other]=p[other].filter(x=>x!==id)}try{localStorage.setItem(key,JSON.stringify(p));result.textContent='已保存到此浏览器，月历会采用此偏好。'}catch{result.textContent='此浏览器未允许保存。'}draw()};host.append(b)}}draw();
