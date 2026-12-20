@@ -26,7 +26,7 @@ function chart(){
  const r=t.rows.filter(x=>!query||norm(x.title+' '+x.artist).includes(query)||identity(x.artist)?.find&&norm(identity(x.artist).find).includes(query));
  const filtered=sort==='up'?r.filter(x=>t.movement&&delta(x)>0).sort((a,b)=>delta(b)-delta(a)):sort==='down'?r.filter(x=>t.movement&&delta(x)<0).sort((a,b)=>delta(a)-delta(b)):sort==='new'?r.filter(x=>x.movement==='new_entry'):r;
  q('#chart-name').textContent=t.name;
- q('#chart-info').textContent=label[t.kind]+' · '+(t.period??D.date)+(t.movement?' · 升降依来源公布':' · 未核实同口径升降');
+ q('#chart-info').textContent=label[t.kind]+' · '+(t.period??D.date)+(t.movement?(t.name==='VIBE'?'':' · 升降依来源公布'):' · 未核实同口径升降');
  const a=q('#chart-source');a.hidden=!url(t.source);if(!a.hidden)a.href=url(t.source);
  q('#chart-count').textContent=t.rows.length?(filtered.length+' / '+t.rows.length+' 名'):'没有可核的本期榜单，不用别日数据填充。';
  q('#chart-table').innerHTML=filtered.length?'<div class="scroller"><table><thead><tr><th>名次</th><th>曲目 / 艺人</th><th class="num">变化</th></tr></thead><tbody>'+filtered.map(x=>'<tr><td class="rank">'+esc(x.rank)+'</td><td><div class="track">'+(x.sid?'<a href="song.html?id='+encodeURIComponent(x.sid)+'">'+esc(x.title)+'</a>':esc(x.title))+'</div>'+artistLink(x.artist,x.cid)+'</td><td class="num">'+move(x,t)+'</td></tr>').join('')+'</tbody></table></div>':t.rows.length?'<p>没有符合条件的曲目。</p>':'';
