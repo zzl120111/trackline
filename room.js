@@ -5,7 +5,7 @@ function url(x){try{const u=new URL(x);return u.protocol==='https:'?u.href:null}
 const link=(u,t)=>url(u)?'<a href="'+esc(url(u))+'" target="_blank" rel="noopener noreferrer">'+esc(t)+'</a>':'';
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
 const label={day:'日榜',snapshot:'快照',archive:'日期存档',missing:'未核实'};
-const dateKst=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const dateLocal=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
 const published=()=>D.charts.filter(x=>x.rows.length);
 const delta=r=>Number.isInteger(r.delta)?r.delta:null;
 function move(r,t){if(r.movement==='new_entry')return '<span class="up">新进</span>';if(r.movement==='reentry')return '<span class="up">回榜</span>';if(t.movement&&delta(r)!==null){const n=delta(r);return '<span class="'+(n>0?'up':n<0?'down':'muted')+'">'+(n>0?'↑ '+n:n<0?'↓ '+(-n):'=')+'</span>'}return '<span class="muted" title="无可比数据">—</span>'}
@@ -62,7 +62,7 @@ const localPut=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value))
 const has=(mode,v)=>prefs[mode].includes(norm(v));
 function flip(mode,value){const k=norm(value);if(!k)return;if(has(mode,k))prefs[mode]=prefs[mode].filter(x=>x!==k);else{prefs[mode].push(k);if(mode==='follow')prefs.hide=prefs.hide.filter(x=>x!==k);if(mode==='hide')prefs.follow=prefs.follow.filter(x=>x!==k)}return localPut(prefKey,prefs)}
 const dateFmt=(y,m,d)=>y+'-'+String(m+1).padStart(2,'0')+'-'+String(d).padStart(2,'0'),real=x=>/^\d{4}-\d{2}-\d{2}$/.test(x??'')&&Number.isFinite(Date.parse(x+'T00:00:00Z'))&&new Date(x+'T00:00:00Z').toISOString().startsWith(x);
-let selected=D.date,[year,month]=selected.split('-').map(Number);month--;
+let selected=dateLocal(),[year,month]=selected.split('-').map(Number);month--;
 const type={schedule:'公开日程',release:'发行',birthday:'生日',debut:'出道纪念',personal:'我的日程'};
 const data=window.RoomCalendar??{birthdays:[],debuts:[]};
 const eventID=x=>x.id??[x.date,x.kind,x.artist,x.title].join('|');
@@ -82,18 +82,18 @@ function match(x){const view=q('#event-view').value,filter=q('#event-filter').va
 const btn=(mode,x,t)=>'<button type="button" data-pref="'+mode+'" data-value="'+esc(x)+'" aria-pressed="'+has(mode,x)+'">'+esc(t)+'</button>';
 const monthDays=()=>new Date(Date.UTC(year,month+1,0)).getUTCDate();
 function calendar(){
- const today=dateKst(),view=q('#event-view').value;
+ const today=dateLocal(),view=q('#event-view').value;
  q('#month').textContent=year+' 年 '+(month+1)+' 月';
  const off=new Date(Date.UTC(year,month,1)).getUTCDay();
  const dates=Array.from({length:monthDays()},(_,i)=>dateFmt(year,month,i+1));
  q('#days').innerHTML='<span></span>'.repeat(off)+dates.map((d,i)=>{const n=dayEvents(d).filter(match).length+(d===D.date?1:0);return '<button type="button" data-day="'+d+'" class="'+(d===today?'today':'')+'" aria-label="'+d+' · '+n+' 条" aria-pressed="'+(d===selected&&!view)+'">'+(i+1)+(n?'<span class="dot">'+n+'</span>':'')+'</button>'}).join('');
  const range=view?dates:[selected], items=range.flatMap(dayEvents).filter(match).sort((a,b)=>a.date.localeCompare(b.date)||String(a.time??'').localeCompare(String(b.time??'')));
- q('#selected-date').textContent=view?q('#month').textContent+' · '+q('#event-view').selectedOptions[0].textContent:selected+' KST';
+ q('#selected-date').textContent=view?q('#month').textContent+' · '+q('#event-view').selectedOptions[0].textContent:selected+' · 本地日期';
  q('#events').innerHTML=(range.includes(D.date)&&(!view||view==='month')?'<article><a href="charts.html">本期榜单</a> · <a href="news.html">本期新闻</a></article>':'')+
  (items.length?items.map(x=>'<article><small>'+esc(x.date)+' · '+esc(type[x.kind]??x.kind)+' · '+esc(x.time||(['birthday','debut'].includes(x.kind)?'纪念日':'未公布时刻'))+'</small><p><b>'+esc(x.title)+'</b></p><p class="muted">'+esc([x.artist,x.place].filter(Boolean).join(' · '))+'</p><div class="line">'+link(x.source,'公开出处')+(x.kind==='personal'?'<button type="button" class="delete" data-delete-event="'+esc(x.id)+'">删除</button>':btn('saved',eventID(x),has('saved',eventID(x))?'取消收藏':'收藏日程')+(x.artist?' '+btn('follow',x.artist,has('follow',x.artist)?'已关注':'关注')+' '+btn('hide',x.artist,has('hide',x.artist)?'取消不感兴趣':'不感兴趣'):''))+'</div></article>').join(''):'<p class="muted">没有该类日程。</p>');
 }
 function step(n){const d=new Date(Date.UTC(year,month+n,1));year=d.getUTCFullYear();month=d.getUTCMonth();selected=dateFmt(year,month,1);calendar()}
-q('#today-kst').addEventListener('click',()=>{selected=dateKst();[year,month]=selected.split('-').map(Number);month--;q('#event-view').value='';calendar()});
+q('#today-local').addEventListener('click',()=>{selected=dateLocal();[year,month]=selected.split('-').map(Number);month--;q('#event-view').value='';calendar()});
 q('#prev-month').addEventListener('click',()=>step(-1));q('#next-month').addEventListener('click',()=>step(1));
 q('#days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;selected=b.dataset.day;q('#event-view').value='';calendar();q('#days [aria-pressed="true"]')?.focus()});
 q('#event-filter').addEventListener('change',calendar);q('#event-view').addEventListener('change',calendar);
