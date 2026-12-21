@@ -2,6 +2,7 @@ const assert=require('node:assert/strict'), fs=require('node:fs'),vm=require('no
 const {prepare,search}=ctx.window.TracklineArtistSearch,a=prepare(ctx.window.ArtistIndex,ctx.window.TracklineMemberSearch);
 const top=(q,opts)=>search(a,q,opts).matches[0]?.id;
 for(const [q,id] of [['防弹少年团','artist-bts'],['防彈少年團','artist-bts'],['ㅂㅌ','artist-bts'],['ㅇㅁㅅ','artist-nmixx'],['(f x)','artist-fx'],['炽','artist-le-sserafim'],['娃','artist-i-dle'],['NMIXX LILY','member-nmixx-lily'],['릴리','member-nmixx-lily'],['eaJ','member-day6-jae'],['jisooo',undefined]])assert.equal(top(q),id,q);
+for(const [q,id] of [['ZB1','artist-zerobaseone'],['ㅇㅈㄴ','artist-izna'],['케플러','artist-kep1er'],['트레저','artist-treasure']])assert.equal(top(q),id,q);
 const typo=search(a,'blakcpink');assert.ok(typo.suggested&&typo.matches[0].id==='artist-blackpink');
 assert.ok(search(a,'',{scope:'member'}).matches.length>=110);
 assert.ok(search(a,'',{generation:'五代'}).matches.every(r=>r.meta.startsWith('五代 ·')));
