@@ -16,5 +16,5 @@ else fetch('entities/'+kind+'-'+id+'.json').then(r=>{if(!r.ok)throw Error('not f
  }else{
   body='<p>'+artist(x)+' · '+esc(x.date)+' · '+esc(x.count)+' 首</p><div class="panel board"><h2>发行资料</h2><p>'+esc(x.rights)+'</p><p>'+link(x.url,'原始发行页面')+'</p>'+(Object.keys(x.links).length?'<h3>本站已接通的曲目</h3><ul>'+paths(x.links,'song')+'</ul>':'<p>本站暂未接入本专辑曲目页。</p>')+'</div>';
  }
- host.innerHTML='<p class="eyebrow">'+({song:'SONG',credit:'ARTIST CREDIT',album:'ALBUM'}[kind])+'</p><h1>'+esc(x.title)+'</h1>'+body;
+ host.innerHTML='<p class="eyebrow">'+({song:'SONG',credit:'ARTIST CREDIT',album:'ALBUM'}[kind])+'</p><h1>'+esc(x.title)+'</h1>'+ (kind==='credit'?'':(window.TracklineWorkIntro?.entity(kind,id,x,esc,link)??'')) +body;
 }).catch(()=>{host.innerHTML='<p>暂时读取不到这份资料。<a href="./#charts">返回分榜</a></p>'});
