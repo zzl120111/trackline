@@ -17,23 +17,12 @@ window.TracklineArtistSearch=(()=>{
  'artist-bts':['防彈少年團','Bangtan Sonyeondan','Bangtan Boys'],
  'artist-blackpink':['블랙핑크'],
  'artist-girls-generation':['少女時代','So Nyeo Shi Dae'],
- 'artist-aespa':['吒'],
- 'artist-le-sserafim':['炽','熾'],
- 'artist-ive':['芙'],
- 'artist-newjeans':['鲸','鯨'],
  'artist-day6':['デイシックス'],
  'artist-nmixx':['엔믹스']
  };
  const multiHan=/^\p{Script=Han}$/u;
- const localNicknames={
- 'artist-aespa':['吒'],
- 'artist-le-sserafim':['炽','熾'],
- 'artist-ive':['芙'],
- 'artist-newjeans':['鲸','鯨'],
- 'artist-i-dle':['娃']
- };
  const fandomField=/^(?:官方粉丝名|粉丝名|粉丝名中文释义|中文(?:区)?粉丝(?:名|称呼)|(?:日本|韩国|全球)官方粉丝会)$/u;
- const nickField=/^(?:花名|艺人花名|团体花名|中文(?:区)?花名|别称)$/u;
+ const nickField=/^(?:花名|艺人花名|团体花名|中文(?:区)?(?:单字)?花名|别称)$/u;
  function related(meta,id){
   const r=(meta?.[id]?.fields??[]).flatMap(([k,value,source])=>{
    const label=fandomField.test(k)?(k==='粉丝名中文释义'?'粉丝名中文释义':'粉丝名'):nickField.test(k)?'花名':'';
@@ -47,7 +36,7 @@ window.TracklineArtistSearch=(()=>{
    const parts=[...outer.split(/[、／/；;,，]/),...alternatives].map(v=>v.trim()).filter(Boolean);
    return parts.map(term=>({label,term,key:compact(term)}));
   });
-  return [...r,...(localNicknames[id]??[]).map(term=>({label:'花名',term,key:compact(term)}))].filter(x=>x.key);
+  return r.filter(x=>x.key);
  }
  function prepare(artists,members,meta={}){
   const basic=artists.filter(x=>/^artist-[a-z0-9-]+$/.test(x.id)).map(x=>({...x,name:decode(x.name),scope:'artist',aliases:[...new Set([x.name,...(names[x.id]??[]),...(Array.isArray(x.aliases)?x.aliases:[]),...(x.find??'').split(/[\/／、]/).map(x=>x.trim())].filter(Boolean))]}));
