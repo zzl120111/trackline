@@ -47,18 +47,25 @@ window.TracklineArtistSearch=(()=>{
    const roman=[...new Set([compact(row.name),...token(row.name),...alias.map(compact)].filter(x=>/^[a-z][a-z0-9]{2,22}$/.test(x)))];
    const initials=[...new Set(alias.filter(s=>/^[가-힣]+$/u.test(normal(s))).map(initial).filter(Boolean))];
    const terms=token([row.name,...alias].join(' ')),group=compact(row.group??'');
-   return {...row,related:related(meta,row.id),main:compact(row.name),variants,roman,initials,terms,group};
+   const keys=[...new Set([...variants,...alias.flatMap(s=>normal(s).match(/\p{Script=Han}{2,}/gu)??[])])]
+    .filter(k=>k.length>=2&&!/^\d+$/.test(k)).sort((a,b)=>b.length-a.length);
+   return {...row,keys,related:related(meta,row.id),main:compact(row.name),variants,roman,initials,terms,group};
   });
  }
  function search(rows,raw,{generation='',scope=''}={}){
   const q=compact(raw), bits=token(raw).map(compact).filter(Boolean), onlyJamo=/^[\u1100-\u1112]+$/u.test(q), qi=onlyJamo?initial(raw):'';
   const pool=rows.filter(x=>(!generation||x.meta.startsWith(generation+' ·'))&&(!scope||x.scope===scope));
   if(!q)return {matches:pool.filter(x=>scope==='member'||x.scope==='artist'),suggested:false};
+  // Short Latin words such as MY must be an entire Latin token; do not find MY inside ARMY.
+  const latin=new Set(normal(raw).match(/[a-z0-9]+/g)??[]);
+  const contains=(key,singleHan=false)=>multiHan.test(key)?singleHan&&q.includes(key)
+   :/^[a-z0-9]{1,3}$/.test(key)?latin.has(key):key.length>=2&&q.includes(key);
   const output=[];
   for(const r of pool){
    let score=0;
-   const named=r.related?.find(x=>x.key===q);
-   if(named)score=102;
+   const exactName=r.related?.find(x=>x.key===q);
+   const named=exactName??r.related?.filter(x=>contains(x.key,true)).sort((a,b)=>b.key.length-a.key.length)[0];
+   if(exactName)score=102;
    else if(q===r.main)score=100;
    else if(r.variants.includes(q))score=96;
    else if(onlyJamo){if(qi.length>1&&r.initials.includes(qi))score=93;else if(qi.length>1&&r.initials.some(v=>v.startsWith(qi)))score=77;}
@@ -67,6 +74,11 @@ window.TracklineArtistSearch=(()=>{
     else if(r.variants.some(v=>v.startsWith(q)))score=80;
     else if(bits.length>1&&bits.every(b=>r.variants.some(v=>v===b)||r.terms.some(t=>t.startsWith(b))||(r.group&&r.group===b))&&bits.some(b=>b!==r.group))score=78;
     else if(q.length>1&&(r.terms.some(t=>t.includes(q))||r.variants.some(v=>v.includes(q))))score=65;
+   }
+   if(q.length>1){
+    const found=r.keys?.find(k=>contains(k));
+    if(found)score=Math.max(score,72+Math.min(found.length,14)+(r.group&&r.group!==found&&contains(r.group)?5:0));
+    if(named&&!exactName)score=Math.max(score,multiHan.test(named.key)?53:76+Math.min(named.key.length,13));
    }
    if(score)output.push([named?{...r,namedMatch:named}:r,score]);
   }

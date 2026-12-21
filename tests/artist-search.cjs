@@ -8,6 +8,14 @@ for(const [q,id,label] of [['爱芙','artist-ive','花名'],['鯨','artist-newje
 for(const [q,id] of [["吒","artist-aespa"],["芙","artist-ive"],["炽","artist-le-sserafim"],["熾","artist-le-sserafim"],["鲸","artist-newjeans"],["鯨","artist-newjeans"],["娃","artist-i-dle"],["爻","artist-nmixx"],["墨","artist-blackpink"],["毛","artist-red-velvet"],["兔","artist-twice"],["梯","artist-itzy"],["葡","artist-kep1er"],["击","artist-itzy"]]){const hit=search(a,q).matches;assert.ok(hit.some(v=>v.id===id&&v.namedMatch?.label==='花名'),q);}
 assert.ok(!search(a,'非官方').matches.length);
 assert.ok(!search(a,'Fimbong').matches.some(r=>r.id==='artist-le-sserafim'));
+for(const [q,id,tag] of [
+ ['想看看爻最近的活动','artist-nmixx','爻'],['关于墨的出道资料','artist-blackpink','墨'],
+ ['我想了解炽／熾有哪些歌曲','artist-le-sserafim','炽'],['请找鯨的新动态','artist-newjeans','鯨'],
+ ['有人知道 NSWER 怎么念吗','artist-nmixx','NSWER'],['我是ARMY的一员','artist-bts','ARMY'],
+ ['来看看 MY 的应援','artist-aespa','MY'],['请帮我找NMIXX的资料','artist-nmixx'],
+ ['帮我看看防弹少年团的出道','artist-bts'],['请找 NMIXX LILY 的资料','member-nmixx-lily']
+]){const hit=search(a,q).matches.find(v=>v.id===id);assert.ok(hit,q);if(tag)assert.equal(hit.namedMatch?.term,tag,q);}
+assert.ok(!search(a,'我是ARMY的一员').matches.some(v=>v.id==='artist-aespa'));
 const typo=search(a,'blakcpink');assert.ok(typo.suggested&&typo.matches[0].id==='artist-blackpink');
 assert.ok(search(a,'',{scope:'member'}).matches.length>=110);
 assert.ok(search(a,'',{generation:'五代'}).matches.every(r=>r.meta.startsWith('五代 ·')));
