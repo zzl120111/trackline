@@ -218,12 +218,15 @@
     },
     {
       "title": "Fancy Some More?",
-      "type": "unknown",
+      "type": "album",
       "credit": "PinkPantheress",
       "date": "2025-10-10",
       "source": "https://music.apple.com/us/album/1843595790",
       "full": false,
-      "rights": null,
+      "rights": {
+        "name": "PinkPantheress",
+        "source": "https://music.apple.com/us/album/fancy-some-more/1843595790"
+      },
       "tracks": [
         {
           "title": "Stars (with Yves)",
@@ -232,7 +235,8 @@
           "number": 5,
           "url": "https://music.apple.com/us/song/1843595803"
         }
-      ]
+      ],
+      "typeSource": "https://shop.pantheress.pink/products/fancy-some-more-2lp-3cd-bundle"
     },
     {
       "title": "Soft Error - EP",
@@ -353,12 +357,15 @@
     },
     {
       "title": "I Did: Bloom (Deluxe)",
-      "type": "unknown",
+      "type": "ep",
       "credit": "Yves",
       "date": "2025-01-17",
       "source": "https://music.apple.com/us/album/1789315053",
       "full": true,
-      "rights": null,
+      "rights": {
+        "name": "PAIX PER MIL",
+        "source": "https://music.apple.com/us/album/i-did-bloom-deluxe/1789315053"
+      },
       "tracks": [
         {
           "title": "Viola",
@@ -409,7 +416,8 @@
           "number": 7,
           "url": "https://music.apple.com/us/song/1789315519"
         }
-      ]
+      ],
+      "typeSource": "https://music.bugs.co.kr/album/4113285"
     },
     {
       "title": "I Did - EP",
