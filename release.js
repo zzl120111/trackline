@@ -7,7 +7,7 @@ const out=(u,s)=>{try{return new URL(u).protocol==='https:'?'<a href="'+esc(u)+'
 const href='release.html?artist='+encodeURIComponent(key)+'&id='+encodeURIComponent(i);
 function fail(){root.innerHTML='<p>没有找到这份发行资料。</p><a href="artists/">返回艺人目录</a>'}
 if(!/^[a-z0-9-]+$/.test(key)||!/^\d{1,3}$/.test(i)){fail();return}
-fetch('releases/'+key+'.json').then(r=>{if(!r.ok)throw Error('release');return r.json()}).then(d=>{
+fetch('releases/'+key+'.json'+(key==='apink'?'?v=7.2.42':'')).then(r=>{if(!r.ok)throw Error('release');return r.json()}).then(d=>{
  const x=d.releases[+i], track=t===null?null:/^\d{1,3}$/.test(t)?x?.tracks[+t]:null;
  if(!x||(t!==null&&!track)||!/^artist-[a-z0-9-]+$/.test(d.artistId)){fail();return}
  const title=track?.title??x.title;document.title=title+' · 音序';
