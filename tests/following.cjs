@@ -18,6 +18,10 @@ async function page(preferences, fakeNow){
  const f=await page({follow:['mamamoo','엔믹스','itzy'],hide:[]},'2026-12-22T00:05:00');
  for(const t of ['Moon Byul · MAMAMOO','Birthday meeting','Today event','BAE · NMIXX','Member appearance','D+14 event','Past news']) assert.ok(f.includes(t),t);
  for(const t of ['Outside window','Private note']) assert.ok(!f.includes(t),t);
+ for(const t of ['2026-12-22 · 今天 · 公开日程','2026-12-28 · 6 天后 · 生日','2027-01-05 · 14 天后 · 发行','2026-12-21 · 新闻']) assert.ok(f.includes(t),t);
+ const next=await page({follow:['itzy','nmixx'],hide:[]},'2026-12-23T00:05:00');
+ assert.ok(next.includes('2027-01-05 · 13 天后 · 发行'));
+ assert.ok(!next.includes('2026-12-22 · 今天'));
  assert.ok(f.indexOf('Today event')<f.indexOf('D+14 event'));
  const hidden=await page({follow:['mamamoo','itzy'],hide:['文星伊']},'2026-12-22T00:05:00');
  assert.ok(!hidden.includes('Birthday meeting')&&!hidden.includes('Moon Byul · MAMAMOO'));
