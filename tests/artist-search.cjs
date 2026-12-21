@@ -16,7 +16,14 @@ for(const [q,id,tag] of [
  ['帮我看看防弹少年团的出道','artist-bts'],['请找 NMIXX LILY 的资料','member-nmixx-lily']
 ]){const hit=search(a,q).matches.find(v=>v.id===id);assert.ok(hit,q);if(tag)assert.equal(hit.namedMatch?.term,tag,q);}
 assert.ok(!search(a,'我是ARMY的一员').matches.some(v=>v.id==='artist-aespa'));
-const typo=search(a,'blakcpink');assert.ok(typo.suggested&&typo.matches[0].id==='artist-blackpink');
+const yaomei=search(a,'爻妹').matches[0];
+assert.equal(yaomei.id,'artist-nmixx');
+assert.equal(yaomei.matchReason.term,'爻');
+assert.equal(yaomei.matchReason.label,'花名');
+assert.equal(search(a,'最近想了解BLACKPINK').matches[0].matchReason.term,'BLACKPINK');
+assert.equal(search(a,'我是一名NSWER').matches[0].matchReason.term,'NSWER');
+assert.ok(!search(a,'').matches[0].matchReason);
+const typo=search(a,'blakcpink');assert.ok(typo.suggested&&typo.matches[0].id==='artist-blackpink');assert.equal(typo.matches[0].matchReason.label,'近似拼写');
 assert.ok(search(a,'',{scope:'member'}).matches.length>=110);
 assert.ok(search(a,'',{generation:'五代'}).matches.every(r=>r.meta.startsWith('五代 ·')));
 const duplicates=prepare([],[['demo-a','Jiwon','지원','A',[]],['demo-b','JIWON','지원','B',[]]]);

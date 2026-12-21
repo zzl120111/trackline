@@ -47,9 +47,12 @@ window.TracklineArtistSearch=(()=>{
    const roman=[...new Set([compact(row.name),...token(row.name),...alias.map(compact)].filter(x=>/^[a-z][a-z0-9]{2,22}$/.test(x)))];
    const initials=[...new Set(alias.filter(s=>/^[가-힣]+$/u.test(normal(s))).map(initial).filter(Boolean))];
    const terms=token([row.name,...alias].join(' ')),group=compact(row.group??'');
-   const keys=[...new Set([...variants,...alias.flatMap(s=>normal(s).match(/\p{Script=Han}{2,}/gu)??[])])]
-    .filter(k=>k.length>=2&&!/^\d+$/.test(k)).sort((a,b)=>b.length-a.length);
-   return {...row,keys,related:related(meta,row.id),main:compact(row.name),variants,roman,initials,terms,group};
+   const keyWords=new Map();
+   for(const term of [row.name,...alias,...alias.flatMap(s=>normal(s).match(/\p{Script=Han}{2,}/gu)??[])]){
+    const key=compact(term);if(key&&!keyWords.has(key))keyWords.set(key,term);
+   }
+   const keys=[...keyWords.keys()].filter(k=>k.length>=2&&!/^\d+$/.test(k)).sort((a,b)=>b.length-a.length);
+   return {...row,keys,keyWords,related:related(meta,row.id),main:compact(row.name),variants,roman,initials,terms,group};
   });
  }
  function search(rows,raw,{generation='',scope=''}={}){
@@ -75,17 +78,21 @@ window.TracklineArtistSearch=(()=>{
     else if(bits.length>1&&bits.every(b=>r.variants.some(v=>v===b)||r.terms.some(t=>t.startsWith(b))||(r.group&&r.group===b))&&bits.some(b=>b!==r.group))score=78;
     else if(q.length>1&&(r.terms.some(t=>t.includes(q))||r.variants.some(v=>v.includes(q))))score=65;
    }
+   const found=q.length>1?r.keys?.find(k=>contains(k)):null;
    if(q.length>1){
-    const found=r.keys?.find(k=>contains(k));
     if(found)score=Math.max(score,72+Math.min(found.length,14)+(r.group&&r.group!==found&&contains(r.group)?5:0));
     if(named&&!exactName)score=Math.max(score,multiHan.test(named.key)?53:76+Math.min(named.key.length,13));
    }
-   if(score)output.push([named?{...r,namedMatch:named}:r,score]);
+   if(score){
+    const term=r.keyWords?.get(q)??(found?r.keyWords?.get(found):null)??String(raw).trim();
+    const reason=named?{label:named.label,term:named.term}:{label:onlyJamo?'韩文初声':r.keyWords?.has(q)||found?'名称或别名':'名称片段',term};
+    output.push([{...r,...(named?{namedMatch:named}:{}),matchReason:reason},score]);
+   }
   }
   if(output.length)return {matches:output.sort((a,b)=>b[1]-a[1]).map(x=>x[0]),suggested:false};
   if(/^[a-z][a-z0-9]{3,22}$/.test(q)){
    const suggestions=pool.filter(r=>r.roman.some(v=>typo(q,v)===1)).slice(0,8);
-   if(suggestions.length)return {matches:suggestions,suggested:true};
+   if(suggestions.length)return {matches:suggestions.map(r=>({...r,matchReason:{label:'近似拼写',term:r.name}})),suggested:true};
   }
   return {matches:[],suggested:false};
  }
