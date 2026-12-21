@@ -58,7 +58,8 @@ async function render(){
  const rec=(items,kind)=>(items??[]).filter(x=>valid(x.date)&&(x.stage?memberMatches(x):matches(x.artist)||matches(x.group))).flatMap(x=>calendarDays.filter(z=>z.slice(5)===x.date.slice(5)&&z>=x.date).map(date=>({id:x.id,title:(x.stage??x.name??x.artist)+(x.stage&&(x.group||x.artist)?' · '+(x.group??x.artist):''),date,kind,url:good(x.source)})));
  const all=[...news,...agenda,...rec(recurring.birthdays,'生日'),...rec(recurring.debuts,'出道纪念')];
  const items=[...new Map(all.map(a=>[[a.kind,a.date,a.id??norm(a.title)].join('|'),a])).values()];
- const entry=x=>'<li><small>'+[x.date,x.kind!=='新闻'?countdown.get(x.date):null,x.kind,x.time,x.place].filter(Boolean).map(esc).join(' · ')+'</small><br>'+(x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a>':esc(x.title))+'</li>';
+ const yesterday=offset(-1);
+ const entry=x=>'<li><small>'+[x.date,x.date===yesterday?'昨天':x.kind!=='新闻'?countdown.get(x.date):null,x.kind,x.time,x.place].filter(Boolean).map(esc).join(' · ')+'</small><br>'+(x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a>':esc(x.title))+'</li>';
  const show=(title,rows,empty)=>'<h4>'+title+'</h4>'+(rows.length?'<ul>'+rows.slice(0,5).map(entry).join('')+'</ul>'+(rows.length>5?'<details><summary>查看其余 '+(rows.length-5)+' 条</summary><ul>'+rows.slice(5).map(entry).join('')+'</ul></details>':''):'<p class="muted">'+empty+'</p>');
  const upcoming=items.filter(x=>x.kind!=='新闻'&&x.date>=today).sort((a,b)=>a.date.localeCompare(b.date));
  const recent=items.filter(x=>x.date<today||x.kind==='新闻').sort((a,b)=>b.date.localeCompare(a.date));
