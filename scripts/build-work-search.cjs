@@ -1,0 +1,35 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path');
+function buildWorkIndex(paths,read){
+ const rows=[], used=new Set();
+ const str=s=>typeof s==='string'?s.trim():'';
+ const n=s=>str(s).normalize('NFKC').toLowerCase();
+ const keys=new Set(paths);
+ function obj(path,script=false){const raw=read(path);return JSON.parse((script?raw.replace(/^[^=]*=/,'').trim().replace(/;$/,''):raw));}
+ const md=obj('metadata-data.js',true);
+ const releaseMeta=new Map((md.releases??[]).map(([artist,title,track,x])=>[JSON.stringify([artist,n(title),n(track)]),x]));
+ const alt=x=>(x?.fields??[]).filter(([k])=>k==='中文名').flatMap(([,v])=>str(v).split(/[、／；;]/u).map(p=>p.replace(/[（(].*?[）)]/gu,'').trim())).filter(Boolean);
+ const put=(kind,title,artist,url,x,detail,year)=>{if(!str(title)||used.has(url))return;used.add(url);rows.push([kind,str(title),str(artist),url,[...new Set(alt(x))],str(detail),str(year).slice(0,10)]);};
+ for(const p of paths)if(/^entities\/album-/.test(p)&&p.endsWith('.json')){
+  const id=p.slice('entities/album-'.length,-5),x=obj(p);if(x.kind==='album')put('album',x.title,x.artist,'album.html?id='+id,md.entities?.['album-'+id],'专辑',x.date);
+ }
+ for(const p of paths)if(/^releases\/[a-z0-9-]+\.json$/.test(p)){
+  const k=p.slice(9,-5),d=obj(p);
+  (d.releases??[]).forEach((r,i)=>{
+   const href='release.html?artist='+k+'&id='+i;
+   const kind={'single-album':'单曲专辑',single:'单曲发行',album:'专辑',ep:'EP',ost:'OST'}[r.type]??'发行';
+   const a=r.credit??d.artist;
+   put('album',r.title,a,href,releaseMeta.get(JSON.stringify([k,n(r.title),''])),kind,r.date);
+   (r.tracks??[]).forEach((t,j)=>put('song',t.title,t.credit??a,href+'&track='+j,releaseMeta.get(JSON.stringify([k,n(r.title),n(t.title)])),r.title,r.date));
+  });
+ }
+ const editions=['data.js',...paths.filter(p=>/^history\/\d{4}-\d{2}-\d{2}\.json$/.test(p)).reverse()];
+ for(const p of editions){const d=obj(p,p==='data.js');for(const chart of d.charts??[]){for(const row of chart.rows??[]){const id=row.sid;if(typeof id==='string'&&keys.has('entities/song-'+id+'.json'))put('song',row.title,row.artist,'song.html?id='+id,md.entities?.['song-'+id],'榜单曲目','');}}}
+ return rows;
+}
+const root=process.argv[2]??process.cwd();
+const paths=['entities','history','releases'].flatMap(dir=>fs.readdirSync(path.join(root,dir)).map(p=>dir+'/'+p)).sort();
+const index=buildWorkIndex(paths,p=>fs.readFileSync(path.join(root,p),'utf8'));
+if(!index.length)throw new Error('No indexed work records');
+fs.writeFileSync(path.join(root,'artists','work-index.json'),JSON.stringify(index)+'\n');
+console.log('Indexed '+index.length+' verified work routes.');

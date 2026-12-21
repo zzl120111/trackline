@@ -25,6 +25,7 @@ jobs:
             test -s "public/$page"
           done
           ! grep -q 'chatgpt.site' public/index.html
+          node scripts/build-work-search.cjs public
           node --check public/room.js
           node --check public/following.js
       - uses: actions/upload-pages-artifact@v3
