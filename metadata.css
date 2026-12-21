@@ -1,0 +1,9 @@
+.sourced-meta{margin-block:.7rem;min-width:0}
+.sourced-meta dl{display:grid;grid-template-columns:minmax(6rem,.35fr) minmax(0,1fr);gap:.4rem .65rem;margin:.5rem 0}
+.sourced-meta dt{font-weight:700}.sourced-meta dd{margin:0;overflow-wrap:anywhere}
+.sourced-photo{margin:.6rem 0}
+.sourced-photo img{display:block;max-width:100%;width:auto;height:auto;max-height:26rem;border-radius:.65rem}
+.sourced-photo figcaption,.sourced-player small{font-size:.8rem;line-height:1.45;display:block;margin-top:.3rem}
+.sourced-player{width:min(100%,34rem);margin-block:.65rem}
+.sourced-player iframe{display:block;border:0;border-radius:.65rem;width:100%}
+@media(max-width:380px){.sourced-meta dl{grid-template-columns:1fr;gap:.15rem}.sourced-meta dd{margin-block-end:.5rem}}
