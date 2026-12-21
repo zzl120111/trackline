@@ -9,7 +9,7 @@ function buildWorkIndex(paths,read){
  const md=obj('metadata-data.js',true);
  const releaseMeta=new Map((md.releases??[]).map(([artist,title,track,x])=>[JSON.stringify([artist,n(title),n(track)]),x]));
  const alt=x=>(x?.fields??[]).filter(([k])=>k==='中文名').flatMap(([,v])=>str(v).split(/[、／；;]/u).map(p=>p.replace(/[（(].*?[）)]/gu,'').trim())).filter(Boolean);
- const put=(kind,title,artist,url,x,detail,year)=>{if(!str(title)||used.has(url))return;used.add(url);rows.push([kind,str(title),str(artist),url,[...new Set(alt(x))],str(detail),str(year).slice(0,10)]);};
+ const put=(kind,title,artist,url,x,detail,year,aliases=[])=>{if(!str(title)||used.has(url))return;used.add(url);rows.push([kind,str(title),str(artist),url,[...new Set([...alt(x),...(Array.isArray(aliases)?aliases.map(str).filter(Boolean):[])])],str(detail),str(year).slice(0,10)]);};
  for(const p of paths)if(/^entities\/album-/.test(p)&&p.endsWith('.json')){
   const id=p.slice('entities/album-'.length,-5),x=obj(p);if(x.kind==='album')put('album',x.title,x.artist,'album.html?id='+id,md.entities?.['album-'+id],'专辑',x.date);
  }
@@ -19,7 +19,7 @@ function buildWorkIndex(paths,read){
    const href='release.html?artist='+k+'&id='+i;
    const kind={'single-album':'单曲专辑',single:'单曲发行',album:'专辑',ep:'EP',ost:'OST'}[r.type]??'发行';
    const a=r.credit??d.artist;
-   put('album',r.title,a,href,releaseMeta.get(JSON.stringify([k,n(r.title),''])),kind,r.date);
+   put('album',r.title,a,href,releaseMeta.get(JSON.stringify([k,n(r.title),''])),kind,r.date,r.aliases);
    (r.tracks??[]).forEach((t,j)=>put('song',t.title,t.credit??a,href+'&track='+j,releaseMeta.get(JSON.stringify([k,n(r.title),n(t.title)])),r.title,r.date));
   });
  }
