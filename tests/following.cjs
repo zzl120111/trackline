@@ -11,9 +11,10 @@ async function page(preferences, fakeNow){
  const window={RoomData,addEventListener(){}};
  const document={querySelector:k=>nodes[k],addEventListener(){}};
  const ctx=vm.createContext({window,document,localStorage:{getItem:()=>JSON.stringify(preferences)},Date:FakeDate,URL});
+ vm.runInContext(fs.readFileSync(process.argv[4]||'event-status.js','utf8'),ctx);
  vm.runInContext(calendar,ctx);vm.runInContext(source,ctx);await new Promise(setImmediate);
  const html=nodes['#follow-feed'].innerHTML;
- if(fakeNow==='2026-12-22T00:05:00'&&preferences.follow.includes('itzy')&&preferences.follow.includes('mamamoo')&&!preferences.hide.length) for(const t of ['follow-today','follow-next','follow-past']) assert.ok(html.includes(t),t);
+ if(fakeNow==='2026-12-22T00:05:00'&&preferences.follow.includes('itzy')&&preferences.follow.includes('mamamoo')&&!preferences.hide.length) for(const t of ['event-today','event-next','event-past','今天','即将到来','已过去','kind-birthday','kind-schedule']) assert.ok(html.includes(t),t);
  return html.replace(/<[^>]*>/g,'');
 }
 (async()=>{

@@ -48,7 +48,6 @@ async function render(){
  const now=new Date(),offset=i=>localDate(new Date(now.getFullYear(),now.getMonth(),now.getDate()+i,12));
  const today=offset(0),days=Array.from({length:14},(_,i)=>offset(-i));
  const calendarDays=Array.from({length:28},(_,i)=>offset(i-13));
- const countdown=new Map(Array.from({length:15},(_,i)=>[offset(i),i?i+' 天后':'今天']));
  const hasDate=x=>valid(x)&&days.includes(x);
  const other=(window.Issues??[]).filter(x=>x.local&&x.date!==d.date&&hasDate(x.date));
  const editions=[...(hasDate(d.date)?[d]:[]),...(await Promise.all(other.map(x=>archive(x.date)))).filter(Boolean)];
@@ -58,16 +57,13 @@ async function render(){
  const rec=(items,kind)=>(items??[]).filter(x=>valid(x.date)&&(x.stage?memberMatches(x):matches(x.artist)||matches(x.group))).flatMap(x=>calendarDays.filter(z=>z.slice(5)===x.date.slice(5)&&z>=x.date).map(date=>({id:x.id,title:(x.stage??x.name??x.artist)+(x.stage&&(x.group||x.artist)?' · '+(x.group??x.artist):''),date,kind,url:good(x.source)})));
  const all=[...news,...agenda,...rec(recurring.birthdays,'生日'),...rec(recurring.debuts,'出道纪念')];
  const items=[...new Map(all.map(a=>[[a.kind,a.date,a.id??norm(a.title)].join('|'),a])).values()];
- const yesterday=offset(-1);
+ const status=window.TracklineEventStatus;
  const entry=x=>{
-  const when=x.date===yesterday?'昨天':x.kind!=='新闻'?countdown.get(x.date):null;
-  const tone=when?(x.date===today?'today':x.date===yesterday?'past':'next'):'';
-  return '<li'+(tone?' class="follow-event follow-'+tone+'"':'')+'><small><time datetime="'+esc(x.date)+'">'+esc(x.date)+'</time>'+(when?' · <span class="follow-when">'+esc(when)+'</span>':'')+([x.kind,x.time,x.place].filter(Boolean).map(v=>' · '+esc(v)).join(''))+'</small><br>'+(x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a>':esc(x.title))+'</li>';
+  const s=status.info(x.date,today);
+  return '<li class="event-card event-'+s.level+'"><small><time datetime="'+esc(x.date)+'">'+esc(x.date)+'</time> · '+status.badgeDate(x.date,today,esc)+' · '+status.badge(x.kind,esc)+([x.time,x.place].filter(Boolean).map(v=>' · '+esc(v)).join(''))+'</small><br>'+(x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a>':esc(x.title))+'</li>';
  };
- const show=(title,rows,empty)=>'<h4>'+title+'</h4>'+(rows.length?'<ul>'+rows.slice(0,5).map(entry).join('')+'</ul>'+(rows.length>5?'<details><summary>查看其余 '+(rows.length-5)+' 条</summary><ul>'+rows.slice(5).map(entry).join('')+'</ul></details>':''):'<p class="muted">'+empty+'</p>');
- const upcoming=items.filter(x=>x.kind!=='新闻'&&x.date>=today).sort((a,b)=>a.date.localeCompare(b.date));
- const recent=items.filter(x=>x.date<today||x.kind==='新闻').sort((a,b)=>b.date.localeCompare(a.date));
- feed.innerHTML=show('今天及未来 14 天',upcoming,'还没有已收录的生日、发行或公开日程。')+show('近期动态',recent,'近 14 天没有已收录的相关消息。');
+ const show=(level,title,rows)=>'<section class="event-group event-'+level+'"><h4>'+title+'</h4><ul>'+rows.slice(0,5).map(entry).join('')+'</ul>'+(rows.length>5?'<details><summary>查看其余 '+(rows.length-5)+' 条</summary><ul>'+rows.slice(5).map(entry).join('')+'</ul></details>':'')+'</section>';
+ feed.innerHTML=status.groups(items,today).filter(([, ,rows])=>rows.length).map(([level,title,rows])=>show(level,level==='next'?title+' · 未来 14 天':title,rows)).join('')||'<p class="muted">还没有已收录的相关日程或新闻。</p>';
 }
 render();
 window.addEventListener('pageshow',render);

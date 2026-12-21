@@ -1,0 +1,32 @@
+.event-legend{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin:.5rem 0}
+.event-when,.event-kind{display:inline-block;border-radius:.45em;padding:.08em .48em;font-weight:700;line-height:1.35}
+.event-today{--event-mark:#4934a4;--event-tint:#eeebfa}
+.event-next{--event-mark:#51418a;--event-tint:#f5f0ff}
+.event-past{--event-mark:#514c5b;--event-tint:#f0eef2}
+.event-when{color:var(--event-mark,#514c5b);background:var(--event-tint,#f0eef2)}
+.event-today .event-when{color:#fff;background:#4934a4}
+.event-kind{color:#3c4961;background:#edf0f6}
+.kind-birthday{color:#813154;background:#fce9f1}
+.kind-debut{color:#78501b;background:#fff1d8}
+.kind-release{color:#413180;background:#eae4ff}
+.kind-schedule{color:#20516a;background:#e6f3fb}
+.kind-personal{color:#2d5c45;background:#e6f4ec}
+.kind-news{font-weight:600}
+.event-card{border-inline-start:3px solid var(--event-mark,#cac5d2);border-radius:.5rem;padding:.34rem .55rem}
+#calendar .agenda .event-card{padding:.5rem .55rem;margin:.35rem 0}
+#following .follow-feed-panel{border-inline-start:3px solid #6453c7}
+.event-today.event-card,.event-next.event-card{background:var(--event-tint)}
+.event-past.event-card{border-inline-start-color:#ccc6d1}
+.event-group h4{margin:.8rem 0 .3rem;color:var(--event-mark)}
+.event-group ul{margin:.25rem 0 .75rem;padding-inline-start:1rem}
+.event-group li+li{margin-block-start:.25rem}
+#calendar #days button.day-past:not([aria-pressed=true]){color:#5a5364}
+#calendar #days button.day-next.has-events:not([aria-pressed=true]){background:#f5f0ff;border-color:#c9bdeb}
+#calendar #days button.today{box-shadow:none;outline:2px solid #6453c7;outline-offset:-2px;font-weight:800}
+#calendar #days button[aria-pressed=true]{box-shadow:inset 0 -3px 0 #8773d9}
+#calendar #days button:focus-visible{outline:2px dashed #4934a4;outline-offset:1px}
+#calendar #days .dot[class*="kind-"]{display:inline-block;min-width:1.15em;margin-inline:.12em;border-radius:.55em;padding:.08em .18em;font-weight:700;color:inherit}
+#calendar #days .dot.kind-birthday{color:#813154}
+#calendar #days .dot.kind-debut{color:#78501b}
+#calendar #days .dot.kind-release{color:#413180}
+#calendar #days .dot.kind-schedule{color:#20516a}
