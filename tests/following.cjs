@@ -12,7 +12,9 @@ async function page(preferences, fakeNow){
  const document={querySelector:k=>nodes[k],addEventListener(){}};
  const ctx=vm.createContext({window,document,localStorage:{getItem:()=>JSON.stringify(preferences)},Date:FakeDate,URL});
  vm.runInContext(calendar,ctx);vm.runInContext(source,ctx);await new Promise(setImmediate);
- return nodes['#follow-feed'].innerHTML;
+ const html=nodes['#follow-feed'].innerHTML;
+ if(fakeNow==='2026-12-22T00:05:00'&&preferences.follow.includes('itzy')&&preferences.follow.includes('mamamoo')&&!preferences.hide.length) for(const t of ['follow-today','follow-next','follow-past']) assert.ok(html.includes(t),t);
+ return html.replace(/<[^>]*>/g,'');
 }
 (async()=>{
  const f=await page({follow:['mamamoo','엔믹스','itzy'],hide:[]},'2026-12-22T00:05:00');
