@@ -25,7 +25,31 @@ window.TracklineArtistSearch=(()=>{
  'artist-nmixx':['엔믹스']
  };
  const multiHan=/^\p{Script=Han}$/u;
- function prepare(artists,members){
+ const localNicknames={
+ 'artist-aespa':['吒'],
+ 'artist-le-sserafim':['炽','熾'],
+ 'artist-ive':['芙'],
+ 'artist-newjeans':['鲸','鯨'],
+ 'artist-i-dle':['娃']
+ };
+ const fandomField=/^(?:官方粉丝名|粉丝名|粉丝名中文释义|中文(?:区)?粉丝(?:名|称呼)|(?:日本|韩国|全球)官方粉丝会)$/u;
+ const nickField=/^(?:花名|艺人花名|团体花名|中文(?:区)?花名|别称)$/u;
+ function related(meta,id){
+  const r=(meta?.[id]?.fields??[]).flatMap(([k,value,source])=>{
+   const label=fandomField.test(k)?(k==='粉丝名中文释义'?'粉丝名中文释义':'粉丝名'):nickField.test(k)?'花名':'';
+   if(!label||typeof value!=='string'||!/^https:\/\//.test(source??''))return [];
+   const alternatives=[];
+   const outer=value.replace(/[（(]([^）)]+)[）)]/g,(_,inner)=>{
+    // Korean/Latin spelling in parentheses can be a name, editorial notes aren't.
+    if(/^[가-힣]{1,15}$|^[a-z][a-z0-9.'-]{1,24}$/iu.test(inner.trim()))alternatives.push(inner.trim());
+    return '';
+   });
+   const parts=[...outer.split(/[、／/；;,，]/),...alternatives].map(v=>v.trim()).filter(Boolean);
+   return parts.map(term=>({label,term,key:compact(term)}));
+  });
+  return [...r,...(localNicknames[id]??[]).map(term=>({label:'花名',term,key:compact(term)}))].filter(x=>x.key);
+ }
+ function prepare(artists,members,meta={}){
   const basic=artists.filter(x=>/^artist-[a-z0-9-]+$/.test(x.id)).map(x=>({...x,name:decode(x.name),scope:'artist',aliases:[...new Set([x.name,...(names[x.id]??[]),...(Array.isArray(x.aliases)?x.aliases:[]),...(x.find??'').split(/[\/／、]/).map(x=>x.trim())].filter(Boolean))]}));
   const personal=members.filter(([id])=>/^[a-z0-9-]+$/.test(id)).map(([id,name,native,group,aliases])=>({id:'member-'+id,name:decode(name),status:'成员档案',meta:group,group,scope:'member',aliases:[name,native,...aliases].filter(Boolean)}));
   return [...basic,...personal].map(row=>{
@@ -34,7 +58,7 @@ window.TracklineArtistSearch=(()=>{
    const roman=[...new Set([compact(row.name),...token(row.name),...alias.map(compact)].filter(x=>/^[a-z][a-z0-9]{2,22}$/.test(x)))];
    const initials=[...new Set(alias.filter(s=>/^[가-힣]+$/u.test(normal(s))).map(initial).filter(Boolean))];
    const terms=token([row.name,...alias].join(' ')),group=compact(row.group??'');
-   return {...row,main:compact(row.name),variants,roman,initials,terms,group};
+   return {...row,related:related(meta,row.id),main:compact(row.name),variants,roman,initials,terms,group};
   });
  }
  function search(rows,raw,{generation='',scope=''}={}){
@@ -44,7 +68,9 @@ window.TracklineArtistSearch=(()=>{
   const output=[];
   for(const r of pool){
    let score=0;
-   if(q===r.main)score=100;
+   const named=r.related?.find(x=>x.key===q);
+   if(named)score=102;
+   else if(q===r.main)score=100;
    else if(r.variants.includes(q))score=96;
    else if(onlyJamo){if(qi.length>1&&r.initials.includes(qi))score=93;else if(qi.length>1&&r.initials.some(v=>v.startsWith(qi)))score=77;}
    else if(!multiHan.test(q)){
@@ -53,7 +79,7 @@ window.TracklineArtistSearch=(()=>{
     else if(bits.length>1&&bits.every(b=>r.variants.some(v=>v===b)||r.terms.some(t=>t.startsWith(b))||(r.group&&r.group===b))&&bits.some(b=>b!==r.group))score=78;
     else if(q.length>1&&(r.terms.some(t=>t.includes(q))||r.variants.some(v=>v.includes(q))))score=65;
    }
-   if(score)output.push([r,score]);
+   if(score)output.push([named?{...r,namedMatch:named}:r,score]);
   }
   if(output.length)return {matches:output.sort((a,b)=>b[1]-a[1]).map(x=>x[0]),suggested:false};
   if(/^[a-z][a-z0-9]{3,22}$/.test(q)){

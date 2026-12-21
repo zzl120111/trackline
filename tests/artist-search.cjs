@@ -1,8 +1,12 @@
 const assert=require('node:assert/strict'), fs=require('node:fs'),vm=require('node:vm');const ctx=vm.createContext({window:{}});for(const s of ['catalog','member-search','search'])vm.runInContext(fs.readFileSync('artists/'+s+'.js','utf8'),ctx);
-const {prepare,search}=ctx.window.TracklineArtistSearch,a=prepare(ctx.window.ArtistIndex,ctx.window.TracklineMemberSearch);
+vm.runInContext(fs.readFileSync('metadata-data.js','utf8'),ctx);
+const {prepare,search}=ctx.window.TracklineArtistSearch,a=prepare(ctx.window.ArtistIndex,ctx.window.TracklineMemberSearch,ctx.window.TracklineMetaData.artists);
 const top=(q,opts)=>search(a,q,opts).matches[0]?.id;
 for(const [q,id] of [['防弹少年团','artist-bts'],['防彈少年團','artist-bts'],['ㅂㅌ','artist-bts'],['ㅇㅁㅅ','artist-nmixx'],['(f x)','artist-fx'],['炽','artist-le-sserafim'],['娃','artist-i-dle'],['NMIXX LILY','member-nmixx-lily'],['릴리','member-nmixx-lily'],['eaJ','member-day6-jae'],['jisooo',undefined]])assert.equal(top(q),id,q);
 for(const [q,id] of [['ZB1','artist-zerobaseone'],['ㅇㅈㄴ','artist-izna'],['케플러','artist-kep1er'],['트레저','artist-treasure']])assert.equal(top(q),id,q);
+for(const [q,id,label] of [['爱芙','artist-ive','花名'],['鯨','artist-newjeans','花名'],['小吒','artist-aespa','花名'],['nswer','artist-nmixx','粉丝名'],['엔써','artist-nmixx','粉丝名'],['兔兔们','artist-newjeans','粉丝名中文释义'],['BLINK','artist-blackpink','粉丝名'],['ONCE JAPAN','artist-twice','粉丝名'],['CARAT','artist-seventeen','粉丝名'],['STAY','artist-stray-kids','粉丝名']]){const r=search(a,q).matches[0];assert.equal(r?.id,id,q);assert.equal(r.namedMatch?.label,label,q)}
+assert.ok(!search(a,'非官方').matches.length);
+assert.ok(!search(a,'Fimbong').matches.some(r=>r.id==='artist-le-sserafim'));
 const typo=search(a,'blakcpink');assert.ok(typo.suggested&&typo.matches[0].id==='artist-blackpink');
 assert.ok(search(a,'',{scope:'member'}).matches.length>=110);
 assert.ok(search(a,'',{generation:'五代'}).matches.every(r=>r.meta.startsWith('五代 ·')));
