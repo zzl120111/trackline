@@ -9,8 +9,8 @@ const dateLocal=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart
 const published=()=>D.charts.filter(x=>!x.referenceOnly&&x.rows.length);
 const delta=r=>Number.isInteger(r.delta)?r.delta:null;
 function move(r,t){if(r.movement==='new_entry')return '<span class="up">新进</span>';if(r.movement==='reentry')return '<span class="up">回榜</span>';if(t.movement&&delta(r)!==null){const n=delta(r);return '<span class="'+(n>0?'up':n<0?'down':'muted')+'">'+(n>0?'↑ '+n:n<0?'↓ '+(-n):'=')+'</span>'}return '<span class="muted" title="无可比数据">—</span>'}
-function identity(name){const k=norm(name);return D.artists.find(a=>norm(a.name)===k||a.fields.some(([key,v])=>key==='其他写法'&&v.split(/\s*[/／、]\s*/).some(x=>norm(x)===k)))}
-const artistLink=(x,cid)=>{const a=identity(x);return a?'<a class="credit" href="artists/'+esc(a.id)+'.html">'+esc(x)+'</a>':(cid?'<a class="credit" href="credit.html?id='+encodeURIComponent(cid)+'">'+esc(x)+'</a>':'<span class="credit">'+esc(x)+'</span>')};
+function identity(name){if(window.TracklineArtistRoute)return window.TracklineArtistRoute.resolve(name);const k=norm(name);return D.artists.find(a=>norm(a.name)===k||a.fields.some(([key,v])=>key==='其他写法'&&v.split(/\s*[/／、]\s*/).some(x=>norm(x)===k)))}
+const artistLink=(x,cid)=>{const a=identity(x);return a?'<a class="credit" href="artists/'+esc(a.id)+'.html">'+esc(x)+'</a>':(cid?'<a class="credit" href="credit.html?id='+encodeURIComponent(cid)+'">'+esc(x)+'</a>':'<a class="credit" href="credit.html?date='+encodeURIComponent(D.date)+'&amp;name='+encodeURIComponent(x)+'">'+esc(x)+'</a>')};
 if(q('#overview')){
 q('#edition-code').textContent=D.date+' KST';
 q('#date-note').textContent='刊期 '+D.date+' · 韩国时间 · 非实时榜';

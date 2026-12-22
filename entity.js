@@ -2,12 +2,24 @@
 const host=document.getElementById('entity'),kind=document.body.dataset.kind,id=new URLSearchParams(location.search).get('id')??'';
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const link=(x,n)=>{try{const u=new URL(x);return u.protocol==='https:'?'<a href="'+esc(u.href)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+'</a>':''}catch{return ''}};
-const known=x=>/^artist-[A-Za-z0-9_-]+$/.test(x??'');
-const artist=x=>known(x.artistId)?'<a href="artists/'+esc(x.artistId)+'.html">'+esc(x.artist)+'</a>':x.cid?'<a href="credit.html?id='+esc(x.cid)+'">'+esc(x.artist)+'</a>':esc(x.artist);
+const known=x=>/^(?:artist|member)-[A-Za-z0-9_-]+$/.test(x??'');
+const artist=x=>{if(known(x.artistId))return '<a href="artists/'+esc(x.artistId)+'.html">'+esc(x.artist)+'</a>';const match=window.TracklineArtistRoute?.resolve(x.artist);if(match&&known(match.id))return '<a href="artists/'+esc(match.id)+'.html">'+esc(x.artist)+'</a>';if(x.cid)return '<a href="credit.html?id='+encodeURIComponent(x.cid)+'">'+esc(x.artist)+'</a>';const rank=(x.ranks??[]).find(r=>/^\d{4}-\d{2}-\d{2}/.test(r.period??''));return rank?'<a href="credit.html?date='+encodeURIComponent(rank.period.slice(0,10))+'&amp;name='+encodeURIComponent(x.artist)+'">'+esc(x.artist)+'</a>':esc(x.artist)};
 const paths=(x,kind)=>Object.entries(x??{}).map(([k,t])=>'<li><a href="'+kind+'.html?id='+encodeURIComponent(k)+'">'+esc(t)+'</a></li>').join('');
-if(!['song','credit','album'].includes(kind)||!/^[a-f0-9]{20}$|^[a-z0-9]+(?:-[a-z0-9]+)+$/.test(id))host.innerHTML='<p>没有对应的资料。<a href="./#charts">返回分榜</a></p>';
-else fetch('entities/'+kind+'-'+id+'.json').then(r=>{if(!r.ok)throw Error('not found');return r.json()}).then(x=>{
- if(x.kind!==kind)throw Error('bad type');document.title=x.title+' · 音序';
+const namedParams=new URLSearchParams(location.search),name=namedParams.get('name'),date=namedParams.get('date');
+const creditNorm=x=>String(x??'').normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
+if(kind==='credit'&&!id&&name&&name.length<=512&&/^\d{4}-\d{2}-\d{2}$/.test(date)){
+ fetch('history/'+date+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('archive');return r.json()}).then(d=>{
+  if(d.date!==date||!Array.isArray(d.charts))throw Error('edition');
+  const blocks=d.charts.map(t=>{
+   const rows=(t.rows??[]).filter(r=>creditNorm(r.artist)===creditNorm(name));
+   if(!rows.length)return '';
+   return '<div class="panel board"><h2>'+esc(t.name)+'</h2><p>'+esc(t.period??date)+'</p><ol>'+rows.map(r=>'<li value="'+(Number.isSafeInteger(r.rank)&&r.rank>0?r.rank:1)+'">'+(r.sid?'<a href="song.html?id='+encodeURIComponent(r.sid)+'">'+esc(r.title)+'</a>':esc(r.title))+'</li>').join('')+'</ol></div>';
+  }).filter(Boolean);
+  if(!blocks.length)throw Error('name');document.title=name+' · 原榜署名 · 音序｜由 ChatGPT 制作';host.innerHTML='<p class="eyebrow">ARTIST CREDIT</p><h1>'+esc(name)+'</h1><p>'+esc(date)+' 刊 · 平台原始署名；不拆分合作艺人，不据此认定同名者。</p>'+blocks.join('')+'<a href="charts.html">返回分榜</a>';
+ }).catch(()=>{host.innerHTML='<p>这份刊期没有可核对的同名署名。<a href="charts.html">返回分榜</a></p>'});
+}else if(!['song','credit','album'].includes(kind)||!(/^[a-f0-9]{12,40}$/.test(id)||/^[a-z0-9]+(?:-[a-z0-9]+)+$/.test(id)&&id.length<=128))host.innerHTML='<p>没有对应的资料。<a href="charts.html">返回分榜</a></p>';
+else fetch('entities/'+kind+'-'+id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('not found');return r.json()}).then(x=>{
+ if(x.kind!==kind)throw Error('bad type');document.title=x.title+' · 音序｜由 ChatGPT 制作';
  let body='';
  if(kind==='song'){
   body='<p>'+artist(x)+'</p><div class="panel board"><h2>榜单记录</h2>'+(x.ranks.length?'<div class="scroller"><table><thead><tr><th>平台</th><th>榜期 / 名次</th><th>变化</th><th>来源</th></tr></thead><tbody>'+x.ranks.map(r=>'<tr><td>'+esc(r.platform)+'</td><td>'+esc(r.period)+' · #'+esc(r.rank)+'</td><td>'+esc(r.movement==='new_entry'?'新进':r.movement==='reentry'?'回榜':Number.isInteger(r.delta)?(r.delta>0?'↑ '+r.delta:r.delta<0?'↓ '+(-r.delta):'持平'):'—')+'</td><td>'+link(r.source,'原榜')+' '+link(r.trackUrl,'曲目')+'</td></tr>').join('')+'</tbody></table></div>':'<p>本期未收录到可核榜位。</p>')+'</div><div class="panel details"><h2>已核实的专辑</h2>'+(Object.keys(x.albums).length?'<ul>'+paths(x.albums,'album')+'</ul>':'<p>还没有核实专辑关系，不自动猜测。</p>')+'</div>';
@@ -17,4 +29,4 @@ else fetch('entities/'+kind+'-'+id+'.json').then(r=>{if(!r.ok)throw Error('not f
   body='<p>'+artist(x)+' · '+esc(x.date)+' · '+esc(x.count)+' 首</p><div class="panel board"><h2>发行资料</h2><p>'+esc(x.rights)+'</p><p>'+link(x.url,'原始发行页面')+'</p>'+(Object.keys(x.links).length?'<h3>本站已接通的曲目</h3><ul>'+paths(x.links,'song')+'</ul>':'<p>本站暂未接入本专辑曲目页。</p>')+'</div>';
  }
  host.innerHTML='<p class="eyebrow">'+({song:'SONG',credit:'ARTIST CREDIT',album:'ALBUM'}[kind])+'</p><h1>'+esc(x.title)+'</h1>'+ (window.TracklineMeta?.entity(kind,id)??'')+ (kind==='credit'?'':(window.TracklineWorkIntro?.entity(kind,id,x,esc,link)??'')) +body;
-}).catch(()=>{host.innerHTML='<p>暂时读取不到这份资料。<a href="./#charts">返回分榜</a></p>'});
+}).catch(()=>{host.innerHTML='<p>暂时读取不到这份资料。<a href="charts.html">返回分榜</a></p>'});

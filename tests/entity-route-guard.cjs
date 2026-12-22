@@ -1,0 +1,8 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..'),base=process.env.TRACKLINE_BASE||root,script=new vm.Script(fs.readFileSync(path.join(root,'entity.js'),'utf8'));
+async function render(kind,id){const h={innerHTML:''},doc={getElementById:()=>h,body:{dataset:{kind}}};let f;script.runInNewContext({window:{},document:doc,location:{search:'?id='+encodeURIComponent(id)},URL,URLSearchParams,fetch:async u=>{f=u;return {ok:fs.existsSync(path.join(base,u)),json:async()=>JSON.parse(fs.readFileSync(path.join(base,u),'utf8'))}}});await new Promise(r=>setImmediate(r));return {body:h.innerHTML,f};}
+test('actual public entity files render using their exact stored ID including shorter hashes and legacy slugs',async()=>{let cnt=0,short=0;
+ for(const file of fs.readdirSync(path.join(base,'entities')).filter(n=>/^(song|credit|album)-.*\.json$/.test(n))){let m=file.match(/^(song|credit|album)-(.*)\.json$/),kind=m[1],id=m[2];const d=JSON.parse(fs.readFileSync(path.join(base,'entities',file),'utf8'));if(d.kind!==kind)continue;const r=await render(kind,id);assert.equal(r.f,'entities/'+file,file);assert.ok(r.body.includes('<h1>'),file);assert.ok(!r.body.includes('暂时读取不到这份资料'),file);cnt++;if(/^[a-f0-9]{19}$/.test(id))short++;}
+ console.log({rendered:cnt,shortHex:short});assert.ok(cnt>0);});
+test('invalid and traversal IDs safe',async()=>{for(const id of ['../song','a/b','<script>','a'.repeat(129), 'unknown']){const v=await render('song',id);assert.equal(v.f,undefined);assert.ok(v.body.includes('没有对应的资料'));}});

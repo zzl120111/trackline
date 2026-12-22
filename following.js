@@ -7,7 +7,7 @@ const norm=x=>String(x??'').normalize('NFKC').toLowerCase().trim().replace(/\s+/
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const good=x=>{try{const u=new URL(x);return u.protocol==='https:'?u.href:null}catch{return null}};
 const aliases=a=>[a.name,...(a.fields??[]).filter(([k])=>k==='其他写法').flatMap(([,v])=>v.split(/\s*[/／、]\s*/))].map(norm).filter(Boolean);
-const find=k=>d.artists.find(a=>norm(a.name)===k)??(()=>{const a=d.artists.filter(x=>aliases(x).includes(k));return a.length===1?a[0]:null})();
+const find=k=>window.TracklineArtistRoute?window.TracklineArtistRoute.resolve(k):d.artists.find(a=>norm(a.name)===k)??(()=>{const a=d.artists.filter(x=>aliases(x).includes(k));return a.length===1?a[0]:null})();
 const localDate=x=>[x.getFullYear(),String(x.getMonth()+1).padStart(2,'0'),String(x.getDate()).padStart(2,'0')].join('-');
 const valid=x=>/^\d{4}-\d{2}-\d{2}$/.test(x);
 const archives=new Map();
@@ -41,7 +41,7 @@ async function render(){
   const related=sourceMember??(!find(k)&&groupsFor(k).length===1?members.find(m=>memberNames(m).includes(k)):null);
   return Boolean(related&&!memberNames(related).some(hiddenName)&&(memberNames(related).some(matches)||matches(related.group??related.artist)));
  };
- const row=({a,k})=>'<li>'+(a?'<a href="artists/'+encodeURIComponent(a.id)+'.html">'+esc(a.name)+'</a>':esc(k))+'</li>';
+ const row=({a,k})=>'<li>'+(a?'<a href="artists/'+encodeURIComponent(a.id)+'.html">'+esc(a.name)+'</a>':'<a href="artists/?q='+encodeURIComponent(k)+'">'+esc(k)+'</a>')+'</li>';
  const people=[...profiles.values()];
  list.innerHTML=people.length?'<ul>'+people.slice(0,8).map(row).join('')+'</ul>'+(people.length>8?'<details><summary>其余 '+(people.length-8)+' 位</summary><ul>'+people.slice(8).map(row).join('')+'</ul></details>':''):'<p class="muted">还没有关注。打开艺人资料页，点击「关注」即可。</p>';
  if(!people.length){feed.innerHTML='<p class="muted">关注艺人或团体后，这里会显示近期新闻和接下来 14 天已收录的月历动态。</p>';return;}
