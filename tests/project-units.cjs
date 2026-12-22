@@ -24,7 +24,7 @@ for(const [parent,p] of Object.entries(data.projects)){
  const r=render(data,parent,'project',cats,members);
  if(p.unit_ids.length)assert.match(r.relation,/分队及成员档案/);
  else {assert.match(r.relation,/团体成员档案/);assert.ok(!r.works);for(const id of p.member_ids)assert.ok(r.relation.includes("member-"+id+".html"));}
- for(const key of p.unit_ids){assert.ok(r.relation.includes('artist-'+key+'.html'));assert.ok(r.works.includes('artist='+key+'&amp;id=0'));assert.ok(r.works.includes('&amp;track=0'));}
+ for(const key of p.unit_ids){assert.ok(r.relation.includes('artist-'+key+'.html'));assert.ok(r.works.includes('artist='+key+'&amp;id='+cats[key].releases[0].routeId));assert.ok(r.works.includes('&amp;track='+cats[key].releases[0].tracks[0].routeId));}
 }
 const u=render(data,'nct-u','unit',cats);
 assert.ok(u.relation.includes('artist-nct.html'));assert.ok(u.relation.includes('动态分队'));assert.match(u.works,/Make A Wish/);assert.doesNotMatch(u.works,/Déjà Vu|Music, Dance|Nectar/);

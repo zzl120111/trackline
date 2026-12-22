@@ -3,11 +3,20 @@ const host=document.getElementById('entity'),kind=document.body.dataset.kind,id=
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const link=(x,n)=>{try{const u=new URL(x);return u.protocol==='https:'?'<a href="'+esc(u.href)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+'</a>':''}catch{return ''}};
 const known=x=>/^(?:artist|member)-[A-Za-z0-9_-]+$/.test(x??'');
-const artist=x=>{if(known(x.artistId))return '<a href="artists/'+esc(x.artistId)+'.html">'+esc(x.artist)+'</a>';const match=window.TracklineArtistRoute?.resolve(x.artist);if(match&&known(match.id))return '<a href="artists/'+esc(match.id)+'.html">'+esc(x.artist)+'</a>';if(x.cid)return '<a href="credit.html?id='+encodeURIComponent(x.cid)+'">'+esc(x.artist)+'</a>';const rank=(x.ranks??[]).find(r=>/^\d{4}-\d{2}-\d{2}/.test(r.period??''));return rank?'<a href="credit.html?date='+encodeURIComponent(rank.period.slice(0,10))+'&amp;name='+encodeURIComponent(x.artist)+'">'+esc(x.artist)+'</a>':esc(x.artist)};
+const artist=x=>{if(known(x.artistId))return '<a href="artists/'+esc(x.artistId)+'.html">'+esc(x.artist)+'</a>';const match=window.TracklineArtistRoute?.resolve(x.artist);if(match&&known(match.id))return '<a href="artists/'+esc(match.id)+'.html">'+esc(x.artist)+'</a>';if(x.kind==='song')return '<a href="credit.html?song='+encodeURIComponent(id)+'">'+esc(x.artist)+'</a>';if(x.cid)return '<a href="credit.html?id='+encodeURIComponent(x.cid)+'">'+esc(x.artist)+'</a>';const rank=(x.ranks??[]).find(r=>/^\d{4}-\d{2}-\d{2}/.test(r.period??''));return rank?'<a href="credit.html?date='+encodeURIComponent(rank.period.slice(0,10))+'&amp;name='+encodeURIComponent(x.artist)+'">'+esc(x.artist)+'</a>':x.kind==='song'&&x.id?'<a href="credit.html?song='+encodeURIComponent(x.id)+'">'+esc(x.artist)+'</a>':esc(x.artist)};
 const paths=(x,kind)=>Object.entries(x??{}).map(([k,t])=>'<li><a href="'+kind+'.html?id='+encodeURIComponent(k)+'">'+esc(t)+'</a></li>').join('');
 const namedParams=new URLSearchParams(location.search),name=namedParams.get('name'),date=namedParams.get('date');
 const creditNorm=x=>String(x??'').normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
-if(kind==='credit'&&!id&&name&&name.length<=512&&/^\d{4}-\d{2}-\d{2}$/.test(date)){
+const sourceSong=namedParams.get('song');
+if(kind==='credit'&&!id&&!name&&sourceSong&&sourceSong.length<=128&&/^(?:[a-f0-9]{12,40}|[a-z0-9]+(?:-[a-z0-9]+)+)$/.test(sourceSong)){
+ fetch('entities/song-'+sourceSong+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('song');return r.json()}).then(s=>{
+  if(s.kind!=='song'||(s.id!=null&&s.id!==sourceSong)||!s.artist)throw Error('identity');
+  document.title=s.artist+' · 曲目署名 · 音序｜由 ChatGPT 制作';
+  const period=(s.ranks??[]).find(r=>/^\d{4}-\d{2}-\d{2}/.test(r.period??''))?.period?.slice(0,10);
+  const rest=s.cid?'credit.html?id='+encodeURIComponent(s.cid):period?'credit.html?date='+encodeURIComponent(period)+'&name='+encodeURIComponent(s.artist):null;
+  host.innerHTML='<p class="eyebrow">SONG CREDIT</p><h1>'+esc(s.artist)+'</h1><p>曲目收录的原始署名，不据此合并同名艺人或推定榜期。</p><p><a href="song.html?id='+encodeURIComponent(sourceSong)+'">'+esc(s.title)+'</a></p>'+(rest?'<p><a href="'+esc(rest)+'">查看其他同署名曲目</a></p>':'');
+ }).catch(()=>{host.innerHTML='<p>未找到该曲目的署名记录。<a href="charts.html">返回分榜</a></p>'});
+}else if(kind==='credit'&&!id&&name&&name.length<=512&&/^\d{4}-\d{2}-\d{2}$/.test(date)){
  fetch('history/'+date+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('archive');return r.json()}).then(d=>{
   if(d.date!==date||!Array.isArray(d.charts))throw Error('edition');
   const blocks=d.charts.map(t=>{

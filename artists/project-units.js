@@ -22,10 +22,10 @@ const roster=(u,key,members={},names={})=>{
  return '<p class="muted">'+esc(u.roster_label)+' · '+cite(u.source)+'</p><ul>'+resolved+unresolved+'</ul>'+(historical?'<h4>历史成员</h4><ul>'+historical+'</ul>':'');
 };
 const unitCard=(key,u,members,names)=>'<details class="details"><summary><strong>'+profile(key,u.name)+'</strong> <span class="badge">'+esc(u.generation)+'</span> <span class="muted">'+esc(u.kind)+' · '+esc(u.debut)+'</span></summary>'+roster(u,key,members,names)+'</details>';
-const groupMatches=(r,key,name)=>r.releases.flatMap((w,i)=>(w.tracks??[]).map((t,j)=>({w,i,t,j})).filter(x=>norm(x.t.credit)===norm(name)).map(({w,i,t,j})=>({title:t.title,album:w.title,url:release(key,i)+'&amp;track='+j})));
+const groupMatches=(r,key,name)=>r.releases.flatMap((w,i)=>(w.tracks??[]).map((t,j)=>({w,i,t,j})).filter(x=>norm(x.t.credit)===norm(name)).map(({w,i,t,j})=>({title:t.title,album:w.title,url:release(key,w.routeId||i)+'&amp;track='+encodeURIComponent(t.routeId||j)})));
 function unitReleases(key,u,r){
  const rows=r?.releases??[];
- return '<details class="panel details"><summary><strong>'+profile(key,u.name)+'</strong> · '+rows.length+' 份已收录发行 · '+rows.reduce((n,r)=>n+(r.tracks?.length??0),0)+' 条曲目</summary>'+(!rows.length?'<p>此分队发行暂未接入。</p>':rows.map((w,i)=>'<details class="details"><summary>'+esc(w.title)+' · '+esc(w.date)+' · '+esc(window.TracklineReleaseTypes?.[w.type]??'类型待核')+'</summary><h4><a href="'+release(key,i)+'">'+esc(w.title)+'</a></h4><ol>'+((w.tracks??[]).map((t,j)=>'<li><a href="'+release(key,i)+'&amp;track='+j+'">'+esc(t.title)+'</a> · '+esc(t.credit)+'</li>').join(''))+'</ol></details>').join(''))+'</details>';
+ return '<details class="panel details"><summary><strong>'+profile(key,u.name)+'</strong> · '+rows.length+' 份已收录发行 · '+rows.reduce((n,r)=>n+(r.tracks?.length??0),0)+' 条曲目</summary>'+(!rows.length?'<p>此分队发行暂未接入。</p>':rows.map((w,i)=>'<details class="details"><summary>'+esc(w.title)+' · '+esc(w.date)+' · '+esc(window.TracklineReleaseTypes?.[w.type]??'类型待核')+'</summary><h4><a href="'+release(key,w.routeId||i)+'">'+esc(w.title)+'</a></h4><ol>'+((w.tracks??[]).map((t,j)=>'<li><a href="'+release(key,w.routeId||i)+'&amp;track='+encodeURIComponent(t.routeId||j)+'">'+esc(t.title)+'</a> · '+esc(t.credit)+'</li>').join(''))+'</ol></details>').join(''))+'</details>';
 }
 function render(data,key,kind,catalogs,members={},names={}){
  if(kind==='project'){

@@ -35,9 +35,9 @@
  };
 })();
 
-;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261222-age1";s.defer=true;document.head.append(s)})();
+;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261223-0152";s.defer=true;document.head.append(s)})();
 
-;(()=>{if(typeof document==='undefined'||!document.createElement||!document.head||window.TracklineCanonicalRoute)return;const q=document.createElement('script');q.src="https://zzl120111.github.io/trackline/route-guard.js?v=1";q.async=false;document.head.append(q)})();
+;(()=>{if(typeof document==='undefined'||!document.createElement||!document.head||window.TracklineCanonicalRoute)return;const q=document.createElement('script');q.src="https://zzl120111.github.io/trackline/route-guard.js?v=20261223-0152";q.async=false;document.head.append(q)})();
 
 ;(()=>{
  // A factual profile introduction built only from the reviewed personal page.
@@ -64,7 +64,7 @@
  function fact(dt){
    const dd=dt.nextElementSibling;if(!dd||dd.tagName!=='DD')return null;
    const c=dd.cloneNode(true);for(const n of c.querySelectorAll('small'))n.remove();
-   for(const n of c.querySelectorAll('a'))if(/^https?:/.test(n.getAttribute('href')||''))n.remove();
+   for(const n of c.querySelectorAll('a'))if(/^https?:$/.test(n.protocol)&&n.hostname!==location.hostname)n.remove();
    const val=c.textContent.trim().replace(/[·・\s]+$/,'');
    return {key:dt.textContent.trim(),text:val,refs:Array.from(dd.querySelectorAll('a[href]')).filter(a=>a.protocol==='https:'&&a.hostname!==location.hostname).map(a=>a.href)};
  }

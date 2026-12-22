@@ -48,7 +48,7 @@
    }else if(path.startsWith('member-'))top.after(row('生日 / 年龄','待核'));
   }
   for(const a of root.querySelectorAll('li a[href]')){
-   let href=a.getAttribute('href')??'',m=href.match(/^(?:\.\/)?((?:member|artist)-[a-z0-9-]+)\.html$/);
+   let m;try{const u=new URL(a.getAttribute('href')||'',location.href);if(u.origin!==location.origin)continue;m=u.pathname.match(/^\/trackline\/artists\/((?:member|artist)-[a-z0-9-]+)\.html$/)}catch{continue}
    if(!m)continue;
    const li=a.closest('li'),member=db.people[m[1]];
    if(!member||li.querySelector(':scope > [data-age-member]'))continue;

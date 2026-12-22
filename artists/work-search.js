@@ -4,7 +4,7 @@ window.TracklineWorkSearch=(()=>{
  const key=s=>normal(s).replace(/[^\p{L}\p{N}]/gu,'');
  const phrase=s=>normal(s).replace(/[^\p{L}\p{N}]+/gu,' ').trim();
  const containsShortHan=s=>/^[\p{Script=Han}\p{Script=Hangul}]{1,2}$/u.test(s);
- const safe=/^(?:song\.html\?id=[a-z0-9-]+|album\.html\?id=[a-z0-9-]+|release\.html\?artist=[a-z0-9-]+&id=\d{1,3}(?:&track=\d{1,3})?)$/;
+ const safe=/^(?:song\.html\?id=[a-z0-9-]+|album\.html\?id=[a-z0-9-]+|release\.html\?artist=[a-z0-9-]+&id=(?:e[0-9a-f]{20}(?:&track=t[0-9a-f]{20})?|\d{1,5}(?:&track=\d{1,5})?))$/;
  function prepare(items){
   if(!Array.isArray(items))return [];
   return items.filter(x=>Array.isArray(x)&&['song','album'].includes(x[0])&&safe.test(x[3])&&typeof x[1]==='string')

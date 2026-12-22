@@ -9,4 +9,4 @@ function draw(){host.replaceChildren();for(const [f,base,active] of [['follow','
 }
 
 // Keep the calendar on the canonical GitHub site when former custom-domain redirects were cached.
-if(typeof document.querySelectorAll==='function')for(const a of document.querySelectorAll('header.top nav a'))if(a.textContent.trim()==='月历')a.setAttribute('href',"https://zzl120111.github.io/trackline/calendar.html?v=20261223-0130");
+if(typeof document.querySelectorAll==='function')for(const a of document.querySelectorAll('header.top nav a'))if(a.textContent.trim()==='月历')a.setAttribute('href',"https://zzl120111.github.io/trackline/calendar.html?tlroute=20261223-0152");

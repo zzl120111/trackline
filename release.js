@@ -4,24 +4,52 @@ const q=new URLSearchParams(location.search),key=q.get('artist')??'',i=q.get('id
 const root=document.querySelector('#release-detail');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const out=(u,s)=>{try{return new URL(u).protocol==='https:'?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(s)+'</a>':''}catch{return ''}};
-const href='release.html?artist='+encodeURIComponent(key)+'&id='+encodeURIComponent(i);
+let href,currentRelease;
+function creditLink(value,idx=null){
+ if(!value)return '';
+ return '<a href="'+esc(href+(idx===null?'':'&track='+encodeURIComponent(currentRelease.tracks[idx].routeId))+'&credit=1')+'">'+esc(value)+'</a>';
+}
 function trackList(tracks){
  const discs=new Map();
  tracks.forEach((r,n)=>{const disc=Number.isInteger(r.disc)&&r.disc>0?r.disc:1;if(!discs.has(disc))discs.set(disc,[]);discs.get(disc).push({r,n});});
- return [...discs].sort((a,b)=>a[0]-b[0]).map(([disc,items])=>(discs.size>1?'<h3>Disc '+disc+'</h3>':'')+'<ol>'+items.sort((a,b)=>(Number(a.r.number)||a.n+1)-(Number(b.r.number)||b.n+1)||a.n-b.n).map(({r,n})=>'<li value="'+(Number.isInteger(r.number)&&r.number>0?r.number:n+1)+'"><a href="'+esc(href)+'&amp;track='+n+'">'+esc(r.title)+'</a>'+(r.credit?' · '+esc(r.credit):'')+'</li>').join('')+'</ol>').join('');
+ return [...discs].sort((a,b)=>a[0]-b[0]).map(([disc,items])=>(discs.size>1?'<h3>Disc '+disc+'</h3>':'')+'<ol>'+items.sort((a,b)=>(Number(a.r.number)||a.n+1)-(Number(b.r.number)||b.n+1)||a.n-b.n).map(({r,n})=>'<li value="'+(Number.isInteger(r.number)&&r.number>0?r.number:n+1)+'"><a href="'+esc(href)+'&amp;track='+r.routeId+'">'+esc(r.title)+'</a>'+(r.credit?' · '+creditLink(r.credit,n):'')+'</li>').join('')+'</ol>').join('');
 }
 function fail(){root.innerHTML='<p>没有找到这份发行资料。</p><a href="artists/">返回艺人目录</a>'}
-if(!/^[a-z0-9-]+$/.test(key)||!/^\d{1,3}$/.test(i)){fail();return}
+if(!/^[a-z0-9-]+$/.test(key)){fail();return}
+const digit=v=>/^\d{1,5}$/.test(v), eid=v=>/^e[0-9a-f]{20}$/.test(v??''), tid=v=>/^t[0-9a-f]{20}$/.test(v??'');
+const stable=eid(i),legacy=digit(i);
+if(!(legacy||stable)||(t!==null&&!(legacy?digit(t):tid(t)))){fail();return}
 fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('release');return r.json()}).then(d=>{
- const x=d.releases[+i], track=t===null?null:/^\d{1,3}$/.test(t)?x?.tracks[+t]:null;
  const profileId=d.artistId===key&&!/^(artist|member)-/.test(key)?'artist-'+key:d.artistId;
- if(!x||(t!==null&&!track)||!/^(artist|member)-[a-z0-9-]+$/.test(profileId)){fail();return}
+ const sourceCreditOnly=d.sourceCreditOnly===true&&d.artistId===null;
+ if(!sourceCreditOnly&&!/^(artist|member)-[a-z0-9-]+$/.test(profileId)){fail();return}
+ const profiles=sourceCreditOnly?'<a href="artists/">艺人目录</a>':'<a href="artists/'+profileId+'.html">'+esc(d.artist)+'</a>', catalog=d.releases;
+ const address=(e,t=null)=>'release.html?artist='+encodeURIComponent(key)+'&id='+e+(t?'&track='+t:'');
+ let targetE=i,targetT=t,xi=-1,ti=-1;
+ if(legacy){
+  // Old bookmarks did not identify the edition. Never silently choose between two works.
+  const known=d.routeHistory?.[Number(i)]??[],opts=new Map();
+  for(const [e,tracks] of known){const song=t===null?null:tracks[Number(t)];if(t!==null&&!tid(song))continue;opts.set(e+':'+song,[e,song]);}
+  if(opts.size===0){root.innerHTML='<p>这个旧编号没有可核实的映射。请从艺人页重新选择作品。</p>'+profiles;return}
+  if(opts.size>1){const rows=[...opts.values()].map(([e,tr])=>{const r=catalog.find(r=>r.routeId===e),v=tr?r?.tracks.find(t=>t.routeId===tr):r;if(!v){const h=d.historicalWorkLabels?.[tr?e+':'+tr:e];return '<li>'+esc(h?.[0]||'历史版本')+(h?.[1]?' · '+esc(h[1]):'')+'（未匹配到当前收录版本）'+(h?.[2]?' · '+out(h[2],'历史出处'):'')+'</li>'}return '<li><a href="'+esc(address(e,tr)+(q.get('credit')==='1'?'&credit=1':''))+'">'+esc(v.title)+'</a> · '+esc(r.title)+' · '+esc(r.date??'')+'</li>'});root.innerHTML='<h1>请选择这条旧链接对应的作品</h1><p>这个旧编号曾对应不止一个作品，不会自动打开其中一首。</p><ul>'+rows.join('')+'</ul>'+profiles;return}
+  [targetE,targetT]=[...opts.values()][0];
+ }
+ xi=catalog.findIndex(r=>r.routeId===targetE);const x=catalog[xi];if(!x){fail();return}
+ if(targetT!==null)ti=x.tracks.findIndex(r=>r.routeId===targetT);
+ const track=targetT===null?null:x.tracks[ti];if(targetT!==null&&!track){fail();return}
+ href=address(x.routeId);currentRelease=x;
  const title=track?.title??x.title;document.title=title+' · 音序｜由 ChatGPT 制作';
+ const selectedCredit=track?.credit||x.credit;
+ const self=href+(t===null?'':'&track='+encodeURIComponent(track.routeId));
+ if(q.get('credit')==='1'){
+  document.title=selectedCredit+' · 作品署名 · 音序｜由 ChatGPT 制作';
+  root.innerHTML='<p class="eyebrow">RELEASE CREDIT</p><h1>'+esc(selectedCredit)+'</h1><p>本'+(track?'曲目':'发行版本')+'的原始署名。合作署名按原文保留，不拆分或推定艺人身份。</p><p><a href="'+esc(self)+'">返回'+esc(title)+'</a>'+(track?' · <a href="'+esc(href)+'">所属发行：'+esc(x.title)+'</a>':'')+'</p><p>'+out(track?.url||x.source,'核对原始资料')+'</p>';return;
+ }
  const norm=s=>String(s??'').normalize('NFKC').toLowerCase().trim(), ambiguous=d.releases.filter(r=>norm(r.title)===norm(x.title)).length>1;
- root.innerHTML='<p class="eyebrow">'+(track?'TRACK':'RELEASE')+'</p><h1>'+esc(title)+'</h1><p><a href="artists/'+profileId+'.html">'+esc(d.artist)+'</a> · '+esc(window.TracklineReleaseTypes?.[x.type]??'类型待核')+' · '+esc(x.date??'日期待核')+' · 发行署名：'+esc(x.credit)+'</p>'+
+ root.innerHTML='<p class="eyebrow">'+(track?'TRACK':'RELEASE')+'</p><h1>'+esc(title)+'</h1><p>'+(sourceCreditOnly?creditLink(d.artist):'<a href="artists/'+profileId+'.html">'+esc(d.artist)+'</a>')+' · '+esc(window.TracklineReleaseTypes?.[x.type]??'类型待核')+' · '+esc(x.date??'日期待核')+' · 发行署名：'+creditLink(x.credit)+'</p>'+
  (window.TracklineMeta?.release(key,x.title,track?.title,{release:x,track,ambiguous})??'')+
- (window.TracklineWorkIntro?.release(key,x,track,+t,window.TracklineReleaseTypes,esc,out)??'')+
- (track?'<p>Disc '+esc(track.disc??1)+' · 曲目 '+esc(track.number??(+t+1))+' · 曲目署名：'+esc(track.credit??x.credit)+'</p><p><a href="'+esc(href)+'">'+esc(x.title)+'</a>'+(track.url?' · '+out(track.url,'原曲目页面'):'')+'</p>':'<p>'+(x.full?'该发行版本的曲目表':'仅列该艺人署名的曲目，不是整张唱片')+'</p>'+trackList(x.tracks))+
+ (window.TracklineWorkIntro?.release(key,x,track,ti,window.TracklineReleaseTypes,esc,out)??'')+
+ (track?'<p>Disc '+esc(track.disc??1)+' · 曲目 '+esc(track.number??(ti+1))+' · 曲目署名：'+creditLink(track.credit||x.credit,ti)+'</p><p><a href="'+esc(href)+'">'+esc(x.title)+'</a>'+(track.url?' · '+out(track.url,'原曲目页面'):'')+'</p>':'<p>'+(x.full?'该发行版本的曲目表':'仅列该艺人署名的曲目，不是整张唱片')+'</p>'+trackList(x.tracks))+
  (x.typeSource?'<p>'+out(x.typeSource,'发行类型出处')+'</p>':'')+
  (x.rights?.name?'<p>本版本录音版权署名：'+esc(x.rights.name)+(x.rights.licensee?' · 被授权方：'+esc(x.rights.licensee):'')+'</p>':'')+'<p>'+out(x.source,'原始发行资料')+'</p>';
 }).catch(fail);

@@ -16,11 +16,11 @@ function buildWorkIndex(paths,read){
  for(const p of paths)if(/^releases\/[a-z0-9-]+\.json$/.test(p)){
   const k=p.slice(9,-5),d=obj(p);
   (d.releases??[]).forEach((r,i)=>{
-   const href='release.html?artist='+k+'&id='+i;
+   const href='release.html?artist='+k+'&id='+(r.routeId??i);
    const kind={'single-album':'单曲专辑',single:'单曲发行',album:'专辑',ep:'EP',ost:'OST'}[r.type]??'发行';
    const a=r.credit??d.artist;
    put('album',r.title,a,href,releaseMeta.get(JSON.stringify([k,n(r.title),''])),kind,r.date,r.aliases);
-   (r.tracks??[]).forEach((t,j)=>put('song',t.title,t.credit??a,href+'&track='+j,releaseMeta.get(JSON.stringify([k,n(r.title),n(t.title)])),r.title,r.date,t.aliases));
+   (r.tracks??[]).forEach((t,j)=>put('song',t.title,t.credit??a,href+'&track='+(t.routeId??j),releaseMeta.get(JSON.stringify([k,n(r.title),n(t.title)])),r.title,r.date,t.aliases));
   });
  }
  const editions=['data.js',...paths.filter(p=>/^history\/\d{4}-\d{2}-\d{2}\.json$/.test(p)).reverse()];
@@ -28,6 +28,9 @@ function buildWorkIndex(paths,read){
  return rows;
 }
 const root=process.argv[2]??process.cwd();
+require('./stable-ids.cjs').build(root);
+require('./stable-ids.cjs').build(root);
+require('./stable-ids.cjs').build(root);
 const paths=['entities','history','releases'].flatMap(dir=>fs.readdirSync(path.join(root,dir)).map(p=>dir+'/'+p)).sort();
 const index=buildWorkIndex(paths,p=>fs.readFileSync(path.join(root,p),'utf8'));
 if(!index.length)throw new Error('No indexed work records');
