@@ -16,9 +16,15 @@
    if(!img||!liz||!web(p.page,'commons.wikimedia.org')||!Number.isInteger(pw)||!Number.isInteger(ph)||pw<=0||ph<=0)return '';
    return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"><figcaption>'+e(p.date)+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local?p.localNote:'未裁切')+'</figcaption></figure>';
   }
+  // Dates, not ingestion order, determine gallery order; unknown dates are last.
+  const dateKey=p=>{const v=String(p?.date??'').trim();return /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(v)?v+(v.length===4?'-99-99':v.length===7?'-99':''):'9999-99-99'};
+  const timeKey=p=>{const v=String(p?.captureTime??p?.time??'').trim();return /^(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/.test(v)?v.padEnd(8,':00'):'99:99:99'};
+  const seqKey=p=>Number.isFinite(p?.sequence)?p.sequence:Number.MAX_SAFE_INTEGER;
   const seenPhotos=new Set(),photoRows=[];
-  for(const p of [x.photo,...(Array.isArray(x.photos)?x.photos:[])]){if(photoRows.length>=15)break;if(!p)continue;const id=p.page||p.localPath||p.url;if(!id||seenPhotos.has(id))continue;const item=photoItem(p);if(item){seenPhotos.add(id);photoRows.push(item)}}
-  const photo=photoRows.length>1?'<div class="artist-gallery" aria-label="艺人照片图集"><div class="gallery-toolbar"><p class="gallery-count">艺人照片 · '+photoRows.length+' 张</p><div class="gallery-controls"><button type="button" data-gallery-step="-1" aria-label="上一张照片">‹ 上一张</button><button type="button" data-gallery-step="1" aria-label="下一张照片">下一张 ›</button></div></div><div class="gallery-track" role="region" aria-label="照片图集，可横向滑动" tabindex="0">'+photoRows.join('')+'</div></div>':photoRows.join('');
+  for(const p of [x.photo,...(Array.isArray(x.photos)?x.photos:[])]){if(photoRows.length>=15)break;if(!p)continue;const id=p.page||p.localPath||p.url;if(!id||seenPhotos.has(id))continue;const item=photoItem(p);if(item){seenPhotos.add(id);photoRows.push({item,date:dateKey(p),time:timeKey(p),sequence:seqKey(p),id:String(id)})}}
+  photoRows.sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time)||a.sequence-b.sequence||a.id.localeCompare(b.id));
+  const photoHtml=photoRows.map(row=>row.item).join('');
+  const photo=photoRows.length>1?'<div class="artist-gallery" aria-label="艺人照片图集"><div class="gallery-toolbar"><p class="gallery-count">艺人照片 · '+photoRows.length+' 张</p><div class="gallery-controls"><button type="button" data-gallery-step="-1" aria-label="上一张照片">‹ 上一张</button><button type="button" data-gallery-step="1" aria-label="下一张照片">下一张 ›</button></div></div><div class="gallery-track" role="region" aria-label="照片图集，可横向滑动" tabindex="0">'+photoHtml+'</div></div>':photoHtml;
   const m=x.player, play=m&&/^\d{6,14}$/.test(m.albumId)&&(!m.trackId||/^\d{6,14}$/.test(m.trackId))?'https://embed.music.apple.com/us/album/'+m.albumId+(m.trackId?'?i='+m.trackId:''):'';
   const media=play?'<p class="muted">发行资料来源：'+href(play.replace('embed.music.apple.com','music.apple.com'),'Apple Music')+'</p>':'';
   const c=x.cover, cu=web(c?.url), providers={
@@ -105,7 +111,7 @@
 
 ;(()=>{if(typeof document==='undefined'||!/^\/trackline\/artists\/(?:artist|member)-[a-z0-9-]+\.html$/.test(location.pathname))return;
  const base="https://zzl120111.github.io/trackline/";function js(f){return new Promise((resolve,reject)=>{const q=document.createElement('script');q.src=base+f;q.onload=resolve;q.onerror=reject;document.head.append(q)})}
- js("preference-graph.js?v=20261223-0240").then(()=>js("preferences.js?v=20261223-pref1")).then(()=>js("preference-ui.js?v=20261223-pref1")).then(()=>js("member-profile-parity.js?v=20261223-single1")).catch(()=>{});
+ js("preference-graph.js?v=20261223-0310").then(()=>js("preferences.js?v=20261223-pref1")).then(()=>js("preference-ui.js?v=20261223-pref1")).then(()=>js("member-profile-parity.js?v=20261223-single1")).catch(()=>{});
 })();
 
 ;(()=>{if(typeof document==="undefined"||!/^\/trackline\/(?:release|song|album)\.html$/.test(location.pathname))return;const t=document.createElement("script");t.src="https://zzl120111.github.io/trackline/cover-cache-init.js?v=20261223-cover1";document.head.append(t)})();
@@ -141,3 +147,4 @@
  const end=e=>{if(!drag||e.pointerId!==drag.id)return;drag.track.classList.remove('gallery-dragging');if(drag.track.hasPointerCapture?.(e.pointerId))drag.track.releasePointerCapture(e.pointerId);drag=null};
  document.addEventListener('pointerup',end);document.addEventListener('pointercancel',end);document.addEventListener('lostpointercapture',end);
 })();
+
