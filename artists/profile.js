@@ -1,5 +1,5 @@
 'use strict';
-{const script=document.createElement('script');script.src='member-names.js?v=official1';script.defer=true;document.head.append(script);}
+{const script=document.createElement('script');script.src='member-names.js?v=20261222-1754';script.defer=true;document.head.append(script);}
 if(document.getElementById('profile-actions')){
 const host=document.getElementById('profile-actions'), result=document.getElementById('pref-result'), key='seoul-tracks.preferences.v1', id=host.dataset.artist.normalize('NFKC').toLowerCase().trim();
 let p={};try{p=JSON.parse(localStorage.getItem(key)||'{}')??{}}catch{}
