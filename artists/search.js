@@ -63,7 +63,7 @@ window.TracklineArtistSearch=(()=>{
  }
  function search(rows,raw,{generation='',scope=''}={}){
   const q=compact(raw), folded=(window.TracklineHanFold??(x=>x))(q), bits=token(raw).map(compact).filter(Boolean), onlyJamo=/^[\u1100-\u1112]+$/u.test(q), qi=onlyJamo?initial(raw):'';
-  const pool=rows.filter(x=>(!generation||x.meta.startsWith(generation+' ·'))&&(!scope||x.scope===scope));
+  const pool=rows.filter(x=>(!generation||(x.directoryCategory&&window.TracklineDirectorySort?x.directoryCategory[0]===0&&x.directoryCategory[1]===window.TracklineDirectorySort.genNumber(generation):x.meta.startsWith(generation+' ·')))&&(!scope||x.scope===scope));
   if(!q)return {matches:pool.filter(x=>scope==='member'||x.scope==='artist'),suggested:false};
   // Short Latin words such as MY must be an entire Latin token; do not find MY inside ARMY.
   const latin=new Set(normal(raw).match(/[a-z0-9]+/g)??[]);
