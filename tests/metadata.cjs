@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('nod
 let inserted='';
 const c=vm.createContext({URL,location:{pathname:'/trackline/artists/artist-ive.html'},window:{},document:{querySelector:()=>({querySelector:()=>({insertAdjacentHTML:(where,s)=>inserted=s})})}});
 for(const p of ['metadata-data.js','metadata.js'])vm.runInContext(fs.readFileSync(p,'utf8'),c);
-for(const v of ['官方粉丝名','DIVE','爱芙','应援棒花名','아이해봉','CC BY 3.0','IVE_in_2023.jpg','../song.html?id=ive-all-night'])assert.ok(inserted.includes(v),v);
+for(const v of ['官方粉丝名','DIVE','爱芙','应援棒花名','아이해봉','CC BY 3.0','../assets/artist-photos/artist-ive.jpg','../song.html?id=ive-all-night'])assert.ok(inserted.includes(v),v);
 const meta=c.window.TracklineMeta;
 assert.ok(meta.entity('song','3d3f94d9b5516b292fbc').includes('tuki.'));
 assert.ok(meta.entity('song','9e2d417c6503ab8a4929').includes('KARA'));
@@ -28,3 +28,5 @@ assert.ok(meta.release('blackpink','BORN PINK').includes('release-cover-art'));
 assert.ok(meta.release('blackpink','BORN PINK').includes('spotify-brand-black.svg'));
 assert.ok(meta.release('blackpink','BORN PINK','Pink Venom').includes('所属发行封面'));
 assert.ok(meta.release('itzy','GOLD','Imaginary Friend').includes('open.spotify.com/album/7EUIivZlOlSqQbFYZxNig9'));
+
+for(const v of Object.values(data.artists)){if(!v.photo?.localPath)continue;assert.ok(fs.existsSync(v.photo.localPath));assert.ok(v.photo.licenseUrl.startsWith('https://creativecommons.org/'));assert.ok(v.photo.localW>0&&v.photo.localH>0);}
