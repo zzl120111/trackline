@@ -13,3 +13,12 @@
 .artist-profile .release-meta{color:var(--muted);font-size:.83rem;white-space:nowrap}
 .artist-profile #artist-releases details>h3,.artist-profile #artist-releases details>h4,.artist-profile #artist-releases details>p,.artist-profile #artist-releases details>ol{margin:.4rem 0}
 @media(max-width:720px){.artist-profile{gap:.6rem;padding-block:.8rem 1.1rem}}
+/* Controls are scoped to this catalog; no changes to global navigation or cards. */
+.artist-profile #artist-releases .release-filter{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:.55rem;margin:.7rem 0 .5rem;padding:.65rem;background:var(--soft);border:1px solid var(--line);border-radius:.8rem}
+.artist-profile #artist-releases .release-filter label{display:grid;min-width:0;gap:.23rem;color:var(--muted);font-size:.82rem}
+.artist-profile #artist-releases .release-filter :is(input,select,button){width:100%;max-width:100%;min-width:0;font-size:.94rem}
+.artist-profile #artist-releases .release-filter :is(input,select,button):focus-visible{outline:2px solid #5140c8;outline-offset:2px}
+.artist-profile #artist-releases .release-filter-jump{grid-column:span 4}
+.artist-profile #artist-releases #release-clear{align-self:end}
+.artist-profile #artist-releases #release-results>details{margin:.4rem 0 0;padding:.55rem .7rem;scroll-margin-top:5rem}
+@media(max-width:760px){.artist-profile #artist-releases .release-filter{grid-template-columns:repeat(2,minmax(0,1fr))}.artist-profile #artist-releases .release-filter-query,.artist-profile #artist-releases .release-filter-jump{grid-column:1/-1}.artist-profile #artist-releases #release-clear{grid-column:1/-1}}

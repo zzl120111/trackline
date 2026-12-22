@@ -11,7 +11,9 @@ assert.ok(meta.release('fx',"The 2nd Album 'Pink Tape'",'첫 사랑니 (Rum Pum 
 assert.ok(meta.release('nmixx','Winter Special Album','O.O (Reboot Ver.)').includes('原团重录'));
 assert.equal(meta.release('other','Kiss - Single','Kiss'),'');
 assert.ok(meta.release('nmixx','Kiss - Single','Kiss').includes('RAINBOW'));
-assert.ok(meta.release('apink','ONE & SIX').includes('embed.music.apple.com'));
+assert.ok(meta.release('apink','ONE & SIX').includes('music.apple.com'));
+assert.ok(!meta.release('apink','ONE & SIX').includes('<iframe'));
+assert.ok(!meta.entity('album','bts-hwayangyeonhwa-pt1').includes('<iframe'));
 console.log('Passed: field provenance, original artist, title variants, artwork and identity scoping.');
 
 const data=c.window.TracklineMetaData;
