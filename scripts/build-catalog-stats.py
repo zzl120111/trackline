@@ -36,7 +36,19 @@ def counts(root):
  for k in ids|members:
   v=md.get('artists',{}).get(k,{}).get('photo',{});path=v.get('localPath')
   if isinstance(path,str) and path.startswith('assets/artist-photos/') and (root/path).is_file() and v.get('license'):photo+=1
- return dict(artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,releaseCovers=pc,trackCovers=tc)
+ births=0;nat=0;pos=0
+ agepath=root/'artists/ages.json'
+ if agepath.exists():
+  people=json.loads(agepath.read_text()).get('people',{});births=sum(bool(people.get(k,{}).get('birth')) for k in members)
+ for mk in members:
+  h=(root/'artists'/f'{mk}.html').read_text()
+  def field(pattern):
+   m=re.search(r'<dt>\s*(?:'+pattern+r')\s*</dt>\s*<dd>(.*?)</dd>',h,re.S)
+   if not m:return False
+   q=m[1];qtext=re.sub(r'<[^>]*>','',q)
+   return bool(qtext.strip() and '<a ' in q and not re.search(r'待核|未核|未知|未公开|无明确|不明确|无官方|未确认',qtext))
+  nat+=field('国籍(?:\s*/\s*地区)?');pos+=field('团内定位|团内担当')
+ return dict(memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,releaseCovers=pc,trackCovers=tc)
 def parse_time(v):return datetime.fromisoformat(v.replace('Z','+00:00'))
 def build(root,state,old):
  current={'at':state['publishedAt'],'source':state['sourceCommit'],'counts':counts(root)}

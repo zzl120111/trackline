@@ -31,6 +31,26 @@
     return {artists, anonymous, changes, validMovement, ranked:ranked.length, full:base.length,
       max:base.reduce((n,r)=>Math.max(n,r.rank),0)};
   }
+  // The last band ends at the last observed rank for this issue, never the nominal Top N.
+  function bands(max) {
+    const out=[]; let lo=1;
+    for(const end of [10,20,50,100,200,Infinity]) {
+      if(lo>max) break;
+      const hi=Math.min(end,max);out.push({lo,hi});lo=hi+1;
+    }
+    return out;
+  }
+  function rankFigure(artists,max){
+    if(!artists.length)return '';
+    const bins=bands(max), range=b=>b.lo===b.hi?'#'+b.lo:'#'+b.lo+'–'+b.hi;
+    const heading=b=>'<span><span>#'+b.lo+'</span>'+(b.lo===b.hi?'':'<wbr><span>–'+b.hi+'</span>')+'</span>';
+    const heat=artists.map(g=>{
+      const counts=bins.map(b=>g.ranks.filter(n=>n>=b.lo&&n<=b.hi).length);
+      return '<li class="tv-hrow"><b>'+esc(g.name)+'</b><div class="tv-cells">'+counts.map((n,i)=>'<span class="tv-hcell tv-l'+(n===0?0:n===1?1:n<4?2:3)+'"><span class="tv-sr">'+range(bins[i])+'：</span>'+n+'<span class="tv-sr">席</span></span>').join('')+'</div></li>';
+    }).join('');
+    const details=artists.map(g=>'<li><b>'+esc(g.name)+'</b><span class="tv-exact-ranks">'+g.ranks.map(n=>'<span>#'+n+'</span>').join('')+'</span></li>').join('');
+    return '<figure class="tv-heat" style="--tv-n:'+bins.length+'"><figcaption>榜位分布</figcaption><p class="tv-note">每格是该署名落在对应名次区间的席数。</p><div class="tv-key" aria-label="颜色深浅代表席数">'+['0','1','2–3','4+'].map((x,i)=>'<span><i aria-hidden="true" class="tv-l'+i+'"></i>'+x+' 席</span>').join('')+'</div><div class="tv-cells tv-bins" aria-hidden="true">'+bins.map(heading).join('')+'</div><ol>'+heat+'</ol><details class="tv-exact"><summary>查看精确名次（'+artists.length+' 组）</summary><ul>'+details+'</ul></details></figure>';
+  }
   function render(chart, rows, date) {
     const v = model(chart, rows), name=esc(chart.name), more=chart.referenceOnly ? ' · 参考榜' : '';
     const begin='<section class="tviz" aria-label="'+name+'榜位图表"><header><h3>'+name+' · 榜位图表</h3><p>刊期 '+esc(date)+' · '+esc(chart.period ?? chart.chartDate ?? '平台统计期未注明')+more+'</p></header>';
@@ -39,14 +59,13 @@
     const num=v.ranked+' / '+v.full+' 个已收录榜位';
     const bars=show.map(g=>'<li><div class="tv-label"><b>'+esc(g.name)+'</b><span>'+g.ranks.length+' 席 · 最高 #'+g.ranks[0]+'</span></div><div class="tv-track" aria-hidden="true"><i style="width:'+(100*g.ranks.length/show[0].ranks.length).toFixed(2)+'%"></i></div></li>').join('');
     const artistFigure=bars ? '<figure><figcaption>上榜最多的艺人署名</figcaption><ol>'+bars+'</ol><small>显示前 '+show.length+' 组；合作署名不拆分。同席数按最高榜位排序。</small></figure>' : '<p>这些榜位没有艺人署名，无法统计署名分布。</p>';
-    // Each dot is an actual observed ordinal rank, not a score estimating popularity.
-    const rankFigure=show.length?'<figure><figcaption>这些署名的实际榜位</figcaption><div class="tv-axis"><span>#1</span><span>较后榜位 →</span><span>#'+v.max+'</span></div><ul>'+show.map(g=>'<li><div class="tv-label"><b>'+esc(g.name)+'</b><span>'+g.ranks.map(n=>'#'+n).join('、')+'</span></div><div class="tv-ruler" aria-hidden="true">'+g.ranks.map(n=>'<i style="left:'+((n-1)/Math.max(1,v.max-1)*100).toFixed(3)+'%"></i>').join('')+'</div></li>').join('')+'</ul></figure>':'';
+    const distribution=rankFigure(show,v.max);
     let change='<p class="tv-foot">本榜未提供已核实的同口径升降，不绘制涨跌。</p>';
     if(v.validMovement) {
       const peak=Math.max(1,...v.changes);
       change='<figure><figcaption>榜位变动 · 按原榜口径</figcaption><ul>'+v.changes.map((n,i)=>'<li><div class="tv-label"><span>'+categories[i]+'</span><span>'+n+' 席</span></div><div class="tv-track" aria-hidden="true"><i style="width:'+(100*n/peak).toFixed(2)+'%"></i></div></li>').join('')+'</ul></figure>';
     }
-    return begin+'<p>'+num+' · '+v.artists.length+' 组署名'+(v.anonymous?' · '+v.anonymous+' 席未署名':'')+'</p><div class="tv-grid">'+artistFigure+rankFigure+'</div>'+change+'</section>';
+    return begin+'<p>'+num+' · '+v.artists.length+' 组署名'+(v.anonymous?' · '+v.anonymous+' 席未署名':'')+'</p><div class="tv-grid">'+artistFigure+distribution+'</div>'+change+'</section>';
   }
-  globalThis.TracklineChartViz = {render,model};
+  globalThis.TracklineChartViz = {render,model,bands};
 })();

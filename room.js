@@ -48,10 +48,16 @@ renderPlatforms();chart();
 }
 if(q('#news')){
 const category=x=>typeof x.tag==='string'?x.tag:'动态';
+const A=window.TracklineNewsAnalysis?.date===D.date?window.TracklineNewsAnalysis:null;
+const tones={positive:'正面进展',neutral:'普通／中性',setback:'波折／不利变动',unreviewed:'待分析'};
+const idset=new Set(D.news.map(x=>x.id)),cls=new Map();
+for(const k of ['positive','neutral','setback'])for(const id of A?.[k]??[])if(idset.has(id))cls.set(id,cls.has(id)?'unreviewed':k);
+const tone=x=>cls.get(x.id)??'unreviewed',tally=Object.fromEntries(Object.keys(tones).map(k=>[k,D.news.filter(x=>tone(x)===k).length]));
+const list=entries=>(entries??[]).map(e=>'<li>'+esc(e.text)+'<small>'+e.ids.filter(id=>idset.has(id)).map(id=>{const n=D.news.find(x=>x.id===id);return link(typeof n.source==='string'?n.source:n.source?.url,n.title)}).join(' · ')+'</small></li>').join('');
+const analyzed=D.news.length-tally.unreviewed;if(q('#news-analysis'))q('#news-analysis').innerHTML='<h3>本期新闻分析 · '+esc(D.date)+'</h3><p>已分析 '+analyzed+' / '+D.news.length+' 条 · '+(D.news.length?(100*analyzed/D.news.length).toFixed(1)+'%':'待核')+' 分类覆盖</p><p class="muted">'+esc(A?.method??'本期尚未完成新闻分类，待复核。')+'</p><div class="news-tone-summary">'+Object.entries(tones).map(([k,label])=>'<div class="tone-'+k+'"><b>'+tally[k]+'</b><small>'+esc(label)+'</small></div>').join('')+'</div>'+(A?'<p>事件类型：'+Object.entries(A.types).map(([t,ids])=>esc(t)+' '+ids.filter(id=>idset.has(id)).length+'条').join(' · ')+'</p><h4>重点与趋势</h4><ul>'+list(A.insights)+'</ul><h4>风险及待核事项</h4><ul>'+list(A.watch)+'</ul>':'');
 for(const cat of [...new Set(D.news.map(category))])q('#news-filter').add(new Option(cat,cat));
-function news(){const cat=q('#news-filter').value;q('#news-list').innerHTML=D.news.filter(x=>!cat||category(x)===cat).map(x=>'<article class="panel news-card"><small>'+esc(category(x))+' · '+esc(x.time??'')+'</small><h3>'+esc(x.title)+'</h3><p>'+esc(x.summary)+'</p>'+link(typeof x.source==='string'?x.source:x.source?.url,x.source_text??'查看来源')+'</article>').join('')}
-q('#news-filter').addEventListener('change',news);
-news();
+function news(){const cat=q('#news-filter').value;const target=q('#news-tone')?.value;q('#news-list').innerHTML=D.news.filter(x=>(!cat||category(x)===cat)&&(!target||tone(x)===target)).map(x=>'<article class="panel news-card"><small><span class="news-tone tone-'+tone(x)+'">'+esc(tones[tone(x)])+'</span>'+esc(category(x))+' · '+esc(x.time??'')+'</small><h3>'+esc(x.title)+'</h3><p>'+esc(x.summary)+'</p>'+link(typeof x.source==='string'?x.source:x.source?.url,x.source_text??'查看来源')+'</article>').join('')}
+q('#news-filter').addEventListener('change',news);q('#news-tone')?.addEventListener('change',news);news();
 }
 if(q('#calendar')){
 const storage='seoul-tracks.calendar.v1',prefKey='seoul-tracks.preferences.v1';
