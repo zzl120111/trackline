@@ -48,3 +48,36 @@ body{background:radial-gradient(ellipse 48rem 27rem at 0 0,#e7e7ff,transparent 8
 footer{border-top-color:var(--tl-rule)}
 @media(prefers-reduced-motion:reduce){.record,.hero h1{animation:none!important}}
 @media(forced-colors:active){.hero h1 span{-webkit-text-fill-color:CanvasText;color:CanvasText;background:none}.top nav a[aria-current=page]{color:LinkText;text-decoration-color:LinkText}.hero .eyebrow::before,.section-head .eyebrow::before{background:CanvasText}}
+
+/* Wider workspace; all narrow/mobile rules remain unchanged. */
+@media (min-width:1200px) {
+  main,footer {max-width:96rem;padding-inline:clamp(1.5rem,3vw,3rem)}
+  main>section:not(.hero){margin-block:1.65rem}
+  #overview.hero {grid-template-columns:minmax(0,1.15fr) minmax(19rem,.85fr);gap:clamp(1.25rem,3vw,3rem);padding-block:2.75rem;align-items:center}
+  #overview.hero .intro{max-width:52ch}
+  #following>.subgrid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:1rem;align-items:start}
+  #calendar .calendar-layout{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:1rem;align-items:start}
+  #calendar #days button{min-height:clamp(3.25rem,4.35vw,5.25rem)}
+  #charts .chart-layout{grid-template-columns:minmax(13rem,16rem) minmax(0,1fr);gap:1rem}
+  #charts .chart-layout>.board{min-width:0}
+  #charts .board .scroller{max-width:100%}
+  #news .news-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;align-items:start}
+  #cards.artist-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;align-items:start}
+  main.artist-profile{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
+  main.artist-profile>section{margin:0;min-width:0;align-self:start}
+  main.artist-profile>section:first-child,main.artist-profile>#artist-releases,main.artist-profile>#project-units{grid-column:1/-1}
+  main.artist-profile>#artist-releases .release-filter{min-width:0}
+  #entity,#release-detail,main:not(.artist-profile)>section.panel.artist-card{max-width:84rem;margin-inline:auto;overflow-wrap:anywhere}
+  #entity .panel,#release-detail .panel{min-width:0}
+  .news-card,.artist-card,.week-card,.signal,.cal-panel,.agenda{min-width:0;overflow-wrap:anywhere}
+  #event-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;align-items:start}
+  #event-detail>:is(h1,p,dl){grid-column:1/-1;margin-block:.3rem}
+  #event-detail>section{margin:0;min-width:0}
+}
+@media (min-width:1440px) {
+  main,footer{max-width:108rem}
+  #charts .chart-layout{grid-template-columns:minmax(14rem,17rem) minmax(0,1fr)}
+  #news .news-grid,#cards.artist-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #calendar .calendar-layout{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+}
+@media (min-width:1800px){main,footer{max-width:116rem}}
