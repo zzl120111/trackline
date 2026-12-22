@@ -81,3 +81,11 @@ footer{border-top-color:var(--tl-rule)}
   #calendar .calendar-layout{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
 }
 @media (min-width:1800px){main,footer{max-width:116rem}}
+/* Intermediate window breakpoint: tablet or narrow desktop switches to stacked content before mobile. */
+@media (min-width:721px) and (max-width:900px) {
+  #overview.hero,#charts .chart-layout,#calendar .calendar-layout,#following>.subgrid {grid-template-columns:minmax(0,1fr)}
+  #calendar #days button {min-width:0}
+  #news .news-grid,#cards.artist-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .top {flex-wrap:wrap}
+  .top nav {order:3;width:100%;justify-content:space-between;gap:.55rem}
+}
