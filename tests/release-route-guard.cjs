@@ -1,0 +1,25 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),base=process.env.TRACKLINE_BASE||root,read=(x,where=base)=>fs.readFileSync(path.join(where,x),'utf8'),runner=new vm.Script(read('release.js',root));
+async function render(query,data){const detail={innerHTML:''},d={querySelector:()=>detail};let fetched='';runner.runInNewContext({window:{},URLSearchParams,URL,location:{search:query},document:d,fetch:async u=>(fetched=u,{ok:true,json:async()=>data})});await new Promise(r=>setImmediate(r));return [detail.innerHTML,fetched];}
+test('routes with raw artistId, releases, member portraits and track pages all retain identity',async()=>{
+ let bare=0,total=0; for(const f of fs.readdirSync(path.join(base,'releases')).filter(f=>f.endsWith('.json'))){
+  const data=JSON.parse(read('releases/'+f)),key=f.slice(0,-5),a=data.artistId===key&&!/^(artist|member)-/.test(key)?'artist-'+key:data.artistId;
+  assert.ok(fs.existsSync(path.join(base,'artists',a+'.html')));total++;
+  if(!data.releases.length)continue;
+  const raw=data.artistId===key&&!/^(artist|member)-/.test(key);if(raw)bare++;
+  // For each formerly affected catalog walk every release plus its first and last track.
+  const slices=raw?data.releases.map((v,i)=>i):[0];
+  for(const i of slices){
+   const tracks=data.releases[i].tracks??[];const args=[null,...new Set(tracks.length?[0,tracks.length-1]:[])];
+   for(const n of args){const [body,target]=await render('?artist='+key+'&id='+i+(n===null?'':'&track='+n),data);assert.equal(target,'releases/'+key+'.json');assert.ok(body.includes('href="artists/'+a+'.html"'),key);assert.ok(body.includes('<h1>'));assert.ok(!body.includes('没有找到这份发行资料'));}
+  }
+ }
+ console.log('Catalogs exercised:',total,'bare IDs:',bare);
+});
+test('invalid catalog ownership and bounds still fail',async()=>{
+ const x={artist:'X',artistId:'wrong-slug',releases:[{title:'Tape',tracks:[]}]};
+ for(const query of ['?artist=test&id=0','?artist=test&id=255','?artist=test&id=0&track=7','?artist=../x&id=0']){
+  let [html]=await render(query,x);assert.ok(html.includes('没有找到这份发行资料'));
+ }
+});

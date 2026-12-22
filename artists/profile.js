@@ -7,3 +7,6 @@ for(const f of ['follow','hide','saved'])if(!Array.isArray(p[f]))p[f]=[];
 function draw(){host.replaceChildren();for(const [f,base,active] of [['follow','关注','取消关注'],['hide','不感兴趣','取消不感兴趣']]){const b=document.createElement('button'),on=p[f].includes(id);b.type='button';b.textContent=on?active:base;b.setAttribute('aria-pressed',String(on));b.onclick=()=>{if(on)p[f]=p[f].filter(x=>x!==id);else{p[f].push(id);const other=f==='follow'?'hide':'follow';p[other]=p[other].filter(x=>x!==id)}try{localStorage.setItem(key,JSON.stringify(p));result.textContent='已保存到此浏览器，月历会采用此偏好。'}catch{result.textContent='此浏览器未允许保存。'}draw()};host.append(b)}}draw();
 
 }
+
+// Keep the calendar on the canonical GitHub site when former custom-domain redirects were cached.
+if(typeof document.querySelectorAll==='function')for(const a of document.querySelectorAll('header.top nav a'))if(a.textContent.trim()==='月历')a.setAttribute('href',"https://zzl120111.github.io/trackline/calendar.html?v=20261223-0130");
