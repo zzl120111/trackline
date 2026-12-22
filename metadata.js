@@ -8,8 +8,17 @@
  function view(x,h){
   if(!x)return '';
   const fields=(x.fields??[]).filter(v=>Array.isArray(v)&&v[0]&&v[1]&&web(v[2])).map(([k,v,u])=>'<dt>'+e(k)+'</dt><dd>'+e(v)+' <small>· '+href(u,'出处')+'</small></dd>').join('');
-  const p=x.photo, local=p&&/^assets\/artist-photos\/(?:artist|member)-[a-z0-9-]+\.jpg$/.test(p.localPath??'')&&Number.isInteger(p.localW)&&Number.isInteger(p.localH)?'../'+p.localPath:null, img=local||(p&&web(p.url,'upload.wikimedia.org')), liz=p&&(web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null)), pw=local?p.localW:p?.w, ph=local?p.localH:p?.h;
-  const photo=img&&liz&&web(p.page,'commons.wikimedia.org')&&Number.isInteger(pw)&&Number.isInteger(ph)?'<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+p.w+'" height="'+p.h+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>'+e(p.date)+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local?p.localNote:'未裁切')+'</figcaption></figure>':'';
+  // Photos are a primary image plus an optional array of independently sourced images.
+  function photoItem(p){
+   if(!p||typeof p!=='object')return '';
+   const local=/^assets\/artist-photos\/(?:artist|member)-[a-z0-9-]+\.(?:jpg|png|webp)$/.test(p.localPath??'')&&Number.isInteger(p.localW)&&Number.isInteger(p.localH)?'../'+p.localPath:null;
+   const img=local||web(p.url,'upload.wikimedia.org'),liz=web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=local?p.localW:p.w,ph=local?p.localH:p.h;
+   if(!img||!liz||!web(p.page,'commons.wikimedia.org')||!Number.isInteger(pw)||!Number.isInteger(ph)||pw<=0||ph<=0)return '';
+   return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>'+e(p.date)+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local?p.localNote:'未裁切')+'</figcaption></figure>';
+  }
+  const seenPhotos=new Set(),photoRows=[];
+  for(const p of [x.photo,...(Array.isArray(x.photos)?x.photos:[])]){if(!p)continue;const id=p.page||p.localPath||p.url;if(!id||seenPhotos.has(id))continue;const item=photoItem(p);if(item){seenPhotos.add(id);photoRows.push(item)}}
+  const photo=photoRows.length>1?'<div class="artist-gallery" aria-label="艺人照片图集"><p class="gallery-count">艺人照片 · '+photoRows.length+' 张</p><div class="gallery-track" role="region" aria-label="照片图集，可横向滑动" tabindex="0">'+photoRows.join('')+'</div></div>':photoRows.join('');
   const m=x.player, play=m&&/^\d{6,14}$/.test(m.albumId)&&(!m.trackId||/^\d{6,14}$/.test(m.trackId))?'https://embed.music.apple.com/us/album/'+m.albumId+(m.trackId?'?i='+m.trackId:''):'';
   const media=play?'<p class="muted">发行资料来源：'+href(play.replace('embed.music.apple.com','music.apple.com'),'Apple Music')+'</p>':'';
   const c=x.cover, cu=web(c?.url), providers={
@@ -100,3 +109,4 @@
 })();
 
 ;(()=>{if(typeof document==="undefined"||!/^\/trackline\/(?:release|song|album)\.html$/.test(location.pathname))return;const t=document.createElement("script");t.src="https://zzl120111.github.io/trackline/cover-cache-init.js?v=20261223-cover1";document.head.append(t)})();
+

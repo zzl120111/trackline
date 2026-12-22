@@ -9,3 +9,13 @@
 @media(max-width:380px){.sourced-meta dl{grid-template-columns:1fr;gap:.15rem}.sourced-meta dd{margin-block-end:.5rem}}
 
 .release-cover{margin:14px auto;max-width:300px;text-align:center}.release-cover-art{display:block;max-width:100%;height:auto;object-fit:contain;border-radius:8px;margin:auto}.release-cover figcaption{font-size:.86rem;color:var(--muted);margin:10px auto}.release-cover-provider{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px auto;background:#fff;padding:10px;border-radius:8px;text-decoration:none;color:#151515}.release-cover-provider img{width:92px;height:auto;margin:6px}.release-cover a:focus-visible{outline:2px solid currentColor;outline-offset:3px}@media(max-width:600px){.release-cover-art{border-radius:4px}}
+
+/* Multiple independently sourced artist portraits, responsive without page overflow. */
+.artist-gallery{min-width:0;max-width:100%;margin-block:.6rem}
+.gallery-count{margin:0 0 .4rem;font-size:.9rem;color:var(--muted)}
+.gallery-track{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.7rem;align-items:start;min-width:0;max-width:100%}
+.gallery-track>.sourced-photo{margin:0;min-width:0}
+.gallery-track>.sourced-photo img{width:100%;height:auto;max-height:22rem;object-fit:contain;object-position:center;background:var(--soft)}
+@media(max-width:720px){.gallery-track{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(76%,1fr);overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;padding-block-end:.4rem}.gallery-track>.sourced-photo{scroll-snap-align:start}.gallery-track>.sourced-photo img{max-height:20rem}}
+@media(prefers-reduced-motion:reduce){.gallery-track{scroll-behavior:auto}}
+
