@@ -1,0 +1,23 @@
+'use strict';
+(()=>{
+const norm=x=>String(x??'').normalize('NFKC').trim().toLowerCase();
+const graph=window.TracklinePreferenceGraph??{people:{},parents:{}};
+const people=graph.people??{},parents=graph.parents??{};
+const looked=new Map();
+for(const [id,p] of Object.entries(people))for(const alias of [id,p.name,...(p.aliases??[])]){const n=norm(alias);if(!n)continue;if(!looked.has(n))looked.set(n,new Set());looked.get(n).add(id)}
+const resolve=x=>{const k=norm(x);if(people[k])return k;const v=looked.get(k);return v?.size===1?[...v][0]:null};
+const KEY='seoul-tracks.preferences.v1';
+function read(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')??{}}catch{return{}}}
+function explicit(p,id){const name=resolve(id)??norm(id);for(const f of ['neutral','hide','follow'])if((p[f]??[]).some(v=>(resolve(v)??norm(v))===name))return f;return null}
+function effective(p,raw){
+ const id=resolve(raw)??norm(raw),own=explicit(p,id);if(own)return {kind:own,source:id,explicit:true};
+ const seen=new Set([id]);let layer=[id];
+ while(layer.length){const next=[...new Set(layer.flatMap(n=>parents[n]??[]))].filter(n=>!seen.has(n));for(const n of next)seen.add(n);if(!next.length)break;
+  const states=next.map(n=>({kind:explicit(p,n),source:n})).filter(x=>x.kind==='hide'||x.kind==='follow');if(states.length){const s=states.find(x=>x.kind==='hide')??states[0];return{...s,explicit:false}}layer=next;}
+ return {kind:'neutral',source:null,explicit:false}
+}
+function set(p,raw,kind){const id=resolve(raw)??norm(raw);if(!id||!['follow','hide','neutral','inherit'].includes(kind))return p;for(const f of ['follow','hide','neutral'])p[f]=(Array.isArray(p[f])?p[f]:[]).filter(v=>(resolve(v)??norm(v))!==id);if(kind!=='inherit')p[kind].push(id);return p}
+function save(p){try{localStorage.setItem(KEY,JSON.stringify(p));return true}catch{return false}}
+function label(raw){const id=resolve(raw)??raw;return people[id]?.name??raw}
+window.TracklinePreferences={resolve,effective,explicit,set,save,read,label,people,parents};
+})();

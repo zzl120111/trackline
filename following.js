@@ -7,7 +7,7 @@ const norm=x=>String(x??'').normalize('NFKC').toLowerCase().trim().replace(/\s+/
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const good=x=>{try{const u=new URL(x);return u.protocol==='https:'?u.href:null}catch{return null}};
 const aliases=a=>[a.name,...(a.fields??[]).filter(([k])=>k==='其他写法').flatMap(([,v])=>v.split(/\s*[/／、]\s*/))].map(norm).filter(Boolean);
-const find=k=>window.TracklineArtistRoute?window.TracklineArtistRoute.resolve(k):d.artists.find(a=>norm(a.name)===k)??(()=>{const a=d.artists.filter(x=>aliases(x).includes(k));return a.length===1?a[0]:null})();
+const find=k=>{const g=window.TracklinePreferences?.resolve(k);if(g)return {id:g,name:window.TracklinePreferences.label(g)};return window.TracklineArtistRoute?window.TracklineArtistRoute.resolve(k):d.artists.find(a=>norm(a.name)===k)??(()=>{const a=d.artists.filter(x=>aliases(x).includes(k));return a.length===1?a[0]:null})();};
 const localDate=x=>[x.getFullYear(),String(x.getMonth()+1).padStart(2,'0'),String(x.getDate()).padStart(2,'0')].join('-');
 const valid=x=>/^\d{4}-\d{2}-\d{2}$/.test(x);
 const archives=new Map();
@@ -27,24 +27,24 @@ async function render(){
  const hidden=new Set(Array.isArray(p.hide)?p.hide.map(norm):[]);
  const names=[...new Set(Array.isArray(p.follow)?p.follow.filter(x=>typeof x==='string').map(norm):[])].filter(k=>k&&!hidden.has(k));
  const profiles=new Map(names.map(k=>{const a=find(k);return [a?.id??k,{a,k}]}));
- const matches=n=>{const k=norm(n),a=find(k);return !hidden.has(k)&&(names.includes(k)||(a&&profiles.has(a.id)))};
- const hiddenName=n=>{const k=norm(n),a=find(k);return hidden.has(k)||(a&&aliases(a).some(v=>hidden.has(v)))};
+ const matches=n=>{const k=norm(n),a=find(k),v=window.TracklinePreferences?.effective(p,a?.id??k);return v?v.kind==='follow':!hidden.has(k)&&(names.includes(k)||(a&&profiles.has(a.id)))};
+ const hiddenName=n=>{const k=norm(n),a=find(k),v=window.TracklinePreferences?.effective(p,a?.id??k);return v?v.kind==='hide':hidden.has(k)||(a&&aliases(a).some(v=>hidden.has(v)))};
  const groupsFor=(n,id)=>{const k=norm(n);const candidates=members.filter(x=>id?x.id===id:memberNames(x).includes(k));return candidates.length===1?[candidates[0].group??candidates[0].artist]:[]};
- const memberMatches=x=>!memberNames(x).some(hiddenName)&&(matches(x.group??x.artist)||memberNames(x).some(k=>groupsFor(k).length===1&&matches(k)));
+ const memberMatches=x=>{const id=x.id?'member-'+x.id:null,v=id&&window.TracklinePreferences?.effective(p,id);if(v&&v.source)return v.kind==='follow';return !memberNames(x).some(hiddenName)&&(matches(x.group??x.artist)||memberNames(x).some(k=>groupsFor(k).length===1&&matches(k)))};
  const agendaMatches=x=>{
   const k=norm(x.artist);
   if(hiddenName(k))return false;
   if(window.TracklineSchedule?.get(x))return window.TracklineSchedule.names(x).some(n=>matches(n)&&!hiddenName(n));
   const direct=matches(k)||matches(x.group);
   const sourceMember=x.memberId?members.find(m=>m.id===x.memberId):null;
-  if(sourceMember&&memberNames(sourceMember).some(hiddenName))return false;
+  if(sourceMember){const child=window.TracklinePreferences?.effective(p,'member-'+sourceMember.id);if(child?.source)return child.kind==='follow';if(memberNames(sourceMember).some(hiddenName))return false;}
   if(direct)return true;
   const related=sourceMember??(!find(k)&&groupsFor(k).length===1?members.find(m=>memberNames(m).includes(k)):null);
   return Boolean(related&&!memberNames(related).some(hiddenName)&&(memberNames(related).some(matches)||matches(related.group??related.artist)));
  };
  const row=({a,k})=>'<li>'+(a?'<a href="artists/'+encodeURIComponent(a.id)+'.html">'+esc(a.name)+'</a>':'<a href="artists/?q='+encodeURIComponent(k)+'">'+esc(k)+'</a>')+'</li>';
- const people=[...profiles.values()];
- list.innerHTML=people.length?'<ul>'+people.slice(0,8).map(row).join('')+'</ul>'+(people.length>8?'<details><summary>其余 '+(people.length-8)+' 位</summary><ul>'+people.slice(8).map(row).join('')+'</ul></details>':''):'<p class="muted">还没有关注。打开艺人资料页，点击「关注」即可。</p>';
+ const inherited=Object.keys(window.TracklinePreferences?.people??{}).filter(id=>window.TracklinePreferences.effective(p,id).kind==='follow'&&!window.TracklinePreferences.explicit(p,id));const people=[...profiles.values()];
+ list.innerHTML=people.length?'<ul>'+people.slice(0,8).map(row).join('')+'</ul>'+(people.length>8?'<details><summary>其余 '+(people.length-8)+' 位</summary><ul>'+people.slice(8).map(row).join('')+'</ul></details>':'')+(inherited.length?'<p class="muted">另有 '+inherited.length+' 个成员／分队继承团体关注。</p>':''):'<p class="muted">还没有关注。打开艺人资料页，点击「关注」即可。</p>';
  if(!people.length){feed.innerHTML='<p class="muted">关注艺人或团体后，这里会显示近期新闻和接下来 14 天已收录的月历动态。</p>';return;}
  const now=new Date(),offset=i=>localDate(new Date(now.getFullYear(),now.getMonth(),now.getDate()+i,12));
  const today=offset(0),days=Array.from({length:14},(_,i)=>offset(-i));

@@ -79,6 +79,7 @@ function dayEvents(d){
  ...data.debuts.filter(x=>ann(x)&&y>+x.date.slice(0,4)).map(x=>({...x,date:d,kind:'debut',id:'debut:'+x.id+':'+d,title:x.artist+' 出道 '+(y-+x.date.slice(0,4))+' 周年'}))];
 }
 function match(x){const view=q('#event-view').value,filter=q('#event-filter').value;if(filter&&x.kind!==filter)return false;
+ const pref=window.TracklinePreferences;const child=x.kind==='birthday'&&String(x.id).startsWith('birth:')?'member-'+String(x.id).split(':')[1]:x.memberId?'member-'+x.memberId:null;const named=window.TracklineSchedule?.get(x)?window.TracklineSchedule.names(x):[x.artist,x.stage,...(x.aliases??[])].filter(Boolean);const states=pref?(child?[pref.effective(prefs,child)]:named.map(n=>pref.effective(prefs,n))):[];const known=states.filter(s=>s.source);const childState=child&&known[0];if(view==='hidden'&&known.length)return known.some(s=>s.kind==='hide');if(childState?.kind==='hide')return false;if(!child&&known.length&&known.every(s=>s.kind==='hide'))return false;if(view==='following'&&known.length)return known.some(s=>s.kind==='follow');
  if(view==='hidden')return x.kind!=='personal'&&has('hide',x.artist);
  if(x.kind!=='personal'&&has('hide',x.artist))return false;
  if(view==='following')return x.kind!=='personal'&&(window.TracklineSchedule?.get(x)?window.TracklineSchedule.names(x).some(n=>has('follow',n)&&!has('hide',n)):has('follow',x.artist)||[x.stage,...(x.aliases??[])].filter(Boolean).some(n=>has('follow',n)&&!has('hide',n)));

@@ -1,0 +1,23 @@
+'use strict';
+(()=>{
+const rx=/^\/trackline\/artists\/(member-[a-z0-9-]+)\.html$/;
+function identify(url){return rx.exec(new URL(url,'https://zzl120111.github.io').pathname)?.[1]??null}
+window.TracklineMemberParity={identify};
+if(typeof document==='undefined')return;
+const id=identify(location.href);if(!id)return;
+const main=document.querySelector('main'),first=main?.querySelector('section');if(!first)return;
+const h=first.querySelector('h1')??first.querySelector('h2');if(!h)return;
+const display=h.textContent.trim(),base='https://zzl120111.github.io/trackline/',pref='seoul-tracks.preferences.v1';
+let area=main.querySelector('#artist-releases');
+async function loadCatalog(){
+ let catalog=null;try{const r=await fetch(base+'artists/member-catalogs.json',{cache:'no-cache'});if(!r.ok)throw Error('catalog index');catalog=(await r.json()).members?.[id]??null;}catch{}
+ if(!area){area=document.createElement('section');area.id='artist-releases';area.className='panel artist-card';area.setAttribute('aria-live','polite');main.append(area)}
+ if(!catalog){if(!area.dataset.catalog){area.innerHTML='<h2>个人发行与曲目</h2><p>个人发行目录待完整核验；这不表示本人没有作品，团体作品不会冒称为个人作品。</p>'}return}
+ if(!/^[a-z0-9-]+$/.test(catalog))return;
+ if(area.dataset.catalog===catalog&&(area.querySelector('.release-filter')||Array.from(document.scripts).some(s=>s.src.includes('/artist-releases.js'))))return;
+ area.dataset.catalog=catalog;area.innerHTML='<h2>个人发行与曲目</h2><p>正在读取个人发行资料…</p>';
+ function js(url){return new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=base+url;s.onload=resolve;s.onerror=reject;document.head.append(s)})}
+ try{if(!window.TracklineReleaseTypes)await js('release-types.js?v=20261223-parity1');await js('artist-releases.js?v=20261223-parity1')}catch{area.innerHTML='<h2>个人发行与曲目</h2><p>资料暂时读取失败，请刷新重试。</p>'}
+}
+loadCatalog();
+})();
