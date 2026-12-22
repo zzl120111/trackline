@@ -38,3 +38,49 @@
 ;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261222-age1";s.defer=true;document.head.append(s)})();
 
 ;(()=>{if(typeof document==='undefined'||!document.createElement||!document.head||window.TracklineCanonicalRoute)return;const q=document.createElement('script');q.src="https://zzl120111.github.io/trackline/route-guard.js?v=1";q.async=false;document.head.append(q)})();
+
+;(()=>{
+ // A factual profile introduction built only from the reviewed personal page.
+ // Separate historical vs present affiliation, and retain source citations beside the facts.
+ function summarize(name,fields){
+   const pick=(keys)=>keys.map(k=>fields.find(f=>f.key===k)).find(f=>f&&f.text&&!/^(待核|尚未|暂无|未公开|不明|—|未知)/.test(f.text));
+   const affiliation=pick(['所属团体','团体','企划','历史团籍','团籍']);
+   const nationality=pick(['国籍','国籍 / 地区','国籍／地区','国籍／地区或背景']);
+   const birth=pick(['生日','出生日期','出生年月日']);
+   const role=pick(['团内定位','团内担当（资料整理）','团内定位 / 关系','团内定位／历史团籍','团内定位（公开活动）','团内定位（公开资料）','团内担当']);
+   const status=pick(['所属状态','团体关系','团籍状态','团体关系状态','所属记录','团体加入／出道']);
+   const sentences=[];
+   if(affiliation)sentences.push({text:name+'的团体／企划资料与'+affiliation.text+'相关。',facts:[affiliation]});
+   else sentences.push({text:name+'是音序已收录的艺人。',facts:[]});
+   if(nationality||birth){const a=[nationality&&'国籍／地区为'+nationality.text,birth&&'出生于'+birth.text].filter(Boolean);sentences.push({text:a.join('，')+'。',facts:[nationality,birth].filter(Boolean)})}
+   if(status&&status!==affiliation)sentences.push({text:'团籍与经历：'+status.text.replace(/[。；]$/,'')+'。',facts:[status]});
+   if(role&&role!==status)sentences.push({text:'公开资料记载的团内定位：'+role.text.replace(/[。；]$/,'')+'。',facts:[role]});
+   return sentences;
+ }
+ window.TracklineMemberIntro={summarize};
+ if(typeof document==='undefined'||!document.createElement||!/^\/trackline\/artists\/member-[^/]+\.html$/.test(location.pathname))return;
+ const main=document.querySelector('main');const card=main?.querySelector('section');const name=card?.querySelector('h1')?.textContent?.trim();
+ if(!name||!card||main.querySelector('.member-intro')||Array.from(main.querySelectorAll('h2')).some(h=>/^(个人简介|人物简介)$/.test(h.textContent.trim())))return;
+ function fact(dt){
+   const dd=dt.nextElementSibling;if(!dd||dd.tagName!=='DD')return null;
+   const c=dd.cloneNode(true);for(const n of c.querySelectorAll('small'))n.remove();
+   for(const n of c.querySelectorAll('a'))if(/^https?:/.test(n.getAttribute('href')||''))n.remove();
+   const val=c.textContent.trim().replace(/[·・\s]+$/,'');
+   return {key:dt.textContent.trim(),text:val,refs:Array.from(dd.querySelectorAll('a[href]')).filter(a=>a.protocol==='https:'&&a.hostname!==location.hostname).map(a=>a.href)};
+ }
+ const fields=Array.from(card.querySelectorAll('dt')).map(fact).filter(Boolean);
+ const section=document.createElement('section');section.className='panel artist-card member-intro';
+ const h=document.createElement('h2');h.textContent='个人简介';section.append(h);
+ const p=document.createElement('p');
+ const rows=summarize(name,fields);p.textContent=rows.map(x=>x.text).join('');
+ section.append(p);
+ const highlights=Array.from(main.querySelectorAll('section')).filter(x=>x!==card&&/团籍与出道经历|个人与分队音乐经历|个人与合作发行|个人经历|生涯经历/.test(x.querySelector('h2')?.textContent||'')).flatMap(x=>Array.from(x.querySelectorAll('li,p')).map(e=>({e,text:e.textContent.trim().replace(/\s+/g,' ')}))).filter(x=>/(?:19|20)\d{2}|《[^》]+》/.test(x.text)&&!/待核|待完整|尚未|正在读取|暂无/.test(x.text)&&x.text.length<=200).slice(0,3);
+ if(highlights.length){const career=document.createElement('p');career.textContent='已核个人经历：'+highlights.map(x=>x.text.replace(/(?:·\s*)?(?:音乐资料|资料出处|出处)\s*$/,'').replace(/[。；]$/,'')).join('；')+'。';section.append(career)}
+ const urls=Array.from(new Set([...rows.flatMap(r=>r.facts.flatMap(f=>f.refs||[])),...highlights.flatMap(x=>Array.from(x.e.querySelectorAll('a[href]')).filter(a=>a.protocol==='https:'&&a.hostname!==location.hostname).map(a=>a.href))]));
+ if(urls.length){const src=document.createElement('p');src.className='muted';src.textContent='简介出处：';urls.slice(0,8).forEach((url,i)=>{if(i)src.append(' · ');const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='资料 '+(i+1);src.append(a)});section.append(src)}
+ // Detailed, dated biography already verified in the profile remains in its original sections.
+ const existing=Array.from(main.querySelectorAll('section')).filter(x=>x!==card&&/团籍与出道经历|个人与分队音乐经历|个人与合作发行|个人经历|生涯经历|分队关系与团内担当/.test(x.querySelector('h2')?.textContent||''));
+ if(existing.length){const note=document.createElement('p');note.className='muted';note.textContent='完整的已核出道、团籍或个人音乐经历请见本页相应栏目。';section.append(note)}
+ else {const note=document.createElement('p');note.className='muted';note.textContent='以上为当前已核实的简要资料，个人活动与履历仍在持续补充。';section.append(note)}
+ card.after(section);
+})();
