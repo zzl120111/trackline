@@ -234,14 +234,15 @@
       "name": "CROSS GENE",
       "source": "https://www.universal-music.co.jp/crossgene/biography/",
       "member_source": "https://www.universal-music.co.jp/crossgene/biography/",
-      "member_label": "环球日本所列历史阵容；2026《Helicopter》仅有 SHIN 和 YONGSEOK，不把六人混标为现役。",
+      "member_label": "环球日本所列历史阵容；2026《Helicopter》仅有 SHIN 和 YONGSEOK，不把六人混标为现役。；J.G 仅属2012出道历史阵容。",
       "member_ids": [
         "cross-gene-casper",
         "cross-gene-seyoung",
         "cross-gene-takuya",
         "cross-gene-shin",
         "cross-gene-sangmin",
-        "cross-gene-yongseok"
+        "cross-gene-yongseok",
+        "cross-gene-j-g"
       ],
       "unit_ids": []
     },
@@ -295,6 +296,13 @@
       "unit_ids": [
         "aoa-black",
         "aoa-cream"
+      ]
+    },
+    "april": {
+      "name": "APRIL",
+      "source": "https://music.bugs.co.kr/album/20146851",
+      "unit_ids": [
+        "naeun-jinsol"
       ]
     }
   },
@@ -737,6 +745,23 @@
         "aoa-yuna",
         "aoa-hyejeong",
         "aoa-dohwa"
+      ]
+    },
+    "naeun-jinsol": {
+      "name": "Naeun & Jinsol",
+      "project": "april",
+      "debut": "2018-02-07",
+      "generation": "三代",
+      "kind": "女子历史分队",
+      "source": "https://music.bugs.co.kr/album/20146851",
+      "roster_label": "2018年首发成员／非现役推断",
+      "members": [
+        "Naeun",
+        "Jinsol"
+      ],
+      "member_ids": [
+        "april-naeun",
+        "april-jinsol"
       ]
     }
   }
