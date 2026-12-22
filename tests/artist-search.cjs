@@ -2,7 +2,11 @@ const assert=require('node:assert/strict'), fs=require('node:fs'),vm=require('no
 vm.runInContext(fs.readFileSync('metadata-data.js','utf8'),ctx);
 const {prepare,search}=ctx.window.TracklineArtistSearch,a=prepare(ctx.window.ArtistIndex,ctx.window.TracklineMemberSearch,ctx.window.TracklineMetaData.artists);
 const top=(q,opts)=>search(a,q,opts).matches[0]?.id;
-for(const [q,id] of [['防弹少年团','artist-bts'],['防彈少年團','artist-bts'],['ㅂㅌ','artist-bts'],['ㅇㅁㅅ','artist-nmixx'],['(f x)','artist-fx'],['炽','artist-le-sserafim'],['娃','artist-i-dle'],['NMIXX LILY','member-nmixx-lily'],['릴리','member-nmixx-lily'],['eaJ','member-day6-jae'],['jisooo','member-blackpink-jisoo']])assert.equal(top(q),id,q);
+for(const [q,id] of [['防弹少年团','artist-bts'],['防彈少年團','artist-bts'],['ㅇㅁㅅ','artist-nmixx'],['(f x)','artist-fx'],['炽','artist-le-sserafim'],['娃','artist-i-dle'],['NMIXX LILY','member-nmixx-lily'],['릴리','member-nmixx-lily'],['eaJ','member-day6-jae'],['jisooo','member-blackpink-jisoo']])assert.equal(top(q),id,q);
+// 배틀 is now a verified exact two-initial artist; BTS and BTOB remain searchable partial matches.
+assert.equal(top('ㅂㅌ'),'artist-battle');
+assert.equal(top('배틀'),'artist-battle');
+assert.ok(search(a,'ㅂㅌ').matches.some(r=>r.id==='artist-bts'));
 assert.ok(search(a,'ㅂㅌ').matches.some(r=>r.id==='artist-btob'));
 assert.equal(top('비투비'),'artist-btob');
 for(const [q,id] of [['ZB1','artist-zerobaseone'],['ㅇㅈㄴ','artist-izna'],['케플러','artist-kep1er'],['트레저','artist-treasure']])assert.equal(top(q),id,q);
