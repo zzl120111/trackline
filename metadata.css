@@ -7,3 +7,5 @@
 .sourced-player{width:min(100%,34rem);margin-block:.65rem}
 .sourced-player iframe{display:block;border:0;border-radius:.65rem;width:100%}
 @media(max-width:380px){.sourced-meta dl{grid-template-columns:1fr;gap:.15rem}.sourced-meta dd{margin-block-end:.5rem}}
+
+.release-cover{margin:14px auto;max-width:300px;text-align:center}.release-cover-art{display:block;max-width:100%;height:auto;object-fit:contain;border-radius:8px;margin:auto}.release-cover figcaption{font-size:.86rem;color:var(--muted);margin:10px auto}.release-cover-provider{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px auto;background:#fff;padding:10px;border-radius:8px;text-decoration:none;color:#151515}.release-cover-provider img{width:92px;height:auto;margin:6px}.release-cover a:focus-visible{outline:2px solid currentColor;outline-offset:3px}@media(max-width:600px){.release-cover-art{border-radius:4px}}

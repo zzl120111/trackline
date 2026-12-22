@@ -20,3 +20,9 @@ for (const v of Object.values(data.artists)) for(const [key,value] of v.fields??
 }
 assert.ok(data.artists['artist-twice'].fields.some(v=>v[0]==='应援棒名称'&&v[1]==='CANDYBONG ∞'));
 assert.ok(meta.release('izna','N/a','DRIP').includes('izna 版'));
+
+// A genuine platform artwork must be directly linked, attributed, and reused from its parent on track pages.
+assert.ok(meta.release('blackpink','BORN PINK').includes('release-cover-art'));
+assert.ok(meta.release('blackpink','BORN PINK').includes('spotify-brand-black.svg'));
+assert.ok(meta.release('blackpink','BORN PINK','Pink Venom').includes('所属发行封面'));
+assert.ok(meta.release('itzy','GOLD','Imaginary Friend').includes('open.spotify.com/album/7EUIivZlOlSqQbFYZxNig9'));
