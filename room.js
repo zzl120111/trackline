@@ -81,7 +81,7 @@ function dayEvents(d){
 function match(x){const view=q('#event-view').value,filter=q('#event-filter').value;if(filter&&x.kind!==filter)return false;
  if(view==='hidden')return x.kind!=='personal'&&has('hide',x.artist);
  if(x.kind!=='personal'&&has('hide',x.artist))return false;
- if(view==='following')return x.kind!=='personal'&&(has('follow',x.artist)||[x.stage,...(x.aliases??[])].filter(Boolean).some(n=>has('follow',n)));
+ if(view==='following')return x.kind!=='personal'&&(window.TracklineSchedule?.get(x)?window.TracklineSchedule.names(x).some(n=>has('follow',n)&&!has('hide',n)):has('follow',x.artist)||[x.stage,...(x.aliases??[])].filter(Boolean).some(n=>has('follow',n)&&!has('hide',n)));
  if(view==='saved')return x.kind==='personal'||has('saved',eventID(x));
  return true;
 }
@@ -98,7 +98,7 @@ function calendar(){
  }).join('');
  const range=view?dates:[selected],items=range.flatMap(dayEvents).filter(match).sort((a,b)=>a.date.localeCompare(b.date)||status.order(a,b));
  q('#selected-date').textContent=view?q('#month').textContent+' · '+q('#event-view').selectedOptions[0].textContent:selected+' · '+status.info(selected,today).label;
- const row=x=>'<article class="event-card event-'+status.info(x.date,today).level+'"><small><time datetime="'+esc(x.date)+'">'+esc(x.date)+'</time> · '+status.badgeDate(x.date,today,esc)+' · '+status.badge(x.kind,esc)+(x.time?' · '+esc(x.time):'')+'</small><p><b>'+esc(x.title)+'</b></p><p class="muted">'+esc([x.artist,x.place].filter(Boolean).join(' · '))+'</p><div class="line">'+link(x.source,'公开出处')+(x.kind==='personal'?'<button type="button" class="delete" data-delete-event="'+esc(x.id)+'">删除</button>':btn('saved',eventID(x),has('saved',eventID(x))?'取消收藏':'收藏日程')+(x.artist?' '+btn('follow',x.artist,has('follow',x.artist)?'已关注':'关注')+' '+btn('hide',x.artist,has('hide',x.artist)?'取消不感兴趣':'不感兴趣'):''))+'</div></article>';
+ const row=x=>'<article class="event-card event-'+status.info(x.date,today).level+'"><small><time datetime="'+esc(x.date)+'">'+esc(x.date)+'</time> · '+status.badgeDate(x.date,today,esc)+' · '+status.badge(x.kind,esc)+(x.time?' · '+esc(x.time):'')+'</small><p><b>'+(window.TracklineSchedule?.url(x)?'<a href="'+esc(window.TracklineSchedule.url(x))+'">'+esc(x.title)+'</a>':esc(x.title))+'</b></p><p class="muted">'+esc([window.TracklineSchedule?.displayArtist(x)??x.artist,x.place].filter(Boolean).join(' · '))+'</p><div class="line">'+link(x.source,'公开出处')+(x.kind==='personal'?'<button type="button" class="delete" data-delete-event="'+esc(x.id)+'">删除</button>':btn('saved',eventID(x),has('saved',eventID(x))?'取消收藏':'收藏日程')+(x.artist?' '+btn('follow',x.artist,has('follow',x.artist)?'已关注':'关注')+' '+btn('hide',x.artist,has('hide',x.artist)?'取消不感兴趣':'不感兴趣'):''))+'</div></article>';
  q('#events').innerHTML=(range.includes(D.date)&&(!view||view==='month')?'<article><a href="charts.html">本期榜单</a> · <a href="news.html">本期新闻</a></article>':'')+
  (items.length?(view?status.groups(items,today).filter(([, ,rows])=>rows.length).map(([level,title,rows])=>'<section class="event-group event-'+level+'"><h4>'+title+'</h4>'+rows.map(row).join('')+'</section>').join(''):items.map(row).join('')):'<p class="muted">没有该类日程。</p>');
 }

@@ -1,0 +1,5 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const key='2026-12-24|SBS|https://example.com/notice';const sample={id:'sbs-day1',key,title:'Day <1>',date:'2026-12-24',time:'18:00',timezone:'KST',participants:[{name:'NMIXX',artistId:'artist-nmixx'}],sources:['https://example.com/notice']};
+const ctx={window:{TracklineScheduleDetails:[sample]},URL,URLSearchParams};vm.runInNewContext(fs.readFileSync(__dirname+'/../schedule-details.js','utf8'),ctx);
+const api=ctx.window.TracklineSchedule;
+test('schedule links and confirmed participants',()=>{const item={kind:'schedule',date:'2026-12-24',artist:'SBS',source:'https://example.com/notice'};assert.equal(api.key(item),key);assert.equal(api.url(item),'event.html?id=sbs-day1');assert.equal(api.names(item)[0],'NMIXX');assert.equal(api.url({...item,kind:'personal'}),null);assert.match(api.render('sbs-day1'),/artist-nmixx.html/);assert.match(api.render('sbs-day1'),/Day &lt;1&gt;/);assert.match(api.render('sbs-day1'),/18:00/);assert.match(api.render('unknown'),/未找到/);});

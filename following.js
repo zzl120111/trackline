@@ -34,6 +34,7 @@ async function render(){
  const agendaMatches=x=>{
   const k=norm(x.artist);
   if(hiddenName(k))return false;
+  if(window.TracklineSchedule?.get(x))return window.TracklineSchedule.names(x).some(n=>matches(n)&&!hiddenName(n));
   const direct=matches(k)||matches(x.group);
   const sourceMember=x.memberId?members.find(m=>m.id===x.memberId):null;
   if(sourceMember&&memberNames(sourceMember).some(hiddenName))return false;
@@ -53,14 +54,14 @@ async function render(){
  const editions=[...(hasDate(d.date)?[d]:[]),...(await Promise.all(other.map(x=>archive(x.date)))).filter(Boolean)];
  if(turn!==seq)return;
  const news=editions.flatMap(ed=>ed.news.filter(x=>matches(x.title.split(' · ')[0])).map(x=>({title:x.title,date:ed.date,kind:'新闻',url:good(typeof x.source==='string'?x.source:x.source?.url)})));
- const agenda=(d.calendar??[]).filter(x=>agendaMatches(x)&&calendarDays.includes(x.date)&&['schedule','release'].includes(x.kind)).map(x=>({id:x.id,title:x.title,date:x.date,kind:x.kind==='release'?'发行':'公开日程',url:good(x.source),time:x.time,place:x.place}));
+ const agenda=(d.calendar??[]).filter(x=>agendaMatches(x)&&calendarDays.includes(x.date)&&['schedule','release'].includes(x.kind)).map(x=>({id:x.id,title:x.title,date:x.date,kind:x.kind==='release'?'发行':'公开日程',url:window.TracklineSchedule?.url(x)??good(x.source),time:x.time,place:x.place}));
  const rec=(items,kind)=>(items??[]).filter(x=>valid(x.date)&&(x.stage?memberMatches(x):matches(x.artist)||matches(x.group))).flatMap(x=>calendarDays.filter(z=>z.slice(5)===x.date.slice(5)&&z>=x.date).map(date=>({id:x.id,title:(x.stage??x.name??x.artist)+(x.stage&&(x.group||x.artist)?' · '+(x.group??x.artist):'')+(kind==='生日'?' · '+(Number(date.slice(0,4))-Number(x.date.slice(0,4)))+' 周岁'+(x.historical?' · 历史成员':''):''),date,kind,url:good(x.source)})));
  const all=[...news,...agenda,...rec(recurring.birthdays,'生日'),...rec(recurring.debuts,'出道纪念')];
  const items=[...new Map(all.map(a=>[[a.kind,a.date,a.id??norm(a.title)].join('|'),a])).values()];
  const status=window.TracklineEventStatus;
  const entry=x=>{
   const s=status.info(x.date,today);
-  return '<li class="event-card event-'+s.level+'"><small><time datetime="'+esc(x.date)+'">'+esc(x.date)+'</time> · '+status.badgeDate(x.date,today,esc)+' · '+status.badge(x.kind,esc)+([x.time,x.place].filter(Boolean).map(v=>' · '+esc(v)).join(''))+'</small><br>'+(x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a>':esc(x.title))+'</li>';
+  return '<li class="event-card event-'+s.level+'"><small><time datetime="'+esc(x.date)+'">'+esc(x.date)+'</time> · '+status.badgeDate(x.date,today,esc)+' · '+status.badge(x.kind,esc)+([x.time,x.place].filter(Boolean).map(v=>' · '+esc(v)).join(''))+'</small><br>'+(x.url?'<a href="'+esc(x.url)+'"'+(x.url.startsWith('event.html?')?'':' target="_blank" rel="noopener noreferrer"')+'>'+esc(x.title)+'</a>':esc(x.title))+'</li>';
  };
  const show=(level,title,rows)=>'<section class="event-group event-'+level+'"><h4>'+title+'</h4><ul>'+rows.slice(0,5).map(entry).join('')+'</ul>'+(rows.length>5?'<details><summary>查看其余 '+(rows.length-5)+' 条</summary><ul>'+rows.slice(5).map(entry).join('')+'</ul></details>':'')+'</section>';
  feed.innerHTML=status.groups(items,today).filter(([, ,rows])=>rows.length).map(([level,title,rows])=>show(level,level==='next'?title+' · 未来 14 天':title,rows)).join('')||'<p class="muted">还没有已收录的相关日程或新闻。</p>';
