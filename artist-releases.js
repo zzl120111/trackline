@@ -22,7 +22,7 @@ function prepare(releases,metadata=[],name=''){
  }
  return releases.map((w,i)=>{
   const parts=[w.title,w.credit,...array(w.aliases),...array(w.altTitles),...array(w.zhTitle),...aliases.get(n(w.title)+'\0')??[]];
-  const tracks=(w.tracks??[]).map((t,j)=>({t,j,parts:[t.title,t.credit,...array(t.aliases),...array(t.altTitles),...array(t.zhTitle),...aliases.get(n(w.title)+'\0'+n(t.title))??[]]}));
+  const tracks=(w.tracks??[]).map((t,j)=>({t,j,parts:[t.title,t.credit,...array(t.aliases),...array(t.altTitles),...array(t.zhTitle),...aliases.get(n(w.title)+'\0'+n(t.title))??[]]})).sort((a,b)=>(Number(a.t.disc)||1)-(Number(b.t.disc)||1)||(Number(a.t.number)||a.j+1)-(Number(b.t.number)||b.j+1)||a.j-b.j);
   return {w,i,parts,tracks,type:type(w),year:year(w)};
  });
 }

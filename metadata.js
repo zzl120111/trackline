@@ -14,7 +14,7 @@
   const media=play?'<p class="muted">发行资料来源：'+href(play.replace('embed.music.apple.com','music.apple.com'),'Apple Music')+'</p>':'';
   const c=x.cover, coverUrl=(c?.provider==='Spotify'&&/^https:\/\/(?:i\.scdn\.co|image-cdn-[a-z]+\.spotifycdn\.com)\/image\/[0-9a-f]+$/.test(c.url??''))?c.url:null;
   const coverSource=c&&web(c.source,'open.spotify.com');
-  const artwork=coverUrl&&coverSource&&Number.isInteger(c.w)&&Number.isInteger(c.h)&&c.w===c.h?'<figure class="release-cover"><a href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer"><img class="release-cover-art" src="'+e(coverUrl)+'" alt="'+e(c.title)+' '+(c.inherited?'所属发行封面':'正式发行封面')+'" width="'+c.w+'" height="'+c.h+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>'+e(c.title)+' · '+(c.inherited?'所属发行封面':'发行封面')+'<a class="release-cover-provider" href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer"><img src="spotify-brand-black.svg" alt="Spotify" width="92" loading="lazy">查看原发行</a></figcaption></figure>':'';
+  const artwork=coverUrl&&coverSource&&Number.isInteger(c.w)&&Number.isInteger(c.h)&&c.w>0&&c.h>0&&c.w<=2048&&c.h<=2048&&c.w/c.h>=0.5&&c.w/c.h<=2?'<figure class="release-cover"><a href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer"><img class="release-cover-art" src="'+e(coverUrl)+'" alt="'+e(c.title)+' '+(c.inherited?'所属发行封面':'正式发行封面')+'" width="'+c.w+'" height="'+c.h+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>'+e(c.title)+' · '+(c.inherited?'所属发行封面':'发行封面')+'<a class="release-cover-provider" href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer"><img src="spotify-brand-black.svg" alt="Spotify" width="92" loading="lazy">查看原发行</a></figcaption></figure>':'';
   const extra=(x.works??[]).filter(([u])=>/^(song|album)\.html\?id=[a-z0-9-]+$/.test(u)).map(([u,t])=>'<li><a href="../'+e(u)+'">'+e(t)+'</a></li>').join('');
   return fields||photo||artwork||media||extra?'<section class="panel details sourced-meta"><h2>'+e(h)+'</h2>'+(fields?'<dl>'+fields+'</dl>':'')+photo+artwork+media+(extra?'<ul>'+extra+'</ul>':'')+'</section>':'';
  }
@@ -24,9 +24,12 @@
  if(root&&key&&db.artists){const x=has(db.artists,key);if(x){const q=root.querySelector('section');if(q)q.insertAdjacentHTML('afterend',view(x,'名称、应援与图片'));}}
  window.TracklineMeta={
    entity:(kind,id)=>view(has(db.entities??{},kind+'-'+id),'名称、版本与封面'),
-   release:(artist,title,track)=>{const row=(db.releases??[]).find(([x,y,z])=>x===artist&&n(y)===n(title)&&(track==null?z==null:z!=null&&n(z)===n(track)));
-    const album=track==null?null:(db.releases??[]).find(([x,y,z])=>x===artist&&n(y)===n(title)&&z==null);
-    const own=row?.[3], cover=own?.cover??(album?.[3]?.cover?{...album[3].cover,inherited:true}:null);
+   release:(artist,title,track,version)=>{const exact=(x)=>!version?.ambiguous||x?.cover?.source===version?.release?.source||x?.editionSource===version?.release?.source;
+    const row=(db.releases??[]).find(([x,y,z,v])=>x===artist&&n(y)===n(title)&&(track==null?z==null:z!=null&&n(z)===n(track))&&exact(v));
+    const album=track==null?null:(db.releases??[]).find(([x,y,z,v])=>x===artist&&n(y)===n(title)&&z==null&&exact(v));
+    const own=row?.[3], ownCover=version?.track?.cover??(track==null?version?.release?.cover:null)??own?.cover;
+    const parentCover=version?.release?.cover??album?.[3]?.cover;
+    const cover=ownCover??(track!=null&&parentCover?{...parentCover,inherited:true}:null);
     return view(own||cover?{...own,...(cover?{cover}:{})}:null,'名称、版本与封面');
    }
  };
