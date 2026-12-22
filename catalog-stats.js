@@ -1,0 +1,24 @@
+'use strict';
+(()=>{const root=document.getElementById('catalog-stats');if(!root)return;
+const n=v=>Number.isInteger(v)?v.toLocaleString('zh-CN'):'待核';
+const signed=v=>Number.isInteger(v)?(v>0?'+':'')+n(v):'待核';
+const time=v=>v?new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Singapore',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(v)):'待确认';
+const el=(tag,text,cls)=>{let x=document.createElement(tag);if(text!=null)x.textContent=text;if(cls)x.className=cls;return x};
+const metric=(label,value,small)=>{let x=el('div',null,'catalog-metric');x.append(el('span',label),el('strong',value),el('small',small));return x};
+const section=(title,text)=>{let x=el('div',null,'catalog-stat-box');x.append(el('h3',title),el('p',text));return x};
+fetch('catalog-stats.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('unavailable');return r.json()}).then(s=>{
+ if(s.schema!=='trackline-catalog-stats.v1')throw Error('schema');
+ const c=s.current.counts,d=s.recent.net||{},pct=(x,y)=>y>0?(100*x/y).toFixed(1)+'%':'待核';
+ root.replaceChildren();
+ const desc=el('p','最近资料发布日期：'+time(s.current.at)+'（新加坡时间）','muted');root.append(desc);
+ const g=el('div',null,'catalog-metrics');
+ for(const [label,k,detail] of [['艺人／团体及分队','artists','独立档案'],['成员档案','members','独立成员页面'],['发行版本','releases',n(c.fullReleases)+' 完整 / '+n(c.partialReleases)+' 部分'],['曲目位置','tracks','不同版本及曲序分列'],['本地照片','localPhotos',pct(c.localPhotos,c.artists+c.members)+' 资料页覆盖'],['发行封面','releaseCovers',pct(c.releaseCovers,c.releases)+' 对应发行版本'],['曲目封面','trackCovers',pct(c.trackCovers,c.tracks)+' 曲位覆盖']])g.append(metric(label,n(c[k]),detail));
+ root.append(g);
+ const w=el('div',null,'catalog-stat-rows'),recent=section('最近24小时 · 净增',s.recent.exactWindow?'统计截至 '+time(s.recent.asOf)+'；对比边界的实际版本。':'24小时准确基线不全，以下为最近可核基线至今的净增。');const gs=el('div',null,'catalog-metrics catalog-delta');
+ for(const [label,k] of [['艺人／团体','artists'],['成员','members'],['发行版本','releases'],['曲目位置','tracks'],['本地照片','localPhotos']])gs.append(metric(label,signed(d[k]),'净增'));
+ recent.append(gs,el('p','基线：'+time(s.recent.baseline)+'；净增不是复核成功率。','muted'));w.append(recent);
+ const r=section('本轮更新 · '+s.round.label,s.round.status);for(const b of s.round.batches||[]){r.append(el('p',b.time+'  '+b.status+' · 艺人 '+signed(b.artists)+' / 成员 '+signed(b.members)+' / 发行 '+signed(b.releases)+' / 曲位 '+signed(b.tracks)+' / 照片 '+signed(b.photos),'catalog-run'));}r.append(el('p',s.round.gaps,'muted'));w.append(r);
+ const nxt=section('下轮安排 · '+s.next.label,time(s.next.time)+'（计划）');nxt.append(el('p',s.next.detail));w.append(nxt);root.append(w);
+ const plan=el('details',null,'catalog-plan');plan.append(el('summary','查看每日更新计划（新加坡时间）'));for(const [label,key] of [['字母线 · 每日2轮','alpha'],['代际线 · 每日4轮','generation'],['上传与榜单巡检','upload']]){plan.append(el('h4',label),el('p',s.plan[key]));}plan.append(el('p',s.plan.note,'muted'));root.append(plan);
+ const link=el('a','查看资料所对应的 GitHub 版本','textlink');link.href='https://github.com/zzl120111/trackline/commit/'+s.current.source;link.target='_blank';link.rel='noopener noreferrer';root.append(link);
+}).catch(()=>{root.textContent='本轮资料库统计暂未读取成功，请稍后刷新；不以零代替缺失。'});})();
