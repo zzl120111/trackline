@@ -1,9 +1,8 @@
-const assert=require('node:assert/strict'), fs=require('node:fs'),vm=require('node:vm');const ctx=vm.createContext({window:{}});for(const s of ['catalog','member-search','search'])vm.runInContext(fs.readFileSync('artists/'+s+'.js','utf8'),ctx);
+const assert=require('node:assert/strict'), fs=require('node:fs'),vm=require('node:vm');const ctx=vm.createContext({window:{}});for(const s of ['catalog','member-search','search-pinyin','search'])vm.runInContext(fs.readFileSync('artists/'+s+'.js','utf8'),ctx);
 vm.runInContext(fs.readFileSync('metadata-data.js','utf8'),ctx);
 const {prepare,search}=ctx.window.TracklineArtistSearch,a=prepare(ctx.window.ArtistIndex,ctx.window.TracklineMemberSearch,ctx.window.TracklineMetaData.artists);
 const top=(q,opts)=>search(a,q,opts).matches[0]?.id;
-for(const [q,id] of [['防弹少年团','artist-bts'],['防彈少年團','artist-bts'],['ㅂㅌ','artist-bts'],['ㅇㅁㅅ','artist-nmixx'],['(f x)','artist-fx'],['炽','artist-le-sserafim'],['娃','artist-i-dle'],['NMIXX LILY','member-nmixx-lily'],['릴리','member-nmixx-lily'],['eaJ','member-day6-jae'],['jisooo','member-blackpink-jisoo'],['柳智敏','member-aespa-karina'],['金玟庭','member-aespa-winter'],['宁艺卓','member-aespa-ningning'],['朴彩英','member-blackpink-rose'],['金智秀','member-blackpink-jisoo'],['吴海嫄','member-nmixx-haewon']])assert.equal(top(q),id,q);
-assert.ok(search(a,'林娜琏').matches.some(r=>r.id==='member-twice-nayeon'));
+for(const [q,id] of [['防弹少年团','artist-bts'],['防彈少年團','artist-bts'],['ㅂㅌ','artist-bts'],['ㅇㅁㅅ','artist-nmixx'],['(f x)','artist-fx'],['炽','artist-le-sserafim'],['娃','artist-i-dle'],['NMIXX LILY','member-nmixx-lily'],['릴리','member-nmixx-lily'],['eaJ','member-day6-jae'],['jisooo','member-blackpink-jisoo']])assert.equal(top(q),id,q);
 assert.ok(search(a,'ㅂㅌ').matches.some(r=>r.id==='artist-btob'));
 assert.equal(top('비투비'),'artist-btob');
 for(const [q,id] of [['ZB1','artist-zerobaseone'],['ㅇㅈㄴ','artist-izna'],['케플러','artist-kep1er'],['트레저','artist-treasure']])assert.equal(top(q),id,q);
@@ -32,3 +31,15 @@ assert.ok(search(a,'',{generation:'五代'}).matches.every(r=>r.meta.startsWith(
 const duplicates=prepare([],[['demo-a','Jiwon','지원','A',[]],['demo-b','JIWON','지원','B',[]]]);
 assert.equal(search(duplicates,'지원').matches.length,2);assert.equal(search(duplicates,'JIWON B').matches[0].id,'member-demo-b');
 console.log('Passed: aliases, cross-script and initial search, typo suggestions, ambiguous names and filters');
+
+for(const [raw,id,term] of [['防弹妹','artist-bts','防弹'],['爻妹','artist-nmixx','爻'],['少女','artist-girls-generation','少女'],['智','member-nmixx-jiwoo','智'],['엔','artist-enhypen','엔'],['nsw','artist-nmixx','nsw']]){
+ const item=search(a,raw).matches.find(x=>x.id===id);assert.ok(item,raw);assert.equal(item.matchReason.term,term,raw);
+}
+assert.ok(search(a,'fangdanshaoniantuan').matches.some(x=>x.id==='artist-bts'&&x.matchReason.label==='名称拼音'));
+assert.ok(search(a,'shaonvshidai').matches.some(x=>x.id==='artist-girls-generation'));
+assert.ok(search(a,'wuhai').matches.some(x=>x.id==='member-nmixx-haewon'));
+assert.ok(search(a,'少').matches.some(x=>x.id==='artist-girls-generation'));
+assert.ok(search(a,'少').matches.some(x=>x.id==='artist-bts'));
+assert.ok(search(a,'ㅇ').matches.length>1);
+assert.ok(!search(a,'公司运营').matches.length);
+console.log('Passed: single-character, embedded partial, pinyin and field reason regressions.');

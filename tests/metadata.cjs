@@ -29,4 +29,6 @@ assert.ok(meta.release('blackpink','BORN PINK').includes('spotify-brand-black.sv
 assert.ok(meta.release('blackpink','BORN PINK','Pink Venom').includes('所属发行封面'));
 assert.ok(meta.release('itzy','GOLD','Imaginary Friend').includes('open.spotify.com/album/7EUIivZlOlSqQbFYZxNig9'));
 
-for(const v of Object.values(data.artists)){if(!v.photo?.localPath)continue;assert.ok(fs.existsSync(v.photo.localPath));assert.ok(v.photo.licenseUrl.startsWith('https://creativecommons.org/'));assert.ok(v.photo.localW>0&&v.photo.localH>0);}
+for(const v of Object.values(data.artists)){if(!v.photo?.localPath)continue;assert.ok(fs.existsSync(v.photo.localPath));assert.ok(v.photo.licenseUrl.startsWith('https://creativecommons.org/')||(v.photo.license==='Public domain'&&v.photo.licenseUrl===v.photo.page&&v.photo.page.startsWith('https://commons.wikimedia.org/')));assert.ok(v.photo.localW>0&&v.photo.localH>0);}
+
+assert.ok(data.artists['artist-babyvox'].photo.license==='Public domain');

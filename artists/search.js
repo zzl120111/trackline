@@ -21,11 +21,11 @@ window.TracklineArtistSearch=(()=>{
  'artist-nmixx':['엔믹스']
  };
  const multiHan=/^\p{Script=Han}$/u;
- const fandomField=/^(?:官方粉丝名|粉丝名|粉丝名中文释义|中文(?:区)?粉丝(?:名|称呼)|(?:日本|韩国|全球)官方粉丝会)$/u;
+ const fandomField=/^(?:官方粉丝名|粉丝名|粉丝称呼|粉丝名中文释义|中文(?:区)?粉丝(?:名|称呼)|(?:日本|韩国|全球)官方粉丝会)$/u;
  const nickField=/^(?:花名|艺人花名|团体花名|中文(?:区)?(?:单字)?花名|别称)$/u;
  function related(meta,id){
   const r=(meta?.[id]?.fields??[]).flatMap(([k,value,source])=>{
-   const label=fandomField.test(k)?(k==='粉丝名中文释义'?'粉丝名中文释义':'粉丝名'):nickField.test(k)?'花名':'';
+   const label=fandomField.test(k)?(k==='粉丝名中文释义'?'粉丝名中文释义':'粉丝名'):nickField.test(k)?'花名':/^(?:官方中文名|中文名|其他写法|艺名|原名|本名)$/.test(k)?k:'';
    if(!label||typeof value!=='string'||!/^https:\/\//.test(source??''))return [];
    const alternatives=[];
    const outer=value.replace(/[（(]([^）)]+)[）)]/g,(_,inner)=>{
@@ -42,7 +42,9 @@ window.TracklineArtistSearch=(()=>{
   const basic=artists.filter(x=>/^artist-[a-z0-9-]+$/.test(x.id)).map(x=>({...x,name:decode(x.name),scope:'artist',aliases:[...new Set([x.name,...(names[x.id]??[]),...(Array.isArray(x.aliases)?x.aliases:[]),...(x.find??'').split(/[\/／、]/).map(x=>x.trim())].filter(Boolean))]}));
   const personal=members.filter(([id])=>/^[a-z0-9-]+$/.test(id)).map(([id,name,native,group,aliases])=>({id:'member-'+id,name:decode(name),status:'成员档案',meta:group,group,scope:'member',aliases:[name,native,...aliases].filter(Boolean)}));
   return [...basic,...personal].map(row=>{
-   const alias=[...row.aliases,...row.aliases.flatMap(s=>normal(s).match(/[가-힣]+/g)??[])];
+   const explicit=[row.name,...(row.scope==='member'?row.aliases:row.aliases.filter(x=>!(x??'').includes(' '))),...(names[row.id]??[])];
+   const alias=[...row.aliases,...row.aliases.flatMap(s=>normal(s).match(/[가-힣]+|\p{Script=Han}+/gu)??[])];
+   const focused=[...new Set([...explicit,...alias.flatMap(s=>normal(s).match(/[가-힣]+|\p{Script=Han}+/gu)??[])])];
    const variants=[...new Set(alias.map(compact).filter(Boolean))];
    const roman=[...new Set([compact(row.name),...token(row.name),...alias.map(compact)].filter(x=>/^[a-z][a-z0-9]{2,22}$/.test(x)))];
    const initials=[...new Set(alias.filter(s=>/^[가-힣]+$/u.test(normal(s))).map(initial).filter(Boolean))];
@@ -52,11 +54,15 @@ window.TracklineArtistSearch=(()=>{
     const key=compact(term);if(key&&!keyWords.has(key))keyWords.set(key,term);
    }
    const keys=[...keyWords.keys()].filter(k=>k.length>=2&&!/^\d+$/.test(k)).sort((a,b)=>b.length-a.length);
-   return {...row,keys,keyWords,related:related(meta,row.id),main:compact(row.name),variants,roman,initials,terms,group};
+   const named=related(meta,row.id);
+   const simple=[...new Map([...focused.map(term=>({term,key:compact(term),label:'名称或别名'})),...named].filter(x=>x.key).map(x=>[x.key,x])).values()];
+   const pinyin=simple.flatMap(x=>(window.TracklinePinyin?.(x.key)??[]).filter(v=>v.length>=2).map(v=>({term:x.term,key:v,label:'拼音'})));
+   const hanFold=window.TracklineHanFold??(x=>x);for(const x of simple)x.fold=hanFold(x.key);
+   return {...row,keys,keyWords,simple,pinyin,related:named,main:compact(row.name),variants,roman,initials,terms,group};
   });
  }
  function search(rows,raw,{generation='',scope=''}={}){
-  const q=compact(raw), bits=token(raw).map(compact).filter(Boolean), onlyJamo=/^[\u1100-\u1112]+$/u.test(q), qi=onlyJamo?initial(raw):'';
+  const q=compact(raw), folded=(window.TracklineHanFold??(x=>x))(q), bits=token(raw).map(compact).filter(Boolean), onlyJamo=/^[\u1100-\u1112]+$/u.test(q), qi=onlyJamo?initial(raw):'';
   const pool=rows.filter(x=>(!generation||x.meta.startsWith(generation+' ·'))&&(!scope||x.scope===scope));
   if(!q)return {matches:pool.filter(x=>scope==='member'||x.scope==='artist'),suggested:false};
   // Short Latin words such as MY must be an entire Latin token; do not find MY inside ARMY.
@@ -64,37 +70,52 @@ window.TracklineArtistSearch=(()=>{
   const contains=(key,singleHan=false)=>multiHan.test(key)?singleHan&&q.includes(key)
    :/^[a-z0-9]{1,3}$/.test(key)?latin.has(key):key.length>=2&&q.includes(key);
   const output=[];
+  const cjk=/^[\p{Script=Han}\p{Script=Hangul}]+$/u;
+  const commonPhrase=(key)=>{
+   if(!cjk.test(key)||key.length<2)return '';
+   for(let n=Math.min(key.length,q.length,Math.max(2,Math.floor(key.length/2)+1));n>=2;n--){
+    for(let i=0;i<=key.length-n;i++){const k=key.slice(i,i+n);if(q.includes(k))return k;}
+   }return '';
+  };
   for(const r of pool){
-   let score=0;
+   let score=0, reason=null, namedMatch=null;
+   const promote=(value,label,term,named=null)=>{if(value>score){score=value;reason={label,term};namedMatch=named;}};
    const exactName=r.related?.find(x=>x.key===q);
-   const named=exactName??r.related?.filter(x=>contains(x.key,true)).sort((a,b)=>b.key.length-a.key.length)[0];
-   if(exactName)score=102;
-   else if(q===r.main)score=100;
-   else if(r.variants.includes(q))score=96;
-   else if(onlyJamo){if(qi.length>1&&r.initials.includes(qi))score=93;else if(qi.length>1&&r.initials.some(v=>v.startsWith(qi)))score=77;}
-   else if(!multiHan.test(q)){
-    if(r.main.startsWith(q))score=88;
-    else if(r.variants.some(v=>v.startsWith(q)))score=80;
-    else if(bits.length>1&&bits.every(b=>r.variants.some(v=>v===b)||r.terms.some(t=>t.startsWith(b))||(r.group&&r.group===b))&&bits.some(b=>b!==r.group))score=78;
-    else if(q.length>1&&(r.terms.some(t=>t.includes(q))||r.variants.some(v=>v.includes(q))))score=65;
+   if(exactName)promote(121,exactName.label,exactName.term,exactName);
+   if(q===r.main)promote(120,'艺人名称',r.name);
+   if(r.variants.includes(q))promote(116,'名称或别名',r.keyWords.get(q)??String(raw).trim());
+   if(onlyJamo){
+    if(r.initials.includes(qi))promote(111,'韩文初声',qi);
+    else if(r.initials.some(v=>v.startsWith(qi)))promote(91,'韩文初声',qi);
+    else if(r.initials.some(v=>v.includes(qi)))promote(64,'韩文初声',qi);
+   }else{
+    for(const x of r.simple){
+     const k=x.key, named=r.related.includes(x)?x:null;
+     if(q===k)promote(named?121:116,x.label,x.term,named);
+     else if(contains(k,true))promote(multiHan.test(k)?(named?90:50):95+Math.min(k.length,14),x.label,x.term,named);
+     else if(k.startsWith(q))promote(q.length===1?55:86,x.label+'片段',q,named);
+     else if(k.includes(q))promote(q.length===1?48:76,x.label+'片段',q,named);
+     else if(x.fold&&x.fold!==k&&x.fold.includes(folded))promote(q.length===1?46:79,x.label+'繁简体片段',q,named);
+     else if(x.fold&&folded!==q&&x.fold.includes(folded))promote(q.length===1?46:79,x.label+'繁简体片段',q,named);
+     else if(q.length>=2){const part=commonPhrase(k);if(part)promote(52+Math.min(part.length,12),x.label+'片段',part,named);}
+    }
+    if(r.main.startsWith(q))promote(q.length===1?58:89,'艺人名称片段',String(raw).trim());
+    if(q.length>=2){
+     if(bits.length>1&&bits.every(b=>r.variants.some(v=>v===b)||r.terms.some(t=>t.startsWith(b))||(r.group&&r.group===b))&&bits.some(b=>b!==r.group))promote(93,'名称与团体',bits.filter(b=>b!==r.group).join(' '));
+     const found=r.keys?.find(k=>contains(k));
+     if(found)promote(94+Math.min(found.length,14)+(r.group&&r.group!==found&&contains(r.group)?16:0),'名称或别名',r.keyWords.get(found));
+     if(r.variants.some(v=>v.includes(q))||r.terms.some(t=>t.includes(q)))promote(65,'名称片段',String(raw).trim());
+     for(const x of r.pinyin??[]){if(q===x.key)promote(103,'名称拼音',x.term);else if(q.length>=2&&x.key.startsWith(q))promote(75,'拼音片段',x.term);}
+    }
    }
-   const found=q.length>1?r.keys?.find(k=>contains(k)):null;
-   if(q.length>1){
-    if(found)score=Math.max(score,72+Math.min(found.length,14)+(r.group&&r.group!==found&&contains(r.group)?5:0));
-    if(named&&!exactName)score=Math.max(score,multiHan.test(named.key)?53:76+Math.min(named.key.length,13));
-   }
-   if(score){
-    const term=r.keyWords?.get(q)??(found?r.keyWords?.get(found):null)??String(raw).trim();
-    const reason=named?{label:named.label,term:named.term}:{label:onlyJamo?'韩文初声':r.keyWords?.has(q)||found?'名称或别名':'名称片段',term};
-    output.push([{...r,...(named?{namedMatch:named}:{}),matchReason:reason},score]);
-   }
+   if(score)output.push([{...r,...(namedMatch?{namedMatch}:{}),matchReason:reason,matchScore:score},score]);
   }
-  if(output.length)return {matches:output.sort((a,b)=>b[1]-a[1]).map(x=>x[0]),suggested:false};
+  if(output.length&&output.some(x=>x[1]>=65))return {matches:output.sort((a,b)=>b[1]-a[1]).map(x=>x[0]),suggested:false};
   if(/^[a-z][a-z0-9]{3,22}$/.test(q)){
    const suggestions=pool.filter(r=>r.roman.some(v=>typo(q,v)===1)).slice(0,8);
    if(suggestions.length)return {matches:suggestions.map(r=>({...r,matchReason:{label:'近似拼写',term:r.name}})),suggested:true};
   }
-  return {matches:[],suggested:false};
+  return {matches:output.sort((a,b)=>b[1]-a[1]).map(x=>x[0]),suggested:false};
  }
  return {prepare,search};
 })();

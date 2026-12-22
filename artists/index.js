@@ -23,7 +23,7 @@ function show(){const t=q('#term').value, gen=q('#generation').value, scope=q('#
 if(worksEnabled)ensureWorks();
 const {matches:people,suggested}=onlyWorks?{matches:[],suggested:false}:search.search(a,t,{generation:gen,scope});
 const works=worksEnabled&&workRows?workSearch.search(workRows,t,onlyWorks?scope:''):[];
-const list=works.length?(suggested?[...works,...people]:[...people,...works]):people;
+const list=works.length?[...people,...works].sort((a,b)=>(b.matchScore??0)-(a.matchScore??0)):people;
 const pages=Math.max(1,Math.ceil(list.length/12));page=Math.min(pages,Math.max(1,page));
 q('#cards').innerHTML=list.slice((page-1)*12,page*12).map(x=>'<article class="panel artist-card"><strong><a href="'+esc(x.href??(x.id+'.html'))+'">'+esc(x.name)+'</a></strong><div class="muted">'+esc(x.meta)+'</div>'+(x.matchReason?'<div><small>关联字/词：'+esc(x.matchReason.term)+' <span class="muted">（'+esc(x.matchReason.label)+'）</span></small></div>':'')+'<small>'+esc(x.status)+'</small></article>').join('');
 q('#count').textContent=(suggested&&!works.length?'没有精确结果，以下是近似拼写：':'')+list.length+(worksEnabled?' 条结果':' 份档案')+(worksEnabled&&!workRows?(workError?'，作品索引暂时不可用。':'，正在查找歌曲及发行…'):!list.length?'，可换一种拼法或清除筛选。':'');q('#page').textContent=page+' / '+pages;q('#prev').disabled=page<=1;q('#next').disabled=page>=pages;

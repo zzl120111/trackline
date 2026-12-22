@@ -8,7 +8,7 @@
  function view(x,h){
   if(!x)return '';
   const fields=(x.fields??[]).filter(v=>Array.isArray(v)&&v[0]&&v[1]&&web(v[2])).map(([k,v,u])=>'<dt>'+e(k)+'</dt><dd>'+e(v)+' <small>· '+href(u,'出处')+'</small></dd>').join('');
-  const p=x.photo, local=p&&/^assets\/artist-photos\/(?:artist|member)-[a-z0-9-]+\.jpg$/.test(p.localPath??'')&&Number.isInteger(p.localW)&&Number.isInteger(p.localH)?'../'+p.localPath:null, img=local||(p&&web(p.url,'upload.wikimedia.org')), liz=p&&web(p.licenseUrl,'creativecommons.org'), pw=local?p.localW:p?.w, ph=local?p.localH:p?.h;
+  const p=x.photo, local=p&&/^assets\/artist-photos\/(?:artist|member)-[a-z0-9-]+\.jpg$/.test(p.localPath??'')&&Number.isInteger(p.localW)&&Number.isInteger(p.localH)?'../'+p.localPath:null, img=local||(p&&web(p.url,'upload.wikimedia.org')), liz=p&&(web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null)), pw=local?p.localW:p?.w, ph=local?p.localH:p?.h;
   const photo=img&&liz&&web(p.page,'commons.wikimedia.org')&&Number.isInteger(pw)&&Number.isInteger(ph)?'<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+p.w+'" height="'+p.h+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>'+e(p.date)+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local?p.localNote:'未裁切')+'</figcaption></figure>':'';
   const m=x.player, play=m&&/^\d{6,14}$/.test(m.albumId)&&(!m.trackId||/^\d{6,14}$/.test(m.trackId))?'https://embed.music.apple.com/us/album/'+m.albumId+(m.trackId?'?i='+m.trackId:''):'';
   const media=play?'<p class="muted">发行资料来源：'+href(play.replace('embed.music.apple.com','music.apple.com'),'Apple Music')+'</p>':'';

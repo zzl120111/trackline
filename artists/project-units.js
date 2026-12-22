@@ -31,7 +31,7 @@ function render(data,key,kind,catalogs,members={},names={}){
  if(kind==='project'){
   const p=data.projects[key],ids=p?.unit_ids.filter(k=>valid(k)&&data.units[k])??[];
   if(!p)return {relation:'<h2>分队及成员档案</h2><p>暂未读取企划。</p>',works:''};
-  return {relation:'<h2>分队及成员档案</h2><p>分队独立列入团体目录。阵容按具体发行或来源标明时间，不把历史阵容当现役名单。 '+cite(p.source)+'</p>'+ids.map(k=>unitCard(k,data.units[k],members,names)).join(''),works:'<h2>分队发行与曲目</h2><p class="muted">仅显示各分队已收录的发行；点击作品与曲目进入原独立资料页，数据不重复存储。</p>'+ids.map(k=>unitReleases(k,data.units[k],catalogs[k])).join('')};
+  return {relation:'<h2>分队及成员档案</h2><p>分队独立列入团体目录。阵容按具体发行或来源标明时间，不把历史阵容当现役名单。 '+cite(p.source)+'</p>'+ids.map(k=>unitCard(k,data.units[k],members,names)).join('')+((p.member_ids??[]).length?'<details class="details"><summary><strong>完整团体成员 · '+p.member_ids.length+' 人</strong></summary><p>'+cite(p.member_source)+'</p><ul>'+p.member_ids.map(id=>person({},key,id,members,names)).join('')+'</ul></details>':''),works:'<h2>分队发行与曲目</h2><p class="muted">仅显示各分队已收录的发行；点击作品与曲目进入原独立资料页，数据不重复存储。</p>'+ids.map(k=>unitReleases(k,data.units[k],catalogs[k])).join('')};
  }
  const u=data.units[key];if(!u)return {relation:'<h2>所属企划与成员档案</h2><p>暂未读取分队。</p>',works:''};
  const p=data.projects[u.project],refs=groupMatches(catalogs[u.project]??{releases:[]},u.project,u.name);
