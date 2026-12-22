@@ -20,7 +20,7 @@ function buildWorkIndex(paths,read){
    const kind={'single-album':'单曲专辑',single:'单曲发行',album:'专辑',ep:'EP',ost:'OST'}[r.type]??'发行';
    const a=r.credit??d.artist;
    put('album',r.title,a,href,releaseMeta.get(JSON.stringify([k,n(r.title),''])),kind,r.date,r.aliases);
-   (r.tracks??[]).forEach((t,j)=>put('song',t.title,t.credit??a,href+'&track='+j,releaseMeta.get(JSON.stringify([k,n(r.title),n(t.title)])),r.title,r.date));
+   (r.tracks??[]).forEach((t,j)=>put('song',t.title,t.credit??a,href+'&track='+j,releaseMeta.get(JSON.stringify([k,n(r.title),n(t.title)])),r.title,r.date,t.aliases));
   });
  }
  const editions=['data.js',...paths.filter(p=>/^history\/\d{4}-\d{2}-\d{2}\.json$/.test(p)).reverse()];

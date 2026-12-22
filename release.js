@@ -9,7 +9,7 @@ function fail(){root.innerHTML='<p>没有找到这份发行资料。</p><a href=
 if(!/^[a-z0-9-]+$/.test(key)||!/^\d{1,3}$/.test(i)){fail();return}
 fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('release');return r.json()}).then(d=>{
  const x=d.releases[+i], track=t===null?null:/^\d{1,3}$/.test(t)?x?.tracks[+t]:null;
- if(!x||(t!==null&&!track)||!/^artist-[a-z0-9-]+$/.test(d.artistId)){fail();return}
+ if(!x||(t!==null&&!track)||!/^(artist|member)-[a-z0-9-]+$/.test(d.artistId)){fail();return}
  const title=track?.title??x.title;document.title=title+' · 音序';
  root.innerHTML='<p class="eyebrow">'+(track?'TRACK':'RELEASE')+'</p><h1>'+esc(title)+'</h1><p><a href="artists/'+d.artistId+'.html">'+esc(d.artist)+'</a> · '+esc(window.TracklineReleaseTypes?.[x.type]??'类型待核')+' · '+esc(x.date??'日期待核')+' · 发行署名：'+esc(x.credit)+'</p>'+
  (window.TracklineMeta?.release(key,x.title,track?.title)??'')+

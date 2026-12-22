@@ -9,3 +9,4 @@ assert.ok(search(a,'NMIXX','').every(r=>r.matchReason.term==='NMIXX'));
 assert.equal(prepare([['song','bad','a','javascript:bad',[]]]).length,0);
 assert.ok(search(a,'','album').length>250);
 console.log('Passed: work filters, Chinese title aliases, sentence keywords and same-site links.');
+assert.ok(search(a,"비가 내리면","song").some(r=>r.name==="When It Rains" && r.matchReason.term==="비가 내리면"));
