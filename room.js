@@ -30,6 +30,7 @@ function chart(){
  const a=q('#chart-source');a.hidden=!url(t.source);if(!a.hidden)a.href=url(t.source);
  q('#chart-count').textContent=t.rows.length?(filtered.length+' / '+t.rows.length+' 名'):'没有可核的本期榜单，不用别日数据填充。';
  q('#chart-table').innerHTML=filtered.length?'<div class="scroller"><table><thead><tr><th>名次</th><th>曲目 / 艺人</th><th class="num">变化</th></tr></thead><tbody>'+filtered.map(x=>'<tr><td class="rank">'+esc(x.rank)+'</td><td><div class="track">'+(x.sid?'<a href="song.html?id='+encodeURIComponent(x.sid)+'">'+esc(x.title)+'</a>':esc(x.title))+'</div>'+artistLink(x.artist,x.cid)+'</td><td class="num">'+move(x,t)+'</td></tr>').join('')+'</tbody></table></div>':t.rows.length?'<p>没有符合条件的曲目。</p>':'';
+ if(window.TracklineChartViz) q('#chart-visual').innerHTML=TracklineChartViz.render(t,filtered,D.date);
 }
 q('#platforms').addEventListener('click',e=>{const b=e.target.closest('[data-chart]');if(!b)return;current=+b.dataset.chart;q('#chart-sort').value='all';q('#platforms').querySelectorAll('button').forEach((v,i)=>v.setAttribute('aria-pressed',String(i===current)));chart()});
 q('#chart-search').addEventListener('input',chart);q('#chart-sort').addEventListener('change',chart);

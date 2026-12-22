@@ -1,0 +1,17 @@
+.tviz{margin:1rem 0 0;padding:.9rem 0 0;border-top:1px solid #c8cbde;min-width:0;overflow-wrap:anywhere}
+.tviz h3,.tviz p,.tviz figure,.tviz ol,.tviz ul{margin:0}
+.tviz>p,.tviz header p,.tviz small,.tviz .tv-axis{font-size:.85rem;line-height:1.45;color:#47516a}
+.tviz>p{margin:.35rem 0}
+.tviz .tv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.65rem}
+.tviz figure{min-width:0;padding:.72rem;border:1px solid #c8cbde;border-radius:.7rem;background:#fbfcff;color:#22283c}
+.tviz figcaption{font-weight:700}
+.tviz ol,.tviz ul{padding:0;list-style:none}
+.tviz li{margin:.48rem 0}
+.tviz .tv-label,.tviz .tv-axis{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
+.tviz .tv-label>b{min-width:0}.tviz .tv-label>span{font-variant-numeric:tabular-nums;text-align:end}
+.tviz .tv-track,.tviz .tv-ruler{position:relative;margin:.16rem .25rem;height:.35rem;background:#dce2ee;border-radius:1rem}
+.tviz .tv-track i{display:block;height:100%;background:#5b4cc2;border-radius:inherit}
+.tviz .tv-ruler i{position:absolute;top:50%;width:.5rem;height:.5rem;transform:translate(-50%,-50%);border-radius:1rem;background:#33559c}
+.tviz>figure,.tviz>.tv-foot{margin-top:.65rem}
+@media(max-width:28rem){.tviz .tv-grid{grid-template-columns:1fr}.tviz .tv-label{flex-wrap:wrap}.tviz .tv-label>span{text-align:start}}
+@media(forced-colors:active){.tviz .tv-track i,.tviz .tv-ruler i{forced-color-adjust:none;background:Highlight}.tviz .tv-ruler,.tviz .tv-track{outline:1px solid CanvasText}}
