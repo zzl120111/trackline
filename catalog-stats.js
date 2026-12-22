@@ -20,5 +20,5 @@ fetch('catalog-stats.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('un
  const r=section('本轮更新 · '+s.round.label,s.round.status);for(const b of s.round.batches||[]){r.append(el('p',b.time+'  '+b.status+' · 艺人 '+signed(b.artists)+' / 成员 '+signed(b.members)+' / 发行 '+signed(b.releases)+' / 曲位 '+signed(b.tracks)+' / 照片 '+signed(b.photos),'catalog-run'));}r.append(el('p',s.round.gaps,'muted'));w.append(r);
  const nxt=section('下轮安排 · '+s.next.label,time(s.next.time)+'（计划）');nxt.append(el('p',s.next.detail));w.append(nxt);root.append(w);
  const plan=el('details',null,'catalog-plan');plan.append(el('summary','查看每日更新计划（新加坡时间）'));for(const [label,key] of [['字母线 · 每日2轮','alpha'],['代际线 · 每日4轮','generation'],['上传与榜单巡检','upload']]){plan.append(el('h4',label),el('p',s.plan[key]));}plan.append(el('p',s.plan.note,'muted'));root.append(plan);
- const link=el('a','查看资料所对应的 GitHub 版本','textlink');link.href='https://github.com/zzl120111/trackline/commit/'+s.current.source;link.target='_blank';link.rel='noopener noreferrer';root.append(link);
+ const link=el('a',s.current.sourceKind==='base'?'查看本批合并前 GitHub 基线':'查看资料所对应的 GitHub 版本','textlink');link.href='https://github.com/zzl120111/trackline/commit/'+s.current.source;link.target='_blank';link.rel='noopener noreferrer';root.append(link);
 }).catch(()=>{root.textContent='本轮资料库统计暂未读取成功，请稍后刷新；不以零代替缺失。'});})();
