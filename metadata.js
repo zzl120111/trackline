@@ -34,3 +34,5 @@
    }
  };
 })();
+
+;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261222-age1";s.defer=true;document.head.append(s)})();

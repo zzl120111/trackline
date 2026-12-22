@@ -54,7 +54,7 @@ async function render(){
  if(turn!==seq)return;
  const news=editions.flatMap(ed=>ed.news.filter(x=>matches(x.title.split(' · ')[0])).map(x=>({title:x.title,date:ed.date,kind:'新闻',url:good(typeof x.source==='string'?x.source:x.source?.url)})));
  const agenda=(d.calendar??[]).filter(x=>agendaMatches(x)&&calendarDays.includes(x.date)&&['schedule','release'].includes(x.kind)).map(x=>({id:x.id,title:x.title,date:x.date,kind:x.kind==='release'?'发行':'公开日程',url:good(x.source),time:x.time,place:x.place}));
- const rec=(items,kind)=>(items??[]).filter(x=>valid(x.date)&&(x.stage?memberMatches(x):matches(x.artist)||matches(x.group))).flatMap(x=>calendarDays.filter(z=>z.slice(5)===x.date.slice(5)&&z>=x.date).map(date=>({id:x.id,title:(x.stage??x.name??x.artist)+(x.stage&&(x.group||x.artist)?' · '+(x.group??x.artist):''),date,kind,url:good(x.source)})));
+ const rec=(items,kind)=>(items??[]).filter(x=>valid(x.date)&&(x.stage?memberMatches(x):matches(x.artist)||matches(x.group))).flatMap(x=>calendarDays.filter(z=>z.slice(5)===x.date.slice(5)&&z>=x.date).map(date=>({id:x.id,title:(x.stage??x.name??x.artist)+(x.stage&&(x.group||x.artist)?' · '+(x.group??x.artist):'')+(kind==='生日'?' · '+(Number(date.slice(0,4))-Number(x.date.slice(0,4)))+' 周岁'+(x.historical?' · 历史成员':''):''),date,kind,url:good(x.source)})));
  const all=[...news,...agenda,...rec(recurring.birthdays,'生日'),...rec(recurring.debuts,'出道纪念')];
  const items=[...new Map(all.map(a=>[[a.kind,a.date,a.id??norm(a.title)].join('|'),a])).values()];
  const status=window.TracklineEventStatus;
@@ -70,4 +70,5 @@ window.addEventListener('pageshow',render);
 window.addEventListener('focus',render);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
 window.addEventListener('storage',e=>{if(e.key===key)render()});
+let lastDay=localDate(new Date());if(typeof setInterval==='function')setInterval(()=>{const today=localDate(new Date());if(today!==lastDay){lastDay=today;render()}},60000);
 })();

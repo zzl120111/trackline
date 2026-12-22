@@ -68,13 +68,13 @@ const eventID=x=>x.id??[x.date,x.kind,x.artist,x.title].join('|');
 function dayEvents(d){
  const y=Number(d.slice(0,4)),ann=x=>x.date.slice(5)===d.slice(5)&&d>=x.date;
  return [...D.calendar.filter(x=>x.date===d),...own.filter(x=>x.date===d),
- ...data.birthdays.filter(ann).map(x=>({...x,date:d,kind:'birthday',id:'birth:'+x.id+':'+d,title:x.stage+' 的生日'})),
+ ...data.birthdays.filter(ann).map(x=>({...x,date:d,kind:'birthday',id:'birth:'+x.id+':'+d,title:x.stage+' 的生日 · '+(y-Number(x.date.slice(0,4)))+' 周岁'+(x.historical?'（历史成员）':'')})),
  ...data.debuts.filter(x=>ann(x)&&y>+x.date.slice(0,4)).map(x=>({...x,date:d,kind:'debut',id:'debut:'+x.id+':'+d,title:x.artist+' 出道 '+(y-+x.date.slice(0,4))+' 周年'}))];
 }
 function match(x){const view=q('#event-view').value,filter=q('#event-filter').value;if(filter&&x.kind!==filter)return false;
  if(view==='hidden')return x.kind!=='personal'&&has('hide',x.artist);
  if(x.kind!=='personal'&&has('hide',x.artist))return false;
- if(view==='following')return x.kind!=='personal'&&has('follow',x.artist);
+ if(view==='following')return x.kind!=='personal'&&(has('follow',x.artist)||[x.stage,...(x.aliases??[])].filter(Boolean).some(n=>has('follow',n)));
  if(view==='saved')return x.kind==='personal'||has('saved',eventID(x));
  return true;
 }
@@ -104,4 +104,6 @@ q('#event-form').addEventListener('submit',e=>{e.preventDefault();const title=q(
 q('#events').addEventListener('click',e=>{const b=e.target.closest('[data-delete-event]');if(b){const next=own.filter(x=>x.id!==b.dataset.deleteEvent);if(localPut(storage,next)){own=next;calendar()}}const v=e.target.closest('[data-pref]');if(v){flip(v.dataset.pref,v.dataset.value);calendar()}});
 window.addEventListener('storage',e=>{if(e.key===prefKey)location.reload()});
 calendar();
+let lastLocal=dateLocal();function midnightRefresh(){const now=dateLocal();if(now===lastLocal)return;const wasToday=selected===lastLocal;lastLocal=now;if(wasToday){selected=now;[year,month]=selected.split('-').map(Number);month--;}calendar()}
+window.addEventListener('focus',midnightRefresh);if(typeof setInterval==='function')setInterval(midnightRefresh,60000);
 }

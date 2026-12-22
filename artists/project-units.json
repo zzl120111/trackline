@@ -152,8 +152,10 @@
     },
     "block-b": {
       "name": "Block B",
-      "source": "https://blockb.jp/profiles",
-      "unit_ids": [],
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=238553&lang=e&menu_cate=artist",
+      "unit_ids": [
+        "block-b-bastarz"
+      ],
       "member_ids": [
         "block-b-zico",
         "block-b-taeil",
@@ -193,6 +195,107 @@
       ],
       "member_source": "https://www.sonymusic.co.jp/Music/International/Special/browneyedgirls/profile/profile.html",
       "member_label": "官方团体阵容"
+    },
+    "bae173": {
+      "name": "BAE173",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=403658&lang=j",
+      "unit_ids": [],
+      "member_ids": [
+        "bae173-j-min",
+        "bae173-hangyul",
+        "bae173-yoojun",
+        "bae173-muzin",
+        "bae173-junseo",
+        "bae173-youngseo",
+        "bae173-doha",
+        "bae173-bit",
+        "bae173-dohyon"
+      ],
+      "member_source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=403658&lang=j",
+      "member_label": "2020出道九人历史阵容；非现役"
+    },
+    "classy": {
+      "name": "CLASSy",
+      "source": "https://www.ellegirl.jp/celeb/a40479681/classy-japan-debut-interview-22-0706/",
+      "member_source": "https://www.ellegirl.jp/celeb/a40479681/classy-japan-debut-interview-22-0706/",
+      "member_label": "出道时期访谈所列定位；2026 七人各有独唱轨。",
+      "member_ids": [
+        "classy-hyungseo",
+        "classy-chaewon",
+        "classy-hyeju",
+        "classy-riwon",
+        "classy-jimin",
+        "classy-boeun",
+        "classy-seonyou"
+      ],
+      "unit_ids": []
+    },
+    "cross-gene": {
+      "name": "CROSS GENE",
+      "source": "https://www.universal-music.co.jp/crossgene/biography/",
+      "member_source": "https://www.universal-music.co.jp/crossgene/biography/",
+      "member_label": "环球日本所列历史阵容；2026《Helicopter》仅有 SHIN 和 YONGSEOK，不把六人混标为现役。",
+      "member_ids": [
+        "cross-gene-casper",
+        "cross-gene-seyoung",
+        "cross-gene-takuya",
+        "cross-gene-shin",
+        "cross-gene-sangmin",
+        "cross-gene-yongseok"
+      ],
+      "unit_ids": []
+    },
+    "chocolat": {
+      "name": "Chocolat",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=235311&id=&lang=j&menu_cate=artist&page=59",
+      "member_source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=235311&id=&lang=j&menu_cate=artist&page=59",
+      "member_label": "2011 年出道时五人。",
+      "member_ids": [
+        "chocolat-min-soa",
+        "chocolat-jae-yoon",
+        "chocolat-juliane",
+        "chocolat-tia",
+        "chocolat-melanie"
+      ],
+      "unit_ids": []
+    },
+    "ciipher": {
+      "name": "Ciipher",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=436446&lang=j",
+      "member_source": "https://www.news1.kr/entertain/music/4275133",
+      "member_label": "2021 年出道阵容和自述分工；位置不是现役证明。",
+      "member_ids": [
+        "ciipher-hyunbin",
+        "ciipher-tan",
+        "ciipher-keita",
+        "ciipher-tag",
+        "ciipher-dohwan",
+        "ciipher-hwi",
+        "ciipher-won"
+      ],
+      "unit_ids": []
+    },
+    "cix": {
+      "name": "CIX",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=370194&id=&lang=j&menu_cate=artist&page=24",
+      "member_source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=370194&id=&lang=j&menu_cate=artist&page=24",
+      "member_label": "2019 年五人出道时的阵容；2024年 Bae Jinyoung 离队，2026 年团体停止活动。",
+      "member_ids": [
+        "cix-bx",
+        "cix-seunghun",
+        "cix-bae-jinyoung",
+        "cix-yonghee",
+        "cix-hyunsuk"
+      ],
+      "unit_ids": []
+    },
+    "aoa": {
+      "name": "AOA",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=236311&id=&lang=j&menu_cate=artist&page=50",
+      "unit_ids": [
+        "aoa-black",
+        "aoa-cream"
+      ]
     }
   },
   "units": {
@@ -572,6 +675,68 @@
         "btob-changsub",
         "btob-hyunsik",
         "btob-sungjae"
+      ]
+    },
+    "block-b-bastarz": {
+      "name": "Block B BASTARZ",
+      "project": "block-b",
+      "kind": "正式分队",
+      "generation": "三代",
+      "parent_generation": "二代",
+      "debut": "2015-04-14",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=238553&lang=e&menu_cate=artist",
+      "members": [
+        "B-Bomb",
+        "U-Kwon",
+        "P.O"
+      ],
+      "member_ids": [
+        "block-b-b-bomb",
+        "block-b-u-kwon",
+        "block-b-po"
+      ],
+      "roster_label": "2015首发正式阵容"
+    },
+    "aoa-black": {
+      "name": "AOA BLACK",
+      "project": "aoa",
+      "debut": "2013-07-26",
+      "generation": "三代",
+      "kind": "历史分队",
+      "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1555",
+      "roster_label": "官方发行阵容（历史，不当作现役）",
+      "members": [
+        "Jimin",
+        "ChoA",
+        "Yuna",
+        "Youkyung",
+        "Mina"
+      ],
+      "member_ids": [
+        "aoa-jimin",
+        "aoa-choa",
+        "aoa-yuna",
+        "aoa-youkyung",
+        "aoa-mina"
+      ]
+    },
+    "aoa-cream": {
+      "name": "AOA CREAM",
+      "project": "aoa",
+      "debut": "2016-02-12",
+      "generation": "三代",
+      "kind": "历史分队",
+      "source": "https://fncent.com/b/notice/15131",
+      "roster_label": "官方发行阵容（历史，不当作现役）",
+      "members": [
+        "Yuna",
+        "Hyejeong",
+        "Dohwa (Chanmi)"
+      ],
+      "member_ids": [
+        "aoa-yuna",
+        "aoa-hyejeong",
+        "aoa-dohwa"
       ]
     }
   }
