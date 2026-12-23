@@ -52,7 +52,16 @@
           "routeId": "t900eeb86a0f72230b75e"
         }
       ],
-      "routeId": "ed3e38fa571c9256fc048"
+      "routeId": "ed3e38fa571c9256fc048",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/011/23/990/1123990_500.jpg",
+        "source": "https://www.melon.com/album/detail.htm?albumId=1123990",
+        "title": "Supa Dupa Diva",
+        "w": 500,
+        "h": 500,
+        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。"
+      }
     },
     {
       "title": "Pink Rocket",
@@ -113,7 +122,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/jp/album/pink-rocket-ep/1499596918"
+      ]
     },
     {
       "title": "Bling Bling",
@@ -174,7 +186,14 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "rights": {
+        "name": "℗ 2011 Warner Music Korea",
+        "source": "https://music.apple.com/us/album/bling-bling-ep/6767425839"
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/bling-bling-ep/6767425839"
+      ]
     },
     {
       "title": "Hit U",
@@ -243,7 +262,14 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "rights": {
+        "name": "℗ 2012 STONE MUSIC",
+        "source": "https://music.apple.com/us/album/hit-u-ep/1680837403"
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/hit-u-ep/1680837403"
+      ]
     },
     {
       "title": "BANG BANG（韩国14轨版）",
@@ -520,7 +546,16 @@
           "routeId": "t9a2c6326634b9b6e8a54"
         }
       ],
-      "routeId": "ed1a5bd8443d7c81ecb6d"
+      "routeId": "ed1a5bd8443d7c81ecb6d",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/021/66/681/2166681_500.jpg",
+        "source": "https://www.melon.com/album/detail.htm?albumId=2166681",
+        "title": "있기 없기",
+        "w": 500,
+        "h": 500,
+        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。"
+      }
     },
     {
       "title": "Be Ambitious",
@@ -662,7 +697,16 @@
           "routeId": "tcb3234215e6013427e6c"
         }
       ],
-      "routeId": "ef2e06070de89a899f7c2"
+      "routeId": "ef2e06070de89a899f7c2",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/1f/ec/e21fec4d-1edd-d581-fc62-5b0ef11258d2/8804775053429.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/6767461885",
+        "title": "The 7th Mini Album 'B.B.B'",
+        "w": 100,
+        "h": 100,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     },
     {
       "title": "Joker is Alive",
@@ -731,7 +775,14 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "rights": {
+        "name": "℗ 2015 Warner Music Korea",
+        "source": "https://music.apple.com/us/album/joker-is-alive-ep/6767508566"
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/joker-is-alive-ep/6767508566"
+      ]
     },
     {
       "title": "Naturalness",
@@ -871,7 +922,48 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "rights": {
+        "name": "℗ 2016 Quarter Music",
+        "source": "https://music.apple.com/us/album/fri-sat-sun-ep/1891945766"
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/fri-sat-sun-ep/1891945766"
+      ]
+    },
+    {
+      "title": "Bling Bling",
+      "date": "2012-06-06",
+      "type": "single",
+      "credit": "Dalshabet",
+      "source": "https://music.apple.com/us/album/bling-bling-single/6768194261",
+      "typeSource": "https://music.apple.com/us/album/bling-bling-single/6768194261",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Bling Bling",
+          "credit": "Dalshabet",
+          "url": "https://music.apple.com/us/song/6768194263",
+          "disc": 1,
+          "number": 1,
+          "trackId": 6768194263,
+          "routeId": "t61bcbc4e5ede21af839a"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2012 Warner Music Korea",
+        "source": "https://music.apple.com/us/album/bling-bling-single/6768194261"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/11/46/0e1146b5-8cac-cb37-5323-70f0e41400b3/8804775301780.jpg/100x100bb.jpg",
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/bling-bling-single/6768194261",
+        "w": 100,
+        "h": 100,
+        "title": "Bling Bling"
+      },
+      "routeId": "e1a06c34f1783032dd65e"
     }
   ],
   "routeHistory": [

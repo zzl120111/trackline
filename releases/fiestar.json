@@ -4,7 +4,7 @@
   "releases": [
     {
       "title": "We Don't Stop - Single",
-      "date": "2011-11-09",
+      "date": "2012-11-09",
       "type": "single-album",
       "source": "https://music.apple.com/us/album/we-dont-stop-single/577697195?uo=4",
       "typeSource": "https://music.apple.com/us/album/we-dont-stop-single/577697195?uo=4",
@@ -28,7 +28,7 @@
           "routeId": "tf75f34ae2a070207dbfc"
         }
       ],
-      "editionNote": "Apple Music US 数字发行；声明曲数与音频返回曲数一致；曲目原署名保留",
+      "editionNote": "Apple Music元数据标2011-11-09，但该日期早于2012年出道；KBS资料及Bugs原发行记录确认实际2012-11-09。保留原提供方日期字段和已公开发行地址。",
       "rights": {
         "name": "℗ 로엔엔터테인먼트, under license to Loen Entertainment Inc.",
         "source": "https://music.apple.com/us/album/we-dont-stop-single/577697195?uo=4"
@@ -41,7 +41,13 @@
         "w": 100,
         "h": 100,
         "title": "We Don't Stop - Single"
-      }
+      },
+      "providerReleaseDate": "2011-11-09",
+      "dateSource": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=236745&id=&lang=v&menu_cate=artist&page=97",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/346922",
+        "https://world.kbs.co.kr/service/contents_view.htm?board_seq=236745&id=&lang=v&menu_cate=artist&page=97"
+      ]
     },
     {
       "title": "Wicked (feat. Tiger JK) - Single",
@@ -66,7 +72,16 @@
         "name": "℗ 2012 로엔엔터테인먼트 (LOEN Ent.), under license to Loen Entertainment Inc.",
         "source": "https://music.apple.com/us/album/wicked-feat-tiger-jk-single/555904731?uo=4"
       },
-      "routeId": "eb132e1e5e0f29bed8e75"
+      "routeId": "eb132e1e5e0f29bed8e75",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/88/9b/e0/889be05e-a5cf-9b21-d829-c4f1500f2329/KM0001718-_FIESTAR_-0824.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/wicked-feat-tiger-jk-single/555904731?uo=4",
+        "title": "Wicked (feat. Tiger JK) - Single",
+        "w": 100,
+        "h": 64,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     },
     {
       "title": "Vista",
@@ -107,7 +122,16 @@
           "routeId": "t34d1d24ff538c2fc517f"
         }
       ],
-      "routeId": "ee75c5fbb3b5942d07f1f"
+      "routeId": "ee75c5fbb3b5942d07f1f",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4b/9f/b1/4b9fb15e-6c2e-8841-6506-48a0e903fd3c/KM0001718-_FIESTAR_-0824_0831.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/557787992",
+        "title": "Vista",
+        "w": 100,
+        "h": 75,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     },
     {
       "title": "We Don't Stop",
@@ -155,7 +179,16 @@
           "routeId": "tc5aeac18d3bf3a18493a"
         }
       ],
-      "routeId": "e4b5cc215b8e6c7c0a329"
+      "routeId": "e4b5cc215b8e6c7c0a329",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/44/a8/e9/44a8e948-975f-b40a-0e69-efea26416502/asset.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/whoo-with-eric-benet-single/693968741",
+        "title": "Whoo!",
+        "w": 100,
+        "h": 100,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     },
     {
       "title": "Curious",
@@ -199,7 +232,10 @@
           "routeId": "teec60cc9ec90c5d0a272"
         }
       ],
-      "routeId": "effcd2ab1eb1a138e076b"
+      "routeId": "effcd2ab1eb1a138e076b",
+      "alternateSources": [
+        "https://music.apple.com/us/album/curious-ep/736449405"
+      ]
     },
     {
       "title": "하나 더 (One More)",
@@ -219,7 +255,10 @@
           "routeId": "ta77671077768cc570f99"
         }
       ],
-      "routeId": "e64d75f44a963658da965"
+      "routeId": "e64d75f44a963658da965",
+      "alternateSources": [
+        "https://music.apple.com/us/album/one-more-single/895288759"
+      ]
     },
     {
       "title": "Gold Tower (Original Soundtrack), Pt. 1 - Single",
@@ -386,7 +425,10 @@
         "w": 100,
         "h": 100,
         "title": "BLACK LABEL"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/black-label-ep/973327199"
+      ]
     },
     {
       "title": "A Delicate Sense",
@@ -446,7 +488,10 @@
           "routeId": "t6ebc145eec86099f30be"
         }
       ],
-      "routeId": "e9646e7d62197e44f55c5"
+      "routeId": "e9646e7d62197e44f55c5",
+      "alternateSources": [
+        "https://music.apple.com/us/album/a-delicate-sense-ep/1091444415"
+      ]
     },
     {
       "title": "APPLE PIE",
@@ -474,7 +519,10 @@
           "routeId": "tb5173fc27fe3307e760b"
         }
       ],
-      "routeId": "e28352640080920eca7ae"
+      "routeId": "e28352640080920eca7ae",
+      "alternateSources": [
+        "https://music.apple.com/us/album/apple-pie-single/1119041176"
+      ]
     },
     {
       "title": "짠해 2024 ver.",
@@ -502,7 +550,10 @@
           "routeId": "t8e45e908000c2be36a27"
         }
       ],
-      "routeId": "ecf413c5107364cfc46e9"
+      "routeId": "ecf413c5107364cfc46e9",
+      "alternateSources": [
+        "https://music.apple.com/us/album/youre-pitiful-2024-ver-single/1765689087"
+      ]
     },
     {
       "title": "VISTA (2025)",
@@ -522,7 +573,19 @@
           "routeId": "td9dc4800f002c132ad73"
         }
       ],
-      "routeId": "e205cc8b57e6a136fa5c5"
+      "routeId": "e205cc8b57e6a136fa5c5",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/93/e0/a993e045-a076-2c92-b724-fc21ce1561fd/191953467085.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/1834871916",
+        "title": "VISTA (2025)",
+        "w": 100,
+        "h": 100,
+        "method": "Bugs既有发行与 Apple 公开版歌名、日期、艺人身份、全曲序数及位置核为同一发行；原封面实测，非截图，浏览器临时缓存。"
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/vista-2025-single/1834871916"
+      ]
     },
     {
       "title": "Vista(2025) [中文版]",
@@ -542,7 +605,16 @@
           "routeId": "tc19d860221b0b644ceb2"
         }
       ],
-      "routeId": "e5b5d8753e7b9cb523ad5"
+      "routeId": "e5b5d8753e7b9cb523ad5",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/6a/1a/066a1a07-94fc-b4cc-b89b-923a811402c8/25UM1IM26170.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/vista-2025-%E4%B8%AD%E6%96%87%E7%89%88-single/1836326181",
+        "title": "Vista(2025) [中文版]",
+        "w": 100,
+        "h": 100,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     }
   ],
   "routeHistory": [

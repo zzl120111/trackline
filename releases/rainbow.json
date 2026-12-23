@@ -57,7 +57,16 @@
           "routeId": "t9c2e86306cda71c671ad"
         }
       ],
-      "routeId": "ef35c3f12ca47e320aef4"
+      "routeId": "ef35c3f12ca47e320aef4",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/11/71/5f/11715f8e-9fe6-8d3f-e56c-34fef99916e0/cover-_Gossip_Girl.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/gossip-girl-ep/1393943900",
+        "title": "Gossip Girl",
+        "w": 100,
+        "h": 100,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     },
     {
       "title": "Call of the Country OST Pt.1",
@@ -297,7 +306,10 @@
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/283771",
-      "routeId": "e810ed82497b85348f5eb"
+      "routeId": "e810ed82497b85348f5eb",
+      "alternateSources": [
+        "https://music.apple.com/us/album/zoobles-original-soundtrack-single/1860650664"
+      ]
     },
     {
       "title": "Sweet Dream",
@@ -885,7 +897,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/rainbow-syndrome-pt-2/672534481"
+      ]
     },
     {
       "title": "RAINBOW 3rd Mini Album 'INNOCENT'",
@@ -954,7 +969,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/3rd-mini-album-innocent-ep/969891984"
+      ]
     },
     {
       "title": "RAINBOW 4th Mini Album 'Prism'",
@@ -1077,6 +1095,315 @@
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
       }
+    },
+    {
+      "title": "Prism",
+      "date": "2016-02-15",
+      "type": "ep",
+      "credit": "Rainbow",
+      "source": "https://music.apple.com/us/album/prism-ep/1084263482",
+      "typeSource": "https://music.apple.com/us/album/prism-ep/1084263482",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Pretend",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1084263483",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1084263483,
+          "routeId": "t6da4f16f7f3a07282881"
+        },
+        {
+          "title": "Whoo",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1084263484",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1084263484,
+          "routeId": "t820820dd12e073d2109f"
+        },
+        {
+          "title": "Black & White",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1084263485",
+          "disc": 1,
+          "number": 3,
+          "trackId": 1084263485,
+          "routeId": "teb8028213a249776f246"
+        },
+        {
+          "title": "Click!",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1084263486",
+          "disc": 1,
+          "number": 4,
+          "trackId": 1084263486,
+          "routeId": "tf1ad402c8124033175a6"
+        },
+        {
+          "title": "Eye Contact",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1084263487",
+          "disc": 1,
+          "number": 5,
+          "trackId": 1084263487,
+          "routeId": "t0ae388aea431562b3723"
+        },
+        {
+          "title": "Whoo (Instrumental)",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1084263488",
+          "disc": 1,
+          "number": 6,
+          "trackId": 1084263488,
+          "routeId": "t64e8dac4009174767ad1"
+        }
+      ],
+      "rights": {
+        "name": "℗ DSP미디어(DSP Media),under license to Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/prism-ep/1084263482"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "e57c01c12ddf3194cd07f"
+    },
+    {
+      "title": "A",
+      "date": "2010-08-12",
+      "type": "single",
+      "credit": "Rainbow",
+      "source": "https://music.apple.com/us/album/a-single/1392256424",
+      "typeSource": "https://music.apple.com/us/album/a-single/1392256424",
+      "full": true,
+      "tracks": [
+        {
+          "title": "A",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1392256437",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1392256437,
+          "routeId": "t4f04d55e1af147d674c5"
+        },
+        {
+          "title": "A (Instrumental)",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1392256438",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1392256438,
+          "routeId": "te4247222e4341d2a60c9"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2010 DSP미디어(DSP media),under license to Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/a-single/1392256424"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "e51ac04f30b38807e0b77"
+    },
+    {
+      "title": "So Girls",
+      "date": "2011-04-07",
+      "type": "ep",
+      "credit": "Rainbow",
+      "source": "https://music.apple.com/us/album/so-girls-ep/1463555189",
+      "typeSource": "https://music.apple.com/us/album/so-girls-ep/1463555189",
+      "full": true,
+      "tracks": [
+        {
+          "title": "So Cool",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1463555190",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1463555190,
+          "routeId": "t2d369daac2e12493b35a"
+        },
+        {
+          "title": "To Me",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1463555191",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1463555191,
+          "routeId": "t4342780f48ef21c851c3"
+        },
+        {
+          "title": "너뿐이라고",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1463555192",
+          "disc": 1,
+          "number": 3,
+          "trackId": 1463555192,
+          "routeId": "td07533ac9efcf214ab6b"
+        },
+        {
+          "title": "Mach",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1463555193",
+          "disc": 1,
+          "number": 4,
+          "trackId": 1463555193,
+          "routeId": "t38ce1b140466d3751462"
+        },
+        {
+          "title": "A",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1463555194",
+          "disc": 1,
+          "number": 5,
+          "trackId": 1463555194,
+          "routeId": "taa151cdb2e28364e9b33"
+        },
+        {
+          "title": "To Me (Instrumental)",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1463555195",
+          "disc": 1,
+          "number": 6,
+          "trackId": 1463555195,
+          "routeId": "te5290a0bf1466f49b762"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2011 DSP미디어(DSP media), under license to Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/so-girls-ep/1463555189"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "ec99802707eccd4e656e6"
+    },
+    {
+      "title": "Twinkle Twinkle (Original Television Soundtrack), Pt. 1",
+      "date": "2011-02-11",
+      "type": "ost",
+      "credit": "Rainbow & Mose",
+      "source": "https://music.apple.com/us/album/twinkle-twinkle-original-television-soundtrack-pt-1/1489571764",
+      "typeSource": "https://music.apple.com/us/album/twinkle-twinkle-original-television-soundtrack-pt-1/1489571764",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Sad Romance",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1489571765",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1489571765,
+          "routeId": "t56f3e97afeb80578a255"
+        },
+        {
+          "title": "Because of You",
+          "credit": "Mose",
+          "url": "https://music.apple.com/us/song/1489572246",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1489572246,
+          "routeId": "t8a8a064e52dda26efad4"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2011 Bridge Media,under license to Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/twinkle-twinkle-original-television-soundtrack-pt-1/1489571764"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "e0ca9ad32db034441085c"
+    },
+    {
+      "title": "Sweet (From \"Rainbow Rose [Original Television Soundtrack], Pt. 2\")",
+      "date": "2012-09-27",
+      "type": "ost",
+      "credit": "Rainbow",
+      "source": "https://music.apple.com/us/album/sweet-from-rainbow-rose-original-television-soundtrack/1453363351",
+      "typeSource": "https://music.apple.com/us/album/sweet-from-rainbow-rose-original-television-soundtrack/1453363351",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Sweet (From \"Rainbow Rose [Original Television Soundtrack], Pt. 2\")",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1453363352",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1453363352,
+          "routeId": "tea2362b09af839907bbb"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2012 Pastel Music",
+        "source": "https://music.apple.com/us/album/sweet-from-rainbow-rose-original-television-soundtrack/1453363351"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "e5bdba20088d3f52855e0"
+    },
+    {
+      "title": "Call of the Country (Original Soundtrack) Part.1",
+      "date": "2010-05-12",
+      "type": "ep",
+      "credit": "Rainbow, Monday Kiz & Gilme",
+      "source": "https://music.apple.com/us/album/call-of-the-country-original-soundtrack-part-1-ep/1754650191",
+      "typeSource": "https://music.apple.com/us/album/call-of-the-country-original-soundtrack-part-1-ep/1754650191",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Love you, Like you",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1754650193",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1754650193,
+          "routeId": "t132430e75b8eb1e8b35a"
+        },
+        {
+          "title": "Red Sun (With Jacob)",
+          "credit": "Monday Kiz",
+          "url": "https://music.apple.com/us/song/1754650195",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1754650195,
+          "routeId": "tbbdf5647db179709a077"
+        },
+        {
+          "title": "1,2,3,4! (With Master Chang)",
+          "credit": "Gilme",
+          "url": "https://music.apple.com/us/song/1754650196",
+          "disc": 1,
+          "number": 3,
+          "trackId": 1754650196,
+          "routeId": "t6602438e900425972a51"
+        },
+        {
+          "title": "Love you, Like you (Inst.)",
+          "credit": "Rainbow",
+          "url": "https://music.apple.com/us/song/1754650197",
+          "disc": 1,
+          "number": 4,
+          "trackId": 1754650197,
+          "routeId": "t76265ec68ec3ecba9a31"
+        },
+        {
+          "title": "Red Sun (With Jacob) [Inst.]",
+          "credit": "Monday Kiz",
+          "url": "https://music.apple.com/us/song/1754650198",
+          "disc": 1,
+          "number": 5,
+          "trackId": 1754650198,
+          "routeId": "tf360b882b5a8695e8d25"
+        },
+        {
+          "title": "1,2,3,4! (With Master Chang) [Inst.]",
+          "credit": "Gilme",
+          "url": "https://music.apple.com/us/song/1754650199",
+          "disc": 1,
+          "number": 6,
+          "trackId": 1754650199,
+          "routeId": "tbb51b4a7b127bd626035"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2010 Music Design, under license to Dreamus",
+        "source": "https://music.apple.com/us/album/call-of-the-country-original-soundtrack-part-1-ep/1754650191"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "ea383472772828224ac8c"
     }
   ],
   "routeHistory": [

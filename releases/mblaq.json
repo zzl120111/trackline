@@ -275,7 +275,14 @@
         "source": "https://music.bugs.co.kr/album/254229",
         "w": 200,
         "h": 200
-      }
+      },
+      "rights": {
+        "name": "℗ 2011 제이튠캠프",
+        "source": "https://music.apple.com/us/album/blaq-style/1004294329"
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/blaq-style/1004294329"
+      ]
     },
     {
       "title": "MBLAQ 4th Mini Album '100%Ver. '",
@@ -339,7 +346,10 @@
         "w": 100,
         "h": 100
       },
-      "routeId": "e74fbf5bdf7a1f4237de0"
+      "routeId": "e74fbf5bdf7a1f4237de0",
+      "alternateSources": [
+        "https://music.apple.com/us/album/mblaq-4th-mini-album-100-version-ep/1670534458"
+      ]
     },
     {
       "title": "Baby U!",
@@ -1024,7 +1034,19 @@
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/371900",
-      "routeId": "e2f9fa45092489eed2aca"
+      "routeId": "e2f9fa45092489eed2aca",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/021/87/634/2187634_500.jpg",
+        "source": "https://www.melon.com/album/detail.htm?albumId=2187634",
+        "title": "SEXY BEAT",
+        "w": 500,
+        "h": 500,
+        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。"
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/sexy-beat-ep/1004284726"
+      ]
     },
     {
       "title": "JUST BLAQ",
@@ -1069,7 +1091,14 @@
         "title": "JUST BLAQ",
         "w": 300,
         "h": 300
-      }
+      },
+      "rights": {
+        "name": "℗ 2009 제이튠엔터테인먼트",
+        "source": "https://music.apple.com/us/album/just-blaq-single/1004286173"
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/just-blaq-single/1004286173"
+      ]
     },
     {
       "title": "The lord of the drama OST Part 4",
@@ -1181,6 +1210,114 @@
         "w": 300,
         "h": 300
       }
+    },
+    {
+      "title": "GHOST (Original Television Soundtrack)",
+      "date": "2012-07-17",
+      "type": "ost",
+      "credit": "MBLAQ",
+      "source": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589",
+      "typeSource": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Ghost",
+          "credit": "MBLAQ",
+          "url": "https://music.apple.com/us/song/547136590",
+          "disc": 1,
+          "number": 1,
+          "trackId": 547136590,
+          "routeId": "t9a866b6c523d6e44a2bc"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2012 에이치비엔터테인먼트 (HB Ent.), under license to Loen Entertainment Inc.",
+        "source": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589"
+      },
+      "editionNote": "Bugs实际原发行17曲，仅第1曲明确MBLAQ演唱，#6–17 Apple误继承专辑艺人，Bugs署名Unknown，#4 Block B，其他署名不同，故只收第1曲。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/335388"
+      ],
+      "routeId": "eb69ea7f476d48c6ce19f"
+    },
+    {
+      "title": "'THE BLAQ%' TOUR Pt. 2 - 가지마",
+      "date": "2012-07-04",
+      "type": "single",
+      "credit": "MBLAQ",
+      "source": "https://music.apple.com/us/album/the-blaq-tour-pt-2-%EA%B0%80%EC%A7%80%EB%A7%88-single/1760996834",
+      "typeSource": "https://music.apple.com/us/album/the-blaq-tour-pt-2-%EA%B0%80%EC%A7%80%EB%A7%88-single/1760996834",
+      "full": true,
+      "tracks": [
+        {
+          "title": "'THE BLAQ%' TOUR Pt. 2 - 가지마",
+          "credit": "MBLAQ",
+          "url": "https://music.apple.com/us/song/1760996836",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1760996836,
+          "routeId": "te3db0f5ddfd31ab89baf"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2012 오감엔터테인먼트",
+        "source": "https://music.apple.com/us/album/the-blaq-tour-pt-2-%EA%B0%80%EC%A7%80%EB%A7%88-single/1760996834"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "ec8a7ead358a797c2722a"
+    },
+    {
+      "title": "Scent Of A Woman (Original Television Soundtrack), Pt. 1",
+      "date": "2011-07-29",
+      "type": "ost",
+      "credit": "MBLAQ & Rottyful Sky",
+      "source": "https://music.apple.com/us/album/scent-of-a-woman-original-television-soundtrack-pt-1-ep/1550934435",
+      "typeSource": "https://music.apple.com/us/album/scent-of-a-woman-original-television-soundtrack-pt-1-ep/1550934435",
+      "full": true,
+      "tracks": [
+        {
+          "title": "U&I",
+          "credit": "MBLAQ",
+          "url": "https://music.apple.com/us/song/1550934437",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1550934437,
+          "routeId": "t6c47a556171cf9abfc54"
+        },
+        {
+          "title": "Bluebird",
+          "credit": "Rottyful Sky",
+          "url": "https://music.apple.com/us/song/1550934438",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1550934438,
+          "routeId": "t7ef77a066dd2db4b2a26"
+        },
+        {
+          "title": "U&I (Inst.)",
+          "credit": "MBLAQ",
+          "url": "https://music.apple.com/us/song/1550934439",
+          "disc": 1,
+          "number": 3,
+          "trackId": 1550934439,
+          "routeId": "tddb4b248e0fe1658514e"
+        },
+        {
+          "title": "Bluebird (Inst.)",
+          "credit": "Rottyful Sky",
+          "url": "https://music.apple.com/us/song/1550934441",
+          "disc": 1,
+          "number": 4,
+          "trackId": 1550934441,
+          "routeId": "ta974282d3920812fa839"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2011 ASTORY CO., LTD., under license to Dreamus",
+        "source": "https://music.apple.com/us/album/scent-of-a-woman-original-television-soundtrack-pt-1-ep/1550934435"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "e1d5986b844c9e388b647"
     }
   ],
   "routeHistory": [

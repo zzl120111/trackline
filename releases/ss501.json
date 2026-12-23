@@ -65,7 +65,16 @@
           "routeId": "t5bc3c5546cc9fd25139b"
         }
       ],
-      "routeId": "e993ffb118eb1dbc003be"
+      "routeId": "e993ffb118eb1dbc003be",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8f/95/44/8f954486-592c-d51d-a7d4-83866cc56f3c/cover-SS501_SS501.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/1456219682",
+        "title": "SS501",
+        "w": 100,
+        "h": 100,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     },
     {
       "title": "SS501 (Single) 2집",
@@ -1051,7 +1060,10 @@
         "w": 300,
         "h": 299,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/all-my-love/313701958"
+      ]
     },
     {
       "title": "SS501 Collection",
@@ -1428,7 +1440,147 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "rights": {
+        "name": "℗ ポニーキャニオン",
+        "source": "https://music.apple.com/us/album/ss501-best-collection-vol-2/910577778"
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/ss501-best-collection-vol-2/910577778"
+      ]
+    },
+    {
+      "title": "SS501 2집",
+      "date": "2005-12-05",
+      "type": "ep",
+      "credit": "SS501",
+      "source": "https://music.apple.com/us/album/ss501-2%EC%A7%91-ep/1456219475",
+      "typeSource": "https://music.apple.com/us/album/ss501-2%EC%A7%91-ep/1456219475",
+      "full": true,
+      "tracks": [
+        {
+          "title": "하얀사람",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1456219476",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1456219476,
+          "routeId": "t4d642ccf5741d4ff8c1f"
+        },
+        {
+          "title": "My Girl",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1456219477",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1456219477,
+          "routeId": "t73b5dbf5ca91a6ad3fea"
+        },
+        {
+          "title": "Snow Prince",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1456219478",
+          "disc": 1,
+          "number": 3,
+          "trackId": 1456219478,
+          "routeId": "t5c888d6b7cdae84dbc41"
+        },
+        {
+          "title": "In Your Smile",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1456219479",
+          "disc": 1,
+          "number": 4,
+          "trackId": 1456219479,
+          "routeId": "tbc3589c6295d04c04a6e"
+        },
+        {
+          "title": "Fighter",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1456219480",
+          "disc": 1,
+          "number": 5,
+          "trackId": 1456219480,
+          "routeId": "t2da68268859f9706fae4"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2005 DSP미디어(DSP media),under license to Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/ss501-2%EC%A7%91-ep/1456219475"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "e6a27f766ba9aea5ff164"
+    },
+    {
+      "title": "Kokoro (ヒョンジュン(リーダー)Version)",
+      "date": "2007-08-01",
+      "type": "ep",
+      "credit": "SS501",
+      "source": "https://music.apple.com/us/album/kokoro-%E3%83%92%E3%83%A7%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%B3-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC-version-ep/1486566342",
+      "typeSource": "https://music.apple.com/us/album/kokoro-%E3%83%92%E3%83%A7%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%B3-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC-version-ep/1486566342",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Kokoro",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1486566343",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1486566343,
+          "routeId": "tcdb4b8a10079a812aad2"
+        },
+        {
+          "title": "Be a Star",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1486566345",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1486566345,
+          "routeId": "tbdf1c1fa7259178e6e12"
+        },
+        {
+          "title": "Rize Up",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1486566347",
+          "disc": 1,
+          "number": 3,
+          "trackId": 1486566347,
+          "routeId": "t495ba70e8f18a8a1e5a0"
+        },
+        {
+          "title": "Kokoro (Instrumental)",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1486566350",
+          "disc": 1,
+          "number": 4,
+          "trackId": 1486566350,
+          "routeId": "tcb159dd8d05fd05c53ff"
+        },
+        {
+          "title": "Be a Star (Instrumental)",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1486566351",
+          "disc": 1,
+          "number": 5,
+          "trackId": 1486566351,
+          "routeId": "t7b7e7e028411d3e24143"
+        },
+        {
+          "title": "Rize Up (Instrumental)",
+          "credit": "SS501",
+          "url": "https://music.apple.com/us/song/1486566352",
+          "disc": 1,
+          "number": 6,
+          "trackId": 1486566352,
+          "routeId": "tfaedc18506ff80559c93"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2007 PONY CANYON INC.",
+        "source": "https://music.apple.com/us/album/kokoro-%E3%83%92%E3%83%A7%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%B3-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC-version-ep/1486566342"
+      },
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "routeId": "e43922e899d58b1b3fa36"
     }
   ],
   "routeHistory": [
