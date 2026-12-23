@@ -16,6 +16,7 @@ function buildWorkIndex(paths,read){
  for(const p of paths)if(/^releases\/[a-z0-9-]+\.json$/.test(p)){
   const k=p.slice(9,-5),d=obj(p);
   (d.releases??[]).forEach((r,i)=>{
+   if(r.identityExcluded)return;
    const href='release.html?artist='+k+'&id='+(r.routeId??i);
    const kind={'single-album':'单曲专辑',single:'单曲发行',album:'专辑',ep:'EP',ost:'OST'}[r.type]??'发行';
    const a=r.credit??d.artist;

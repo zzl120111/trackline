@@ -17,7 +17,7 @@ for(const [parent,p] of Object.entries(data.projects)){
   assert.ok(new URL(u.source));assert.ok(fs.existsSync('artists/artist-'+key+'.html'));
   assert.ok(search(index,u.name).matches.some(x=>x.id==='artist-'+key));
   cats[key]=JSON.parse(fs.readFileSync('releases/'+key+'.json'));
-  for(const w of cats[key].releases){assert.ok(w.full&&w.tracks.length);assert.ok(!uris.has(w.source));uris.add(w.source);}
+  for(const w of cats[key].releases){assert.ok(w.tracks.length);assert.ok(w.full||Number.isInteger(w.catalogCount)&&w.catalogCount>w.tracks.length&&w.catalogCountSource&&w.editionNote);const editionIdentity=JSON.stringify([key,w.source,w.title,w.date,w.tracks.map(t=>[t.disc,t.number,t.title])]);assert.ok(!uris.has(editionIdentity));uris.add(editionIdentity);}
  }
  cats[parent]=fs.existsSync('releases/'+parent+'.json')?JSON.parse(fs.readFileSync('releases/'+parent+'.json')):{releases:[]};
  const members=JSON.parse(fs.readFileSync("artists/project-members.json")).records;
@@ -28,6 +28,6 @@ for(const [parent,p] of Object.entries(data.projects)){
 }
 const u=render(data,'nct-u','unit',cats);
 assert.ok(u.relation.includes('artist-nct.html'));assert.ok(u.relation.includes('动态分队'));assert.match(u.works,/Make A Wish/);assert.doesNotMatch(u.works,/Déjà Vu|Music, Dance|Nectar/);
-assert.equal(groupMatches(cats.nct,'nct','NCT DREAM').length,1);assert.match(render(data,'nct-dream','unit',cats).works,/Déjà Vu/);
-assert.equal(groupMatches(cats.nct,'nct','WayV').length,1);
+assert.deepEqual(Array.from(groupMatches(cats.nct,'nct','NCT DREAM'),x=>x.title).sort(),['Déjà Vu','Déjà Vu','Dreaming'].sort());assert.match(render(data,'nct-dream','unit',cats).works,/Déjà Vu/);
+assert.deepEqual(Array.from(groupMatches(cats.nct,'nct','WayV'),x=>x.title).sort(),['Nectar','Nectar','Miracle'].sort());
 console.log('Passed: project/subunit route identity, generation, directory search, sourced membership, canonical release/track links and cross-unit shared album credits.');

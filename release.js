@@ -38,6 +38,7 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  if(targetT!==null)ti=x.tracks.findIndex(r=>r.routeId===targetT);
  const track=targetT===null?null:x.tracks[ti];if(targetT!==null&&!track){fail();return}
  href=address(x.routeId);currentRelease=x;
+ if(x.identityExcluded){root.innerHTML='<h1>'+esc(track?.title??x.title)+'</h1><p>'+esc(x.identityNote)+'</p><p>'+out(x.identitySource,'身份纠错出处')+' · '+out(x.identitySource2,'发行查证')+'</p><a href="artists/">返回艺人目录</a>';return;}
  const title=track?.title??x.title;document.title=title+' · 音序｜由 ChatGPT 制作';
  const selectedCredit=track?.credit||x.credit;
  const self=href+(t===null?'':'&track='+encodeURIComponent(track.routeId));
