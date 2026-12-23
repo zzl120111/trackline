@@ -27,5 +27,11 @@ function entity(kind,id,x,esc,out){
  :'《'+x.title+'》在已收录资料中署名 '+artist(x.artist)+'。'+(names.length?'核实的发行关联：'+names.map(n=>'《'+n+'》').join('、')+'。':rank?'例如，'+rank.platform+' 的 '+rank.period+' 记录中列第 '+rank.rank+' 名。':'目前只核实了当前页面所列的署名。');
  return display(note,f,esc,out);
 }
-window.TracklineWorkIntro={release,entity};
+function genre(id,kind,esc,out){
+ const db=window.TracklineSongGenres??{}, map=kind==='track'?db.tracks:db.songs;
+ const data=map&&db.records?.[map[id]];
+ const valid=data&&typeof data.primary==='string'&&data.primary.trim()&&typeof data.source==='string'&&/^https:\/\//.test(data.source);
+ return '<div class="panel details"><h2>曲风</h2>'+(valid?'<p><strong>主要曲风：</strong>'+esc(data.primary)+'</p>'+((data.secondary??[]).length?'<p><strong>融合／补充风格：</strong>'+data.secondary.map(esc).join('、')+'</p>':'')+(data.note?'<p class="muted">'+esc(data.note)+'</p>':'')+'<p>'+out(data.source,'曲风出处')+'</p>':'<p class="muted">待核：尚无足够的该录音曲风证据，暂不推断。</p>')+'</div>';
+}
+window.TracklineWorkIntro={release,entity,genre};
 })();

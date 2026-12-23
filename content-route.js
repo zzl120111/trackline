@@ -9,8 +9,10 @@ const address=(kind,date,id,edition)=>'activity.html?kind='+E(kind)+'&date='+E(d
 const routeId=x=>/^(artist|member)-[a-z0-9-]+$/.test(String(x??''))?x:null;
 function profile(x,kind){
  const people=window.TracklinePreferences?.people??window.TracklinePreferenceGraph?.people??{};
- const explicit=kind==='birthday'?'member-'+x.id:'artist-'+x.id;
- if(routeId(explicit)&&people[explicit])return 'artists/'+explicit+'.html';
+ const raw=String(x.id??'');
+ const knownMemberRoutes={'blackpink-jennie':'artist-jennie'};
+ const candidates=kind==='birthday'?[raw,'member-'+raw,'artist-'+raw,knownMemberRoutes[raw]]:[raw,'artist-'+raw,'member-'+raw];
+ for(const explicit of candidates)if(routeId(explicit)&&people[explicit])return 'artists/'+explicit+'.html';
  const id=window.TracklinePreferences?.resolve(x.stage??x.name??x.artist)??window.TracklineArtistRoute?.resolve(x.stage??x.name??x.artist)?.id;
  return routeId(id)?'artists/'+id+'.html':null;
 }
@@ -21,6 +23,7 @@ function agenda(x,edition){if(x.kind==='schedule'&&window.TracklineSchedule?.url
  return safeDate(x.date)?address(x.kind==='release'?'release':'schedule',x.date,key(x),edition):null;
 }
 function recurring(x,kind,date){return profile(x,kind)??(safeDate(date)?address(kind,date,String(x.id)):null)}
+function calendar(x,edition){if(['birthday','debut'].includes(x.kind)){const id=x.recurringId??String(x.id??'').replace(/^(?:birth|debut):/,'').replace(/:\d{4}-\d{2}-\d{2}$/,'');return recurring({...x,id},x.kind,x.date)}return ['schedule','release'].includes(x.kind)?agenda(x,edition):null}
 const internal=u=>typeof u==='string'&&/^(?:event\.html\?id=|activity\.html\?kind=|release\.html\?artist=|artists\/(?:artist|member)-[a-z0-9-]+\.html)/.test(u);
-window.TracklineContentRoute={key,news,agenda,recurring,internal,source,profile,safeDate};
+window.TracklineContentRoute={key,news,agenda,recurring,calendar,internal,source,profile,safeDate};
 })();

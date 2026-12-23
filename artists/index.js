@@ -86,7 +86,7 @@ term.addEventListener('input',e=>{if(!composing&&!e.isComposing)scheduleQuery()}
 const generationBox=q('#generation');const genNames=['','一','二','三','四','五','六','七','八','九','十'];
 for(const n of Array.from(new Set(a.map(r=>r.directoryCategory).filter(x=>x?.[0]===0).map(x=>x[1]))).sort((a,b)=>a-b)){if(![...generationBox.options].some(o=>sort.genNumber(o.value)===n)&&document.createElement){const option=document.createElement('option');option.value=(genNames[n]??String(n))+'代';option.textContent=option.value;generationBox.appendChild(option)}}
 q('#generation').value=[...q('#generation').options].some(o=>o.value===params.get('gen'))?params.get('gen'):'';
-q('#record-type').value=['artist','member','song','album'].includes(params.get('type'))?params.get('type'):'';
+q('#record-type').value=['artist','member','song','album','limited'].includes(params.get('type'))?params.get('type'):'';
 const sortBox=q('#directory-sort');sortBox.value=params.get('sort')==='generation'?'generation':'alpha';sortBox.addEventListener('change',applyQuery);
 q('#record-type').addEventListener('change',applyQuery);
 q('#generation').addEventListener('change',applyQuery);

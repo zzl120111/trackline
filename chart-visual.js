@@ -17,7 +17,7 @@
     const validMovement = chart.movement === true && chart.referenceOnly !== true;
     let anonymous = 0;
     for (const r of ranked) {
-      const name = String(r.artist ?? '').trim(), id = name.normalize('NFKC').toLowerCase().replace(/\s+/g,' ');
+      const raw = String(r.artist ?? '').trim(), who=window.TracklineChartIdentity?.resolve(r), name=who?.name??raw, id=who?.key??raw.normalize('NFKC').toLowerCase().replace(/\s+/g,' ');
       if (name) {
         let g = signed.get(id);
         if (!g) signed.set(id,g = {name, ranks:[]});

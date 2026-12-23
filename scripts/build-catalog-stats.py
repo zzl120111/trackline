@@ -32,7 +32,11 @@ def counts(root):
  maps={}
  for x,y,z,v in md.get('releases',[]):
   maps.setdefault((x,norm(y),None if z is None else norm(z)),[]).append(v)
- rp=rt=full=pc=tc=explicit=0
+ rp=rt=full=pc=tc=explicit=verified_genre=0
+ genres=parse_javascript(root/'song-genres-data.js') if (root/'song-genres-data.js').exists() else {}
+ def verified_genre_id(table,k):
+  row=genres.get('records',{}).get(genres.get(table,{}).get(k),{})
+  return isinstance(row.get('primary'),str) and bool(row['primary'].strip()) and str(row.get('source','')).startswith('https://')
  for file in (root/'releases').glob('*.json'):
   album=json.loads(file.read_text());rs=album.get('releases',[])
   freq={}
@@ -44,6 +48,7 @@ def counts(root):
    c=r.get('cover') or meta(None).get('cover')
    if cover_valid(c,root):pc+=1
    for t in tracks:
+    verified_genre+=int(verified_genre_id('tracks',t.get('routeId')))
     ct=t.get('cover') or meta(norm(t.get('title'))).get('cover') or c
     if cover_valid(ct,root):tc+=1
  photo=0;local_photo_files=set()
@@ -69,7 +74,9 @@ def counts(root):
   nat+=field(r'国籍(?:\s*[/／]\s*地区)?');pos+=field('团内定位|团内担当')
  member_index=json.loads((root/'artists/member-catalogs.json').read_text()).get('members',{})
  unresolved=sum(not (root/'releases'/(member_index.get(k,k)+'.json')).exists() for k in members)
- return dict(explicitExpectedCountMatch=explicit,memberCatalogUnresolved=unresolved,memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),releaseCovers=pc,trackCovers=tc)
+ song_entities=list((root/'entities').glob('song-*.json'))
+ verified_song_genre=sum(verified_genre_id('songs',q.stem[5:]) for q in song_entities)
+ return dict(verifiedGenreTracks=verified_genre,verifiedGenreSongs=verified_song_genre,songEntities=len(song_entities),explicitExpectedCountMatch=explicit,memberCatalogUnresolved=unresolved,memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),releaseCovers=pc,trackCovers=tc)
 def parse_time(v):return datetime.fromisoformat(v.replace('Z','+00:00'))
 def build(root,state,old):
  current={'at':state['publishedAt'],'source':state['sourceCommit'],'sourceKind':state.get('sourceKind','snapshot'),'counts':counts(root)}

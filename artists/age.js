@@ -42,7 +42,7 @@
     top.after(e);
    }else if(roster){
     const x=average(db.people,roster,now),n=x?.value;
-    let value=n===null?'暂缺已核日期':n.toFixed(1)+' 岁';
+    let value=roster.noActiveRoster?'无固定现役阵容，不计算':n===null?'暂缺已核日期':n.toFixed(1)+' 岁';
     if(x.count<x.total&&n!==null)value+='（部分成员，不代表全团）';
     top.after(row('平均年龄',value+' · '+(x.total?x.count+'/'+x.total+' 人 · ':'')+x.label));
    }else if(path.startsWith('member-'))top.after(row('生日 / 年龄','待核'));
@@ -60,7 +60,7 @@
   }
  }
  function schedule(){if(queued)return;queued=true;queueMicrotask(()=>{queued=false;draw()});}
- fetch('ages.json?v=20261224-0200',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('ages');return r.json()}).then(x=>{db=x;draw();new MutationObserver(schedule).observe(root,{childList:true,subtree:true})}).catch(()=>{});
+ fetch('ages.json?v=20261224-0210',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('ages');return r.json()}).then(x=>{db=x;draw();new MutationObserver(schedule).observe(root,{childList:true,subtree:true})}).catch(()=>{});
  window.addEventListener('pageshow',draw);window.addEventListener('focus',draw);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)draw()});
  setInterval(draw,60000);

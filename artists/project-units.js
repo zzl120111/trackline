@@ -48,6 +48,20 @@ fetchJSON('project-units.json').then(async data=>{
  const catalogs={};
  await Promise.all(ids.filter(valid).map(async k=>{try{catalogs[k]=await fetchJSON('../releases/'+k+'.json')}catch{catalogs[k]={releases:[]}}}));
  const [people,chinese]=await Promise.all([fetchJSON('project-members.json').catch(()=>({records:{}})),fetchJSON('member-chinese-names.json').catch(()=>({records:{}}))]);const r=render(data,key,kind,catalogs,people.records??{},chinese.records??{});host.innerHTML=r.relation;
- if(r.works){const target=document.createElement('section');target.className='panel artist-card';target.innerHTML=r.works;const own=document.querySelector('#artist-releases');(own??host).after(target)}
+ if(host.dataset.embedded==='true'){
+  host.querySelector(':scope > h2')?.remove();
+  const outer=host.closest('section[data-embedded-roster]'),staticRoster=outer?.querySelector('[data-static-roster]');
+  const id=x=>{try{return new URL(x.querySelector('a[href]')?.href,location.href).pathname.match(/\/((?:member|artist)-[a-z0-9-]+)\.html$/)?.[1]}catch{return null}};
+  const known=new Map([...staticRoster?.querySelectorAll('li')??[]].map(x=>[id(x),x]).filter(([k])=>k));
+  // Drop exact duplicate main roster entries; preserve role/notes and all distinct subunit rosters.
+  const rows=kind==='unit'?[...host.querySelectorAll(':scope > ul > li')]:[...host.querySelectorAll(':scope > details > ul > li')].filter(x=>!x.closest('details')?.querySelector('summary a[href]'));
+  for(const row of rows){const match=known.get(id(row));if(!match)continue;
+   const extra=[...row.childNodes].filter(n=>n.nodeType!==1||n.nodeName!=='A').map(n=>n.textContent).join('').trim().replace(/^·\s*/,'');
+   if(extra&&!match.textContent.includes(extra)){const note=document.createElement('span');note.className='muted';note.textContent=' · '+extra;match.append(note)}
+   row.remove();
+  }
+  for(const ul of host.querySelectorAll('ul'))if(!ul.querySelector('li')){const d=ul.closest('details');if(d&&!d.querySelector('summary a[href]')){const p=d.querySelector('p');if(p&&staticRoster)staticRoster.prepend(p);d.remove()}else ul.remove()}
+ }
+ if(r.works){const target=document.createElement('section');target.className='panel artist-card';target.innerHTML=r.works;const own=document.querySelector('#artist-releases');(own??host.closest('section')??host).after(target)}
 }).catch(()=>{host.innerHTML='<h2>分队及成员档案</h2><p>资料读取失败，请稍后刷新。</p>'});
 })();

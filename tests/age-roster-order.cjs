@@ -12,6 +12,7 @@ test('every static group roster before release sections',()=>{
  let count=0;
  for(const f of fs.readdirSync(path.join(__dirname,'../artists')).filter(f=>/^artist-.*\.html$/.test(f))){
   const s=fs.readFileSync(path.join(__dirname,'../artists',f),'utf8'),heads=[...s.matchAll(/<section\b[^>]*>\s*<h2[^>]*>(.*?)<\/h2>/gs)].map(x=>x[1]);
+  assert.ok(heads.filter(x=>x.includes('成员档案')).length<=1,f+' duplicate roster');
   const m=heads.findIndex(x=>x.includes('成员档案')),r=heads.findIndex(x=>/^(发行资料|发行与曲目|早期活动或发行)$/.test(x));if(m>=0&&r>=0){count++;assert.ok(m<r,f);}
  }assert.ok(count>200);
 });
