@@ -60,7 +60,7 @@
  };
 })();
 
-;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261224-0410";s.defer=true;document.head.append(s)})();
+;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261224-0510";s.defer=true;document.head.append(s)})();
 
 ;(()=>{if(typeof document==='undefined'||!document.createElement||!document.head||window.TracklineCanonicalRoute)return;const q=document.createElement('script');q.src="https://zzl120111.github.io/trackline/route-guard.js?v=20261223-0152";q.async=false;document.head.append(q)})();
 
@@ -112,7 +112,7 @@
 
 ;(()=>{if(typeof document==='undefined'||!/^\/trackline\/artists\/(?:artist|member)-[a-z0-9-]+\.html$/.test(location.pathname))return;
  const base="https://zzl120111.github.io/trackline/";function js(f){return new Promise((resolve,reject)=>{const q=document.createElement('script');q.src=base+f;q.onload=resolve;q.onerror=reject;document.head.append(q)})}
- js("preference-graph.js?v=20261224-0410").then(()=>js("preferences.js?v=20261223-pref1")).then(()=>js("preference-ui.js?v=20261223-pref1")).then(()=>js("member-profile-parity.js?v=20261223-single1")).catch(()=>{});
+ js("preference-graph.js?v=20261224-0510").then(()=>js("preferences.js?v=20261223-pref1")).then(()=>js("preference-ui.js?v=20261223-pref1")).then(()=>js("member-profile-parity.js?v=20261223-single1")).catch(()=>{});
 })();
 
 ;(()=>{if(typeof document==="undefined"||!/^\/trackline\/(?:release|song|album)\.html$/.test(location.pathname))return;const t=document.createElement("script");t.src="https://zzl120111.github.io/trackline/cover-cache-init.js?v=20261223-cover1";document.head.append(t)})();
