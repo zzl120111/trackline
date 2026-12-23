@@ -678,7 +678,16 @@
           "routeId": "t224edbf90e5807068fd7"
         }
       ],
-      "routeId": "e51dcf036ca7496ff2bd8"
+      "routeId": "e51dcf036ca7496ff2bd8",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02286d2681456cf11316ae7b8d",
+        "source": "https://open.spotify.com/album/6dfICkdCaBwjG97kwMzztS",
+        "title": "SODA",
+        "w": 300,
+        "h": 300,
+        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+      }
     },
     {
       "title": "BOOM",
@@ -854,6 +863,112 @@
         "title": "Bubble Up!"
       },
       "routeId": "e51c69a39bd87d3211cce"
+    },
+    {
+      "title": "Fiore（Apple Music 美国数字版）",
+      "type": "single",
+      "date": "2022-06-29",
+      "credit": "Rocket Punch",
+      "source": "https://music.apple.com/us/album/1629576082",
+      "full": true,
+      "editionNote": "Apple Music美国区页面实际公布音频1首；保留原实体／其他平台不同曲数版本。 与Spotify已存不同音轨数版本均有来源，不是重复。",
+      "tracks": [
+        {
+          "title": "Fiore",
+          "credit": "Rocket Punch",
+          "url": "https://music.apple.com/us/song/1629576083",
+          "disc": 1,
+          "number": 1,
+          "routeId": "taec7e36ce3510790fe0d"
+        }
+      ],
+      "typeSource": "https://music.apple.com/us/album/1629576082",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d2/65/0f/d2650fd6-377d-dead-35e9-dc931a948c42/4582109072219.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/1629576082",
+        "w": 100,
+        "h": 100,
+        "title": "Fiore（Apple Music 美国数字版）"
+      },
+      "routeId": "e9f1147f7e794dd13e5c4"
+    },
+    {
+      "title": "ドキドキLOVE（Apple Music 美国数字版）",
+      "type": "album",
+      "date": "2022-10-05",
+      "credit": "Rocket Punch",
+      "source": "https://music.apple.com/us/album/1646360561",
+      "full": true,
+      "editionNote": "Apple Music美国区页面实际公布音频7首；保留原实体／其他平台不同曲数版本。 与Spotify已存不同音轨数版本均有来源，不是重复。",
+      "tracks": [
+        {
+          "title": "Bubble Up!",
+          "credit": "Rocket Punch",
+          "url": "https://music.apple.com/us/song/1646360565",
+          "disc": 1,
+          "number": 1,
+          "routeId": "t81ab5911a436ab7e6297"
+        },
+        {
+          "title": "ドキドキLOVE",
+          "credit": "Rocket Punch",
+          "url": "https://music.apple.com/us/song/1646360986",
+          "disc": 1,
+          "number": 2,
+          "routeId": "tf3493db7607a133056e0"
+        },
+        {
+          "title": "JOLLY JOLLY",
+          "credit": "Rocket Punch",
+          "url": "https://music.apple.com/us/song/1646360988",
+          "disc": 1,
+          "number": 3,
+          "routeId": "ta9b01ca0ff77af11514b"
+        },
+        {
+          "title": "ピタパ",
+          "credit": "Rocket Punch",
+          "url": "https://music.apple.com/us/song/1646360989",
+          "disc": 1,
+          "number": 4,
+          "routeId": "t58dc84de7c35c35dcceb"
+        },
+        {
+          "title": "Let’s Dance",
+          "credit": "Rocket Punch",
+          "url": "https://music.apple.com/us/song/1646360993",
+          "disc": 1,
+          "number": 5,
+          "routeId": "te069bfea73a334972ea4"
+        },
+        {
+          "title": "Fiore",
+          "credit": "Rocket Punch",
+          "url": "https://music.apple.com/us/song/1646360994",
+          "disc": 1,
+          "number": 6,
+          "routeId": "t6c609812044bc2a915e6"
+        },
+        {
+          "title": "Wonderland",
+          "credit": "Rocket Punch",
+          "url": "https://music.apple.com/us/song/1646360995",
+          "disc": 1,
+          "number": 7,
+          "routeId": "tf7407bb46425e3ef2bc5"
+        }
+      ],
+      "typeSource": "https://music.apple.com/us/album/1646360561",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/13/3a/d3/133ad35f-de62-7e03-fb03-964dc2fb491e/4582109072677.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/1646360561",
+        "w": 100,
+        "h": 100,
+        "title": "ドキドキLOVE（Apple Music 美国数字版）"
+      },
+      "routeId": "ed854a5d41220af1b5dff"
     }
   ],
   "routeHistory": [
