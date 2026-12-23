@@ -2047,12 +2047,12 @@
     },
     "member-un-jeonghoon": {
       "birth": "1980-01-20",
-      "source": "https://cine21.com/db/person/info/?person_id=93409",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=232845&id=&lang=j&menu_cate=artist&page=86",
       "deceased": false
     },
     "member-un-jungwon": {
       "birth": "1981-05-01",
-      "source": "https://cine21.com/db/person/info/?person_id=93409",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=232845&id=&lang=j&menu_cate=artist&page=86",
       "deceased": false
     },
     "member-wjsn-bona": {
@@ -2206,32 +2206,32 @@
     },
     "member-stayc-sumin": {
       "birth": "2001-03-13",
-      "source": "https://karchives.com/stayc/",
+      "source": "https://www.highup-ent.com/en/stayc/",
       "deceased": false
     },
     "member-stayc-sieun": {
       "birth": "2001-08-01",
-      "source": "https://karchives.com/stayc/",
+      "source": "https://www.highup-ent.com/en/stayc/",
       "deceased": false
     },
     "member-stayc-isa": {
       "birth": "2002-01-23",
-      "source": "https://karchives.com/stayc/",
+      "source": "https://www.highup-ent.com/en/stayc/",
       "deceased": false
     },
     "member-stayc-seeun": {
       "birth": "2003-06-14",
-      "source": "https://karchives.com/stayc/",
+      "source": "https://www.highup-ent.com/en/stayc/",
       "deceased": false
     },
     "member-stayc-yoon": {
       "birth": "2004-04-14",
-      "source": "https://karchives.com/stayc/",
+      "source": "https://www.highup-ent.com/en/stayc/",
       "deceased": false
     },
     "member-stayc-j": {
       "birth": "2004-12-09",
-      "source": "https://karchives.com/stayc/",
+      "source": "https://www.highup-ent.com/en/stayc/",
       "deceased": false
     },
     "member-rocket-punch-juri": {
@@ -6464,6 +6464,41 @@
       "birth": "1977-12-31",
       "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=232885&id=&lang=j&menu_cate=artist&page=73",
       "deceased": false
+    },
+    "member-unb-euijin": {
+      "birth": "1990-02-15",
+      "source": "https://unb-official.jp/profile/",
+      "deceased": false
+    },
+    "member-unb-daewon": {
+      "birth": "1992-03-17",
+      "source": "https://unb-official.jp/profile/",
+      "deceased": false
+    },
+    "member-unb-marco": {
+      "birth": "1993-05-11",
+      "source": "https://unb-official.jp/profile/",
+      "deceased": false
+    },
+    "member-unb-hojung": {
+      "birth": "1994-10-20",
+      "source": "https://unb-official.jp/profile/",
+      "deceased": false
+    },
+    "member-unb-hansol": {
+      "birth": "1994-11-21",
+      "source": "https://unb-official.jp/profile/",
+      "deceased": false
+    },
+    "member-unb-gijung": {
+      "birth": "2001-01-24",
+      "source": "https://unb-official.jp/profile/",
+      "deceased": false
+    },
+    "member-unb-feeldog": {
+      "birth": "1992-02-26",
+      "source": "https://kpopping.com/profiles/idol/Feeldog",
+      "deceased": false
     }
   },
   "groups": {
@@ -7627,16 +7662,14 @@
       "label": "官方公开阵容（历史成员另列）"
     },
     "artist-un": {
-      "ids": [
-        "member-un-jeonghoon",
-        "member-un-jungwon"
-      ],
+      "ids": [],
       "allIds": [
         "member-un-jeonghoon",
         "member-un-jungwon"
       ],
-      "label": "历史二人阵容（2006年解散）",
-      "total": 2
+      "total": 0,
+      "label": "历史二人阵容；2005-09-26官方宣布解散",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=162471&id=&lang=e&menu_cate=enternews"
     },
     "artist-wayf-boys": {
       "ids": [
@@ -9035,22 +9068,57 @@
       "label": "官方公开阵容（历史成员另列）"
     },
     "artist-splayit": {
-      "ids": [],
-      "label": "当前完整阵容及成员生日仍待核",
-      "total": 0,
-      "allIds": []
+      "ids": [
+        "member-splayit-yoonchan",
+        "member-splayit-eunbin",
+        "member-splayit-kyunguk",
+        "member-splayit-aydn",
+        "member-splayit-eunchan"
+      ],
+      "total": 5,
+      "allIds": [
+        "member-splayit-yoonchan",
+        "member-splayit-eunbin",
+        "member-splayit-kyunguk",
+        "member-splayit-aydn",
+        "member-splayit-eunchan"
+      ],
+      "label": "Kakao官方五人乐队阵容；生日仍待核",
+      "source": "https://newsroom.kakaoent.com/news/kakao-entertainments-rookie-artists-takes-global-stage/"
     },
     "artist-ss501": {
       "ids": [],
-      "label": "当前完整阵容及成员生日仍待核",
       "total": 0,
-      "allIds": []
+      "allIds": [
+        "member-ss501-kim-hyun-joong",
+        "member-ss501-heo-young-saeng",
+        "member-ss501-kim-kyu-jong",
+        "member-ss501-park-jung-min",
+        "member-ss501-kim-hyung-jun"
+      ],
+      "label": "原始五人；近期活动为三人FIVE O ONE企划，未确认五人现役",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=233225&id=&lang=e&menu_cate=artist&page=212"
     },
     "artist-stayc": {
-      "ids": [],
-      "label": "当前完整阵容及成员生日仍待核",
-      "total": 0,
-      "allIds": []
+      "ids": [
+        "member-stayc-sumin",
+        "member-stayc-sieun",
+        "member-stayc-isa",
+        "member-stayc-seeun",
+        "member-stayc-yoon",
+        "member-stayc-j"
+      ],
+      "total": 6,
+      "allIds": [
+        "member-stayc-sumin",
+        "member-stayc-sieun",
+        "member-stayc-isa",
+        "member-stayc-seeun",
+        "member-stayc-yoon",
+        "member-stayc-j"
+      ],
+      "label": "官方六人现役阵容",
+      "source": "https://www.highup-ent.com/en/stayc/"
     },
     "artist-stray-kids": {
       "ids": [
@@ -10220,9 +10288,21 @@
     },
     "artist-jewelry": {
       "ids": [],
-      "label": "当前完整阵容及成员生日仍待核",
       "total": 0,
-      "allIds": []
+      "allIds": [
+        "member-jewelry-eunjung",
+        "member-jewelry-jooyeon",
+        "member-jewelry-jungah",
+        "member-jewelry-jihyun",
+        "member-jewelry-yoojin",
+        "member-jewelry-eunmi",
+        "member-jewelry-minah",
+        "member-jewelry-inyoung",
+        "member-jewelry-yewon",
+        "member-jewelry-semi"
+      ],
+      "label": "历史成员；2015团体解散，不计当前平均年龄",
+      "source": "https://www.soompi.com/article/688105wpp/breakup-of-girl-jewelry-confirmed"
     },
     "artist-cool": {
       "ids": [
@@ -10256,9 +10336,16 @@
     },
     "artist-nrg": {
       "ids": [],
-      "label": "当前完整阵容及成员生日仍待核",
       "total": 0,
-      "allIds": []
+      "allIds": [
+        "member-nrg-sungjin",
+        "member-nrg-myunghoon",
+        "member-nrg-yoomin",
+        "member-nrg-sunghoon",
+        "member-nrg-hwansung"
+      ],
+      "label": "历史五人；2000四人，2005后及2017回归三人；不计当前平均年龄",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_code=music_artist&board_seq=232602&id=&lang=e&menu_cate=artist&page=96"
     },
     "artist-ttma": {
       "ids": [
@@ -11403,6 +11490,30 @@
       ],
       "total": 6,
       "label": "官方公开阵容（历史成员另列）"
+    },
+    "artist-unb": {
+      "ids": [
+        "member-unb-euijin",
+        "member-unb-daewon",
+        "member-unb-marco",
+        "member-unb-hojung",
+        "member-unb-hansol",
+        "member-unb-gijung"
+      ],
+      "allIds": [
+        "member-unb-euijin",
+        "member-unb-daewon",
+        "member-unb-marco",
+        "member-unb-hojung",
+        "member-unb-hansol",
+        "member-unb-gijung",
+        "member-unb-feeldog",
+        "member-ukiss-lee-jun-young",
+        "member-a-c-e-yuchan"
+      ],
+      "total": 6,
+      "label": "2026年官方公布六人重聚阵容，原2018九人另列；不代表永久团籍",
+      "source": "https://unb-official.jp/profile/"
     }
   },
   "conflicts": []
