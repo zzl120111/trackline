@@ -10,3 +10,18 @@ function draw(){host.replaceChildren();for(const [f,base,active] of [['follow','
 
 // Keep the calendar on the canonical GitHub site when former custom-domain redirects were cached.
 if(typeof document.querySelectorAll==='function')for(const a of document.querySelectorAll('header.top nav a'))if(a.textContent.trim()==='月历')a.setAttribute('href',"https://zzl120111.github.io/trackline/calendar.html?tlroute=20261223-0152");
+
+// Group roster precedes release sections, including dynamically generated project units.
+if(/^artist-/.test(location.pathname.split('/').pop()||'')){
+ const main=document.querySelector('main');
+ if(main){
+  const arrange=()=>{
+   const sections=Array.from(main.children).filter(x=>x.tagName==='SECTION');
+   const title=x=>x.querySelector('h2')?.textContent?.trim()||'';
+   const release=sections.find(x=>x.id==='artist-releases'||/^(发行与曲目|发行资料|早期活动或发行)$/.test(title(x)));
+   if(!release)return;
+   for(const x of sections.filter(x=>title(x).includes('成员档案')))if(sections.indexOf(x)>sections.indexOf(release))main.insertBefore(x,release);
+  };
+  arrange();new MutationObserver(arrange).observe(main,{childList:true});
+ }
+}

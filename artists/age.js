@@ -19,8 +19,8 @@
  }
  function average(records,roster,on){
   if(!roster)return null;
-  const ids=[...new Set(roster.ids??[])], nums=ids.map(i=>records[i]?.deceased?null:whole(records[i],on)).filter(Number.isFinite);
-  const total=Math.max(ids.length,Number(roster.total)||0);
+  const all=[...new Set(roster.ids??[])], ids=all.filter(i=>!records[i]?.deceased), nums=ids.map(i=>whole(records[i],on)).filter(Number.isFinite);
+  const total=Math.max(ids.length,(Number(roster.total)||0)-(all.length-ids.length));
   return {count:nums.length,total,value:nums.length?nums.reduce((a,b)=>a+b,0)/nums.length:null,label:roster.label};
  }
  window.TracklineAge={age,whole,average};
@@ -36,7 +36,7 @@
   const p=db.people[path], roster=db.groups[path], top=root.querySelector('h1');
   if(top&&!root.querySelector('[data-age-summary]')){
    if(p){
-    const v=whole(p,now),text=p.deceased?(v===null?'享年资料待核':v+' 岁（享年）'):(v===null?'年龄待核':v+' 周岁');
+    const v=whole(p,now),text=p.deceased?(v===null?'已故 · 享年资料待核':'已故 · 享年 '+v+' 岁'):(v===null?'年龄待核':v+' 周岁');
     let e=row('生日 / 年龄',p.birth+' · '+text);
     if(p.source&&/^https:\/\//.test(p.source)){const a=document.createElement('a');a.href=p.source;a.target='_blank';a.rel='noopener noreferrer';a.textContent=' · 出处';e.append(a);}
     top.after(e);
@@ -55,12 +55,12 @@
    const section=li.closest('section'),heading=section?.querySelector('h2')?.textContent??'';
    if(!heading.includes('成员'))continue;
    const value=whole(member,now);
-   if(value===null)continue;
-   const small=document.createElement('small');small.dataset.ageMember='true';small.className='muted';small.textContent=' · '+(member.deceased?'享年 '+value+' 岁':value+' 周岁');li.append(small);
+   if(value===null&&!member.deceased)continue;
+   const small=document.createElement('small');small.dataset.ageMember='true';small.className='muted';small.textContent=' · '+(member.deceased?'已故 · '+(value===null?'享年待核':'享年 '+value+' 岁'):value+' 周岁');li.append(small);
   }
  }
  function schedule(){if(queued)return;queued=true;queueMicrotask(()=>{queued=false;draw()});}
- fetch('ages.json?v=20261222-age1',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('ages');return r.json()}).then(x=>{db=x;draw();new MutationObserver(schedule).observe(root,{childList:true,subtree:true})}).catch(()=>{});
+ fetch('ages.json?v=20261224-0200',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('ages');return r.json()}).then(x=>{db=x;draw();new MutationObserver(schedule).observe(root,{childList:true,subtree:true})}).catch(()=>{});
  window.addEventListener('pageshow',draw);window.addEventListener('focus',draw);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)draw()});
  setInterval(draw,60000);

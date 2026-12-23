@@ -59,7 +59,7 @@
  };
 })();
 
-;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261223-0152";s.defer=true;document.head.append(s)})();
+;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261224-0200";s.defer=true;document.head.append(s)})();
 
 ;(()=>{if(typeof document==='undefined'||!document.createElement||!document.head||window.TracklineCanonicalRoute)return;const q=document.createElement('script');q.src="https://zzl120111.github.io/trackline/route-guard.js?v=20261223-0152";q.async=false;document.head.append(q)})();
 

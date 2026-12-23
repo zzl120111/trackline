@@ -32,13 +32,13 @@ def counts(root):
  maps={}
  for x,y,z,v in md.get('releases',[]):
   maps.setdefault((x,norm(y),None if z is None else norm(z)),[]).append(v)
- rp=rt=full=pc=tc=0
+ rp=rt=full=pc=tc=explicit=0
  for file in (root/'releases').glob('*.json'):
   album=json.loads(file.read_text());rs=album.get('releases',[])
   freq={}
   for r in rs:freq[norm(r.get('title'))]=freq.get(norm(r.get('title')),0)+1
   for r in rs:
-   rp+=1; tracks=r.get('tracks',[]);rt+=len(tracks);full+=int(r.get('full') is True);n=norm(r.get('title'));amb=freq[n]>1
+   rp+=1; tracks=r.get('tracks',[]);rt+=len(tracks);full+=int(r.get('full') is True);explicit+=int(r.get('full') is True and isinstance(r.get('catalogCount'),int) and r['catalogCount']>0 and r['catalogCount']==len(tracks));n=norm(r.get('title'));amb=freq[n]>1
    def meta(track):
     return next((m for m in maps.get((file.stem,n,track),[]) if not amb or m.get('cover',{}).get('source')==r.get('source') or m.get('editionSource')==r.get('source')), {})
    c=r.get('cover') or meta(None).get('cover')
@@ -67,7 +67,9 @@ def counts(root):
    q=m[1];qtext=re.sub(r'<[^>]*>','',q)
    return bool(qtext.strip() and '<a ' in q and not re.search(r'待核|未核|未知|未公开|无明确|不明确|无官方|未确认',qtext))
   nat+=field(r'国籍(?:\s*[/／]\s*地区)?');pos+=field('团内定位|团内担当')
- return dict(memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),releaseCovers=pc,trackCovers=tc)
+ member_index=json.loads((root/'artists/member-catalogs.json').read_text()).get('members',{})
+ unresolved=sum(not (root/'releases'/(member_index.get(k,k)+'.json')).exists() for k in members)
+ return dict(explicitExpectedCountMatch=explicit,memberCatalogUnresolved=unresolved,memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),releaseCovers=pc,trackCovers=tc)
 def parse_time(v):return datetime.fromisoformat(v.replace('Z','+00:00'))
 def build(root,state,old):
  current={'at':state['publishedAt'],'source':state['sourceCommit'],'sourceKind':state.get('sourceKind','snapshot'),'counts':counts(root)}
