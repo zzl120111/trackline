@@ -113,7 +113,16 @@
           "routeId": "t9fe0aeb0c176c3ba04ef"
         }
       ],
-      "routeId": "e0e6c8b47b361c9ee183c"
+      "routeId": "e0e6c8b47b361c9ee183c",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/7b/76/fc7b765a-7264-2ca2-5714-f9a131a18a48/5368.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/1463773583",
+        "title": "School Byeolgok",
+        "w": 100,
+        "h": 100,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     },
     {
       "title": "Welcome To The Sechskies Land",
@@ -310,7 +319,16 @@
         "source": "https://music.apple.com/us/album/1397155288",
         "licensee": "Kakao M Corp."
       },
-      "routeId": "e47b286990a7c3cf76183"
+      "routeId": "e47b286990a7c3cf76183",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025fb2c058bd967b3c2a5a4ed9",
+        "source": "https://open.spotify.com/album/34MZoibtbiSndywYTeCiHm",
+        "title": "Welcome To The Sechskies Land",
+        "w": 300,
+        "h": 300,
+        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+      }
     },
     {
       "title": "Alibaba And The 40 Thieves OST",
@@ -605,7 +623,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/road-fighter/1463773408"
+      ]
     },
     {
       "title": "Special",
@@ -1154,7 +1175,18 @@
         "source": "https://music.apple.com/us/album/1397154741",
         "licensee": "Kakao M Corp."
       },
-      "routeId": "e555e06efcd1b41312004"
+      "routeId": "e555e06efcd1b41312004",
+      "alternateSources": [
+        "https://music.apple.com/us/album/blue-note/1397154741"
+      ],
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/94/02/1094029d-7298-ec51-9a26-bd774b371c68/cover-_Blue_Note.jpg/100x100bb.jpg",
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/blue-note/1397154741",
+        "title": "Blue Note",
+        "w": 100,
+        "h": 100
+      }
     },
     {
       "title": "THREE WORDS",
@@ -1179,7 +1211,18 @@
         "name": "YG Entertainment",
         "source": "https://music.apple.com/us/album/1311248780"
       },
-      "routeId": "edb3ee93ed9bbef6352cc"
+      "routeId": "edb3ee93ed9bbef6352cc",
+      "alternateSources": [
+        "https://music.apple.com/us/album/three-words-single/1311248780"
+      ],
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/a6/8d/d1a68d8c-744f-7b35-76b3-d16346a7857e/DIGITAL_SINGLE_COVER_4000.jpg/100x100bb.jpg",
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/three-words-single/1311248780",
+        "title": "THREE WORDS",
+        "w": 100,
+        "h": 100
+      }
     },
     {
       "title": "2016 Re-ALBUM",
@@ -1519,7 +1562,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/the-20th-anniversary/1231323259"
+      ]
     },
     {
       "title": "ANOTHER LIGHT",
@@ -1686,7 +1732,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/all-for-you/1495944224"
+      ]
     },
     {
       "title": "DON'T LOOK BACK",
@@ -1711,7 +1760,252 @@
         "name": "YG Entertainment",
         "source": "https://music.apple.com/us/album/1551266308"
       },
-      "routeId": "e357cb38fc3b9cd74997b"
+      "routeId": "e357cb38fc3b9cd74997b",
+      "alternateSources": [
+        "https://music.apple.com/us/album/dont-look-back-single/1551266308"
+      ],
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/83/fa/7c83faaf-7b72-62e6-70bd-471b6189fcdb/Cover.jpg/100x100bb.jpg",
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/dont-look-back-single/1551266308",
+        "title": "DON'T LOOK BACK",
+        "w": 100,
+        "h": 100
+      }
+    },
+    {
+      "title": "Alibaba and the 40 Thieves (Original Soundtrack)",
+      "date": "1998-07-08",
+      "type": "ost",
+      "source": "https://music.apple.com/us/album/alibaba-and-the-40-thieves-original-soundtrack/1463772931",
+      "credit": "SECHSKIES",
+      "full": true,
+      "tracks": [
+        {
+          "title": "A Promise of Millennia",
+          "credit": "SECHSKIES",
+          "number": 1,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772932",
+          "routeId": "tbc1fb93f3689fd5d70ff"
+        },
+        {
+          "title": "Brothers Are So Different",
+          "credit": "SECHSKIES",
+          "number": 2,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772933",
+          "routeId": "ta7b8238e7e22f37c42d9"
+        },
+        {
+          "title": "My Love",
+          "credit": "SECHSKIES",
+          "number": 3,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772934",
+          "routeId": "t76210bf6802f2c75e3e0"
+        },
+        {
+          "title": "Mysterious Desert Country",
+          "credit": "SECHSKIES",
+          "number": 4,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772935",
+          "routeId": "tf489b0498de2a182a1ea"
+        },
+        {
+          "title": "Prudent Alibaba",
+          "credit": "SECHSKIES",
+          "number": 5,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772936",
+          "routeId": "t7e8f4ab7c0daf10d9629"
+        },
+        {
+          "title": "We Are a Pleasant Arabia Thief",
+          "credit": "SECHSKIES",
+          "number": 6,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772937",
+          "routeId": "t9ba674ee4b6491fde989"
+        },
+        {
+          "title": "I'm a Sick Aunt",
+          "credit": "SECHSKIES",
+          "number": 7,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772938",
+          "routeId": "t2cbb6a8b3efefadab3df"
+        },
+        {
+          "title": "Guardian of Ryan Sword",
+          "credit": "SECHSKIES",
+          "number": 8,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772939",
+          "routeId": "t41b29501ba5128622500"
+        },
+        {
+          "title": "A Promise of Millennia 2",
+          "credit": "SECHSKIES",
+          "number": 9,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772940",
+          "routeId": "t66d9808c6d646be889a9"
+        },
+        {
+          "title": "Lamp Fairy",
+          "credit": "SECHSKIES",
+          "number": 10,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772941",
+          "routeId": "t98d831d872f652d4e1f3"
+        },
+        {
+          "title": "Catch the Intruder",
+          "credit": "SECHSKIES",
+          "number": 11,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772942",
+          "routeId": "t8eadce7d5e8526b3fe75"
+        },
+        {
+          "title": "Greed Makes Angry",
+          "credit": "SECHSKIES",
+          "number": 12,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772943",
+          "routeId": "tcca4bd9e69442f4d1898"
+        },
+        {
+          "title": "A Joy of Happiness",
+          "credit": "SECHSKIES",
+          "number": 13,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1463772944",
+          "routeId": "ta87527703e11bcfde76d"
+        }
+      ],
+      "typeSource": "https://music.apple.com/us/album/alibaba-and-the-40-thieves-original-soundtrack/1463772931",
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/48/6b/3f/486b3f8a-b51e-6f25-d800-52172f6b6bca/8020779.jpg/100x100bb.jpg",
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/alibaba-and-the-40-thieves-original-soundtrack/1463772931",
+        "w": 100,
+        "h": 100,
+        "title": "Alibaba and the 40 Thieves (Original Soundtrack)"
+      },
+      "routeId": "e177e2ada44e999d2be9e"
+    },
+    {
+      "title": "THE 20TH ANNIVERSARY (Japan Edition)",
+      "date": "2017-07-19",
+      "type": "album",
+      "source": "https://music.apple.com/jp/album/the-20th-anniversary-japan-edition/1829379720",
+      "credit": "SECHSKIES",
+      "full": true,
+      "tracks": [
+        {
+          "title": "BE WELL (Japanese Version)",
+          "credit": "SECHSKIES",
+          "number": 1,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379721",
+          "routeId": "t40a2b420bdef2e2d6b7f"
+        },
+        {
+          "title": "SAD SONG (Japanese Version)",
+          "credit": "SECHSKIES",
+          "number": 2,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379722",
+          "routeId": "t11f9582fd6a05f9923da"
+        },
+        {
+          "title": "THREE WORDS (Japanese Version)",
+          "credit": "SECHSKIES",
+          "number": 3,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379723",
+          "routeId": "te5a13f0a73c65a8a5b80"
+        },
+        {
+          "title": "HEARTBREAK",
+          "credit": "SECHSKIES",
+          "number": 4,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379724",
+          "routeId": "t1ee9061c39dc8b18c5c7"
+        },
+        {
+          "title": "RECKLESS LOVE",
+          "credit": "SECHSKIES",
+          "number": 5,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379725",
+          "routeId": "t7e65be67f9dfcd3231b2"
+        },
+        {
+          "title": "SAY",
+          "credit": "SECHSKIES",
+          "number": 6,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379726",
+          "routeId": "tf45e94649564cb3a5540"
+        },
+        {
+          "title": "FAREWELL",
+          "credit": "SECHSKIES",
+          "number": 7,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379727",
+          "routeId": "taf6c9aa0d4301c0dd7f9"
+        },
+        {
+          "title": "COME TO ME BABY",
+          "credit": "SECHSKIES",
+          "number": 8,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379728",
+          "routeId": "t339accf179fe77de8440"
+        },
+        {
+          "title": "BAD GIRL",
+          "credit": "SECHSKIES",
+          "number": 9,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379729",
+          "routeId": "t115018eb8473707e6134"
+        },
+        {
+          "title": "DEAR LOVE",
+          "credit": "SECHSKIES",
+          "number": 10,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379730",
+          "routeId": "tdb654a5e494cbafcc46d"
+        },
+        {
+          "title": "TOGETHER FOREVER",
+          "credit": "SECHSKIES",
+          "number": 11,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1829379731",
+          "routeId": "t31f8765136050342ed95"
+        }
+      ],
+      "typeSource": "https://music.apple.com/jp/album/the-20th-anniversary-japan-edition/1829379720",
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/80/ea/7980ea43-8f79-f061-a9ea-9c1010acd5fd/4945817821553_cover.jpg/100x100bb.jpg",
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/jp/album/the-20th-anniversary-japan-edition/1829379720",
+        "w": 100,
+        "h": 99,
+        "title": "THE 20TH ANNIVERSARY (Japan Edition)"
+      },
+      "routeId": "edfe71677f104a3643c0f"
     }
   ],
   "routeHistory": [

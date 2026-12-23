@@ -109,7 +109,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/1574481478"
+      ]
     },
     {
       "title": "Extreme Happiness",
@@ -242,7 +245,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/1448656190"
+      ]
     },
     {
       "title": "United N-Generation",
@@ -434,7 +440,20 @@
           "routeId": "t7b85d10993f6c01ac62a"
         }
       ],
-      "routeId": "e542c62aed2471bf72f99"
+      "routeId": "e542c62aed2471bf72f99",
+      "alternateSources": [
+        "https://open.spotify.com/album/3NH17WsgFpPm10ZKT9ngxg",
+        "https://music.apple.com/us/album/767247725",
+        "https://music.apple.com/us/album/1760725005"
+      ],
+      "cover": {
+        "url": "https://i.scdn.co/image/ab67616d0000b27399df8885f73749e3906b2274",
+        "source": "https://open.spotify.com/album/3NH17WsgFpPm10ZKT9ngxg",
+        "provider": "Spotify",
+        "title": "Seventy Five Centimeter",
+        "w": 573,
+        "h": 640
+      }
     },
     {
       "title": "Reunion",
@@ -550,7 +569,16 @@
           "routeId": "t943d3ad446aa588494bd"
         }
       ],
-      "routeId": "ea8d997acf7d66e945e62"
+      "routeId": "ea8d997acf7d66e945e62",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/000/34/995/34995_500.jpg",
+        "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+        "title": "Reunion",
+        "w": 500,
+        "h": 500,
+        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。"
+      }
     },
     {
       "title": "Sweet & Strong",
@@ -674,7 +702,18 @@
           "routeId": "tbc6ec6be22d7bb492759"
         }
       ],
-      "routeId": "e39ad0e5896e98caf6221"
+      "routeId": "e39ad0e5896e98caf6221",
+      "alternateSources": [
+        "https://music.apple.com/us/album/1641060071"
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4c/75/52/4c7552be-3803-5794-ebeb-e4332a4db5c7/888618203163_Cover.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/1641060071",
+        "title": "Sweet & Strong",
+        "w": 100,
+        "h": 100
+      }
     },
     {
       "title": "Good Bye & Best",
@@ -798,7 +837,16 @@
           "routeId": "t026ab4ea855c7bc4b6f8"
         }
       ],
-      "routeId": "e67a13bfffeca57052b32"
+      "routeId": "e67a13bfffeca57052b32",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/d7/bd/7dd7bd67-25a2-3ce2-3eb2-6d0cf9492ffb/8806163354729.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/good-bye-bset/1760730472",
+        "title": "Good Bye & Best",
+        "w": 100,
+        "h": 100,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     }
   ],
   "routeHistory": [

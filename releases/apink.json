@@ -1694,7 +1694,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/percent-ep/1448673029"
+      ]
     },
     {
       "title": "Everybody Ready?",
@@ -1731,7 +1734,10 @@
         "provider": "Spotify",
         "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F4ugj6MeOnLSxM3Hq1pUbNa"
       },
-      "routeId": "e1f99763947e91f840254"
+      "routeId": "e1f99763947e91f840254",
+      "alternateSources": [
+        "https://music.apple.com/us/album/everybody-ready-single/1460380805"
+      ]
     },
     {
       "title": "LOOK",
@@ -1816,7 +1822,10 @@
         "provider": "Spotify",
         "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F49NKBZDb92AQlMFypkZRTF"
       },
-      "routeId": "e10f89156d507c71d772d"
+      "routeId": "e10f89156d507c71d772d",
+      "alternateSources": [
+        "https://music.apple.com/us/album/look/1507748380"
+      ]
     },
     {
       "title": "Thank you",
@@ -1970,7 +1979,10 @@
         "provider": "Spotify",
         "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F6GeYzOIumBxJ4iF41J3KXM"
       },
-      "routeId": "e32b24369891169eda04c"
+      "routeId": "e32b24369891169eda04c",
+      "alternateSources": [
+        "https://music.apple.com/us/album/horn/1609044867"
+      ]
     },
     {
       "title": "I want you to be happy",
@@ -2068,7 +2080,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/self-ep/1680089882"
+      ]
     },
     {
       "title": "PINK CHRISTMAS",
@@ -2097,7 +2112,10 @@
         "provider": "Spotify",
         "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F2dKFIjEOW7xpBbr7DUtn6Z"
       },
-      "routeId": "e39ba25fe1b021ef763d8"
+      "routeId": "e39ba25fe1b021ef763d8",
+      "alternateSources": [
+        "https://music.apple.com/us/album/pink-christmas-single/1719945691"
+      ]
     },
     {
       "title": "Wait Me There",
@@ -2232,7 +2250,10 @@
         "provider": "Spotify",
         "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0ILAggqgXT6X1DCOhVuPNJ"
       },
-      "routeId": "e816da0a7d6e58eb8106e"
+      "routeId": "e816da0a7d6e58eb8106e",
+      "alternateSources": [
+        "https://music.apple.com/us/album/re-love-ep/1862911444"
+      ]
     },
     {
       "title": "15th Season",
@@ -2261,7 +2282,10 @@
         "provider": "Spotify",
         "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F7yKGGrHaKCKAyGQDS8obhI"
       },
-      "routeId": "ee015f73934566b1f32f1"
+      "routeId": "ee015f73934566b1f32f1",
+      "alternateSources": [
+        "https://music.apple.com/us/album/15th-season-single/1893888947"
+      ]
     },
     {
       "title": "NoNoNo (日本单曲版)",
@@ -2351,7 +2375,18 @@
         }
       ],
       "version": "日本官方发行目录版本",
-      "routeId": "ea3bb7565008d4397b185"
+      "routeId": "ea3bb7565008d4397b185",
+      "alternateSources": [
+        "https://music.apple.com/jp/album/mr-chu-on-stage-japanese-version-ep/1445176105"
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/d4/f9/7ed4f984-f65b-4606-4418-920dd630786c/00600406565969.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/mr-chu-on-stage-japanese-version-ep/1445176105",
+        "title": "Mr.Chu (日本单曲版)",
+        "w": 100,
+        "h": 100
+      }
     },
     {
       "title": "LUV (日本单曲版)",
@@ -2587,7 +2622,18 @@
         }
       ],
       "version": "日本官方发行目录版本",
-      "routeId": "ea701651dffd32a7f876f"
+      "routeId": "ea701651dffd32a7f876f",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ef/b7/92/efb792c6-31f8-34e6-d201-7bd7d0d4645e/00600406692320.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/brand-new-days-ep/1445055701",
+        "w": 100,
+        "h": 100,
+        "title": "Brand New Days"
+      },
+      "alternateSources": [
+        "https://music.apple.com/jp/album/brand-new-days-ep/1445055701"
+      ]
     },
     {
       "title": "サマータイム!",
@@ -2632,7 +2678,18 @@
         }
       ],
       "version": "日本官方发行目录版本",
-      "routeId": "eaa334f2e6a04dec9dd34"
+      "routeId": "eaa334f2e6a04dec9dd34",
+      "alternateSources": [
+        "https://music.apple.com/jp/album/summer-time-ep/1444898815"
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fb/21/0c/fb210c0b-184c-c40f-d6b3-732eba776ae3/00600406786579.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/summer-time-ep/1444898815",
+        "title": "サマータイム!",
+        "w": 100,
+        "h": 100
+      }
     },
     {
       "title": "Dear (CD版)",
@@ -2850,7 +2907,18 @@
         }
       ],
       "version": "日本官方发行目录版本",
-      "routeId": "e463d8e31f2ae712d6da3"
+      "routeId": "e463d8e31f2ae712d6da3",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/99/59/99/995999cd-f6cb-b743-73d1-e0c8df7e7746/00602557336573.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/pink-doll/1443180502",
+        "w": 100,
+        "h": 100,
+        "title": "Pink Doll"
+      },
+      "alternateSources": [
+        "https://music.apple.com/jp/album/pink-doll/1443180502"
+      ]
     },
     {
       "title": "Bye Bye",
@@ -2895,7 +2963,18 @@
         }
       ],
       "version": "日本官方发行目录版本",
-      "routeId": "eb9d455fcf0d736b7b14b"
+      "routeId": "eb9d455fcf0d736b7b14b",
+      "alternateSources": [
+        "https://music.apple.com/jp/album/bye-bye-papipupe-pon-ep/1444896186"
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3f/c2/1c/3fc21c96-c622-0ad2-9051-60ff99b8a2d9/00602557529197.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/bye-bye-papipupe-pon-ep/1444896186",
+        "title": "Bye Bye",
+        "w": 100,
+        "h": 100
+      }
     },
     {
       "title": "もっと GO! GO!",
@@ -2940,7 +3019,18 @@
         }
       ],
       "version": "日本官方发行目录版本",
-      "routeId": "ecabb70214f50077c68bd"
+      "routeId": "ecabb70214f50077c68bd",
+      "alternateSources": [
+        "https://music.apple.com/jp/album/motto-go-go-ep/1444615411"
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/46/ee/7e/46ee7ea9-bbde-7e47-fc98-d9a125a6b759/00602557818376.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/motto-go-go-ep/1444615411",
+        "title": "もっと GO! GO!",
+        "w": 100,
+        "h": 100
+      }
     },
     {
       "title": "Orion",
@@ -2985,7 +3075,18 @@
         }
       ],
       "version": "日本官方发行目录版本",
-      "routeId": "eeae78f6f06dad2f3c338"
+      "routeId": "eeae78f6f06dad2f3c338",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c0/b1/97/c0b19702-3eff-5b54-f3aa-5ee91d6c99af/00602567081159.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/orion-ep/1444845786",
+        "w": 100,
+        "h": 100,
+        "title": "Orion"
+      },
+      "alternateSources": [
+        "https://music.apple.com/jp/album/orion-ep/1444845786"
+      ]
     },
     {
       "title": "APINK SINGLE COLLECTION",
@@ -3121,7 +3222,350 @@
           "routeId": "teff63065b5464f8935ce"
         }
       ],
-      "routeId": "e5d3e88505643011caec2"
+      "routeId": "e5d3e88505643011caec2",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d25969f2ba33dd60565dd6ef",
+        "source": "https://open.spotify.com/album/1BNyLtvQCyyCYSUAaLnElz",
+        "title": "‘PLAN A’ THIRD EPISODE",
+        "w": 300,
+        "h": 300,
+        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+      }
+    },
+    {
+      "title": "Protect the Boss (Original Soundtrack) Part.1",
+      "date": "2011-08-03",
+      "type": "single",
+      "credit": "Apink",
+      "source": "https://music.apple.com/us/album/protect-the-boss-original-soundtrack-part-1-single/1860761409",
+      "typeSource": "https://music.apple.com/us/album/protect-the-boss-original-soundtrack-part-1-single/1860761409",
+      "full": true,
+      "collectionId": 1860761409,
+      "region": "us",
+      "tracks": [
+        {
+          "title": "Let Us Just Love",
+          "credit": "Apink",
+          "number": 1,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1860761410",
+          "trackId": 1860761410,
+          "routeId": "t945678286bccf12ea4c4"
+        },
+        {
+          "title": "Let Us Just Love (Instrumental)",
+          "credit": "Apink",
+          "number": 2,
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1860761411",
+          "trackId": 1860761411,
+          "routeId": "tb979f3b084abef74531e"
+        }
+      ],
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/da/9e/6fda9e47-0a9e-e27b-158f-a9704d9cc7f2/191953491295.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/protect-the-boss-original-soundtrack-part-1-single/1860761409",
+        "w": 100,
+        "h": 100,
+        "title": "Protect the Boss (Original Soundtrack) Part.1"
+      },
+      "routeId": "e5a125a3fcda1e774a371"
+    },
+    {
+      "title": "Pink Stories",
+      "date": "2017-12-27",
+      "type": "album",
+      "credit": "Apink",
+      "source": "https://music.apple.com/jp/album/pink-stories/1443151245",
+      "typeSource": "https://music.apple.com/jp/album/pink-stories/1443151245",
+      "full": true,
+      "collectionId": 1443151245,
+      "region": "jp",
+      "tracks": [
+        {
+          "title": "Hello Hello",
+          "credit": "Apink",
+          "number": 1,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151251",
+          "trackId": 1443151251,
+          "routeId": "t571a67e36e101e205fc7"
+        },
+        {
+          "title": "Bye Bye",
+          "credit": "Apink",
+          "number": 2,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151254",
+          "trackId": 1443151254,
+          "routeId": "tda23f8942c48dfe76b8f"
+        },
+        {
+          "title": "Rainbow",
+          "credit": "Apink",
+          "number": 3,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151258",
+          "trackId": 1443151258,
+          "routeId": "t7de899a439f8ded1d4ee"
+        },
+        {
+          "title": "Darling",
+          "credit": "Apink",
+          "number": 4,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151260",
+          "trackId": 1443151260,
+          "routeId": "t8babeb55f1e88b2d2777"
+        },
+        {
+          "title": "ぱぴぷぺPON!",
+          "credit": "Apink",
+          "number": 5,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151263",
+          "trackId": 1443151263,
+          "routeId": "t13271d67152fad926620"
+        },
+        {
+          "title": "もっとGO!GO!",
+          "credit": "Apink",
+          "number": 6,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151266",
+          "trackId": 1443151266,
+          "routeId": "ta9940c987a61eac03682"
+        },
+        {
+          "title": "Love Shoot!",
+          "credit": "Apink",
+          "number": 7,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151269",
+          "trackId": 1443151269,
+          "routeId": "td6e2c4acbf974e53f7e2"
+        },
+        {
+          "title": "ダリア",
+          "credit": "Apink",
+          "number": 8,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151391",
+          "trackId": 1443151391,
+          "routeId": "t2c21f6757131cdd0ba1a"
+        },
+        {
+          "title": "I'm in Love",
+          "credit": "Apink",
+          "number": 9,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151394",
+          "trackId": 1443151394,
+          "routeId": "tc0bb534951a8a2d9dbe0"
+        },
+        {
+          "title": "Love Forever",
+          "credit": "Apink",
+          "number": 10,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151399",
+          "trackId": 1443151399,
+          "routeId": "t48aba855efa4388c6ba3"
+        },
+        {
+          "title": "Orion",
+          "credit": "Apink",
+          "number": 11,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151400",
+          "trackId": 1443151400,
+          "routeId": "tbcc2b69ee49028082a60"
+        },
+        {
+          "title": "Happy Ending",
+          "credit": "Apink",
+          "number": 12,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1443151402",
+          "trackId": 1443151402,
+          "routeId": "t823c9a669e86c3acc1f8"
+        }
+      ],
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/10/1f/d9101f63-de6c-ef26-9a20-08d55fdace21/00602567296652.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/pink-stories/1443151245",
+        "w": 100,
+        "h": 100,
+        "title": "Pink Stories"
+      },
+      "alternateSources": [
+        "https://www.universal-music.co.jp/apink/products/upch-20478/"
+      ],
+      "routeId": "e0a25d823a962bc80fcbd"
+    },
+    {
+      "title": "NoNoNo",
+      "date": "2014-10-22",
+      "type": "ep",
+      "credit": "Apink",
+      "source": "https://music.apple.com/jp/album/nonono-ep/1445141164",
+      "typeSource": "https://music.apple.com/jp/album/nonono-ep/1445141164",
+      "full": true,
+      "collectionId": 1445141164,
+      "region": "jp",
+      "tracks": [
+        {
+          "title": "NoNoNo (Japanese Ver.)",
+          "credit": "Apink",
+          "number": 1,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445141298",
+          "trackId": 1445141298,
+          "routeId": "tec41f94ea0e38567591f"
+        },
+        {
+          "title": "MyMy (Japanese Ver.)",
+          "credit": "Apink",
+          "number": 2,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445141300",
+          "trackId": 1445141300,
+          "routeId": "t8553ab415a5bdfa7e3bf"
+        },
+        {
+          "title": "NoNoNo (instrumental)",
+          "credit": "Apink",
+          "number": 3,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445141303",
+          "trackId": 1445141303,
+          "routeId": "tc6970a5a26074da392d3"
+        },
+        {
+          "title": "MyMy (instrumental)",
+          "credit": "Apink",
+          "number": 4,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445141305",
+          "trackId": 1445141305,
+          "routeId": "t7ad47904abc44630c7e9"
+        }
+      ],
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/30/4b/20/304b205c-39a2-5c1b-a6f3-98bbe15077ce/00600406533883.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/nonono-ep/1445141164",
+        "w": 100,
+        "h": 100,
+        "title": "NoNoNo"
+      },
+      "routeId": "ef05bb59b390dbe477167"
+    },
+    {
+      "title": "Luv (Japanese Version)",
+      "date": "2015-05-20",
+      "type": "ep",
+      "credit": "Apink",
+      "source": "https://music.apple.com/jp/album/luv-japanese-version-ep/1445145517",
+      "typeSource": "https://music.apple.com/jp/album/luv-japanese-version-ep/1445145517",
+      "full": true,
+      "collectionId": 1445145517,
+      "region": "jp",
+      "tracks": [
+        {
+          "title": "LUV (Japanese Ver.)",
+          "credit": "Apink",
+          "number": 1,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445145519",
+          "trackId": 1445145519,
+          "routeId": "t8cb77b648e8a8b053df6"
+        },
+        {
+          "title": "Good Morning Baby (Japanese Ver.)",
+          "credit": "Apink",
+          "number": 2,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445145821",
+          "trackId": 1445145821,
+          "routeId": "t1f42bdd6ba106abd1134"
+        },
+        {
+          "title": "LUV (Instrumental)",
+          "credit": "Apink",
+          "number": 3,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445145822",
+          "trackId": 1445145822,
+          "routeId": "t80060ae7b5bdb803f18b"
+        },
+        {
+          "title": "Good Morning Baby (Instrumental)",
+          "credit": "Apink",
+          "number": 4,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445145828",
+          "trackId": 1445145828,
+          "routeId": "t0dde85208d2cc172640d"
+        }
+      ],
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b9/e7/5e/b9e75e0f-12ea-1270-9325-92e1ff2b3262/00600406593832.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/luv-japanese-version-ep/1445145517",
+        "w": 100,
+        "h": 100,
+        "title": "Luv (Japanese Version)"
+      },
+      "routeId": "e96030921d6ceb7b3c2c9"
+    },
+    {
+      "title": "Sunday Monday (Japanese Version)",
+      "date": "2015-12-09",
+      "type": "single",
+      "credit": "Apink",
+      "source": "https://music.apple.com/jp/album/sunday-monday-japanese-version-single/1445124872",
+      "typeSource": "https://music.apple.com/jp/album/sunday-monday-japanese-version-single/1445124872",
+      "full": true,
+      "collectionId": 1445124872,
+      "region": "jp",
+      "tracks": [
+        {
+          "title": "SUNDAY MONDAY (Japanese Ver.)",
+          "credit": "Apink",
+          "number": 1,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445125124",
+          "trackId": 1445125124,
+          "routeId": "t6b12df9310bb3853c9b1"
+        },
+        {
+          "title": "SUNDAY MONDAY (Inst.)",
+          "credit": "Apink",
+          "number": 2,
+          "disc": 1,
+          "url": "https://music.apple.com/jp/song/1445125133",
+          "trackId": 1445125133,
+          "routeId": "tdf37f66b38ce1b61332e"
+        }
+      ],
+      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9c/5d/30/9c5d30ac-de5e-44e9-28ae-17e21477f92f/00600406667687.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/sunday-monday-japanese-version-single/1445124872",
+        "w": 100,
+        "h": 100,
+        "title": "Sunday Monday (Japanese Version)"
+      },
+      "routeId": "ebc16e773beebfd38301f"
     }
   ],
   "routeHistory": [

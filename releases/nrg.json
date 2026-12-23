@@ -449,7 +449,16 @@
           "routeId": "t1956aba93848ab9d26e2"
         }
       ],
-      "routeId": "e5e4cc018c22f7aaa9331"
+      "routeId": "e5e4cc018c22f7aaa9331",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/83/6a/27/836a2773-90bd-9231-01db-014a57e95eb7/8809795711397.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/kiss-in-christmas/1567364243",
+        "title": "Kiss In Christmas",
+        "w": 100,
+        "h": 100,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+      }
     },
     {
       "title": "003",
@@ -1434,7 +1443,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "alternateSources": [
+        "https://music.apple.com/us/album/1567536482"
+      ]
     },
     {
       "title": "와",
@@ -1749,14 +1761,18 @@
       },
       "additionalSource": "https://music.apple.com/us/album/%ED%86%B5%ED%99%94%EC%A4%91-single/1567176609?uo=4",
       "cover": {
-        "provider": "Bugs",
-        "url": "https://image.bugsm.co.kr/album/images/1200/201438/20143859.jpg",
-        "source": "https://music.bugs.co.kr/album/20143859",
-        "w": 1200,
-        "h": 1200,
-        "title": "통화중"
+        "url": "https://i.scdn.co/image/ab67616d0000b2732c14768b6ac721078b6613d8",
+        "source": "https://open.spotify.com/album/11Tub4oVGijthA3SFhr0Pb",
+        "provider": "Spotify",
+        "title": "통화중",
+        "w": 640,
+        "h": 640
       },
-      "routeId": "e36e46646c9f399e3fed2"
+      "routeId": "e36e46646c9f399e3fed2",
+      "alternateSources": [
+        "https://open.spotify.com/album/11Tub4oVGijthA3SFhr0Pb",
+        "https://music.apple.com/us/album/1567176609"
+      ]
     },
     {
       "title": "평창 올림픽 헌정곡",
