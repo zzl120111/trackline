@@ -7,7 +7,7 @@
  const scoped=[
   {key:'member-bts-jimin',name:'Jimin',aliases:['Jimin','지민'],songs:['Who'],profile:true,source:'https://ibighit.com/legacy/jimin/muse-en.html'},
   {key:'member-bts-jimin',name:'Jimin',aliases:['Jimin','지민'],songs:['Like Crazy'],profile:true,source:'https://ibighit.com/legacy/jimin/face-en.html'},
-  {key:'source-apple-533032420',name:'Kim Na Young',aliases:['Kim Na Young','김나영','KimNaYoung'],songs:['A Letter For You','봄 내음보다 너를'],source:'https://www.youtube.com/watch?v=RaTCjhIS4AY'},
+  {key:'artist-kim-na-young',profile:true,name:'Kim Na Young',aliases:['Kim Na Young','김나영','KimNaYoung'],songs:['A Letter For You','봄 내음보다 너를'],source:'https://www.youtube.com/watch?v=RaTCjhIS4AY'},
   {key:'source-apple-1495022606',name:'Choi Yu Ree',aliases:['최유리','Choi Yu Ree'],songs:['생각을 멈추다 보면','When I stop thinking'],source:'https://music.apple.com/us/artist/choi-yu-ree/1495022606'}
  ];
  const explicit=[
@@ -22,6 +22,7 @@
   const raw=row?.artist??'';if(!norm(raw))return null;
   const match=scoped.find(x=>has(x,raw)&&x.songs.some(t=>norm(t)===norm(row.title)))??explicit.find(x=>has(x,raw));
   if(match)return {key:match.key,name:match.name,profileId:match.profile?match.key:null,source:match.source};
+  if(scoped.some(x=>has(x,raw)))return {key:'raw:'+norm(raw),name:raw,profileId:null};
   const p=window.TracklineArtistRoute?.resolve(raw);
   if(p)return {key:p.id,name:p.name,profileId:p.id};
   return {key:'raw:'+norm(raw),name:raw,profileId:null};

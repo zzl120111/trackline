@@ -3,7 +3,7 @@ const c={window:{}};vm.createContext(c);for(const f of ['data.js','artists/catal
 const api=c.window.TracklineChartIdentity;
 test('same verified aliases map to same identity and remain raw in chart records',()=>{
  const charts=c.window.RoomData.charts.filter(x=>!x.referenceOnly),raw=JSON.stringify(charts),rows=api.aggregate(charts);
- for(const id of ['artist-bestie','artist-illit','artist-nerd-connection','source-apple-533032420','source-apple-1495022606']){
+ for(const id of ['artist-bestie','artist-illit','artist-nerd-connection','artist-kim-na-young','source-apple-1495022606']){
   const d=rows.find(x=>x.key===id);assert.ok(d?.cells['FLO']);assert.ok(d.cells['Spotify KR']);assert.ok(d.aliases.size>=2)
  }
  assert.equal(JSON.stringify(charts),raw)
@@ -11,5 +11,6 @@ test('same verified aliases map to same identity and remain raw in chart records
 test('ambiguous personal name needs verified exact track; collaborations not merged into groups',()=>{
  assert.equal(api.resolve({artist:'Jimin',title:'Who'}).profileId,'member-bts-jimin');
  assert.notEqual(api.resolve({artist:'Jimin',title:'some unrelated track'}).profileId,'member-bts-jimin');
+ assert.equal(api.resolve({artist:'Kim Na Young',title:'unrelated'}).profileId,null);
  assert.notEqual(api.resolve({artist:'CODE KUNST, Jung Kook',title:'Love is Blind'}).key,api.resolve({artist:'CODE KUNST',title:'Love is Blind'}).key);
 });
