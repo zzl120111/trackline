@@ -10,7 +10,7 @@
   const fields=(x.fields??[]).filter(v=>Array.isArray(v)&&v[0]&&v[1]&&web(v[2])).map(([k,v,u])=>'<dt>'+e(k)+'</dt><dd>'+e(v)+' <small>· '+href(u,'出处')+'</small></dd>').join('');
   // Photos are a primary image plus an optional array of independently sourced images.
   function photoItem(p){
-   if(!p||typeof p!=='object')return '';
+   if(!p||typeof p!=='object'||p.qualityExcluded)return '';
    const local=/^assets\/artist-photos\/(?:artist|member)-[a-z0-9-]+\.(?:jpg|png|webp)$/.test(p.localPath??'')&&Number.isInteger(p.localW)&&Number.isInteger(p.localH)?'../'+p.localPath:null;
    const press=local&&p.permissionSource===p.page&&['https://prtimes.com/main/html/rd/p/000003204.000064643.html','https://prtimes.com/main/html/rd/p/000003205.000064643.html'].includes(p.page)&&p.credit==='©Chapter-I'&&p.license==='新闻稿图片使用许可（署名）';
    const tainan=local&&p.credit==='臺南市政府新聞及國際關係處'&&p.license==='臺南市政府網站資料開放宣告（署名）'&&p.licenseUrl==='https://www.tainan.gov.tw/cp.aspx?n=13612'&&p.permissionSource===p.licenseUrl&&['https://commons.wikimedia.org/wiki/File:EPEX_2022_(3).jpg','https://commons.wikimedia.org/wiki/File:Evnne_Tainan_2024.jpg'].includes(p.page);
@@ -47,10 +47,86 @@
  if(typeof document.addEventListener==='function')document.addEventListener('error',event=>{const img=event.target;if(!img?.classList?.contains('release-cover-art'))return;const figure=img.closest('figure');if(!figure||figure.querySelector('.cover-load-note'))return;img.hidden=true;const note=document.createElement('p');note.className='muted cover-load-note';note.textContent='封面原图暂未加载，可打开下方原图来源链接查看。';figure.append(note);},true);
  const key=location.pathname.split('/').pop()?.replace(/\.html$/,'');
  const root=document.querySelector('main');
+ // Artist metadata belongs in the authored profile, not a second standalone card.
+ // Similar field names are reconciled only when they have the same meaning; regional fandom
+ // aliases, historical management and present-day labels remain separate facts.
+ function fieldKey(label){
+  const k=n(label).replace(/\s+/g,'').replaceAll('／','/');
+  const aliases={
+   '其他写法':'aliases','别名':'aliases','艺名别称':'aliases','原文写法':'aliases',
+   '官方粉丝名':'fandom-official','粉丝名':'fandom-official','官方名称（粉丝）':'fandom-official',
+   '应援棒名称':'lightstick-name','官方应援棒名称':'lightstick-name',
+   '应援棒花名':'lightstick-alias','应援棒中文花名':'lightstick-alias',
+   '中文区单字花名':'cn-short-nickname','中国区单字花名':'cn-short-nickname',
+   '团体经纪公司':'agency','经纪公司':'agency','所属经纪公司':'agency',
+   '团体厂牌':'label','运营厂牌':'label','厂牌':'label',
+   '国籍':'nationality','国籍/地区':'nationality','国籍/地区或背景':'nationality'
+  };return aliases[k]??k;
+ }
+ function factText(dd){
+  const clone=dd.cloneNode(true);
+  clone.querySelectorAll('small').forEach(v=>v.remove());
+  clone.querySelectorAll('a[href]').forEach(v=>{if(/^(出处|来源|原始资料|所属资料|核对|官方资料|官方说明|参考资料)$/u.test(v.textContent.trim()))v.remove()});
+  return clone.textContent.trim().replace(/[·・\s]+$/u,'');
+ }
+ const valueKey=v=>n(v).replace(/[\s·・、，,/／（）()]+/gu,'');
+ function mergeProfile(root,x){
+  const sections=Array.from(root.children).filter(el=>el.tagName==='SECTION'),head=sections[0];if(!head)return;
+  let card=sections.find(el=>/^(档案|艺人档案|基本档案|基本资料|艺人资料|成员基本档案)$/u.test(el.querySelector('h2')?.textContent.trim()??''))||head.querySelector('dl')&&head;
+  if(!card){card=document.createElement('section');card.className='panel artist-card';const heading=document.createElement('h2');heading.textContent='档案';card.append(heading);head.after(card)}
+  card.classList.add('profile-archive');
+  let dl=card.querySelector('dl');if(!dl){dl=document.createElement('dl');card.append(dl)}else if(card===head&&!card.querySelector('h2')){let h=document.createElement('h2');h.textContent='档案';dl.before(h)}
+  const index=new Map();
+  for(const dt of dl.querySelectorAll('dt')){
+   const dd=dt.nextElementSibling;if(dd?.tagName!=='DD')continue;
+   const k=fieldKey(dt.textContent),v=factText(dd),prior=index.get(k);
+   if(!prior){index.set(k,{dt,dd,values:[v]});continue}
+   // Existing equivalent archive entries: combine once, retaining any unique source.
+   if(prior.values.some(text=>valueKey(text)===valueKey(v))){
+    for(const a of dd.querySelectorAll('a[href]'))if(!Array.from(prior.dd.querySelectorAll('a[href]')).some(b=>b.href===a.href)){const small=document.createElement('small');small.append(' · ',a.cloneNode(true));prior.dd.append(small)}
+   }else{if(prior.dd.textContent.trim())prior.dd.append(' / ');prior.dd.append(...Array.from(dd.childNodes));prior.values.push(v)}
+   dt.remove();dd.remove();
+  }
+  const seen=new Set();
+  for(const row of x.fields??[]){
+   if(!Array.isArray(row)||!row[0]||!row[1]||!web(row[2]))continue;
+   const [label,value,src]=row,k=fieldKey(label),v=String(value),vk=valueKey(v),tag=k+'\0'+vk+'\0'+web(src);
+   if(seen.has(tag))continue;seen.add(tag);
+   let entry=index.get(k);
+   if(!entry){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dl.append(dt,dd);entry={dt,dd,values:[]};index.set(k,entry)}
+   const {dd}=entry;
+   const old=entry.values.join(' / ');
+   if(old&&/^(?:公开资料待核|公开担当待核|待核|未核实|未知|未公开|尚未核实|暂无资料)$/u.test(old.trim())){dd.replaceChildren();entry.values=[]}
+   const nameLike=['aliases','fandom-official','lightstick-name','lightstick-alias','cn-short-nickname'].includes(k);
+   const same=entry.values.some(text=>valueKey(text)===vk||(nameLike&&vk.length>1&&valueKey(text).includes(vk)));
+   if(!same){
+    const oldValue=entry.values.length===1?entry.values[0]:'',ok=valueKey(oldValue);
+    // A longer sourced name spelling can enrich the same plain-text value instead of repeating it.
+    const plain=Array.from(dd.childNodes).filter(node=>!(node.nodeType===1&&node.tagName==='SMALL'));
+    if(nameLike&&ok.length>1&&vk.includes(ok)&&plain.every(node=>node.nodeType===3)){
+     for(const node of plain)node.remove();dd.prepend(document.createTextNode(v+' '));entry.values=[v];
+    }else{if(dd.textContent.trim())dd.append(document.createTextNode(' / '));dd.append(document.createTextNode(v));entry.values.push(v)}
+   }
+   if(!Array.from(dd.querySelectorAll('a[href]')).some(a=>a.href===web(src))){
+    const small=document.createElement('small'),a=document.createElement('a');a.href=web(src);a.target='_blank';a.rel='noopener noreferrer';a.textContent='出处';small.append(' · ',a);dd.append(small)
+   }
+  }
+  // Keep gallery controls, ordering, source attributions and responsive scrolling intact.
+  const rendered=view({...x,fields:[]},'档案');if(!rendered)return;
+  const box=document.createElement('div');box.innerHTML=rendered;const extra=box.firstElementChild;if(!extra)return;
+  const visuals=Array.from(extra.children).filter(el=>el.classList.contains('artist-gallery')||el.classList.contains('sourced-photo')||el.classList.contains('release-cover'));
+  if(visuals.length){const area=document.createElement('section');area.className='profile-image-section';area.setAttribute('aria-label','图片区');const h=document.createElement('h3');h.textContent='图片区';area.append(h,...visuals);card.append(area)}
+  const others=Array.from(extra.children).filter(el=>el.tagName!=='H2');
+  if(others.length){const area=document.createElement('div');area.className='profile-archive-related';const h=document.createElement('h3');h.textContent='相关资料';area.append(h,...others);card.append(area)}
+  if(!dl.children.length)dl.remove();
+ }
  if(root&&key&&db.artists){const x=has(db.artists,key);if(x){const q=root.querySelector('section');if(q){
- const existing=Array.from(root.querySelectorAll?.('dt')??[]).map(dt=>{const dd=dt.nextElementSibling;if(!dd||dd.tagName!=='DD')return null;return [dt.textContent.trim(),dd.textContent.trim().replace(/\s*·\s*出处\s*$/,'').trim(),Array.from(dd.querySelectorAll('a[href]')).map(a=>a.href)]}).filter(Boolean);
- const filtered=(x.fields??[]).filter(([label,value,source])=>!existing.some(([k,v,refs])=>k===label&&v===value&&refs.includes(source)));
- const html=view({...x,fields:filtered},'名称、应援与图片');if(html)q.insertAdjacentHTML('afterend',html);
+  if(typeof document.createElement==='function'&&root.children&&q.after)mergeProfile(root,x);
+  else { // Minimal non-DOM compatibility for archived render tests.
+   const existing=Array.from(root.querySelectorAll?.('dt')??[]).map(dt=>{const dd=dt.nextElementSibling;if(!dd||dd.tagName!=='DD')return null;return [dt.textContent.trim(),dd.textContent.trim().replace(/\s*·\s*出处\s*$/,'').trim(),Array.from(dd.querySelectorAll('a[href]')).map(a=>a.href)]}).filter(Boolean);
+   const filtered=(x.fields??[]).filter(([label,value,source])=>!existing.some(([k,v,refs])=>k===label&&v===value&&refs.includes(source)));
+   const html=view({...x,fields:filtered},'档案');if(html)q.insertAdjacentHTML('afterend',html);
+  }
  }}}
  window.TracklineMeta={
    entity:(kind,id)=>view(has(db.entities??{},kind+'-'+id),'名称、版本与封面'),
