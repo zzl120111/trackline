@@ -74,7 +74,9 @@
         "w": 100,
         "h": 100,
         "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
-      }
+      },
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.apple.com/us/album/1556608189"
     },
     {
       "title": "Evolution",
@@ -255,7 +257,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "catalogCount": 10,
+      "catalogCountSource": "https://music.apple.com/us/album/over-the-top/1556641534",
+      "catalogCountNote": "iTunes exact ID matched all 10; #6 and #7 solo credit omitted in Apple title, #9 artist/unit parenthetical varies. Preserve existing credits. Apple date July20 vs stored July21, no date overwrite."
     },
     {
       "title": "INFINITIZE",
@@ -340,7 +345,9 @@
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/infinitize/1476348497"
-      ]
+      ],
+      "catalogCount": 7,
+      "catalogCountSource": "https://music.apple.com/jp/album/infinitize/1476348497"
     },
     {
       "title": "New Challenge",
@@ -418,7 +425,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "catalogCount": 7,
+      "catalogCountSource": "https://music.apple.com/us/album/new-challenge/624396077",
+      "catalogCountNote": "iTunes exact ID matched all 7, #2 English/Korean bilingual vs English and #6 INFINITE Ver. credit omitted by Apple."
     },
     {
       "title": "Season 2",
@@ -544,7 +554,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "catalogCount": 13,
+      "catalogCountSource": "https://music.apple.com/us/album/season-2/1476385551?uo=4",
+      "catalogCountNote": "Apple美国区准确CollectionID，逐曲位置/标题一致。"
     },
     {
       "title": "INFINITE ONLY",
@@ -709,7 +722,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "catalogCount": 7,
+      "catalogCountSource": "https://music.apple.com/us/album/like-infinite/1799164536",
+      "catalogCountNote": "iTunes exact ID 1799164536 matched all 7 positions, #7 Dangerous (Inst.) = Dangerous (Instrumental)."
     },
     {
       "title": "Lately",
@@ -735,7 +751,9 @@
         "source": "https://music.apple.com/jp/album/lately-single/527798755"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "ee8b9e6360102cdd6c4c3"
+      "routeId": "ee8b9e6360102cdd6c4c3",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/lately-single/527798755"
     },
     {
       "title": "13egin",
@@ -806,7 +824,18 @@
         "source": "https://music.apple.com/jp/album/13egin-ep/1699131736"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e4189b5a0234e31516faf"
+      "routeId": "e4189b5a0234e31516faf",
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.apple.com/jp/album/13egin-ep/1699131736",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/bc/96/09bc9676-b952-20d8-ea7d-cfa6bedbac77/cover_KM0017967_1.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/13egin-ep/1699131736",
+        "title": "13egin - EP",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Clock (Japanese Version)",
@@ -832,7 +861,18 @@
         "source": "https://music.apple.com/jp/album/clock-japanese-version-single/1451030696"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "ea944134344fca0d0da91"
+      "routeId": "ea944134344fca0d0da91",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/clock-japanese-version-single/1451030696",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/d4/65/75d4654f-5c9b-de58-6bc4-7baeb8ce313b/dj.zmoolgrp.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/clock-japanese-version-single/1451030696",
+        "title": "Clock (Japanese Version) - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Cover Girl (Live Version)",
@@ -858,7 +898,18 @@
         "source": "https://music.apple.com/jp/album/cover-girl-live-version-single/508653811"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e93dc8cb0eee82bff93cb"
+      "routeId": "e93dc8cb0eee82bff93cb",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/cover-girl-live-version-single/508653811",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a3/97/0b/a3970b71-788d-b607-9b6f-322c5d2dc2db/COVER-_DS-2.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/cover-girl-live-version-single/508653811",
+        "title": "Cover Girl (Live Version) - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "몬스터타임 (Music from 텔레몬스터)",
@@ -884,7 +935,18 @@
         "source": "https://music.apple.com/jp/album/%EB%AA%AC%EC%8A%A4%ED%84%B0%ED%83%80%EC%9E%84-music-from-%ED%85%94%EB%A0%88%EB%AA%AC%EC%8A%A4%ED%84%B0-single/935533243"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e4732173de28ec4a5f169"
+      "routeId": "e4732173de28ec4a5f169",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/%EB%AA%AC%EC%8A%A4%ED%84%B0%ED%83%80%EC%9E%84-music-from-%ED%85%94%EB%A0%88%EB%AA%AC%EC%8A%A4%ED%84%B0-single/935533243",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/86/7f/2d/867f2de0-79e3-8216-4cca-82abff041f0b/tele.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/%EB%AA%AC%EC%8A%A4%ED%84%B0%ED%83%80%EC%9E%84-music-from-%ED%85%94%EB%A0%88%EB%AA%AC%EC%8A%A4%ED%84%B0-single/935533243",
+        "title": "몬스터타임 (Music from 텔레몬스터) - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Top Seed",
@@ -1009,7 +1071,18 @@
         "source": "https://music.apple.com/jp/album/top-seed/1332600140"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e4cb6bd8aa0e7fc792648"
+      "routeId": "e4cb6bd8aa0e7fc792648",
+      "catalogCount": 12,
+      "catalogCountSource": "https://music.apple.com/jp/album/top-seed/1332600140",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0a/62/91/0a6291a3-a256-be84-5986-c5e146b17c01/cover-.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/top-seed/1332600140",
+        "title": "Top Seed",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Flower",
@@ -1035,7 +1108,18 @@
         "source": "https://music.apple.com/jp/album/flower-single/1749956371"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e831c8438acc7172c7b04"
+      "routeId": "e831c8438acc7172c7b04",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/flower-single/1749956371",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/22/94/d1229453-c8fe-2bf4-448b-478981820724/apple_KM0019947_1.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/flower-single/1749956371",
+        "title": "Flower - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Clock",
@@ -1061,7 +1145,9 @@
         "source": "https://music.apple.com/jp/album/clock-single/1452787290"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "ee8ac280e938bba56af2d"
+      "routeId": "ee8ac280e938bba56af2d",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/clock-single/1452787290"
     },
     {
       "title": "For You",
@@ -1177,7 +1263,9 @@
         "source": "https://music.apple.com/jp/album/for-you/1442571369"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e47c40993e989ed03d343"
+      "routeId": "e47c40993e989ed03d343",
+      "catalogCount": 11,
+      "catalogCountSource": "https://music.apple.com/jp/album/for-you/1442571369"
     },
     {
       "title": "Sad Loop",
@@ -1203,7 +1291,9 @@
         "source": "https://music.apple.com/jp/album/sad-loop-single/1786551663"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e7bdb6340ea122c6ef495"
+      "routeId": "e7bdb6340ea122c6ef495",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/sad-loop-single/1786551663"
     },
     {
       "title": "Paradise",
@@ -1337,7 +1427,9 @@
         "source": "https://music.apple.com/jp/album/paradise/1556606929"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "ef6b4fbb537d5c6a2e227"
+      "routeId": "ef6b4fbb537d5c6a2e227",
+      "catalogCount": 13,
+      "catalogCountSource": "https://music.apple.com/jp/album/paradise/1556606929"
     },
     {
       "title": "I Still Remember",
@@ -1363,7 +1455,9 @@
         "source": "https://music.apple.com/jp/album/i-still-remember-single/6805431903"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e508f15e10084cef2a698"
+      "routeId": "e508f15e10084cef2a698",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/i-still-remember-single/6805431903"
     },
     {
       "title": "Reality",
@@ -1443,7 +1537,9 @@
         "source": "https://music.apple.com/jp/album/reality/1413780915"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "eaebc4c006f46b2b07821"
+      "routeId": "eaebc4c006f46b2b07821",
+      "catalogCount": 7,
+      "catalogCountSource": "https://music.apple.com/jp/album/reality/1413780915"
     },
     {
       "title": "Inspirit",
@@ -1487,7 +1583,18 @@
         "source": "https://music.apple.com/jp/album/inspirit-single/1556615360"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e1d69f4231e7b1ef733d2"
+      "routeId": "e1d69f4231e7b1ef733d2",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.apple.com/jp/album/inspirit-single/1556615360",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6e/4c/c2/6e4cc2df-c534-18e8-e06e-b55d978e2eda/4._Inspirit_cover_3000x3000.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/inspirit-single/1556615360",
+        "title": "Inspirit - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Dilemma",
@@ -1531,7 +1638,18 @@
         "source": "https://music.apple.com/jp/album/dilemma-single/1445122716"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "ed66c309fa265d2c59663"
+      "routeId": "ed66c309fa265d2c59663",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.apple.com/jp/album/dilemma-single/1445122716",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ce/28/61/ce286164-7c7b-c6f8-c912-d6cc72e77874/00600406554543.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/dilemma-single/1445122716",
+        "title": "Dilemma - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "That Summer (Second Story)",
@@ -1557,7 +1675,18 @@
         "source": "https://music.apple.com/jp/album/that-summer-second-story-single/1407715805"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e82673ecdca244df0f342"
+      "routeId": "e82673ecdca244df0f342",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/that-summer-second-story-single/1407715805",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/69/16/2b/69162b1a-a712-850b-219c-c8eb0d91dc16/COVER-_DS.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/that-summer-second-story-single/1407715805",
+        "title": "That Summer (Second Story) - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Request",
@@ -1583,7 +1712,18 @@
         "source": "https://music.apple.com/jp/album/request-single/1556616249"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e02e5de8970ed31057510"
+      "routeId": "e02e5de8970ed31057510",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/request-single/1556616249",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d6/12/ea/d612eadf-15c1-a4b4-d973-7ef8745b6526/15._GALAXY_Music_cover_3000x3000.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/request-single/1556616249",
+        "title": "Request - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Last Romeo - Kimigairebaii",
@@ -1627,7 +1767,18 @@
         "source": "https://music.apple.com/jp/album/last-romeo-kimigairebaii-single/1445127759"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e889413c0e52c29f7e9f0"
+      "routeId": "e889413c0e52c29f7e9f0",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.apple.com/jp/album/last-romeo-kimigairebaii-single/1445127759",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2b/8d/fd/2b8dfd49-45cd-6eba-ad31-6bca55927fba/00600406474384.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/last-romeo-kimigairebaii-single/1445127759",
+        "title": "Last Romeo - Kimigairebaii - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Fantasy (from \"What's a Mother Anyways” Original Television Soundtrack, Pt. 1)",
@@ -1653,7 +1804,18 @@
         "source": "https://music.apple.com/jp/album/fantasy-from-whats-a-mother-anyways-original/1476354364"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e502930f84caabec08dec"
+      "routeId": "e502930f84caabec08dec",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/fantasy-from-whats-a-mother-anyways-original/1476354364",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/04/6b/f3/046bf321-0275-a5f6-c78e-43b3ccb9e5dc/COVER-_OST_Part.1.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/jp/album/fantasy-from-whats-a-mother-anyways-original/1476354364",
+        "title": "Fantasy (from \"What's a Mother Anyways” Original Television Soundtrack, Pt. 1) - Single",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+      }
     },
     {
       "title": "Infinite Effect Advance Live",
@@ -1841,7 +2003,9 @@
         "source": "https://music.apple.com/jp/album/infinite-effect-advance-live/1556659215"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e412a6657a26d61b690f0"
+      "routeId": "e412a6657a26d61b690f0",
+      "catalogCount": 19,
+      "catalogCountSource": "https://music.apple.com/jp/album/infinite-effect-advance-live/1556659215"
     },
     {
       "title": "She's Back",
@@ -1876,7 +2040,9 @@
         "source": "https://music.apple.com/jp/album/shes-back-single/1556654959"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e16a4f07ac5c8805ce88b"
+      "routeId": "e16a4f07ac5c8805ce88b",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/jp/album/shes-back-single/1556654959"
     },
     {
       "title": "Can U Smile (Broadcasting Version)",
@@ -1902,7 +2068,9 @@
         "source": "https://music.apple.com/jp/album/can-u-smile-broadcasting-version-single/1556627227"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e796d786fe003b9b6c0ed"
+      "routeId": "e796d786fe003b9b6c0ed",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/jp/album/can-u-smile-broadcasting-version-single/1556627227"
     },
     {
       "title": "One Great Step Returns Live",
@@ -2144,7 +2312,9 @@
         "source": "https://music.apple.com/jp/album/one-great-step-returns-live/1556665879"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e459827388c1173a264fa"
+      "routeId": "e459827388c1173a264fa",
+      "catalogCount": 25,
+      "catalogCountSource": "https://music.apple.com/jp/album/one-great-step-returns-live/1556665879"
     },
     {
       "title": "The Origin",
@@ -2431,7 +2601,9 @@
         "source": "https://music.apple.com/jp/album/the-origin/1557806037"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "ec64290e3d1cbfe9957c8"
+      "routeId": "ec64290e3d1cbfe9957c8",
+      "catalogCount": 30,
+      "catalogCountSource": "https://music.apple.com/jp/album/the-origin/1557806037"
     },
     {
       "title": "Only Tears",
@@ -2466,7 +2638,9 @@
         "source": "https://music.apple.com/jp/album/only-tears-single/1476350670"
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e1dd87833a2619ada31b1"
+      "routeId": "e1dd87833a2619ada31b1",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/jp/album/only-tears-single/1476350670"
     },
     {
       "title": "Be Back",
