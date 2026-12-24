@@ -19,26 +19,39 @@
  const read=()=>{try{return normalize(JSON.parse(localStorage.getItem(KEY)||'null'))}catch{return normalize(null)}};
  let state=read(),last=0,sparks=[];
  const box=document.createElement('aside');box.className='tl-personal';
- box.innerHTML='<button type="button" class="tl-personal-button" aria-haspopup="true" aria-expanded="false" aria-controls="tl-personal-panel"><span class="tl-personal-preview" aria-hidden="true">✦</span><span class="tl-personal-label">个性化</span></button><div class="tl-personal-panel" id="tl-personal-panel" role="group" aria-label="交互个性化" hidden><strong>音序 · 交互个性化</strong><label>电脑光标<select class="tl-personal-desktop"></select></label><label>手机触碰按键<select class="tl-personal-mobile"></select></label><label class="tl-personal-motion"><input class="tl-motion-toggle" type="checkbox"> 交互动效</label><label class="tl-personal-motion"><input class="tl-trail-toggle" type="checkbox"> 电脑光标拖尾</label><label class="tl-personal-motion"><input class="tl-blur-toggle" type="checkbox"> 电脑动感模糊</label><button type="button" class="tl-personal-reset">恢复系统默认</button><small>仅本站生效；按 Esc 可恢复隐藏的光标。手机触碰效果不阻止正常点击。</small></div>';
+ box.innerHTML='<button type="button" class="tl-personal-button" aria-haspopup="true" aria-expanded="false" aria-controls="tl-personal-panel"><span class="tl-personal-preview" aria-hidden="true">✦</span><span class="tl-personal-label">个性化</span></button><div class="tl-personal-panel" id="tl-personal-panel" role="group" aria-label="交互个性化" hidden><div class="tl-personal-head"><div><span class="tl-personal-kicker">TRACKLINE STYLE</span><strong>交互个性化</strong></div><button type="button" class="tl-personal-close" aria-label="关闭个性化">×</button></div><div class="tl-personal-tabs" role="group" aria-label="设备样式"><button type="button" data-tl-mode="mobile" aria-pressed="false">手机触碰</button><button type="button" data-tl-mode="desktop" aria-pressed="false">电脑光标</button></div><p class="tl-personal-caption">选择你喜欢的样式</p><div class="tl-personal-grid" role="group" aria-label="光标和触碰款式"></div><div class="tl-personal-settings"><label class="tl-personal-motion"><span>交互动效<small>轻量点按反馈</small></span><input class="tl-motion-toggle" type="checkbox" role="switch"></label><div class="tl-personal-pc-effects"><label class="tl-personal-motion"><span>光标拖尾</span><input class="tl-trail-toggle" type="checkbox" role="switch"></label><label class="tl-personal-motion"><span>动感模糊</span><input class="tl-blur-toggle" type="checkbox" role="switch"></label></div></div><div class="tl-personal-footer"><button type="button" class="tl-personal-reset">恢复默认</button><small>仅本站生效 · Esc 恢复隐藏光标</small></div></div>';
  document.body.append(box);
- const toggle=box.querySelector('.tl-personal-button'),panel=box.querySelector('.tl-personal-panel'),desktop=box.querySelector('.tl-personal-desktop'),mobile=box.querySelector('.tl-personal-mobile'),motion=box.querySelector('.tl-motion-toggle'),trail=box.querySelector('.tl-trail-toggle'),blur=box.querySelector('.tl-blur-toggle'),preview=box.querySelector('.tl-personal-preview');
- for(const [value,label] of Object.entries(labels)){const opt=document.createElement('option');opt.value=value;opt.textContent=label;desktop.append(opt);if(value!=='hidden')mobile.append(opt.cloneNode(true));}
- const coarse=matchMedia('(any-pointer: coarse) and (hover: none)'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ const toggle=box.querySelector('.tl-personal-button'),panel=box.querySelector('.tl-personal-panel'),motion=box.querySelector('.tl-motion-toggle'),trail=box.querySelector('.tl-trail-toggle'),blur=box.querySelector('.tl-blur-toggle'),preview=box.querySelector('.tl-personal-preview'),grid=box.querySelector('.tl-personal-grid'),tabs=Array.from(box.querySelectorAll('[data-tl-mode]')),pcEffects=box.querySelector('.tl-personal-pc-effects'),close=box.querySelector('.tl-personal-close');
+ const coarse=matchMedia('(pointer: coarse), (max-width: 680px)'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ let mode=coarse.matches?'mobile':'desktop';
+ const nativeIcon='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3L27 20h-9l-4 9-4-12-3 3z" fill="#e5dffd" stroke="#6658a7" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+ const hiddenIcon='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16q12-14 24 0-12 14-24 0Z" fill="none" stroke="#9485c4" stroke-width="2"/><path d="m7 6 18 20" stroke="#e18db1" stroke-width="3" stroke-linecap="round"/></svg>';
+ function renderPicker(){
+  tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.tlMode===mode)));
+  pcEffects.hidden=mode!=='desktop';
+  grid.replaceChildren();
+  for(const [value,label] of Object.entries(labels)){
+   if(mode==='mobile'&&value==='hidden')continue;
+   const button=document.createElement('button');button.type='button';button.className='tl-personal-choice';button.dataset.value=value;button.setAttribute('aria-pressed',String(state[mode]===value));
+   button.innerHTML='<span class="tl-choice-art" aria-hidden="true">'+(icons[value]?svg(value):value==='hidden'?hiddenIcon:nativeIcon)+'</span><span class="tl-choice-name">'+label+'</span><span class="tl-choice-tick" aria-hidden="true">✓</span>';
+   button.addEventListener('click',()=>{state[mode]=value;apply();grid.querySelector('[data-value="'+value+'"]')?.focus({preventScroll:true});});grid.append(button);
+  }
+ }
+ tabs.forEach(t=>t.addEventListener('click',()=>{mode=t.dataset.tlMode;renderPicker();}));
  function clear(){for(const node of sparks)node.remove();sparks=[];}
  function apply(save=true){
   document.documentElement.dataset.tlCursor=state.desktop;
   document.documentElement.style.setProperty('--tl-cursor',icons[state.desktop]?cssCursor(state.desktop):'auto');
-  desktop.value=state.desktop;mobile.value=state.mobile;motion.checked=state.motion;trail.checked=state.trail;blur.checked=state.blur;
+  motion.checked=state.motion;trail.checked=state.trail;blur.checked=state.blur;renderPicker();
   const kind=coarse.matches?state.mobile:state.desktop;
   preview.innerHTML=icons[kind]?svg(kind):'✦';
   box.querySelector('.tl-personal-label').textContent=state.desktop==='hidden'&&!coarse.matches?'恢复光标':'个性化';
   if(!state.motion||reduced.matches)clear();
   if(save){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
  }
- function show(open){panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(open)(coarse.matches?mobile:desktop).focus();}
+ function show(open){panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(open){mode=coarse.matches?'mobile':'desktop';renderPicker();close.focus({preventScroll:true});}}
  toggle.addEventListener('click',()=>{if(state.desktop==='hidden'&&!coarse.matches){state.desktop='native';apply();return;}show(panel.hidden);});
- desktop.addEventListener('change',()=>{state.desktop=desktop.value;apply();});
- mobile.addEventListener('change',()=>{state.mobile=mobile.value;apply();});
+ close.addEventListener('click',()=>{show(false);toggle.focus();});
  motion.addEventListener('change',()=>{state.motion=motion.checked;apply();});
  trail.addEventListener('change',()=>{state.trail=trail.checked;clear();apply();});
  blur.addEventListener('change',()=>{state.blur=blur.checked;clear();apply();});
@@ -55,6 +68,6 @@
  document.addEventListener('pointerdown',e=>effect(e,e.pointerType==='touch'?state.mobile:state.desktop,false),{passive:true});
  document.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.buttons===0){if(state.desktop==='hidden')return;const k=state.desktop==='native'&&(state.trail||state.blur)?'star':state.desktop;effect(e,k,true)}},{passive:true});
  window.addEventListener('storage',e=>{if(e.key===KEY){state=read();apply(false)}});
- if(coarse.addEventListener)coarse.addEventListener('change',()=>apply(false));
+ if(coarse.addEventListener)coarse.addEventListener('change',()=>{mode=coarse.matches?'mobile':'desktop';apply(false)});
  apply(false);
 })();

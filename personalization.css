@@ -34,3 +34,40 @@
 .tl-spark-move.tl-spark-trail{width:25px;height:25px;animation:tl-trail-fade .6s ease-out both}
 .tl-spark-move.tl-spark-blur svg{filter:blur(1.8px) drop-shadow(0 2px 3px #49377940)}
 @keyframes tl-trail-fade{0%{opacity:.55;transform:translate(-50%,-50%) scale(.88)}100%{opacity:0;transform:translate(-50%,-50%) scale(.25)}}
+
+/* Compact gallery of selectable styles. Scope every control to avoid host input rules. */
+.tl-personal{--tl-p-bg:#fffdfd;--tl-p-surface:#f6f3ff;--tl-p-border:#ded8ef;--tl-p-ink:#292345;--tl-p-muted:#746a88;--tl-p-accent:#7455c5;--tl-p-selected:#eee7ff;--tl-p-shadow:#2119402b;color:var(--tl-p-ink);font:14px/1.35 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans",Arial,sans-serif;overscroll-behavior:contain}
+.tl-personal,.tl-personal *{box-sizing:border-box}
+.tl-personal button{font-family:inherit;letter-spacing:0}
+.tl-personal-button{padding:7px 11px;min-height:36px;line-height:1.2;border-color:var(--tl-p-border);color:var(--tl-p-ink);background:var(--tl-p-bg);box-shadow:0 3px 15px var(--tl-p-shadow)}
+.tl-personal-panel{width:min(324px,calc(100vw - 24px));padding:14px;border-color:var(--tl-p-border);background:var(--tl-p-bg);color:var(--tl-p-ink);box-shadow:0 12px 38px var(--tl-p-shadow);max-height:min(72dvh,500px);overscroll-behavior:contain}
+.tl-personal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.tl-personal-head strong{font-size:17px;margin:1px 0 0;line-height:1.2}
+.tl-personal-kicker{font:700 9px/1.2 system-ui,sans-serif;letter-spacing:.14em;color:var(--tl-p-accent)}
+.tl-personal-close{display:grid!important;place-items:center;width:30px!important;height:30px!important;min-width:30px!important;min-height:30px!important;padding:0!important;line-height:1!important;border:0;border-radius:50%;background:var(--tl-p-surface);color:var(--tl-p-muted);font-size:21px!important;cursor:pointer}
+.tl-personal-tabs{display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:3px;background:var(--tl-p-surface);border:1px solid var(--tl-p-border);border-radius:12px}
+.tl-personal-tabs button{border:0!important;min-width:0;min-height:32px!important;padding:6px 3px!important;background:transparent;color:var(--tl-p-muted);border-radius:9px;line-height:1.25;font-size:12px!important;font-weight:730}
+.tl-personal-tabs button[aria-pressed=true]{background:var(--tl-p-bg);color:var(--tl-p-accent);box-shadow:0 1px 5px var(--tl-p-shadow)}
+.tl-personal-caption{margin:12px 0 7px;font-size:11px;color:var(--tl-p-muted)}
+.tl-personal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.tl-personal-choice{position:relative;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0!important;width:100%;min-height:65px!important;padding:6px 3px!important;border:1px solid var(--tl-p-border)!important;border-radius:11px;background:var(--tl-p-surface);color:var(--tl-p-ink);line-height:1.2;font-size:11px!important;overflow:hidden;cursor:pointer}
+.tl-personal-choice[aria-pressed=true]{border-color:var(--tl-p-accent)!important;background:var(--tl-p-selected);box-shadow:inset 0 0 0 1px var(--tl-p-accent)}
+.tl-choice-art{display:grid;width:28px;height:28px;place-items:center;flex:none}
+.tl-choice-art svg{width:27px;height:27px}
+.tl-choice-name{max-width:100%;white-space:normal;text-align:center}
+.tl-choice-tick{position:absolute;right:4px;top:3px;font:800 10px system-ui,sans-serif;color:var(--tl-p-accent);display:none}
+.tl-personal-choice[aria-pressed=true] .tl-choice-tick{display:block}
+.tl-personal-settings{margin-top:12px;padding-top:6px;border-top:1px solid var(--tl-p-border)}
+.tl-personal-panel .tl-personal-motion{display:flex!important;justify-content:space-between;align-items:center;gap:10px;margin:0!important;padding:5px 0!important;min-height:36px;font-size:12px!important;font-weight:650;color:var(--tl-p-ink)}
+.tl-personal-motion>span{flex:1;min-width:0;line-height:1.25}
+.tl-personal-motion>span small{display:block;margin:2px 0 0;color:var(--tl-p-muted);font-size:10px}
+.tl-personal-panel .tl-personal-motion input[type=checkbox]{appearance:none!important;-webkit-appearance:none!important;flex:0 0 34px!important;width:34px!important;height:19px!important;min-width:34px!important;max-width:34px!important;min-height:19px!important;max-height:19px!important;padding:0!important;margin:0!important;border:1px solid var(--tl-p-border)!important;border-radius:99px!important;background:#b5adca;position:relative;display:inline-block!important;vertical-align:middle;box-shadow:none!important;cursor:pointer}
+.tl-personal-panel .tl-personal-motion input[type=checkbox]::after{content:"";position:absolute;top:2px;left:2px;width:13px;height:13px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #39244a50;transition:transform .15s ease}
+.tl-personal-panel .tl-personal-motion input[type=checkbox]:checked{background:var(--tl-p-accent)!important;border-color:var(--tl-p-accent)!important}
+.tl-personal-panel .tl-personal-motion input[type=checkbox]:checked::after{transform:translateX(15px)}
+.tl-personal-footer{display:flex;gap:8px;align-items:center;justify-content:space-between;padding-top:7px;border-top:1px solid var(--tl-p-border)}
+.tl-personal-reset{min-height:30px!important;padding:5px 8px!important;background:transparent;border:1px solid var(--tl-p-border);color:var(--tl-p-accent);font-size:11px!important;white-space:nowrap}
+.tl-personal-footer small{font-size:10px!important;margin:0;color:var(--tl-p-muted);text-align:right;line-height:1.35}
+@media(max-width:680px){.tl-personal{right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px))}.tl-personal-panel{width:min(324px,calc(100vw - 20px));max-height:min(75dvh,460px);padding:12px}.tl-personal-choice{min-height:60px!important}.tl-personal-head{margin-bottom:8px}}
+@media(prefers-color-scheme:dark){.tl-personal{--tl-p-bg:#221e30;--tl-p-surface:#302940;--tl-p-border:#514963;--tl-p-ink:#f5efff;--tl-p-muted:#b7accd;--tl-p-accent:#bd9bf9;--tl-p-selected:#403455;--tl-p-shadow:#160e2d70}.tl-personal-panel .tl-personal-motion input[type=checkbox]:checked{background:#9b79e9!important}.tl-personal-panel .tl-personal-motion input[type=checkbox]{background:#645a7a}}
+@media(prefers-reduced-motion:reduce){.tl-personal-panel .tl-personal-motion input[type=checkbox]::after{transition:none}}
