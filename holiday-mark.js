@@ -3,7 +3,7 @@
 const active=now=>now>=START&&now<END;
 if(typeof module!=='undefined'&&module.exports)module.exports={active,START,END};
 if(typeof document==='undefined'||!document.documentElement||!document.head)return;
-const root=document.documentElement,base='https://zzl120111.github.io/trackline/',icon=base+'holiday-mark.svg?v=20261225-2';
+const root=document.documentElement,base='https://zzl120111.github.io/trackline/',icon=base+'holiday-mark.svg?v=20261225-3';
 let timer,style,originals=new Map(),marks=new Map();
 function refresh(){
  const now=Date.now(),on=active(now);root.toggleAttribute('data-tl-holiday-logo',on);
