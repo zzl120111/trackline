@@ -12,7 +12,7 @@ test('routes with raw artistId, releases, member portraits and track pages all r
   const slices=raw?data.releases.map((v,i)=>i):[0];
   for(const i of slices){
    const tracks=data.releases[i].tracks??[];const args=[null,...new Set(tracks.length?[0,tracks.length-1]:[])];
-   for(const n of args){const [body,target]=await render('?artist='+key+'&id='+data.releases[i].routeId+(n===null?'':'&track='+tracks[n].routeId),data);assert.equal(target,'releases/'+key+'.json');assert.ok(scoped?body.includes('&amp;credit=1'):body.includes('href="artists/'+a+'.html"'),key);assert.ok(body.includes('<h1>'));assert.ok(!body.includes('没有找到这份发行资料'));}
+   for(const n of args){const [body,target]=await render('?artist='+key+'&id='+data.releases[i].routeId+(n===null?'':'&track='+tracks[n].routeId),data);assert.equal(target,'releases/'+key+'.json');assert.ok(data.releases[i].identityExcluded?body.includes('身份纠错')&&body.includes('返回艺人目录'):scoped?body.includes('&amp;credit=1'):body.includes('href="artists/'+a+'.html"'),key);assert.ok(body.includes('<h1>'));assert.ok(!body.includes('没有找到这份发行资料'));}
   }
  }
  console.log('Catalogs exercised:',total,'bare IDs:',bare);

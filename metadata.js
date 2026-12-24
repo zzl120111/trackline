@@ -112,6 +112,41 @@
     const small=document.createElement('small'),a=document.createElement('a');a.href=web(src);a.target='_blank';a.rel='noopener noreferrer';a.textContent='出处';small.append(' · ',a);dd.append(small)
    }
   }
+  // Light sticks are merchandise, not artist portraits. Only render vetted actual
+  // model/version assets, placed directly beneath their own source-backed description.
+  const stickItems=Array.isArray(x.lightsticks)?x.lightsticks:[];
+  const renderedSticks=[];
+  for(const item of stickItems){
+   if(!item?.name||!web(item.source))continue;
+   const figures=[];
+   for(const image of item.photos??[]){
+    const path=image.localPath,licensed=web(image.licenseUrl)&&image.license&&image.credit&&web(image.source);
+    if(!licensed||!/^assets\/lightsticks\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$/.test(path??'')||!Number.isInteger(image.w)||!Number.isInteger(image.h)||image.w<=0||image.h<=0||image.qualityExcluded)continue;
+    const f=document.createElement('figure');f.className='lightstick-photo';
+    const img=document.createElement('img');img.src='../'+path;img.alt=item.name+(item.version?' · '+item.version:'')+' 实物照片';img.width=image.w;img.height=image.h;img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+    const cap=document.createElement('figcaption');cap.append((image.credit||'')+' · '+(image.license||'')+' · ');
+    const a=document.createElement('a');a.href=web(image.source);a.target='_blank';a.rel='noopener noreferrer';a.textContent='原图出处';cap.append(a);
+    const lic=document.createElement('a');lic.href=web(image.licenseUrl);lic.target='_blank';lic.rel='noopener noreferrer';lic.textContent=' · 使用许可';cap.append(lic);f.append(img,cap);figures.push(f)
+   }
+   const model=item.model;
+   const localModel=model?.verified===true&&web(model.source)&&web(model.licenseUrl)&&model.author&&/^assets\/lightsticks\/[a-z0-9-]+\.glb$/.test(model.localPath??'')&&/^lightstick-model\.html\?id=[a-z0-9-]+$/.test(model.viewer??'');
+   if(!figures.length&&!localModel&&item.verifiedProduct!==true)continue;
+   const section=document.createElement('section');section.className='lightstick-version';const h=document.createElement('h4');h.textContent=item.name+(item.version?' · '+item.version:'');section.append(h);
+   const details=document.createElement('p');details.className='lightstick-spec';
+   if(Array.isArray(item.dimensionsMm)&&item.dimensionsMm.length>=2&&item.dimensionsMm.every(v=>Number.isFinite(v)&&v>0))details.append('商品尺寸：'+item.dimensionsMm.map(String).join(' × ')+' mm · ');
+   const source=document.createElement('a');source.href=web(item.source);source.target='_blank';source.rel='noopener noreferrer';source.textContent='官方／原始资料';details.append(source);section.append(details);
+   if(!figures.length&&!localModel&&item.imageStatus){const note=document.createElement('small');note.className='muted';note.textContent=item.imageStatus;section.append(note)}
+   if(figures.length){const grid=document.createElement('div');grid.className='lightstick-media-grid';grid.append(...figures);section.append(grid)}
+   if(localModel){const a=document.createElement('a');a.href='../'+model.viewer;a.textContent='查看高清 3D 模型';a.className='lightstick-model-link';const attribution=document.createElement('small');attribution.textContent='模型作者：'+model.author+' · '+(model.description??'');section.append(a,attribution)}
+   renderedSticks.push(section)
+  }
+  if(renderedSticks.length){
+   const stick=document.createElement('section');stick.className='lightstick-section';stick.setAttribute('aria-label','应援棒介绍与图片');
+   const h=document.createElement('h3');h.textContent='应援棒';stick.append(h);
+   const intro=document.createElement('dl');for(const dt of Array.from(dl.querySelectorAll('dt'))){if(/应援棒|应援灯|手灯/u.test(dt.textContent)&&dt.nextElementSibling?.tagName==='DD'){const dd=dt.nextElementSibling;intro.append(dt,dd)}}
+   if(intro.children.length)stick.append(intro);
+   const title=document.createElement('h4');title.textContent=renderedSticks.some(s=>s.querySelector('.lightstick-photo'))?'应援棒图片区与版本':renderedSticks.some(s=>s.querySelector('.lightstick-model-link'))?'应援棒三维模型与版本':'应援棒版本与出处';stick.append(title,...renderedSticks);card.append(stick)
+  }
   // Keep gallery controls, ordering, source attributions and responsive scrolling intact.
   const rendered=view({...x,fields:[]},'档案');if(!rendered)return;
   const box=document.createElement('div');box.innerHTML=rendered;const extra=box.firstElementChild;if(!extra)return;
