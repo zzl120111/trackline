@@ -5,7 +5,7 @@ const sourceKey=x=>{try{const u=new URL(x);return u.protocol==='https:'?u.origin
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const db=window.TracklineScheduleDetails??[];
 function key(x){return typeof x?.id==='string'&&x.id?x.id:[x?.date,asText(x?.artist),sourceKey(x?.source)].join('|')}
-function get(x){return x?.kind==='schedule'?db.find(r=>r.key===key(x)):null}
+function get(x){return ['schedule','release'].includes(x?.kind)?db.find(r=>r.key===key(x)||r.id===x.id):null}
 function url(x){const d=get(x);return d?'event.html?id='+encodeURIComponent(d.id):null}
 function names(x){const d=get(x);return d?.participants?.filter(p=>!p.matchDisabled).flatMap(p=>[p.name,...(p.aliases??[])])??[]}
 function displayArtist(x){const d=get(x);return d?.displayArtist??x?.artist??''}

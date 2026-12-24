@@ -20,6 +20,7 @@ function news(x,edition){return safeDate(edition)?address('news',edition,key(x))
 function agenda(x,edition){if(x.kind==='schedule'&&window.TracklineSchedule?.url(x))return window.TracklineSchedule.url(x);
  // Verified direct stable release link; unknown or prospective works use the actual announcement inside the site.
  if(x.kind==='release'&&x.artist==='ITZY'&&x.date==='2026-12-22'&&source(x)==='https://www.itzyjapan.com/news/detail/676')return 'release.html?artist=itzy&id=ee30a958dd9ee83d57749';
+ if(x.kind==='release'&&window.TracklineSchedule?.url(x))return window.TracklineSchedule.url(x);
  return safeDate(x.date)?address(x.kind==='release'?'release':'schedule',x.date,key(x),edition):null;
 }
 function recurring(x,kind,date){return profile(x,kind)??(safeDate(date)?address(kind,date,String(x.id)):null)}
