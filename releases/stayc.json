@@ -250,12 +250,13 @@
       ],
       "routeId": "e51d07ae64c4905ca3247",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/af/b6/68/afb668a8-fc8b-582c-ebd4-7ac3c9b56c1d/888272099294_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1623984484",
-        "w": 100,
-        "h": 100,
-        "title": "Our Blues, Pt. 8 (Original Television Soundtrack)"
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e90277eafaba6f54e5dd3fe2",
+        "title": "Our Blues, Pt. 8 (Original Television Soundtrack)",
+        "source": "https://open.spotify.com/album/7HGYMEqDL4pBarAVmpQDho",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/our-blues-pt-8-original-television-soundtrack-single/1623984484?uo=4"
@@ -349,7 +350,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/7GAgQKzoFrEo0ijpW88se8",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "Poppy (Korean Ver.)",
@@ -371,12 +375,13 @@
       ],
       "routeId": "ee9f04b147104274e1487",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a5/ea/16/a5ea16bd-ef8a-c0a3-87eb-078f77bf691d/cover_KM0016800_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1669378321",
-        "w": 100,
-        "h": 100,
-        "title": "Poppy (Korean Ver.)"
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029ad171c61dc18335f76e1138",
+        "title": "Poppy (Korean Ver.)",
+        "source": "https://open.spotify.com/album/5zjvNPacLQjzsBVDxyhuiu",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/poppy-korean-ver-single/1669378321?uo=4"
@@ -454,7 +459,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/5bAsWS1V3sJyZvDPXMSTUC",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "TEENFRESH",
@@ -553,7 +561,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/4SPDsfJ3CigkggDigodW2L",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "Bubble (Japanese Ver.)",
@@ -582,7 +593,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/0LIFa5uJeyyNq58t9k4UfH",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "Metamorphic",
@@ -761,7 +775,10 @@
         "w": 300,
         "h": 300,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
-      }
+      },
+      "catalogCount": 3,
+      "catalogCountSource": "https://open.spotify.com/album/04zQRW9brhcUtaDHQ8SH9u",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "…ㅣ (Dot Dot Dot)",
@@ -1466,6 +1483,36 @@
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/1654124214"
+    },
+    {
+      "title": "KPOPPED Soundtrack",
+      "date": "2025-09-19",
+      "type": "ost",
+      "country": "KR",
+      "source": "https://open.spotify.com/album/2YBF65bHn7YmRz5q9ecJmu",
+      "catalogCountSource": "https://open.spotify.com/album/2YBF65bHn7YmRz5q9ecJmu",
+      "catalogCount": 14,
+      "full": false,
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 6,
+          "title": "Karma Chameleon",
+          "credit": "Boy George, STAYC, KPOPPED",
+          "url": "https://open.spotify.com/album/2YBF65bHn7YmRz5q9ecJmu",
+          "routeId": "t823f188ff25e1dd4b7b7"
+        },
+        {
+          "disc": 1,
+          "number": 12,
+          "title": "Waterfalls",
+          "credit": "TLC, STAYC, KPOPPED",
+          "url": "https://open.spotify.com/album/2YBF65bHn7YmRz5q9ecJmu",
+          "routeId": "t6635d18a1b5e87eea955"
+        }
+      ],
+      "editionNote": "原艺人与团体重新制作演绎；真实母版14位。",
+      "routeId": "e9172df8ebf642f2e922e"
     }
   ],
   "routeHistory": [

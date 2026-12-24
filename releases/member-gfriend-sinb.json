@@ -367,7 +367,16 @@
         }
       ],
       "editionNote": "正式版次来源；组合/合作参与资料按真实署名，非独唱归属。",
-      "routeId": "e2e09c8794901185ed9e0"
+      "routeId": "e2e09c8794901185ed9e0",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/07/13/a80713f5-77c0-a167-3f47-6d8943fc0c92/STATION_X_0_SEULGI_X_SinB_X_CHUNGHA_X_SOYEON_Wow_Thing_DIGITAL_COVER.jpg/100x100bb.jpg",
+        "title": "Wow Thing",
+        "source": "https://music.apple.com/us/album/wow-thing-single/1437000989",
+        "w": 100,
+        "h": 100,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+      }
     },
     {
       "title": "回:Walpurgis Night",
@@ -391,12 +400,13 @@
       "additionalSource": "https://music.bugs.co.kr/artist/80216536/albums?wl_ref=S_ar_01_03",
       "routeId": "ef6197b524151e22dcf08",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/eb/fa/dbebfa4d-7ecd-ce91-8b87-ee762f3296c3/8804775152771_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/%E5%9B%9E-walpurgis-night/1754053445?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "回:Walpurgis Night"
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023bd57d101db4c492a5b477a5",
+        "title": "回:Walpurgis Night",
+        "source": "https://open.spotify.com/album/6kfPGWOSabPMdO2AoSDeXY",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "rights": {
         "name": "℗ 2020 SOURCE MUSIC",

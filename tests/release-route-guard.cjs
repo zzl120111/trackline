@@ -12,7 +12,7 @@ test('routes with raw artistId, releases, member portraits and track pages all r
   const slices=raw?data.releases.map((v,i)=>i):[0];
   for(const i of slices){
    const tracks=data.releases[i].tracks??[];const args=[null,...new Set(tracks.length?[0,tracks.length-1]:[])];
-   for(const n of args){const [body,target]=await render('?artist='+key+'&id='+data.releases[i].routeId+(n===null?'':'&track='+tracks[n].routeId),data);assert.equal(target,'releases/'+key+'.json');assert.ok(data.releases[i].identityExcluded?body.includes('身份纠错')&&body.includes('返回艺人目录'):scoped?body.includes('&amp;credit=1'):body.includes('href="artists/'+a+'.html"'),key);assert.ok(body.includes('<h1>'));assert.ok(!body.includes('没有找到这份发行资料'));}
+   for(const n of args){const [body,target]=await render('?artist='+key+'&id='+data.releases[i].routeId+(n===null?'':'&track='+tracks[n].routeId),data);assert.equal(target,'releases/'+key+'.json');assert.ok(data.releases[i].identityExcluded?body.includes('身份纠错')&&body.includes('返回艺人目录'):data.releases[i].identityPending?body.includes('发行归属待核')&&body.includes('返回艺人目录'):scoped?body.includes('&amp;credit=1'):body.includes('href="artists/'+a+'.html"'),key);assert.ok(body.includes('<h1>'));assert.ok(!body.includes('没有找到这份发行资料'));}
   }
  }
  console.log('Catalogs exercised:',total,'bare IDs:',bare);
@@ -37,3 +37,13 @@ test('iKON preserves mistaken historical link but does not claim other performer
  const [body]=await render('?artist=ikon&id=eb37b4fdbce5319c977d5&track=t67d0ce000307147aedaa',data);
  assert.ok(body.includes('归属纠错')&&body.includes('WeiBird')&&!body.includes('没有找到这份发行资料'));
 });
+
+test('BAE173 namesake source conflict preserves route, excludes confirmed discography',async()=>{
+ const data=JSON.parse(read('releases/bae173.json'));const r=data.releases.find(x=>x.routeId==='eba6d9f07377d59ecca27');
+ assert.equal(r.identityPending,true);assert.equal(r.full,false);assert.ok(r.identityReviewSources.length>=2);
+ const [body]=await render('?artist=bae173&id='+r.routeId,data);assert.ok(body.includes('发行归属待核')&&!body.includes('没有找到这份发行资料'));
+});
+
+test('Jongmin partial edition preserves wrong-credit historical link',async()=>{const data=JSON.parse(read('releases/member-koyote-jongmin.json'));const r=data.releases.find(x=>x.routeId==='ea4190b366416b373fad7');assert.equal(r.catalogCount,4);assert.equal(r.tracks.length,2);assert.equal(r.tracks[1].credit,'김종민');const [body]=await render('?artist=member-koyote-jongmin&id='+r.routeId+'&track=t890e9af69d1dcdf9877b',data);assert.ok(body.includes('归属纠错')&&body.includes('Sage'));});
+
+test('Italian VANNER recording remains a corrected historical route',async()=>{const data=JSON.parse(read('releases/vanner.json'));const r=data.releases.find(x=>x.routeId==='e70105bb131ca8de3e66a');assert.equal(r.identityExcluded,true);assert.equal(r.full,false);const [body]=await render('?artist=vanner&id='+r.routeId,data);assert.ok(body.includes('身份纠错')&&body.includes('返回艺人目录'));});

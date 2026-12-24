@@ -86,12 +86,13 @@
         "https://music.apple.com/us/album/second-wind/1668145592"
       ],
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/df/ec/37/dfec37b0-9c39-dfce-fefe-61cfd05e1680/196922266546_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/second-wind/1668145592",
-        "w": 100,
-        "h": 100,
-        "title": "SECOND WIND"
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021869a85947a5ea00df8c936f",
+        "title": "SECOND WIND",
+        "source": "https://open.spotify.com/album/4dHtpne5cAAGgDYFNHu7jW",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "catalogCount": 3,
       "catalogCountSource": "https://music.bugs.co.kr/album/4083586"
@@ -142,12 +143,13 @@
         "https://music.apple.com/us/album/teleparty/1786412390"
       ],
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/b1/bc/83b1bc17-962e-4cc2-2605-328c1f638b5c/198704273926_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/teleparty/1786412390",
-        "w": 100,
-        "h": 100,
-        "title": "TELEPARTY"
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02476c066c08dd622baf767a40",
+        "title": "TELEPARTY",
+        "source": "https://open.spotify.com/album/4aVPbSv7GmCaa1qRxjpLSq",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "catalogCount": 3,
       "catalogCountSource": "https://open.spotify.com/album/4aVPbSv7GmCaa1qRxjpLSq"
@@ -214,7 +216,16 @@
         }
       ],
       "editionNote": "具体发行版本与来源；不代表全生涯。",
-      "routeId": "ebb25461137569e640584"
+      "routeId": "ebb25461137569e640584",
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/378111/37811142.jpg",
+        "title": "굿데이 2025 (텔레파시 + 달빛 창가에서)",
+        "source": "https://music.bugs.co.kr/album/37811142",
+        "w": 1200,
+        "h": 1200,
+        "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配1/1；原封面已解码，仅来源引用。"
+      }
     }
   ],
   "routeHistory": [
