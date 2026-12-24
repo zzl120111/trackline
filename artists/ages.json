@@ -7048,6 +7048,43 @@
       "birth": "1982-01-15",
       "source": "https://www.kdj.or.kr/bbs/singer.php?id=373",
       "deceased": false
+    },
+    "member-deux-lee-hyun-do": {
+      "birth": "1972-09-05",
+      "source": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=232625&id=&lang=e&menu_cate=artist&page=220",
+      "deceased": false
+    },
+    "member-a4-jay": {
+      "birth": "1980-11-25",
+      "source": "https://kprofiles.com/a4-profile/",
+      "deceased": false
+    },
+    "member-a4-steve": {
+      "birth": "1981-06-07",
+      "source": "https://kprofiles.com/a4-profile/",
+      "deceased": false
+    },
+    "member-a4-austin": {
+      "birth": "1981-05-06",
+      "source": "https://kprofiles.com/a4-profile/",
+      "deceased": false
+    },
+    "member-a4-wheesung": {
+      "birth": "1982-02-05",
+      "source": "https://www.ktci.org/singer/%ED%9C%98%EC%84%B1-279/",
+      "deceased": true,
+      "death": "2025-03-10",
+      "deathSource": "https://www.yna.co.kr/amp/view/AKR20250310151600704"
+    },
+    "member-bb-1996-soyeon": {
+      "birth": "1974-08-20",
+      "source": "https://music.bugs.co.kr/artist/1773?wl_ref=list_ar_01_ar",
+      "deceased": false
+    },
+    "member-bb-1996-leeji": {
+      "birth": "1975-03-10",
+      "source": "https://music.bugs.co.kr/artist/8008994",
+      "deceased": false
     }
   },
   "groups": {
@@ -8008,20 +8045,16 @@
       ]
     },
     "artist-milk": {
-      "ids": [
-        "member-milk-heebon",
-        "member-milk-bomi",
-        "member-milk-hyunjin",
-        "member-milk-yumi"
-      ],
-      "label": "已收录参考阵容",
-      "total": 4,
+      "ids": [],
+      "label": "2003年解散，历史阵容不计算现役均龄",
+      "total": 0,
       "allIds": [
         "member-milk-heebon",
         "member-milk-bomi",
         "member-milk-hyunjin",
         "member-milk-yumi"
-      ]
+      ],
+      "source": "https://www.melon.com/artist/detail.htm?artistId=101444"
     },
     "artist-nmixx": {
       "ids": [
@@ -8085,12 +8118,10 @@
         "member-sechskies-jiwon",
         "member-sechskies-jaijin",
         "member-sechskies-jaeduck",
-        "member-sechskies-suwon",
-        "member-sechskies-sunghoon",
-        "member-sechskies-jiyong"
+        "member-sechskies-suwon"
       ],
-      "label": "已收录参考阵容",
-      "total": 6,
+      "label": "YG官方现列四名；两名历史成员不计现役均龄",
+      "total": 4,
       "allIds": [
         "member-sechskies-jiwon",
         "member-sechskies-jaijin",
@@ -8098,7 +8129,8 @@
         "member-sechskies-suwon",
         "member-sechskies-sunghoon",
         "member-sechskies-jiyong"
-      ]
+      ],
+      "source": "https://ygfamily.com/ko/artists/sechskies/profile"
     },
     "artist-ses": {
       "ids": [
@@ -12552,6 +12584,28 @@
       "total": 0,
       "label": "团体已停止活动；历史成员不计算现役平均年龄",
       "source": "https://enews.imbc.com/News/RetrieveNewsInfo/171071"
+    },
+    "artist-a4": {
+      "ids": [],
+      "allIds": [
+        "member-a4-jay",
+        "member-a4-steve",
+        "member-a4-austin",
+        "member-a4-wheesung"
+      ],
+      "total": 0,
+      "label": "团体已解散；历史成员不计算现役平均年龄",
+      "source": "https://kpopping.com/profiles/group/A4"
+    },
+    "artist-bb-1996": {
+      "ids": [],
+      "allIds": [
+        "member-bb-1996-soyeon",
+        "member-bb-1996-leeji"
+      ],
+      "total": 0,
+      "label": "团体已解散；历史成员不计算现役平均年龄",
+      "source": "https://kprofiles.com/b-b-members-profile/"
     }
   },
   "conflicts": [
