@@ -8,6 +8,7 @@
     const state = String(row.movement ?? '').trim().toLowerCase();
     if (['new_entry','new','new entry'].includes(state)) return 3;
     if (['reentry','re-entry','re_entry'].includes(state)) return 4;
+    if(row.officialDirection==='up')return 0;if(row.officialDirection==='down')return 1;
     return !Number.isSafeInteger(row.delta) ? 5 : row.delta > 0 ? 0 : row.delta < 0 ? 1 : 2;
   }
   function model(chart, rows) {
