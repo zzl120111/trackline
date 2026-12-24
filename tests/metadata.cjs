@@ -38,3 +38,24 @@ const rootMock={querySelector:()=>({insertAdjacentHTML:(_,html)=>dupView=html}),
 const dupCtx=vm.createContext({URL,location:{pathname:'/trackline/artists/artist-zea-five.html'},window:{},document:{querySelector:()=>rootMock}});
 for(const p of ['metadata-data.js','metadata.js'])vm.runInContext(fs.readFileSync(p,'utf8'),dupCtx);
 assert.ok(!dupView.includes('<dt>母团</dt>'));assert.ok(dupView.includes('历史经纪公司'));
+
+// Temporary mock gallery exceeds the former cap. Does not alter metadata-data.js.
+let openGallery='';
+const galleryCtx=vm.createContext({URL,location:{pathname:'/trackline/artists/artist-fixture.html'},window:{},document:{querySelector:()=>({querySelector:()=>({insertAdjacentHTML:(_,html)=>openGallery=html})})}});
+const fixture=Array.from({length:17},(_,i)=>({...data.artists['artist-ive'].photo,localPath:'assets/artist-photos/artist-fixture-'+i+'.jpg',localSha256:'fixture-'+i,date:'2024-01-'+String(17-i).padStart(2,'0')}));
+galleryCtx.window.TracklineMetaData={artists:{'artist-fixture':{photo:fixture[0],photos:[...fixture,...fixture.slice(0,2)]}}};
+vm.runInContext(fs.readFileSync('metadata.js','utf8'),galleryCtx);
+assert.ok(openGallery.includes('艺人照片 · 17 张'));
+assert.equal((openGallery.match(/class="sourced-photo"/g)||[]).length,17);
+assert.equal((openGallery.match(/loading="lazy"/g)||[]).length,17);
+assert.ok(openGallery.indexOf('artist-fixture-16.jpg')<openGallery.indexOf('artist-fixture-0.jpg'));
+assert.ok(openGallery.includes('data-gallery-step="1"')&&openGallery.includes('tabindex="0"'));
+console.log('PASS 17 unique fixture photos, lazy loading, date order, navigation controls retained.');
+const mockTrack={scrollLeft:0,querySelector:()=>({getBoundingClientRect:()=>({width:100})}),scrollBy({left}){this.scrollLeft=Math.max(0,Math.min(16*112,this.scrollLeft+left))}};
+for(let i=0;i<15;i++)galleryCtx.window.TracklineGalleryControl.move(mockTrack,1,'auto');
+assert.equal(mockTrack.scrollLeft,15*112,'navigate to sixteenth fixture photo');
+galleryCtx.window.TracklineGalleryControl.move(mockTrack,1,'auto');
+assert.equal(mockTrack.scrollLeft,16*112,'navigate to seventeenth fixture photo');
+galleryCtx.window.TracklineGalleryControl.move(mockTrack,-1,'auto');
+assert.equal(mockTrack.scrollLeft,15*112,'navigate backward');
+console.log('PASS gallery navigation step to photos 16 and 17 and back.');

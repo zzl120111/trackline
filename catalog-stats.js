@@ -8,16 +8,23 @@ const metric=(label,value,small)=>{let x=el('div',null,'catalog-metric');x.appen
 const section=(title,text)=>{let x=el('div',null,'catalog-stat-box');x.append(el('h3',title),el('p',text));return x};
 fetch('catalog-stats.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('unavailable');return r.json()}).then(s=>{
  if(s.schema!=='trackline-catalog-stats.v1')throw Error('schema');
- const c=s.current.counts,d=s.recent.net||{},pct=(x,y)=>y>0?(100*x/y).toFixed(1)+'%':'待核';
+ const c=s.current.counts,d=s.recent.net||{},pct=(x,y)=>Number.isFinite(x)&&y>0?(100*x/y).toFixed(1)+'%':'待核';
  root.replaceChildren();
  const desc=el('p','最近资料发布日期：'+time(s.current.at)+'（新加坡时间）','muted');root.append(desc);
  const g=el('div',null,'catalog-metrics');
  for(const [label,k,detail] of [['艺人／团体及分队','artists','独立档案'],['成员档案','members','独立成员页面'],['发行版本','releases','曾标曲序完整 '+n(c.fullReleases)+' · 部分 '+n(c.partialReleases)],['曲目位置','tracks','不同版本及曲序分列'],['有本地照片的档案','localPhotos',pct(c.localPhotos,c.artists+c.members)+' 资料页覆盖'+(Number.isInteger(c.localPhotoFiles)?' · '+n(c.localPhotoFiles)+' 张照片':'')],['发行封面','releaseCovers',pct(c.releaseCovers,c.releases)+' 对应发行版本'],['曲目封面','trackCovers',pct(c.trackCovers,c.tracks)+' 曲位覆盖'],['成员生日','memberBirthdates',pct(c.memberBirthdates,c.members)+' 已核覆盖'],['成员国籍','memberNationalities',pct(c.memberNationalities,c.members)+' 有来源字段'],['团内定位','memberPositions',pct(c.memberPositions,c.members)+' 有来源字段'],['曲风或平台分类有据曲位','verifiedGenreTracks',pct(c.verifiedGenreTracks,c.tracks)+' 曲位覆盖'],['具体曲风有据','specificGenreTracks','逐曲风格证据，不含宽泛平台分类'],['仅有平台分类','platformCategoryTracks','具体音乐风格仍需补核'],['榜单歌曲曲风','verifiedGenreSongs',n(c.songEntities)+' 个歌曲实体']])g.append(metric(label,n(c[k]),detail));
  root.append(g,el('p','全部艺人生涯真实发行总量未知；不以收录数量作为完整率分母。原曲序标记也不等于独立来源复核。','muted'));
- const quality=section('资料缺口与核验','明确存有来源期望曲数、且与当前曲序数量一致的版本：'+n(c.explicitExpectedCountMatch)+'；其余不能据此认定已核完整。');
+ const quality=section('资料缺口与核验','明确存有来源期望曲数、且与当前曲序数量一致的版本：'+n(c.explicitExpectedCountMatch)+' / '+n(c.releases)+'（'+pct(c.explicitExpectedCountMatch,c.releases)+'）；这是已有发行的来源曲数一致覆盖率，不是所有生涯资料准确率；其余不能据此认定已核完整。');
  const gaps=el('div',null,'catalog-metrics');
  for(const [label,v,small] of [['艺人曲库缺文件',c.artistCatalogMissing,'按实际页面目录定位'],['艺人曲库为空',c.artistCatalogEmpty,'有目录文件但未收录发行'],['有部分发行的艺人档案',c.artistCatalogPartial,'有发行，至少一个版本仍非全版'],['部分发行',c.partialReleases,'曲位缺失或非全版'],['成员独立发行待核',c.memberCatalogUnresolved,'未建曲库或未证明有个人发行'],['成员生日缺项',c.members-c.memberBirthdates,'待核日期'],['成员国籍缺项',c.members-c.memberNationalities,'待核或未公开'],['团内定位缺项',c.members-c.memberPositions,'待核或未公开'],['档案无本地照片',c.artists+c.members-c.localPhotos,'当前收录档案'],['发行封面缺项',c.releases-c.releaseCovers,'当前版本'],['曲位封面缺项',c.tracks-c.trackCovers,'当前曲位'],['具体曲风待核曲位',c.tracks-(c.specificGenreTracks??c.verifiedGenreTracks),'含仅有宽泛平台分类的曲位'],['榜单歌曲曲风待核',c.songEntities-c.verifiedGenreSongs,'当前独立歌曲实体']])gaps.append(metric(label,n(v),small));
  quality.append(gaps);root.append(quality);
+ const ptotal=c.photoProfilesTotal;
+ const pg=section('照片专项完整率（全库）','仅计入已存本站、来源许可明确、成功解码且文件SHA/尺寸一致的不同照片；不把外部候选或重复照片计入。档案数为全部艺人、团体、分队及成员页。');
+ const pgstats=el('div',null,'catalog-metrics');
+ for(const [label,k] of [['0 张','photoProfilesZero'],['1 张','photoProfilesOne'],['2–4 张','photoProfilesTwoToFour'],['5–15 张','photoProfilesFiveToFifteen'],['超过 15 张','photoProfilesOverFifteen']])pgstats.append(metric(label,n(c[k]),pct(c[k],ptotal)+' · 档案数 / '+n(ptotal)));
+ pgstats.append(metric('至少2张档案',n(c.photoProfilesAtLeastTwo),pct(c.photoProfilesAtLeastTwo,ptotal)+' · 全库目标100%'),metric('至少5张档案',n(c.photoProfilesAtLeastFive),pct(c.photoProfilesAtLeastFive,ptotal)+' · 每日最后一轮前目标>90%'),metric('已核不同照片总数',n(c.verifiedUniquePhotoFiles),'按真实文件SHA去重'));
+ pg.append(pgstats,el('p','每轮应更新范围内，至少5张照片的档案占比目标>85%；此处为全库覆盖，不是本轮实查成绩。仍未达到目标的档案继续补核。（有条件继续扩至15张以上）','muted'));root.append(pg);
+
  const w=el('div',null,'catalog-stat-rows'),recent=section(s.recent.exactWindow?'最近24小时 · 净增':'自可核基线 · 净增',s.recent.exactWindow?'统计截至 '+time(s.recent.asOf)+'；对比边界的实际版本。':'24小时准确基线不全，以下为最近可核基线至今的净增。');const gs=el('div',null,'catalog-metrics catalog-delta');
  for(const [label,k] of [['艺人／团体','artists'],['成员','members'],['发行版本','releases'],['曲目位置','tracks'],['有照片档案','localPhotos']])gs.append(metric(label,signed(d[k]),'净增'));
  recent.append(gs,el('p','基线：'+time(s.recent.baseline)+'；净增不是复核成功率。','muted'));w.append(recent);

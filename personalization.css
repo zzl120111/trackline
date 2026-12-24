@@ -1,0 +1,36 @@
+/* Trackline: optional, local-only interaction styles. */
+@media (any-pointer:fine){
+ html[data-tl-cursor]:not([data-tl-cursor="native"]):not([data-tl-cursor="hidden"]) body,html[data-tl-cursor]:not([data-tl-cursor="native"]):not([data-tl-cursor="hidden"]) body *{cursor:var(--tl-cursor),auto}
+ html[data-tl-cursor="hidden"] body,html[data-tl-cursor="hidden"] body *{cursor:none!important}
+ html[data-tl-cursor] body :is(input,textarea,[contenteditable],[contenteditable] *){cursor:text!important}
+ html[data-tl-cursor] body :is(select,option,.tl-personal,.tl-personal *){cursor:auto!important}
+ html[data-tl-cursor] body .tl-personal button{cursor:pointer!important}
+}
+.tl-personal{position:fixed;z-index:1200;right:clamp(8px,2vw,18px);bottom:calc(10px + env(safe-area-inset-bottom,0px));color:#29314f;font:13px/1.4 system-ui,sans-serif}
+.tl-personal [hidden]{display:none!important}
+.tl-personal-button{display:flex;align-items:center;gap:6px;border:1px solid #ada7dc;background:#fffdfa;color:#3e386d;border-radius:999px;padding:6px 10px;font:inherit;font-weight:700;box-shadow:0 3px 15px #231b6130}
+.tl-personal-preview{display:grid;place-items:center;flex:none;width:22px;height:22px;color:#8a5cda;font-size:18px}
+.tl-personal-preview svg{width:22px;height:22px}
+.tl-personal-panel{position:absolute;right:0;bottom:calc(100% + 10px);width:min(250px,calc(100vw - 24px));box-sizing:border-box;padding:14px;border:1px solid #bab4d9;border-radius:16px;background:#fffdfa;box-shadow:0 9px 32px #25265742;max-height:calc(100dvh - 80px);overflow:auto}
+.tl-personal-panel strong{display:block;font-size:15px;margin-bottom:11px}
+.tl-personal-panel label{display:grid;gap:4px;margin:9px 0;font-weight:650}
+.tl-personal-panel select{max-width:100%;width:100%;padding:7px;border:1px solid #b9b4ce;border-radius:8px;background:#f7f5ff;color:#302945;font:inherit}
+.tl-personal-panel .tl-personal-motion{display:flex;align-items:center;gap:6px}
+.tl-personal-panel small{display:block;color:#625d73;margin-top:8px;font-size:11px}
+.tl-personal-reset{padding:7px 11px;border-radius:8px;border:1px solid #b7b1dd;background:#eeeafe;color:#3d2d6e;font:inherit}
+.tl-personal :focus-visible{outline:2px solid #7656d8;outline-offset:2px}
+.tl-personal-spark{position:fixed;width:32px;height:32px;pointer-events:none;z-index:1199;transform:translate(-50%,-50%) scale(.4);animation:tl-personal-pop .6s ease-out both}
+.tl-personal-spark svg{width:100%;height:100%;filter:drop-shadow(0 2px 4px #35336330)}
+.tl-spark-move{width:17px;height:17px;animation:tl-personal-drift .55s ease-out both}
+.tl-spark-orbit svg{animation:tl-personal-orbit .55s ease-out both}
+.tl-spark-disc svg{animation:tl-personal-spin .55s ease-out both}
+@keyframes tl-personal-pop{0%{opacity:.85;transform:translate(-50%,-50%) scale(.4)}40%{opacity:1;transform:translate(-50%,-70%) scale(1.2)}100%{opacity:0;transform:translate(-50%,-120%) scale(.7)}}
+@keyframes tl-personal-drift{from{opacity:.6;transform:translate(-50%,-50%) scale(.6)}to{opacity:0;transform:translate(-50%,-10%) scale(.2)}}
+@keyframes tl-personal-orbit{from{transform:perspective(100px) rotateY(-55deg) rotateZ(-20deg)}to{transform:perspective(100px) rotateY(35deg) rotateZ(45deg)}}
+@keyframes tl-personal-spin{from{transform:rotate(0)}to{transform:rotate(95deg)}}
+@media(prefers-reduced-motion:reduce){.tl-personal-spark{display:none!important}}
+
+/* Desktop afterimages: native cursor stays sharp; only transient decorations blur. */
+.tl-spark-move.tl-spark-trail{width:25px;height:25px;animation:tl-trail-fade .6s ease-out both}
+.tl-spark-move.tl-spark-blur svg{filter:blur(1.8px) drop-shadow(0 2px 3px #49377940)}
+@keyframes tl-trail-fade{0%{opacity:.55;transform:translate(-50%,-50%) scale(.88)}100%{opacity:0;transform:translate(-50%,-50%) scale(.25)}}

@@ -19,3 +19,6 @@ visit(document);
 if(typeof MutationObserver==='function'&&document.body)new MutationObserver(records=>{for(const r of records){if(r.type==='attributes'){rewrite(r.target);continue}for(const n of r.addedNodes)if(n.nodeType===1)visit(n)}}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
 document.addEventListener('click',event=>{const a=event.target?.closest?.('a[href]');if(a)rewrite(a)},true);
 })();
+
+// Shared same-origin optional interaction personalization; no outside network dependency.
+(()=>{if(typeof document==='undefined'||!document.head||!document.createElement||!document.body||typeof location==='undefined'||location.hostname!=='zzl120111.github.io'||!location.pathname.startsWith('/trackline/'))return;if(document.querySelector?.('#tl-personal-js'))return;const base='https://zzl120111.github.io/trackline/',style=document.createElement('link'),script=document.createElement('script');style.rel='stylesheet';style.href=base+'personalization.css?v=20261225-1';script.id='tl-personal-js';script.src=base+'personalization.js?v=20261225-1';script.defer=true;document.head.append(style,script)})();

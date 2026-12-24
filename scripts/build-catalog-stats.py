@@ -3,7 +3,7 @@ Usage: python scripts/build-catalog-stats.py ROOT state.json OUTPUT
 state.json: asOf, publishedAt, sourceCommit, baseline (optional), round, next, plan
 If output exists its history is preserved, and the new actual snapshot is added.
 """
-import sys,json,re,unicodedata
+import sys,json,re,unicodedata,hashlib
 from pathlib import Path
 from datetime import datetime,timedelta,timezone
 def parse_javascript(p):return json.loads(p.read_text().split('=',1)[1].strip().rstrip(';'))
@@ -71,15 +71,35 @@ def counts(root):
      if genres.get('records',{}).get(genres.get('tracks',{}).get(t.get('routeId')),{}).get('kind')=='platform-category':platform_genre+=1
     ct=t.get('cover') or meta(norm(t.get('title'))).get('cover') or c
     if cover_valid(ct,root):tc+=1
- photo=0;local_photo_files=set()
+ # Strict gallery counts: unique decoded local bytes, valid provenance, matching dimensions+SHA.
+ # No remote-only record or broken/unverified file contributes to the new threshold.
+ from PIL import Image
+ photo=0;local_photo_files=set();photo_buckets=[0,0,0,0,0];verified_files=set();photo_cache={}
  for k in ids|members:
   rec=md.get('artists',{}).get(k,{})
-  paths=set()
+  paths=set();valid=set()
   for v in [rec.get('photo',{}),*(rec.get('photos') or [])]:
    if not isinstance(v,dict):continue
    path=v.get('localPath')
-   if isinstance(path,str) and path.startswith('assets/artist-photos/') and (root/path).is_file() and v.get('license'):paths.add(path)
+   if not (isinstance(path,str) and re.fullmatch(r'assets/artist-photos/(?:artist|member)-[a-z0-9-]+\.(?:jpg|png|webp)',path) and (root/path).is_file() and v.get('license')):continue
+   paths.add(path)
+   page=str(v.get('page',''));lic=str(v.get('licenseUrl',''));credit=v.get('credit');sha=v.get('localSha256')
+   commons=page.startswith('https://commons.wikimedia.org/wiki/File:')
+   cc=commons and lic.startswith('https://creativecommons.org/')
+   pd=commons and v.get('license')=='Public domain' and lic==page
+   press=v.get('permissionSource')==page and page in ['https://prtimes.com/main/html/rd/p/000003204.000064643.html','https://prtimes.com/main/html/rd/p/000003205.000064643.html'] and credit=='©Chapter-I' and v.get('license')=='新闻稿图片使用许可（署名）'
+   tainan=commons and credit=='臺南市政府新聞及國際關係處' and v.get('license')=='臺南市政府網站資料開放宣告（署名）' and lic=='https://www.tainan.gov.tw/cp.aspx?n=13612' and v.get('permissionSource')==lic and page in ['https://commons.wikimedia.org/wiki/File:EPEX_2022_(3).jpg','https://commons.wikimedia.org/wiki/File:Evnne_Tainan_2024.jpg']
+   if not (credit and (cc or pd or press or tainan) and isinstance(sha,str) and re.fullmatch('[0-9a-f]{64}',sha)):continue
+   if path not in photo_cache:
+    try:
+     with Image.open(root/path) as im:
+      im.load(); dims=im.size
+     photo_cache[path]=(hashlib.sha256((root/path).read_bytes()).hexdigest(),dims)
+    except Exception:photo_cache[path]=None
+   if photo_cache[path]==(sha,(v.get('localW'),v.get('localH'))):
+    valid.add(sha);verified_files.add(sha)
   if paths:photo+=1;local_photo_files.update(paths)
+  size=len(valid);photo_buckets[0 if size==0 else 1 if size==1 else 2 if size<5 else 3 if size<=15 else 4]+=1
  births=0;nat=0;pos=0
  agepath=root/'artists/ages.json'
  if agepath.exists():
@@ -100,7 +120,7 @@ def counts(root):
  census=profile_catalog_census(root)
  song_entities=list((root/'entities').glob('song-*.json'))
  verified_song_genre=sum(verified_genre_id('songs',q.stem[5:]) for q in song_entities)
- return dict(artistCatalogMissing=len(census["missing"]),artistCatalogEmpty=len(census["empty"]),artistCatalogPartial=len(census["partial"]),artistCatalogNonempty=len(census["nonempty"])+len(census["partial"]),verifiedGenreTracks=verified_genre,platformCategoryTracks=platform_genre,specificGenreTracks=verified_genre-platform_genre,verifiedGenreSongs=verified_song_genre,songEntities=len(song_entities),explicitExpectedCountMatch=explicit,memberCatalogUnresolved=unresolved,memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),releaseCovers=pc,trackCovers=tc)
+ return dict(artistCatalogMissing=len(census["missing"]),artistCatalogEmpty=len(census["empty"]),artistCatalogPartial=len(census["partial"]),artistCatalogNonempty=len(census["nonempty"])+len(census["partial"]),verifiedGenreTracks=verified_genre,platformCategoryTracks=platform_genre,specificGenreTracks=verified_genre-platform_genre,verifiedGenreSongs=verified_song_genre,songEntities=len(song_entities),explicitExpectedCountMatch=explicit,memberCatalogUnresolved=unresolved,memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),verifiedUniquePhotoFiles=len(verified_files),photoProfilesZero=photo_buckets[0],photoProfilesOne=photo_buckets[1],photoProfilesTwoToFour=photo_buckets[2],photoProfilesFiveToFifteen=photo_buckets[3],photoProfilesOverFifteen=photo_buckets[4],photoProfilesAtLeastTwo=sum(photo_buckets[2:]),photoProfilesAtLeastFive=sum(photo_buckets[3:]),photoProfilesTotal=sum(photo_buckets),releaseCovers=pc,trackCovers=tc)
 def parse_time(v):return datetime.fromisoformat(v.replace('Z','+00:00'))
 def build(root,state,old):
  current={'at':state['publishedAt'],'source':state['sourceCommit'],'sourceKind':state.get('sourceKind','snapshot'),'counts':counts(root)}

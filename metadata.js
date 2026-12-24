@@ -23,7 +23,7 @@
   const timeKey=p=>{const v=String(p?.captureTime??p?.time??'').trim();return /^(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/.test(v)?v.padEnd(8,':00'):'99:99:99'};
   const seqKey=p=>Number.isFinite(p?.sequence)?p.sequence:Number.MAX_SAFE_INTEGER;
   const seenPhotos=new Set(),photoRows=[];
-  for(const p of [x.photo,...(Array.isArray(x.photos)?x.photos:[])]){if(photoRows.length>=15)break;if(!p)continue;const id=p.localSha256||p.localPath||p.url||p.page;if(!id||seenPhotos.has(id))continue;const item=photoItem(p);if(item){seenPhotos.add(id);photoRows.push({item,date:dateKey(p),time:timeKey(p),sequence:seqKey(p),id:String(id)})}}
+  for(const p of [x.photo,...(Array.isArray(x.photos)?x.photos:[])]){if(!p)continue;const id=p.localSha256||p.localPath||p.url||p.page;if(!id||seenPhotos.has(id))continue;const item=photoItem(p);if(item){seenPhotos.add(id);photoRows.push({item,date:dateKey(p),time:timeKey(p),sequence:seqKey(p),id:String(id)})}}
   photoRows.sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time)||a.sequence-b.sequence||a.id.localeCompare(b.id));
   const photoHtml=photoRows.map(row=>row.item).join('');
   const photo=photoRows.length>1?'<div class="artist-gallery" aria-label="艺人照片图集"><div class="gallery-toolbar"><p class="gallery-count">艺人照片 · '+photoRows.length+' 张</p><div class="gallery-controls"><button type="button" data-gallery-step="-1" aria-label="上一张照片">‹ 上一张</button><button type="button" data-gallery-step="1" aria-label="下一张照片">下一张 ›</button></div></div><div class="gallery-track" role="region" aria-label="照片图集，可横向滑动" tabindex="0">'+photoHtml+'</div></div>':photoHtml;
