@@ -2976,7 +2976,17 @@
           "url": "https://open.spotify.com/track/42h7yc9Rda1IOMYLACVgld",
           "disc": 1,
           "number": 1,
-          "routeId": "t55349700cb3387f2ee52"
+          "routeId": "t55349700cb3387f2ee52",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6206551",
+            "language": "韩语",
+            "themeZh": "通过饮品的感官联想，表现初陷恋爱时的愉悦、诱惑与失控。",
+            "themeSource": "https://music.bugs.co.kr/album/4087627",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "Regret It",
@@ -3046,12 +3056,13 @@
       "routeId": "e3b51b1722330214b1b04",
       "additionalSource": "https://music.apple.com/us/album/exist-the-7th-album/1695833432?uo=4",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/a4/45/b4a445fb-e3f6-8c42-73c7-1cd99fa1a129/dj.uwnxssra.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/exist-the-7th-album/1695833432?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "EXIST – The 7th Album"
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027657059390a7871c158fd966",
+        "title": "EXIST – The 7th Album",
+        "source": "https://open.spotify.com/album/4qMcBYh4ZlwDeb7vfgZO61",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/exist-the-7th-album/1695833432"
@@ -4540,6 +4551,1214 @@
       },
       "catalogCount": 9,
       "catalogCountSource": "https://music.apple.com/us/album/the-war-the-4th-album-chinese-version/1260296026"
+    },
+    {
+      "title": "The 2nd Mini Album 'Overdose' - EP（EXO-K版）",
+      "date": "2014-05-07",
+      "type": "ep",
+      "credit": "EXO-K",
+      "source": "https://music.apple.com/us/album/874164741",
+      "typeSource": "https://music.apple.com/us/album/874164741",
+      "full": true,
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.apple.com/us/album/874164741",
+      "tracks": [
+        {
+          "title": "Overdose",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/874164828",
+          "routeId": "t0584cce3de982044f522"
+        },
+        {
+          "title": "Moonlight",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/874164829",
+          "routeId": "te4f4cffdc02f9c541d35"
+        },
+        {
+          "title": "Thunder",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/874164830",
+          "routeId": "td0502635a493477fc507"
+        },
+        {
+          "title": "Run",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/874164831",
+          "routeId": "t9b064392969a693c9551"
+        },
+        {
+          "title": "Love, Love, Love",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/874164834",
+          "routeId": "t0b8984e80e3ecf78083a"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2014 SM Entertainment",
+        "source": "https://music.apple.com/us/album/874164741"
+      },
+      "routeId": "e7ba4e4d103fb39a11007"
+    },
+    {
+      "title": "Mama (The 1st Mini Album) - EP（EXO-K版）",
+      "date": "2012-04-09",
+      "type": "ep",
+      "credit": "EXO-K",
+      "source": "https://music.apple.com/us/album/854917291",
+      "typeSource": "https://music.apple.com/us/album/854917291",
+      "full": true,
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.apple.com/us/album/854917291",
+      "tracks": [
+        {
+          "title": "Mama",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/854917384",
+          "routeId": "t86d7ff05c182955ae0ba"
+        },
+        {
+          "title": "What Is Love",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/854917385",
+          "routeId": "tc2388cf090ea145cde6c"
+        },
+        {
+          "title": "History",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/854917386",
+          "routeId": "tcceed07c1e5b3577a52b"
+        },
+        {
+          "title": "Angel",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/854917387",
+          "routeId": "t332145fe64769e5c5f48"
+        },
+        {
+          "title": "Two Moons (feat. Key)",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/854917388",
+          "routeId": "tdd95a34ae72b4e2ff843"
+        },
+        {
+          "title": "Machine",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.apple.com/us/song/854917389",
+          "routeId": "te7efaa15161ac985743c"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2012 SM Entertainment",
+        "source": "https://music.apple.com/us/album/854917291"
+      },
+      "routeId": "e920bdef38f8a8057a6a6"
+    },
+    {
+      "title": "The 2nd Mini Album 'Overdose' - EP（EXO-M版）",
+      "date": "2014-05-07",
+      "type": "ep",
+      "credit": "EXO-M",
+      "source": "https://music.apple.com/us/album/874290401",
+      "typeSource": "https://music.apple.com/us/album/874290401",
+      "full": true,
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.apple.com/us/album/874290401",
+      "tracks": [
+        {
+          "title": "Overdose",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/874290410",
+          "routeId": "t16e93fb3f1dcfc1ce5c1"
+        },
+        {
+          "title": "Moonlight",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/874290411",
+          "routeId": "t8a8b41339ead5ee4580d"
+        },
+        {
+          "title": "Thunder",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/874290412",
+          "routeId": "tec50cb22eb47353ab731"
+        },
+        {
+          "title": "Run",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/874290413",
+          "routeId": "t9c796d70c3bcd41cc48a"
+        },
+        {
+          "title": "Love, Love, Love",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/874290414",
+          "routeId": "t7d2cb0803b650008bd68"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2014 SM Entertainment",
+        "source": "https://music.apple.com/us/album/874290401"
+      },
+      "routeId": "e5e112ba46f75d74b9623"
+    },
+    {
+      "title": "Mama (The 1st Mini Album) - EP（EXO-M版）",
+      "date": "2012-04-09",
+      "type": "ep",
+      "credit": "EXO-M",
+      "source": "https://music.apple.com/us/album/854942041",
+      "typeSource": "https://music.apple.com/us/album/854942041",
+      "full": true,
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.apple.com/us/album/854942041",
+      "tracks": [
+        {
+          "title": "Mama (Chinese Version)",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/854942066",
+          "routeId": "ta70e2d98bb72c3036d39"
+        },
+        {
+          "title": "What Is Love (Chinese Version)",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/854942067",
+          "routeId": "t9a6414c78d7e9aedfcc8"
+        },
+        {
+          "title": "History (Chinese Version)",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/854942068",
+          "routeId": "t19ddaa3a89035178350d"
+        },
+        {
+          "title": "Angel",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/854942069",
+          "routeId": "t088200bd3b8a3de7a666"
+        },
+        {
+          "title": "Two Moons (feat. Key)",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/854942070",
+          "routeId": "t4d8ec212aa77db991aba"
+        },
+        {
+          "title": "Machine (Chinese Version)",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.apple.com/us/song/854942081",
+          "routeId": "te6fd5fef66cbe424ebfb"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2012 SM Entertainment",
+        "source": "https://music.apple.com/us/album/854942041"
+      },
+      "routeId": "ead7253b4f3b7b19f4b24"
+    },
+    {
+      "title": "Dancing King - Single",
+      "date": "2016-09-17",
+      "type": "single",
+      "credit": "Yu Jae Seok & EXO",
+      "source": "https://music.apple.com/us/album/1155054229",
+      "typeSource": "https://music.apple.com/us/album/1155054229",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/1155054229",
+      "tracks": [
+        {
+          "title": "Dancing King",
+          "credit": "Yu Jae Seok & EXO",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1155054505",
+          "routeId": "t89888c280d7437464c5e"
+        },
+        {
+          "title": "Dancing King (Instrumental)",
+          "credit": "Yu Jae Seok & EXO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1155054506",
+          "routeId": "t4e066617690514d7591d"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。",
+      "rights": {
+        "name": "℗ 2016 SM Entertainment",
+        "source": "https://music.apple.com/us/album/1155054229"
+      },
+      "routeId": "ee0eb17029c4331a09dcd"
+    },
+    {
+      "title": "History - Single",
+      "date": "2012-03-09",
+      "type": "single",
+      "credit": "EXO-K",
+      "source": "https://music.apple.com/us/album/854912201",
+      "typeSource": "https://music.apple.com/us/album/854912201",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/854912201",
+      "tracks": [
+        {
+          "title": "History",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/854912208",
+          "routeId": "t654fbdc9a271b89e9ae3"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2012 SM Entertainment",
+        "source": "https://music.apple.com/us/album/854912201"
+      },
+      "routeId": "e5f05b46003d1a33cd5db",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d8/11/3a/d8113a49-77df-5caf-574e-a3db86a41633/asset.jpg/100x100bb.jpg",
+        "title": "History - Single",
+        "source": "https://music.apple.com/us/album/854912201",
+        "w": 100,
+        "h": 100,
+        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "What Is Love (Korean Version) - Single",
+      "date": "2012-01-30",
+      "type": "single",
+      "credit": "EXO-K",
+      "source": "https://music.apple.com/us/album/854911394",
+      "typeSource": "https://music.apple.com/us/album/854911394",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/854911394",
+      "tracks": [
+        {
+          "title": "What Is Love (Korean Version)",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/854911401",
+          "routeId": "t3b79140d3c4fcf6e3ef4"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2012 SM Entertainment",
+        "source": "https://music.apple.com/us/album/854911394"
+      },
+      "routeId": "e1625d2c10c57ef803c21",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3c/9d/c0/3c9dc051-58ef-89bc-3e87-e5a32ae1648b/asset.jpg/100x100bb.jpg",
+        "title": "What Is Love (Korean Version) - Single",
+        "source": "https://music.apple.com/us/album/854911394",
+        "w": 100,
+        "h": 100,
+        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "Mama - Single",
+      "date": "2012-04-08",
+      "type": "single",
+      "credit": "EXO-K",
+      "source": "https://music.apple.com/us/album/854929581",
+      "typeSource": "https://music.apple.com/us/album/854929581",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/854929581",
+      "tracks": [
+        {
+          "title": "Mama",
+          "credit": "EXO-K",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/854929605",
+          "routeId": "t2ab8da76fa2ae9faa378"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2012 SM Entertainment",
+        "source": "https://music.apple.com/us/album/854929581"
+      },
+      "routeId": "e10c8961109418d53c273",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/6d/3a/b1/6d3ab137-2b3b-bf81-95e8-c24ad655bdb6/asset.jpg/100x100bb.jpg",
+        "title": "Mama - Single",
+        "source": "https://music.apple.com/us/album/854929581",
+        "w": 100,
+        "h": 100,
+        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "History (Chinese Version) - Single",
+      "date": "2012-03-09",
+      "type": "single",
+      "credit": "EXO-M",
+      "source": "https://music.apple.com/us/album/854912202",
+      "typeSource": "https://music.apple.com/us/album/854912202",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/854912202",
+      "tracks": [
+        {
+          "title": "History (Chinese Version)",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/854912214",
+          "routeId": "t875def7175726bc755f5"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2012 SM Entertainment",
+        "source": "https://music.apple.com/us/album/854912202"
+      },
+      "routeId": "e7bec1e5a01bad3d6de0a",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/21/67/3d21676f-3871-4113-ca41-c6148e89fd53/asset.jpg/100x100bb.jpg",
+        "title": "History (Chinese Version) - Single",
+        "source": "https://music.apple.com/us/album/854912202",
+        "w": 100,
+        "h": 100,
+        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "What Is Love (Chinese Version) - Single",
+      "date": "2012-01-30",
+      "type": "single",
+      "credit": "EXO-M",
+      "source": "https://music.apple.com/us/album/854931896",
+      "typeSource": "https://music.apple.com/us/album/854931896",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/854931896",
+      "tracks": [
+        {
+          "title": "What Is Love (Chinese Version)",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/854931901",
+          "routeId": "t7e542b7873824697d34f"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2012 SM Entertainment",
+        "source": "https://music.apple.com/us/album/854931896"
+      },
+      "routeId": "ec142d457b15936239d46",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/08/a4/4b/08a44b98-205b-0570-fa33-b9dc7cb779fd/asset.jpg/100x100bb.jpg",
+        "title": "What Is Love (Chinese Version) - Single",
+        "source": "https://music.apple.com/us/album/854931896",
+        "w": 100,
+        "h": 100,
+        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "Mama (Chinese Version) - Single",
+      "date": "2012-04-08",
+      "type": "single",
+      "credit": "EXO-M",
+      "source": "https://music.apple.com/us/album/854941572",
+      "typeSource": "https://music.apple.com/us/album/854941572",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/854941572",
+      "tracks": [
+        {
+          "title": "Mama (Chinese Version)",
+          "credit": "EXO-M",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/854941576",
+          "routeId": "t703141f09bf377e3bb84"
+        }
+      ],
+      "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。 原团体EXO的历史分队署名，保留分队原名，不扩容独立艺人。",
+      "rights": {
+        "name": "℗ 2012 SM Entertainment",
+        "source": "https://music.apple.com/us/album/854941572"
+      },
+      "routeId": "e6c2c2804168bbb5d71e4"
+    },
+    {
+      "title": "OBSESSION - The 6th Album",
+      "date": "2019-11-27",
+      "type": "album",
+      "credit": "EXO",
+      "source": "https://music.apple.com/us/album/obsession-the-6th-album/1488308374",
+      "typeSource": "https://music.apple.com/us/album/obsession-the-6th-album/1488308374",
+      "full": true,
+      "catalogCount": 10,
+      "catalogCountSource": "https://music.apple.com/us/album/obsession-the-6th-album/1488308374",
+      "tracks": [
+        {
+          "title": "Obsession",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1488308375",
+          "routeId": "tf9dbf8968f6b5297e45a"
+        },
+        {
+          "title": "Trouble",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1488308591",
+          "routeId": "td6acb34890f07e276b71"
+        },
+        {
+          "title": "Jekyll",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/1488308595",
+          "routeId": "tf586a1ee9e878c1f3cc6"
+        },
+        {
+          "title": "Groove",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/1488308605",
+          "routeId": "tb7cd5e7cb0d31495f194"
+        },
+        {
+          "title": "Ya Ya Ya",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/1488308608",
+          "routeId": "t66ef34702ed94b34d742"
+        },
+        {
+          "title": "Baby You Are",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.apple.com/us/song/1488308646",
+          "routeId": "tffc746f3c5159e3f6542"
+        },
+        {
+          "title": "Non Stop",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 7,
+          "url": "https://music.apple.com/us/song/1488308653",
+          "routeId": "t2ffd9867cab19aaf1e3b"
+        },
+        {
+          "title": "Day After Day",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 8,
+          "url": "https://music.apple.com/us/song/1488308655",
+          "routeId": "t86b7b24feb2e6ef3f5bf"
+        },
+        {
+          "title": "Butterfly Effect",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 9,
+          "url": "https://music.apple.com/us/song/1488308656",
+          "routeId": "t5e173d97cd589f54ba91"
+        },
+        {
+          "title": "Obsession (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 10,
+          "url": "https://music.apple.com/us/song/1488308657",
+          "routeId": "tab61557075048d895462"
+        }
+      ],
+      "editionNote": "Apple Music正式详情明确10首，iTunes同发行ID返回10个音频曲位；原metadata标示11含非音频差异，以正式音频页核准，不将视频计为歌曲。",
+      "rights": {
+        "name": "℗ 2019 SM Entertainment",
+        "source": "https://music.apple.com/us/album/obsession-the-6th-album/1488308374"
+      },
+      "routeId": "e1ff72cc41e2b10334b23"
+    },
+    {
+      "title": "Universe – Winter Special Album, 2017",
+      "date": "2017-12-26",
+      "type": "album",
+      "credit": "EXO",
+      "source": "https://music.apple.com/us/album/universe-winter-special-album-2017/1328808145",
+      "typeSource": "https://music.apple.com/us/album/universe-winter-special-album-2017/1328808145",
+      "full": true,
+      "catalogCount": 8,
+      "catalogCountSource": "https://music.apple.com/us/album/universe-winter-special-album-2017/1328808145",
+      "tracks": [
+        {
+          "title": "Universe",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1328808427",
+          "routeId": "t55ce057dda4c5b7d7d48"
+        },
+        {
+          "title": "Universe (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1328808428",
+          "routeId": "te64bb63a3cc3600ecca6"
+        },
+        {
+          "title": "Been Through",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/1328808429",
+          "routeId": "t15abff144ded656e3410"
+        },
+        {
+          "title": "Stay",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/1328808430",
+          "routeId": "t5d085ea0c3995ee4257e"
+        },
+        {
+          "title": "Fall",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/1328808461",
+          "routeId": "t22c5ba36001391de1b4a"
+        },
+        {
+          "title": "Good Night",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.apple.com/us/song/1328808462",
+          "routeId": "t2bc40fbd76c1cb26cd54"
+        },
+        {
+          "title": "Lights Out",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 7,
+          "url": "https://music.apple.com/us/song/1328808463",
+          "routeId": "tac1cabf5ec317beb3bd4"
+        },
+        {
+          "title": "Universe (CD Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 8,
+          "url": "https://music.apple.com/us/song/1328808464",
+          "routeId": "tfdf9293b221646351f4c"
+        }
+      ],
+      "editionNote": "Apple Music正式详情明确8首，iTunes同发行ID返回8个音频曲位；原metadata标示9含非音频差异，以正式音频页核准，不将视频计为歌曲。",
+      "rights": {
+        "name": "℗ 2017 SM Entertainment",
+        "source": "https://music.apple.com/us/album/universe-winter-special-album-2017/1328808145"
+      },
+      "routeId": "ece743e2c6ff92348563c",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/ba/8e/6eba8e9b-aaad-9470-9958-3cff187ab9e7/EXO_2017_WINTER_COVER.jpg/100x100bb.jpg",
+        "title": "Universe – Winter Special Album, 2017",
+        "source": "https://music.apple.com/us/album/universe-winter-special-album-2017/1328808145",
+        "w": 100,
+        "h": 100,
+        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "The 2nd Album ‘EXODUS’ (Chinese Version)",
+      "date": "2015-03-30",
+      "type": "album",
+      "credit": "EXO",
+      "source": "https://music.apple.com/us/album/the-2nd-album-exodus-chinese-version/979878243",
+      "typeSource": "https://music.apple.com/us/album/the-2nd-album-exodus-chinese-version/979878243",
+      "full": true,
+      "catalogCount": 10,
+      "catalogCountSource": "https://music.apple.com/us/album/the-2nd-album-exodus-chinese-version/979878243",
+      "tracks": [
+        {
+          "title": "CALL ME BABY (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/979878244",
+          "routeId": "tfad5cbcbfc5e112521f6"
+        },
+        {
+          "title": "TRANSFORMER (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/979878305",
+          "routeId": "t162fbb3f5e66da2f2a0d"
+        },
+        {
+          "title": "What If.. (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/979878309",
+          "routeId": "tefaac2e5876589e0925a"
+        },
+        {
+          "title": "MY ANSWER (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/979878310",
+          "routeId": "t7703d6a179e1a42e9666"
+        },
+        {
+          "title": "EXODUS (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/979878311",
+          "routeId": "t99826baeaf2921c44324"
+        },
+        {
+          "title": "EL DORADO (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.apple.com/us/song/979878312",
+          "routeId": "tb12bcc5ccaf8828cc3cd"
+        },
+        {
+          "title": "PLAYBOY (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 7,
+          "url": "https://music.apple.com/us/song/979878313",
+          "routeId": "t71a2c09087988e265243"
+        },
+        {
+          "title": "HURT (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 8,
+          "url": "https://music.apple.com/us/song/979878314",
+          "routeId": "te5a86f4b89e3247149e0"
+        },
+        {
+          "title": "Lady Luck (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 9,
+          "url": "https://music.apple.com/us/song/979878317",
+          "routeId": "t491165e7bdd8a5358643"
+        },
+        {
+          "title": "BEAUTIFUL (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 10,
+          "url": "https://music.apple.com/us/song/979878318",
+          "routeId": "tbb4d9945c15272d8cf3e"
+        }
+      ],
+      "editionNote": "Apple Music正式详情明确10首，iTunes同发行ID返回10个音频曲位；原metadata标示11含非音频差异，以正式音频页核准，不将视频计为歌曲。",
+      "rights": {
+        "name": "℗ 2015 SM Entertainment",
+        "source": "https://music.apple.com/us/album/the-2nd-album-exodus-chinese-version/979878243"
+      },
+      "routeId": "ee34a5b2d5804dee732da",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/91/0a/21910a9c-1a0f-caf2-ecc1-92d25116f0e8/EXO_2_EXODUS_CHNver.jpg/100x100bb.jpg",
+        "title": "The 2nd Album ‘EXODUS’ (Chinese Version)",
+        "source": "https://music.apple.com/us/album/the-2nd-album-exodus-chinese-version/979878243",
+        "w": 100,
+        "h": 100,
+        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "LOTTO - The 3rd Album Repackage",
+      "date": "2016-08-18",
+      "type": "album",
+      "credit": "EXO",
+      "source": "https://music.apple.com/us/album/lotto-the-3rd-album-repackage/1143527580",
+      "typeSource": "https://music.apple.com/us/album/lotto-the-3rd-album-repackage/1143527580",
+      "full": true,
+      "catalogCount": 26,
+      "catalogCountSource": "https://music.apple.com/us/album/lotto-the-3rd-album-repackage/1143527580",
+      "tracks": [
+        {
+          "title": "Lotto",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1143528055",
+          "routeId": "t6ab71a2c9422c2c80f9c"
+        },
+        {
+          "title": "Lucky One",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1143528058",
+          "routeId": "t9c60c955c3cc9ae865e3"
+        },
+        {
+          "title": "Monster",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/1143528059",
+          "routeId": "t41a6eb7d763a7d8add4c"
+        },
+        {
+          "title": "Artificial Love",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/1143528062",
+          "routeId": "t8bed588146e2d6eaf54a"
+        },
+        {
+          "title": "Can’t Bring Me Down",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/1143528063",
+          "routeId": "t1c6d0991a7f27b37d99c"
+        },
+        {
+          "title": "Cloud 9",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.apple.com/us/song/1143528068",
+          "routeId": "t3cbc603e0d196a218c09"
+        },
+        {
+          "title": "Heaven",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 7,
+          "url": "https://music.apple.com/us/song/1143528069",
+          "routeId": "t29fe69ee43c1475501cd"
+        },
+        {
+          "title": "She’s Dreaming",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 8,
+          "url": "https://music.apple.com/us/song/1143528070",
+          "routeId": "t0a0595a6911a30d7d28b"
+        },
+        {
+          "title": "White Noise",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 9,
+          "url": "https://music.apple.com/us/song/1143528131",
+          "routeId": "t2083879b2fabf7df73c1"
+        },
+        {
+          "title": "One and Only",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 10,
+          "url": "https://music.apple.com/us/song/1143528133",
+          "routeId": "t2d3a497316a60ce275f3"
+        },
+        {
+          "title": "They Never Know",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 11,
+          "url": "https://music.apple.com/us/song/1143528137",
+          "routeId": "te4f12c6e226ccd924213"
+        },
+        {
+          "title": "Stronger",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 12,
+          "url": "https://music.apple.com/us/song/1143528138",
+          "routeId": "t5c4b371346bc28c5c9e9"
+        },
+        {
+          "title": "Monster (LDN Noise Creeper Bass Remix)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 13,
+          "url": "https://music.apple.com/us/song/1143528139",
+          "routeId": "t3debc4f50a60486a66ea"
+        },
+        {
+          "title": "Lotto (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1143528140",
+          "routeId": "t4e8d25b0caba630cbee1"
+        },
+        {
+          "title": "Lucky One (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1143528191",
+          "routeId": "td0826d9bed614592fbc9"
+        },
+        {
+          "title": "Monster (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/1143528197",
+          "routeId": "t97f33271b8e95b11324b"
+        },
+        {
+          "title": "Artificial Love (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/1143528198",
+          "routeId": "tba6f8ebd60a0d4e14b12"
+        },
+        {
+          "title": "Can’t Bring Me Down (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/1143528199",
+          "routeId": "t8f3edfbe788e550b6746"
+        },
+        {
+          "title": "Cloud 9 (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 6,
+          "url": "https://music.apple.com/us/song/1143528200",
+          "routeId": "t15afe0f8a1746e712ee3"
+        },
+        {
+          "title": "Heaven (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 7,
+          "url": "https://music.apple.com/us/song/1143528201",
+          "routeId": "tec6c7ead40405774dddf"
+        },
+        {
+          "title": "She’s Dreaming (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 8,
+          "url": "https://music.apple.com/us/song/1143528203",
+          "routeId": "t5d96f926b41eb0667659"
+        },
+        {
+          "title": "White Noise (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 9,
+          "url": "https://music.apple.com/us/song/1143528205",
+          "routeId": "t08c100b9ce62efe58e7e"
+        },
+        {
+          "title": "One and Only (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 10,
+          "url": "https://music.apple.com/us/song/1143528206",
+          "routeId": "t5bd727a1be39429f30db"
+        },
+        {
+          "title": "They Never Know (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 11,
+          "url": "https://music.apple.com/us/song/1143528207",
+          "routeId": "t7bdf6ccb1190fceeef6a"
+        },
+        {
+          "title": "Stronger (Chinese Version)",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 12,
+          "url": "https://music.apple.com/us/song/1143528208",
+          "routeId": "taee53528d690147cf7a2"
+        },
+        {
+          "title": "Monster (LDN Noise Creeper Bass Remix [Chinese Version])",
+          "credit": "EXO",
+          "disc": 2,
+          "number": 13,
+          "url": "https://music.apple.com/us/song/1143528210",
+          "routeId": "t05ff67890686d94ea12a"
+        }
+      ],
+      "editionNote": "Apple Music正式详情明确26首，iTunes同发行ID返回26个音频曲位；原metadata标示27含非音频差异，以正式音频页核准，不将视频计为歌曲。",
+      "rights": {
+        "name": "℗ 2016 SM Entertainment",
+        "source": "https://music.apple.com/us/album/lotto-the-3rd-album-repackage/1143527580"
+      },
+      "routeId": "e838ca48aa375135fb98e",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/72/72/1872721d-9086-d6a3-b823-06ddd1997096/EXO_03_RE_DIGITAL_COVER-03.jpg/100x100bb.jpg",
+        "title": "LOTTO - The 3rd Album Repackage",
+        "source": "https://music.apple.com/us/album/lotto-the-3rd-album-repackage/1143527580",
+        "w": 100,
+        "h": 100,
+        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "THE POWER OF MUSIC – The 4th Album ‘THE WAR’ Repackage (Chinese Version) - EP",
+      "date": "2017-09-05",
+      "type": "ep",
+      "credit": "EXO",
+      "source": "https://music.apple.com/us/album/the-power-of-music-the-4th-album-the/1278809326",
+      "typeSource": "https://music.apple.com/us/album/the-power-of-music-the-4th-album-the/1278809326",
+      "full": true,
+      "catalogCount": 4,
+      "catalogCountSource": "https://music.apple.com/us/album/the-power-of-music-the-4th-album-the/1278809326",
+      "tracks": [
+        {
+          "title": "Power (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1278809382",
+          "routeId": "tb64a582cc37d7293e81b"
+        },
+        {
+          "title": "Sweet Lies (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1278809383",
+          "routeId": "td8a5003a8cba4e04e080"
+        },
+        {
+          "title": "Boomerang (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/1278809384",
+          "routeId": "tfff31a4d9c86b589ba68"
+        },
+        {
+          "title": "Power (Chinese Version) [Instrumental]",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/1278809385",
+          "routeId": "t9d45c732ccbb4a7ffa3c"
+        }
+      ],
+      "editionNote": "Apple Music正式详情明确4首，iTunes同发行ID返回4个音频曲位；原metadata标示5含非音频差异，以正式音频页核准，不将视频计为歌曲。",
+      "rights": {
+        "name": "℗ 2017 SM Entertainment",
+        "source": "https://music.apple.com/us/album/the-power-of-music-the-4th-album-the/1278809326"
+      },
+      "routeId": "e080a7bf1b6a774bb7fc5",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1a/fb/c3/1afbc350-3df0-9838-f9dd-40bc91579f71/EXO-DIGITAL_COVER_CHN.jpg/100x100bb.jpg",
+        "title": "THE POWER OF MUSIC – The 4th Album ‘THE WAR’ Repackage (Chinese Version) - EP",
+        "source": "https://music.apple.com/us/album/the-power-of-music-the-4th-album-the/1278809326",
+        "w": 100,
+        "h": 100,
+        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "Miracles in December (Chinese Version) - EP",
+      "date": "2013-12-09",
+      "type": "ep",
+      "credit": "EXO",
+      "source": "https://music.apple.com/us/album/854908599",
+      "typeSource": "https://music.apple.com/us/album/854908599",
+      "full": true,
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.apple.com/us/album/854908599",
+      "tracks": [
+        {
+          "title": "Miracles in December (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/854908601",
+          "routeId": "t9b85ad1d9ffe3e1a5dfb"
+        },
+        {
+          "title": "Christmas Day (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/854908602",
+          "routeId": "t0a7aff06a56d045099e8"
+        },
+        {
+          "title": "The Star (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/854908603",
+          "routeId": "t225553fa269fd56c721f"
+        },
+        {
+          "title": "My Turn to Cry (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/854908604",
+          "routeId": "tf17a1c3f3c4c6f4eefdc"
+        },
+        {
+          "title": "The First Snow (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/854908605",
+          "routeId": "td911a710daede2d9b24c"
+        },
+        {
+          "title": "Miracles in December (Classical Orchestra Version) [Chinese Version]",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.apple.com/us/song/854908608",
+          "routeId": "t7bf1a1911aec42740d83"
+        }
+      ],
+      "editionNote": "同名中文版独立发行，Apple目录657630070中精确核实2013-12-09共6/6，区别已收韩语版854908527；非新身份。",
+      "rights": {
+        "name": "℗ 2013 SM Entertainment",
+        "source": "https://music.apple.com/us/album/854908599"
+      },
+      "chineseTitle": "十二月的奇迹",
+      "routeId": "e51cd9ef3058b4740a85c"
+    },
+    {
+      "title": "LOVE SHOT – The 5th Album Repackage - EP（独立4曲补充版）",
+      "date": "2018-12-13",
+      "type": "ep",
+      "credit": "EXO",
+      "source": "https://music.apple.com/us/album/1446231540",
+      "typeSource": "https://music.apple.com/us/album/1446231540",
+      "full": true,
+      "catalogCount": 4,
+      "catalogCountSource": "https://music.apple.com/us/album/1446231540",
+      "editionNote": "Apple官方4曲音频计数；Track list GAYO/WIKI 4曲及Apple曲目页 #3/#4 互证。Spotify完整重包装15曲为其他版本，不重复合并。",
+      "rights": {
+        "name": "SM Entertainment",
+        "source": "https://music.apple.com/us/album/1446231540"
+      },
+      "tracks": [
+        {
+          "title": "Love Shot",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/1446231540",
+          "routeId": "te4c758dd930ed32d4b02"
+        },
+        {
+          "title": "Trauma",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/1446231540",
+          "routeId": "t9911811479dc0ab3cc17"
+        },
+        {
+          "title": "Wait",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/1446231543",
+          "routeId": "t64057a7f92c3d8e222d3"
+        },
+        {
+          "title": "Love Shot (Chinese Version)",
+          "credit": "EXO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/1446231544",
+          "routeId": "te93f51cffdca9dbcf187"
+        }
+      ],
+      "routeId": "edea1dd551491ab224901"
     }
   ],
   "routeHistory": [

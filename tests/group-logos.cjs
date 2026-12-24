@@ -1,0 +1,25 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict'),test=require('node:test');
+const root=path.resolve(__dirname,'..');
+test('Official group logos have their own archive section, independent of lightsticks and portraits',()=>{
+ const code=fs.readFileSync(path.join(root,'metadata.js'),'utf8');
+ assert.match(code,/group-logo-section/);assert.match(code,/团徽与团标/);assert.match(code,/card\.append\(area\)/);assert.match(code,/lightstick-section/);assert.match(code,/profile-image-section/);
+ const data=JSON.parse(fs.readFileSync(path.join(root,'metadata-data.js'),'utf8').split('=').slice(1).join('=').trim().replace(/;$/,''));
+ let versions=0,local=0;
+ for(const [id,p] of Object.entries(data.artists))for(const mark of p.logos??[]){
+  versions++;assert.match(id,/^artist-/);assert.equal(mark.verified,true);assert.match(mark.source,/^https:\/\//);assert.ok(mark.name);assert.ok(mark.period||mark.description);
+  if(!mark.images?.length)assert.ok(mark.imageStatus);
+  for(const image of mark.images??[]){
+   local++;assert.match(image.localPath,/^assets\/(?:artist|group)-logos\/[a-z0-9-]+\.(?:svg|png|jpg|jpeg|webp)$/);assert.match(image.licenseUrl,/^https:\/\//);assert.ok(image.credit&&image.w>0&&image.h>0);
+   const bytes=fs.readFileSync(path.join(root,image.localPath));assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),image.sha256);
+   if(image.localPath.endsWith('.svg'))assert.doesNotMatch(bytes.toString(),/<!DOCTYPE|<!ENTITY|<script|<foreignObject/i);
+  }
+ }
+ assert.ok(versions>0);assert.ok(local>0);
+});
+test('Unconfirmed artist identity retains original stable release route with explicit warning',()=>{
+ const r=JSON.parse(fs.readFileSync(path.join(root,'releases/secret.json'),'utf8')).releases.find(x=>x.routeId==='e6baffb027c2b80501985');
+ assert.ok(r);assert.equal(r.identityPending,true);assert.equal(r.full,false);assert.equal(r.identityStatus,'unconfirmed');assert.match(r.identityNote,/归属待核/);assert.match(r.identitySource,/music\.apple\.com/);
+ assert.match(fs.readFileSync(path.join(root,'release.js'),'utf8'),/if\(x\.identityPending\)/);
+ const search=JSON.parse(fs.readFileSync(path.join(root,'artists/work-index.json'),'utf8'));
+ assert.ok(!search.some(r=>r[3]?.includes('artist=secret&id=e6baffb027c2b80501985')));
+});

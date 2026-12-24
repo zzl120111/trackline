@@ -14,8 +14,23 @@
    const local=/^assets\/artist-photos\/(?:artist|member)-[a-z0-9-]+\.(?:jpg|png|webp)$/.test(p.localPath??'')&&Number.isInteger(p.localW)&&Number.isInteger(p.localH)?'../'+p.localPath:null;
    const press=local&&p.permissionSource===p.page&&['https://prtimes.com/main/html/rd/p/000003204.000064643.html','https://prtimes.com/main/html/rd/p/000003205.000064643.html'].includes(p.page)&&p.credit==='©Chapter-I'&&p.license==='新闻稿图片使用许可（署名）';
    const tainan=local&&p.credit==='臺南市政府新聞及國際關係處'&&p.license==='臺南市政府網站資料開放宣告（署名）'&&p.licenseUrl==='https://www.tainan.gov.tw/cp.aspx?n=13612'&&p.permissionSource===p.licenseUrl&&['https://commons.wikimedia.org/wiki/File:EPEX_2022_(3).jpg','https://commons.wikimedia.org/wiki/File:Evnne_Tainan_2024.jpg'].includes(p.page);
-   const img=local||web(p.url,'upload.wikimedia.org'),liz=(tainan?web(p.licenseUrl,'www.tainan.gov.tw'):null)||(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=local?p.localW:p.w,ph=local?p.localH:p.h;
-   if(!img||!liz||!(press||web(p.page,'commons.wikimedia.org'))||!Number.isInteger(pw)||!Number.isInteger(ph)||pw<=0||ph<=0)return '';
+   const govTainan=local&&p.credit==='臺南市政府新聞及國際關係處新聞傳播科'&&p.license==='臺南市政府網站資料開放宣告（署名）'&&p.licenseUrl==='https://www.tainan.gov.tw/cp.aspx?n=13612'&&p.permissionSource===p.licenseUrl&&[
+    ['https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8853246&sms=9748','/002/FS01/1/relpic/9748/8853246/'],
+    ['https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8787061','/001/Upload/1/relpic/9748/8787061/'],
+    ['https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7737638','/001/Upload/1/relpic/9748/7737638/'],
+    ['https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8714285','/001/Upload/1/relpic/9748/8714285/'],
+    ['https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7942083','/001/Upload/1/relpic/9748/7942083/'],
+    ['https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7942116','/001/Upload/1/relpic/9748/7942116/'],
+    ['https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8712305','/001/Upload/1/relpic/9748/8712305/'],
+    ['https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8712399','/001/Upload/1/relpic/9748/8712399/']
+   ].some(([page,prefix])=>p.page===page&&web(p.url,'w3fs.tainan.gov.tw')&&new URL(p.url).pathname.startsWith(prefix)&&/^[a-f0-9-]+@710x470\.jpg$/.test(new URL(p.url).pathname.slice(prefix.length)));
+   const govKogl=local&&p.credit==='대한체육회 홍보실（韩国体育会宣传室）'&&p.license==='KOGL Type 1 / 공공누리 1유형（署名）'&&p.licenseUrl==='https://www.kogl.or.kr/info/licenseType1.do'&&p.permissionSource===p.page&&p.page==='https://www.sports.or.kr/sports/bbs/BMSR00001/view.do?bbsId=BMSR00001&boardId=71259&menuNo=200024'&&[2,3].some(i=>p.url==='https://www.sports.or.kr/sports/cmmn/file/fileDown.do?menuNo=200024&atchFileId=a7a3783de7334aab88a65fdc633d533d&fileSn='+i);
+   const govHualien=local&&p.credit==='花蓮縣政府'&&p.license==='花蓮縣政府網站資料開放宣告（署名）'&&p.licenseUrl==='https://www.hl.gov.tw/cp.aspx?n=32789'&&p.permissionSource===p.licenseUrl&&p.page==='https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234542'&&/^https:\/\/ws\.hl\.gov\.tw\/001\/Upload\/399\/relpic\/25832\/234542\/[a-f0-9-]+\.jpg$/.test(p.url);
+   const govDaejeon=local&&p.page==='https://daejeon.go.kr/drh/drhStoryDaejeonView.do?boardId=blog_0001&categorySeq=296&menuSeq=1629&ntatcSeq=138867&pageIndex=1'&&p.permissionSource===p.page&&p.url==='https://daejeon.go.kr/FileUpload/BEF/ION/administration/storyDaejeon/s013d6/__icsFiles/artimage/2013/10/02/c013d6/1LJH_8838.JPG'&&p.credit==='大田广域市'&&p.license==='KOGL Type 1'&&p.licenseUrl==='https://www.kogl.or.kr/info/licenseType1.do';
+   const govTaoyuan=local&&p.page==='https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1601314&sms=7885'&&p.url==='https://ws.tycg.gov.tw/001/Upload/1/relpic/7885/1601314/1e85d8e9-df80-49e2-88ad-a42ca2228f07@710x470.jpg'&&p.credit==='桃園市政府新聞處'&&p.license==='桃園市政府網站資料開放規範（署名）'&&p.licenseUrl==='https://webopenapi.tycg.gov.tw/cp.aspx?n=3423'&&p.permissionSource===p.licenseUrl;
+   const government=govTainan||govKogl||govHualien||govDaejeon||govTaoyuan;
+   const img=local||web(p.url,'upload.wikimedia.org'),liz=(government?web(p.licenseUrl):null)||(tainan?web(p.licenseUrl,'www.tainan.gov.tw'):null)||(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=local?p.localW:p.w,ph=local?p.localH:p.h;
+   if(!img||!liz||!(government||press||web(p.page,'commons.wikimedia.org'))||!Number.isInteger(pw)||!Number.isInteger(ph)||pw<=0||ph<=0)return '';
    return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"><figcaption>'+e(p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local?p.localNote:'未裁切')+'</figcaption></figure>';
   }
   // Dates, not ingestion order, determine gallery order; unknown dates are last.
@@ -35,6 +50,14 @@
    'Bugs':{image:/^https:\/\/(?:image\.bugsm\.co\.kr|image\.bugs\.co\.kr)\/album\//,source:/^https:\/\/music\.bugs\.co\.kr\/(?:album|track)\//},
    'Melon':{image:/^https:\/\/(?:cdnimg\.melon\.co\.kr|cdnimg\.melon\.com)\/.*album\//,source:/^https:\/\/www\.melon\.com\/(?:album|song)\//},
    'QQ Music':{image:/^https:\/\/(?:y\.gtimg\.cn|qpic\.y\.qq\.com)\/music\/photo_new\//,source:/^https:\/\/(?:y\.qq\.com|u\.y\.qq\.com)\//},
+   'Universal Music Japan':{image:/^https:\/\/content-jp\.umgi\.net\//,source:/^https:\/\/www\.universal-music\.co\.jp\//},
+   'Warner Music Japan':{image:/^https:\/\/prod-v2-assets\.wmg\.jp\//,source:/^https:\/\/wmg\.jp\//},
+   'Apink Japan official':{image:/^https:\/\/apink-japan\.com\//,source:/^https:\/\/apink-japan\.com\//},
+   'Block B Japan official':{image:/^https:\/\/blockb\.jp\//,source:/^https:\/\/blockb\.jp\//},
+   'EVNNE Japan official':{image:/^https:\/\/d1rjcmiyngzjnh\.cloudfront\.net\//,source:/^https:\/\/evnne\.jp\//},
+   'Tokuma Japan Communications':{image:/^https:\/\/www\.tkma\.co\.jp\//,source:/^https:\/\/www\.tkma\.co\.jp\//},
+   'CNBLUE Japan official':{image:/^https:\/\/(?:www\.cnblue-official\.jp|static\.wixstatic\.com)\//,source:/^https:\/\/www\.cnblue-official\.jp\//},
+   'YG Entertainment':{image:/^https:\/\/(?:www\.)?ygfamily\.com\//,source:/^https:\/\/(?:www\.)?ygfamily\.com\//},
    'Wikimedia Commons':{image:/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//,source:/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/}
   },provider=providers[c?.provider], coverSource=provider&&web(c?.source)&&provider.source.test(c.source)?c.source:null, allowedLocal=c&&/^assets\/release-covers\/[a-z0-9-]+\.(?:png|jpg|webp)$/.test(c.localPath??'')&&typeof c.license==='string'&&!!c.license&&c.provider==='Wikimedia Commons';
   const coverUrl=allowedLocal?'https://zzl120111.github.io/trackline/'+c.localPath:provider&&cu&&provider.image.test(cu)?cu:null;
@@ -135,6 +158,7 @@
    const details=document.createElement('p');details.className='lightstick-spec';
    if(Array.isArray(item.dimensionsMm)&&item.dimensionsMm.length>=2&&item.dimensionsMm.every(v=>Number.isFinite(v)&&v>0))details.append('商品尺寸：'+item.dimensionsMm.map(String).join(' × ')+' mm · ');
    const source=document.createElement('a');source.href=web(item.source);source.target='_blank';source.rel='noopener noreferrer';source.textContent='官方／原始资料';details.append(source);section.append(details);
+   if(Array.isArray(item.aliases)&&item.aliases.some(v=>typeof v==='string')&&web(item.aliasSource)){const alias=document.createElement('p');alias.className='lightstick-spec';alias.append('称呼：'+item.aliases.filter(v=>typeof v==='string').join('、')+' · ');const a=document.createElement('a');a.href=web(item.aliasSource);a.target='_blank';a.rel='noopener noreferrer';a.textContent='名称出处';alias.append(a);section.append(alias);if(item.aliasNote){const note=document.createElement('small');note.textContent=item.aliasNote;section.append(note)}}
    if(!figures.length&&!localModel&&item.imageStatus){const note=document.createElement('small');note.className='muted';note.textContent=item.imageStatus;section.append(note)}
    if(figures.length){const grid=document.createElement('div');grid.className='lightstick-media-grid';grid.append(...figures);section.append(grid)}
    if(localModel){const a=document.createElement('a');a.href='../'+model.viewer;a.textContent='查看高清 3D 模型';a.className='lightstick-model-link';const attribution=document.createElement('small');attribution.textContent='模型作者：'+model.author+' · '+(model.description??'');section.append(a,attribution)}
@@ -147,6 +171,28 @@
    if(intro.children.length)stick.append(intro);
    const title=document.createElement('h4');title.textContent=renderedSticks.some(s=>s.querySelector('.lightstick-photo'))?'应援棒图片区与版本':renderedSticks.some(s=>s.querySelector('.lightstick-model-link'))?'应援棒三维模型与版本':'应援棒版本与出处';stick.append(title,...renderedSticks);card.append(stick)
   }
+  // Official group and subgroup emblems are separate from portraits and lightsticks.
+  const marks=Array.isArray(x.logos)?x.logos:[];
+  const shownMarks=[];
+  for(const item of marks){
+   if(item?.verified!==true||!item.name||!web(item.source))continue;
+   const section=document.createElement('section');section.className='group-logo-version';
+   const heading=document.createElement('h4');heading.textContent=item.name+(item.version?' · '+item.version:'');section.append(heading);
+   const detail=document.createElement('p');detail.textContent=[item.period,item.description].filter(Boolean).join(' · ');if(detail.textContent)section.append(detail);
+   for(const [label,u] of [['原始出处',item.source],['官方资料',item.officialSource]]){
+    if(!web(u)||label==='官方资料'&&u===item.source)continue;const a=document.createElement('a');a.href=web(u);a.target='_blank';a.rel='noopener noreferrer';a.textContent=label;section.append(a,document.createTextNode(' '));
+   }
+   const figures=[];
+   for(const im of item.images??[]){
+    if(!/^assets\/(?:artist|group)-logos\/[a-z0-9-]+\.(?:svg|png|jpg|jpeg|webp)$/.test(im.localPath??'')||!im.license||!im.credit||!web(im.source)||!web(im.licenseUrl)||!Number.isInteger(im.w)||!Number.isInteger(im.h)||im.w<=0||im.h<=0)continue;
+    const f=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');f.className='group-logo-image';img.src='../'+im.localPath;img.alt=item.name;img.width=im.w;img.height=im.h;img.loading='lazy';img.decoding='async';cap.textContent=im.credit+' · '+im.license+' · ';
+    const a=document.createElement('a');a.href=web(im.licenseUrl);a.target='_blank';a.rel='noopener noreferrer';a.textContent='使用许可';cap.append(a);f.append(img,cap);figures.push(f)
+   }
+   if(figures.length){const grid=document.createElement('div');grid.className='group-logo-grid';grid.append(...figures);section.append(grid)}
+   else if(item.imageStatus){const note=document.createElement('small');note.className='muted';note.textContent=item.imageStatus;section.append(note)}
+   shownMarks.push(section)
+  }
+  if(shownMarks.length){const area=document.createElement('section');area.className='group-logo-section';area.setAttribute('aria-label','团徽与团标');const h=document.createElement('h3');h.textContent='团徽与团标';area.append(h,...shownMarks);card.append(area)}
   // Keep gallery controls, ordering, source attributions and responsive scrolling intact.
   const rendered=view({...x,fields:[]},'档案');if(!rendered)return;
   const box=document.createElement('div');box.innerHTML=rendered;const extra=box.firstElementChild;if(!extra)return;

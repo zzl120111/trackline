@@ -18,6 +18,14 @@ def cover_valid(c,root):
   'Bugs':(r'https://(?:image\.bugsm\.co\.kr|image\.bugs\.co\.kr)/album/',r'https://music\.bugs\.co\.kr/(?:album|track)/'),
   'Melon':(r'https://(?:cdnimg\.melon\.co\.kr|cdnimg\.melon\.com)/.*album/',r'https://www\.melon\.com/(?:album|song)/'),
   'QQ Music':(r'https://(?:y\.gtimg\.cn|qpic\.y\.qq\.com)/music/photo_new/',r'https://(?:y\.qq\.com|u\.y\.qq\.com)/'),
+  'Universal Music Japan':(r'https://content-jp\.umgi\.net/',r'https://www\.universal-music\.co\.jp/'),
+  'Warner Music Japan':(r'https://prod-v2-assets\.wmg\.jp/',r'https://wmg\.jp/'),
+  'Apink Japan official':(r'https://apink-japan\.com/',r'https://apink-japan\.com/'),
+  'Block B Japan official':(r'https://blockb\.jp/',r'https://blockb\.jp/'),
+  'EVNNE Japan official':(r'https://d1rjcmiyngzjnh\.cloudfront\.net/',r'https://evnne\.jp/'),
+  'Tokuma Japan Communications':(r'https://www\.tkma\.co\.jp/',r'https://www\.tkma\.co\.jp/'),
+  'CNBLUE Japan official':(r'https://(?:www\.cnblue-official\.jp|static\.wixstatic\.com)/',r'https://www\.cnblue-official\.jp/'),
+  'YG Entertainment':(r'https://(?:www\.)?ygfamily\.com/',r'https://(?:www\.)?ygfamily\.com/'),
   'Wikimedia Commons':(r'https://upload\.wikimedia\.org/wikipedia/commons/',r'https://commons\.wikimedia\.org/wiki/File:')
  }
  if v not in rx or not re.match(rx[v][1],source):return False
@@ -49,7 +57,7 @@ def counts(root):
  maps={}
  for x,y,z,v in md.get('releases',[]):
   maps.setdefault((x,norm(y),None if z is None else norm(z)),[]).append(v)
- rp=rt=full=pc=tc=explicit=verified_genre=platform_genre=0
+ rp=rt=full=pc=tc=explicit=verified_genre=platform_genre=identity_pending=0
  genres=parse_javascript(root/'song-genres-data.js') if (root/'song-genres-data.js').exists() else {}
  def verified_genre_id(table,k):
   row=genres.get('records',{}).get(genres.get(table,{}).get(k),{})
@@ -60,7 +68,9 @@ def counts(root):
   for r in rs:freq[norm(r.get('title'))]=freq.get(norm(r.get('title')),0)+1
   for r in rs:
    if r.get("identityExcluded"):continue
-   rp+=1; tracks=r.get('tracks',[]);rt+=len(tracks);full+=int(r.get('full') is True);explicit+=int(r.get('full') is True and isinstance(r.get('catalogCount'),int) and r['catalogCount']>0 and r['catalogCount']==len(tracks) and str(r.get('catalogCountSource','')).startswith('https://'));n=norm(r.get('title'));amb=freq[n]>1
+   rp+=1; tracks=r.get('tracks',[]);rt+=len(tracks)
+   if r.get('identityPending'):identity_pending+=1;continue
+   full+=int(r.get('full') is True);explicit+=int(r.get('full') is True and isinstance(r.get('catalogCount'),int) and r['catalogCount']>0 and r['catalogCount']==len(tracks) and str(r.get('catalogCountSource','')).startswith('https://'));n=norm(r.get('title'));amb=freq[n]>1
    def meta(track):
     return next((m for m in maps.get((file.stem,n,track),[]) if not amb or m.get('cover',{}).get('source')==r.get('source') or m.get('editionSource')==r.get('source')), {})
    c=r.get('cover') or meta(None).get('cover')
@@ -89,7 +99,16 @@ def counts(root):
    pd=commons and v.get('license')=='Public domain' and lic==page
    press=v.get('permissionSource')==page and page in ['https://prtimes.com/main/html/rd/p/000003204.000064643.html','https://prtimes.com/main/html/rd/p/000003205.000064643.html'] and credit=='©Chapter-I' and v.get('license')=='新闻稿图片使用许可（署名）'
    tainan=commons and credit=='臺南市政府新聞及國際關係處' and v.get('license')=='臺南市政府網站資料開放宣告（署名）' and lic=='https://www.tainan.gov.tw/cp.aspx?n=13612' and v.get('permissionSource')==lic and page in ['https://commons.wikimedia.org/wiki/File:EPEX_2022_(3).jpg','https://commons.wikimedia.org/wiki/File:Evnne_Tainan_2024.jpg']
-   if not (credit and (cc or pd or press or tainan) and isinstance(sha,str) and re.fullmatch('[0-9a-f]{64}',sha)):continue
+   tainan_press=page=='https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8853246&sms=9748' and re.fullmatch(r'https://w3fs.tainan.gov.tw/002/FS01/1/relpic/9748/8853246/[a-f0-9-]+@710x470\.jpg',v.get('url','')) and credit=='臺南市政府新聞及國際關係處新聞傳播科' and v.get('license')=='臺南市政府網站資料開放宣告（署名）' and lic==v.get('permissionSource')=='https://www.tainan.gov.tw/cp.aspx?n=13612'
+   kogl=page=='https://www.sports.or.kr/sports/bbs/BMSR00001/view.do?bbsId=BMSR00001&boardId=71259&menuNo=200024' and v.get('permissionSource')==page and v.get('url') in ['https://www.sports.or.kr/sports/cmmn/file/fileDown.do?menuNo=200024&atchFileId=a7a3783de7334aab88a65fdc633d533d&fileSn='+str(i) for i in (2,3)] and credit=='대한체육회 홍보실（韩国体育会宣传室）' and v.get('license')=='KOGL Type 1 / 공공누리 1유형（署名）' and lic=='https://www.kogl.or.kr/info/licenseType1.do'
+   tainan_eunji=page=='https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8787061' and re.fullmatch(r'https://w3fs.tainan.gov.tw/001/Upload/1/relpic/9748/8787061/[a-f0-9-]+@710x470\.jpg',v.get('url','')) and credit=='臺南市政府新聞及國際關係處新聞傳播科' and v.get('license')=='臺南市政府網站資料開放宣告（署名）' and lic==v.get('permissionSource')=='https://www.tainan.gov.tw/cp.aspx?n=13612'
+   tainan_hyo=page=='https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7737638' and re.fullmatch(r'https://w3fs.tainan.gov.tw/001/Upload/1/relpic/9748/7737638/[a-f0-9-]+@710x470\.jpg',v.get('url','')) and credit=='臺南市政府新聞及國際關係處新聞傳播科' and v.get('license')=='臺南市政府網站資料開放宣告（署名）' and lic==v.get('permissionSource')=='https://www.tainan.gov.tw/cp.aspx?n=13612'
+   tainan_junho=page=='https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8714285' and re.fullmatch(r'https://w3fs.tainan.gov.tw/001/Upload/1/relpic/9748/8714285/[a-f0-9-]+@710x470\.jpg',v.get('url','')) and credit=='臺南市政府新聞及國際關係處新聞傳播科' and v.get('license')=='臺南市政府網站資料開放宣告（署名）' and lic==v.get('permissionSource')=='https://www.tainan.gov.tw/cp.aspx?n=13612'
+   hualien=page=='https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234542' and re.fullmatch(r'https://ws.hl.gov.tw/001/Upload/399/relpic/25832/234542/[a-f0-9-]+\.jpg',v.get('url','')) and credit=='花蓮縣政府' and v.get('license')=='花蓮縣政府網站資料開放宣告（署名）' and lic==v.get('permissionSource')=='https://www.hl.gov.tw/cp.aspx?n=32789'
+   daejeon=page=='https://daejeon.go.kr/drh/drhStoryDaejeonView.do?boardId=blog_0001&categorySeq=296&menuSeq=1629&ntatcSeq=138867&pageIndex=1' and v.get('permissionSource')==page and v.get('url')=='https://daejeon.go.kr/FileUpload/BEF/ION/administration/storyDaejeon/s013d6/__icsFiles/artimage/2013/10/02/c013d6/1LJH_8838.JPG' and credit=='大田广域市' and v.get('license')=='KOGL Type 1' and lic=='https://www.kogl.or.kr/info/licenseType1.do'
+   tainan_epex=any(page=='https://www.tainan.gov.tw/News_Content.aspx?n=13370&s='+art and re.fullmatch(r'https://w3fs.tainan.gov.tw/001/Upload/1/relpic/9748/'+art+r'/[a-f0-9-]+@710x470\.jpg',v.get('url','')) for art in ('7942083','7942116','8712305','8712399')) and credit=='臺南市政府新聞及國際關係處新聞傳播科' and v.get('license')=='臺南市政府網站資料開放宣告（署名）' and lic==v.get('permissionSource')=='https://www.tainan.gov.tw/cp.aspx?n=13612'
+   taoyuan_apink=page=='https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1601314&sms=7885' and v.get('url')=='https://ws.tycg.gov.tw/001/Upload/1/relpic/7885/1601314/1e85d8e9-df80-49e2-88ad-a42ca2228f07@710x470.jpg' and credit=='桃園市政府新聞處' and v.get('license')=='桃園市政府網站資料開放規範（署名）' and lic==v.get('permissionSource')=='https://webopenapi.tycg.gov.tw/cp.aspx?n=3423'
+   if not (credit and (cc or pd or press or tainan or tainan_press or tainan_eunji or tainan_hyo or tainan_junho or kogl or hualien or daejeon or tainan_epex or taoyuan_apink) and isinstance(sha,str) and re.fullmatch('[0-9a-f]{64}',sha)):continue
    if path not in photo_cache:
     try:
      with Image.open(root/path) as im:
@@ -120,7 +139,7 @@ def counts(root):
  census=profile_catalog_census(root)
  song_entities=list((root/'entities').glob('song-*.json'))
  verified_song_genre=sum(verified_genre_id('songs',q.stem[5:]) for q in song_entities)
- return dict(artistCatalogMissing=len(census["missing"]),artistCatalogEmpty=len(census["empty"]),artistCatalogPartial=len(census["partial"]),artistCatalogNonempty=len(census["nonempty"])+len(census["partial"]),verifiedGenreTracks=verified_genre,platformCategoryTracks=platform_genre,specificGenreTracks=verified_genre-platform_genre,verifiedGenreSongs=verified_song_genre,songEntities=len(song_entities),explicitExpectedCountMatch=explicit,memberCatalogUnresolved=unresolved,memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),verifiedUniquePhotoFiles=len(verified_files),photoProfilesZero=photo_buckets[0],photoProfilesOne=photo_buckets[1],photoProfilesTwoToFour=photo_buckets[2],photoProfilesFiveToFifteen=photo_buckets[3],photoProfilesOverFifteen=photo_buckets[4],photoProfilesAtLeastTwo=sum(photo_buckets[2:]),photoProfilesAtLeastFive=sum(photo_buckets[3:]),photoProfilesTotal=sum(photo_buckets),releaseCovers=pc,trackCovers=tc)
+ return dict(artistCatalogMissing=len(census["missing"]),artistCatalogEmpty=len(census["empty"]),artistCatalogPartial=len(census["partial"]),artistCatalogNonempty=len(census["nonempty"])+len(census["partial"]),verifiedGenreTracks=verified_genre,platformCategoryTracks=platform_genre,specificGenreTracks=verified_genre-platform_genre,verifiedGenreSongs=verified_song_genre,songEntities=len(song_entities),explicitExpectedCountMatch=explicit,identityPendingReleases=identity_pending,memberCatalogUnresolved=unresolved,memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),verifiedUniquePhotoFiles=len(verified_files),photoProfilesZero=photo_buckets[0],photoProfilesOne=photo_buckets[1],photoProfilesTwoToFour=photo_buckets[2],photoProfilesFiveToFifteen=photo_buckets[3],photoProfilesOverFifteen=photo_buckets[4],photoProfilesAtLeastTwo=sum(photo_buckets[2:]),photoProfilesAtLeastFive=sum(photo_buckets[3:]),photoProfilesTotal=sum(photo_buckets),releaseCovers=pc,trackCovers=tc)
 def parse_time(v):return datetime.fromisoformat(v.replace('Z','+00:00'))
 def build(root,state,old):
  current={'at':state['publishedAt'],'source':state['sourceCommit'],'sourceKind':state.get('sourceKind','snapshot'),'counts':counts(root)}

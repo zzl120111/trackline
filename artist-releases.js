@@ -63,7 +63,7 @@ fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Er
  function trackList(items,url){
   const discs=new Map();
   for(const x of items){const d=Number.isInteger(x.t.disc)&&x.t.disc>0?x.t.disc:1;if(!discs.has(d))discs.set(d,[]);discs.get(d).push(x);}
-  return [...discs].map(([d,ts])=>(discs.size>1||d>1?'<h5>Disc '+d+'</h5>':'')+'<ol>'+ts.map(({t,j})=>'<li value="'+(Number.isInteger(t.number)&&t.number>0?t.number:j+1)+'"><a href="'+url+'&amp;track='+encodeURIComponent(t.routeId||j)+'">'+e(t.title)+'</a>'+(t.credit?' <small>· '+e(t.credit)+'</small>':'')+'</li>').join('')+'</ol>').join('');
+  return [...discs].map(([d,ts])=>(discs.size>1||d>1?'<h5>Disc '+d+'</h5>':'')+'<ol>'+ts.map(({t,j})=>'<li value="'+(Number.isInteger(t.number)&&t.number>0?t.number:j+1)+'"><a href="'+url+'&amp;track='+encodeURIComponent(t.routeId||j)+'">'+e(t.title)+'</a>'+(t.credit?' <small>· '+e(t.credit)+'</small>':'')+((t.originalArtist||t.originalTitle||t.originalWork||t.coverSong===true||t.isCover===true||t.version==='cover')?' <span class="badge">'+e(t.version==='cover'?'翻唱版':t.version||'原作／版本资料')+'</span>':'')+'</li>').join('')+'</ol>').join('');
  }
  function render(){
   const opts={q:q.value,scope:scope.value,kind:kind.value,y:y.value};
@@ -74,6 +74,7 @@ fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Er
   jump.disabled=!filtered.length;
   results.innerHTML=filtered.length?filtered.map(({w,i,tracks,matchedTracks,trackOnly})=>{
    const url='../release.html?artist='+encodeURIComponent(name)+'&amp;id='+encodeURIComponent(w.routeId||i);
+   if(w.identityPending)return '<details class="panel details release-entry"><summary><strong>'+e(w.title)+'</strong> <span class="badge">归属待核</span></summary><p>'+e(w.identityNote)+'</p><p><a href="'+url+'">查看待核版本及出处</a></p></details>';
    return '<details class="panel details release-entry" id="release-entry-'+i+'"'+(trackOnly?' open':'')+'><summary><strong>'+e(w.title)+'</strong> <span class="badge">'+e(label(type(w)))+'</span> <span class="release-meta">'+e(w.date??'日期待核')+' · '+tracks.length+(Number.isInteger(w.catalogCount)&&w.catalogCount>tracks.length?' / '+w.catalogCount+' 个曲位（部分）':' 首')+(trackOnly?'（匹配 '+matchedTracks.length+' 首）':'')+'</span></summary><h3><a href="'+url+'">'+e(w.title)+'</a></h3><p>'+e(w.credit)+(w.full?'':' · 仅收录该艺人署名曲目')+'</p><h4>曲目'+(trackOnly?'（仅显示匹配项目）':'')+'</h4>'+trackList(matchedTracks,url)+(trackOnly&&matchedTracks.length<tracks.length?'<p class="muted"><a href="'+url+'">查看所属发行的完整曲目</a></p>':'')+(w.rights?.name?'<p class="muted">录音版权署名：'+e(w.rights.name)+'</p>':'')+'</details>';
   }).join(''):'<p class="muted">没有匹配项。试试其他名称、别名，或清除筛选。</p>';
  }
