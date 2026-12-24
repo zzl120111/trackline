@@ -43,7 +43,7 @@ def counts(root):
   for r in rs:freq[norm(r.get('title'))]=freq.get(norm(r.get('title')),0)+1
   for r in rs:
    if r.get("identityExcluded"):continue
-   rp+=1; tracks=r.get('tracks',[]);rt+=len(tracks);full+=int(r.get('full') is True);explicit+=int(r.get('full') is True and isinstance(r.get('catalogCount'),int) and r['catalogCount']>0 and r['catalogCount']==len(tracks));n=norm(r.get('title'));amb=freq[n]>1
+   rp+=1; tracks=r.get('tracks',[]);rt+=len(tracks);full+=int(r.get('full') is True);explicit+=int(r.get('full') is True and isinstance(r.get('catalogCount'),int) and r['catalogCount']>0 and r['catalogCount']==len(tracks) and str(r.get('catalogCountSource','')).startswith('https://'));n=norm(r.get('title'));amb=freq[n]>1
    def meta(track):
     return next((m for m in maps.get((file.stem,n,track),[]) if not amb or m.get('cover',{}).get('source')==r.get('source') or m.get('editionSource')==r.get('source')), {})
    c=r.get('cover') or meta(None).get('cover')

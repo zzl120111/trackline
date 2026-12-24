@@ -14,3 +14,10 @@ test('ambiguous personal name needs verified exact track; collaborations not mer
  assert.equal(api.resolve({artist:'Kim Na Young',title:'unrelated'}).profileId,null);
  assert.notEqual(api.resolve({artist:'CODE KUNST, Jung Kook',title:'Love is Blind'}).key,api.resolve({artist:'CODE KUNST',title:'Love is Blind'}).key);
 });
+test('YENA matches only sourced songs and ZICO collaborative credit stays separate',()=>{
+ assert.equal(api.resolve({artist:'YENA',title:'Catch Catch'}).profileId,'member-izone-yena');
+ assert.equal(api.resolve({artist:'최예나',title:'캐치 캐치'}).profileId,'member-izone-yena');
+ assert.notEqual(api.resolve({artist:'예나',title:'unrelated'}).profileId,'member-izone-yena');
+ assert.equal(api.resolve({artist:'지코',title:'Any Song'}).profileId,'member-block-b-zico');
+ assert.notEqual(api.resolve({artist:'Sik-K, Lil Moshpit, ZICO',title:'OK OK OK'}).key,'member-block-b-zico');
+});
