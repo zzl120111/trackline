@@ -8,9 +8,9 @@
  heart:'<path d="M16 29C8 23 1 17 1 10 1 2 11 1 16 8c5-7 15-6 15 2 0 7-7 13-15 19Z" fill="#ee8baf" stroke="#a84c75" stroke-width="1.4"/><path d="M6 9q2-5 6-2" fill="none" stroke="#ffe1f1" stroke-width="2" stroke-linecap="round"/>',
  orbit:'<defs><radialGradient id="o" cx=".3" cy=".3"><stop stop-color="#fff1e0"/><stop offset=".55" stop-color="#a697ef"/><stop offset="1" stop-color="#544b9b"/></radialGradient></defs><ellipse cx="16" cy="16" rx="15" ry="5" transform="rotate(-25 16 16)" fill="none" stroke="#e6b971" stroke-width="2"/><circle cx="16" cy="16" r="9.5" fill="url(#o)" stroke="#7764bc"/><path d="M2.6 22.3C4 26.2 19 21 26.5 13.5c2.9-2.9 3.5-4.9 2-5.5" fill="none" stroke="#ffe5a1" stroke-width="2.1" stroke-linecap="round"/><circle cx="24" cy="5" r="1.6" fill="#fff0a7"/>'
  };
- const labels={native:'系统默认',tree:'圣诞树',disc:'黑胶唱片',star:'星光',heart:'爱心',orbit:'3D 星环',hidden:'隐藏电脑光标'};
- const valid=(x,mobile)=>typeof x==='string'&&Object.prototype.hasOwnProperty.call(labels,x)&&(!mobile||x!=='hidden');
- function normalize(x){return {desktop:valid(x?.desktop,false)?x.desktop:'native',mobile:valid(x?.mobile,true)?x.mobile:'native',motion:x?.motion!==false,trail:x?.trail===true,blur:x?.blur===true}}
+ const labels={native:'系统默认',tree:'圣诞树',disc:'黑胶唱片',star:'星光',heart:'爱心',orbit:'3D 星环'};
+ const valid=(x,mobile)=>typeof x==='string'&&Object.prototype.hasOwnProperty.call(labels,x);
+ function normalize(x){return {desktop:valid(x?.desktop,false)?x.desktop:'native',mobile:valid(x?.mobile,true)?x.mobile:'native',hideNative:valid(x?.desktop,false)&&x.desktop!=='native'&&x?.hideNative===true,motion:x?.motion!==false,trail:x?.trail===true,blur:x?.blur===true}}
  const svg=(name)=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">'+(icons[name]||icons.star)+'</svg>';
  const cssCursor=(name)=>'url("data:image/svg+xml,'+encodeURIComponent(svg(name))+'") 16 16';
  if(typeof module!=='undefined'&&module.exports)module.exports={normalize,svg,cssCursor,labels};
@@ -19,44 +19,46 @@
  const read=()=>{try{return normalize(JSON.parse(localStorage.getItem(KEY)||'null'))}catch{return normalize(null)}};
  let state=read(),last=0,sparks=[];
  const box=document.createElement('aside');box.className='tl-personal';
- box.innerHTML='<button type="button" class="tl-personal-button" aria-haspopup="true" aria-expanded="false" aria-controls="tl-personal-panel"><span class="tl-personal-preview" aria-hidden="true">✦</span><span class="tl-personal-label">个性化</span></button><div class="tl-personal-panel" id="tl-personal-panel" role="group" aria-label="交互个性化" hidden><div class="tl-personal-head"><div><span class="tl-personal-kicker">TRACKLINE STYLE</span><strong>交互个性化</strong></div><button type="button" class="tl-personal-close" aria-label="关闭个性化">×</button></div><div class="tl-personal-tabs" role="group" aria-label="设备样式"><button type="button" data-tl-mode="mobile" aria-pressed="false">手机触碰</button><button type="button" data-tl-mode="desktop" aria-pressed="false">电脑光标</button></div><p class="tl-personal-caption">选择你喜欢的样式</p><div class="tl-personal-grid" role="group" aria-label="光标和触碰款式"></div><div class="tl-personal-settings"><label class="tl-personal-motion"><span>交互动效<small>轻量点按反馈</small></span><input class="tl-motion-toggle" type="checkbox" role="switch"></label><div class="tl-personal-pc-effects"><label class="tl-personal-motion"><span>光标拖尾</span><input class="tl-trail-toggle" type="checkbox" role="switch"></label><label class="tl-personal-motion"><span>动感模糊</span><input class="tl-blur-toggle" type="checkbox" role="switch"></label></div></div><div class="tl-personal-footer"><button type="button" class="tl-personal-reset">恢复默认</button><small>仅本站生效 · Esc 恢复隐藏光标</small></div></div>';
+ box.innerHTML='<button type="button" class="tl-personal-button" aria-haspopup="true" aria-expanded="false" aria-controls="tl-personal-panel"><span class="tl-personal-preview" aria-hidden="true">✦</span><span class="tl-personal-label">个性化</span></button><div class="tl-personal-panel" id="tl-personal-panel" role="group" aria-label="交互个性化" hidden><div class="tl-personal-head"><div><span class="tl-personal-kicker">TRACKLINE STYLE</span><strong>交互个性化</strong></div><button type="button" class="tl-personal-close" aria-label="关闭个性化">×</button></div><div class="tl-personal-tabs" role="group" aria-label="设备样式"><button type="button" data-tl-mode="mobile" aria-pressed="false">手机触碰</button><button type="button" data-tl-mode="desktop" aria-pressed="false">电脑光标</button></div><p class="tl-personal-caption">选择你喜欢的样式</p><div class="tl-personal-grid" role="group" aria-label="光标和触碰款式"></div><div class="tl-personal-settings"><label class="tl-personal-motion"><span>交互动效<small>轻量点按反馈</small></span><input class="tl-motion-toggle" type="checkbox" role="switch"></label><div class="tl-personal-pc-effects"><label class="tl-personal-motion tl-hide-row"><span>隐藏系统光标<small>保留所选自定义光标</small></span><input class="tl-hide-toggle" type="checkbox" role="switch"></label><label class="tl-personal-motion"><span>光标拖尾</span><input class="tl-trail-toggle" type="checkbox" role="switch"></label><label class="tl-personal-motion"><span>动感模糊</span><input class="tl-blur-toggle" type="checkbox" role="switch"></label></div></div><div class="tl-personal-footer"><button type="button" class="tl-personal-reset">恢复默认</button><small>仅本站生效 · Esc 恢复隐藏光标</small></div></div>';
  document.body.append(box);
- const toggle=box.querySelector('.tl-personal-button'),panel=box.querySelector('.tl-personal-panel'),motion=box.querySelector('.tl-motion-toggle'),trail=box.querySelector('.tl-trail-toggle'),blur=box.querySelector('.tl-blur-toggle'),preview=box.querySelector('.tl-personal-preview'),grid=box.querySelector('.tl-personal-grid'),tabs=Array.from(box.querySelectorAll('[data-tl-mode]')),pcEffects=box.querySelector('.tl-personal-pc-effects'),close=box.querySelector('.tl-personal-close');
+ const toggle=box.querySelector('.tl-personal-button'),panel=box.querySelector('.tl-personal-panel'),motion=box.querySelector('.tl-motion-toggle'),hide=box.querySelector('.tl-hide-toggle'),trail=box.querySelector('.tl-trail-toggle'),blur=box.querySelector('.tl-blur-toggle'),preview=box.querySelector('.tl-personal-preview'),grid=box.querySelector('.tl-personal-grid'),tabs=Array.from(box.querySelectorAll('[data-tl-mode]')),pcEffects=box.querySelector('.tl-personal-pc-effects'),close=box.querySelector('.tl-personal-close');
  const coarse=matchMedia('(pointer: coarse), (max-width: 680px)'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
  let mode=coarse.matches?'mobile':'desktop';
  const nativeIcon='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3L27 20h-9l-4 9-4-12-3 3z" fill="#e5dffd" stroke="#6658a7" stroke-width="1.6" stroke-linejoin="round"/></svg>';
- const hiddenIcon='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16q12-14 24 0-12 14-24 0Z" fill="none" stroke="#9485c4" stroke-width="2"/><path d="m7 6 18 20" stroke="#e18db1" stroke-width="3" stroke-linecap="round"/></svg>';
  function renderPicker(){
   tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.tlMode===mode)));
   pcEffects.hidden=mode!=='desktop';
   grid.replaceChildren();
   for(const [value,label] of Object.entries(labels)){
-   if(mode==='mobile'&&value==='hidden')continue;
    const button=document.createElement('button');button.type='button';button.className='tl-personal-choice';button.dataset.value=value;button.setAttribute('aria-pressed',String(state[mode]===value));
-   button.innerHTML='<span class="tl-choice-art" aria-hidden="true">'+(icons[value]?svg(value):value==='hidden'?hiddenIcon:nativeIcon)+'</span><span class="tl-choice-name">'+label+'</span><span class="tl-choice-tick" aria-hidden="true">✓</span>';
-   button.addEventListener('click',()=>{state[mode]=value;apply();grid.querySelector('[data-value="'+value+'"]')?.focus({preventScroll:true});});grid.append(button);
+   button.innerHTML='<span class="tl-choice-art" aria-hidden="true">'+(icons[value]?svg(value):nativeIcon)+'</span><span class="tl-choice-name">'+label+'</span><span class="tl-choice-tick" aria-hidden="true">✓</span>';
+   button.addEventListener('click',()=>{state[mode]=value;if(mode==='desktop'&&value==='native')state.hideNative=false;apply();grid.querySelector('[data-value="'+value+'"]')?.focus({preventScroll:true});});grid.append(button);
   }
  }
  tabs.forEach(t=>t.addEventListener('click',()=>{mode=t.dataset.tlMode;renderPicker();}));
  function clear(){for(const node of sparks)node.remove();sparks=[];}
+ const customPointer=document.createElement('span');customPointer.className='tl-custom-pointer';customPointer.hidden=true;customPointer.setAttribute('aria-hidden','true');document.body.append(customPointer);
  function apply(save=true){
   document.documentElement.dataset.tlCursor=state.desktop;
+  document.documentElement.dataset.tlHideNative=String(state.hideNative&&state.desktop!=='native');
+  hide.checked=state.hideNative;hide.disabled=state.desktop==='native';customPointer.innerHTML=icons[state.desktop]?svg(state.desktop):'';customPointer.hidden=true;
   document.documentElement.style.setProperty('--tl-cursor',icons[state.desktop]?cssCursor(state.desktop):'auto');
   motion.checked=state.motion;trail.checked=state.trail;blur.checked=state.blur;renderPicker();
   const kind=coarse.matches?state.mobile:state.desktop;
   preview.innerHTML=icons[kind]?svg(kind):'✦';
-  box.querySelector('.tl-personal-label').textContent=state.desktop==='hidden'&&!coarse.matches?'恢复光标':'个性化';
+  box.querySelector('.tl-personal-label').textContent='个性化';
   if(!state.motion||reduced.matches)clear();
   if(save){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
  }
  function show(open){panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(open){mode=coarse.matches?'mobile':'desktop';renderPicker();close.focus({preventScroll:true});}}
- toggle.addEventListener('click',()=>{if(state.desktop==='hidden'&&!coarse.matches){state.desktop='native';apply();return;}show(panel.hidden);});
+ toggle.addEventListener('click',()=>{show(panel.hidden);});
  close.addEventListener('click',()=>{show(false);toggle.focus();});
+ hide.addEventListener('change',()=>{state.hideNative=state.desktop!=='native'&&hide.checked;apply();});
  motion.addEventListener('change',()=>{state.motion=motion.checked;apply();});
  trail.addEventListener('change',()=>{state.trail=trail.checked;clear();apply();});
  blur.addEventListener('change',()=>{state.blur=blur.checked;clear();apply();});
  box.querySelector('.tl-personal-reset').addEventListener('click',()=>{state=normalize(null);apply();toggle.focus();});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(state.desktop==='hidden'){state.desktop='native';apply()}if(!panel.hidden){show(false);toggle.focus();}}});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(state.hideNative){state.hideNative=false;apply()}if(!panel.hidden){show(false);toggle.focus();}}});
  document.addEventListener('pointerdown',e=>{if(!box.contains(e.target)&&!panel.hidden)show(false);},{passive:true});
  function effect(e,kind,move){
   if(!state.motion||reduced.matches||!icons[kind]||box.contains(e.target)||e.target?.closest?.('input,textarea,select,[contenteditable]'))return;
@@ -66,7 +68,9 @@
   setTimeout(()=>{node.remove();sparks=sparks.filter(x=>x!==node)},650);
  }
  document.addEventListener('pointerdown',e=>effect(e,e.pointerType==='touch'?state.mobile:state.desktop,false),{passive:true});
- document.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.buttons===0){if(state.desktop==='hidden')return;const k=state.desktop==='native'&&(state.trail||state.blur)?'star':state.desktop;effect(e,k,true)}},{passive:true});
+ document.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.buttons===0){if(state.hideNative&&icons[state.desktop]){customPointer.hidden=false;customPointer.style.left=e.clientX+'px';customPointer.style.top=e.clientY+'px';}else customPointer.hidden=true;const k=state.desktop==='native'&&(state.trail||state.blur)?'star':state.desktop;effect(e,k,true)}},{passive:true});
+ document.addEventListener('pointerleave',()=>{customPointer.hidden=true});
+ window.addEventListener('blur',()=>{customPointer.hidden=true});
  window.addEventListener('storage',e=>{if(e.key===KEY){state=read();apply(false)}});
  if(coarse.addEventListener)coarse.addEventListener('change',()=>{mode=coarse.matches?'mobile':'desktop';apply(false)});
  apply(false);

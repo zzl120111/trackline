@@ -7,7 +7,8 @@ const out=(u,s)=>{try{return new URL(u).protocol==='https:'?'<a href="'+esc(u)+'
 let href,currentRelease;
 function creditLink(value,idx=null){
  if(!value)return '';
- return '<a href="'+esc(href+(idx===null?'':'&track='+encodeURIComponent(currentRelease.tracks[idx].routeId))+'&credit=1')+'">'+esc(value)+'</a>';
+ const target=href+(idx===null?'':'&track='+encodeURIComponent(currentRelease.tracks[idx].routeId))+'&credit=1';
+ return window.TracklineCreditParts?.render(value,target,esc,{releaseId:currentRelease.routeId,contributors:idx===null?[]:currentRelease.tracks[idx].verifiedContributors})??'<a href="'+esc(target)+'">'+esc(value)+'</a>';
 }
 // Explicit sourced contributor identities, not guesses from a song title. Original platform credit remains unchanged.
 function contributors(tr){
@@ -54,8 +55,9 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  const selectedCredit=track?.credit||x.credit;
  const self=href+(t===null?'':'&track='+encodeURIComponent(track.routeId));
  if(q.get('credit')==='1'){
-  document.title=selectedCredit+' · 作品署名 · 音序｜由 ChatGPT 制作';
-  root.innerHTML='<p class="eyebrow">RELEASE CREDIT</p><h1>'+esc(selectedCredit)+'</h1><p>本'+(track?'曲目':'发行版本')+'的原始署名。合作署名按原文保留，不拆分或推定艺人身份。</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(self)+'">返回'+esc(title)+'</a>'+(track?' · <a href="'+esc(href)+'">所属发行：'+esc(x.title)+'</a>':'')+'</p><p>'+out(track?.url||x.source,'核对原始资料')+'</p>';return;
+  const selected=window.TracklineCreditParts?.chosen(selectedCredit,q.get('contributor'))??(q.get('contributor')?null:selectedCredit);if(!selected){fail();return;}
+  document.title=selected+' · 作品署名 · 音序｜由 ChatGPT 制作';
+  root.innerHTML='<p class="eyebrow">RELEASE CREDIT</p><h1>'+esc(selected)+'</h1><p>该署名尚未独立核实艺人身份。原始署名：'+creditLink(selectedCredit,track?ti:null)+'</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(self)+'">返回'+esc(title)+'</a>'+(track?' · <a href="'+esc(href)+'">所属发行：'+esc(x.title)+'</a>':'')+'</p><p>'+out(track?.url||x.source,'核对原始资料')+'</p>';return;
  }
  const norm=s=>String(s??'').normalize('NFKC').toLowerCase().trim(), ambiguous=d.releases.filter(r=>norm(r.title)===norm(x.title)).length>1;
  root.innerHTML='<p class="eyebrow">'+(track?'TRACK':'RELEASE')+'</p><h1>'+esc(title)+'</h1><p>'+(sourceCreditOnly?creditLink(d.artist):'<a href="artists/'+profileId+'.html">'+esc(d.artist)+'</a>')+' · '+esc(window.TracklineReleaseTypes?.[x.type]??'类型待核')+' · '+esc(x.date??'日期待核')+' · 发行署名：'+creditLink(x.credit)+'</p>'+
