@@ -82,9 +82,11 @@
 @media(prefers-reduced-motion:reduce){.tl-spark-snow svg,.tl-spark-fireworks svg{animation:none}}
 
 /* Click/touch outcomes differ from the motion-trail variants. */
-.tl-personal-spark.tl-spark-snow:not(.tl-spark-move){animation:tl-click-snowfall .65s ease-in both}
-@keyframes tl-click-snowfall{0%{opacity:.9;transform:translate(-50%,-50%) scale(.85) rotate(-8deg)}25%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + 10px),calc(-50% + 43px)) scale(.75) rotate(40deg)}}
-.tl-personal-spark.tl-spark-fireworks:not(.tl-spark-move){animation:tl-click-firework-box .65s ease-out both}
-.tl-click-firework{position:absolute;left:50%;top:50%;width:4px;height:4px;border-radius:50%;background:var(--dot-color);box-shadow:0 0 3px var(--dot-color);animation:tl-click-firework-ray .65s cubic-bezier(.12,.55,.3,1) both;pointer-events:none}
+.tl-personal-spark.tl-spark-snow:not(.tl-spark-move){animation:tl-click-snowfall var(--flake-life,2s) linear both}
+@keyframes tl-click-snowfall{0%{opacity:.92;transform:translate(-50%,-50%) scale(.9) rotate(-8deg)}25%{opacity:1;transform:translate(calc(-50% + var(--flake-drift,18px)),calc(-50% + 11px)) scale(.94) rotate(12deg)}50%{opacity:.88;transform:translate(calc(-50% + var(--flake-return,-8px)),calc(-50% + 24px)) scale(.92) rotate(-8deg)}75%{opacity:.54;transform:translate(calc(-50% + var(--flake-drift,18px)),calc(-50% + 35px)) scale(.88) rotate(24deg)}100%{opacity:0;transform:translate(calc(-50% + var(--flake-return,-8px)),calc(-50% + var(--flake-fall,44px))) scale(.82) rotate(var(--flake-turn,45deg))}}
+.tl-personal-spark.tl-spark-fireworks:not(.tl-spark-move){animation:tl-click-firework-box var(--firework-life,1.2s) ease-out both}
+.tl-click-firework{position:absolute;left:50%;top:50%;width:var(--tail,10px);height:2.5px;border-radius:99px;background:linear-gradient(90deg,transparent,var(--dot-color) 65%,#fff8ed 100%);box-shadow:0 0 4px var(--dot-color);transform-origin:right center;animation:tl-click-firework-ray var(--firework-life,1.2s) cubic-bezier(.12,.55,.3,1) both;pointer-events:none}
 @keyframes tl-click-firework-box{0%{opacity:1;transform:translate(-50%,-50%)}65%{opacity:.92}100%{opacity:0;transform:translate(-50%,-50%)}}
-@keyframes tl-click-firework-ray{0%{transform:translate(-50%,-50%) scale(.2);opacity:1}30%{opacity:1}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.2);opacity:0}}
+@keyframes tl-click-firework-ray{0%{transform:translate(-50%,-50%) rotate(var(--rot)) scale(.2);opacity:1}30%{opacity:1}70%{opacity:.78}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy) + 9px)) rotate(var(--rot)) scale(.55);opacity:0}}
+
+.tl-spark-snow:not(.tl-spark-move) svg{animation:none;filter:drop-shadow(0 1px 3px #8ebfd690)}.tl-spark-fireworks:not(.tl-spark-move) svg{animation:tl-firework-pop var(--firework-life,1.2s) ease-out both}

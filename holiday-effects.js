@@ -2,7 +2,7 @@
 (()=>{
  const START=Date.parse('2026-12-24T16:00:00Z'),END=Date.parse('2027-01-05T12:00:00Z');
  const active=(now,enabled,reduced=false,hidden=false)=>enabled&&!reduced&&!hidden&&now>=START&&now<END;
- const budget=mobile=>({flakes:mobile?16:32,burst:mobile?16:28,interval:mobile?11000:8000,fps:30});
+ const budget=mobile=>({flakes:mobile?15:30,burst:mobile?20:32,interval:mobile?11000:8000,fps:30});
  if(typeof module!=='undefined'&&module.exports)module.exports={active,budget,START,END};
  if(typeof document==='undefined'||!document.body||typeof matchMedia!=='function'||typeof requestAnimationFrame!=='function')return;
  const root=document.documentElement,reduced=matchMedia('(prefers-reduced-motion: reduce)'),mobile=matchMedia('(pointer: coarse),(max-width:680px)');
@@ -16,19 +16,24 @@
   const n=budget(mobile.matches).flakes;
   flakes=Array.from({length:n},()=>flake(true));dots=[];
  }
- function flake(first){return{x:rand(0,w),y:first?rand(0,h):-18,r:rand(1.2,3.2),speed:rand(13,34),drift:rand(-7,7),phase:rand(0,6.3)};}
+ function flake(first){return{x:rand(0,w),y:first?rand(0,h):-18,r:rand(2.4,5.2),speed:rand(7,19),drift:rand(-4.5,4.5),phase:rand(0,6.3),turn:rand(-.35,.35),angle:rand(0,6.3)};}
  function burst(){
-  const o=budget(mobile.matches),x=rand(w*.16,w*.84),y=rand(Math.max(54,h*.08),Math.min(h*.32,h-20)),colors=['#c99b43','#d66b87','#68a994','#9b8de1'];
-  dots=Array.from({length:o.burst},(_,i)=>{const a=i/o.burst*Math.PI*2;const speed=rand(25,78);return{x,y,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,age:0,life:rand(.65,1.3),color:colors[i%colors.length],size:rand(1.5,2.4)};});
+  const o=budget(mobile.matches),x=rand(w*.16,w*.84),y=rand(Math.max(54,h*.08),Math.min(h*.32,h-20)),palettes=[['#e8b85c','#d987a5','#c9a1e9'],['#82b9e5','#e4cb8a','#a891d9'],['#dbac62','#85bdad','#e7a2bf']];const colors=palettes[Math.floor(Math.random()*palettes.length)],offset=rand(0,6.3);
+  dots=Array.from({length:o.burst},(_,i)=>{const a=offset+i/o.burst*Math.PI*2+rand(-.08,.08);const speed=rand(30,66);return{x,y,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,age:0,life:rand(1.1,1.7),color:colors[i%colors.length],size:rand(1.2,2.1),tail:rand(.055,.1)};});
+ }
+ function drawCrystal(f,delta){
+  ctx.save();ctx.translate(f.x,f.y);f.angle+=f.turn*delta;ctx.rotate(f.angle);ctx.lineCap='round';ctx.strokeStyle='rgba(106,162,189,.53)';ctx.lineWidth=.65;
+  for(let i=0;i<6;i++){ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,-f.r);ctx.moveTo(-f.r*.26,-f.r*.58);ctx.lineTo(0,-f.r*.34);ctx.lineTo(f.r*.26,-f.r*.58);ctx.stroke();ctx.rotate(Math.PI/3)}
+  ctx.restore();
  }
  function draw(time){
   frame=0;if(!enabled()){stop();return}
   const o=budget(mobile.matches),dt=Math.min((time-(t0||time))/1000,.09);t0=time;
   if(time-last<1000/o.fps){frame=requestAnimationFrame(draw);return}
   const delta=Math.min((time-(last||time))/1000,.09);last=time;ctx.clearRect(0,0,w,h);const p=prefs();
-  if(p.snow){for(const f of flakes){f.y+=f.speed*delta;f.x+=(f.drift+Math.sin(time*.001+f.phase)*5)*delta;if(f.y>h+10)Object.assign(f,flake(false));if(f.x<0)f.x=w;else if(f.x>w)f.x=0;ctx.fillStyle='rgba(240,252,255,.75)';ctx.strokeStyle='rgba(93,156,177,.34)';ctx.lineWidth=.8;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();ctx.stroke();}}
+  if(p.snow){for(const f of flakes){f.y+=f.speed*delta;f.x+=(f.drift+Math.sin(time*.00085+f.phase)*13)*delta;if(f.y>h+10)Object.assign(f,flake(false));if(f.x<0)f.x=w;else if(f.x>w)f.x=0;drawCrystal(f,delta);}}
   if(p.fireworks){if(!next)next=time+1000;if(time>=next){burst();next=time+o.interval+rand(0,3000)}
-   for(const d of dots){d.age+=delta;d.x+=d.vx*delta;d.y+=d.vy*delta;d.vy+=23*delta;d.vx*=.985;const a=Math.max(0,1-d.age/d.life);if(!a)continue;ctx.globalAlpha=a*.62;ctx.fillStyle=d.color;ctx.beginPath();ctx.arc(d.x,d.y,d.size*a+.5,0,Math.PI*2);ctx.fill();}
+   for(const d of dots){d.age+=delta;d.x+=d.vx*delta;d.y+=d.vy*delta;d.vy+=23*delta;d.vx*=.985;const a=Math.max(0,1-d.age/d.life);if(!a)continue;ctx.globalAlpha=a*.66;ctx.strokeStyle=d.color;ctx.lineCap='round';ctx.lineWidth=1.35*a+.5;ctx.beginPath();ctx.moveTo(d.x-d.vx*d.tail,d.y-d.vy*d.tail);ctx.quadraticCurveTo(d.x-d.vx*d.tail*.5,d.y-d.vy*d.tail*.3,d.x,d.y);ctx.stroke();ctx.fillStyle=d.color;ctx.beginPath();ctx.arc(d.x,d.y,d.size*a+.5,0,Math.PI*2);ctx.fill();}
    ctx.globalAlpha=1;dots=dots.filter(d=>d.age<d.life);
   }else{dots=[];next=0;}
   frame=requestAnimationFrame(draw);
