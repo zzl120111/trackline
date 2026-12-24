@@ -59,7 +59,15 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  }
  xi=catalog.findIndex(r=>r.routeId===targetE);const x=catalog[xi];if(!x){fail();return}
  if(targetT!==null)ti=x.tracks.findIndex(r=>r.routeId===targetT);
- const track=targetT===null?null:x.tracks[ti];if(targetT!==null&&!track){fail();return}
+ const track=targetT===null?null:x.tracks[ti];if(targetT!==null&&!track){
+  const retired=x.retiredTracks?.[targetT];
+  const related=retired&&eid(retired.relatedEdition)&&tid(retired.relatedTrack)?catalog.find(z=>z.routeId===retired.relatedEdition):null;
+  const found=related?.tracks?.some(z=>z.routeId===retired.relatedTrack);
+  if(retired&&out(retired.source,'纠错出处')){
+   root.innerHTML='<h1>'+esc(retired.title)+'</h1><p>'+esc(retired.note)+'</p><p>'+out(retired.source,'纠错出处')+(found?' · <a href="'+esc(address(retired.relatedEdition,retired.relatedTrack))+'">打开正确发行中的曲目</a>':'')+' · <a href="'+esc(address(x.routeId))+'">返回该版本</a></p>'+profiles;return;
+  }
+  fail();return;
+ }
  href=address(x.routeId);currentRelease=x;
  if(x.identityPending){document.title=(track?.title??x.title)+' · 发行归属待核 · 音序';root.innerHTML='<h1>'+esc(track?.title??x.title)+'</h1><p>发行归属待核，暂不计作该艺人的已核实作品。</p><p>'+esc(x.identityNote)+'</p><p>'+out(x.identitySource,'平台原始记录')+' · '+out(x.identitySource2,'交叉核验来源')+'</p><a href="artists/">返回艺人目录</a>';return;}
  if(x.identityExcluded){root.innerHTML='<h1>'+esc(track?.title??x.title)+'</h1><p>'+esc(x.identityNote)+'</p><p>'+out(x.identitySource,'身份纠错出处')+' · '+out(x.identitySource2,'发行查证')+'</p><a href="artists/">返回艺人目录</a>';return;}

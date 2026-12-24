@@ -111,7 +111,19 @@
       "spotifySource": "https://open.spotify.com/album/2eAMmZpmlnKqVQzz7XVRAv",
       "dateSource": "https://music.apple.com/us/album/345684060",
       "dateNote": "Apple另一版本标9月12日，版权署名不同。",
-      "routeId": "e0f45156f485ec3e4018e"
+      "routeId": "e0f45156f485ec3e4018e",
+      "catalogCount": 12,
+      "catalogCountSource": "https://open.spotify.com/embed/album/2eAMmZpmlnKqVQzz7XVRAv",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e5518f67e368b291428686fc",
+        "title": "No More Drama",
+        "source": "https://open.spotify.com/album/2eAMmZpmlnKqVQzz7XVRAv",
+        "w": 300,
+        "h": 300,
+        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+      }
     },
     {
       "title": "My Way",
@@ -275,7 +287,16 @@
       "routeId": "e0d91781cd0ccb16270a4",
       "catalogCount": 7,
       "catalogCountSource": "https://open.spotify.com/album/7kMabEXSfutAsRO7t46sh2",
-      "editionNote": "该指定发行的音频曲数与原版曲序一致；非全生涯。"
+      "editionNote": "该指定发行的音频曲数与原版曲序一致；非全生涯。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f7aac3614c83a79cd05aac2",
+        "title": "I Am The Future",
+        "source": "https://open.spotify.com/album/7kMabEXSfutAsRO7t46sh2",
+        "w": 300,
+        "h": 300,
+        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+      }
     },
     {
       "title": "Back To The Memories",
@@ -406,6 +427,463 @@
       "catalogCount": 13,
       "catalogCountSource": "https://open.spotify.com/album/495wOjY2FUArqDqyYbGKHm",
       "editionNote": "该指定发行的音频曲数与原版曲序一致；非全生涯。"
+    },
+    {
+      "title": "Back To The Memories - EP（韩国4曲版）",
+      "date": "2011-11-18",
+      "type": "ep",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://open.spotify.com/album/6vjMo3Y1yWPsiFVWt5Lpb5",
+      "catalogCount": 4,
+      "catalogCountSource": "https://music.apple.com/us/album/1499597288",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Fireworks",
+          "credit": "Woo Hyuk Jang, Dasona",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/1lKm7ruMbG937tGsJw3we8",
+          "routeId": "t4360f1dea2e017871af7"
+        },
+        {
+          "title": "Don't Go, Go Away",
+          "credit": "Woo Hyuk Jang, BEN",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/4KXCXLCJJii7iIjOrrFt6i",
+          "routeId": "tcea69b3528853c68c558"
+        },
+        {
+          "title": "Crying Out To The Memories",
+          "credit": "Woo Hyuk Jang, Hyun Ah Cho",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/1OAhGmArltykB0xUfRVttY",
+          "routeId": "tbea727e6dc4a3ebe4af6"
+        },
+        {
+          "title": "Diary",
+          "credit": "Woo Hyuk Jang, Nusoul of SUNWALKS",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/2csXp6XTmyqGkkSRALJeFb",
+          "routeId": "t77f91fbf43b31aec44e6"
+        }
+      ],
+      "editionNote": "Spotify 4曲同Apple 4曲；其他地区13曲版另保留。",
+      "routeId": "e889ec1b713021c85754c"
+    },
+    {
+      "title": "LUV(SHE) - Single",
+      "date": "2020-11-05",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1855437086",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/1855437086",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "LUV(SHE)",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1855437087",
+          "durationMs": 186480,
+          "routeId": "t2b2a74d953c589ed41bc"
+        },
+        {
+          "title": "STAY (Feat. Babylon)",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1855437088",
+          "durationMs": 217549,
+          "routeId": "tf63bda944fa7a978080a"
+        }
+      ],
+      "routeId": "e102837451f946887105e"
+    },
+    {
+      "title": "Rain Man (feat. 강현정) [From \"신이라 불리운 사나이\"] - Single",
+      "date": "2010-03-12",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1655125749",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/1655125749",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "Rain Man (feat. 강현정) [From \"신이라 불리운 사나이\"]",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1655125750",
+          "durationMs": 223164,
+          "routeId": "t548e6852190a8c6ca551"
+        }
+      ],
+      "routeId": "e528c29f04cccc14057da"
+    },
+    {
+      "title": "FEEL IT - Single",
+      "date": "2023-03-23",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1885464869",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/1885464869",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "FEEL IT",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1885464870",
+          "durationMs": 219680,
+          "routeId": "teaf2aa9aa64f9d785f59"
+        },
+        {
+          "title": "FEEL IT (Instrumental)",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1885464871",
+          "durationMs": 219680,
+          "routeId": "t23e37cb98b5fde12bc8e"
+        }
+      ],
+      "routeId": "e2cf4f8c00d96c086c613"
+    },
+    {
+      "title": "ECHO - Single",
+      "date": "2022-08-20",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/6803807754",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/6803807754",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "ECHO",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/6803807755",
+          "durationMs": 215853,
+          "routeId": "t5e194666258cbeae7958"
+        },
+        {
+          "title": "ECHO (Instrumental)",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/6803807756",
+          "durationMs": 215840,
+          "routeId": "td026f771328dcc45c9a4"
+        }
+      ],
+      "routeId": "ed422fe4143d6f1779229"
+    },
+    {
+      "title": "WEEKAND - Single",
+      "date": "2019-10-04",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1841791766",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/1841791766",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "WEEKAND",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1841791767",
+          "durationMs": 193255,
+          "routeId": "t7b1c77188e9ae053b029"
+        }
+      ],
+      "routeId": "eb2c6d04e4bc17bb10bca"
+    },
+    {
+      "title": "I Am the Future",
+      "date": "2011-01-01",
+      "type": "album",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1443894359",
+      "catalogCount": 9,
+      "catalogCountSource": "https://music.apple.com/us/album/1443894359",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "Minimalism",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1443894612",
+          "durationMs": 62773,
+          "routeId": "t6eb3610fb48c4ee5a74d"
+        },
+        {
+          "title": "I Am the Future",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1443894625",
+          "durationMs": 229227,
+          "routeId": "t3812d2537137b16f35d4"
+        },
+        {
+          "title": "Time Is (L)over",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/1443894635",
+          "durationMs": 224107,
+          "routeId": "t3851d38c5e44c4033f35"
+        },
+        {
+          "title": "Weekend Night",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/1443894851",
+          "durationMs": 199453,
+          "routeId": "t3b07473f83f4583d22a5"
+        },
+        {
+          "title": "(W) Time",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/song/1443894861",
+          "durationMs": 182667,
+          "routeId": "t2d3833f78b9d26e57111"
+        },
+        {
+          "title": "Time Is (L)over [Instrumental]",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.apple.com/us/song/1443894868",
+          "durationMs": 224107,
+          "routeId": "t671dce809ab5d3cb9cdc"
+        },
+        {
+          "title": "Weekend Night (Instrumental)",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 7,
+          "url": "https://music.apple.com/us/song/1443894878",
+          "durationMs": 199440,
+          "routeId": "t5c8630e9f814762132c2"
+        },
+        {
+          "title": "Weekend Night (Minimum Mix)",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 8,
+          "url": "https://music.apple.com/us/song/1443895066",
+          "durationMs": 209147,
+          "routeId": "tfd49a8cd248d073c9267"
+        },
+        {
+          "title": "Weekend Night (Maximum Mix)",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 9,
+          "url": "https://music.apple.com/us/song/1443895071",
+          "durationMs": 209213,
+          "routeId": "td7a1e8bccd74e7182e0f"
+        }
+      ],
+      "routeId": "e3d10613da10ee8738c9f"
+    },
+    {
+      "title": "FLARE - Single",
+      "date": "2025-11-18",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1834320615",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/1834320615",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "Nothing ★ To Lose",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1834320616",
+          "durationMs": 200000,
+          "routeId": "t1119fda8955916675a6e"
+        },
+        {
+          "title": "Vanilla Sky",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1834320617",
+          "durationMs": 199000,
+          "routeId": "t405f707cfcc15675dc2d"
+        }
+      ],
+      "routeId": "e7b88ae6a458018294c93"
+    },
+    {
+      "title": "I feel Hope - Single",
+      "date": "2023-10-12",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1841790458",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/1841790458",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "I Feel Hope",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1841790462",
+          "durationMs": 217787,
+          "routeId": "tb5b08cb536fbb33af281"
+        },
+        {
+          "title": "INTo YoU",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1841790465",
+          "durationMs": 178280,
+          "routeId": "te28843e5e574df66a3a9"
+        }
+      ],
+      "routeId": "e3fd9542b410cf9865472"
+    },
+    {
+      "title": "HE (Don't wanna be alone) - Single",
+      "date": "2020-09-07",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1841792110",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/1841792110",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "HE (Don′t wanna be alone)",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1841792111",
+          "durationMs": 165520,
+          "routeId": "t8a3156d5f6b4a7ce2db5"
+        },
+        {
+          "title": "WEEKAND",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1841792112",
+          "durationMs": 193229,
+          "routeId": "t04f4ce9945499a5e76fd"
+        }
+      ],
+      "routeId": "ed26d7a5e3a56d6ac9465"
+    },
+    {
+      "title": "TONIGHT - Single",
+      "date": "2021-11-24",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1855436740",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/1855436740",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "TONIGHT",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1855436741",
+          "durationMs": 168693,
+          "routeId": "t00dc209107ff3ac6cd49"
+        },
+        {
+          "title": "Dirty Vibes",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1855436743",
+          "durationMs": 190173,
+          "routeId": "t666f55eb927b6262474a"
+        }
+      ],
+      "routeId": "e31b15c3633105743ed2f"
+    },
+    {
+      "title": "A DON NO - Single",
+      "date": "2024-06-17",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/6780775228",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/6780775228",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "A DON NO",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/6780775229",
+          "durationMs": 210120,
+          "routeId": "tab6c44d1d09b63963937"
+        }
+      ],
+      "routeId": "eb24adb35c6eb9dbdb981"
+    },
+    {
+      "title": "STAY (Feat. Babylon) - Single",
+      "date": "2019-09-03",
+      "type": "single",
+      "credit": "Woo Hyuk Jang",
+      "source": "https://music.apple.com/us/album/1841791372",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/1841791372",
+      "full": true,
+      "editionNote": "Apple Music同一artistId、album ID、trackCount与实际音频曲位匹配（非完整生涯）。",
+      "tracks": [
+        {
+          "title": "STAY (Feat. Babylon)",
+          "credit": "Woo Hyuk Jang",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1841791373",
+          "durationMs": 217549,
+          "routeId": "tee22212863a4e392a5b0"
+        }
+      ],
+      "routeId": "ea722dde74947837a9053"
     }
   ],
   "routeHistory": [

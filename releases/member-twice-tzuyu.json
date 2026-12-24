@@ -36,7 +36,14 @@
       "note": "原团体发行中明确标明个人独唱或名单的分组曲位。仅关联原团体发行；不得记为独立发行或所有团体歌曲均属个人。",
       "editionNote": "该艺人／目录仅收录已核实的实际曲位；原指定发行共14首音频，已确认2个位置，未收录其余曲位。非全生涯。",
       "catalogCount": 14,
-      "catalogCountSource": "https://music.apple.com/us/album/this-is-for/1813490993?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/this-is-for/1813490993?uo=4",
+      "fullEditionLink": {
+        "artist": "twice",
+        "routeId": "e05611c78eada4ccfc568",
+        "title": "THIS IS FOR",
+        "catalogCount": 14,
+        "source": "https://music.apple.com/us/album/this-is-for/1813490993"
+      }
     },
     {
       "title": "TEN: The Story Goes On",
@@ -72,7 +79,14 @@
         "title": "TEN: The Story Goes On"
       },
       "catalogCount": 10,
-      "catalogCountSource": "https://music.apple.com/us/album/ten-the-story-goes-on/1840284138?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/ten-the-story-goes-on/1840284138?uo=4",
+      "fullEditionLink": {
+        "artist": "twice",
+        "routeId": "e479bf27bb7260e49f904",
+        "title": "TEN: The Story Goes On",
+        "catalogCount": 10,
+        "source": "https://music.apple.com/us/album/ten-the-story-goes-on/1840284138"
+      }
     },
     {
       "title": "<THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE",
@@ -108,7 +122,14 @@
         "title": "<THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE"
       },
       "catalogCount": 26,
-      "catalogCountSource": "https://music.apple.com/us/album/this-is-for-world-tour-finale-in-seoul-live/6812503580?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/this-is-for-world-tour-finale-in-seoul-live/6812503580?uo=4",
+      "fullEditionLink": {
+        "artist": "twice",
+        "routeId": "e3ef18e52fb66c96bd6a6",
+        "title": "<THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE",
+        "catalogCount": 26,
+        "source": "https://music.apple.com/us/album/this-is-for-world-tour-finale-in-seoul-live/6812503580"
+      }
     },
     {
       "title": "abouTZU",
@@ -170,15 +191,17 @@
       ],
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/2b/6f/cf2b6fe5-b8d3-bacf-3885-0f14e775067e/8809928952437_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/aboutzu-ep/1760441613",
-        "w": 100,
-        "h": 100,
-        "note": "同发行Apple官方封面候选，Spotify无原图返回；需核实版权与下载，非Spotify原图。",
-        "title": "abouTZU"
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d4f514d6cddfb7a0aecf4d49",
+        "title": "abouTZU",
+        "source": "https://open.spotify.com/album/13a0SjtqEvhGLv5J46vURm",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
-      "routeId": "ec73bad392b7d8cae321e"
+      "routeId": "ec73bad392b7d8cae321e",
+      "catalogCount": 6,
+      "catalogCountSource": "https://open.spotify.com/album/13a0SjtqEvhGLv5J46vURm"
     },
     {
       "title": "Blink (feat. TZUYU)",
@@ -199,8 +222,58 @@
         }
       ],
       "note": "实际合作署名，非本人参与的其他曲目不归入本人。",
-      "editionNote": "实际合作署名，非本人参与的其他曲目不归入本人。",
-      "routeId": "eb5595e49140edee3215d"
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "routeId": "eb5595e49140edee3215d",
+      "catalogCount": 3,
+      "catalogCountSource": "https://open.spotify.com/album/2IRzuqfgRW9UojuEaDPZoB",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024d742137152aaa653bcd1b87",
+        "title": "Blink (feat. TZUYU)",
+        "source": "https://open.spotify.com/album/2IRzuqfgRW9UojuEaDPZoB",
+        "w": 300,
+        "h": 300,
+        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+      }
+    },
+    {
+      "title": "THIS IS FOR (DELUXE)",
+      "date": "2025-07-11",
+      "type": "album",
+      "credit": "TWICE",
+      "source": "https://open.spotify.com/album/4vk90WpE6wOlE3wCO0md1U",
+      "catalogCount": 16,
+      "catalogCountSource": "https://open.spotify.com/album/4vk90WpE6wOlE3wCO0md1U",
+      "full": false,
+      "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
+      "tracks": [
+        {
+          "title": "DAT AHH DAT OOH (SANA, JIHYO, DAHYUN, CHAEYOUNG, TZUYU)",
+          "credit": "TWICE",
+          "disc": 1,
+          "number": 9,
+          "url": "https://open.spotify.com/track/2hMsJk0ia6HUd4DZoU0c8c",
+          "routeId": "tc29001c65869eb845095",
+          "participationSource": "https://open.spotify.com/album/4vk90WpE6wOlE3wCO0md1U"
+        },
+        {
+          "title": "LET LOVE GO (JEONGYEON, MOMO, SANA, TZUYU)",
+          "credit": "TWICE",
+          "disc": 1,
+          "number": 10,
+          "url": "https://open.spotify.com/track/6ywKWTaG0FipIjiRaVDWfh",
+          "routeId": "ta17bb44b24054b08c2ea",
+          "participationSource": "https://open.spotify.com/album/4vk90WpE6wOlE3wCO0md1U"
+        }
+      ],
+      "routeId": "e96c4dd2018b6ffc2a081",
+      "fullEditionLink": {
+        "artist": "twice",
+        "routeId": "ecfdedd98f04eff3fb6e2",
+        "title": "THIS IS FOR (DELUXE)",
+        "catalogCount": 16,
+        "source": "https://open.spotify.com/album/4vk90WpE6wOlE3wCO0md1U"
+      }
     }
   ],
   "routeHistory": []

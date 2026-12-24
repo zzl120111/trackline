@@ -876,7 +876,16 @@
       "evidenceSources": [
         "https://music.bugs.co.kr/album/20534543"
       ],
-      "routeId": "eeb72cebe03124132d14f"
+      "routeId": "eeb72cebe03124132d14f",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f184dfda8eaeac06fff5e14e",
+        "title": "2022 Winter SMTOWN : SMCU PALACE",
+        "source": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw",
+        "w": 300,
+        "h": 300,
+        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+      }
     },
     {
       "title": "Turn Off The Alarm - Single",
@@ -992,6 +1001,50 @@
         "w": 100,
         "h": 100,
         "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "EXOLOGY CHAPTER 1: THE LOST PLANET (Live)",
+      "date": "2014-12-22",
+      "type": "album",
+      "credit": "EXO",
+      "source": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726",
+      "typeSource": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Beautiful (SUHO Solo) [Live]",
+          "credit": "EXO",
+          "url": "https://music.apple.com/us/song/952213749",
+          "disc": 2,
+          "number": 5,
+          "trackId": 952213749,
+          "routeId": "t460c3e937eea4e302cba",
+          "participationSource": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2014 SM Entertainment",
+        "source": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726"
+      },
+      "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/62/10/cb/6210cb29-aae1-8a5b-4097-fe3ffaf88bce/1.jpg/100x100bb.jpg",
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726",
+        "w": 100,
+        "h": 100,
+        "title": "EXOLOGY CHAPTER 1: THE LOST PLANET (Live)"
+      },
+      "routeId": "efed9edc35f7f2ef0a3c8",
+      "catalogCount": 36,
+      "catalogCountSource": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726?uo=4",
+      "fullEditionLink": {
+        "artist": "exo",
+        "routeId": "e992a6c3e43e1e7fa498a",
+        "title": "EXOLOGY CHAPTER 1: THE LOST PLANET (Live)",
+        "catalogCount": 36,
+        "source": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726"
       }
     }
   ],

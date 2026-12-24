@@ -37,7 +37,10 @@
         }
       ],
       "additionalSource": "https://kprofiles.com/jo-yuri-discography/",
-      "routeId": "ed7fe06b7f8ef3f19a8b1"
+      "routeId": "ed7fe06b7f8ef3f19a8b1",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20424634",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "Op.22 Y-Waltz : in Major",
@@ -146,7 +149,10 @@
       "rights": {
         "name": "℗ 2022 WAKEONE",
         "source": "https://music.apple.com/us/album/op-22-y-waltz-in-minor-single/1650514335"
-      }
+      },
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20500639",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "LOVE ALL",
@@ -199,7 +205,10 @@
         }
       ],
       "additionalSource": "https://en.wikipedia.org/wiki/Love_All_(EP)",
-      "routeId": "e4e1893ebc0914306afce"
+      "routeId": "e4e1893ebc0914306afce",
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20583964",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "Episode 25",
@@ -252,7 +261,10 @@
         }
       ],
       "additionalSource": "https://en.wikipedia.org/wiki/Episode_25",
-      "routeId": "e29cd477431932596f70f"
+      "routeId": "e29cd477431932596f70f",
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20738642",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "See You in My 19th Life, Pt. 3 (Original Television Soundtrack)",
@@ -875,6 +887,70 @@
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/a-poem-titled-you-single/6804537627"
+    },
+    {
+      "title": "Yellow Circle",
+      "date": "2023-05-24",
+      "type": "single",
+      "credit": "채수빈 & JO YURI",
+      "source": "https://music.apple.com/us/album/yellow-circle-single/1689200727",
+      "typeSource": "https://music.apple.com/us/album/yellow-circle-single/1689200727",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1689200727&entity=song&country=us&limit=200",
+      "tracks": [
+        {
+          "title": "Yellow Circle",
+          "credit": "채수빈 & JO YURI",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1689200728",
+          "routeId": "t67efb18fa1f76f96aad8"
+        }
+      ],
+      "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/d3/17/5bd31772-30e6-8161-bd92-d3e16c9c5194/cover_KM0017381_1.jpg/100x100bb.jpg",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
+        "source": "https://music.apple.com/us/album/yellow-circle-single/1689200727",
+        "title": "Yellow Circle"
+      },
+      "routeId": "eb3f18cd42b4963646901"
+    },
+    {
+      "title": "Street Woman Fighter2 (SWF2) [Original Television Soundtrack]",
+      "date": "2023-09-12",
+      "type": "ost",
+      "credit": "CAMO, JO YURI, Kwon Jin Ah & INI",
+      "source": "https://music.apple.com/us/album/street-woman-fighter2-swf2-original-television-soundtrack/1706280128",
+      "typeSource": "https://music.apple.com/us/album/street-woman-fighter2-swf2-original-television-soundtrack/1706280128",
+      "full": false,
+      "catalogCount": 4,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1706280128&entity=song&country=us&limit=200",
+      "tracks": [
+        {
+          "title": "Lost Dreams",
+          "credit": "JO YURI",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1706280364",
+          "routeId": "tbd20491b30b611f4c2c9"
+        }
+      ],
+      "editionNote": "Apple Music同一发行ID；已核全盘曲数，仅纳入本艺人实际署名曲位，其余非该艺人作品不放入个人档。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/74/91/11/7491119d-20da-d999-a845-e20027262573/888272123326_Cover.jpg/100x100bb.jpg",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
+        "source": "https://music.apple.com/us/album/street-woman-fighter2-swf2-original-television-soundtrack/1706280128",
+        "title": "Street Woman Fighter2 (SWF2) [Original Television Soundtrack]"
+      },
+      "routeId": "e9041595aac5771cdbc4e"
     }
   ],
   "routeHistory": []

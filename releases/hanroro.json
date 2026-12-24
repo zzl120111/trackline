@@ -60,7 +60,10 @@
           "routeId": "t11bd77c0b98b2087fd5e"
         }
       ],
-      "routeId": "e52c4a8485e73c3e4d881"
+      "routeId": "e52c4a8485e73c3e4d881",
+      "catalogCount": 6,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=11312872",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "JAMONG SALGU CLUB",
@@ -557,7 +560,16 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "ea8ff287701f3a17a1ac8",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/you-and-i-single/6786677969?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/you-and-i-single/6786677969?uo=4",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/a3/98/31a398ec-dc02-20ee-a54c-c6cab5b72472/8800370423148.jpg/100x100bb.jpg",
+        "title": "You and I",
+        "source": "https://music.apple.com/us/album/you-and-i-single/6786677969?uo=4",
+        "w": 100,
+        "h": 100,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+      }
     },
     {
       "title": "The Compass",
@@ -925,6 +937,45 @@
         "h": 100,
         "title": "Can I Be Me?",
         "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+      }
+    },
+    {
+      "title": "Animation Maru is a puppy (Original Soundtrack) - EP",
+      "date": "2025-11-01",
+      "type": "ost",
+      "credit": "CHUU & HANRORO",
+      "source": "https://music.apple.com/us/album/1848038134",
+      "catalogCount": 4,
+      "catalogCountSource": "https://music.apple.com/us/album/1848038134",
+      "full": false,
+      "editionNote": "Apple Music精确发行ID及实际曲位。参与合辑仅收本人署名/正式伴奏位。",
+      "tracks": [
+        {
+          "title": "RUN!",
+          "credit": "HANRORO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1848038286",
+          "durationMs": 162913,
+          "routeId": "tcff012aef7950a03a166"
+        },
+        {
+          "title": "RUN! (Instrumental)",
+          "credit": "HANRORO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.apple.com/us/song/1848038289",
+          "durationMs": 162917,
+          "routeId": "tbf03177364a8bc46c692"
+        }
+      ],
+      "routeId": "e2346c78abc791f108f59",
+      "fullEditionLink": {
+        "artist": "chuu",
+        "routeId": "e99a94aef2ce9984a33d1",
+        "title": "Animation Maru is a puppy (Original Soundtrack) - EP",
+        "catalogCount": 4,
+        "source": "https://music.apple.com/us/album/1848038134"
       }
     }
   ],

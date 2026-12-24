@@ -83,7 +83,12 @@
           "number": 1,
           "credit": "Red Velvet",
           "url": "https://music.apple.com/us/album/be-natural-feat-taeyong/928353453",
-          "routeId": "t5367aeaebbc13f251d8c"
+          "routeId": "t5367aeaebbc13f251d8c",
+          "originalArtist": "S.E.S.",
+          "originalTitle": "Be Natural",
+          "version": "remake",
+          "versionNote": "SM发行介绍明确为S.E.S.名曲重新演绎，包含现代爵士与Neo Soul；TAEYONG为翻唱版合作艺人。",
+          "versionSource": "https://music.bugs.co.kr/album/456150"
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -121,7 +126,11 @@
           "originalArtist": "S.E.S.",
           "originalWork": "Be Natural",
           "note": "翻唱：S.E.S.《Be Natural》",
-          "routeId": "t348450494254319f6d2a"
+          "routeId": "t348450494254319f6d2a",
+          "originalTitle": "Be Natural",
+          "version": "remake",
+          "versionNote": "SM发行介绍明确为S.E.S.名曲重新演绎，包含现代爵士与Neo Soul；TAEYONG为翻唱版合作艺人。",
+          "versionSource": "https://music.bugs.co.kr/album/456150"
         }
       ],
       "routeId": "e017a24316b7396e6b5f6",
@@ -1205,12 +1214,13 @@
         "source": "https://music.apple.com/us/album/cookie-jar-ep/1400640685"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5d/c6/cc/5dc6cc10-18a8-4ede-ad58-90bd8750c912/AVCK-79478.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/cookie-jar-ep/1400640685",
-        "w": 100,
-        "h": 100,
-        "title": "#Cookie Jar"
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029acd884a943f3630236a5ca3",
+        "title": "#Cookie Jar",
+        "source": "https://open.spotify.com/album/4W6K0DP1YlZ48JlvdKCkZh",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/1400640685"
@@ -1421,12 +1431,13 @@
       "routeId": "e440c42b5b305d5b63643",
       "additionalSource": "https://music.apple.com/us/album/sayonara-single/1451779779",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ff/23/a3/ff23a321-58b4-4c49-fc92-e45cdad82b8c/ANTCD-31228.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/sayonara-single/1451779779",
-        "w": 100,
-        "h": 100,
-        "title": "Sayonara"
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021830cf707098bac512f52dba",
+        "title": "Sayonara",
+        "source": "https://open.spotify.com/album/3rViQRN8GMdIrUymVBh0IG",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/3rViQRN8GMdIrUymVBh0IG"
@@ -2314,12 +2325,13 @@
       "routeId": "e41a75c66d98b8574775d",
       "additionalSource": "https://music.apple.com/us/album/bloom/1613338124",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/65/f5/7d65f5b4-5aa0-e3f8-b646-04df9a442821/ANTCD-A0000006619.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/bloom/1613338124",
-        "w": 100,
-        "h": 100,
-        "title": "Bloom"
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029d750d969d227e6506a2c176",
+        "title": "Bloom",
+        "source": "https://open.spotify.com/album/4ualu7nMAcmoAqp47YaA95",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "catalogCount": 11,
       "catalogCountSource": "https://open.spotify.com/album/4ualu7nMAcmoAqp47YaA95"
@@ -2463,7 +2475,17 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "t2b0f783ba8f8d64f69aa"
+          "routeId": "t2b0f783ba8f8d64f69aa",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222137",
+            "language": "韩语、英语",
+            "themeZh": "突如其来的事件打破原有平静，角色在感情受挫后仍试图寻找希望。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "Knock Knock (Who's There?)",
@@ -2471,7 +2493,17 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "td1f1bf40354d890c22e4"
+          "routeId": "td1f1bf40354d890c22e4",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222138",
+            "language": "韩语、英语",
+            "themeZh": "梦境中的捉迷藏带来甜蜜又令人不安的期待。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "Underwater",
@@ -2479,7 +2511,17 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "t2d771aafd83319273875"
+          "routeId": "t2d771aafd83319273875",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222139",
+            "language": "韩语、英语",
+            "themeZh": "以深水意象表现强烈而无边的感情。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "Will I Ever See You Again?",
@@ -2487,7 +2529,17 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "t1bc73c55a9f3af33057b"
+          "routeId": "t1bc73c55a9f3af33057b",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222140",
+            "language": "韩语、英语",
+            "themeZh": "面对关系、机会与回忆的流逝，思索无法控制的变化。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "Nightmare",
@@ -2495,7 +2547,17 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "t9eae23ff3e4bdb84616a"
+          "routeId": "t9eae23ff3e4bdb84616a",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222141",
+            "language": "韩语、英语",
+            "themeZh": "在漫长的黑夜中回想共同经历的美好时刻，以此对抗恐惧。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "Iced Coffee",
@@ -2503,7 +2565,17 @@
           "disc": 1,
           "number": 6,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "t3b84ee6e91619caeeecf"
+          "routeId": "t3b84ee6e91619caeeecf",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222142",
+            "language": "韩语、英语",
+            "themeZh": "把逐渐陷入一段感情的感觉与日常饮品习惯联系起来。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "One Kiss",
@@ -2511,7 +2583,17 @@
           "disc": 1,
           "number": 7,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "tb20f41a0df9aa37d2932"
+          "routeId": "tb20f41a0df9aa37d2932",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222143",
+            "language": "韩语、英语",
+            "themeZh": "以坦率、主动的态度表现被吸引时的大胆与冲动。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "Bulldozer",
@@ -2519,7 +2601,17 @@
           "disc": 1,
           "number": 8,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "t737af1a43091f7ad1d09"
+          "routeId": "t737af1a43091f7ad1d09",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222144",
+            "language": "韩语、英语",
+            "themeZh": "拒绝受他人的界限束缚，坚定争取自己所要的目标。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "Wings",
@@ -2527,7 +2619,17 @@
           "disc": 1,
           "number": 9,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "te17f7585135052784617"
+          "routeId": "te17f7585135052784617",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222145",
+            "language": "韩语、英语",
+            "themeZh": "用蝴蝶成长和飞翔的过程象征在困难中成长并保有希望。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "Scenery",
@@ -2535,7 +2637,17 @@
           "disc": 1,
           "number": 10,
           "url": "https://open.spotify.com/album/4Z7UDSYMHWwsQ7pmtt0SlJ",
-          "routeId": "tf77a0ffe56b9ec780c21"
+          "routeId": "tf77a0ffe56b9ec780c21",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6222146",
+            "language": "韩语、英语",
+            "themeZh": "将多年相伴的记忆比作风景，期望以后继续共同创造回忆。",
+            "themeSource": "https://music.bugs.co.kr/album/4093008",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         }
       ],
       "routeId": "ef7e47c51a4c1fcab8a96",

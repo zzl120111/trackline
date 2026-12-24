@@ -23,3 +23,17 @@ test('invalid catalog ownership and bounds still fail',async()=>{
   let [html]=await render(query,x);assert.ok(html.includes('没有找到这份发行资料'));
  }
 });
+
+test('corrected IZ*ONE edition retains retired track bookmark and routes explicitly to true edition',async()=>{
+ const data=JSON.parse(read('releases/izone.json'));const r=data.releases.find(x=>x.routeId==='eb49020a0da4b12b559a5');
+ assert.equal(r.tracks.length,10);assert.equal(r.catalogCount,10);assert.ok(!r.tracks.some(x=>x.title==='Waiting'));
+ const [body]=await render('?artist=izone&id=eb49020a0da4b12b559a5&track=t33cf4fa2df9611c5c4a4',data);
+ assert.ok(body.includes('打开正确发行中的曲目')&&body.includes('t18037d3d2f046ed2c604')&&!body.includes('没有找到这份发行资料'));
+});
+
+test('iKON preserves mistaken historical link but does not claim other performers',async()=>{
+ const data=JSON.parse(read('releases/ikon.json'));const r=data.releases.find(x=>x.routeId==='eb37b4fdbce5319c977d5');
+ assert.equal(r.tracks.length,1);assert.equal(r.catalogCount,8);assert.equal(r.tracks[0].credit,'iKON');
+ const [body]=await render('?artist=ikon&id=eb37b4fdbce5319c977d5&track=t67d0ce000307147aedaa',data);
+ assert.ok(body.includes('归属纠错')&&body.includes('WeiBird')&&!body.includes('没有找到这份发行资料'));
+});

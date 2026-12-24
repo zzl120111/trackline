@@ -512,7 +512,16 @@
       "evidenceSources": [
         "https://www.inb100.com/41"
       ],
-      "routeId": "e6cb05479ae7090a04bf0"
+      "routeId": "e6cb05479ae7090a04bf0",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e1f9265c3520f4122412d3f",
+        "title": "LOVE PLAYLIST 4 Part.1",
+        "source": "https://open.spotify.com/album/2FyVlSQ1gQ1c80r0mm5JO5",
+        "w": 300,
+        "h": 300,
+        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+      }
     },
     {
       "title": "Call You Bae (feat. XIUMIN) - Single",
@@ -592,6 +601,50 @@
         "w": 100,
         "h": 100,
         "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+      }
+    },
+    {
+      "title": "EXOLOGY CHAPTER 1: THE LOST PLANET (Live)",
+      "date": "2014-12-22",
+      "type": "album",
+      "credit": "EXO",
+      "source": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726",
+      "typeSource": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Breakin' Machine (XIUMIN Solo) [Live]",
+          "credit": "EXO",
+          "url": "https://music.apple.com/us/song/952213746",
+          "disc": 2,
+          "number": 2,
+          "trackId": 952213746,
+          "routeId": "t71b4c95c90e1697bfdef",
+          "participationSource": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2014 SM Entertainment",
+        "source": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726"
+      },
+      "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/62/10/cb/6210cb29-aae1-8a5b-4097-fe3ffaf88bce/1.jpg/100x100bb.jpg",
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726",
+        "w": 100,
+        "h": 100,
+        "title": "EXOLOGY CHAPTER 1: THE LOST PLANET (Live)"
+      },
+      "routeId": "e3ff48e8df202f774e766",
+      "catalogCount": 36,
+      "catalogCountSource": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726?uo=4",
+      "fullEditionLink": {
+        "artist": "exo",
+        "routeId": "e992a6c3e43e1e7fa498a",
+        "title": "EXOLOGY CHAPTER 1: THE LOST PLANET (Live)",
+        "catalogCount": 36,
+        "source": "https://music.apple.com/us/album/exology-chapter-1-the-lost-planet-live/952213726"
       }
     }
   ],

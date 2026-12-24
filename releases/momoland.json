@@ -638,7 +638,7 @@
       "source": "https://music.apple.com/us/album/thumbs-up-ep/1492897659?uo=4",
       "typeSource": "https://music.apple.com/us/album/thumbs-up-ep/1492897659?uo=4",
       "credit": "MOMOLAND",
-      "full": true,
+      "full": false,
       "tracks": [
         {
           "title": "Thumbs Up",
@@ -665,7 +665,7 @@
           "routeId": "t61c3844123260e12c06e"
         }
       ],
-      "editionNote": "Apple Music US music page reports 3 songs and catalog returned 3 track records. iTunes product-level counter is 4 and Bugs booklet credits list an instrumental separately: do not assert that as a fourth US streaming song.",
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
       "rights": {
         "name": "℗ 2019 (주)엠엘디엔터테인먼트(MLD ENTERTAINMENT), (주) 카카오 M(Kakao M Corp.),under license to Kakao M Corp.",
         "source": "https://music.apple.com/us/album/thumbs-up-ep/1492897659?uo=4"
@@ -678,7 +678,9 @@
         "h": 100,
         "title": "Thumbs Up (US streaming edition)"
       },
-      "routeId": "efa952847391bcc87bd7c"
+      "routeId": "efa952847391bcc87bd7c",
+      "catalogCount": 4,
+      "catalogCountSource": "https://music.apple.com/us/album/thumbs-up-ep/1492897659"
     },
     {
       "title": "Tiki Taka",
@@ -1201,7 +1203,16 @@
       },
       "catalogCountSource": "https://music.apple.com/jp/album/bboom-bboom-ep/1388256279",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "ec28c9f2bbabec3d2bee0"
+      "routeId": "ec28c9f2bbabec3d2bee0",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c0/b4/fe/c0b4fefe-b573-0e9e-0299-60c45cfbad98/KICM-91846-1400.jpg/100x100bb.jpg",
+        "title": "BBoom BBoom",
+        "source": "https://music.apple.com/jp/album/bboom-bboom-ep/1388256279",
+        "w": 100,
+        "h": 100,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+      }
     },
     {
       "title": "Chiri Chiri",

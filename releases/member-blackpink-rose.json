@@ -154,12 +154,13 @@
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/14/66/2d14661b-345b-d0f3-4e86-56ef626e68aa/075679629203.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/jp/album/rosie/1771105914",
-        "w": 100,
-        "h": 100,
-        "title": "rosie"
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027be65ce6672ed7e5aac6e966",
+        "title": "rosie",
+        "source": "https://open.spotify.com/album/7kFyd5oyJdVX2pIi6P4iHE",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/rosie/1771105914"
@@ -279,7 +280,16 @@
       "editionNote": "实际合作署名，非本人参与的其他曲目不归入本人。",
       "routeId": "ee01f51079919adbef414",
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/album/0k428U1kVhDaxhqBP7PbGr"
+      "catalogCountSource": "https://open.spotify.com/album/0k428U1kVhDaxhqBP7PbGr",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0227303a68d325216fe413f62c",
+        "title": "Messy (From F1® The Movie)",
+        "source": "https://open.spotify.com/album/0k428U1kVhDaxhqBP7PbGr",
+        "w": 300,
+        "h": 300,
+        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+      }
     },
     {
       "title": "On My Mind",
@@ -302,17 +312,60 @@
       "note": "实际合作署名，非本人参与的其他曲目不归入本人。",
       "editionNote": "实际合作署名，非本人参与的其他曲目不归入本人。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/37/63/a0376375-d14d-de3b-dd39-744980e624eb/075679604446.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/on-my-mind-single/1823024644",
-        "w": 100,
-        "h": 100,
-        "note": "同发行Apple官方封面候选，Spotify无原图返回；需核实版权与下载，非Spotify原图。",
-        "title": "On My Mind"
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ec955e8f93996f0973d95e53",
+        "title": "On My Mind",
+        "source": "https://open.spotify.com/album/128pqckLyL3mr3SJwpUZun",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "routeId": "e921545ebd68897879c7f",
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/128pqckLyL3mr3SJwpUZun"
+    },
+    {
+      "title": "BLACKPINK 2021 'THE SHOW' LIVE",
+      "type": "album",
+      "date": "2021-06-01",
+      "credit": "BLACKPINK",
+      "source": "https://music.apple.com/us/album/blackpink-2021-the-show-live/1570169082",
+      "typeSource": "https://yg-life.com/archives/164869?lang=en",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Gone (Live)",
+          "credit": "ROSÉ",
+          "disc": 1,
+          "number": 9,
+          "url": "https://music.apple.com/us/song/1570169098",
+          "routeId": "t74a880e1f446917d469d",
+          "participationSource": "https://music.apple.com/us/album/blackpink-2021-the-show-live/1570169082"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2021 YG Entertainment, distributed through Interscope Records",
+        "source": "https://music.apple.com/us/album/blackpink-2021-the-show-live/1570169082"
+      },
+      "routeId": "e032c5a1e3640743bd7e9",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/e4/51/5fe451d4-5f0c-9983-1301-c7acfacbfc42/21UMGIM47695.rgb.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/blackpink-2021-the-show-live/1570169082?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "BLACKPINK 2021 'THE SHOW' LIVE"
+      },
+      "catalogCount": 15,
+      "catalogCountSource": "https://music.apple.com/us/album/blackpink-2021-the-show-live/1570169082?uo=4",
+      "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
+      "fullEditionLink": {
+        "artist": "blackpink",
+        "routeId": "eee543ef97911d5a59d5c",
+        "title": "BLACKPINK 2021 'THE SHOW' LIVE",
+        "catalogCount": 15,
+        "source": "https://music.apple.com/us/album/blackpink-2021-the-show-live/1570169082"
+      }
     }
   ],
   "routeHistory": []

@@ -265,7 +265,69 @@
       },
       "routeId": "e1012e4b0fdca393df390",
       "catalogCount": 12,
-      "catalogCountSource": "https://music.apple.com/us/album/revive/1873882195"
+      "catalogCountSource": "https://music.apple.com/us/album/revive/1873882195",
+      "fullEditionLink": {
+        "artist": "ive",
+        "routeId": "eb4224c065289c5b90a82",
+        "title": "REVIVE+",
+        "catalogCount": 12,
+        "source": "https://music.apple.com/us/album/revive/1873882195"
+      }
+    },
+    {
+      "title": "NOBODY",
+      "date": "2023-11-16",
+      "type": "single",
+      "credit": "SOYEON, WINTER & LIZ",
+      "source": "https://music.apple.com/us/album/nobody-single/1716516127",
+      "typeSource": "https://music.apple.com/us/album/nobody-single/1716516127",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1716516127&entity=song&country=us&limit=200",
+      "tracks": [
+        {
+          "title": "NOBODY",
+          "credit": "SOYEON, WINTER & LIZ",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1716516128",
+          "routeId": "t19aed9d9a518754b7b04"
+        }
+      ],
+      "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/70/ae/ba/70aeba0d-d611-4800-3cb7-40438eede3e1/cover_KM0018935_1.jpg/100x100bb.jpg",
+        "w": 100,
+        "h": 100,
+        "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
+        "source": "https://music.apple.com/us/album/nobody-single/1716516127",
+        "title": "NOBODY"
+      },
+      "routeId": "e0c14a38b609ceec16505"
+    },
+    {
+      "title": "Rock'n Rouge",
+      "date": "2025-11-05",
+      "type": "single",
+      "credit": "REI & LIZ",
+      "source": "https://music.apple.com/us/album/rockn-rouge-single/1876883370",
+      "typeSource": "https://music.apple.com/us/album/rockn-rouge-single/1876883370",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1876883370&entity=song&country=us&limit=200",
+      "tracks": [
+        {
+          "title": "Rock'n Rouge",
+          "credit": "REI & LIZ",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1876883373",
+          "routeId": "te657b5dedb7940ca7f11"
+        }
+      ],
+      "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
+      "routeId": "e0d8f4f1bb58cde067c60"
     }
   ],
   "routeHistory": []

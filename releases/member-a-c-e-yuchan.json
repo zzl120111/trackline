@@ -60,7 +60,16 @@
       ],
       "editionNote": "Spotify嵌入页5首按序，Bugs逐轨核对，Apple明示5首。",
       "catalogCountSource": "https://open.spotify.com/album/7rwh5uToXwmuCJbMDh2lI3",
-      "routeId": "ea65409c3fd8fe22d5715"
+      "routeId": "ea65409c3fd8fe22d5715",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026477669d02208dab97c10217",
+        "title": "REBEL",
+        "source": "https://open.spotify.com/album/7rwh5uToXwmuCJbMDh2lI3",
+        "w": 300,
+        "h": 300,
+        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+      }
     },
     {
       "title": "Champagne Poppin’",
@@ -88,7 +97,16 @@
       },
       "catalogCountSource": "https://music.apple.com/us/album/champagne-poppin-single/1825303856",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e8d5f9b438741a0cdecae"
+      "routeId": "e8d5f9b438741a0cdecae",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/dd/02/d4dd029a-1a9e-6140-3f31-31eef5579398/888272156591_Cover.jpg/100x100bb.jpg",
+        "title": "Champagne Poppin’",
+        "source": "https://music.apple.com/us/album/champagne-poppin-single/1825303856",
+        "w": 100,
+        "h": 100,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+      }
     },
     {
       "title": "Body Talk (from20 Remix)",
@@ -112,7 +130,16 @@
       "alternateSources": [],
       "catalogCountSource": "https://music.apple.com/us/album/body-talk-from20-remix-single/1862406191",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e5b6998877f72479c42d0"
+      "routeId": "e5b6998877f72479c42d0",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/cf/b5/04cfb539-6ef6-2ac7-71c8-ac48cdf4fd09/888272173185_Cover.jpg/100x100bb.jpg",
+        "title": "Body Talk (from20 Remix)",
+        "source": "https://music.apple.com/us/album/body-talk-from20-remix-single/1862406191",
+        "w": 100,
+        "h": 100,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+      }
     },
     {
       "title": "119",
@@ -140,7 +167,16 @@
       },
       "catalogCountSource": "https://music.apple.com/us/album/119-single/1868935933",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "ef708f9e9cb8c84c3cf02"
+      "routeId": "ef708f9e9cb8c84c3cf02",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/08/ea/ca08eab9-44fa-20f3-4540-9e96625b47d8/888272175059_Cover.jpg/100x100bb.jpg",
+        "title": "119",
+        "source": "https://music.apple.com/us/album/119-single/1868935933",
+        "w": 100,
+        "h": 100,
+        "note": "与既有member-victon-lim-sejun.json同一平台精确发行ID、题名、所列曲位/盘号对应；已重新解码原封面，仅引用来源。"
+      }
     }
   ],
   "routeHistory": []

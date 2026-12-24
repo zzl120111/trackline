@@ -814,7 +814,10 @@
         "name": "EMI Records / Universal Music Japan",
         "source": "https://store.universal-music.co.jp/products/upch80519"
       },
-      "routeId": "ed48e856af3ed0394d869"
+      "routeId": "ed48e856af3ed0394d869",
+      "catalogCount": 6,
+      "catalogCountSource": "https://lp.p.pia.jp/article/news/52199/index.html",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "Buenos Aires (WIZ*ONE)",
@@ -878,7 +881,10 @@
         "name": "EMI Records / Universal Music Japan",
         "source": "https://store.universal-music.co.jp/products/upch80519"
       },
-      "routeId": "eac840e874abe5b00b500"
+      "routeId": "eac840e874abe5b00b500",
+      "catalogCount": 6,
+      "catalogCountSource": "https://lp.p.pia.jp/article/news/52199/index.html",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "Vampire (Type A)",
@@ -1076,7 +1082,10 @@
         "name": "EMI Records / Universal Music Japan",
         "source": "https://store.universal-music.co.jp/products/upch80522"
       },
-      "routeId": "e516f72ac6d1d1c0106be"
+      "routeId": "e516f72ac6d1d1c0106be",
+      "catalogCount": 6,
+      "catalogCountSource": "https://lp.p.pia.jp/article/news/68481/index.html",
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
     },
     {
       "title": "Twelve (Type A)",
@@ -1328,18 +1337,10 @@
           "routeId": "t580eecf4c559d1dc257e"
         },
         {
-          "title": "Waiting",
-          "credit": "IZ*ONE",
-          "disc": 1,
-          "number": 4,
-          "url": "https://store.universal-music.co.jp/products/dsku11237",
-          "routeId": "t33cf4fa2df9611c5c4a4"
-        },
-        {
           "title": "Buenos Aires",
           "credit": "IZ*ONE",
           "disc": 1,
-          "number": 5,
+          "number": 4,
           "url": "https://store.universal-music.co.jp/products/dsku11237",
           "routeId": "tb5fbe212c9bca99602e0"
         },
@@ -1347,7 +1348,7 @@
           "title": "好きになっちゃうだろう？ (IZ*ONE Ver.)",
           "credit": "IZ*ONE",
           "disc": 1,
-          "number": 6,
+          "number": 5,
           "url": "https://store.universal-music.co.jp/products/dsku11237",
           "routeId": "t0e6ee106d923711f928a"
         },
@@ -1355,7 +1356,7 @@
           "title": "Shy boy",
           "credit": "IZ*ONE",
           "disc": 1,
-          "number": 7,
+          "number": 6,
           "url": "https://store.universal-music.co.jp/products/dsku11237",
           "routeId": "tf27a8946ac8c9090e8c0"
         },
@@ -1363,7 +1364,7 @@
           "title": "La Vie en Rose (Japanese Ver.)",
           "credit": "IZ*ONE",
           "disc": 1,
-          "number": 8,
+          "number": 7,
           "url": "https://store.universal-music.co.jp/products/dsku11237",
           "routeId": "ta257f3712e6fae679190"
         },
@@ -1371,7 +1372,7 @@
           "title": "Violeta (Japanese Ver.)",
           "credit": "IZ*ONE",
           "disc": 1,
-          "number": 9,
+          "number": 8,
           "url": "https://store.universal-music.co.jp/products/dsku11237",
           "routeId": "tb773c2b849e1644c2390"
         },
@@ -1379,7 +1380,7 @@
           "title": "FIESTA (Japanese Ver.)",
           "credit": "IZ*ONE",
           "disc": 1,
-          "number": 10,
+          "number": 9,
           "url": "https://store.universal-music.co.jp/products/dsku11237",
           "routeId": "t57cabbf512c3cb25c0dc"
         },
@@ -1387,7 +1388,7 @@
           "title": "夢を見ている間 (Japanese Ver. / IZ*ONE Ver.)",
           "credit": "IZ*ONE",
           "disc": 1,
-          "number": 11,
+          "number": 10,
           "url": "https://store.universal-music.co.jp/products/dsku11237",
           "routeId": "tee2ab3004f48923e6ac0"
         }
@@ -1397,7 +1398,19 @@
         "name": "EMI Records / Universal Music Japan",
         "source": "https://en.wikipedia.org/wiki/Twelve_(Iz*One_album)"
       },
-      "routeId": "eb49020a0da4b12b559a5"
+      "routeId": "eb49020a0da4b12b559a5",
+      "catalogCount": 10,
+      "catalogCountSource": "https://kstyle.com/article.ksn?articleNo=2152866",
+      "editionNote": "WIZ*ONE限定版PRON-1027为10曲，不含通常盘第4曲Waiting；已依据发行资料逐曲纠正，旧Waiting书签保留纠错说明。",
+      "retiredTracks": {
+        "t33cf4fa2df9611c5c4a4": {
+          "title": "Waiting",
+          "note": "原先误列为WIZ*ONE限定版第4曲；该版实际不含Waiting。保留此历史地址，可查看含有该曲的通常盘。",
+          "source": "https://kstyle.com/article.ksn?articleNo=2152866",
+          "relatedEdition": "e8d4fb81931b4723a3f54",
+          "relatedTrack": "t18037d3d2f046ed2c604"
+        }
+      }
     },
     {
       "title": "Twelve (Special Edition)",
