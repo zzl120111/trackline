@@ -34,9 +34,9 @@ function render(data,key,kind,catalogs,members={},names={}){
   if(!ids.length)return {relation:'<h2>团体成员档案</h2><p>'+esc(p.member_label??'已核成员')+' · '+cite(p.member_source??p.source)+'</p><ul>'+(p.member_ids??[]).map(id=>person({},key,id,members,names)).join('')+'</ul>',works:''};
   return {relation:'<h2>分队及成员档案</h2><p>分队独立列入团体目录。阵容按具体发行或来源标明时间，不把历史阵容当现役名单。 '+cite(p.source)+'</p>'+ids.map(k=>unitCard(k,data.units[k],members,names)).join('')+((p.member_ids??[]).length?'<details class="details"><summary><strong>'+esc(p.member_label??'完整团体成员')+' · '+p.member_ids.length+' 人</strong></summary><p>'+cite(p.member_source)+'</p><ul>'+p.member_ids.map(id=>person({},key,id,members,names)).join('')+'</ul></details>':''),works:'<h2>分队发行与曲目</h2><p class="muted">仅显示各分队已收录的发行；点击作品与曲目进入原独立资料页，数据不重复存储。</p>'+ids.map(k=>unitReleases(k,data.units[k],catalogs[k])).join('')};
  }
- const u=data.units[key];if(!u)return {relation:'<h2>所属企划与成员档案</h2><p>暂未读取分队。</p>',works:''};
+ const u=data.units[key];if(!u)return {relation:'<h2>团体成员档案</h2><p>暂未读取分队。</p>',works:''};
  const p=data.projects[u.project],refs=groupMatches(catalogs[u.project]??{releases:[]},u.project,u.name);
- return {relation:'<h2>团体成员档案</h2><p>所属企划：'+profile(u.project,p?.name??u.project)+' · '+esc(u.kind)+' · '+esc(u.generation)+'</p>'+roster(u,key,members,names),works:refs.length?'<h2>联合发行中的本队曲目</h2><p class="muted">曲目仍归属于原联合专辑，引用实际署名，不重复建立数据。</p><ul>'+refs.map(r=>'<li><a href="'+r.url+'">'+esc(r.title)+'</a> · '+esc(r.album)+'</li>').join('')+'</ul>':''};
+ return {relation:'<h2>团体成员档案</h2><p>所属企划：'+profile(u.project,p?.name??u.project)+' · '+esc(u.kind)+' · '+esc(u.generation)+'</p><h3>已收录的成员档案</h3>'+roster(u,key,members,names),works:refs.length?'<h2>联合发行中的本队曲目</h2><p class="muted">曲目仍归属于原联合专辑，引用实际署名，不重复建立数据。</p><ul>'+refs.map(r=>'<li><a href="'+r.url+'">'+esc(r.title)+'</a> · '+esc(r.album)+'</li>').join('')+'</ul>':''};
 }
 window.TracklineProjectUnits={render,groupMatches};
 const host=document.querySelector('#project-units');if(!host)return;
@@ -50,6 +50,7 @@ fetchJSON('project-units.json').then(async data=>{
  const [people,chinese]=await Promise.all([fetchJSON('project-members.json').catch(()=>({records:{}})),fetchJSON('member-chinese-names.json').catch(()=>({records:{}}))]);const r=render(data,key,kind,catalogs,people.records??{},chinese.records??{});host.innerHTML=r.relation;
  if(host.dataset.embedded==='true'){
   host.querySelector(':scope > h2')?.remove();
+  if(kind==='unit')host.querySelector(':scope > h3')?.remove();
   const outer=host.closest('section[data-embedded-roster]'),staticRoster=outer?.querySelector('[data-static-roster]');
   const id=x=>{try{return new URL(x.querySelector('a[href]')?.href,location.href).pathname.match(/\/((?:member|artist)-[a-z0-9-]+)\.html$/)?.[1]}catch{return null}};
   const known=new Map([...staticRoster?.querySelectorAll('li')??[]].map(x=>[id(x),x]).filter(([k])=>k));
@@ -63,5 +64,5 @@ fetchJSON('project-units.json').then(async data=>{
   for(const ul of host.querySelectorAll('ul'))if(!ul.querySelector('li')){const d=ul.closest('details');if(d&&!d.querySelector('summary a[href]')){const p=d.querySelector('p');if(p&&staticRoster)staticRoster.prepend(p);d.remove()}else ul.remove()}
  }
  if(r.works){const target=document.createElement('section');target.className='panel artist-card';target.innerHTML=r.works;const own=document.querySelector('#artist-releases');(own??host.closest('section')??host).after(target)}
-}).catch(()=>{host.innerHTML='<h2>分队及成员档案</h2><p>资料读取失败，请稍后刷新。</p>'});
+}).catch(()=>{host.innerHTML=(host.dataset.embedded==='true'?'':kind==='unit'?'<h2>团体成员档案</h2>':'<h2>分队及成员档案</h2>')+'<p>资料读取失败，请稍后刷新。</p>'});
 })();
