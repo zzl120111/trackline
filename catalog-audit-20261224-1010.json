@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-24",
+  "round": "10:10 SGT 首轮统计／清欠／扩容",
+  "sourceBase": "52f4d6da033df3442ec30959172a3c510655db3a",
+  "structuralCensus": {
+    "artists": 342,
+    "members": 1494,
+    "uniqueArtistIds": 342,
+    "artistProfilesWithoutReleaseCatalog": [
+      "artist-babymonster",
+      "artist-bibi",
+      "artist-bigbang",
+      "artist-boynextdoor",
+      "artist-bae173",
+      "artist-bi",
+      "artist-block-b-bastarz",
+      "artist-bambam",
+      "artist-baekhyun",
+      "artist-ciipher",
+      "artist-cix",
+      "artist-classy",
+      "artist-cross-gene",
+      "artist-chocolat",
+      "artist-triples-alphie"
+    ],
+    "oldReleaseIdsPreserved": 12501,
+    "oldTrackIdsPreserved": 52895
+  },
+  "countsBefore": {
+    "verifiedGenreTracks": 20314,
+    "platformCategoryTracks": 19526,
+    "specificGenreTracks": 788,
+    "verifiedGenreSongs": 19,
+    "songEntities": 782,
+    "explicitExpectedCountMatch": 9066,
+    "memberCatalogUnresolved": 1005,
+    "memberBirthdates": 1300,
+    "memberNationalities": 650,
+    "memberPositions": 792,
+    "artists": 338,
+    "members": 1465,
+    "releases": 12500,
+    "tracks": 52894,
+    "fullReleases": 11959,
+    "partialReleases": 541,
+    "localPhotos": 266,
+    "localPhotoFiles": 301,
+    "releaseCovers": 10815,
+    "trackCovers": 45043
+  },
+  "countsAfter": {
+    "verifiedGenreTracks": 20339,
+    "platformCategoryTracks": 19526,
+    "specificGenreTracks": 813,
+    "verifiedGenreSongs": 19,
+    "songEntities": 782,
+    "explicitExpectedCountMatch": 9090,
+    "memberCatalogUnresolved": 1034,
+    "memberBirthdates": 1322,
+    "memberNationalities": 657,
+    "memberPositions": 798,
+    "artists": 342,
+    "members": 1494,
+    "releases": 12530,
+    "tracks": 53106,
+    "fullReleases": 11982,
+    "partialReleases": 548,
+    "localPhotos": 266,
+    "localPhotoFiles": 301,
+    "releaseCovers": 10830,
+    "trackCovers": 45148
+  },
+  "net": {
+    "verifiedGenreTracks": 25,
+    "platformCategoryTracks": 0,
+    "specificGenreTracks": 25,
+    "verifiedGenreSongs": 0,
+    "songEntities": 0,
+    "explicitExpectedCountMatch": 24,
+    "memberCatalogUnresolved": 29,
+    "memberBirthdates": 22,
+    "memberNationalities": 7,
+    "memberPositions": 6,
+    "artists": 4,
+    "members": 29,
+    "releases": 30,
+    "tracks": 212,
+    "fullReleases": 23,
+    "partialReleases": 7,
+    "localPhotos": 0,
+    "localPhotoFiles": 0,
+    "releaseCovers": 15,
+    "trackCovers": 105
+  },
+  "cycle": {
+    "baseline": {
+      "at": "2026-12-23T14:41:00+00:00",
+      "source": "e71bb4cd6e5dd064dc0a04e960eb2977b9603dc7",
+      "sourceKind": "base",
+      "counts": {
+        "memberBirthdates": 871,
+        "memberNationalities": 488,
+        "memberPositions": 471,
+        "artists": 319,
+        "members": 1051,
+        "releases": 8280,
+        "tracks": 36056,
+        "fullReleases": 8056,
+        "partialReleases": 224,
+        "localPhotos": 181,
+        "localPhotoFiles": 203,
+        "releaseCovers": 7337,
+        "trackCovers": 31061
+      }
+    },
+    "checkpoint09:10": {
+      "at": "2026-12-24T09:20:00+08:00",
+      "source": "cbfdb7f42a3b6ded0e56fe9d97b3d0c1cbe502f0",
+      "sourceKind": "09:10 catalog snapshot derived from latest verified main",
+      "counts": {
+        "verifiedGenreTracks": 20314,
+        "platformCategoryTracks": 19526,
+        "specificGenreTracks": 788,
+        "verifiedGenreSongs": 19,
+        "songEntities": 782,
+        "explicitExpectedCountMatch": 9066,
+        "memberCatalogUnresolved": 1005,
+        "memberBirthdates": 1300,
+        "memberNationalities": 650,
+        "memberPositions": 792,
+        "artists": 338,
+        "members": 1465,
+        "releases": 12500,
+        "tracks": 52894,
+        "fullReleases": 11959,
+        "partialReleases": 541,
+        "localPhotos": 266,
+        "localPhotoFiles": 301,
+        "releaseCovers": 10815,
+        "trackCovers": 45043
+      }
+    },
+    "note": "从午夜前最近可核基线至09:10；完整排程已执行，但不能把存在待核数据解释为全部事实核验成功。",
+    "directCountProofRate": 72.53,
+    "currentLocalPhotoCoverage": 14.75
+  },
+  "addedArtistIds": [
+    "artist-uspeer",
+    "artist-tuide",
+    "artist-idid",
+    "artist-alpha-drive-one"
+  ],
+  "addedSourceCounts": {
+    "uspeer": [
+      2,
+      6
+    ],
+    "tuide": [
+      1,
+      5
+    ],
+    "idid": [
+      4,
+      13
+    ],
+    "alpha-drive-one": [
+      13,
+      91
+    ]
+  },
+  "cleanup": {
+    "vannerPhysicalRetail": "https://www.ktown4u.com/iteminfo?goods_no=36978&grp_no=231307",
+    "sandaraBugsSame5": "https://music.bugs.co.kr/album/8005093",
+    "sandaraSpotifyDistinct4": "https://open.spotify.com/intl-de/track/1n0o1bWOcXXhSLr3vxJXYg",
+    "coverStatus": "本批四个Bugs原版源页面有原图，暂未核准确可显示封面；保留Apple既有封面，不混版。"
+  },
+  "partialsPatches": [
+    {
+      "file": "releases/k-will.json",
+      "routeId": "e3e74fc92a3c3b7c5bd8c",
+      "fields": {
+        "editionNote": "Apple Music US可见15条曲位；Bugs原专辑18曲明确列出受限的第10、14、16曲，原专辑另列；本Apple目录仍部分。"
+      }
+    },
+    {
+      "file": "releases/member-finkl-hyori.json",
+      "routeId": "e7e2d547f069dc6203e20",
+      "fields": {
+        "editionNote": "Apple Music US可见7曲。Bugs原专辑明确14曲，其中7曲权利限制，另列原专辑完整曲序；本Apple目录部分。"
+      }
+    },
+    {
+      "file": "releases/koyote.json",
+      "routeId": "e94c021deb1446311edf8",
+      "fields": {
+        "editionNote": "Apple Music US可见4条曲位（1、2、3、6）；Bugs原版明确6曲，缺4、5曲名已由Bugs来源核明并另列原始完整版。"
+      }
+    },
+    {
+      "file": "releases/vanner.json",
+      "routeId": "e4e29bab607a1a5e43235",
+      "fields": {
+        "editionNote": "Apple Music US数字版实际13曲；Bugs原CD目录另列17曲，其中14–17明确CD Only。此版仅为数字版。"
+      }
+    },
+    {
+      "file": "releases/member-2ne1-dara.json",
+      "routeId": "ec6633ee57227fe46e3ab",
+      "fields": {
+        "catalogCount": 5,
+        "catalogCountSource": "https://music.apple.com/us/album/sandara-ep/1687348338",
+        "editionNote": "Apple Music US 2004-07-01 5曲版；Bugs同日同曲序5曲（https://music.bugs.co.kr/album/8005093）。与12月31日Star Recording发行记录分开。"
+      }
+    },
+    {
+      "file": "releases/member-2ne1-dara.json",
+      "routeId": "efaa188e915bb2164a310",
+      "fields": {
+        "catalogCount": 3,
+        "catalogCountSource": "https://music.apple.com/us/album/sandara/204526145",
+        "editionNote": "Apple Music US 2004-12-31 Star Recording Inc. 目录仅3首（曲序1、2、6）；与7月ABS-CBN 5曲版不同，不能合并。原6曲版完整证据未核，不冒称完整版。"
+      }
+    }
+  ],
+  "photoAudit": {
+    "baseline": "52f4d6da033df3442ec30959172a3c510655db3a",
+    "publishedNewJeans": [
+      {
+        "id": "member-newjeans-minji",
+        "localPath": "assets/artist-photos/member-newjeans-minji-0310-2.jpg",
+        "decodedDimensions": [
+          447,
+          649
+        ],
+        "localSha256": "58c16edf73b93fe1f89a9f2434a1edc54f70a7b17f0006da4bfdfdababab0857"
+      },
+      {
+        "id": "member-newjeans-hanni",
+        "localPath": "assets/artist-photos/member-newjeans-hanni-0310-3.jpg",
+        "decodedDimensions": [
+          990,
+          1046
+        ],
+        "localSha256": "9c38168731a4071abcd8f129101e41e1024bdfa2d89ffdeb1cc08da6240a157f"
+      },
+      {
+        "id": "member-newjeans-danielle",
+        "localPath": "assets/artist-photos/member-newjeans-danielle-0310-4.jpg",
+        "historicalMember": true,
+        "decodedDimensions": [
+          785,
+          1047
+        ],
+        "localSha256": "bce370d0a903edf117af152f9b56c008f943ad6bcea4ba25d01b56cc049ea357"
+      },
+      {
+        "id": "member-newjeans-haerin",
+        "localPath": "assets/artist-photos/member-newjeans-haerin-0310-5.jpg",
+        "decodedDimensions": [
+          929,
+          1200
+        ],
+        "localSha256": "c7397556cdd5f0e909a2ca4564ec7b1ead850687a608b854f590324315483894"
+      },
+      {
+        "id": "member-newjeans-hyein",
+        "localPath": "assets/artist-photos/member-newjeans-hyein-20240726.jpg",
+        "decodedDimensions": [
+          718,
+          720
+        ],
+        "localSha256": "a4a0c059d95645bdb0740f8e321d90ac1be068c554e8c76db93bc9617ff9a2d4"
+      },
+      {
+        "id": "artist-newjeans",
+        "localPath": "assets/artist-photos/artist-newjeans-0310-1.jpg",
+        "galleryOnly": true,
+        "note": "历史五人阵容；未核现四人团照，不替换。",
+        "decodedDimensions": [
+          1112,
+          851
+        ],
+        "localSha256": "4b77fbf68ce408fc45ec1f02cdda1830b0c15ee3f4129a4c51bee276a610728f"
+      }
+    ],
+    "newDownloaded": [],
+    "attempted": [
+      {
+        "id": "artist-babymonster",
+        "page": "https://commons.wikimedia.org/wiki/File:BABYMONSTER_in_Seattle.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/BABYMONSTER_in_Seattle.jpg",
+        "credit": "David Lee",
+        "date": "2025-09-12",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "FlickreviewR 2 2025-09-16",
+        "w": 3590,
+        "h": 2019,
+        "status": "HTTP403; stopped Commons download"
+      }
+    ],
+    "verifiedCandidates": [
+      {
+        "id": "artist-illit",
+        "page": "https://commons.wikimedia.org/wiki/File:241120_ILLIT.jpg",
+        "credit": "K-POPIT 케이팝잇",
+        "date": "2024-11-20",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "review": "Hiyyihjaleh727 2024-12-16",
+        "w": 1737,
+        "h": 803,
+        "status": "license page verified, download not attempted after access denial"
+      },
+      {
+        "id": "artist-illit",
+        "page": "https://commons.wikimedia.org/wiki/File:250221_ILLIT.png",
+        "credit": "K-POPIT 케이팝잇",
+        "date": "2024-12-11",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "review": "Hiyyihjaleh727 2025-03-02",
+        "w": 1920,
+        "h": 971,
+        "status": "license page verified, download not attempted; named five members via five extracted files"
+      },
+      {
+        "id": "artist-red-velvet",
+        "page": "https://commons.wikimedia.org/wiki/File:Red_Velvet_at_KCON_Japan_in_2024.jpg",
+        "credit": "K-POPIT 케이팝잇",
+        "date": "2024-05-11",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "review": "Baji 2024-05-12",
+        "w": 1051,
+        "h": 632,
+        "status": "license page verified, download not attempted after access denial; visually verify lineup before marking main"
+      },
+      {
+        "id": "artist-itzy",
+        "page": "https://commons.wikimedia.org/wiki/File:20230901_ITZY_(있지).jpg",
+        "status": "rejected: Commons marks image as digitally upscaled using AI"
+      },
+      {
+        "id": "artist-itzy",
+        "page": "https://commons.wikimedia.org/wiki/File:230102_ITZY_(있지).jpg",
+        "status": "rejected: Commons marks image as digitally upscaled using AI"
+      }
+    ]
+  },
+  "sourceEvidence": {
+    "USPEER": [
+      "https://mwenter.co.kr/artist/USPEER/",
+      "https://music.bugs.co.kr/album/4120720",
+      "https://music.bugs.co.kr/album/4149822"
+    ],
+    "TUIDE": [
+      "https://hybecorp.com/en/newsroom/press/?id=33930",
+      "https://music.apple.com/us/album/tune-play-ep/6795782851"
+    ],
+    "IDID": [
+      "https://newsroom.kakaoent.com/news/idid-new-k-pop-boy-group-to-make-pre-debut-with-step-it-up/",
+      "https://www.starship-ent.com/musician/idid?page=1&search=&tab=1"
+    ],
+    "ALPHA DRIVE ONE": [
+      "https://wake-one.com/en/artists/alpha-drive-one/",
+      "https://www.koreatimes.co.kr/entertainment/k-pop/20260112/boys-ii-planet-top-8-finalists-debut-as-alpha-drive-one-with-euphoria",
+      "https://wake-one.com/notice/alpha-drive-one-%ED%99%9C%EB%8F%99-%EA%B4%80%EB%A0%A8-%EC%95%88%EB%82%B4/",
+      "https://www.koreajoongangdaily.com/entertainment/alpha-drive-ones-geonwoo-sues-wakeone-over-contract-status-after-postcontroversy-hiatus/12936835"
+    ],
+    "BOBBY": [
+      "https://music.apple.com/us/artist/bobby/1148163234",
+      "https://music.apple.com/us/artist/bobby/1680904110",
+      "https://music.bugs.co.kr/album/20119300",
+      "https://ygex.jp/en/ikon/discography/detail.php?id=1015293",
+      "https://music.apple.com/us/album/lucky-man/1550416973"
+    ]
+  },
+  "identityCorrection": "LIBRE belongs to another Apple artist 1680904110, not iKON BOBBY 1148163234. ALD1 seven active, GEONWOO on hiatus with unresolved contract status; no final exit asserted.",
+  "remaining": [
+    "七份ALD1个人版各有10/11曲数冲突，保持部分",
+    "全生涯独立分母未知",
+    "本次实际尝试照片，403或超时未复制；新增图片数为零",
+    "USPEER封面实际超时，下一轮不得当成完成",
+    "其余原来部分及具体作品曲风继续清欠。"
+  ]
+}
