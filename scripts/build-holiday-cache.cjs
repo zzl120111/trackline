@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path');
-const VERSION='20261225-holiday5';
+const VERSION='20261225-holiday6';
 function refreshHtml(html){
  return html.replace(/(route-guard\.js\?v=)[^"'&\s<>]+/g, '$1'+VERSION);
 }
