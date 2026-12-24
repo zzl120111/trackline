@@ -13,7 +13,8 @@
    if(!p||typeof p!=='object')return '';
    const local=/^assets\/artist-photos\/(?:artist|member)-[a-z0-9-]+\.(?:jpg|png|webp)$/.test(p.localPath??'')&&Number.isInteger(p.localW)&&Number.isInteger(p.localH)?'../'+p.localPath:null;
    const press=local&&p.permissionSource===p.page&&['https://prtimes.com/main/html/rd/p/000003204.000064643.html','https://prtimes.com/main/html/rd/p/000003205.000064643.html'].includes(p.page)&&p.credit==='©Chapter-I'&&p.license==='新闻稿图片使用许可（署名）';
-   const img=local||web(p.url,'upload.wikimedia.org'),liz=(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=local?p.localW:p.w,ph=local?p.localH:p.h;
+   const tainan=local&&p.credit==='臺南市政府新聞及國際關係處'&&p.license==='臺南市政府網站資料開放宣告（署名）'&&p.licenseUrl==='https://www.tainan.gov.tw/cp.aspx?n=13612'&&p.permissionSource===p.licenseUrl&&['https://commons.wikimedia.org/wiki/File:EPEX_2022_(3).jpg','https://commons.wikimedia.org/wiki/File:Evnne_Tainan_2024.jpg'].includes(p.page);
+   const img=local||web(p.url,'upload.wikimedia.org'),liz=(tainan?web(p.licenseUrl,'www.tainan.gov.tw'):null)||(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=local?p.localW:p.w,ph=local?p.localH:p.h;
    if(!img||!liz||!(press||web(p.page,'commons.wikimedia.org'))||!Number.isInteger(pw)||!Number.isInteger(ph)||pw<=0||ph<=0)return '';
    return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"><figcaption>'+e(p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local?p.localNote:'未裁切')+'</figcaption></figure>';
   }

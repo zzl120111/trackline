@@ -13,7 +13,7 @@
         "name": "SM Entertainment",
         "source": "https://music.apple.com/us/album/hug-ep/1077705896"
       },
-      "full": false,
+      "full": true,
       "tracks": [
         {
           "title": "Hug",
@@ -21,14 +21,44 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1077705899",
-          "routeId": "t83c39297e86da4f442be"
+          "routeId": "t83c39297e86da4f442be",
+          "trackId": 1077705899
+        },
+        {
+          "title": "My Little Princess",
+          "credit": "TVXQ!",
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1077705900",
+          "number": 2,
+          "trackId": 1077705900,
+          "routeId": "t483417568a8219a384dd"
+        },
+        {
+          "title": "Oh Holy Night",
+          "credit": "TVXQ!",
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1077705901",
+          "number": 3,
+          "trackId": 1077705901,
+          "routeId": "t96474217e5df62aca1c4"
+        },
+        {
+          "title": "My Little Princess (Acappella Version)",
+          "credit": "TVXQ!",
+          "disc": 1,
+          "url": "https://music.apple.com/us/song/1077705902",
+          "number": 4,
+          "trackId": 1077705902,
+          "routeId": "tefc53c20b33ea3f25a7a"
         },
         {
           "title": "Hug (Instrumental)",
           "credit": "TVXQ!",
           "disc": 1,
           "url": "https://music.apple.com/us/song/1077705903",
-          "routeId": "t996278a186c8d8385660"
+          "routeId": "t996278a186c8d8385660",
+          "number": 5,
+          "trackId": 1077705903
         }
       ],
       "routeId": "edde46bc37fae6dde0f02",
@@ -40,7 +70,10 @@
         "w": 100,
         "h": 84,
         "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
-      }
+      },
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.apple.com/us/album/hug-ep/1077705896",
+      "editionNote": "Apple Music精确发行编号逐曲目录复核；按该版真实曲序。原曲目路由保留。"
     },
     {
       "title": "The Way U Are",
