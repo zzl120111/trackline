@@ -66,7 +66,9 @@
  function effect(e,kind,move){
   if(!state.motion||reduced.matches||!icons[kind]||box.contains(e.target)||e.target?.closest?.('input,textarea,select,[contenteditable]'))return;
   const now=performance.now();if(move&&now-last<(state.trail?45:120))return;last=now;
-  const node=document.createElement('i');node.className='tl-personal-spark tl-spark-'+kind+(move?' tl-spark-move':'')+(move&&state.trail?' tl-spark-trail':'')+(move&&state.blur?' tl-spark-blur':'');node.setAttribute('aria-hidden','true');node.style.left=e.clientX+'px';node.style.top=e.clientY+'px';node.innerHTML=svg(kind);document.body.append(node);sparks.push(node);
+  const node=document.createElement('i');node.className='tl-personal-spark tl-spark-'+kind+(move?' tl-spark-move':'')+(move&&state.trail?' tl-spark-trail':'')+(move&&state.blur?' tl-spark-blur':'');node.setAttribute('aria-hidden','true');node.style.left=e.clientX+'px';node.style.top=e.clientY+'px';node.innerHTML=svg(kind);
+  if(!move&&kind==='fireworks'){const total=e.pointerType==='touch'?8:10;for(let i=0;i<total;i++){const a=2*Math.PI*i/total,dist=(i%2?26:38)*(e.pointerType==='touch'?.85:1);const particle=document.createElement('span');particle.className='tl-click-firework';particle.style.setProperty('--dx',Math.cos(a)*dist+'px');particle.style.setProperty('--dy',Math.sin(a)*dist+'px');particle.style.setProperty('--dot-color',['#e6b24f','#e88fa8','#80c4b7','#a89ae8'][i%4]);node.append(particle);}}
+  document.body.append(node);sparks.push(node);
   while(sparks.length>(state.trail?12:8))sparks.shift().remove();
   setTimeout(()=>{node.remove();sparks=sparks.filter(x=>x!==node)},650);
  }

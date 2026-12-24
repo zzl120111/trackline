@@ -10,3 +10,6 @@ console.log('PASS default / desktop hide / mobile / 3D orbit / sanitization');
 assert.equal(normalize({desktop:'orbit',hideNative:true}).hideNative,true);assert.equal(normalize({desktop:'native',hideNative:true}).hideNative,false);assert(!labels.hidden);
 
 assert.deepEqual(normalize({desktop:'snow',mobile:'fireworks',snow:false,fireworks:false}),{desktop:'snow',mobile:'fireworks',hideNative:false,motion:true,trail:false,blur:false,snow:false,fireworks:false});
+
+const fs=require('node:fs'),path=require('node:path'),css=fs.readFileSync(path.resolve(__dirname,'../personalization.css'),'utf8'),js=fs.readFileSync(path.resolve(__dirname,'../personalization.js'),'utf8');
+assert.match(css,/tl-click-snowfall[\s\S]*?\+ 43px/);assert.match(css,/tl-click-firework-ray[\s\S]*?var\(--dx\)/);assert.match(js,/!move&&kind==='fireworks'/);assert.match(js,/pointerType==='touch'\?state.mobile:state.desktop/);assert.match(css,/tl-click-firework\{[^}]*pointer-events:none/);

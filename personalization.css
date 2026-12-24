@@ -80,3 +80,11 @@
 @keyframes tl-snow-twirl{from{transform:rotate(0)}to{transform:rotate(60deg)}}
 @keyframes tl-firework-pop{0%{transform:scale(.45) rotate(0);opacity:.9}55%{transform:scale(1.3) rotate(18deg);opacity:1}100%{transform:scale(1.6) rotate(24deg);opacity:0}}
 @media(prefers-reduced-motion:reduce){.tl-spark-snow svg,.tl-spark-fireworks svg{animation:none}}
+
+/* Click/touch outcomes differ from the motion-trail variants. */
+.tl-personal-spark.tl-spark-snow:not(.tl-spark-move){animation:tl-click-snowfall .65s ease-in both}
+@keyframes tl-click-snowfall{0%{opacity:.9;transform:translate(-50%,-50%) scale(.85) rotate(-8deg)}25%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + 10px),calc(-50% + 43px)) scale(.75) rotate(40deg)}}
+.tl-personal-spark.tl-spark-fireworks:not(.tl-spark-move){animation:tl-click-firework-box .65s ease-out both}
+.tl-click-firework{position:absolute;left:50%;top:50%;width:4px;height:4px;border-radius:50%;background:var(--dot-color);box-shadow:0 0 3px var(--dot-color);animation:tl-click-firework-ray .65s cubic-bezier(.12,.55,.3,1) both;pointer-events:none}
+@keyframes tl-click-firework-box{0%{opacity:1;transform:translate(-50%,-50%)}65%{opacity:.92}100%{opacity:0;transform:translate(-50%,-50%)}}
+@keyframes tl-click-firework-ray{0%{transform:translate(-50%,-50%) scale(.2);opacity:1}30%{opacity:1}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.2);opacity:0}}
