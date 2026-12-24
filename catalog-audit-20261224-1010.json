@@ -6,25 +6,42 @@
     "artists": 342,
     "members": 1494,
     "uniqueArtistIds": 342,
+    "oldReleaseIdsPreserved": 12501,
+    "oldTrackIdsPreserved": 52895,
     "artistProfilesWithoutReleaseCatalog": [
-      "artist-babymonster",
-      "artist-bibi",
-      "artist-bigbang",
-      "artist-boynextdoor",
-      "artist-bae173",
-      "artist-bi",
-      "artist-block-b-bastarz",
-      "artist-bambam",
-      "artist-baekhyun",
-      "artist-ciipher",
-      "artist-cix",
-      "artist-classy",
-      "artist-cross-gene",
-      "artist-chocolat",
       "artist-triples-alphie"
     ],
-    "oldReleaseIdsPreserved": 12501,
-    "oldTrackIdsPreserved": 52895
+    "missingCatalogFiles": [],
+    "emptyCatalogFiles": [
+      {
+        "id": "artist-triples-alphie",
+        "dataCatalog": "triples-alphie",
+        "catalogArtistId": "artist-triples-alphie",
+        "editions": 0
+      }
+    ],
+    "nonemptyCatalogs": 341,
+    "nonemptyWithPartialEditions": 77,
+    "correction": {
+      "dateSGT": "2026-12-24 11:10",
+      "legacyJoinMisclassified": [
+        "artist-babymonster",
+        "artist-bibi",
+        "artist-bigbang",
+        "artist-boynextdoor",
+        "artist-bae173",
+        "artist-bi",
+        "artist-block-b-bastarz",
+        "artist-bambam",
+        "artist-baekhyun",
+        "artist-ciipher",
+        "artist-cix",
+        "artist-classy",
+        "artist-cross-gene",
+        "artist-chocolat"
+      ],
+      "reason": "原统计误将文件内旧artistId作为页面路由；实按data-catalog定位，14个目录非空。本项修正不追溯宣称生涯完整或改变发行数据。"
+    }
   },
   "countsBefore": {
     "verifiedGenreTracks": 20314,

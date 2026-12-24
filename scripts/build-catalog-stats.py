@@ -24,6 +24,23 @@ def cover_valid(c,root):
  local=c.get('localPath')
  if v=='Wikimedia Commons' and isinstance(local,str) and re.fullmatch(r'assets/release-covers/[a-z0-9-]+\.(?:png|jpg|webp)',local) and c.get('license') and (root/local).is_file():return True
  return bool(re.match(rx[v][0],u))
+def profile_catalog_census(root):
+ """Follow the site's actual data-catalog attribute, not the legacy JSON artistId."""
+ index=parse_javascript(root/'artists/catalog.js')
+ result={'missing':[],'empty':[],'partial':[],'nonempty':[]}
+ for row in index:
+  pid=row['id']; page=root/'artists'/f'{pid}.html'
+  found=re.search(r'data-catalog=["\']([^"\']+)["\']',page.read_text()) if page.exists() else None
+  key=found.group(1) if found else None
+  path=root/'releases'/f'{key}.json' if key else None
+  if not key or not re.fullmatch(r'[a-z0-9-]+',key) or not path.is_file():
+   result['missing'].append({'id':pid,'dataCatalog':key});continue
+  d=json.loads(path.read_text());rr=[r for r in d.get('releases',[]) if not r.get('identityExcluded')]
+  item={'id':pid,'dataCatalog':key,'catalogArtistId':d.get('artistId'),'editions':len(rr)}
+  flag='empty' if not rr else 'partial' if any(r.get('full') is not True for r in rr) else 'nonempty'
+  result[flag].append(item)
+ return result
+
 def counts(root):
  a=parse_javascript(root/'artists/catalog.js')
  ids={x['id'] for x in a}; members={p.stem for p in (root/'artists').glob('member-*.html')}
@@ -76,10 +93,14 @@ def counts(root):
    return bool(qtext.strip() and '<a ' in q and not re.search(r'待核|未核|未知|未公开|无明确|不明确|无官方|未确认',qtext))
   nat+=field(r'国籍(?:\s*[/／]\s*地区)?');pos+=field('团内定位|团内担当')
  member_index=json.loads((root/'artists/member-catalogs.json').read_text()).get('members',{})
- unresolved=sum(not (root/'releases'/(member_index.get(k,k)+'.json')).exists() for k in members)
+ def has_member_catalog(k):
+  p=root/'releases'/(member_index.get(k,k)+'.json')
+  return p.is_file() and any(not r.get('identityExcluded') for r in json.loads(p.read_text()).get('releases',[]))
+ unresolved=sum(not has_member_catalog(k) for k in members)
+ census=profile_catalog_census(root)
  song_entities=list((root/'entities').glob('song-*.json'))
  verified_song_genre=sum(verified_genre_id('songs',q.stem[5:]) for q in song_entities)
- return dict(verifiedGenreTracks=verified_genre,platformCategoryTracks=platform_genre,specificGenreTracks=verified_genre-platform_genre,verifiedGenreSongs=verified_song_genre,songEntities=len(song_entities),explicitExpectedCountMatch=explicit,memberCatalogUnresolved=unresolved,memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),releaseCovers=pc,trackCovers=tc)
+ return dict(artistCatalogMissing=len(census["missing"]),artistCatalogEmpty=len(census["empty"]),artistCatalogPartial=len(census["partial"]),artistCatalogNonempty=len(census["nonempty"])+len(census["partial"]),verifiedGenreTracks=verified_genre,platformCategoryTracks=platform_genre,specificGenreTracks=verified_genre-platform_genre,verifiedGenreSongs=verified_song_genre,songEntities=len(song_entities),explicitExpectedCountMatch=explicit,memberCatalogUnresolved=unresolved,memberBirthdates=births,memberNationalities=nat,memberPositions=pos,artists=len(ids),members=len(members),releases=rp,tracks=rt,fullReleases=full,partialReleases=rp-full,localPhotos=photo,localPhotoFiles=len(local_photo_files),releaseCovers=pc,trackCovers=tc)
 def parse_time(v):return datetime.fromisoformat(v.replace('Z','+00:00'))
 def build(root,state,old):
  current={'at':state['publishedAt'],'source':state['sourceCommit'],'sourceKind':state.get('sourceKind','snapshot'),'counts':counts(root)}

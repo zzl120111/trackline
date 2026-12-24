@@ -1,0 +1,2207 @@
+{
+  "date": "2026-12-24",
+  "round": "11:10 SGT 第二批统计清欠扩容",
+  "sourceBase": "88e73a73cade39522d33ff94667444aa24f1f670",
+  "structuralCensus": {
+    "missing": 0,
+    "empty": 1,
+    "partial": 77,
+    "nonempty": 267
+  },
+  "catalogProfilesByStatus": {
+    "missing": [],
+    "empty": [
+      {
+        "id": "artist-triples-alphie",
+        "dataCatalog": "triples-alphie",
+        "catalogArtistId": "artist-triples-alphie",
+        "editions": 0
+      }
+    ],
+    "partial": [
+      {
+        "id": "artist-21",
+        "dataCatalog": "21",
+        "catalogArtistId": "artist-21",
+        "editions": 24
+      },
+      {
+        "id": "artist-ateez",
+        "dataCatalog": "ateez",
+        "catalogArtistId": "artist-ateez",
+        "editions": 82
+      },
+      {
+        "id": "artist-babyvox",
+        "dataCatalog": "babyvox",
+        "catalogArtistId": "artist-babyvox",
+        "editions": 24
+      },
+      {
+        "id": "artist-bbgirls",
+        "dataCatalog": "bbgirls",
+        "catalogArtistId": "artist-bbgirls",
+        "editions": 17
+      },
+      {
+        "id": "artist-chuu",
+        "dataCatalog": "chuu",
+        "catalogArtistId": "artist-chuu",
+        "editions": 37
+      },
+      {
+        "id": "artist-dalshabet",
+        "dataCatalog": "dalshabet",
+        "catalogArtistId": "artist-dalshabet",
+        "editions": 13
+      },
+      {
+        "id": "artist-finkl",
+        "dataCatalog": "finkl",
+        "catalogArtistId": "artist-finkl",
+        "editions": 17
+      },
+      {
+        "id": "artist-fly-to-the-sky",
+        "dataCatalog": "fly-to-the-sky",
+        "catalogArtistId": "artist-fly-to-the-sky",
+        "editions": 26
+      },
+      {
+        "id": "artist-god",
+        "dataCatalog": "god",
+        "catalogArtistId": "artist-god",
+        "editions": 19
+      },
+      {
+        "id": "artist-hyolyn",
+        "dataCatalog": "hyolyn",
+        "catalogArtistId": "artist-hyolyn",
+        "editions": 72
+      },
+      {
+        "id": "artist-iu",
+        "dataCatalog": "iu",
+        "catalogArtistId": "artist-iu",
+        "editions": 57
+      },
+      {
+        "id": "artist-jennie",
+        "dataCatalog": "jennie",
+        "catalogArtistId": "artist-jennie",
+        "editions": 28
+      },
+      {
+        "id": "artist-jung-kook",
+        "dataCatalog": "jung-kook",
+        "catalogArtistId": "artist-jung-kook",
+        "editions": 52
+      },
+      {
+        "id": "artist-kangdaniel",
+        "dataCatalog": "kangdaniel",
+        "catalogArtistId": "artist-kangdaniel",
+        "editions": 34
+      },
+      {
+        "id": "artist-koyote",
+        "dataCatalog": "koyote",
+        "catalogArtistId": "artist-koyote",
+        "editions": 58
+      },
+      {
+        "id": "artist-nayeon",
+        "dataCatalog": "nayeon",
+        "catalogArtistId": "artist-nayeon",
+        "editions": 15
+      },
+      {
+        "id": "artist-nerd-connection",
+        "dataCatalog": "nerd-connection",
+        "catalogArtistId": "artist-nerd-connection",
+        "editions": 25
+      },
+      {
+        "id": "artist-o3ohn",
+        "dataCatalog": "o3ohn",
+        "catalogArtistId": "artist-o3ohn",
+        "editions": 31
+      },
+      {
+        "id": "artist-rainbow",
+        "dataCatalog": "rainbow",
+        "catalogArtistId": "artist-rainbow",
+        "editions": 24
+      },
+      {
+        "id": "artist-ses",
+        "dataCatalog": "ses",
+        "catalogArtistId": "artist-ses",
+        "editions": 30
+      },
+      {
+        "id": "artist-say-my-name",
+        "dataCatalog": "say-my-name",
+        "catalogArtistId": "artist-say-my-name",
+        "editions": 11
+      },
+      {
+        "id": "artist-shinhwa",
+        "dataCatalog": "shinhwa",
+        "catalogArtistId": "artist-shinhwa",
+        "editions": 53
+      },
+      {
+        "id": "artist-sole",
+        "dataCatalog": "sole",
+        "catalogArtistId": "artist-sole",
+        "editions": 32
+      },
+      {
+        "id": "artist-super-junior",
+        "dataCatalog": "super-junior",
+        "catalogArtistId": "artist-super-junior",
+        "editions": 62
+      },
+      {
+        "id": "artist-taeyeon",
+        "dataCatalog": "taeyeon",
+        "catalogArtistId": "artist-taeyeon",
+        "editions": 47
+      },
+      {
+        "id": "artist-tvxq",
+        "dataCatalog": "tvxq",
+        "catalogArtistId": "artist-tvxq",
+        "editions": 88
+      },
+      {
+        "id": "artist-wjsn",
+        "dataCatalog": "wjsn",
+        "catalogArtistId": "artist-wjsn",
+        "editions": 32
+      },
+      {
+        "id": "artist-yerin-baek",
+        "dataCatalog": "yerin-baek",
+        "catalogArtistId": "artist-yerin-baek",
+        "editions": 25
+      },
+      {
+        "id": "artist-young-posse",
+        "dataCatalog": "young-posse",
+        "catalogArtistId": "artist-young-posse",
+        "editions": 18
+      },
+      {
+        "id": "artist-younha",
+        "dataCatalog": "younha",
+        "catalogArtistId": "artist-younha",
+        "editions": 59
+      },
+      {
+        "id": "artist-yves",
+        "dataCatalog": "yves",
+        "catalogArtistId": "artist-yves",
+        "editions": 15
+      },
+      {
+        "id": "artist-wooah",
+        "dataCatalog": "wooah",
+        "catalogArtistId": "artist-wooah",
+        "editions": 17
+      },
+      {
+        "id": "artist-csr",
+        "dataCatalog": "csr",
+        "catalogArtistId": "artist-csr",
+        "editions": 12
+      },
+      {
+        "id": "artist-8turn",
+        "dataCatalog": "8turn",
+        "catalogArtistId": "artist-8turn",
+        "editions": 14
+      },
+      {
+        "id": "artist-younite",
+        "dataCatalog": "younite",
+        "catalogArtistId": "artist-younite",
+        "editions": 12
+      },
+      {
+        "id": "artist-astro",
+        "dataCatalog": "astro",
+        "catalogArtistId": "artist-astro",
+        "editions": 33
+      },
+      {
+        "id": "artist-vixx",
+        "dataCatalog": "vixx",
+        "catalogArtistId": "artist-vixx",
+        "editions": 42
+      },
+      {
+        "id": "artist-dreamnote",
+        "dataCatalog": "dreamnote",
+        "catalogArtistId": "artist-dreamnote",
+        "editions": 23
+      },
+      {
+        "id": "artist-cherry-bullet",
+        "dataCatalog": "cherry-bullet",
+        "catalogArtistId": "artist-cherry-bullet",
+        "editions": 9
+      },
+      {
+        "id": "artist-10cm",
+        "dataCatalog": "10cm",
+        "catalogArtistId": "artist-10cm",
+        "editions": 60
+      },
+      {
+        "id": "artist-ailee",
+        "dataCatalog": "ailee",
+        "catalogArtistId": "artist-ailee",
+        "editions": 89
+      },
+      {
+        "id": "artist-leehi",
+        "dataCatalog": "leehi",
+        "catalogArtistId": "artist-leehi",
+        "editions": 23
+      },
+      {
+        "id": "artist-k-will",
+        "dataCatalog": "k-will",
+        "catalogArtistId": "artist-k-will",
+        "editions": 73
+      },
+      {
+        "id": "artist-mblaq",
+        "dataCatalog": "mblaq",
+        "catalogArtistId": "artist-mblaq",
+        "editions": 20
+      },
+      {
+        "id": "artist-wayv",
+        "dataCatalog": "wayv",
+        "catalogArtistId": "artist-wayv",
+        "editions": 21
+      },
+      {
+        "id": "artist-alice",
+        "dataCatalog": "alice",
+        "catalogArtistId": "artist-alice",
+        "editions": 13
+      },
+      {
+        "id": "artist-click-b",
+        "dataCatalog": "click-b",
+        "catalogArtistId": "artist-click-b",
+        "editions": 14
+      },
+      {
+        "id": "artist-diva",
+        "dataCatalog": "diva",
+        "catalogArtistId": "artist-diva",
+        "editions": 15
+      },
+      {
+        "id": "artist-black-beat",
+        "dataCatalog": "black-beat",
+        "catalogArtistId": "artist-black-beat",
+        "editions": 9
+      },
+      {
+        "id": "artist-sharp",
+        "dataCatalog": "sharp",
+        "catalogArtistId": "artist-sharp",
+        "editions": 8
+      },
+      {
+        "id": "artist-nrg",
+        "dataCatalog": "nrg",
+        "catalogArtistId": "artist-nrg",
+        "editions": 20
+      },
+      {
+        "id": "artist-taesaja",
+        "dataCatalog": "taesaja",
+        "catalogArtistId": "artist-taesaja",
+        "editions": 6
+      },
+      {
+        "id": "artist-milk",
+        "dataCatalog": "milk",
+        "catalogArtistId": "artist-milk",
+        "editions": 6
+      },
+      {
+        "id": "artist-ttma",
+        "dataCatalog": "ttma",
+        "catalogArtistId": "artist-ttma",
+        "editions": 5
+      },
+      {
+        "id": "artist-bae173",
+        "dataCatalog": "bae173",
+        "catalogArtistId": "bae173",
+        "editions": 13
+      },
+      {
+        "id": "artist-classy",
+        "dataCatalog": "classy",
+        "catalogArtistId": "classy",
+        "editions": 13
+      },
+      {
+        "id": "artist-aoa",
+        "dataCatalog": "aoa",
+        "catalogArtistId": "artist-aoa",
+        "editions": 25
+      },
+      {
+        "id": "artist-a-c-e",
+        "dataCatalog": "a-c-e",
+        "catalogArtistId": "artist-a-c-e",
+        "editions": 35
+      },
+      {
+        "id": "artist-a-jax",
+        "dataCatalog": "a-jax",
+        "catalogArtistId": "artist-a-jax",
+        "editions": 15
+      },
+      {
+        "id": "artist-battle",
+        "dataCatalog": "battle",
+        "catalogArtistId": "artist-battle",
+        "editions": 4
+      },
+      {
+        "id": "artist-spica",
+        "dataCatalog": "spica",
+        "catalogArtistId": "artist-spica",
+        "editions": 15
+      },
+      {
+        "id": "artist-junny",
+        "dataCatalog": "junny",
+        "catalogArtistId": "artist-junny",
+        "editions": 52
+      },
+      {
+        "id": "artist-kwon-jin-ah",
+        "dataCatalog": "kwon-jin-ah",
+        "catalogArtistId": "artist-kwon-jin-ah",
+        "editions": 45
+      },
+      {
+        "id": "artist-jung-seung-hwan",
+        "dataCatalog": "jung-seung-hwan",
+        "catalogArtistId": "artist-jung-seung-hwan",
+        "editions": 54
+      },
+      {
+        "id": "artist-lee-mu-jin",
+        "dataCatalog": "lee-mu-jin",
+        "catalogArtistId": "artist-lee-mu-jin",
+        "editions": 34
+      },
+      {
+        "id": "artist-jukjae",
+        "dataCatalog": "jukjae",
+        "catalogArtistId": "artist-jukjae",
+        "editions": 44
+      },
+      {
+        "id": "artist-mc-mong",
+        "dataCatalog": "mc-mong",
+        "catalogArtistId": "artist-mc-mong",
+        "editions": 20
+      },
+      {
+        "id": "artist-mc-the-max",
+        "dataCatalog": "mc-the-max",
+        "catalogArtistId": "artist-mc-the-max",
+        "editions": 27
+      },
+      {
+        "id": "artist-roy-kim",
+        "dataCatalog": "roy-kim",
+        "catalogArtistId": "artist-roy-kim",
+        "editions": 42
+      },
+      {
+        "id": "artist-paul-kim",
+        "dataCatalog": "paul-kim",
+        "catalogArtistId": "artist-paul-kim",
+        "editions": 63
+      },
+      {
+        "id": "artist-park-hyo-shin",
+        "dataCatalog": "park-hyo-shin",
+        "catalogArtistId": "artist-park-hyo-shin",
+        "editions": 28
+      },
+      {
+        "id": "artist-viviz",
+        "dataCatalog": "viviz",
+        "catalogArtistId": "artist-viviz",
+        "editions": 18
+      },
+      {
+        "id": "artist-davichi",
+        "dataCatalog": "davichi",
+        "catalogArtistId": "artist-davichi",
+        "editions": 60
+      },
+      {
+        "id": "artist-sg-wannabe",
+        "dataCatalog": "sg-wannabe",
+        "catalogArtistId": "artist-sg-wannabe",
+        "editions": 30
+      },
+      {
+        "id": "artist-dpr-ian",
+        "dataCatalog": "dpr-ian",
+        "catalogArtistId": "artist-dpr-ian",
+        "editions": 14
+      },
+      {
+        "id": "artist-unb",
+        "dataCatalog": "unb",
+        "catalogArtistId": "artist-unb",
+        "editions": 6
+      },
+      {
+        "id": "artist-alpha-drive-one",
+        "dataCatalog": "alpha-drive-one",
+        "catalogArtistId": "artist-alpha-drive-one",
+        "editions": 13
+      }
+    ],
+    "nonempty": [
+      {
+        "id": "artist-1tym",
+        "dataCatalog": "1tym",
+        "catalogArtistId": "artist-1tym",
+        "editions": 6
+      },
+      {
+        "id": "artist-2am",
+        "dataCatalog": "2am",
+        "catalogArtistId": "artist-2am",
+        "editions": 32
+      },
+      {
+        "id": "artist-2ne1",
+        "dataCatalog": "2ne1",
+        "catalogArtistId": "artist-2ne1",
+        "editions": 27
+      },
+      {
+        "id": "artist-2pm",
+        "dataCatalog": "2pm",
+        "catalogArtistId": "artist-2pm",
+        "editions": 63
+      },
+      {
+        "id": "artist-4minute",
+        "dataCatalog": "4minute",
+        "catalogArtistId": "artist-4minute",
+        "editions": 36
+      },
+      {
+        "id": "artist-82major",
+        "dataCatalog": "82major",
+        "catalogArtistId": "artist-82major",
+        "editions": 14
+      },
+      {
+        "id": "artist-9muses",
+        "dataCatalog": "9muses",
+        "catalogArtistId": "artist-9muses",
+        "editions": 14
+      },
+      {
+        "id": "artist-aespa",
+        "dataCatalog": "aespa",
+        "catalogArtistId": "artist-aespa",
+        "editions": 84
+      },
+      {
+        "id": "artist-after-school",
+        "dataCatalog": "after-school",
+        "catalogArtistId": "artist-after-school",
+        "editions": 46
+      },
+      {
+        "id": "artist-ahof",
+        "dataCatalog": "ahof",
+        "catalogArtistId": "artist-ahof",
+        "editions": 6
+      },
+      {
+        "id": "artist-akmu",
+        "dataCatalog": "akmu",
+        "catalogArtistId": "artist-akmu",
+        "editions": 31
+      },
+      {
+        "id": "artist-allday-project",
+        "dataCatalog": "allday-project",
+        "catalogArtistId": "artist-allday-project",
+        "editions": 7
+      },
+      {
+        "id": "artist-and2ble",
+        "dataCatalog": "and2ble",
+        "catalogArtistId": "artist-and2ble",
+        "editions": 2
+      },
+      {
+        "id": "artist-apink",
+        "dataCatalog": "apink",
+        "catalogArtistId": "artist-apink",
+        "editions": 50
+      },
+      {
+        "id": "artist-baby-dont-cry",
+        "dataCatalog": "baby-dont-cry",
+        "catalogArtistId": "artist-baby-dont-cry",
+        "editions": 7
+      },
+      {
+        "id": "artist-babymonster",
+        "dataCatalog": "babymonster",
+        "catalogArtistId": "babymonster",
+        "editions": 14
+      },
+      {
+        "id": "artist-begritz",
+        "dataCatalog": "begritz",
+        "catalogArtistId": "artist-begritz",
+        "editions": 2
+      },
+      {
+        "id": "artist-bibi",
+        "dataCatalog": "bibi",
+        "catalogArtistId": "bibi",
+        "editions": 52
+      },
+      {
+        "id": "artist-bigbang",
+        "dataCatalog": "bigbang",
+        "catalogArtistId": "bigbang",
+        "editions": 69
+      },
+      {
+        "id": "artist-billlie",
+        "dataCatalog": "billlie",
+        "catalogArtistId": "artist-billlie",
+        "editions": 21
+      },
+      {
+        "id": "artist-blackpink",
+        "dataCatalog": "blackpink",
+        "catalogArtistId": "artist-blackpink",
+        "editions": 41
+      },
+      {
+        "id": "artist-boa",
+        "dataCatalog": "boa",
+        "catalogArtistId": "artist-boa",
+        "editions": 124
+      },
+      {
+        "id": "artist-boynextdoor",
+        "dataCatalog": "boynextdoor",
+        "catalogArtistId": "boynextdoor",
+        "editions": 31
+      },
+      {
+        "id": "artist-brown-eyed-girls",
+        "dataCatalog": "brown-eyed-girls",
+        "catalogArtistId": "artist-brown-eyed-girls",
+        "editions": 22
+      },
+      {
+        "id": "artist-bts",
+        "dataCatalog": "bts",
+        "catalogArtistId": "artist-bts",
+        "editions": 106
+      },
+      {
+        "id": "artist-car-the-garden",
+        "dataCatalog": "car-the-garden",
+        "catalogArtistId": "artist-car-the-garden",
+        "editions": 56
+      },
+      {
+        "id": "artist-clc",
+        "dataCatalog": "clc",
+        "catalogArtistId": "artist-clc",
+        "editions": 20
+      },
+      {
+        "id": "artist-cnblue",
+        "dataCatalog": "cnblue",
+        "catalogArtistId": "artist-cnblue",
+        "editions": 84
+      },
+      {
+        "id": "artist-cortis",
+        "dataCatalog": "cortis",
+        "catalogArtistId": "artist-cortis",
+        "editions": 9
+      },
+      {
+        "id": "artist-day6",
+        "dataCatalog": "day6",
+        "catalogArtistId": "artist-day6",
+        "editions": 42
+      },
+      {
+        "id": "artist-dreamcatcher",
+        "dataCatalog": "dreamcatcher",
+        "catalogArtistId": "artist-dreamcatcher",
+        "editions": 34
+      },
+      {
+        "id": "artist-enhypen",
+        "dataCatalog": "enhypen",
+        "catalogArtistId": "artist-enhypen",
+        "editions": 83
+      },
+      {
+        "id": "artist-evnne",
+        "dataCatalog": "evnne",
+        "catalogArtistId": "artist-evnne",
+        "editions": 15
+      },
+      {
+        "id": "artist-exo",
+        "dataCatalog": "exo",
+        "catalogArtistId": "artist-exo",
+        "editions": 35
+      },
+      {
+        "id": "artist-fx",
+        "dataCatalog": "fx",
+        "catalogArtistId": "artist-fx",
+        "editions": 17
+      },
+      {
+        "id": "artist-fiestar",
+        "dataCatalog": "fiestar",
+        "catalogArtistId": "artist-fiestar",
+        "editions": 15
+      },
+      {
+        "id": "artist-gfriend",
+        "dataCatalog": "gfriend",
+        "catalogArtistId": "artist-gfriend",
+        "editions": 30
+      },
+      {
+        "id": "artist-girl-s-day",
+        "dataCatalog": "girl-s-day",
+        "catalogArtistId": "artist-girl-s-day",
+        "editions": 23
+      },
+      {
+        "id": "artist-girls-generation",
+        "dataCatalog": "girls-generation",
+        "catalogArtistId": "artist-girls-generation",
+        "editions": 58
+      },
+      {
+        "id": "artist-hot",
+        "dataCatalog": "hot",
+        "catalogArtistId": "artist-hot",
+        "editions": 14
+      },
+      {
+        "id": "artist-hype-princess",
+        "dataCatalog": "hype-princess",
+        "catalogArtistId": "artist-hype-princess",
+        "editions": 7
+      },
+      {
+        "id": "artist-h1key",
+        "dataCatalog": "h1key",
+        "catalogArtistId": "artist-h1key",
+        "editions": 18
+      },
+      {
+        "id": "artist-hanroro",
+        "dataCatalog": "hanroro",
+        "catalogArtistId": "artist-hanroro",
+        "editions": 22
+      },
+      {
+        "id": "artist-heize",
+        "dataCatalog": "heize",
+        "catalogArtistId": "artist-heize",
+        "editions": 48
+      },
+      {
+        "id": "artist-i-dle",
+        "dataCatalog": "i-dle",
+        "catalogArtistId": "artist-i-dle",
+        "editions": 41
+      },
+      {
+        "id": "artist-ifeye",
+        "dataCatalog": "ifeye",
+        "catalogArtistId": "artist-ifeye",
+        "editions": 3
+      },
+      {
+        "id": "artist-illit",
+        "dataCatalog": "illit",
+        "catalogArtistId": "artist-illit",
+        "editions": 27
+      },
+      {
+        "id": "artist-itzy",
+        "dataCatalog": "itzy",
+        "catalogArtistId": "artist-itzy",
+        "editions": 36
+      },
+      {
+        "id": "artist-ive",
+        "dataCatalog": "ive",
+        "catalogArtistId": "artist-ive",
+        "editions": 40
+      },
+      {
+        "id": "artist-izna",
+        "dataCatalog": "izna",
+        "catalogArtistId": "artist-izna",
+        "editions": 10
+      },
+      {
+        "id": "artist-jinusean",
+        "dataCatalog": "jinusean",
+        "catalogArtistId": "artist-jinusean",
+        "editions": 7
+      },
+      {
+        "id": "artist-kara",
+        "dataCatalog": "kara",
+        "catalogArtistId": "artist-kara",
+        "editions": 50
+      },
+      {
+        "id": "artist-katseye",
+        "dataCatalog": "katseye",
+        "catalogArtistId": "artist-katseye",
+        "editions": 28
+      },
+      {
+        "id": "artist-kep1er",
+        "dataCatalog": "kep1er",
+        "catalogArtistId": "artist-kep1er",
+        "editions": 20
+      },
+      {
+        "id": "artist-kickflip",
+        "dataCatalog": "kickflip",
+        "catalogArtistId": "artist-kickflip",
+        "editions": 13
+      },
+      {
+        "id": "artist-kiiikiii",
+        "dataCatalog": "kiiikiii",
+        "catalogArtistId": "artist-kiiikiii",
+        "editions": 10
+      },
+      {
+        "id": "artist-kim-jae-hwan",
+        "dataCatalog": "kim-jae-hwan",
+        "catalogArtistId": "artist-kim-jae-hwan",
+        "editions": 35
+      },
+      {
+        "id": "artist-kiss-of-life",
+        "dataCatalog": "kiss-of-life",
+        "catalogArtistId": "artist-kiss-of-life",
+        "editions": 20
+      },
+      {
+        "id": "artist-kwon-eunbi",
+        "dataCatalog": "kwon-eunbi",
+        "catalogArtistId": "artist-kwon-eunbi",
+        "editions": 17
+      },
+      {
+        "id": "artist-le-sserafim",
+        "dataCatalog": "le-sserafim",
+        "catalogArtistId": "artist-le-sserafim",
+        "editions": 157
+      },
+      {
+        "id": "artist-lovelyz",
+        "dataCatalog": "lovelyz",
+        "catalogArtistId": "artist-lovelyz",
+        "editions": 18
+      },
+      {
+        "id": "artist-mamamoo",
+        "dataCatalog": "mamamoo",
+        "catalogArtistId": "artist-mamamoo",
+        "editions": 66
+      },
+      {
+        "id": "artist-meaningful-stone",
+        "dataCatalog": "meaningful-stone",
+        "catalogArtistId": "artist-meaningful-stone",
+        "editions": 24
+      },
+      {
+        "id": "artist-meomuru",
+        "dataCatalog": "meomuru",
+        "catalogArtistId": "artist-meomuru",
+        "editions": 8
+      },
+      {
+        "id": "artist-miss-a",
+        "dataCatalog": "miss-a",
+        "catalogArtistId": "artist-miss-a",
+        "editions": 10
+      },
+      {
+        "id": "artist-20",
+        "dataCatalog": "20",
+        "catalogArtistId": "artist-20",
+        "editions": 81
+      },
+      {
+        "id": "artist-nflying",
+        "dataCatalog": "nflying",
+        "catalogArtistId": "artist-nflying",
+        "editions": 48
+      },
+      {
+        "id": "artist-nct-127",
+        "dataCatalog": "nct-127",
+        "catalogArtistId": "artist-nct-127",
+        "editions": 35
+      },
+      {
+        "id": "artist-nct-dream",
+        "dataCatalog": "nct-dream",
+        "catalogArtistId": "artist-nct-dream",
+        "editions": 32
+      },
+      {
+        "id": "artist-nct-wish",
+        "dataCatalog": "nct-wish",
+        "catalogArtistId": "artist-nct-wish",
+        "editions": 26
+      },
+      {
+        "id": "artist-newjeans",
+        "dataCatalog": "newjeans",
+        "catalogArtistId": "artist-newjeans",
+        "editions": 16
+      },
+      {
+        "id": "artist-nexz",
+        "dataCatalog": "nexz",
+        "catalogArtistId": "artist-nexz",
+        "editions": 17
+      },
+      {
+        "id": "artist-nmixx",
+        "dataCatalog": "nmixx",
+        "catalogArtistId": "artist-nmixx",
+        "editions": 28
+      },
+      {
+        "id": "artist-nuest",
+        "dataCatalog": "nuest",
+        "catalogArtistId": "artist-nuest",
+        "editions": 28
+      },
+      {
+        "id": "artist-oneus",
+        "dataCatalog": "oneus",
+        "catalogArtistId": "artist-oneus",
+        "editions": 32
+      },
+      {
+        "id": "artist-onf",
+        "dataCatalog": "onf",
+        "catalogArtistId": "artist-onf",
+        "editions": 25
+      },
+      {
+        "id": "artist-ourbirthday",
+        "dataCatalog": "ourbirthday",
+        "catalogArtistId": "artist-ourbirthday",
+        "editions": 2
+      },
+      {
+        "id": "artist-p1harmony",
+        "dataCatalog": "p1harmony",
+        "catalogArtistId": "artist-p1harmony",
+        "editions": 26
+      },
+      {
+        "id": "artist-purple-kiss",
+        "dataCatalog": "purple-kiss",
+        "catalogArtistId": "artist-purple-kiss",
+        "editions": 17
+      },
+      {
+        "id": "artist-red-velvet",
+        "dataCatalog": "red-velvet",
+        "catalogArtistId": "artist-red-velvet",
+        "editions": 46
+      },
+      {
+        "id": "artist-rescene",
+        "dataCatalog": "rescene",
+        "catalogArtistId": "artist-rescene",
+        "editions": 23
+      },
+      {
+        "id": "artist-riize",
+        "dataCatalog": "riize",
+        "catalogArtistId": "artist-riize",
+        "editions": 31
+      },
+      {
+        "id": "artist-s2it",
+        "dataCatalog": "s2it",
+        "catalogArtistId": "artist-s2it",
+        "editions": 3
+      },
+      {
+        "id": "artist-sechskies",
+        "dataCatalog": "sechskies",
+        "catalogArtistId": "artist-sechskies",
+        "editions": 17
+      },
+      {
+        "id": "artist-secret",
+        "dataCatalog": "secret",
+        "catalogArtistId": "artist-secret",
+        "editions": 16
+      },
+      {
+        "id": "artist-seventeen",
+        "dataCatalog": "seventeen",
+        "catalogArtistId": "artist-seventeen",
+        "editions": 51
+      },
+      {
+        "id": "artist-sf9",
+        "dataCatalog": "sf9",
+        "catalogArtistId": "artist-sf9",
+        "editions": 35
+      },
+      {
+        "id": "artist-shinee",
+        "dataCatalog": "shinee",
+        "catalogArtistId": "artist-shinee",
+        "editions": 32
+      },
+      {
+        "id": "artist-splayit",
+        "dataCatalog": "splayit",
+        "catalogArtistId": "artist-splayit",
+        "editions": 1
+      },
+      {
+        "id": "artist-ss501",
+        "dataCatalog": "ss501",
+        "catalogArtistId": "artist-ss501",
+        "editions": 23
+      },
+      {
+        "id": "artist-stayc",
+        "dataCatalog": "stayc",
+        "catalogArtistId": "artist-stayc",
+        "editions": 29
+      },
+      {
+        "id": "artist-stray-kids",
+        "dataCatalog": "stray-kids",
+        "catalogArtistId": "artist-stray-kids",
+        "editions": 125
+      },
+      {
+        "id": "artist-sunmi",
+        "dataCatalog": "sunmi",
+        "catalogArtistId": "artist-sunmi",
+        "editions": 22
+      },
+      {
+        "id": "artist-t-ara",
+        "dataCatalog": "t-ara",
+        "catalogArtistId": "artist-t-ara",
+        "editions": 50
+      },
+      {
+        "id": "artist-txt",
+        "dataCatalog": "txt",
+        "catalogArtistId": "artist-txt",
+        "editions": 62
+      },
+      {
+        "id": "artist-treasure",
+        "dataCatalog": "treasure",
+        "catalogArtistId": "artist-treasure",
+        "editions": 39
+      },
+      {
+        "id": "artist-twice",
+        "dataCatalog": "twice",
+        "catalogArtistId": "artist-twice",
+        "editions": 71
+      },
+      {
+        "id": "artist-tws",
+        "dataCatalog": "tws",
+        "catalogArtistId": "artist-tws",
+        "editions": 22
+      },
+      {
+        "id": "artist-wayf-boys",
+        "dataCatalog": "wayf-boys",
+        "catalogArtistId": "artist-wayf-boys",
+        "editions": 5
+      },
+      {
+        "id": "artist-we-go-6",
+        "dataCatalog": "we-go-6",
+        "catalogArtistId": "artist-we-go-6",
+        "editions": 4
+      },
+      {
+        "id": "artist-winkx",
+        "dataCatalog": "winkx",
+        "catalogArtistId": "artist-winkx",
+        "editions": 1
+      },
+      {
+        "id": "artist-wonder-girls",
+        "dataCatalog": "wonder-girls",
+        "catalogArtistId": "artist-wonder-girls",
+        "editions": 30
+      },
+      {
+        "id": "artist-woodz",
+        "dataCatalog": "woodz",
+        "catalogArtistId": "artist-woodz",
+        "editions": 25
+      },
+      {
+        "id": "artist-xg",
+        "dataCatalog": "xg",
+        "catalogArtistId": "artist-xg",
+        "editions": 24
+      },
+      {
+        "id": "artist-xikers",
+        "dataCatalog": "xikers",
+        "catalogArtistId": "artist-xikers",
+        "editions": 20
+      },
+      {
+        "id": "artist-youra",
+        "dataCatalog": "youra",
+        "catalogArtistId": "artist-youra",
+        "editions": 32
+      },
+      {
+        "id": "artist-zerobaseone",
+        "dataCatalog": "zerobaseone",
+        "catalogArtistId": "artist-zerobaseone",
+        "editions": 27
+      },
+      {
+        "id": "artist-lightsum",
+        "dataCatalog": "lightsum",
+        "catalogArtistId": "artist-lightsum",
+        "editions": 11
+      },
+      {
+        "id": "artist-plave",
+        "dataCatalog": "plave",
+        "catalogArtistId": "artist-plave",
+        "editions": 30
+      },
+      {
+        "id": "artist-artms",
+        "dataCatalog": "artms",
+        "catalogArtistId": "artist-artms",
+        "editions": 8
+      },
+      {
+        "id": "artist-odd-eye-circle",
+        "dataCatalog": "odd-eye-circle",
+        "catalogArtistId": "artist-odd-eye-circle",
+        "editions": 5
+      },
+      {
+        "id": "artist-cravity",
+        "dataCatalog": "cravity",
+        "catalogArtistId": "artist-cravity",
+        "editions": 27
+      },
+      {
+        "id": "artist-pow",
+        "dataCatalog": "pow",
+        "catalogArtistId": "artist-pow",
+        "editions": 14
+      },
+      {
+        "id": "artist-ns-sign",
+        "dataCatalog": "ns-sign",
+        "catalogArtistId": "artist-ns-sign",
+        "editions": 25
+      },
+      {
+        "id": "artist-one-pact",
+        "dataCatalog": "one-pact",
+        "catalogArtistId": "artist-one-pact",
+        "editions": 13
+      },
+      {
+        "id": "artist-dxmon",
+        "dataCatalog": "dxmon",
+        "catalogArtistId": "artist-dxmon",
+        "editions": 9
+      },
+      {
+        "id": "artist-el7z-up",
+        "dataCatalog": "el7z-up",
+        "catalogArtistId": "artist-el7z-up",
+        "editions": 1
+      },
+      {
+        "id": "artist-bap",
+        "dataCatalog": "bap",
+        "catalogArtistId": "artist-bap",
+        "editions": 28
+      },
+      {
+        "id": "artist-b1a4",
+        "dataCatalog": "b1a4",
+        "catalogArtistId": "artist-b1a4",
+        "editions": 72
+      },
+      {
+        "id": "artist-block-b",
+        "dataCatalog": "block-b",
+        "catalogArtistId": "artist-block-b",
+        "editions": 33
+      },
+      {
+        "id": "artist-btob",
+        "dataCatalog": "btob",
+        "catalogArtistId": "artist-btob",
+        "editions": 47
+      },
+      {
+        "id": "artist-got7",
+        "dataCatalog": "got7",
+        "catalogArtistId": "artist-got7",
+        "editions": 50
+      },
+      {
+        "id": "artist-infinite",
+        "dataCatalog": "infinite",
+        "catalogArtistId": "artist-infinite",
+        "editions": 39
+      },
+      {
+        "id": "artist-monsta-x",
+        "dataCatalog": "monsta-x",
+        "catalogArtistId": "artist-monsta-x",
+        "editions": 78
+      },
+      {
+        "id": "artist-pentagon",
+        "dataCatalog": "pentagon",
+        "catalogArtistId": "artist-pentagon",
+        "editions": 40
+      },
+      {
+        "id": "artist-the-boyz",
+        "dataCatalog": "the-boyz",
+        "catalogArtistId": "artist-the-boyz",
+        "editions": 44
+      },
+      {
+        "id": "artist-oh-my-girl",
+        "dataCatalog": "oh-my-girl",
+        "catalogArtistId": "artist-oh-my-girl",
+        "editions": 43
+      },
+      {
+        "id": "artist-momoland",
+        "dataCatalog": "momoland",
+        "catalogArtistId": "artist-momoland",
+        "editions": 26
+      },
+      {
+        "id": "artist-weki-meki",
+        "dataCatalog": "weki-meki",
+        "catalogArtistId": "artist-weki-meki",
+        "editions": 17
+      },
+      {
+        "id": "artist-golden-child",
+        "dataCatalog": "golden-child",
+        "catalogArtistId": "artist-golden-child",
+        "editions": 23
+      },
+      {
+        "id": "artist-fromis-9",
+        "dataCatalog": "fromis-9",
+        "catalogArtistId": "artist-fromis-9",
+        "editions": 23
+      },
+      {
+        "id": "artist-everglow",
+        "dataCatalog": "everglow",
+        "catalogArtistId": "artist-everglow",
+        "editions": 12
+      },
+      {
+        "id": "artist-rocket-punch",
+        "dataCatalog": "rocket-punch",
+        "catalogArtistId": "artist-rocket-punch",
+        "editions": 18
+      },
+      {
+        "id": "artist-weeekly",
+        "dataCatalog": "weeekly",
+        "catalogArtistId": "artist-weeekly",
+        "editions": 17
+      },
+      {
+        "id": "artist-cignature",
+        "dataCatalog": "cignature",
+        "catalogArtistId": "artist-cignature",
+        "editions": 8
+      },
+      {
+        "id": "artist-tri-be",
+        "dataCatalog": "tri-be",
+        "catalogArtistId": "artist-tri-be",
+        "editions": 16
+      },
+      {
+        "id": "artist-meovv",
+        "dataCatalog": "meovv",
+        "catalogArtistId": "artist-meovv",
+        "editions": 9
+      },
+      {
+        "id": "artist-unis",
+        "dataCatalog": "unis",
+        "catalogArtistId": "artist-unis",
+        "editions": 15
+      },
+      {
+        "id": "artist-triples",
+        "dataCatalog": "triples",
+        "catalogArtistId": "artist-triples",
+        "editions": 37
+      },
+      {
+        "id": "artist-qwer",
+        "dataCatalog": "qwer",
+        "catalogArtistId": "artist-qwer",
+        "editions": 14
+      },
+      {
+        "id": "artist-xdinary-heroes",
+        "dataCatalog": "xdinary-heroes",
+        "catalogArtistId": "artist-xdinary-heroes",
+        "editions": 21
+      },
+      {
+        "id": "artist-lucy",
+        "dataCatalog": "lucy",
+        "catalogArtistId": "artist-lucy",
+        "editions": 56
+      },
+      {
+        "id": "artist-jannabi",
+        "dataCatalog": "jannabi",
+        "catalogArtistId": "artist-jannabi",
+        "editions": 27
+      },
+      {
+        "id": "artist-kard",
+        "dataCatalog": "kard",
+        "catalogArtistId": "artist-kard",
+        "editions": 26
+      },
+      {
+        "id": "artist-fifty-fifty",
+        "dataCatalog": "fifty-fifty",
+        "catalogArtistId": "artist-fifty-fifty",
+        "editions": 28
+      },
+      {
+        "id": "artist-the-rose",
+        "dataCatalog": "the-rose",
+        "catalogArtistId": "artist-the-rose",
+        "editions": 21
+      },
+      {
+        "id": "artist-huh-gak",
+        "dataCatalog": "huh-gak",
+        "catalogArtistId": "artist-huh-gak",
+        "editions": 74
+      },
+      {
+        "id": "artist-yukika",
+        "dataCatalog": "yukika",
+        "catalogArtistId": "artist-yukika",
+        "editions": 18
+      },
+      {
+        "id": "artist-eddy-kim",
+        "dataCatalog": "eddy-kim",
+        "catalogArtistId": "artist-eddy-kim",
+        "editions": 24
+      },
+      {
+        "id": "artist-psy",
+        "dataCatalog": "psy",
+        "catalogArtistId": "artist-psy",
+        "editions": 31
+      },
+      {
+        "id": "artist-epik-high",
+        "dataCatalog": "epik-high",
+        "catalogArtistId": "artist-epik-high",
+        "editions": 30
+      },
+      {
+        "id": "artist-dynamicduo",
+        "dataCatalog": "dynamicduo",
+        "catalogArtistId": "artist-dynamicduo",
+        "editions": 36
+      },
+      {
+        "id": "artist-ukiss",
+        "dataCatalog": "ukiss",
+        "catalogArtistId": "artist-ukiss",
+        "editions": 90
+      },
+      {
+        "id": "artist-teen-top",
+        "dataCatalog": "teen-top",
+        "catalogArtistId": "artist-teen-top",
+        "editions": 28
+      },
+      {
+        "id": "artist-madein",
+        "dataCatalog": "madein",
+        "catalogArtistId": "artist-madein",
+        "editions": 5
+      },
+      {
+        "id": "artist-ab6ix",
+        "dataCatalog": "ab6ix",
+        "catalogArtistId": "artist-ab6ix",
+        "editions": 41
+      },
+      {
+        "id": "artist-nct-u",
+        "dataCatalog": "nct-u",
+        "catalogArtistId": "artist-nct-u",
+        "editions": 14
+      },
+      {
+        "id": "artist-nct-dojaejung",
+        "dataCatalog": "nct-dojaejung",
+        "catalogArtistId": "artist-nct-dojaejung",
+        "editions": 2
+      },
+      {
+        "id": "artist-triples-aaa",
+        "dataCatalog": "triples-aaa",
+        "catalogArtistId": "artist-triples-aaa",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-kre",
+        "dataCatalog": "triples-kre",
+        "catalogArtistId": "artist-triples-kre",
+        "editions": 2
+      },
+      {
+        "id": "artist-triples-lovelution",
+        "dataCatalog": "triples-lovelution",
+        "catalogArtistId": "artist-triples-lovelution",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-evolution",
+        "dataCatalog": "triples-evolution",
+        "catalogArtistId": "artist-triples-evolution",
+        "editions": 1
+      },
+      {
+        "id": "artist-nct",
+        "dataCatalog": "nct",
+        "catalogArtistId": "artist-nct",
+        "editions": 6
+      },
+      {
+        "id": "artist-apink-chobom",
+        "dataCatalog": "apink-chobom",
+        "catalogArtistId": "artist-apink-chobom",
+        "editions": 2
+      },
+      {
+        "id": "artist-jewelry",
+        "dataCatalog": "jewelry",
+        "catalogArtistId": "artist-jewelry",
+        "editions": 28
+      },
+      {
+        "id": "artist-chakra",
+        "dataCatalog": "chakra",
+        "catalogArtistId": "artist-chakra",
+        "editions": 5
+      },
+      {
+        "id": "artist-bss",
+        "dataCatalog": "bss",
+        "catalogArtistId": "artist-bss",
+        "editions": 5
+      },
+      {
+        "id": "artist-btob-4u",
+        "dataCatalog": "btob-4u",
+        "catalogArtistId": "artist-btob-4u",
+        "editions": 3
+      },
+      {
+        "id": "artist-cxm",
+        "dataCatalog": "cxm",
+        "catalogArtistId": "artist-cxm",
+        "editions": 2
+      },
+      {
+        "id": "artist-cool",
+        "dataCatalog": "cool",
+        "catalogArtistId": "artist-cool",
+        "editions": 25
+      },
+      {
+        "id": "artist-btob-blue",
+        "dataCatalog": "btob-blue",
+        "catalogArtistId": "artist-btob-blue",
+        "editions": 2
+      },
+      {
+        "id": "artist-un",
+        "dataCatalog": "un",
+        "catalogArtistId": "artist-un",
+        "editions": 7
+      },
+      {
+        "id": "artist-j-walk",
+        "dataCatalog": "j-walk",
+        "catalogArtistId": "artist-j-walk",
+        "editions": 9
+      },
+      {
+        "id": "artist-a2o-lite",
+        "dataCatalog": "a2o-lite",
+        "catalogArtistId": "artist-a2o-lite",
+        "editions": 1
+      },
+      {
+        "id": "artist-a2o-may",
+        "dataCatalog": "a2o-may",
+        "catalogArtistId": "artist-a2o-may",
+        "editions": 7
+      },
+      {
+        "id": "artist-bi",
+        "dataCatalog": "bi",
+        "catalogArtistId": "bi",
+        "editions": 19
+      },
+      {
+        "id": "artist-block-b-bastarz",
+        "dataCatalog": "block-b-bastarz",
+        "catalogArtistId": "block-b-bastarz",
+        "editions": 7
+      },
+      {
+        "id": "artist-bambam",
+        "dataCatalog": "bambam",
+        "catalogArtistId": "bambam",
+        "editions": 13
+      },
+      {
+        "id": "artist-baekhyun",
+        "dataCatalog": "baekhyun",
+        "catalogArtistId": "baekhyun",
+        "editions": 23
+      },
+      {
+        "id": "artist-ciipher",
+        "dataCatalog": "ciipher",
+        "catalogArtistId": "ciipher",
+        "editions": 4
+      },
+      {
+        "id": "artist-cix",
+        "dataCatalog": "cix",
+        "catalogArtistId": "cix",
+        "editions": 22
+      },
+      {
+        "id": "artist-cross-gene",
+        "dataCatalog": "cross-gene",
+        "catalogArtistId": "cross-gene",
+        "editions": 24
+      },
+      {
+        "id": "artist-chocolat",
+        "dataCatalog": "chocolat",
+        "catalogArtistId": "chocolat",
+        "editions": 4
+      },
+      {
+        "id": "artist-april",
+        "dataCatalog": "april",
+        "catalogArtistId": "artist-april",
+        "editions": 26
+      },
+      {
+        "id": "artist-aoa-black",
+        "dataCatalog": "aoa-black",
+        "catalogArtistId": "artist-aoa-black",
+        "editions": 1
+      },
+      {
+        "id": "artist-aoa-cream",
+        "dataCatalog": "aoa-cream",
+        "catalogArtistId": "artist-aoa-cream",
+        "editions": 1
+      },
+      {
+        "id": "artist-naeun-jinsol",
+        "dataCatalog": "naeun-jinsol",
+        "catalogArtistId": "artist-naeun-jinsol",
+        "editions": 3
+      },
+      {
+        "id": "artist-exid",
+        "dataCatalog": "exid",
+        "catalogArtistId": "artist-exid",
+        "editions": 27
+      },
+      {
+        "id": "artist-epex",
+        "dataCatalog": "epex",
+        "catalogArtistId": "artist-epex",
+        "editions": 16
+      },
+      {
+        "id": "artist-elast",
+        "dataCatalog": "elast",
+        "catalogArtistId": "artist-elast",
+        "editions": 12
+      },
+      {
+        "id": "artist-ftisland",
+        "dataCatalog": "ftisland",
+        "catalogArtistId": "artist-ftisland",
+        "editions": 80
+      },
+      {
+        "id": "artist-spica-s",
+        "dataCatalog": "spica-s",
+        "catalogArtistId": "artist-spica-s",
+        "editions": 2
+      },
+      {
+        "id": "artist-ikon",
+        "dataCatalog": "ikon",
+        "catalogArtistId": "artist-ikon",
+        "editions": 46
+      },
+      {
+        "id": "artist-infinite-h",
+        "dataCatalog": "infinite-h",
+        "catalogArtistId": "artist-infinite-h",
+        "editions": 2
+      },
+      {
+        "id": "artist-infinite-f",
+        "dataCatalog": "infinite-f",
+        "catalogArtistId": "artist-infinite-f",
+        "editions": 2
+      },
+      {
+        "id": "artist-ioi",
+        "dataCatalog": "ioi",
+        "catalogArtistId": "artist-ioi",
+        "editions": 10
+      },
+      {
+        "id": "artist-izone",
+        "dataCatalog": "izone",
+        "catalogArtistId": "artist-izone",
+        "editions": 25
+      },
+      {
+        "id": "artist-bestie",
+        "dataCatalog": "bestie",
+        "catalogArtistId": "artist-bestie",
+        "editions": 11
+      },
+      {
+        "id": "artist-lun8",
+        "dataCatalog": "lun8",
+        "catalogArtistId": "artist-lun8",
+        "editions": 13
+      },
+      {
+        "id": "artist-the-kingdom",
+        "dataCatalog": "the-kingdom",
+        "catalogArtistId": "artist-the-kingdom",
+        "editions": 10
+      },
+      {
+        "id": "artist-jwiiver",
+        "dataCatalog": "jwiiver",
+        "catalogArtistId": "artist-jwiiver",
+        "editions": 1
+      },
+      {
+        "id": "artist-justb",
+        "dataCatalog": "justb",
+        "catalogArtistId": "artist-justb",
+        "editions": 18
+      },
+      {
+        "id": "artist-luminous",
+        "dataCatalog": "luminous",
+        "catalogArtistId": "artist-luminous",
+        "editions": 5
+      },
+      {
+        "id": "artist-maktub",
+        "dataCatalog": "maktub",
+        "catalogArtistId": "artist-maktub",
+        "editions": 48
+      },
+      {
+        "id": "artist-melomance",
+        "dataCatalog": "melomance",
+        "catalogArtistId": "artist-melomance",
+        "editions": 32
+      },
+      {
+        "id": "artist-mirae",
+        "dataCatalog": "mirae",
+        "catalogArtistId": "artist-mirae",
+        "editions": 8
+      },
+      {
+        "id": "artist-mcnd",
+        "dataCatalog": "mcnd",
+        "catalogArtistId": "artist-mcnd",
+        "editions": 11
+      },
+      {
+        "id": "artist-myname",
+        "dataCatalog": "myname",
+        "catalogArtistId": "artist-myname",
+        "editions": 5
+      },
+      {
+        "id": "artist-mimiirose",
+        "dataCatalog": "mimiirose",
+        "catalogArtistId": "artist-mimiirose",
+        "editions": 3
+      },
+      {
+        "id": "artist-hearts2hearts",
+        "dataCatalog": "hearts2hearts",
+        "catalogArtistId": "artist-hearts2hearts",
+        "editions": 16
+      },
+      {
+        "id": "artist-ampersandone",
+        "dataCatalog": "ampersandone",
+        "catalogArtistId": "artist-ampersandone",
+        "editions": 7
+      },
+      {
+        "id": "artist-the-wind",
+        "dataCatalog": "the-wind",
+        "catalogArtistId": "artist-the-wind",
+        "editions": 10
+      },
+      {
+        "id": "artist-parc-jae-jung",
+        "dataCatalog": "parc-jae-jung",
+        "catalogArtistId": "artist-parc-jae-jung",
+        "editions": 36
+      },
+      {
+        "id": "artist-primrose",
+        "dataCatalog": "primrose",
+        "catalogArtistId": "artist-primrose",
+        "editions": 7
+      },
+      {
+        "id": "artist-emp",
+        "dataCatalog": "emp",
+        "catalogArtistId": "artist-emp",
+        "editions": 3
+      },
+      {
+        "id": "artist-idntt",
+        "dataCatalog": "idntt",
+        "catalogArtistId": "artist-idntt",
+        "editions": 8
+      },
+      {
+        "id": "artist-idntt-unevermet",
+        "dataCatalog": "idntt-unevermet",
+        "catalogArtistId": "artist-idntt-unevermet",
+        "editions": 1
+      },
+      {
+        "id": "artist-idntt-yesweare",
+        "dataCatalog": "idntt-yesweare",
+        "catalogArtistId": "artist-idntt-yesweare",
+        "editions": 1
+      },
+      {
+        "id": "artist-idntt-itsnotover",
+        "dataCatalog": "idntt-itsnotover",
+        "catalogArtistId": "artist-idntt-itsnotover",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-visionary-vision",
+        "dataCatalog": "triples-visionary-vision",
+        "catalogArtistId": "artist-triples-visionary-vision",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-nxt",
+        "dataCatalog": "triples-nxt",
+        "catalogArtistId": "artist-triples-nxt",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-aria",
+        "dataCatalog": "triples-aria",
+        "catalogArtistId": "artist-triples-aria",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-glow",
+        "dataCatalog": "triples-glow",
+        "catalogArtistId": "artist-triples-glow",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-hatchi",
+        "dataCatalog": "triples-hatchi",
+        "catalogArtistId": "artist-triples-hatchi",
+        "editions": 3
+      },
+      {
+        "id": "artist-triples-acid-eyes",
+        "dataCatalog": "triples-acid-eyes",
+        "catalogArtistId": "artist-triples-acid-eyes",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-msnz",
+        "dataCatalog": "triples-msnz",
+        "catalogArtistId": "artist-triples-msnz",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-moon",
+        "dataCatalog": "triples-moon",
+        "catalogArtistId": "artist-triples-moon",
+        "editions": 2
+      },
+      {
+        "id": "artist-triples-sun",
+        "dataCatalog": "triples-sun",
+        "catalogArtistId": "artist-triples-sun",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-neptune",
+        "dataCatalog": "triples-neptune",
+        "catalogArtistId": "artist-triples-neptune",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-zenith",
+        "dataCatalog": "triples-zenith",
+        "catalogArtistId": "artist-triples-zenith",
+        "editions": 1
+      },
+      {
+        "id": "artist-triples-aura",
+        "dataCatalog": "triples-aura",
+        "catalogArtistId": "artist-triples-aura",
+        "editions": 1
+      },
+      {
+        "id": "artist-vixx-lr",
+        "dataCatalog": "vixx-lr",
+        "catalogArtistId": "artist-vixx-lr",
+        "editions": 3
+      },
+      {
+        "id": "artist-vav",
+        "dataCatalog": "vav",
+        "catalogArtistId": "artist-vav",
+        "editions": 20
+      },
+      {
+        "id": "artist-vanner",
+        "dataCatalog": "vanner",
+        "catalogArtistId": "artist-vanner",
+        "editions": 12
+      },
+      {
+        "id": "artist-victon",
+        "dataCatalog": "victon",
+        "catalogArtistId": "artist-victon",
+        "editions": 17
+      },
+      {
+        "id": "artist-deux",
+        "dataCatalog": "deux",
+        "catalogArtistId": "artist-deux",
+        "editions": 12
+      },
+      {
+        "id": "artist-clon",
+        "dataCatalog": "clon",
+        "catalogArtistId": "artist-clon",
+        "editions": 13
+      },
+      {
+        "id": "artist-seotaiji-and-boys",
+        "dataCatalog": "seotaiji-and-boys",
+        "catalogArtistId": "artist-seotaiji-and-boys",
+        "editions": 14
+      },
+      {
+        "id": "artist-roora",
+        "dataCatalog": "roora",
+        "catalogArtistId": "artist-roora",
+        "editions": 13
+      },
+      {
+        "id": "artist-turbo",
+        "dataCatalog": "turbo",
+        "catalogArtistId": "artist-turbo",
+        "editions": 16
+      },
+      {
+        "id": "artist-wjsn-chocome",
+        "dataCatalog": "wjsn-chocome",
+        "catalogArtistId": "artist-wjsn-chocome",
+        "editions": 2
+      },
+      {
+        "id": "artist-wjsn-the-black",
+        "dataCatalog": "wjsn-the-black",
+        "catalogArtistId": "artist-wjsn-the-black",
+        "editions": 1
+      },
+      {
+        "id": "artist-crush",
+        "dataCatalog": "crush",
+        "catalogArtistId": "artist-crush",
+        "editions": 39
+      },
+      {
+        "id": "artist-lee-young-ji",
+        "dataCatalog": "lee-young-ji",
+        "catalogArtistId": "artist-lee-young-ji",
+        "editions": 17
+      },
+      {
+        "id": "artist-code-kunst",
+        "dataCatalog": "code-kunst",
+        "catalogArtistId": "artist-code-kunst",
+        "editions": 28
+      },
+      {
+        "id": "artist-brown-eyes",
+        "dataCatalog": "brown-eyes",
+        "catalogArtistId": "artist-brown-eyes",
+        "editions": 3
+      },
+      {
+        "id": "artist-girls-generation-hrs",
+        "dataCatalog": "girls-generation-hrs",
+        "catalogArtistId": "artist-girls-generation-hrs",
+        "editions": 2
+      },
+      {
+        "id": "artist-girls-generation-tts",
+        "dataCatalog": "girls-generation-tts",
+        "catalogArtistId": "artist-girls-generation-tts",
+        "editions": 3
+      },
+      {
+        "id": "artist-girls-generation-oh-gg",
+        "dataCatalog": "girls-generation-oh-gg",
+        "catalogArtistId": "artist-girls-generation-oh-gg",
+        "editions": 1
+      },
+      {
+        "id": "artist-wanna-one",
+        "dataCatalog": "wanna-one",
+        "catalogArtistId": "artist-wanna-one",
+        "editions": 8
+      },
+      {
+        "id": "artist-kim-na-young",
+        "dataCatalog": "kim-na-young",
+        "catalogArtistId": "artist-kim-na-young",
+        "editions": 10
+      },
+      {
+        "id": "artist-atheart",
+        "dataCatalog": "atheart",
+        "catalogArtistId": "artist-atheart",
+        "editions": 12
+      },
+      {
+        "id": "artist-mont",
+        "dataCatalog": "mont",
+        "catalogArtistId": "artist-mont",
+        "editions": 19
+      },
+      {
+        "id": "artist-bol4",
+        "dataCatalog": "bol4",
+        "catalogArtistId": "artist-bol4",
+        "editions": 44
+      },
+      {
+        "id": "artist-unchild",
+        "dataCatalog": "unchild",
+        "catalogArtistId": "artist-unchild",
+        "editions": 2
+      },
+      {
+        "id": "artist-zea",
+        "dataCatalog": "zea",
+        "catalogArtistId": "artist-zea",
+        "editions": 17
+      },
+      {
+        "id": "artist-zea-five",
+        "dataCatalog": "zea-five",
+        "catalogArtistId": "artist-zea-five",
+        "editions": 2
+      },
+      {
+        "id": "artist-zea-4u",
+        "dataCatalog": "zea-4u",
+        "catalogArtistId": "artist-zea-4u",
+        "editions": 1
+      },
+      {
+        "id": "artist-zea-j",
+        "dataCatalog": "zea-j",
+        "catalogArtistId": "artist-zea-j",
+        "editions": 5
+      },
+      {
+        "id": "artist-five-o-one",
+        "dataCatalog": "five-o-one",
+        "catalogArtistId": "artist-five-o-one",
+        "editions": 3
+      },
+      {
+        "id": "artist-double-s-301",
+        "dataCatalog": "double-s-301",
+        "catalogArtistId": "artist-double-s-301",
+        "editions": 8
+      },
+      {
+        "id": "artist-uspeer",
+        "dataCatalog": "uspeer",
+        "catalogArtistId": "artist-uspeer",
+        "editions": 2
+      },
+      {
+        "id": "artist-tuide",
+        "dataCatalog": "tuide",
+        "catalogArtistId": "artist-tuide",
+        "editions": 1
+      },
+      {
+        "id": "artist-idid",
+        "dataCatalog": "idid",
+        "catalogArtistId": "artist-idid",
+        "editions": 4
+      },
+      {
+        "id": "artist-lngshot",
+        "dataCatalog": "lngshot",
+        "catalogArtistId": "artist-lngshot",
+        "editions": 9
+      },
+      {
+        "id": "artist-a2o-soul",
+        "dataCatalog": "a2o-soul",
+        "catalogArtistId": "artist-a2o-soul",
+        "editions": 2
+      },
+      {
+        "id": "artist-isegye-idol",
+        "dataCatalog": "isegye-idol",
+        "catalogArtistId": "artist-isegye-idol",
+        "editions": 11
+      }
+    ]
+  },
+  "correction": "10:10旧ID直连使14个非空目录误列为缺失；已更正该历史审计并新增回归测试。非空不等于生涯完整。",
+  "countsBefore": {
+    "verifiedGenreTracks": 20339,
+    "platformCategoryTracks": 19526,
+    "specificGenreTracks": 813,
+    "verifiedGenreSongs": 19,
+    "songEntities": 782,
+    "explicitExpectedCountMatch": 9090,
+    "memberCatalogUnresolved": 1034,
+    "memberBirthdates": 1322,
+    "memberNationalities": 657,
+    "memberPositions": 798,
+    "artists": 342,
+    "members": 1494,
+    "releases": 12530,
+    "tracks": 53106,
+    "fullReleases": 11982,
+    "partialReleases": 548,
+    "localPhotos": 266,
+    "localPhotoFiles": 301,
+    "releaseCovers": 10830,
+    "trackCovers": 45148
+  },
+  "countsAfter": {
+    "artistCatalogMissing": 0,
+    "artistCatalogEmpty": 1,
+    "artistCatalogPartial": 77,
+    "artistCatalogNonempty": 344,
+    "verifiedGenreTracks": 20406,
+    "platformCategoryTracks": 19559,
+    "specificGenreTracks": 847,
+    "verifiedGenreSongs": 19,
+    "songEntities": 782,
+    "explicitExpectedCountMatch": 9115,
+    "memberCatalogUnresolved": 1058,
+    "memberBirthdates": 1326,
+    "memberNationalities": 661,
+    "memberPositions": 803,
+    "artists": 345,
+    "members": 1519,
+    "releases": 12557,
+    "tracks": 53195,
+    "fullReleases": 12007,
+    "partialReleases": 550,
+    "localPhotos": 266,
+    "localPhotoFiles": 301,
+    "releaseCovers": 10844,
+    "trackCovers": 45199
+  },
+  "net": {
+    "verifiedGenreTracks": 67,
+    "platformCategoryTracks": 33,
+    "specificGenreTracks": 34,
+    "verifiedGenreSongs": 0,
+    "songEntities": 0,
+    "explicitExpectedCountMatch": 25,
+    "memberCatalogUnresolved": 24,
+    "memberBirthdates": 4,
+    "memberNationalities": 4,
+    "memberPositions": 5,
+    "artists": 3,
+    "members": 25,
+    "releases": 27,
+    "tracks": 89,
+    "fullReleases": 25,
+    "partialReleases": 2,
+    "localPhotos": 0,
+    "localPhotoFiles": 0,
+    "releaseCovers": 14,
+    "trackCovers": 51
+  },
+  "preserved": {
+    "oldReleaseIds": 12531,
+    "oldTrackIds": 53107
+  },
+  "sourceEvidence": {
+    "LNGSHOT": [
+      "https://newsroom.kakaoent.com/news/kakao-entertainment-amg-kick-off-1st-global-k-pop-ip-project-with-lngshot/",
+      "https://www.melon.com/artist/detail.htm?artistId=4718986",
+      "https://music.bugs.co.kr/album/4136382",
+      "https://music.bugs.co.kr/album/4143803"
+    ],
+    "A2O SOUL": [
+      "https://prtimes.jp/main/html/rd/p/000000007.000192898.html",
+      "https://en.nocutnews.co.kr/news/6590259",
+      "https://music.bugs.co.kr/album/4156472",
+      "https://music.apple.com/us/album/superstar-ep/6830057356"
+    ],
+    "ISEGYE IDOL": [
+      "https://music.bugs.co.kr/artist/20150125",
+      "https://www.melon.com/artist/timeline.htm?artistId=3059851",
+      "https://sports.khan.co.kr/en/article/202606191102007"
+    ],
+    "ALD1": [
+      "https://www.genie.co.kr/detail/artistInfo?xxnm=82116930",
+      "https://music.bugs.co.kr/artist/80329493",
+      "https://www4.osen.co.kr/article/G1112488653",
+      "https://www.hoopladigital.com/music/UNBREAKABLE-BEAST-Alpha-Drive-One/20684198"
+    ],
+    "NewJeans": {
+      "currentGroup": "https://weverse.io/newjeansofficial/notice/41702",
+      "standardOST": "https://music.bugs.co.kr/album/31710871?wl_ref=list_ab_01",
+      "standardPhysical": "https://m.yes24.com/goods/detail/119410363",
+      "deluxeOST": "https://open.spotify.com/intl-pt/track/01v5mqzBoLNfhmZrqqSHe7",
+      "photos": "No new authorized genuine current four-member full group photograph verified. Commons candidate 260611_NewJeans.png is AI-upscaled; historic five-person image and five previously decoded individual portraits preserved. New 2026 HAERIN video still excluded (not original photographic image)."
+    }
+  },
+  "notes": [
+    "LNGSHOT九版37曲位实际Apple lookup源完整匹配；群组企划个人署名引用原稳定曲位，不重复算个人发行。",
+    "A2O SOUL十月13先行曲，十一月9日正式专辑出道，15名公开成员、3名明确国籍，A2O共同署名与独立团体区分。",
+    "ISEGYE IDOL独立虚拟艺人身份，只公布公开虚拟艺名和资料；不追幕后个人身份。",
+    "ALD1 LEO补三版六曲位；JUNSEO及XINLONG团外履历，不把团曲伪作个人；Apple成员版10/11与Hoopla10差异保留部分。",
+    "Danielle OST15及37曲版各本人四曲位，未把全原声当个人发行；MINJI及HANNI公开资料，HYEIN曲风。",
+    "合法照片尝试：LNGSHOT Commons不明授权，A2O/ISEGYE无可核开放图片；NewJeans当前四人图未核合法许可，拒绝AI放大，既有照片保留；封面实际解码14原图，其他候选源超时未计。",
+    "Choi Yu Ree当前资料明确独立音乐创作歌手，尚未确定符合KPOP范围，不擅自新增。",
+    "Alphie 巡演分队有舞台但无已核正式录音版；不提前归属Lit Pop。"
+  ]
+}
