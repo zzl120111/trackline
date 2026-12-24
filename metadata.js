@@ -102,9 +102,10 @@
    if(!same){
     const oldValue=entry.values.length===1?entry.values[0]:'',ok=valueKey(oldValue);
     // A longer sourced name spelling can enrich the same plain-text value instead of repeating it.
-    const plain=Array.from(dd.childNodes).filter(node=>!(node.nodeType===1&&node.tagName==='SMALL'));
+    const isSource=node=>node.nodeType===1&&(node.tagName==='SMALL'||node.tagName==='A'&&/^(出处|来源|原始资料|所属资料|核对|官方资料|官方说明|参考资料)$/u.test(node.textContent.trim()));
+    const plain=Array.from(dd.childNodes).filter(node=>!isSource(node));
     if(nameLike&&ok.length>1&&vk.includes(ok)&&plain.every(node=>node.nodeType===3)){
-     for(const node of plain)node.remove();dd.prepend(document.createTextNode(v+' '));entry.values=[v];
+     for(const node of plain)node.remove();dd.prepend(document.createTextNode(v+(dd.firstElementChild?.tagName==='A'?' · ':' ')));entry.values=[v];
     }else{if(dd.textContent.trim())dd.append(document.createTextNode(' / '));dd.append(document.createTextNode(v));entry.values.push(v)}
    }
    if(!Array.from(dd.querySelectorAll('a[href]')).some(a=>a.href===web(src))){
