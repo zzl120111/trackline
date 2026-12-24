@@ -1,0 +1,2 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),{active,START,END}=require('../holiday-mark.js');
+test('dual holiday exact UTC deadline, regardless of visitor timezone',()=>{assert.equal(active(START-1),false);assert.equal(active(START),true);assert.equal(active(Date.parse('2027-01-01T00:00:00Z')),true);assert.equal(active(END-1),true);assert.equal(active(END),false);assert.equal(END,Date.parse('2027-01-05T12:00:00Z'))});
