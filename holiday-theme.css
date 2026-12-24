@@ -1,0 +1,39 @@
+/* Trackline Christmas × New Year: opt-in by global UTC holiday attribute.
+   All decorative colors are backgrounds and borders; no layout or link changes. */
+html[data-tl-holiday-logo] body{
+ background-image:
+ radial-gradient(ellipse 35rem 26rem at 0% 0%,rgba(49,164,134,.13),transparent 78%),
+ radial-gradient(ellipse 26rem 24rem at 100% 4%,rgba(219,112,115,.12),transparent 80%),
+ radial-gradient(ellipse 35rem 18rem at 53% 0%,rgba(242,194,102,.11),transparent 80%);
+ background-repeat:no-repeat;
+}
+html[data-tl-holiday-logo] .top{
+ border-bottom-color:#ddb67874;
+ box-shadow:0 2px 0 -1px #d5ad67,0 9px 20px -20px #277f66;
+ background:
+ radial-gradient(ellipse at top left,rgba(176,232,211,.31),transparent 46%),
+ radial-gradient(ellipse at top right,rgba(255,209,203,.24),transparent 45%),
+ linear-gradient(90deg,rgba(255,255,255,.03),rgba(255,241,206,.14),rgba(255,255,255,.03));
+}
+html[data-tl-holiday-logo] .brand b{
+ color:#263d63;
+ background:linear-gradient(100deg,#166755 4%,#523c86 51%,#ab475c 98%);
+ background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+html[data-tl-holiday-logo] .hero{
+ background-image:
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='208' height='146' viewBox='0 0 208 146'%3E%3Cg fill='none' stroke='%23a4c9bf' stroke-width='1.6' stroke-linecap='round' opacity='.55'%3E%3Cpath d='M169 18v28m-14-14h28m-24-10 20 20m0-20-20 20M108 76v18m-9-9h18m-15-6 12 12m0-12-12 12'/%3E%3C/g%3E%3Cg fill='%23deb66d' opacity='.65'%3E%3Cpath d='m193 62 2.5 7.5 7.5 2.5-7.5 2.5-2.5 7.5-2.5-7.5-7.5-2.5 7.5-2.5zM83 27l1.5 5.5 5.5 1.5-5.5 1.5-1.5 5.5-1.5-5.5-5.5-1.5 5.5-1.5z'/%3E%3Ccircle cx='146' cy='101' r='2.5'/%3E%3Ccircle cx='199' cy='109' r='2'/%3E%3C/g%3E%3C/svg%3E"),
+ radial-gradient(ellipse at top right,rgba(254,237,194,.3),transparent 58%);
+ background-repeat:no-repeat;
+ background-size:208px 146px,100% 100%;background-position:top right,center;
+}
+html[data-tl-holiday-logo] .hero .signal{
+ background-image:radial-gradient(ellipse at top right,rgba(228,194,118,.2),transparent 72%),radial-gradient(ellipse at bottom left,rgba(94,182,150,.11),transparent 65%);
+}
+html[data-tl-holiday-logo] .eyebrow{color:#397565}
+html[data-tl-holiday-logo] footer{border-top-color:#ddb67873}
+@media(max-width:720px){html[data-tl-holiday-logo] .hero{background-size:112px 80px,100% 100%}}
+@media(prefers-reduced-motion:no-preference){
+ html[data-tl-holiday-logo] .top .brandmark{animation:tl-season-glow 6s ease-in-out infinite}
+ @keyframes tl-season-glow{0%,100%{filter:drop-shadow(0 0 0 transparent)}50%{filter:drop-shadow(0 0 4px #e9c574aa)}}
+}
