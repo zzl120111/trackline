@@ -37,3 +37,6 @@ html[data-tl-holiday-logo] footer{border-top-color:#ddb67873}
  html[data-tl-holiday-logo] .top .brandmark{animation:tl-season-glow 6s ease-in-out infinite}
  @keyframes tl-season-glow{0%,100%{filter:drop-shadow(0 0 0 transparent)}50%{filter:drop-shadow(0 0 4px #e9c574aa)}}
 }
+/* No hit testing, no layout change. Particles exist only when motion is enabled. */
+.tl-festival-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:1150;pointer-events:none;user-select:none;contain:strict;opacity:.8}
+@media(prefers-reduced-motion:reduce){.tl-festival-canvas{display:none!important}}

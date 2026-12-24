@@ -4,11 +4,12 @@ const active=now=>now>=START&&now<END;
 if(typeof module!=='undefined'&&module.exports)module.exports={active,START,END};
 if(typeof document==='undefined'||!document.documentElement||!document.head)return;
 const root=document.documentElement,base='https://zzl120111.github.io/trackline/',icon=base+'holiday-mark.svg?v=20261225-3';
-let timer,style,theme,originals=new Map(),marks=new Map();
+let timer,style,theme,effects,originals=new Map(),marks=new Map();
 function refresh(){
  const now=Date.now(),on=active(now);root.toggleAttribute('data-tl-holiday-logo',on);
  if(on){
- if(!theme){theme=document.createElement('link');theme.rel='stylesheet';theme.id='tl-holiday-theme';theme.href=base+'holiday-theme.css?v=20261225-1';document.head.append(theme)}
+ if(!effects){effects=document.createElement('script');effects.id='tl-holiday-effects';effects.src=base+'holiday-effects.js?v=20261225-1';effects.defer=true;document.head.append(effects)}
+ if(!theme){theme=document.createElement('link');theme.rel='stylesheet';theme.id='tl-holiday-theme';theme.href=base+'holiday-theme.css?v=20261225-2';document.head.append(theme)}
  if(!style){style=document.createElement('style');style.id='tl-holiday-logo-style';style.textContent='html[data-tl-holiday-logo] .brand .brandmark{content:url("'+icon+'") !important;object-fit:contain}';document.head.append(style)}
  for(const el of document.querySelectorAll('.brand .brandmark')){
   if(el.hasAttribute('data-tl-holiday-mark'))continue;

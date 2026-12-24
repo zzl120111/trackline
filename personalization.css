@@ -73,3 +73,10 @@
 @media(prefers-reduced-motion:reduce){.tl-personal-panel .tl-personal-motion input[type=checkbox]::after{transition:none}}
 
 .tl-custom-pointer{position:fixed;z-index:2147483647;pointer-events:none;width:32px;height:32px;transform:translate(-50%,-50%)}.tl-custom-pointer[hidden]{display:none!important}.tl-hide-toggle:disabled{opacity:.42;cursor:not-allowed!important}.tl-hide-row:has(input:disabled){opacity:.56}@media(pointer:coarse){.tl-custom-pointer{display:none!important}}
+
+.tl-festival-settings{display:none}html[data-tl-holiday-logo] .tl-festival-settings{display:block;border-top:1px solid var(--tl-p-border);padding-top:.3rem}
+.tl-spark-snow svg{animation:tl-snow-twirl .65s ease-out both}
+.tl-spark-fireworks svg{animation:tl-firework-pop .65s ease-out both}
+@keyframes tl-snow-twirl{from{transform:rotate(0)}to{transform:rotate(60deg)}}
+@keyframes tl-firework-pop{0%{transform:scale(.45) rotate(0);opacity:.9}55%{transform:scale(1.3) rotate(18deg);opacity:1}100%{transform:scale(1.6) rotate(24deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.tl-spark-snow svg,.tl-spark-fireworks svg{animation:none}}
