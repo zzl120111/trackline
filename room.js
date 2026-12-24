@@ -94,7 +94,7 @@ function calendar(){
  const dates=Array.from({length:monthDays()},(_,i)=>dateFmt(year,month,i+1));
  q('#days').innerHTML='<span></span>'.repeat(off)+dates.map((d,i)=>{
   const shown=dayEvents(d).filter(match).sort(status.order),n=shown.length+(d===D.date?1:0),s=status.info(d,today),press=d===selected&&!view,primary=status.kind(shown[0]?.kind);
-  return '<button type="button" data-day="'+d+'" class="day-'+s.level+(d===today?' today':'')+(n?' has-events':'')+'" aria-label="'+d+' · '+s.label+' · '+n+' 条"'+(d===today?' aria-current="date"':'')+' aria-pressed="'+press+'">'+(i+1)+(n?'<span class="dot'+(primary?' kind-'+primary:'')+'">'+n+'</span>':'')+'</button>';
+  return '<button type="button" data-day="'+d+'" class="day-'+s.level+(d===today?' today':'')+(n?' has-events':'')+'" aria-label="'+d+' · '+s.label+' · '+n+' 条"'+(d===today?' aria-current="date"':'')+' aria-pressed="'+press+'"><span class="cal-day-number">'+(i+1)+'</span><span class="cal-day-count'+(n?' dot'+(primary?' kind-'+primary:''):' cal-day-empty')+'" aria-hidden="true">'+(n?n:'')+'</span></button>';
  }).join('');
  const range=view?dates:[selected],items=range.flatMap(dayEvents).filter(match).sort((a,b)=>a.date.localeCompare(b.date)||status.order(a,b));
  q('#selected-date').textContent=view?q('#month').textContent+' · '+q('#event-view').selectedOptions[0].textContent:selected+' · '+status.info(selected,today).label;

@@ -1,0 +1,36 @@
+/* Calendar only: fixed seven-column calendar, no wrapping date/count into variable rows. */
+#calendar .calendar-head{align-items:end;gap:.7rem}
+#calendar .calendar-title{min-width:0}
+#calendar .calendar-title-row{display:flex;align-items:center;justify-content:flex-start;gap:.7rem;flex-wrap:wrap}
+#calendar .calendar-title-row h2{margin:.05rem 0}
+#calendar .calendar-title-row #today-local{min-height:2rem;padding:.28rem .7rem;font-size:.84rem;white-space:nowrap;border-radius:999px}
+#calendar .calendar-controls{display:grid;grid-template-columns:auto minmax(6.8rem,1fr) auto;align-items:center;column-gap:.5rem;min-width:0}
+#calendar .calendar-controls #month{text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:clamp(.88rem,2.7vw,1.17rem)}
+#calendar .calendar-controls button{white-space:nowrap;padding:.4rem .66rem;min-height:2.55rem}
+#calendar .week,#calendar #days{grid-template-columns:repeat(7,minmax(0,1fr));column-gap:.26rem;row-gap:.26rem}
+#calendar #days button{
+ display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:1.3rem 1.12rem;
+ place-content:center;place-items:center;gap:.18rem;
+ box-sizing:border-box;width:100%;min-width:0;height:3.5rem;min-height:3.5rem;max-height:3.5rem;
+ padding:.25rem .06rem;white-space:nowrap;overflow:hidden;line-height:1;font-variant-numeric:tabular-nums;
+}
+#calendar #days .cal-day-number{display:block;line-height:1.25;font-size:1.03rem;font-weight:650}
+#calendar #days .cal-day-count{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-width:1.12rem;height:1.05rem;font-size:.72rem;font-weight:750;line-height:1;padding:0 .15rem;margin:0;white-space:nowrap;border-radius:.5rem}
+#calendar #days .cal-day-empty{visibility:hidden}
+#calendar .calendar-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:.65rem 0}
+#calendar .calendar-filters label{display:flex;flex-direction:column;gap:.22rem;min-width:0;font-weight:650}
+#calendar .calendar-filters select{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+#calendar .event-legend{gap:.35rem;flex-wrap:wrap}
+@media(max-width:720px){
+ #calendar .calendar-head{align-items:stretch;gap:.65rem}
+ #calendar .calendar-title-row{justify-content:space-between}
+ #calendar .calendar-controls{width:100%;grid-template-columns:minmax(3.5rem,auto) minmax(0,1fr) minmax(3.5rem,auto);gap:.35rem}
+ #calendar .calendar-controls button{font-size:.86rem;min-height:2.3rem;padding:.36rem .55rem}
+ #calendar .cal-panel,#calendar .agenda{padding:clamp(.55rem,2.3vw,.9rem)}
+ #calendar .week,#calendar #days{column-gap:.22rem;row-gap:.28rem}
+ #calendar #days button{height:3.15rem;min-height:3.15rem;max-height:3.15rem;grid-template-rows:1.14rem 1rem;gap:.14rem;border-radius:.55rem}
+ #calendar #days .cal-day-number{font-size:.9rem}
+ #calendar #days .cal-day-count{font-size:.7rem;height:.99rem}
+ #calendar .calendar-layout{gap:.85rem}
+}
+@media(max-width:350px){#calendar .cal-panel{padding:.42rem}#calendar #days{gap:.18rem}#calendar #days button{height:2.85rem;min-height:2.85rem;max-height:2.85rem;grid-template-rows:1.05rem .9rem}#calendar #days .cal-day-number{font-size:.84rem}#calendar .calendar-controls{gap:.22rem}#calendar .calendar-controls button{min-height:2.2rem;padding:.28rem .38rem}}
