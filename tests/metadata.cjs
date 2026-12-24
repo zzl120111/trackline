@@ -32,3 +32,9 @@ assert.ok(meta.release('itzy','GOLD','Imaginary Friend').includes('open.spotify.
 for(const v of Object.values(data.artists)){if(!v.photo?.localPath)continue;assert.ok(fs.existsSync(v.photo.localPath));assert.ok(v.photo.licenseUrl.startsWith('https://creativecommons.org/')||(v.photo.license==='Public domain'&&v.photo.licenseUrl===v.photo.page&&v.photo.page.startsWith('https://commons.wikimedia.org/')||(v.photo.credit==='©Chapter-I'&&v.photo.license==='新闻稿图片使用许可（署名）'&&v.photo.permissionSource===v.photo.page&&['https://prtimes.com/main/html/rd/p/000003204.000064643.html','https://prtimes.com/main/html/rd/p/000003205.000064643.html'].includes(v.photo.page))));assert.ok(v.photo.localW>0&&v.photo.localH>0);}
 
 assert.ok(data.artists['artist-babyvox'].photo.license==='Public domain');
+// Existing source-backed facts stay in their authored profile; only the repeated metadata view is omitted.
+let dupView='';
+const rootMock={querySelector:()=>({insertAdjacentHTML:(_,html)=>dupView=html}),querySelectorAll:()=>[{textContent:'母团',nextElementSibling:{tagName:'DD',textContent:'ZE:A · 出处',querySelectorAll:()=>[{href:'https://world.kbs.co.kr/service/contents_view.htm?board_seq=236569&id=&lang=e&menu_cate=artist&page=108'}]}}]};
+const dupCtx=vm.createContext({URL,location:{pathname:'/trackline/artists/artist-zea-five.html'},window:{},document:{querySelector:()=>rootMock}});
+for(const p of ['metadata-data.js','metadata.js'])vm.runInContext(fs.readFileSync(p,'utf8'),dupCtx);
+assert.ok(!dupView.includes('<dt>母团</dt>'));assert.ok(dupView.includes('历史经纪公司'));

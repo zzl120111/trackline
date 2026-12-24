@@ -46,7 +46,11 @@
  if(typeof document.addEventListener==='function')document.addEventListener('error',event=>{const img=event.target;if(!img?.classList?.contains('release-cover-art'))return;const figure=img.closest('figure');if(!figure||figure.querySelector('.cover-load-note'))return;img.hidden=true;const note=document.createElement('p');note.className='muted cover-load-note';note.textContent='封面原图暂未加载，可打开下方原图来源链接查看。';figure.append(note);},true);
  const key=location.pathname.split('/').pop()?.replace(/\.html$/,'');
  const root=document.querySelector('main');
- if(root&&key&&db.artists){const x=has(db.artists,key);if(x){const q=root.querySelector('section');if(q)q.insertAdjacentHTML('afterend',view(x,'名称、应援与图片'));}}
+ if(root&&key&&db.artists){const x=has(db.artists,key);if(x){const q=root.querySelector('section');if(q){
+ const existing=Array.from(root.querySelectorAll?.('dt')??[]).map(dt=>{const dd=dt.nextElementSibling;if(!dd||dd.tagName!=='DD')return null;return [dt.textContent.trim(),dd.textContent.trim().replace(/\s*·\s*出处\s*$/,'').trim(),Array.from(dd.querySelectorAll('a[href]')).map(a=>a.href)]}).filter(Boolean);
+ const filtered=(x.fields??[]).filter(([label,value,source])=>!existing.some(([k,v,refs])=>k===label&&v===value&&refs.includes(source)));
+ const html=view({...x,fields:filtered},'名称、应援与图片');if(html)q.insertAdjacentHTML('afterend',html);
+ }}}
  window.TracklineMeta={
    entity:(kind,id)=>view(has(db.entities??{},kind+'-'+id),'名称、版本与封面'),
    release:(artist,title,track,version)=>{const exact=(x)=>!version?.ambiguous||x?.cover?.source===version?.release?.source||x?.editionSource===version?.release?.source;
