@@ -1397,7 +1397,17 @@
           "number": 1,
           "credit": "VIXX",
           "url": "https://music.apple.com/us/album/shangri-la/1523264405?i=1523264616&uo=4",
-          "routeId": "t49cf3dd44be9c9c7d2da"
+          "routeId": "t49cf3dd44be9c9c7d2da",
+          "lyricsReference": {
+            "provider": "JOOX",
+            "source": "https://www.joox.com/my-en/single/DVL1RaiKrPdnGQnPbeOYnQ%3D%3D",
+            "language": "韩语",
+            "themeZh": "以桃源境意象构建东方幻想与浪漫氛围。",
+            "themeSource": "https://music.bugs.co.kr/album/20097394",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-24"
+          }
         },
         {
           "title": "Into the Void",
@@ -2169,7 +2179,7 @@
           "routeId": "t2122e0df2e43f9d753f5"
         }
       ],
-      "editionNote": "Apple Music US 数字发行；非实体版；官方 storefront 独立核实曲数为1；iTunes catalog 声称 2",
+      "editionNote": "Apple Music US 数字发行；非实体版；官方 storefront 独立核实曲数为1；iTunes catalog 声称 2；Apple Music实际公开单曲页1首音频，API项目数2与实际1首不一致。",
       "rights": {
         "name": "℗ Victor Entertainment",
         "source": "https://music.apple.com/us/album/aruiteiru-single/1459071306?uo=4"
@@ -2182,7 +2192,9 @@
         "w": 100,
         "h": 100,
         "title": "Aruiteiru"
-      }
+      },
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/aruiteiru-single/1459071306"
     },
     {
       "title": "歩いている",
@@ -2864,8 +2876,10 @@
           "routeId": "t4e7f8234b47f200a28a3"
         }
       ],
-      "editionNote": "Apple Music 逐曲位音频核对；仅保留精确署名曲位或待核来源曲数，非整版。",
-      "routeId": "ef5d03859576237a059f1"
+      "editionNote": "Apple Music 逐曲位音频核对；仅保留精确署名曲位或待核来源曲数，非整版。；同版音频曲位及题名逐项核对；仅收录该署名的部分曲位。",
+      "routeId": "ef5d03859576237a059f1",
+      "catalogCount": 8,
+      "catalogCountSource": "https://music.apple.com/us/album/1600304362"
     }
   ],
   "routeHistory": [

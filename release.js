@@ -14,6 +14,12 @@ function contributors(tr){
  const rows=Array.isArray(tr?.verifiedContributors)?tr.verifiedContributors:[];
  return rows.filter(p=>/^(artist|member)-[a-z0-9-]+$/.test(p?.id??'')&&p.name&&out(p.source,'出处')&&out(p.identitySource,'身份出处')).map(p=>'<span class="verified-collaboration">'+esc(p.role||'合作艺人')+'：<a href="artists/'+esc(p.id)+'.html">'+esc(p.name)+'</a> · '+out(p.source,'出处')+' · '+out(p.identitySource,'身份出处')+'</span>').join(' · ');
 }
+// Lyrics references are optional metadata. Never render unverified full text or translations.
+function lyricsReference(track){
+ const d=track?.lyricsReference;
+ if(!d||d.status!=='source-only'||!d.provider||!out(d.source,'歌词来源'))return '';
+ return '<div class="panel details"><h2>歌词与中文译文</h2><p><strong>歌词来源：</strong>'+out(d.source,d.provider)+'</p>'+(d.language?'<p>歌词语言：'+esc(d.language)+'</p>':'')+(d.themeZh&&out(d.themeSource,'主题来源')?'<p><strong>中文主题摘要（非逐句译文）：</strong>'+esc(d.themeZh)+'</p><p>'+out(d.themeSource,'主题来源')+'</p>':'')+'<p class="muted">原文及简体中文全文译文尚未确认公开展示许可，暂不收录全文。</p></div>';
+}
 function trackList(tracks){
  const discs=new Map();
  tracks.forEach((r,n)=>{const disc=Number.isInteger(r.disc)&&r.disc>0?r.disc:1;if(!discs.has(disc))discs.set(disc,[]);discs.get(disc).push({r,n});});
@@ -54,7 +60,7 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  const norm=s=>String(s??'').normalize('NFKC').toLowerCase().trim(), ambiguous=d.releases.filter(r=>norm(r.title)===norm(x.title)).length>1;
  root.innerHTML='<p class="eyebrow">'+(track?'TRACK':'RELEASE')+'</p><h1>'+esc(title)+'</h1><p>'+(sourceCreditOnly?creditLink(d.artist):'<a href="artists/'+profileId+'.html">'+esc(d.artist)+'</a>')+' · '+esc(window.TracklineReleaseTypes?.[x.type]??'类型待核')+' · '+esc(x.date??'日期待核')+' · 发行署名：'+creditLink(x.credit)+'</p>'+
  (window.TracklineMeta?.release(key,x.title,track?.title,{release:x,track,ambiguous})??'')+
- (window.TracklineWorkIntro?.release(key,x,track,ti,window.TracklineReleaseTypes,esc,out)??'')+(track?(window.TracklineWorkIntro?.genre(track.routeId,'track',esc,out)??''):'')+
+ (window.TracklineWorkIntro?.release(key,x,track,ti,window.TracklineReleaseTypes,esc,out)??'')+(track?(window.TracklineWorkIntro?.genre(track.routeId,'track',esc,out)??'')+lyricsReference(track):'')+
  (track?'<p>Disc '+esc(track.disc??1)+' · 曲目 '+esc(track.number??(ti+1))+' · 曲目署名：'+creditLink(track.credit||x.credit,ti)+'</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(href)+'">'+esc(x.title)+'</a>'+(track.url?' · '+out(track.url,'原曲目页面'):'')+'</p>':'<p>'+(x.full?'该发行版本的曲目表':'仅列该艺人署名的曲目，不是整张唱片')+'</p>'+trackList(x.tracks))+
  (x.typeSource?'<p>'+out(x.typeSource,'发行类型出处')+'</p>':'')+
  (x.rights?.name?'<p>本版本录音版权署名：'+esc(x.rights.name)+(x.rights.licensee?' · 被授权方：'+esc(x.rights.licensee):'')+'</p>':'')+'<p>'+out(x.source,'原始发行资料')+'</p>';
