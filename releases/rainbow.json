@@ -60,12 +60,12 @@
       "routeId": "ef35c3f12ca47e320aef4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/11/71/5f/11715f8e-9fe6-8d3f-e56c-34fef99916e0/cover-_Gossip_Girl.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/11/71/5f/11715f8e-9fe6-8d3f-e56c-34fef99916e0/cover-_Gossip_Girl.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/gossip-girl-ep/1393943900",
+        "w": 600,
+        "h": 600,
         "title": "Gossip Girl",
-        "w": 100,
-        "h": 100,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "note": "同版同一原始资源；实解码更大图，已验证真实细节。浏览器展示引用。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1393943900&entity=song&country=us&limit=200"
@@ -1383,7 +1383,7 @@
         "name": "℗ 2011 Bridge Media,under license to Kakao M Corp.",
         "source": "https://music.apple.com/us/album/twinkle-twinkle-original-television-soundtrack-pt-1/1489571764"
       },
-      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "editionNote": "完整原声母版，Rainbow参与曲位为1；其他艺人署名与曲目按原发行保留，不归为本团作品。",
       "routeId": "e0ca9ad32db034441085c",
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1489571764&entity=song&country=us&limit=200",
@@ -1395,7 +1395,11 @@
         "h": 100,
         "title": "Twinkle Twinkle (Original Television Soundtrack), Pt. 1",
         "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+      },
+      "artistParticipationPositions": [
+        1
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/twinkle-twinkle-original-television-soundtrack-pt-1/1489571764"
     },
     {
       "title": "Sweet (From \"Rainbow Rose [Original Television Soundtrack], Pt. 2\")",
@@ -1502,7 +1506,7 @@
         "name": "℗ 2010 Music Design, under license to Dreamus",
         "source": "https://music.apple.com/us/album/call-of-the-country-original-soundtrack-part-1-ep/1754650191"
       },
-      "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
+      "editionNote": "完整原声母版，Rainbow参与曲位为1,4；其他艺人署名与曲目按原发行保留，不归为本团作品。",
       "routeId": "ea383472772828224ac8c",
       "catalogCount": 6,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1754650191&entity=song&country=us&limit=200",
@@ -1514,7 +1518,12 @@
         "h": 100,
         "title": "Call of the Country (Original Soundtrack) Part.1",
         "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+      },
+      "artistParticipationPositions": [
+        1,
+        4
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/call-of-the-country-original-soundtrack-part-1-ep/1754650191"
     }
   ],
   "routeHistory": [
