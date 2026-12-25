@@ -377,7 +377,16 @@
       "editionNote": "Spotify曲页面含整版10首明确署名曲序；仅列此人实际合作。",
       "routeId": "e08f507c580faf36bef6f",
       "catalogCount": 10,
-      "catalogCountSource": "https://music.apple.com/us/album/2022-winter-smtown-smcu-palace/1660716275?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/2022-winter-smtown-smcu-palace/1660716275?uo=4",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/56/45/fc/5645fc79-84fd-8d71-7a7d-38055c689ff6/KakaoTalk_Photo_2022-12-20-14-40-01.jpg/100x100bb.jpg",
+        "title": "2022 Winter SMTOWN : SMCU PALACE",
+        "source": "https://music.apple.com/us/album/2022-winter-smtown-smcu-palace/1660716275",
+        "w": 100,
+        "h": 100,
+        "note": "与既有member-nct-chenle.json同一平台精确发行ID、题名、所列曲位/盘号对应；已重新解码原封面，仅引用来源。"
+      }
     },
     {
       "title": "낭만닥터 김사부 3 (Original Soundtrack) Pt.3",
@@ -1210,6 +1219,96 @@
         "catalogCount": 2,
         "source": "https://music.apple.com/us/album/when-youre-on-the-blacklist-of-bullies-pt-1/1706792957"
       }
+    },
+    {
+      "title": "WITHOUT YOU",
+      "date": "2016-04-10",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/without-you-single/1101139429?uo=4",
+      "catalogCountSource": "https://music.apple.com/us/album/without-you-single/1101139429?uo=4",
+      "catalogCount": 2,
+      "full": true,
+      "credit": "NCT U",
+      "editionNote": "Apple Music 美国目录，同版曲位和逐曲元数据已核实；两个有独立署名名单的语言音轨；混合媒体标头3，不计视频。",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "WITHOUT YOU (Sung by JAEHYUN, DOYOUNG & TAEIL)",
+          "url": "https://music.apple.com/us/album/without-you-sung-by-jaehyun-doyoung-taeil/1101139429?i=1101139729&uo=4",
+          "credit": "NCT U",
+          "routeId": "t8692b71e2e9cc3243de4"
+        },
+        {
+          "disc": 1,
+          "number": 2,
+          "title": "WITHOUT YOU (Sung by KUN, JAEHYUN, DOYOUNG & TAEIL) [Chinese Version]",
+          "url": "https://music.apple.com/us/album/without-you-sung-by-kun-jaehyun-doyoung-taeil-chinese/1101139429?i=1101139730&uo=4",
+          "credit": "NCT U",
+          "routeId": "td43585a47af839396b33"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2016 SM Entertainment",
+        "source": "https://music.apple.com/us/album/without-you-single/1101139429?uo=4"
+      },
+      "routeId": "e53aab7fe7126479e1c7d"
+    },
+    {
+      "title": "School 2017, Pt. 4 (Original Televisoin Soundtrack)",
+      "date": "2017-08-07",
+      "type": "ost",
+      "source": "https://music.apple.com/us/album/school-2017-pt-4-original-televisoin-soundtrack-single/1268549189?uo=4",
+      "catalogCountSource": "https://music.apple.com/us/album/school-2017-pt-4-original-televisoin-soundtrack-single/1268549189?uo=4",
+      "catalogCount": 2,
+      "full": true,
+      "credit": "TAEIL, TAEYONG & DOYOUNG",
+      "editionNote": "Apple Music 美国目录，同版曲位和逐曲元数据已核实；合作或独立发行，保留原署名；不等同于完整生涯。",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Stay in My Life",
+          "url": "https://music.apple.com/us/album/stay-in-my-life/1268549189?i=1268549597&uo=4",
+          "credit": "TAEIL, TAEYONG & DOYOUNG",
+          "routeId": "t8dc085e2276009b731d5"
+        },
+        {
+          "disc": 1,
+          "number": 2,
+          "title": "Stay in My Life (Instrumental)",
+          "url": "https://music.apple.com/us/album/stay-in-my-life-instrumental/1268549189?i=1268549598&uo=4",
+          "credit": "TAEIL, TAEYONG & DOYOUNG",
+          "routeId": "t9826fc87ec7676bd0ad2"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2017 MUSIC&NEW",
+        "source": "https://music.apple.com/us/album/school-2017-pt-4-original-televisoin-soundtrack-single/1268549189?uo=4"
+      },
+      "routeId": "ec784de4a7ab839843325"
+    },
+    {
+      "title": "Timeless",
+      "date": "2018-01-12",
+      "type": "single",
+      "credit": "NCT U",
+      "source": "https://music.apple.com/us/album/timeless-single/1334494282",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.amazon.com/albums/B096Y825BB",
+      "full": false,
+      "editionNote": "NCT U母版2首；成员仅标明确演唱的第1位置。",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Timeless (Sung by JAEHYUN, DOYOUNG & TAEIL)",
+          "credit": "JAEHYUN, DOYOUNG & TAEIL",
+          "url": "https://music.apple.com/us/song/1334494533",
+          "routeId": "t2c300f6f2ffa029779c8"
+        }
+      ],
+      "routeId": "e00d2165f76859cc00e5c"
     }
   ],
   "routeHistory": []

@@ -55,15 +55,43 @@
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
       "routeId": "eeb0080e9d055d5de2b51",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/28/3a/8b283a10-46ec-fb86-b8d1-1ffc4d67f386/8809928959849_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/6844828720",
-        "w": 100,
-        "h": 100,
-        "title": "SKZ-REPLAY 2026 Pt.2"
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c3e9d7a6f66a31b4697d0a90",
+        "title": "SKZ-REPLAY 2026 Pt.2",
+        "source": "https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "catalogCount": 21,
       "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=15675595"
+    },
+    {
+      "title": "Strange Muse",
+      "date": "2026-10-19",
+      "type": "ep",
+      "source": "https://www.melon.com/album/detail.htm?albumId=14801628",
+      "catalogCount": 6,
+      "catalogCountSource": "https://nmixx.jype.com/discography/vmgvjirm",
+      "full": false,
+      "credit": "NMIXX",
+      "editionNote": "仅收团体发行中官方明确成员分组参与的曲位，母版曲数 6；不是个人完整发行。",
+      "tracks": [
+        {
+          "title": "Hot ’n Unbothered (SULLYOON, BAE)",
+          "credit": "SULLYOON & BAE",
+          "disc": 1,
+          "number": 5,
+          "url": "https://www.melon.com/song/detail.htm?songId=603442248",
+          "spotify_source": "https://open.spotify.com/track/1RMcCdYxkB7V1a2AuFu3B8",
+          "spotify_credit": [
+            "NMIXX"
+          ],
+          "spotify_title": "Hot 'n Unbothered (SULLYOON, BAE)",
+          "routeId": "t4ffd0f4ed4127f308e86"
+        }
+      ],
+      "routeId": "e3bb27cec91b7981b40af"
     }
   ],
   "routeHistory": []

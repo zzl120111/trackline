@@ -232,7 +232,16 @@
       "routeId": "e5e9b8e4566b8ee604cb5",
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/steady-the-1st-mini-album/1766692130",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/115/88/016/11588016_20240924115426_500.jpg?a99516557288d3e11592a569828b3ae6",
+        "title": "Steady - The 1st Mini Album",
+        "source": "https://www.melon.com/album/detail.htm?albumId=11588016",
+        "w": 500,
+        "h": 500,
+        "note": "官方平台同一发行ID和题名、已核曲数/曲位；原始专辑og:image已真实解码。仅来源引用，不缓存。"
+      }
     },
     {
       "title": "WISHFUL",
@@ -368,7 +377,7 @@
       "title": "iScreaM Vol.34 : Steady Remix",
       "date": "2024-12-10",
       "type": "remix",
-      "source": "https://www.melon.com/album/detail.htm?albumId=11662110",
+      "source": "https://music.apple.com/us/album/iscream-vol-34-steady-remix-single/1781258938",
       "typeSource": "https://www.melon.com/album/detail.htm?albumId=11662110",
       "credit": "NCT WISH",
       "full": true,
@@ -378,7 +387,7 @@
           "credit": "NCT WISH, Snail's House",
           "disc": 1,
           "number": 1,
-          "url": "https://www.melon.com/album/detail.htm?albumId=11662110",
+          "url": "https://music.apple.com/us/song/1781258939",
           "routeId": "te5ab43711ee25d203ef5"
         },
         {
@@ -392,7 +401,18 @@
       ],
       "routeId": "ee33ee7c3b867bf91bc39",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/iscream-vol-34-steady-remix-single/1781258938"
+      "catalogCountSource": "https://music.apple.com/us/album/iscream-vol-34-steady-remix-single/1781258938",
+      "additionalSource": "https://www.melon.com/album/detail.htm?albumId=11662110",
+      "editionNote": "Apple美国版实际列2个音频曲位；Melon韩国同一混音曲仅列1个曲位，为地区来源差异，不另重复计录音。类型由原发行来源确认。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/d4/68/51d46878-3a30-2e45-894d-99a9f6418464/iScreaM_Vol.34_-_Steady_Remix.jpg/100x100bb.jpg",
+        "title": "iScreaM Vol.34 : Steady Remix",
+        "source": "https://music.apple.com/us/album/iscream-vol-34-steady-remix-single/1781258938",
+        "w": 100,
+        "h": 100,
+        "note": "Apple精确ID 1781258938：题名、2曲、盘序、曲名全匹配。Apple两曲统一艺人NCT WISH；原Melon一曲明确另列Snail’s House为混音艺人、SM发行说明确认。仅显示两曲版来源原封面，实际解码。"
+      }
     },
     {
       "title": "Miracle",
@@ -419,7 +439,16 @@
         "source": "https://music.apple.com/us/album/miracle-single/1790781287?uo=4"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/miracle-single/1790781287"
+      "catalogCountSource": "https://music.apple.com/us/album/miracle-single/1790781287",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/9f/41/d89f41ee-20b7-4908-e829-c8f73e2177c3/888735951206.png/100x100bb.jpg",
+        "title": "Miracle",
+        "source": "https://music.apple.com/us/album/miracle-single/1790781287?uo=4",
+        "w": 100,
+        "h": 100,
+        "note": "独立Apple记录 1790781287 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+      }
     },
     {
       "title": "Make You Shine (English Version)",
@@ -579,7 +608,12 @@
           "number": 6,
           "url": "https://open.spotify.com/album/1tNgwDohccU3bCwaylqOQ0",
           "note": "采样／借用Chris Brown《With You》，非整曲翻唱。",
-          "routeId": "td92d8c171724c36e3841"
+          "routeId": "td92d8c171724c36e3841",
+          "originalArtist": "Chris Brown",
+          "originalTitle": "With You",
+          "version": "sampling",
+          "versionNote": "厂牌介绍明确采样Chris Brown《With You》；不是完整翻唱。",
+          "versionSource": "https://music.bugs.co.kr/album/4125123"
         },
         {
           "title": "Reel-ationship",
@@ -1077,7 +1111,16 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.melon.com/album/detail.htm?albumId=14582521",
-          "routeId": "t081b082edee46bf9b19a"
+          "routeId": "t081b082edee46bf9b19a",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6509528",
+            "themeZh": "围绕心动对象展开好奇与试探，呈现年轻人探索情感的心情。",
+            "themeSource": "https://music.bugs.co.kr/album/4155735",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         },
         {
           "title": "We Own This Street",
@@ -1117,7 +1160,12 @@
           "disc": 1,
           "number": 6,
           "url": "https://www.melon.com/album/detail.htm?albumId=14582521",
-          "routeId": "tf2f3a60f77c0690ad497"
+          "routeId": "tf2f3a60f77c0690ad497",
+          "originalArtist": "Carpenters",
+          "originalTitle": "(They Long to Be) Close to You",
+          "version": "sampling",
+          "versionNote": "厂牌发行介绍明确使用Carpenters 1970年录音作品元素；并非整曲翻唱。",
+          "versionSource": "https://music.bugs.co.kr/album/4155735"
         }
       ],
       "routeId": "e8683e55a9947a43c57af",
@@ -1127,7 +1175,16 @@
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/i-spy-the-4th-mini-album-ep/6816842802?uo=4",
-      "editionNote": "该指定发行的实际音频曲数及曲序已与来源核对；非全生涯。"
+      "editionNote": "该指定发行的实际音频曲数及曲序已与来源核对；非全生涯。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/f3/e8/4cf3e846-90a3-a703-b73a-433e82f9ffa5/888735957147.png/100x100bb.jpg",
+        "title": "I SPY - The 4th Mini Album",
+        "source": "https://music.apple.com/us/album/i-spy-the-4th-mini-album-ep/6816842802?uo=4",
+        "w": 100,
+        "h": 100,
+        "note": "独立Apple记录 6816842802 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+      }
     },
     {
       "title": "Songbird",

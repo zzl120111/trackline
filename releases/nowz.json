@@ -72,7 +72,16 @@
           "number": 1,
           "url": "https://music.apple.com/kr/album/rainy-day-2024-remake-ver-single/1757391216?uo=4",
           "versionNote": "翻唱：BEAST 原曲；2024年NOWADAYS重制版本",
-          "routeId": "tb909306e91127c255f78"
+          "routeId": "tb909306e91127c255f78",
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/6252837",
+            "themeZh": "以细雨意象和感伤的氛围呈现过往感情带来的怀念。",
+            "themeSource": "https://music.bugs.co.kr/album/4104381",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          }
         }
       ],
       "editionNote": "BEAST《비가 오는 날엔》重唱；原团名NOWADAYS，现平台归档于NOWZ。",
@@ -228,13 +237,13 @@
         "source": "https://music.apple.com/kr/album/fly-to-the-youth-feat-yuqi-chinese-ver/1819844655?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/98/12/e698124c-db95-154f-4da1-7c530492ec05/cover_KM0022986_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/kr/album/fly-to-the-youth-feat-yuqi-chinese-ver/1819844655?uo=4",
-        "w": 100,
-        "h": 100,
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c70944bb545eaf0127022cf",
         "title": "Fly to the youth (feat. YUQI) (Chinese Ver.)",
-        "note": "实际解码原版封面，仅浏览器展示缓存"
+        "source": "https://open.spotify.com/album/3oA4Nfb6iRMNtb0AAeo9WT",
+        "w": 300,
+        "h": 300,
+        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
       },
       "routeId": "e30544e6d4104941db9b6"
     },

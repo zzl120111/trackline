@@ -632,13 +632,13 @@
       }
     },
     {
-      "title": "Thumbs Up (US streaming edition)",
+      "title": "Thumbs Up（韩国4曲版）",
       "date": "2019-12-30",
       "type": "single-album",
-      "source": "https://music.apple.com/us/album/thumbs-up-ep/1492897659?uo=4",
-      "typeSource": "https://music.apple.com/us/album/thumbs-up-ep/1492897659?uo=4",
+      "source": "https://music.bugs.co.kr/album/20297857",
+      "typeSource": "https://music.bugs.co.kr/album/20297857",
       "credit": "MOMOLAND",
-      "full": false,
+      "full": true,
       "tracks": [
         {
           "title": "Thumbs Up",
@@ -663,24 +663,26 @@
           "number": 3,
           "url": "https://music.bugs.co.kr/album/20297857",
           "routeId": "t61c3844123260e12c06e"
+        },
+        {
+          "disc": 1,
+          "number": 4,
+          "title": "Inst.",
+          "credit": "MOMOLAND",
+          "url": "https://music.bugs.co.kr/track/31797737",
+          "routeId": "tf69d4c88758338702028"
         }
       ],
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "editionNote": "韩国Bugs与数字发行目录各列四个曲位，补入原缺的第4位伴奏；美区Apple API总数仍为4、实际返回3个（缺第2位），Spotify是另一组三曲序号。旧版本ID保留，不混版。",
       "rights": {
-        "name": "℗ 2019 (주)엠엘디엔터테인먼트(MLD ENTERTAINMENT), (주) 카카오 M(Kakao M Corp.),under license to Kakao M Corp.",
-        "source": "https://music.apple.com/us/album/thumbs-up-ep/1492897659?uo=4"
-      },
-      "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6c/03/5a/6c035afe-f44e-6447-da74-1d272e531cb9/cover_-.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/thumbs-up-ep/1492897659?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Thumbs Up (US streaming edition)"
+        "name": "策划／发行署名：MLD Entertainment、Kakao Entertainment（Bugs该版）",
+        "source": "https://music.bugs.co.kr/album/20297857"
       },
       "routeId": "efa952847391bcc87bd7c",
       "catalogCount": 4,
-      "catalogCountSource": "https://music.apple.com/us/album/thumbs-up-ep/1492897659"
+      "catalogCountSource": "https://music.bugs.co.kr/album/20297857",
+      "country": "KR",
+      "additionalSource": "https://www.eruce.com/store/album/thumbs-up-single-momoland-qdr19449oj/"
     },
     {
       "title": "Tiki Taka",
@@ -1432,6 +1434,44 @@
       "catalogCountSource": "https://music.apple.com/jp/album/im-so-hot-ep/1458445359",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "e7e9e8fdee2ecda5e90cb"
+    },
+    {
+      "title": "Thumbs Up (Spotify 3曲版)",
+      "date": "2019-12-30",
+      "type": "single-album",
+      "country": "US",
+      "source": "https://open.spotify.com/album/6MXn7TTeSnLuF179cWlm4F",
+      "catalogCount": 3,
+      "catalogCountSource": "https://open.spotify.com/album/6MXn7TTeSnLuF179cWlm4F",
+      "full": true,
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Thumbs Up",
+          "credit": "MOMOLAND",
+          "url": "https://open.spotify.com/track/2X1zCTkwxQRMkloiVlQ55e",
+          "routeId": "teda5118a37ffc3600862"
+        },
+        {
+          "disc": 1,
+          "number": 2,
+          "title": "Thumbs Up (S2 & SJ Remix Ver.)",
+          "credit": "MOMOLAND",
+          "url": "https://open.spotify.com/track/2w0QrUJDc4CYR1ZwBEJMkW",
+          "routeId": "tff37b719ef1cc21e5ddf"
+        },
+        {
+          "disc": 1,
+          "number": 3,
+          "title": "Inst.",
+          "credit": "MOMOLAND",
+          "url": "https://open.spotify.com/track/3PRAbg5yjO15Kzc5PTkx3g",
+          "routeId": "tb012865932bc7094450f"
+        }
+      ],
+      "editionNote": "Spotify三轨，Qobuz同版为3曲；Apple当前公开同ID显示3曲，与旧美国区数据4曲标注冲突。韩国Bugs四轨含英文原曲，不能混为一版。",
+      "routeId": "e5445fd8d08e9dce3c9cc"
     }
   ],
   "routeHistory": [

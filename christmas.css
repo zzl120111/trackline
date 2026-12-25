@@ -8,7 +8,13 @@
 #tl-christmas-dialog:not([open]){display:none}
 #tl-christmas-dialog::backdrop{background:#14213f99;backdrop-filter:blur(2px)}
 .tl-gift-card{position:relative;padding:1.4rem clamp(.9rem,4vw,1.6rem) 1.6rem;overflow:hidden;background:radial-gradient(ellipse at 50% 0,#39756888,transparent 67%),linear-gradient(145deg,#182b42,#173d3a 60%,#302542)}
-.tl-gift-close{position:absolute;right:.65rem;top:.6rem;z-index:4;background:#ffffff16;color:#fff;border:1px solid #ffefd455;border-radius:100%;width:2rem;height:2rem;cursor:pointer;font-size:1.35rem;line-height:1}
+/* 30px circular ornament inside a 44px accessible touch target; reset global button sizing. */
+#tl-christmas-dialog .tl-gift-close{position:absolute;right:6px;top:6px;z-index:4;display:grid;place-items:center;box-sizing:border-box;width:44px;height:44px;min-width:44px;min-height:44px;max-width:44px;max-height:44px;padding:0;margin:0;border:0;border-radius:50%;background:transparent;color:#ffe9bc;cursor:pointer;line-height:1;font-size:0;box-shadow:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#tl-christmas-dialog .tl-gift-close::before{content:"";position:absolute;inset:7px;box-sizing:border-box;border:1px solid #f5d19b55;border-radius:50%;background:#f5d19b14}
+#tl-christmas-dialog .tl-gift-close svg{position:relative;display:block;width:15px;height:15px;pointer-events:none}
+@media(hover:hover){#tl-christmas-dialog .tl-gift-close:hover::before{background:#f5d19b26;border-color:#f5d19b99}}
+#tl-christmas-dialog .tl-gift-close:active::before{background:#f5d19b38}
+#tl-christmas-dialog .tl-gift-close:focus-visible{outline:2px solid #ffe5ad;outline-offset:-4px}
 .tl-gift-kicker{margin:.15rem 0 .45rem;color:#f5d19b;font-size:.68rem;font-weight:800;letter-spacing:.23em}
 #tl-christmas-dialog h2{margin:.1rem 0 .4rem;color:#fff4dd;font-size:clamp(1.45rem,5vw,2.1rem);letter-spacing:.025em}
 .tl-gift-sub{font-size:.88rem;color:#e0e9e0;margin:.25rem auto;line-height:1.5}

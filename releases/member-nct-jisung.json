@@ -25,7 +25,16 @@
       "editionNote": "该艺人／目录仅收录已核实的实际曲位；原指定发行共10首音频，已确认1个位置，未收录其余曲位。非全生涯。",
       "routeId": "e6594bbd5b0c004b9252d",
       "catalogCount": 10,
-      "catalogCountSource": "https://open.spotify.com/album/3dn2in6doTc6zfA0G2UFDZ"
+      "catalogCountSource": "https://open.spotify.com/album/3dn2in6doTc6zfA0G2UFDZ",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0226b7dce0a74da7f7f6c7f193",
+        "title": "2021 Winter SMTOWN : SMCU EXPRESS",
+        "source": "https://open.spotify.com/album/3dn2in6doTc6zfA0G2UFDZ",
+        "w": 300,
+        "h": 300,
+        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+      }
     },
     {
       "title": "Crash2, Pt. 1 (Original Soundtrack)",
@@ -70,6 +79,50 @@
       "routeId": "eb8b2c93deda2a6bd4377",
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=6823535042"
+    },
+    {
+      "title": "Beat It Up",
+      "date": "2025-11-17",
+      "type": "ep",
+      "source": "https://music.apple.com/us/album/beat-it-up-ep/1849135853",
+      "catalogCount": 6,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=12316145",
+      "full": false,
+      "credit": "NCT DREAM",
+      "editionNote": "仅收团体发行中官方明确成员分组参与的曲位，母版曲数 6；不是个人完整发行。",
+      "tracks": [
+        {
+          "title": "Tempo",
+          "number": 5,
+          "disc": 1,
+          "credit": "MARK, JENO, JAEMIN & JISUNG",
+          "url": "https://music.apple.com/us/album/tempo/1849135853",
+          "routeId": "t6962d5888bfa880fa9a0"
+        }
+      ],
+      "routeId": "ed39d85098f84d7cf464f"
+    },
+    {
+      "title": "Beatbox - The 2nd Album Repackage",
+      "date": "2022-05-30",
+      "type": "album",
+      "source": "https://music.apple.com/us/album/beatbox-the-2nd-album-repackage/1625246620?uo=4",
+      "catalogCount": 15,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=10969893",
+      "full": false,
+      "credit": "NCT DREAM",
+      "editionNote": "仅收团体发行中官方明确成员分组参与的曲位，母版曲数 15；不是个人完整发行。",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 10,
+          "title": "Saturday Drip",
+          "url": "https://music.apple.com/us/album/saturday-drip/1625246620?i=1625246631&uo=4",
+          "credit": "MARK, JENO, JAEMIN & JISUNG",
+          "routeId": "t8db8f877d24f1200ed93"
+        }
+      ],
+      "routeId": "e4815f4c83f7bb4c1896c"
     }
   ],
   "routeHistory": []
