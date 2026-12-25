@@ -45,5 +45,6 @@ else fetch('entities/'+kind+'-'+id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok
  }else{
   body='<p>'+artist(x)+' · '+esc(x.date)+' · '+esc(x.count)+' 首</p><div class="panel board"><h2>发行资料</h2><p>'+esc(x.rights)+'</p><p>'+link(x.url,'原始发行页面')+'</p>'+(Object.keys(x.links).length?'<h3>本站已接通的曲目</h3><ul>'+paths(x.links,'song')+'</ul>':'<p>本站暂未接入本专辑曲目页。</p>')+'</div>';
  }
- host.innerHTML='<p class="eyebrow">'+({song:'SONG',credit:'ARTIST CREDIT',album:'ALBUM'}[kind])+'</p><h1>'+esc(displayTitle)+'</h1>'+ (window.TracklineMeta?.entity(kind,id)??'')+ (kind==='credit'?'':(window.TracklineWorkIntro?.entity(kind,id,x,esc,link)??''))+(kind==='song'?(window.TracklineWorkIntro?.genre(id,'song',esc,link)??''):'') +body;
+ host.innerHTML='<p class="eyebrow">'+({song:'SONG',credit:'ARTIST CREDIT',album:'ALBUM'}[kind])+'</p><h1>'+esc(displayTitle)+'</h1>'+ (window.TracklineMeta?.entity(kind,id)??'')+ (kind==='credit'?'':(window.TracklineWorkIntro?.entity(kind,id,x,esc,link)??''))+(kind==='song'?'<div class="panel details" data-trackline-genre><h2>曲风</h2><p class="muted">正在读取曲风资料…</p></div>':'') +body;
+ if(kind==='song')window.TracklineWorkIntro?.drawGenre?.(host,id,'song',esc,link);
 }).catch(()=>{host.innerHTML='<p>暂时读取不到这份资料。<a href="charts.html">返回分榜</a></p>'});

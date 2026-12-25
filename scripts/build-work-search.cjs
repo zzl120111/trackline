@@ -39,4 +39,4 @@ fs.writeFileSync(path.join(root,'artists','work-index.json'),JSON.stringify(inde
 console.log('Indexed '+index.length+' verified work routes.');
 // Only the staged Pages artifact needs a new shared-script URL, preventing stale browser cache.
 // Leave source HTML unchanged when catalog jobs build indexes in their worktrees.
-if(path.basename(path.resolve(root))==='public'){console.log('Holiday brand cache version:',require('./build-holiday-cache.cjs').refresh(root));}
+if(path.basename(path.resolve(root))==='public'){require('./build-genre-shards.cjs').build(root);console.log('Holiday brand cache version:',require('./build-holiday-cache.cjs').refresh(root));}

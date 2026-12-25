@@ -27,11 +27,24 @@ function entity(kind,id,x,esc,out){
  :'《'+x.title+'》在已收录资料中署名 '+artist(x.artist)+'。'+(names.length?'核实的发行关联：'+names.map(n=>'《'+n+'》').join('、')+'。':rank?'例如，'+rank.platform+' 的 '+rank.period+' 记录中列第 '+rank.rank+' 名。':'目前只核实了当前页面所列的署名。');
  return display(note,f,esc,out);
 }
-function genre(id,kind,esc,out){
+function genre(id,kind,esc,out,record){
  const db=window.TracklineSongGenres??{}, map=kind==='track'?db.tracks:db.songs;
- const data=map&&db.records?.[map[id]];
+ const data=record??(map&&db.records?.[map[id]]);
  const valid=data&&typeof data.primary==='string'&&data.primary.trim()&&typeof data.source==='string'&&/^https:\/\//.test(data.source);
  return '<div class="panel details"><h2>曲风</h2>'+(valid?'<p><strong>'+(data.kind==='platform-category'?'平台分类：':'主要曲风：')+'</strong>'+esc(data.primary)+'</p>'+((data.secondary??[]).length?'<p><strong>融合／补充风格：</strong>'+data.secondary.map(esc).join('、')+'</p>':'')+(data.kind==='platform-category'?'<p class="muted">具体曲风待核；平台分类不等同于录音的细分音乐风格。</p>':'')+(data.note?'<p class="muted">'+esc(data.note)+'</p>':'')+'<p>'+out(data.source,'曲风出处')+'</p>':'<p class="muted">待核：尚无足够的该录音曲风证据，暂不推断。</p>')+'</div>';
 }
-window.TracklineWorkIntro={release,entity,genre};
+function drawGenre(root,id,kind,esc,out){
+ const placeholder=root.querySelector?.('[data-trackline-genre]');
+ if(!placeholder)return;
+ if(window.TracklineSongGenres){placeholder.outerHTML=genre(id,kind,esc,out);return;}
+ const prefix=id.replace(/^t(?=[0-9a-f]{20}$)/,'').slice(0,2).toLowerCase();
+ const name=kind+'-'+(/^[0-9a-f]{2}$/.test(prefix)?prefix:'other');
+ fetch('genre-shards/'+name+'.json',{cache:'no-cache'}).then(r=>{
+  // A missing bucket means no matching genre records.
+  if(r.status===404)return {};if(!r.ok)throw Error('Genre');return r.json();
+ }).then(rows=>{placeholder.outerHTML=genre(id,kind,esc,out,rows[id]);}).catch(()=>{
+  placeholder.innerHTML='<h2>曲风</h2><p class="muted">曲风资料暂时无法读取，请稍后刷新重试。</p>';
+ });
+}
+window.TracklineWorkIntro={release,entity,genre,drawGenre};
 })();

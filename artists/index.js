@@ -65,7 +65,7 @@ const sort=window.TracklineDirectorySort=(()=>{
    if(ac[0]!==bc[0])return ac[0]-bc[0];
    if(ac[1]!==bc[1])return ac[1]-bc[1];
   }
-  const ak=nameKey(a),bk=nameKey(b);
+  const ak=a.directoryNameKey??(a.directoryNameKey=nameKey(a)),bk=b.directoryNameKey??(b.directoryNameKey=nameKey(b));
   return ak[0]-bk[0]||collator.compare(ak[1],bk[1]);
  }
  function ordered(rows,mode,hasQuery){
@@ -91,20 +91,45 @@ const sortBox=q('#directory-sort');sortBox.value=params.get('sort')==='generatio
 q('#record-type').addEventListener('change',applyQuery);
 q('#generation').addEventListener('change',applyQuery);
 const workSearch=window.TracklineWorkSearch;
-let workRows=null, workRequest=null, workError=false;
-function ensureWorks(){
- if(!workSearch||workRows||workRequest||workError)return;
- workRequest=fetch('work-index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('work index');return r.json();})
-  .then(x=>{workRows=workSearch.prepare(x);}).catch(()=>{workError=true;}).finally(()=>{workRequest=null;show();});
+let workRows=null,workRequest=null,workError=false,worker,workKey='',currentResults=null,sequence=0,latestFallback=null,workerDisabled=false;
+// Load/search the large works catalog off-thread. Keep the synchronous fallback for
+// environments without Worker and never allow an old query to replace a newer one.
+const scriptVersion=document.currentScript?.src?.split('?')[1]??'v=1';
+function requestWorks(term,scope){
+ const key=JSON.stringify([term,scope]);
+ if(key===workKey&&(workRequest||currentResults||workError))return;
+ workKey=key;currentResults=null;workError=false;
+ const request=++sequence;
+ workRequest=request;
+ const finish=results=>{if(request!==sequence)return;workRequest=null;currentResults=results;workError=!results;show();};
+ async function prepareInChunks(items){
+  const rows=[];
+  for(let i=0;i<items.length;i+=500){rows.push(...workSearch.prepare(items.slice(i,i+500)));if(i+500<items.length)await new Promise(resolve=>setTimeout(resolve,0));}
+  return rows;
+ }
+ function fallback(){
+  if(!workRows)workRows=fetch('work-index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('work index');return r.json()}).then(prepareInChunks);
+  workRows.then(rows=>{if(request===sequence)finish(workSearch.search(rows,term,scope));}).catch(()=>finish(null));
+ }
+ latestFallback=fallback;
+ if(workerDisabled||typeof Worker!=='function'){fallback();return;}
+ try{
+  if(!worker){
+   worker=new Worker('work-search-worker.js?'+scriptVersion);
+   worker.onmessage=({data})=>{if(data.request!==sequence)return;workRequest=null;currentResults=data.results??null;workError=Boolean(data.error);show();};
+   worker.onerror=()=>{workerDisabled=true;worker?.terminate();worker=null;latestFallback?.();};
+  }
+  worker.postMessage({request,term,scope});
+ }catch{fallback();}
 }
 function show(){const t=q('#term').value, gen=q('#generation').value, scope=q('#record-type').value, onlyWorks=scope==='song'||scope==='album', worksEnabled=Boolean(workSearch&&(onlyWorks||(!scope&&!gen&&t.trim())));
-if(worksEnabled)ensureWorks();
+if(worksEnabled)requestWorks(t,onlyWorks?scope:'');
 const {matches:people,suggested}=onlyWorks?{matches:[],suggested:false}:search.search(a,t,{generation:gen,scope});
-const works=worksEnabled&&workRows?workSearch.search(workRows,t,onlyWorks?scope:''):[];
+const works=worksEnabled?(currentResults??[]):[];
 const workResults=works.map(x=>({...x,directoryCategory:groupCategories.get(x.artistKey)||[1,0]}));
 const list=sort.ordered([...people,...workResults],sortBox.value,Boolean(t.trim()));
 const pages=Math.max(1,Math.ceil(list.length/12));page=Math.min(pages,Math.max(1,page));
 q('#cards').innerHTML=list.slice((page-1)*12,page*12).map(x=>'<article class="panel artist-card"><strong><a href="'+esc(x.href??(x.id+'.html'))+'">'+esc(x.name)+'</a></strong><div class="muted">'+esc(x.meta)+'</div>'+(x.matchReason?'<div><small>关联字/词：'+esc(x.matchReason.term)+' <span class="muted">（'+esc(x.matchReason.label)+'）</span></small></div>':'')+'<small>'+esc(x.status)+'</small></article>').join('');
-q('#count').textContent=(suggested&&!works.length?'没有精确结果，以下是近似拼写：':'')+list.length+(worksEnabled?' 条结果':' 份档案')+(worksEnabled&&!workRows?(workError?'，作品索引暂时不可用。':'，正在查找歌曲及发行…'):!list.length?'，可换一种拼法或清除筛选。':'');q('#page').textContent=page+' / '+pages;q('#prev').disabled=page<=1;q('#next').disabled=page>=pages;
+q('#count').textContent=(suggested&&!works.length?'没有精确结果，以下是近似拼写：':'')+list.length+(worksEnabled?' 条结果':' 份档案')+(worksEnabled&&!currentResults?(workError?'，作品索引暂时不可用。':'，正在查找歌曲及发行…'):!list.length?'，可换一种拼法或清除筛选。':'');q('#page').textContent=page+' / '+pages;q('#prev').disabled=page<=1;q('#next').disabled=page>=pages;
 history.replaceState(null,'','?'+new URLSearchParams({q:q('#term').value,page:String(page),...(gen?{gen}:{}),...(scope?{type:scope}:{}),...(sortBox.value==='generation'?{sort:'generation'}:{})}).toString())}
 q('#directory-search').addEventListener('submit',e=>{e.preventDefault();if(!composing)applyQuery()});q('#prev').onclick=()=>{page--;show()};q('#next').onclick=()=>{page++;show()};show();

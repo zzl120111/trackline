@@ -89,3 +89,17 @@ footer{border-top-color:var(--tl-rule)}
   .top {flex-wrap:wrap}
   .top nav {order:3;width:100%;justify-content:space-between;gap:.55rem}
 }
+
+/* Profile desktop layout, including older member pages without .artist-profile.
+   Short sources must not reserve half of a row next to a long archive. Keep
+   each section in document order and use the extra width inside paired facts. */
+@media(min-width:1200px){
+  main.artist-profile:not(:has(>#event-detail,>#activity-detail,>#bighit)),main#main:has(>section.artist-card>h1):has(>section.artist-card>dl){display:grid;grid-template-columns:minmax(0,1fr);gap:.8rem}
+  main.artist-profile:not(:has(>#event-detail,>#activity-detail,>#bighit))>section,main#main:has(>section.artist-card>h1):has(>section.artist-card>dl)>section{grid-column:1/-1;min-width:0;margin:0;max-width:none}
+  main.artist-profile:not(:has(>#event-detail,>#activity-detail,>#bighit))>.artist-card>dl,main#main:has(>section.artist-card>h1):has(>section.artist-card>dl)>.artist-card>dl{
+    grid-template-columns:minmax(7rem,.46fr) minmax(0,1fr) minmax(7rem,.46fr) minmax(0,1fr);
+    gap:.45rem .75rem;align-items:start;
+  }
+  main.artist-profile:not(:has(>#event-detail,>#activity-detail,>#bighit))>.artist-card>dl>:is(dt,dd),main#main:has(>section.artist-card>h1):has(>section.artist-card>dl)>.artist-card>dl>:is(dt,dd){min-width:0;overflow-wrap:anywhere}
+  main.artist-profile:not(:has(>#event-detail,>#activity-detail,>#bighit))>.artist-card>dl>dt:nth-child(4n+3),main#main:has(>section.artist-card>h1):has(>section.artist-card>dl)>.artist-card>dl>dt:nth-child(4n+3){padding-inline-start:.65rem;border-inline-start:1px solid var(--line)}
+}
