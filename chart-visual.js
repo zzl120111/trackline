@@ -15,7 +15,7 @@
     const signed = new Map(), changes = [0,0,0,0,0,0];
     const base = chart.rows.filter(r => goodRank(r.rank));
     const ranked = rows.filter(r => goodRank(r.rank));
-    const validMovement = chart.movement === true && chart.referenceOnly !== true;
+    const validMovement = chart.movement === true && (chart.referenceOnly !== true || chart.rows.some(r=>r.raw_movement && (Number.isSafeInteger(r.delta)||r.movement||r.officialDirection))); 
     let anonymous = 0;
     for (const r of ranked) {
       const raw = String(r.artist ?? '').trim(), who=window.TracklineChartIdentity?.resolve(r), name=who?.name??raw, id=who?.key??raw.normalize('NFKC').toLowerCase().replace(/\s+/g,' ');
@@ -64,7 +64,7 @@
     let change='<p class="tv-foot">本榜未提供已核实的同口径升降，不绘制涨跌。</p>';
     if(v.validMovement) {
       const peak=Math.max(1,...v.changes);
-      change='<figure><figcaption>榜位变动 · 按原榜口径</figcaption><ul>'+v.changes.map((n,i)=>'<li><div class="tv-label"><span>'+categories[i]+'</span><span>'+n+' 席</span></div><div class="tv-track" aria-hidden="true"><i style="width:'+(100*n/peak).toFixed(2)+'%"></i></div></li>').join('')+'</ul></figure>';
+      change='<figure><figcaption>榜位变动 · '+(chart.referenceOnly?'参考来源口径（非正式）':'按原榜口径')+'</figcaption><ul>'+v.changes.map((n,i)=>'<li><div class="tv-label"><span>'+categories[i]+'</span><span>'+n+' 席</span></div><div class="tv-track" aria-hidden="true"><i style="width:'+(100*n/peak).toFixed(2)+'%"></i></div></li>').join('')+'</ul></figure>';
     }
     return begin+'<p>'+num+' · '+v.artists.length+' 组署名'+(v.anonymous?' · '+v.anonymous+' 席未署名':'')+'</p><div class="tv-grid">'+artistFigure+distribution+'</div>'+change+'</section>';
   }

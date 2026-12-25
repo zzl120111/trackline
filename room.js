@@ -6,7 +6,9 @@ const link=(u,t)=>url(u)?'<a href="'+esc(url(u))+'" target="_blank" rel="noopene
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
 const label={day:'日榜',snapshot:'快照',archive:'日期存档',missing:'未核实'};
 const dateLocal=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
-const published=()=>D.charts.filter(x=>!x.referenceOnly&&x.rows.length);
+const availableCharts=()=>D.charts.filter(x=>x.rows.length);
+const published=()=>availableCharts().filter(x=>!x.referenceOnly);
+const references=()=>availableCharts().filter(x=>x.referenceOnly);
 const delta=r=>Number.isInteger(r.delta)?r.delta:null;
 function move(r,t){if(t.observedComparison?.kind==='adjacent_midnight_rolling_observation'){if(r.observedMovement==='new')return '<span class="up" title="午夜滚动榜观察变化">观察新进</span>';if(Number.isInteger(r.observedDelta)){const n=r.observedDelta;return '<span class="'+(n>0?'up':n<0?'down':'muted')+'" title="相邻午夜滚动榜观察变化，不是平台公布升降">'+(n>0?'↑ '+n:n<0?'↓ '+(-n):'=')+'</span>'}}if(t.directionOnly&&r.officialDirection==='up')return '<span class="up" title="来源仅提供升降方向">↑</span>';if(t.directionOnly&&r.officialDirection==='down')return '<span class="down" title="来源仅提供升降方向">↓</span>';if(r.movement==='new_entry')return '<span class="up">新进</span>';if(r.movement==='reentry')return '<span class="up">回榜</span>';if(t.movement&&delta(r)!==null){const n=delta(r);return '<span class="'+(n>0?'up':n<0?'down':'muted')+'">'+(n>0?'↑ '+n:n<0?'↓ '+(-n):'=')+'</span>'}return '<span class="muted" title="无可比数据">—</span>'}
 function identity(name){if(window.TracklineArtistRoute)return window.TracklineArtistRoute.resolve(name);const k=norm(name);return D.artists.find(a=>norm(a.name)===k||a.fields.some(([key,v])=>key==='其他写法'&&v.split(/\s*[/／、]\s*/).some(x=>norm(x)===k)))}
@@ -14,7 +16,7 @@ const artistLink=(x,cid)=>{const a=identity(x);return a?'<a class="credit" href=
 if(q('#overview')){
 q('#edition-code').textContent=D.date+' KST';
 q('#date-note').textContent='刊期 '+D.date+' · 韩国时间 · 非实时榜';
-q('#stats').innerHTML=[[published().length+'/'+D.charts.length,'非参考音源分榜'],[fmt(published().reduce((n,x)=>n+x.rows.length,0)),'非参考榜位记录'],[D.news.length,'可追溯新闻']].map(([n,t])=>'<div class="signal-row"><b>'+n+'</b><span>'+t+'</span></div>').join('');
+q('#stats').innerHTML=[[published().length+'/'+D.charts.length,'非参考音源分榜'],[fmt(published().reduce((n,x)=>n+x.rows.length,0)),'非参考榜位记录'],[fmt(references().reduce((n,x)=>n+x.rows.length,0)),'参考榜位记录'],[D.news.length,'可追溯新闻']].map(([n,t])=>'<div class="signal-row"><b>'+n+'</b><span>'+t+'</span></div>').join('');
 }
 if(q('#charts')){
 let current=0;
@@ -34,8 +36,8 @@ function chart(){
 }
 q('#platforms').addEventListener('click',e=>{const b=e.target.closest('[data-chart]');if(!b)return;current=+b.dataset.chart;q('#chart-sort').value='all';q('#platforms').querySelectorAll('button').forEach((v,i)=>v.setAttribute('aria-pressed',String(i===current)));chart()});
 q('#chart-search').addEventListener('input',chart);q('#chart-sort').addEventListener('change',chart);
-const matrixRows=(window.TracklineChartIdentity?.aggregate(published())??[]).sort((a,b)=>Object.keys(b.cells).length-Object.keys(a.cells).length||Math.min(...Object.values(a.cells).map(x=>x.rank))-Math.min(...Object.values(b.cells).map(x=>x.rank)));
-q('#matrix').innerHTML='<div class="scroller"><table><thead><tr><th>艺人</th>'+published().map(x=>'<th>'+esc(x.name)+'</th>').join('')+'</tr></thead><tbody>'+matrixRows.map(r=>'<tr><th>'+(r.profileId?'<a class="credit" href="artists/'+esc(r.profileId)+'.html">'+esc(r.name)+'</a>':artistLink(r.raw,r.cid))+(r.aliases.size>1?'<br><small class="muted" title="平台原始署名">'+[...r.aliases].map(esc).join(' / ')+'</small>':'')+'</th>'+published().map(t=>{const x=r.cells[t.name];return x?'<td><strong>#'+x.rank+'</strong><br><span class="credit">'+esc(x.title)+'</span></td>':'<td>—</td>'}).join('')+'</tr>').join('')+'</tbody></table></div>';
+const matrixRows=(window.TracklineChartIdentity?.aggregate(availableCharts())??[]).sort((a,b)=>Object.keys(b.cells).length-Object.keys(a.cells).length||Math.min(...Object.values(a.cells).map(x=>x.rank))-Math.min(...Object.values(b.cells).map(x=>x.rank)));
+q('#matrix').innerHTML='<div class="scroller"><table><thead><tr><th>艺人</th>'+availableCharts().map(x=>'<th>'+esc(x.name)+'<br><small class="muted" title="'+esc(x.period??D.date)+'">'+(x.referenceOnly?'参考':'正式')+'</small></th>').join('')+'</tr></thead><tbody>'+matrixRows.map(r=>'<tr><th>'+(r.profileId?'<a class="credit" href="artists/'+esc(r.profileId)+'.html">'+esc(r.name)+'</a>':artistLink(r.raw,r.cid))+(r.aliases.size>1?'<br><small class="muted" title="平台原始署名">'+[...r.aliases].map(esc).join(' / ')+'</small>':'')+'</th>'+availableCharts().map(t=>{const x=r.cells[t.name];return x?'<td'+(t.referenceOnly?' class="reference-rank"':'')+'><strong>#'+x.rank+'</strong>'+(t.referenceOnly?' <small class="muted">参考</small>':'')+'<br><span class="credit">'+esc(x.title)+'</span></td>':'<td>—</td>'}).join('')+'</tr>').join('')+'</tbody></table></div>';
 const contexts=[['Circle 数字周榜',D.period?.circle_digital],['Circle 全球 K-pop 周榜',D.period?.circle_global_kpop],...D.misc.map(x=>[x.name,x])];
 q('#weeks').innerHTML=contexts.filter(([,x])=>x?.rows?.length).map(([name,x])=>'<details class="panel details week-card"><summary>'+esc(name)+' · '+x.rows.length+' 名</summary><p class="muted">'+esc(x.from?x.from+' 至 '+x.to:x.period??'见来源榜期')+' · '+link(x.source,'来源')+'</p><ol>'+x.rows.map(r=>'<li value="'+esc(r.rank)+'">'+esc([r.title??r.album,r.artist??r.name,r.index??r.copies??r.sales].filter(v=>v!=null).join(' · '))+'</li>').join('')+'</ol></details>').join('');
 const mv=D.period?.historical_mv, views=mv?.totals??[];
