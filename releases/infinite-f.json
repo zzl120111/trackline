@@ -40,12 +40,12 @@
       "routeId": "e6df8e87a3bf8504538b4",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020bcea2e33adef33cd37567bc",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730bcea2e33adef33cd37567bc",
         "source": "https://open.spotify.com/album/2pPFkt6apEhLYP8pfzfvfc",
+        "w": 640,
+        "h": 640,
         "title": "Azure",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "rights": {
         "name": "℗ 2014 에스엠컬처앤콘텐츠레이블울림(SM Culture & Contents Label Woollim),under license to Kakao M Corp.",
@@ -107,12 +107,13 @@
       "catalogCountSource": "https://music.apple.com/jp/album/koino-sign-single/1445126715",
       "routeId": "e3d755fabbe9197a4346c",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/83/58/8a/83588a05-4380-2d7d-78a3-4ffdd34a1eb5/00600406541833.rgb.jpg/100x100bb.jpg",
         "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/83/58/8a/83588a05-4380-2d7d-78a3-4ffdd34a1eb5/00600406541833.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/jp/album/koino-sign-single/1445126715",
-        "w": 100,
-        "h": 100,
-        "title": "恋のサイン (Koino Sign)"
+        "w": 600,
+        "h": 600,
+        "title": "恋のサイン (Koino Sign)",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       }
     }
   ],

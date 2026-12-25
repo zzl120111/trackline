@@ -182,12 +182,12 @@
       ],
       "cover": {
         "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273bec27eb89d34533ef81d66ca",
         "source": "https://open.spotify.com/album/6keoJJWt7AOZ3jvznOc5om",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bec27eb89d34533ef81d66ca",
+        "w": 640,
+        "h": 640,
         "title": "Welcome to the BLOCK",
-        "w": 300,
-        "h": 300,
-        "method": "同一公开Spotify发行ID原封面，已读回验证；仅临时cache展示。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.bugs.co.kr/album/319911",
@@ -1155,11 +1155,12 @@
       "typeSource": "https://blockb.jp/musics/19207",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/19/b7/4a/19b74a5d-c791-c508-dc57-fade6d5ae697/8809534462375_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/19/b7/4a/19b74a5d-c791-c508-dc57-fade6d5ae697/8809534462375_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/yesterday-single/1613271367",
-        "w": 100,
-        "h": 100,
-        "title": "Yesterday"
+        "w": 600,
+        "h": 600,
+        "title": "Yesterday",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/yesterday-single/1613271367"
@@ -1326,12 +1327,12 @@
       "catalogCountSource": "https://blockb.jp/musics/19225",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/62/8e/e2/628ee20d-9096-7b39-868a-7f5da6bda37c/KICM-91599-1400.jpg/100x100bb.jpg",
-        "title": "HER (Japanese Version) (Type A)",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/62/8e/e2/628ee20d-9096-7b39-868a-7f5da6bda37c/KICM-91599-1400.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/jp/album/her-japanese-version-type-a-single/994417959?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "既有跨平台发行登记的Apple ID 994417959；完整发行题名、曲数及全部曲位对应，真实原封面已解码，仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "title": "HER (Japanese Version) (Type A)",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       }
     },
     {
@@ -1373,12 +1374,12 @@
       "catalogCountSource": "https://blockb.jp/musics/19225",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/c6/89/7d/c6897dcc-cdac-7bd1-4f13-207f43ad8173/KICM-91600-1400.jpg/100x100bb.jpg",
-        "title": "HER (Japanese Version) (Type B)",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/c6/89/7d/c6897dcc-cdac-7bd1-4f13-207f43ad8173/KICM-91600-1400.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/jp/album/her-japanese-version-type-b-single/994818329?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "既有跨平台发行登记的Apple ID 994818329；完整发行题名、曲数及全部曲位对应，真实原封面已解码，仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "title": "HER (Japanese Version) (Type B)",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       }
     },
     {
@@ -1532,11 +1533,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/41/12/51/4112517f-67d7-37db-d6d0-54d8b97e6b44/cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/41/12/51/4112517f-67d7-37db-d6d0-54d8b97e6b44/cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/be-the-light-single/713926294",
-        "w": 100,
-        "h": 100,
-        "title": "Be the Light"
+        "w": 600,
+        "h": 600,
+        "title": "Be the Light",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "ebf52180dad7f2a9c4e5c",
       "catalogCount": 1,
@@ -1563,11 +1565,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/0f/1e/41/0f1e4119-6b12-5daa-eba5-fddf6c680fb6/JACKPOT.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/0f/1e/41/0f1e4119-6b12-5daa-eba5-fddf6c680fb6/JACKPOT.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/jackpot-single/900388075",
-        "w": 100,
-        "h": 100,
-        "title": "Jackpot"
+        "w": 600,
+        "h": 600,
+        "title": "Jackpot",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e8f563048b44665a31cf2",
       "catalogCount": 1,
@@ -1610,11 +1613,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/a5/44/e5a5440d-ac7e-9a8f-e953-2d384e02d4a9/888272009811.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/a5/44/e5a5440d-ac7e-9a8f-e953-2d384e02d4a9/888272009811.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/secret-door-original-television-soundtrack-pt-1-single/1478837532",
-        "w": 100,
-        "h": 100,
-        "title": "Secret Door (Original Television Soundtrack), Pt. 1"
+        "w": 600,
+        "h": 600,
+        "title": "Secret Door (Original Television Soundtrack), Pt. 1",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "ea9ad770f27949b9433b2",
       "catalogCount": 3,
@@ -1641,11 +1645,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/de/f3/55def33b-9053-22e9-d44a-e84d2267546c/888344231157.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/de/f3/55def33b-9053-22e9-d44a-e84d2267546c/888344231157.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/bbabbabbabba-single/1578439552",
-        "w": 100,
-        "h": 100,
-        "title": "Bbabbabbabba"
+        "w": 600,
+        "h": 600,
+        "title": "Bbabbabbabba",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e15c75753a7a6a4d73e4a",
       "catalogCount": 1,
@@ -1680,11 +1685,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3d/c4/0a/3dc40ab0-b88e-7a00-c310-8e03bca4fc2a/cover_KM0001536_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3d/c4/0a/3dc40ab0-b88e-7a00-c310-8e03bca4fc2a/cover_KM0001536_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EC%9C%A0%EB%A0%B9-original-soundtrack-pt-1-single/1655669790",
-        "w": 100,
-        "h": 100,
-        "title": "유령 (Original Soundtrack), Pt. 1"
+        "w": 600,
+        "h": 600,
+        "title": "유령 (Original Soundtrack), Pt. 1",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e709cf812d05262200299",
       "catalogCount": 2,
@@ -1711,11 +1717,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/9d/d0/9f9dd0d6-3b72-d1a5-880c-fe582b55e618/8809484113501_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/9d/d0/9f9dd0d6-3b72-d1a5-880c-fe582b55e618/8809484113501_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/a-few-years-later-single/1631954209",
-        "w": 100,
-        "h": 100,
-        "title": "A Few Years Later"
+        "w": 600,
+        "h": 600,
+        "title": "A Few Years Later",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e2d84a30725eb5069b217",
       "catalogCount": 1,
@@ -1759,12 +1766,12 @@
       "catalogCountSource": "https://music.apple.com/jp/album/jackpot-japanese-version-%E9%80%9A%E5%B8%B8%E7%9B%A4-single/1082260776",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/6b/93/9c6b93f6-f3eb-acb2-0102-befae635455b/KICM-1661-1400.jpg/100x100bb.jpg",
-        "title": "Jackpot(Japanese Version)通常盤",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/9c/6b/93/9c6b93f6-f3eb-acb2-0102-befae635455b/KICM-1661-1400.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/jp/album/jackpot-japanese-version-%E9%80%9A%E5%B8%B8%E7%9B%A4-single/1082260776",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "title": "Jackpot(Japanese Version)通常盤",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       }
     }
   ],

@@ -76,12 +76,12 @@
       ],
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c6444ea9dded575739d01568",
-        "title": "HYPE VIBES",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c6444ea9dded575739d01568",
         "source": "https://open.spotify.com/album/4PxPsw7YFuzBaJZ3dHUV55",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "w": 640,
+        "h": 640,
+        "title": "HYPE VIBES",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/hype-vibes/1838656765?uo=4"
@@ -112,11 +112,12 @@
       "routeId": "ed01fa57a220375fb07ad",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/7d/2d/9c7d2d39-6b41-4b78-e21d-816b17aa24fc/198704825873_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/7d/2d/9c7d2d39-6b41-4b78-e21d-816b17aa24fc/198704825873_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/5-4-3-pretty-woman-feat-flo-milli-single/1850675896?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "5, 4, 3 (Pretty woman) [feat. Flo Milli]"
+        "w": 600,
+        "h": 600,
+        "title": "5, 4, 3 (Pretty woman) [feat. Flo Milli]",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/5-4-3-pretty-woman-feat-flo-milli-single/1850675896?uo=4"

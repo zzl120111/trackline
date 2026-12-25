@@ -139,12 +139,12 @@
       "routeId": "e56910dbe936d7eb84776",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/8a/ea/658aea22-726d-964e-7d1f-d11471f761bb/8809550042636.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/8a/ea/658aea22-726d-964e-7d1f-d11471f761bb/8809550042636.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1576144305",
+        "w": 600,
+        "h": 600,
         "title": "Your Story",
-        "w": 100,
-        "h": 100,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "catalogCount": 15,
       "catalogCountSource": "https://music.apple.com/us/album/your-story/1576144305?uo=4"
@@ -442,12 +442,12 @@
       "routeId": "e4760aad8c6eb3e18c238",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d45c0973c44efd1cc618ff4c",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d45c0973c44efd1cc618ff4c",
         "source": "https://open.spotify.com/album/2f7nFkes2RgajKRVzfL84R",
+        "w": 640,
+        "h": 640,
         "title": "Sound-G",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 19,
       "catalogCountSource": "https://open.spotify.com/album/2f7nFkes2RgajKRVzfL84R",
@@ -584,7 +584,16 @@
       "routeId": "e4ec5c18506931c4127e6",
       "catalogCount": 9,
       "catalogCountSource": "https://music.apple.com/us/album/1804694543",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/36/4e/27364e08-47cf-4120-f85f-ff00da2b25f9/cover_KM0001236_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/sixth-sense/1804694543?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Sixth Sense",
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+      }
     },
     {
       "title": "Brown Eyed Girls The Original",
@@ -613,12 +622,12 @@
       "routeId": "e949710172dad4b43b1a5",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/30/ff/e030ff2c-85a2-21de-84e8-687b591ab345/cover_KM0001589_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/30/ff/e030ff2c-85a2-21de-84e8-687b591ab345/cover_KM0001589_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1811499368",
+        "w": 600,
+        "h": 600,
         "title": "Brown Eyed Girls The Original",
-        "w": 100,
-        "h": 100,
-        "method": "Bugs既有发行与 Apple 公开版歌名、日期、艺人身份、全曲序数及位置核为同一发行；原封面实测，非截图，浏览器临时缓存。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/brown-eyed-girls-the-original-single/1811499368"
@@ -712,12 +721,12 @@
       "routeId": "e11543b07e6708006a58c",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/44/7b/3e447b4f-12e0-0d77-4a63-29267ca60c17/cover_KM0002191_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/44/7b/3e447b4f-12e0-0d77-4a63-29267ca60c17/cover_KM0002191_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1804689005",
+        "w": 600,
+        "h": 600,
         "title": "Black Box",
-        "w": 100,
-        "h": 100,
-        "method": "Bugs既有发行与 Apple 公开版歌名、日期、艺人身份、全曲序数及位置核为同一发行；原封面实测，非截图，浏览器临时缓存。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/black-box/1804689005"
@@ -821,11 +830,12 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/2b/8d/622b8def-458a-156e-6418-a9f534af1032/8804775066399.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/2b/8d/622b8def-458a-156e-6418-a9f534af1032/8804775066399.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/basic/1788001502",
-        "w": 100,
-        "h": 100,
-        "title": "BASIC"
+        "w": 600,
+        "h": 600,
+        "title": "BASIC",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "catalogCount": 10,
       "catalogCountSource": "https://music.apple.com/us/album/1788001502",
@@ -964,7 +974,16 @@
       "routeId": "e25761750caac5531d51f",
       "catalogCount": 10,
       "catalogCountSource": "https://music.apple.com/us/album/1788005592",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/22/09/a32209a0-27ba-c871-6127-df7480c6370e/8804775136061.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/re-vive/1788005592?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "RE_vive",
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+      }
     },
     {
       "title": "With L.O.V.E Brown Eyed Girls",
@@ -1035,11 +1054,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/64/f8/b9/64f8b962-8d45-919e-fbf9-929162445679/mzi.otpsqmhh.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/64/f8/b9/64f8b962-8d45-919e-fbf9-929162445679/mzi.otpsqmhh.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/with-l-o-v-e-brown-eyed-girls/365430104",
-        "w": 91,
-        "h": 100,
-        "title": "With L.O.V.E Brown Eyed Girls"
+        "w": 544,
+        "h": 600,
+        "title": "With L.O.V.E Brown Eyed Girls",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e777d1b508bbc3c2b2b16",
       "catalogCount": 7,
@@ -1258,11 +1278,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/53/ef/d053efce-0ef2-e7d2-58a6-59005d0c08a3/cover_KM0002871_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/53/ef/d053efce-0ef2-e7d2-58a6-59005d0c08a3/cover_KM0002871_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/brown-eyed-girls-best-special-moments/1804696051",
-        "w": 100,
-        "h": 100,
-        "title": "Brown Eyed Girls BEST - Special Moments"
+        "w": 600,
+        "h": 600,
+        "title": "Brown Eyed Girls BEST - Special Moments",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e7cf75d6e0606029fa413",
       "catalogCount": 25,
@@ -1329,11 +1350,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0f/63/9a/0f639a04-71cf-96e8-b7f3-d01e25cfd009/cover_KBD072008_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0f/63/9a/0f639a04-71cf-96e8-b7f3-d01e25cfd009/cover_KBD072008_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/your-story-special-repackage-album-ep/1654480466",
-        "w": 100,
-        "h": 100,
-        "title": "Your Story (Special Repackage Album)"
+        "w": 600,
+        "h": 600,
+        "title": "Your Story (Special Repackage Album)",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e34cc1758b6fa4cd2385e",
       "catalogCount": 6,
@@ -1464,11 +1486,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/b4/9d/9bb49db2-a89b-d389-047f-bd0e52e73b54/cover_KAL072006_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/b4/9d/9bb49db2-a89b-d389-047f-bd0e52e73b54/cover_KAL072006_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EB%96%A0%EB%82%98%EB%9D%BC-%EB%AF%B8%EC%8A%A4%EA%B9%80/1804715862",
-        "w": 100,
-        "h": 100,
-        "title": "떠나라 미스김"
+        "w": 600,
+        "h": 600,
+        "title": "떠나라 미스김",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e910944aa709f5fce1933",
       "catalogCount": 14,
@@ -1527,11 +1550,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/19/23/b4/1923b4af-ac08-a26c-898b-22a02fe8b174/cover_KM0002871_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/19/23/b4/1923b4af-ac08-a26c-898b-22a02fe8b174/cover_KM0002871_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/special-moments-ep/1706766946",
-        "w": 100,
-        "h": 100,
-        "title": "Special Moments"
+        "w": 600,
+        "h": 600,
+        "title": "Special Moments",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "eca13b749baef5e4f65a1",
       "catalogCount": 5,
@@ -1558,11 +1582,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/07/fa/5b07fa28-5b37-55a9-d053-7714909ec90b/cover_KM0001295_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/07/fa/5b07fa28-5b37-55a9-d053-7714909ec90b/cover_KM0001295_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%ED%81%B4%EB%A0%8C%EC%A7%95%ED%81%AC%EB%A6%BC-single/1804671916",
-        "w": 100,
-        "h": 100,
-        "title": "클렌징크림"
+        "w": 600,
+        "h": 600,
+        "title": "클렌징크림",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e260c5e98ddec9e0eaf52",
       "catalogCount": 1,
@@ -1613,11 +1638,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/b8/b9/b2b8b97d-7402-76a9-8a63-da638757bca6/cover_KBD072005_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/b8/b9/b2b8b97d-7402-76a9-8a63-da638757bca6/cover_KBD072005_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EB%82%B4%EA%B0%80-%EC%97%AC%EB%A6%84%EC%9D%B4%EB%8B%A4-vol-1-ep/1804681611",
-        "w": 100,
-        "h": 100,
-        "title": "내가 여름이다 Vol.1"
+        "w": 600,
+        "h": 600,
+        "title": "내가 여름이다 Vol.1",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e75aeaa4ed6ea73c2d97a",
       "catalogCount": 4,
@@ -1684,11 +1710,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/0a/01/600a013f-ea20-e046-99d0-a907b7f5db0e/cover_KM0002550_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/0a/01/600a013f-ea20-e046-99d0-a907b7f5db0e/cover_KM0002550_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/my-style-ep/1804692347",
-        "w": 100,
-        "h": 100,
-        "title": "My style"
+        "w": 600,
+        "h": 600,
+        "title": "My style",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e77d464b3fecd84bf837c",
       "catalogCount": 6,
@@ -1747,11 +1774,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/cc/7a/33cc7acb-bd6d-7f74-9ce3-cc35e4b94751/cover_KM0002554_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/cc/7a/33cc7acb-bd6d-7f74-9ce3-cc35e4b94751/cover_KM0002554_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/festa-on-ice-2010-%EC%8A%A4%ED%8E%98%EC%85%9C-%EC%95%A8%EB%B2%94-ep/1811500680",
-        "w": 100,
-        "h": 100,
-        "title": "Festa On Ice 2010 스페셜 앨범"
+        "w": 600,
+        "h": 600,
+        "title": "Festa On Ice 2010 스페셜 앨범",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e2bcd45cd4864f9462fe8",
       "catalogCount": 5,
@@ -1818,11 +1846,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/7c/fe/a67cfed5-4872-30d4-a1ba-fba6c61fc317/cover_KM0002517_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/7c/fe/a67cfed5-4872-30d4-a1ba-fba6c61fc317/cover_KM0002517_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/sg%EC%9B%8C%EB%84%88%EB%B9%84-%EB%B8%8C%EB%9D%BC%EC%9A%B4%EC%95%84%EC%9D%B4%EB%93%9C%EA%B1%B8%EC%8A%A4-single/1804698946",
-        "w": 100,
-        "h": 100,
-        "title": "SG워너비 & 브라운아이드걸스"
+        "w": 600,
+        "h": 600,
+        "title": "SG워너비 & 브라운아이드걸스",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e02a34cbf89efcf9a3c43",
       "catalogCount": 6,
@@ -1865,11 +1894,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/9e/01/189e0188-0e0a-46d7-0107-facbfa485113/cover_KM0002551_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/9e/01/189e0188-0e0a-46d7-0107-facbfa485113/cover_KM0002551_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/my-style-hidden-track-single/1804689651",
-        "w": 100,
-        "h": 100,
-        "title": "My Style (Hidden Track)"
+        "w": 600,
+        "h": 600,
+        "title": "My Style (Hidden Track)",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "ebaa0fe8400f92fff852c",
       "catalogCount": 3,
@@ -1896,11 +1926,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/16/29/09162916-2ef8-7bb2-29db-0a4014a020a3/cover_KM0002167_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/16/29/09162916-2ef8-7bb2-29db-0a4014a020a3/cover_KM0002167_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EB%A0%88%EC%8B%9C%ED%94%BC-single/1811500027",
-        "w": 100,
-        "h": 100,
-        "title": "레시피"
+        "w": 600,
+        "h": 600,
+        "title": "레시피",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e673202192edb0a1d72b0",
       "catalogCount": 1,
@@ -1927,11 +1958,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/ad/f0/8cadf00d-03e6-9960-cec3-18a28c8ac34b/8804775138652.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/ad/f0/8cadf00d-03e6-9960-cec3-18a28c8ac34b/8804775138652.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/snowman-single/1787991471",
-        "w": 100,
-        "h": 100,
-        "title": "Snowman"
+        "w": 600,
+        "h": 600,
+        "title": "Snowman",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       },
       "routeId": "e1ab18c530132915e0d7a",
       "catalogCount": 1,
@@ -1958,7 +1990,16 @@
         }
       ],
       "editionNote": "Apple同一发行及原平台曲位编号，团体署名逐轨筛选；如合辑或OST仅收有明确团体署名，不扩大为全部团曲。",
-      "routeId": "eebd6104107f97c64d14b"
+      "routeId": "eebd6104107f97c64d14b",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f2/70/d1/f270d126-42d7-25a6-ecf5-3e327cad23a2/8809661187547.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/go-to-the-hospital-single/1546592900?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Go to the Hospital - Single",
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+      }
     },
     {
       "title": "눈 내리는 마을 - Single",
@@ -1981,7 +2022,16 @@
         }
       ],
       "editionNote": "Apple同一发行及原平台曲位编号，团体署名逐轨筛选；如合辑或OST仅收有明确团体署名，不扩大为全部团曲。",
-      "routeId": "ef7dd914e7726100ed1df"
+      "routeId": "ef7dd914e7726100ed1df",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e2/c3/c2/e2c3c2e8-1aa3-25ea-b3ba-3b897ab72fab/8809677995792_cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/%EB%88%88-%EB%82%B4%EB%A6%AC%EB%8A%94-%EB%A7%88%EC%9D%84-single/1637409004?uo=4",
+        "w": 600,
+        "h": 539,
+        "title": "눈 내리는 마을 - Single",
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+      }
     },
     {
       "title": "2008 SBS Hope TV24 'Hold hands' (Original Soundtrack) - Single",
@@ -2004,7 +2054,16 @@
         }
       ],
       "editionNote": "Apple同一发行及原平台曲位编号，团体署名逐轨筛选；如合辑或OST仅收有明确团体署名，不扩大为全部团曲。",
-      "routeId": "e382aa42b681ff4cf04aa"
+      "routeId": "e382aa42b681ff4cf04aa",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/db/74/34db7497-6bf1-06fe-7938-727a90d192e5/191953494005.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/2008-sbs-hope-tv24-hold-hands-original-soundtrack-single/1860644454?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "2008 SBS Hope TV24 'Hold hands' (Original Soundtrack) - Single",
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+      }
     }
   ],
   "routeHistory": [
