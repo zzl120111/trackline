@@ -259,12 +259,12 @@
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1573901397&entity=song&country=us&limit=200",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/93/eb/e693eb5b-6cba-0979-8497-dda195b43947/8809795705457.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/93/eb/e693eb5b-6cba-0979-8497-dda195b43947/8809795705457.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/racket-boys-original-television-soundtrack-pt-3-single/1573901397",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Racket Boys (Original Television Soundtrack), Pt. 3 - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "本轮已实际解码同一官方原始封面资源（完整资产路径/原图标识一致）；当前版次原封面来源保持，高清引用非本地图。"
       },
       "routeId": "e8766800c31ef7d56da2f"
     },
@@ -676,11 +676,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/38/df/c938dfe5-cc0d-d73d-047a-cdcd6d276f62/cover_KM0020283_1.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/38/df/c938dfe5-cc0d-d73d-047a-cdcd6d276f62/cover_KM0020283_1.png/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/dreamy-resonance-ep/1763778149",
-        "w": 100,
-        "h": 100,
-        "title": "Dreamy Resonance"
+        "w": 600,
+        "h": 600,
+        "title": "Dreamy Resonance",
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
       },
       "routeId": "e71eeef4cf36228c440e7",
       "catalogCount": 6,
@@ -715,7 +716,16 @@
         }
       ],
       "editionNote": "Apple 美国区指定版数及排名位置逐一核对；仅计明确艺人署名位置，不将其他歌手曲目计为个人作品。 联合署名发行，并非独唱。",
-      "routeId": "e25b09c4702f50c76267e"
+      "routeId": "e25b09c4702f50c76267e",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/08/38/9a/08389a57-0721-44b5-283b-7ad3f97aa56a/cover_KM0019540_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/hello-wm-v-single/1732367926?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "HELLO! WM_V",
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "FantastiC (Original Television Soundtrack), Pt. 3",

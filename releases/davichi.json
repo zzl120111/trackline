@@ -1636,23 +1636,29 @@
           "url": "https://music.apple.com/us/song/1546592903",
           "disc": 1,
           "number": 1,
-          "routeId": "t9ec2596ced9ea9a4905c"
+          "routeId": "t9ec2596ced9ea9a4905c",
+          "participationSource": "https://music.apple.com/us/album/1546592900"
         }
       ],
       "note": "合辑仅实际署名曲位",
       "typeSource": "https://music.apple.com/us/album/go-to-the-hospital-single/1546592900",
-      "editionNote": "仅核实当前可见曲位，不代表整张发行。",
+      "editionNote": "Apple Music 美国版完整3个实际音频曲位，按实际署名核实本人参与位置 1；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f2/70/d1/f270d126-42d7-25a6-ecf5-3e327cad23a2/8809661187547.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f2/70/d1/f270d126-42d7-25a6-ecf5-3e327cad23a2/8809661187547.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/go-to-the-hospital-single/1546592900",
-        "w": 100,
-        "h": 100,
-        "title": "Go to the Hospital"
+        "w": 600,
+        "h": 600,
+        "title": "Go to the Hospital",
+        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。"
       },
       "routeId": "e1dafd299f1c14d08d082",
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/go-to-the-hospital-single/1546592900?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/go-to-the-hospital-single/1546592900?uo=4",
+      "artistParticipationPositions": [
+        1
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/1546592900"
     },
     {
       "title": "To Angel",
@@ -2984,11 +2990,12 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/da/14/f9da148a-e167-9d37-4614-3a4cb4eba2e7/888344229147.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/da/14/f9da148a-e167-9d37-4614-3a4cb4eba2e7/888344229147.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1564685741",
-        "w": 100,
-        "h": 100,
-        "title": "Wonder Woman - Single"
+        "w": 600,
+        "h": 600,
+        "title": "Wonder Woman - Single",
+        "note": "本轮已实际解码同一官方原始封面资源（完整资产路径/原图标识一致）；当前版次原封面来源保持，高清引用非本地图。"
       },
       "routeId": "e6a4cae441f66e757d340"
     },
@@ -3146,7 +3153,16 @@
           "routeId": "tc6997c31ac43ba2da53e"
         }
       ],
-      "routeId": "e4bcf2b0c41eff946199a"
+      "routeId": "e4bcf2b0c41eff946199a",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/8f/b3/048fb36a-87a2-cb45-7aa4-e3af0782a4df/cover_KM0002265_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/%EC%94%A8%EC%95%BC-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EB%8B%A4%EB%B9%84%EC%B9%98-%EB%8B%A4-%EC%BB%B8%EC%9E%96%EC%95%84-single/1811519568?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "씨야 그리고 다비치 - 다 컸잖아 - Single",
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+      }
     }
   ],
   "routeHistory": []

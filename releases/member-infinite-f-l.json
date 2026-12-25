@@ -38,12 +38,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0a/62/91/0a6291a3-a256-be84-5986-c5e146b17c01/cover-.jpg/100x100bb.jpg",
-        "title": "Top Seed",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0a/62/91/0a6291a3-a256-be84-5986-c5e146b17c01/cover-.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/jp/album/top-seed/1332600140",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "title": "Top Seed",
+        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
       }
     },
     {
@@ -63,7 +63,8 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/6784798222",
-          "routeId": "t76580d6768f007c42785"
+          "routeId": "t76580d6768f007c42785",
+          "participationSource": "https://music.apple.com/us/album/6784798221"
         },
         {
           "title": "Beautiful Moment (MR)",
@@ -71,10 +72,11 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.apple.com/us/song/6784798226",
-          "routeId": "tf1e42eae01d3398cc2cc"
+          "routeId": "tf1e42eae01d3398cc2cc",
+          "participationSource": "https://music.apple.com/us/album/6784798221"
         }
       ],
-      "editionNote": "Apple Music同一艺人ID，并按同一专辑ID及来源曲位核对；个人音乐目录仍非全生涯。",
+      "editionNote": "Apple Music 美国版完整6个实际音频曲位，按实际署名核实本人参与位置 1,4；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
       "routeId": "e2dd71fbcc93c446b47a8",
       "cover": {
         "provider": "Apple Music",
@@ -84,7 +86,12 @@
         "w": 100,
         "h": 100,
         "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+      },
+      "artistParticipationPositions": [
+        1,
+        4
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/6784798221"
     },
     {
       "title": "24/7 - EP",

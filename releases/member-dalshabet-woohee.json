@@ -30,7 +30,16 @@
         "title": "Naturalness",
         "source": "https://open.spotify.com/album/2E8XHyMHhldnA31e3HkHRk"
       },
-      "routeId": "e19b2505fb6624bb4c70f"
+      "routeId": "e19b2505fb6624bb4c70f",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733e4fdb191070b2f28caf878a",
+        "source": "https://open.spotify.com/album/2E8XHyMHhldnA31e3HkHRk",
+        "w": 640,
+        "h": 640,
+        "title": "Naturalness",
+        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
+      }
     },
     {
       "title": "달",
@@ -339,7 +348,7 @@
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/1467459703",
       "full": false,
-      "editionNote": "Bugs https://music.bugs.co.kr/album/396932 明确第2、3曲为Various Artists器乐，非Woohee个人作品；Apple全版4曲，仅收#1及#4。",
+      "editionNote": "Apple母版4曲；Bugs厂牌发行说明明确#1本人首张独唱、#4为其伴奏版，#2/#3为其他配乐曲，不能因Apple继承专辑署名而计入本人演唱。",
       "tracks": [
         {
           "title": "Tomorrow",
@@ -347,7 +356,8 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1467459704",
-          "routeId": "tc3cc44d8a81041b3d6d0"
+          "routeId": "tc3cc44d8a81041b3d6d0",
+          "participationSource": "https://music.bugs.co.kr/album/396932"
         },
         {
           "title": "Tomorrow (Instrumental)",
@@ -355,7 +365,8 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.apple.com/us/song/1467459707",
-          "routeId": "t6ef27549b4eac32e104f"
+          "routeId": "t6ef27549b4eac32e104f",
+          "participationSource": "https://music.bugs.co.kr/album/396932"
         }
       ],
       "cover": {
@@ -366,7 +377,12 @@
         "h": 100,
         "title": "Limitless Power (Original Television Soundtrack), Pt. 1 - EP"
       },
-      "routeId": "e7b5adff6268cd967fb10"
+      "routeId": "e7b5adff6268cd967fb10",
+      "artistParticipationPositions": [
+        1,
+        4
+      ],
+      "artistParticipationSource": "https://music.bugs.co.kr/album/396932"
     },
     {
       "title": "알고있다고 - Single",

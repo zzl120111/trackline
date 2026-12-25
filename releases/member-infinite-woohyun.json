@@ -960,11 +960,12 @@
       "routeId": "e4e52b5e2819bb432b082",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/70/dc/6e70dc2c-eaf3-3ab0-24a5-7ad4a62de8df/cover_KM0024611_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/6766729287",
-        "w": 100,
-        "h": 100,
-        "title": "Boys And Girls (feat. INFINITE)"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/70/dc/6e70dc2c-eaf3-3ab0-24a5-7ad4a62de8df/cover_KM0024611_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/boys-and-girls-feat-infinite-single/6766729287",
+        "w": 600,
+        "h": 600,
+        "title": "Boys And Girls (feat. INFINITE)",
+        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/6766729287"
@@ -983,7 +984,8 @@
           "url": "https://music.apple.com/us/song/6766142599",
           "disc": 1,
           "number": 1,
-          "routeId": "t8923a06464de6f1c8000"
+          "routeId": "t8923a06464de6f1c8000",
+          "participationSource": "https://music.apple.com/us/album/6766142598"
         },
         {
           "title": "My Destiny Is You (Instrumental)",
@@ -991,14 +993,15 @@
           "url": "https://music.apple.com/us/song/6766142603",
           "disc": 1,
           "number": 4,
-          "routeId": "t23feeda6dbaa3811e3b9"
+          "routeId": "t23feeda6dbaa3811e3b9",
+          "participationSource": "https://music.apple.com/us/album/6766142598"
         }
       ],
       "rights": {
         "name": "℗ 2025 오지큐 블렌딩",
         "source": "https://music.apple.com/us/album/6766142598"
       },
-      "editionNote": "仅收录已核实2个曲位，指定版共6首音频；非全生涯。",
+      "editionNote": "Apple Music 美国版完整6个实际音频曲位，按实际署名核实本人参与位置 1,4；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
       "typeSource": "https://music.apple.com/us/album/6766142598",
       "routeId": "ea391d53be73462d2894c",
       "cover": {
@@ -1010,7 +1013,12 @@
         "title": "Spirit Fingers (Original Television Soundtrack), Pt. 3"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/6766142598"
+      "catalogCountSource": "https://music.apple.com/us/album/6766142598",
+      "artistParticipationPositions": [
+        1,
+        4
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/6766142598"
     },
     {
       "title": "Modern Farmer (Original Soundtrack) Part 1",
@@ -1183,12 +1191,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/86/28/6d/86286dc3-ce3a-548e-5360-f7a889a16a24/cover-_2.jpg/100x100bb.jpg",
-        "title": "Be Back",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/86/28/6d/86286dc3-ce3a-548e-5360-f7a889a16a24/cover-_2.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/be-back/1476387699",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "title": "Be Back",
+        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
       }
     }
   ],

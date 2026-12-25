@@ -207,7 +207,7 @@
       "catalogCount": 4,
       "full": false,
       "credit": "J.DON & NavyQuokka",
-      "editionNote": "Apple Music 美国目录，同版曲位和逐曲元数据已核实；只录J.DON歌曲及伴奏；其余NavyQuokka。",
+      "editionNote": "Apple Music 美国版完整4个实际音频曲位，按实际署名核实本人参与位置 1,3；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
       "tracks": [
         {
           "disc": 1,
@@ -215,7 +215,8 @@
           "title": "Last Spring",
           "url": "https://music.apple.com/us/album/last-spring/1858183960?i=1858183963&uo=4",
           "credit": "J.DON",
-          "routeId": "t595e763a52069fa5c7a0"
+          "routeId": "t595e763a52069fa5c7a0",
+          "participationSource": "https://music.apple.com/us/album/1858183960"
         },
         {
           "disc": 1,
@@ -223,14 +224,20 @@
           "title": "Last Spring (Instrumental)",
           "url": "https://music.apple.com/us/album/last-spring-instrumental/1858183960?i=1858183969&uo=4",
           "credit": "J.DON",
-          "routeId": "t2b70bb60105c14e54896"
+          "routeId": "t2b70bb60105c14e54896",
+          "participationSource": "https://music.apple.com/us/album/1858183960"
         }
       ],
       "rights": {
         "name": "℗ 2025 MUSIC&NEW",
         "source": "https://music.apple.com/us/album/surely-tomorrow-original-television-soundtrack-vol/1858183960?uo=4"
       },
-      "routeId": "e83fe2357a57ab4cd0350"
+      "routeId": "e83fe2357a57ab4cd0350",
+      "artistParticipationPositions": [
+        1,
+        3
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/1858183960"
     },
     {
       "title": "STAGE FIGHTER(STF) Original, Vol. 4 (Original Television Soundtrack)",
@@ -241,7 +248,7 @@
       "catalogCount": 4,
       "full": false,
       "credit": "HA SUNG WOON, R3D, Yoo Hwe Seung & RYAN",
-      "editionNote": "Apple Music 美国目录，同版曲位和逐曲元数据已核实；只录成员演唱的Dangerously，不误认整个配乐为成员专辑。",
+      "editionNote": "Apple Music 美国版完整4个实际音频曲位，按实际署名核实本人参与位置 3；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
       "tracks": [
         {
           "disc": 1,
@@ -249,14 +256,19 @@
           "title": "Dangerously (feat. J.DON)",
           "url": "https://music.apple.com/us/album/dangerously-feat-j-don/1776578636?i=1776578654&uo=4",
           "credit": "Yoo Hwe Seung",
-          "routeId": "te2dc59a4ad8f4f8d6efa"
+          "routeId": "te2dc59a4ad8f4f8d6efa",
+          "participationSource": "https://music.apple.com/us/album/1776578636"
         }
       ],
       "rights": {
         "name": "℗ 2024 STONE MUSIC",
         "source": "https://music.apple.com/us/album/stage-fighter-stf-original-vol-4-original-television/1776578636?uo=4"
       },
-      "routeId": "eb736c7530eae584702d9"
+      "routeId": "eb736c7530eae584702d9",
+      "artistParticipationPositions": [
+        3
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/1776578636"
     }
   ],
   "routeHistory": []

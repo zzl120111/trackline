@@ -109,12 +109,12 @@
       "routeId": "ebac4020ea3de1f64675a",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c950a618b7cc63fe5b4a8088",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c950a618b7cc63fe5b4a8088",
         "source": "https://open.spotify.com/album/3m4TyJqO9fmomrvlAVJtez",
-        "w": 300,
-        "h": 300,
+        "w": 640,
+        "h": 640,
         "title": "Yeah",
-        "note": "Spotify该发行内嵌页面准确原图，HTTP实际解码，浏览器缓存。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       }
     },
     {
@@ -152,12 +152,12 @@
       "routeId": "e4387cd0b8c4caa3930e6",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028fbf1fd4661018f45800141f",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738fbf1fd4661018f45800141f",
         "source": "https://open.spotify.com/album/0DSZLDG2vg4AubczNc3MIO",
-        "w": 300,
-        "h": 300,
+        "w": 640,
+        "h": 640,
         "title": "닥터 이방인 (Original Television Soundtrack) Pt. 6",
-        "note": "Spotify该发行内嵌页面准确原图，HTTP实际解码，浏览器缓存。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       }
     },
     {
@@ -210,7 +210,16 @@
         }
       ],
       "editionNote": "真实署名参与；节目母版以实际曲数为分母。",
-      "routeId": "ef21cd62f6c0bee5f7cab"
+      "routeId": "ef21cd62f6c0bee5f7cab",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/db/b5/0f/dbb50f53-a8ca-2dd1-722d-17c5e65d0564/38._Jelly_Christmas_2015_-_4.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/jelly-christmas-2015-4rang-single/1526446262?uo=4",
+        "title": "Jelly Christmas 2015 - 4Rang",
+        "w": 600,
+        "h": 600,
+        "note": "同一精确Apple专辑ID与同一日期、全部录音ID逐盘逐曲位一致；平台非正式文本表记差异保留原档。官方封面高清实解码并图像一致性核验，仅浏览器引用。"
+      }
     },
     {
       "title": "<불후의 명곡> - 작곡가 박근태 편 2부",

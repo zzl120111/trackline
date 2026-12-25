@@ -1447,12 +1447,13 @@
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/07/13/a80713f5-77c0-a167-3f47-6d8943fc0c92/STATION_X_0_SEULGI_X_SinB_X_CHUNGHA_X_SOYEON_Wow_Thing_DIGITAL_COVER.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/07/13/a80713f5-77c0-a167-3f47-6d8943fc0c92/STATION_X_0_SEULGI_X_SinB_X_CHUNGHA_X_SOYEON_Wow_Thing_DIGITAL_COVER.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
         "source": "https://music.apple.com/us/album/wow-thing-single/1437000989",
-        "title": "Wow Thing"
+        "title": "Wow Thing",
+        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。"
       },
       "routeId": "ef96e6f6a80e16274b37f"
     },
@@ -1780,7 +1781,16 @@
         }
       ],
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
-      "routeId": "e44eca0e5eb15a660d906"
+      "routeId": "e44eca0e5eb15a660d906",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c7/17/47/c71747b8-f304-f7a5-297d-a89b0a865f80/1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/live-feat-chung-ha-single/1523264709?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Live (feat. Chung Ha)",
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "hair down (remix)",

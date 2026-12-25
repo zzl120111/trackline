@@ -145,12 +145,12 @@
       "editionNote": "该指定发行的音频曲数与原版曲序一致；非全生涯。",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0237daad00ae3441122784f59a",
+        "url": "https://i.scdn.co/image/ab67616d0000b27337daad00ae3441122784f59a",
         "title": "Polaris - The 1st Album",
         "source": "https://open.spotify.com/album/1CFkIOJvK6sZgVYb0Wcwzo",
-        "w": 267,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 569,
+        "h": 640,
+        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。"
       }
     },
     {
@@ -497,12 +497,12 @@
       "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aea2c6f9fc6038ccd459bfc3",
-        "title": "KANGTA 1st Concert Pinetree",
+        "url": "https://i.scdn.co/image/ab67616d0000b273aea2c6f9fc6038ccd459bfc3",
         "source": "https://open.spotify.com/album/1p881hmZMQVlFXgvuMt2wC",
-        "w": 300,
-        "h": 167,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 357,
+        "title": "KANGTA 1st Concert Pinetree",
+        "note": "同一精确Spotify发行ID、日期/曲数/曲位核对；官方较大矩形封面实解码（短边不足500px），先保留已核大图引用，仍待查更高清同版原图。非本地图，不计严格高清率。"
       }
     },
     {
@@ -622,7 +622,16 @@
       "routeId": "e5c464955c9f0c0335851",
       "catalogCount": 12,
       "catalogCountSource": "https://open.spotify.com/album/5GwnF7UWI9CuuIi3idTw5p",
-      "editionNote": "该指定发行的音频曲数与原版曲序一致；非全生涯。"
+      "editionNote": "该指定发行的音频曲数与原版曲序一致；非全生涯。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f7c9d58839c964353000c658",
+        "source": "https://open.spotify.com/album/5GwnF7UWI9CuuIi3idTw5p",
+        "w": 456,
+        "h": 640,
+        "title": "PERSONA - The 3rd Album",
+        "note": "同一精确Spotify发行ID、日期/曲数/曲位核对；官方较大矩形封面实解码（短边不足500px），先保留已核大图引用，仍待查更高清同版原图。非本地图，不计严格高清率。"
+      }
     },
     {
       "title": "Eternity",
@@ -712,12 +721,12 @@
       "editionNote": "该指定发行的音频曲数与原版曲序一致；非全生涯。",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a162397705da2cbc5321ef81",
-        "title": "Eternity",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a162397705da2cbc5321ef81",
         "source": "https://open.spotify.com/album/5GpvsORN9vTRLuKBGDrUsu",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "title": "Eternity",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       }
     },
     {

@@ -116,12 +116,13 @@
       "routeId": "e0e6c8b47b361c9ee183c",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/7b/76/fc7b765a-7264-2ca2-5714-f9a131a18a48/5368.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/7b/76/fc7b765a-7264-2ca2-5714-f9a131a18a48/5368.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1463773583",
         "title": "School Byeolgok",
-        "w": 100,
-        "h": 100,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "w": 600,
+        "h": 600,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。",
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
       },
       "catalogCount": 12,
       "catalogCountSource": "https://music.apple.com/us/album/school-byeolgok/1463773583?uo=4"
@@ -1203,12 +1204,13 @@
         "https://music.apple.com/us/album/blue-note/1397154741"
       ],
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/94/02/1094029d-7298-ec51-9a26-bd774b371c68/cover-_Blue_Note.jpg/100x100bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/blue-note/1397154741",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27365ee7a8b416539c90b35ea3f",
+        "source": "https://open.spotify.com/album/3ui4GnonuPReeNKPYGRKMD",
         "title": "Blue Note",
-        "w": 100,
-        "h": 100
+        "w": 640,
+        "h": 640,
+        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。平台日期表记差异保留原刊期，封面身份按同一精确发行及全录音ID判定。 此Spotify数字版日期 2000-05-30；现资料历史日期 2000-05-31，本图仅对应数字版，非声称为原实体封面。"
       },
       "catalogCount": 12,
       "catalogCountSource": "https://open.spotify.com/album/3ui4GnonuPReeNKPYGRKMD"
@@ -1241,12 +1243,13 @@
         "https://music.apple.com/us/album/three-words-single/1311248780"
       ],
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/a6/8d/d1a68d8c-744f-7b35-76b3-d16346a7857e/DIGITAL_SINGLE_COVER_4000.jpg/100x100bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/three-words-single/1311248780",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273bd837fa13f372cc75fac7d89",
+        "source": "https://open.spotify.com/album/6pN2wvuzGHURmVNXbpRaei",
+        "w": 640,
+        "h": 640,
         "title": "THREE WORDS",
-        "w": 100,
-        "h": 100
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/three-words-single/1311248780?uo=4"
@@ -1697,7 +1700,16 @@
       },
       "routeId": "e34e34ac85c5c5442d7c2",
       "catalogCount": 9,
-      "catalogCountSource": "https://open.spotify.com/embed/album/5f2LzIFxljQF4FH7w3rXcQ"
+      "catalogCountSource": "https://open.spotify.com/embed/album/5f2LzIFxljQF4FH7w3rXcQ",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b8d306406ad114fc9131a078",
+        "source": "https://open.spotify.com/album/5f2LzIFxljQF4FH7w3rXcQ",
+        "w": 640,
+        "h": 640,
+        "title": "ANOTHER LIGHT",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "ALL FOR YOU",
@@ -1802,12 +1814,13 @@
         "https://music.apple.com/us/album/dont-look-back-single/1551266308"
       ],
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/83/fa/7c83faaf-7b72-62e6-70bd-471b6189fcdb/Cover.jpg/100x100bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/dont-look-back-single/1551266308",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273fc17257260d724fbb5e7417c",
+        "source": "https://open.spotify.com/album/63fxv7o113Zji3oLeXgswm",
+        "w": 640,
+        "h": 640,
         "title": "DON'T LOOK BACK",
-        "w": 100,
-        "h": 100
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/dont-look-back-single/1551266308?uo=4"
@@ -1928,12 +1941,13 @@
       "typeSource": "https://music.apple.com/us/album/alibaba-and-the-40-thieves-original-soundtrack/1463772931",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/48/6b/3f/486b3f8a-b51e-6f25-d800-52172f6b6bca/8020779.jpg/100x100bb.jpg",
         "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/alibaba-and-the-40-thieves-original-soundtrack/1463772931",
-        "w": 100,
-        "h": 100,
-        "title": "Alibaba and the 40 Thieves (Original Soundtrack)"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/48/6b/3f/486b3f8a-b51e-6f25-d800-52172f6b6bca/8020779.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/alibaba-and-the-40-thieves-original-soundtrack/1463772931?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Alibaba and the 40 Thieves (Original Soundtrack)",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       },
       "routeId": "e177e2ada44e999d2be9e",
       "catalogCount": 13,
@@ -2039,12 +2053,13 @@
       "typeSource": "https://music.apple.com/jp/album/the-20th-anniversary-japan-edition/1829379720",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/80/ea/7980ea43-8f79-f061-a9ea-9c1010acd5fd/4945817821553_cover.jpg/100x100bb.jpg",
         "provider": "Apple Music",
-        "source": "https://music.apple.com/jp/album/the-20th-anniversary-japan-edition/1829379720",
-        "w": 100,
-        "h": 99,
-        "title": "THE 20TH ANNIVERSARY (Japan Edition)"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/80/ea/7980ea43-8f79-f061-a9ea-9c1010acd5fd/4945817821553_cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/the-20th-anniversary-japan-edition/1829379720?uo=4",
+        "w": 600,
+        "h": 595,
+        "title": "THE 20TH ANNIVERSARY (Japan Edition)",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       },
       "routeId": "edfe71677f104a3643c0f",
       "catalogCount": 11,

@@ -103,12 +103,12 @@
       "routeId": "e87c4b52028ff8e4ef597",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024069981a00de3e7739826525",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734069981a00de3e7739826525",
         "source": "https://open.spotify.com/album/7uxUZh3iA2IAvMIlSPxZV2",
+        "w": 640,
+        "h": 640,
         "title": "Traveling You",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/1574481478"
@@ -241,12 +241,12 @@
       "routeId": "e4b44d607de6d66dc90c7",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc7793c97249be2e703ee13e",
+        "url": "https://i.scdn.co/image/ab67616d0000b273cc7793c97249be2e703ee13e",
         "source": "https://open.spotify.com/album/2VL6AGZJ56DvAAKK5YlhmD",
+        "w": 640,
+        "h": 640,
         "title": "Extreme Happiness",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/1448656190"
@@ -861,12 +861,13 @@
       "routeId": "e67a13bfffeca57052b32",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/d7/bd/7dd7bd67-25a2-3ce2-3eb2-6d0cf9492ffb/8806163354729.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/d7/bd/7dd7bd67-25a2-3ce2-3eb2-6d0cf9492ffb/8806163354729.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/good-bye-bset/1760730472",
         "title": "Good Bye & Best",
-        "w": 100,
-        "h": 100,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "w": 600,
+        "h": 600,
+        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。",
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
       },
       "catalogCount": 14,
       "catalogCountSource": "https://music.apple.com/us/album/good-bye-bset/1760730472?uo=4"

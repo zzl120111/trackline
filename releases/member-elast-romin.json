@@ -31,7 +31,16 @@
           "routeId": "t4f5118594302484ee583"
         }
       ],
-      "routeId": "ee64f5fafc67b6480f390"
+      "routeId": "ee64f5fafc67b6480f390",
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/203971/20397165.jpg",
+        "title": "Remember",
+        "source": "https://music.bugs.co.kr/album/20397165",
+        "w": 1200,
+        "h": 1200,
+        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
+      }
     },
     {
       "title": "퍼스트 러브 (First Love)",
@@ -73,7 +82,8 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1608496208",
-          "routeId": "t421c43f3612f15baa17b"
+          "routeId": "t421c43f3612f15baa17b",
+          "participationSource": "https://music.apple.com/us/album/1608495784"
         },
         {
           "title": "Star light (Instrumental)",
@@ -81,10 +91,11 @@
           "disc": 1,
           "number": 3,
           "url": "https://music.apple.com/us/song/1608496235",
-          "routeId": "tec77bb0f49890d888161"
+          "routeId": "tec77bb0f49890d888161",
+          "participationSource": "https://music.apple.com/us/album/1608495784"
         }
       ],
-      "editionNote": "Bugs 中文译名《所以我和黑粉结婚了》OST Part.5，同版4曲位，Romin仅原唱及伴奏两曲位。https://music.bugs.co.kr/album/4046701",
+      "editionNote": "Apple Music 美国版完整4个实际音频曲位，按实际署名核实本人参与位置 1,3；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
       "rights": {
         "name": "℗ 2021 MUSIC&NEW",
         "source": "https://music.apple.com/us/album/1608495784"
@@ -98,7 +109,12 @@
         "w": 100,
         "h": 100,
         "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+      },
+      "artistParticipationPositions": [
+        1,
+        3
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/1608495784"
     }
   ],
   "routeHistory": []

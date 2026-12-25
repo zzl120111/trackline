@@ -27,12 +27,12 @@
       "routeId": "ef6f64e96d045d4f0b226",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/c6/fb/5fc6fbe8-a07b-4de8-ab2d-2512f28fbfd0/cover_KM0022550_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/c6/fb/5fc6fbe8-a07b-4de8-ab2d-2512f28fbfd0/cover_KM0022550_1.jpg/600x600bb.jpg",
         "title": "Moon (with VIVIZ, Minhyuk, KIHYUN, I.M, HOSHI, WONWOO, MINGYU, 도겸, SEUNGKWAN, HELLO GLOOM, ROCKY, CHOI YOOJUNG, 김도연(Weki Meki), 찬희, Bang Chan & MOON SUA) - Single",
         "source": "https://music.apple.com/us/album/moon-with-viviz-minhyuk-kihyun-i-m-hoshi-wonwoo-mingyu/1808366209",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
       }
     },
     {
@@ -85,11 +85,12 @@
           "url": "https://music.apple.com/us/song/1651549702",
           "disc": 1,
           "number": 2,
-          "routeId": "tbcd29f916266d7444028"
+          "routeId": "tbcd29f916266d7444028",
+          "participationSource": "https://music.apple.com/us/album/1651549700"
         }
       ],
       "rights": "℗ 2022 STUDIO Jamm, Showplay,under license to Kakao Entertainment",
-      "editionNote": "仅核可见曲位，非整版。",
+      "editionNote": "Apple Music 美国版完整3个实际音频曲位，按实际署名核实本人参与位置 2；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
       "routeId": "e4bffc71c471bb9da83b6",
       "cover": {
         "provider": "Apple Music",
@@ -99,7 +100,11 @@
         "w": 100,
         "h": 100,
         "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+      },
+      "artistParticipationPositions": [
+        2
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/1651549700"
     },
     {
       "title": "Reborn Rich (Original Soundtrack), Pt. 4 - Single",

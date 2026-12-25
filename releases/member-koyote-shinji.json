@@ -105,12 +105,12 @@
       "routeId": "eb565d071da28ef5e535e",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a87fdda28c85b6a83c53a23e",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a87fdda28c85b6a83c53a23e",
         "source": "https://open.spotify.com/album/5Q1t0fN8OmP6xnJ6J3gmKT",
         "title": "1st Album",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。"
       },
       "catalogCount": 10,
       "catalogCountSource": "https://open.spotify.com/album/5Q1t0fN8OmP6xnJ6J3gmKT",
@@ -534,7 +534,16 @@
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
-      "routeId": "ece2aaa6cffed5cd8aad3"
+      "routeId": "ece2aaa6cffed5cd8aad3",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d842073696aea22abbe867d3",
+        "source": "https://open.spotify.com/album/2JriQMlcQZ4tjmlIyRAX4p",
+        "title": "Fantastic Duo Part.18",
+        "w": 640,
+        "h": 640,
+        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。"
+      }
     },
     {
       "title": "Giant (Original Soundtrack) Part.1",

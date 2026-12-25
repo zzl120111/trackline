@@ -215,7 +215,8 @@
           "url": "https://music.apple.com/us/album/pop-star/1608499598?i=1608499611&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t5e46b0dd5f89f19d46ff"
+          "routeId": "t5e46b0dd5f89f19d46ff",
+          "participationSource": "https://music.apple.com/us/album/1608499598"
         },
         {
           "title": "Pop star (Instrumental)",
@@ -223,7 +224,8 @@
           "url": "https://music.apple.com/us/album/pop-star-instrumental/1608499598?i=1608499619&uo=4",
           "disc": 1,
           "number": 3,
-          "routeId": "tf44ec8587ef8f3c6ddeb"
+          "routeId": "tf44ec8587ef8f3c6ddeb",
+          "participationSource": "https://music.apple.com/us/album/1608499598"
         }
       ],
       "sourceTrackCount": 3,
@@ -232,7 +234,7 @@
         "source": "https://music.apple.com/us/album/so-i-married-the-anti-fan-original-television/1608499598?uo=4"
       },
       "typeSource": "https://music.apple.com/us/album/so-i-married-the-anti-fan-original-television/1608499598?uo=4",
-      "editionNote": "仅核实当前可见曲位，不代表整张发行。",
+      "editionNote": "Apple Music 美国版完整8个实际曲位；#1–6 为JJ Project两人共同演唱，#7 Jinyoung与#8 JAY B独唱分别仅归个人。此成员仅列本人共同或独唱位，不作为完整母版。",
       "cover": {
         "provider": "Apple Music",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/b0/ef/36b0ef97-b902-ebef-c8e4-883b3e9ede9c/8809856762344.jpg/100x100bb.jpg",
@@ -243,7 +245,12 @@
       },
       "routeId": "e8ad38501b0e1ed1a56ec",
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/so-i-married-the-anti-fan-original-television/1608499598?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/so-i-married-the-anti-fan-original-television/1608499598?uo=4",
+      "artistParticipationPositions": [
+        1,
+        3
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/1608499598"
     },
     {
       "title": "MY ROOMMATE IS A GUMIHO (Original Television Soundtrack), Pt. 7 ",
@@ -927,11 +934,12 @@
       "routeId": "ed61107a9422f1d7b6f85",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0b/7d/cc/0b7dcc37-f055-b4fb-acfd-0f1f2c77a03b/738676860863_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0b/7d/cc/0b7dcc37-f055-b4fb-acfd-0f1f2c77a03b/738676860863_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/present-you/1698316662?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Present : YOU"
+        "w": 600,
+        "h": 600,
+        "title": "Present : YOU",
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
       },
       "catalogCount": 16,
       "catalogCountSource": "https://music.apple.com/us/album/present-you/1698316662?uo=4",
@@ -979,11 +987,12 @@
       "routeId": "e1bbb750a008f0cbae106",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/e1/98/54e19893-7aa2-3cb3-e520-84a89152ef49/738676857160_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/e1/98/54e19893-7aa2-3cb3-e520-84a89152ef49/738676857160_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/me-edition/1697782627?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "&ME Edition"
+        "w": 600,
+        "h": 600,
+        "title": "&ME Edition",
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
       },
       "catalogCount": 28,
       "catalogCountSource": "https://music.apple.com/us/album/me-edition/1697782627?uo=4",
@@ -1108,11 +1117,12 @@
       "routeId": "eb0d665b4bf391e834baa",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/e5/e1/d1e5e1ec-ec01-bbf8-8751-122b6aa98e1b/jacket_EJXX00030B00Z_550.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/e5/e1/d1e5e1ec-ec01-bbf8-8751-122b6aa98e1b/jacket_EJXX00030B00Z_550.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/the-new-era-special-edition-ep/1538126279?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "THE New Era(Special Edition) - EP"
+        "w": 600,
+        "h": 600,
+        "title": "THE New Era(Special Edition) - EP",
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/the-new-era-special-edition-ep/1538126279?uo=4",

@@ -117,12 +117,12 @@
       "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e5518f67e368b291428686fc",
-        "title": "No More Drama",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e5518f67e368b291428686fc",
         "source": "https://open.spotify.com/album/2eAMmZpmlnKqVQzz7XVRAv",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "title": "No More Drama",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       }
     },
     {
@@ -299,12 +299,12 @@
       "editionNote": "该指定发行的音频曲数与原版曲序一致；非全生涯。",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f7aac3614c83a79cd05aac2",
-        "title": "I Am The Future",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739f7aac3614c83a79cd05aac2",
         "source": "https://open.spotify.com/album/7kMabEXSfutAsRO7t46sh2",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "title": "I Am The Future",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       }
     },
     {
@@ -490,7 +490,16 @@
         }
       ],
       "editionNote": "Spotify 4曲同Apple 4曲；其他地区13曲版另保留。",
-      "routeId": "e889ec1b713021c85754c"
+      "routeId": "e889ec1b713021c85754c",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f592516aef9b0e1200c45625",
+        "source": "https://open.spotify.com/album/6vjMo3Y1yWPsiFVWt5Lpb5",
+        "title": "Back To The Memories - EP（韩国4曲版）",
+        "w": 640,
+        "h": 640,
+        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。"
+      }
     },
     {
       "title": "LUV(SHE) - Single",
@@ -668,7 +677,16 @@
           "routeId": "t7b1c77188e9ae053b029"
         }
       ],
-      "routeId": "eb2c6d04e4bc17bb10bca"
+      "routeId": "eb2c6d04e4bc17bb10bca",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/61/a4/7261a40e-0c51-a5b3-9247-6431f147ef3a/602508404528.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/weekand-single/1841791766?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "WEEKAND - Single",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "I Am the Future",
@@ -763,7 +781,16 @@
           "routeId": "td7a1e8bccd74e7182e0f"
         }
       ],
-      "routeId": "e3d10613da10ee8738c9f"
+      "routeId": "e3d10613da10ee8738c9f",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8d/8c/05/8d8c0527-f8a0-9246-bf6e-0ad5827fac43/00602527809601.rgb.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/i-am-the-future/1443894359?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "I Am the Future",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "FLARE - Single",
@@ -795,7 +822,16 @@
           "routeId": "t405f707cfcc15675dc2d"
         }
       ],
-      "routeId": "e7b88ae6a458018294c93"
+      "routeId": "e7b88ae6a458018294c93",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/99/9e/23999e3d-ae33-debc-e6af-26ddb96dea9d/888272159370.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/flare-single/1834320615?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "FLARE - Single",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "I feel Hope - Single",
@@ -827,7 +863,16 @@
           "routeId": "te28843e5e574df66a3a9"
         }
       ],
-      "routeId": "e3fd9542b410cf9865472"
+      "routeId": "e3fd9542b410cf9865472",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/a2/c7/5ba2c744-0153-2394-3af8-76c6fc38ac72/602458709643.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/i-feel-hope-single/1841790458?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "I feel Hope - Single",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "HE (Don't wanna be alone) - Single",
@@ -859,7 +904,16 @@
           "routeId": "t04f4ce9945499a5e76fd"
         }
       ],
-      "routeId": "ed26d7a5e3a56d6ac9465"
+      "routeId": "ed26d7a5e3a56d6ac9465",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/9f/b2/299fb2f5-e072-1380-7e8d-af3aa2004cde/602435201177.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/he-dont-wanna-be-alone-single/1841792110?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "HE (Don't wanna be alone) - Single",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "TONIGHT - Single",
@@ -891,7 +945,16 @@
           "routeId": "t666f55eb927b6262474a"
         }
       ],
-      "routeId": "e31b15c3633105743ed2f"
+      "routeId": "e31b15c3633105743ed2f",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/d7/92/6ad792dd-d11e-186b-ba31-84ed5dfd64ff/602445221929.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/tonight-single/1855436740?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "TONIGHT - Single",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "A DON NO - Single",
@@ -914,7 +977,16 @@
           "routeId": "tab6c44d1d09b63963937"
         }
       ],
-      "routeId": "eb24adb35c6eb9dbdb981"
+      "routeId": "eb24adb35c6eb9dbdb981",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/57/4e/6a574eda-8202-f0d9-0902-f2ed1a45cc06/602465753288.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/a-don-no-single/6780775228?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "A DON NO - Single",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "STAY (Feat. Babylon) - Single",
@@ -937,7 +1009,16 @@
           "routeId": "tee22212863a4e392a5b0"
         }
       ],
-      "routeId": "ea722dde74947837a9053"
+      "routeId": "ea722dde74947837a9053",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/0c/7b/220c7bbf-6728-7408-1ff0-588c5290ff9d/602508281143.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/stay-feat-babylon-single/1841791372?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "STAY (Feat. Babylon) - Single",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     }
   ],
   "routeHistory": [

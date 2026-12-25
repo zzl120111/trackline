@@ -2044,11 +2044,12 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/3f/f1/763ff195-e369-ef60-bd38-6c9da5382102/cover_KM0021115_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/3f/f1/763ff195-e369-ef60-bd38-6c9da5382102/cover_KM0021115_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1804712798",
-        "w": 100,
-        "h": 100,
-        "title": "What's my name?"
+        "w": 600,
+        "h": 600,
+        "title": "What's my name?",
+        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。"
       },
       "routeId": "ee4f65f35c193e619e913",
       "catalogCount": 9,
@@ -3165,7 +3166,16 @@
         }
       ],
       "editionNote": "Apple同一发行及原平台曲位编号，团体署名逐轨筛选；如合辑或OST仅收有明确团体署名，不扩大为全部团曲。",
-      "routeId": "e1a36a41d1aaba682a176"
+      "routeId": "e1a36a41d1aaba682a176",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/da/14/f9da148a-e167-9d37-4614-3a4cb4eba2e7/888344229147.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/wonder-woman-single/1564685741?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Wonder Woman - Single",
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+      }
     },
     {
       "title": "Ghastly (Original Soundtrack)",
