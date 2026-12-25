@@ -48,12 +48,12 @@
       "routeId": "e58bd8ed64e4bb3eb40c5",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bb013bd2f203613e49780135",
+        "url": "https://i.scdn.co/image/ab67616d0000b273bb013bd2f203613e49780135",
         "source": "https://open.spotify.com/album/3439SZK94dmxR1awfdci4y",
+        "w": 640,
+        "h": 640,
         "title": "SEALOOK 2 (Original Soundtrack)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://open.spotify.com/album/3439SZK94dmxR1awfdci4y",
@@ -122,13 +122,13 @@
         }
       ],
       "cover": {
-        "title": "THE WORLD EP.FIN : WILL",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fb0dc2a2a2017bb36fce34a0",
-        "source": "https://open.spotify.com/album/1r0F1EzzNOaJyB7U0Jp5RH",
         "provider": "Spotify",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1r0F1EzzNOaJyB7U0Jp5RH"
+        "url": "https://i.scdn.co/image/ab67616d0000b273fb0dc2a2a2017bb36fce34a0",
+        "source": "https://open.spotify.com/album/1r0F1EzzNOaJyB7U0Jp5RH",
+        "w": 640,
+        "h": 640,
+        "title": "THE WORLD EP.FIN : WILL",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "routeId": "eb6b94aed4e145ad905bd",
       "rights": {
@@ -202,13 +202,13 @@
         }
       ],
       "cover": {
-        "title": "GOLDEN HOUR : Part.3 'In Your Fantasy Edition'",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023ffbde24ff08907da69adbc3",
-        "source": "https://open.spotify.com/album/2rBtlOpNMuE4u9imyZz0YL",
         "provider": "Spotify",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F2rBtlOpNMuE4u9imyZz0YL"
+        "url": "https://i.scdn.co/image/ab67616d0000b2733ffbde24ff08907da69adbc3",
+        "source": "https://open.spotify.com/album/2rBtlOpNMuE4u9imyZz0YL",
+        "w": 640,
+        "h": 640,
+        "title": "GOLDEN HOUR : Part.3 'In Your Fantasy Edition'",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "routeId": "e41e3ac4135d8a386a1d5",
       "rights": {
@@ -222,6 +222,140 @@
       "catalogCount": 15,
       "catalogCountSource": "https://music.apple.com/us/album/golden-hour-part-3-in-your-fantasy-edition/1822545714?uo=4",
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。"
+    },
+    {
+      "title": "SMB (w/ HONGJOONG)",
+      "date": "2025-01-15",
+      "type": "single",
+      "source": "https://open.spotify.com/album/1Lgz2bQZCHu1scUkX0qpnl",
+      "catalogCountSource": "https://open.spotify.com/album/1Lgz2bQZCHu1scUkX0qpnl",
+      "catalogCount": 1,
+      "full": true,
+      "credit": "Odetari, HONGJOONG",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "SMB (w/ HONGJOONG)",
+          "credit": "Odetari, HONGJOONG",
+          "url": "https://open.spotify.com/track/37BYze5s1mi14oE0U0c3Fg",
+          "routeId": "tf56aa1f04e1a8f8ea3aa"
+        }
+      ],
+      "identitySource": "https://www.qobuz.com/us-en/album/smb-w-hongjoong-odetari-hongjoong/gl6yriiqvee7b",
+      "additionalSource": "https://music.apple.com/us/album/smb-single/1787234291",
+      "editionNote": "Odetari 与 HONGJOONG 合作单曲一首，非团体全员参与。APG 为此发行授权方。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731c0acb72df72a8f6585092f5",
+        "source": "https://open.spotify.com/album/1Lgz2bQZCHu1scUkX0qpnl",
+        "w": 640,
+        "h": 640,
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
+        "title": "SMB (w/ HONGJOONG)"
+      },
+      "routeId": "e0b6d27c5f08767c8e5c0"
+    },
+    {
+      "title": "EENIE MEENIE",
+      "date": "2024-03-11",
+      "type": "single",
+      "source": "https://open.spotify.com/album/1q2RNzz09Vx3bOKK1yTyyg",
+      "catalogCountSource": "https://open.spotify.com/album/1q2RNzz09Vx3bOKK1yTyyg",
+      "catalogCount": 2,
+      "full": false,
+      "credit": "CHUNG HA, HONGJOONG",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 2,
+          "title": "EENIE MEENIE (Feat. HONGJOONG of ATEEZ)",
+          "credit": "CHUNG HA, HONGJOONG",
+          "url": "https://open.spotify.com/track/3WFTUAPrXvqg3SXC0bsukz",
+          "routeId": "t9041843806af99965e54"
+        }
+      ],
+      "identitySource": "https://music.apple.com/us/song/1734165449",
+      "additionalSource": "https://music.apple.com/us/album/eenie-meenie-single/1734165446",
+      "editionNote": "CHUNG HA 两曲发行第2曲为 HONGJOONG 合作人，Apple表演者明确为 Hongjoong Kim。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735f117dc77b6c36fba0ff9b1e",
+        "source": "https://open.spotify.com/album/1q2RNzz09Vx3bOKK1yTyyg",
+        "w": 640,
+        "h": 640,
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
+        "title": "EENIE MEENIE"
+      },
+      "routeId": "e5431a11ed438652fe221"
+    },
+    {
+      "title": "Taste of Korea",
+      "date": "2021-07-14",
+      "type": "single",
+      "source": "https://open.spotify.com/album/6y2jEyszRBHhL2e6h0APpY",
+      "catalogCountSource": "https://open.spotify.com/album/6y2jEyszRBHhL2e6h0APpY",
+      "catalogCount": 1,
+      "full": true,
+      "credit": "Rain, MONSTA X, Brave Girls, ATEEZ",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Summer Taste",
+          "credit": "Rain, MONSTA X, Brave Girls, ATEEZ",
+          "url": "https://open.spotify.com/track/00O6WnIB7sjxPipeaYnGp1",
+          "routeId": "td54f2556e57861677fc2"
+        }
+      ],
+      "identitySource": "https://www.melon.com/album/detail.htm?albumId=10651579",
+      "additionalSource": "https://envimedia.co/rain-brave-girls-monsta-x-and-ateez-team-up-to-bring-summer-taste/",
+      "editionNote": "Pepsi x Starship 企划单曲；官方以团体名署名，实际 ATEEZ 代表为 HONGJOONG/YUNHO，相关采访和官方 Melon 发行资料确认，非个人单飞发行。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27352b29f18d69c082bed83fcdf",
+        "source": "https://open.spotify.com/album/6y2jEyszRBHhL2e6h0APpY",
+        "w": 640,
+        "h": 640,
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
+        "title": "Taste of Korea"
+      },
+      "routeId": "eca2af7f2ac2b88173165"
+    },
+    {
+      "title": "KPOPPED (Apple TV+ Original Series Soundtrack)",
+      "date": "2025-09-19",
+      "type": "ost",
+      "source": "https://open.spotify.com/album/2YBF65bHn7YmRz5q9ecJmu",
+      "catalogCountSource": "https://open.spotify.com/album/2YBF65bHn7YmRz5q9ecJmu",
+      "catalogCount": 14,
+      "full": false,
+      "credit": "J Balvin, ATEEZ, KPOPPED",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 5,
+          "title": "Mi Gente - from \"KPOPPED\"",
+          "credit": "J Balvin, ATEEZ, KPOPPED",
+          "url": "https://open.spotify.com/track/1dXLPT7tx7uA3TSGQxmsRe",
+          "motherTrackRouteId": "t6c86a842de465ce50669",
+          "routeId": "t1ea84ed89fe3f337c24c"
+        }
+      ],
+      "identitySource": "https://tv.apple.com/us/episode/kylie-minogue-j-balvin-ateez/umc.cmc.63fhtqi9lwx9juz6qmulp2vk1",
+      "additionalSource": "https://unniepop.cl/2025/08/29/video-ateez-colabora-con-j-balvin-y-kylie-minogue-en-kpopped-el-nuevo-programa-de-apple-tv/",
+      "editionNote": "KPOPPED 官方 soundtrack 14曲母版；Apple TV节目确认双曲，报道识别 ATEEZ 分队实际成员，仅归为合作翻唱参与视图，非个人发行。",
+      "motherReleaseRouteId": "ef58e70f54bcf5e6399aa",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e364076a53b1701206f09e1b",
+        "source": "https://open.spotify.com/album/2YBF65bHn7YmRz5q9ecJmu",
+        "w": 640,
+        "h": 640,
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
+        "title": "KPOPPED (Apple TV+ Original Series Soundtrack)"
+      },
+      "routeId": "efb66df602ca03e6c179c"
     }
   ],
   "routeHistory": [

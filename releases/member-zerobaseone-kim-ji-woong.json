@@ -290,7 +290,16 @@
         }
       ],
       "editionNote": "Spotify 目录API状态READY，母版公开作品列表与曲位数量一致；共同署名的2曲原声带发行，发行方 Music&New 正式目录 https://its-new.co.kr/en/music/library_detail.aspx?lang=en&pageNum=1&seq=2759&type=&year=。",
-      "routeId": "ea2d3a0aad4867a990f34"
+      "routeId": "ea2d3a0aad4867a990f34",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273667996733b05b7003bb4ce46",
+        "source": "https://open.spotify.com/album/2OvNQjMvT4IVSDK9NcOKQP",
+        "w": 640,
+        "h": 640,
+        "title": "I AM A RUNNING MATE (Original Television Soundtrack) Special Track",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
     },
     {
       "title": "BLUE PARADISE",
@@ -314,6 +323,61 @@
       "editionNote": "Apple Music成员亲访＋正式WAKEONE曲序确认三人演唱分组；历史2025阵容，不代表当前团体。 仅确认本成员署名参与位置，非个人完整发行。",
       "participationSource": "https://music.apple.com/us/album/blue-paradise-ep/1795372994",
       "routeId": "e4b7478c36f6370884a39"
+    },
+    {
+      "title": "Roommates of Poongduck 304 (Original Television Soundtrack)",
+      "date": "2022-10-27",
+      "type": "ost",
+      "credit": "KIM JI WOONG、Yoon Seobin、Soon",
+      "source": "https://open.spotify.com/album/29SrVDrCE4AYNAxcy7TjaB",
+      "catalogCountSource": "https://open.spotify.com/album/29SrVDrCE4AYNAxcy7TjaB",
+      "catalogCount": 8,
+      "full": false,
+      "editionNote": "KIM JI WOONG个人OST参与曲目视图；母版8首，仅第1、2、5、6首署名该艺人；第5、6首为伴奏。",
+      "tracks": [
+        {
+          "title": "Dream of you",
+          "credit": "KIM JI WOONG, Yoon Seobin",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/2EQYBPhpSaDep7DRtfS0qq",
+          "routeId": "t84576636449d81926e1c"
+        },
+        {
+          "title": "I'll be…",
+          "credit": "KIM JI WOONG",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/2RcLVir3EiWnB87RFEMBSi",
+          "routeId": "t469c14781bc8c969033f"
+        },
+        {
+          "title": "Dream of you - Instrumental",
+          "credit": "KIM JI WOONG, Yoon Seobin",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/4TNUPKwMnm1jCFzLq1QkzH",
+          "routeId": "tb45f672986ecbf8a9669"
+        },
+        {
+          "title": "I'll be… - Instrumental",
+          "credit": "KIM JI WOONG",
+          "disc": 1,
+          "number": 6,
+          "url": "https://open.spotify.com/track/1Pr1PDJ8B29j8TkJpTtRlY",
+          "routeId": "t5648b309b50af5f631e2"
+        }
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739d551a160ed54277f5f2fa8a",
+        "source": "https://open.spotify.com/album/29SrVDrCE4AYNAxcy7TjaB",
+        "w": 640,
+        "h": 640,
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
+        "title": "Roommates of Poongduck 304 (Original Television Soundtrack)"
+      },
+      "routeId": "e003ec05aadb845d49441"
     }
   ],
   "routeHistory": []

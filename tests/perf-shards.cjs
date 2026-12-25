@@ -1,5 +1,13 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),os=require('node:os'),path=require('node:path');
+function expandAppleGenreNote(entry){
+ if(!entry?.notePattern)return entry;
+ const m=/^https:\/\/music\.apple\.com\/([a-z]{2})\/(album|song)\/(?:[^/?]+\/)?(\d+)(?:\?([^#]*))?$/.exec(entry.source??'');
+ if(!m||!['a','b'].includes(entry.notePattern)||entry.note!==undefined||entry.noteRef!==undefined)throw Error('Invalid exact genre note pattern');
+ const t=/(?:^|&)i=(\d+)(?:&|$)/.exec(m[4]??'')?.[1]??m[3], region=m[1].toUpperCase(), album=m[3];
+ const note=entry.notePattern==='a'?`Apple iTunes 精确曲目ID ${t}（${region}）与曲名匹配；primaryGenreName 仅为平台曲目分类，不作为具体编曲风格。`:`Apple iTunes 地区 ${region} 精确发行ID ${album}；盘号、曲序及曲名匹配曲目ID ${t}。primaryGenreName 仅为平台曲目分类，不推断具体编曲风格。`;
+ const {notePattern,...rest}=entry;return {...rest,note};
+}
 test('all 45967 track/song mappings preserved from canonical source in build-only shards',()=>{
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'genre-perf-'));
  try {
@@ -8,7 +16,7 @@ test('all 45967 track/song mappings preserved from canonical source in build-onl
  const shards=require('../scripts/build-genre-shards.cjs').build(root);
  const actual={track:{},song:{}};let max=0;
  for(const f of fs.readdirSync(path.join(root,'genre-shards'))){const p=path.join(root,'genre-shards',f),data=JSON.parse(fs.readFileSync(p));max=Math.max(max,fs.statSync(p).size);Object.assign(actual[f.split('-')[0]],data);}
- for(const kind of ['track','song']){const source=db[kind+'s'];assert.equal(Object.keys(source).length,Object.keys(actual[kind]).length);for(const [id,k] of Object.entries(source)){const entry=db.records[k];if(entry.noteRef!==undefined){assert.equal(entry.kind,'platform-category');assert.equal(typeof db.noteTemplates[entry.noteRef],'string');assert.equal(entry.note,undefined);const {noteRef,...rest}=entry;assert.deepEqual(actual[kind][id],{...rest,note:db.noteTemplates[noteRef]});}else assert.deepEqual(actual[kind][id],entry);}}
+ for(const kind of ['track','song']){const source=db[kind+'s'];assert.equal(Object.keys(source).length,Object.keys(actual[kind]).length);for(const [id,k] of Object.entries(source)){const entry=expandAppleGenreNote(db.records[k]);if(entry.noteRef!==undefined){assert.equal(entry.kind,'platform-category');assert.equal(typeof db.noteTemplates[entry.noteRef],'string');assert.equal(entry.note,undefined);const {noteRef,...rest}=entry;assert.deepEqual(actual[kind][id],{...rest,note:db.noteTemplates[noteRef]});}else assert.deepEqual(actual[kind][id],entry);}}
  assert.ok(max<128*1024);console.log('Verified all mapping values; max request',max,'bytes; buckets',shards.size);
  }finally{fs.rmSync(root,{recursive:true,force:true});}
 });

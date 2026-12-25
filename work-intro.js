@@ -27,9 +27,17 @@ function entity(kind,id,x,esc,out){
  :'《'+x.title+'》在已收录资料中署名 '+artist(x.artist)+'。'+(names.length?'核实的发行关联：'+names.map(n=>'《'+n+'》').join('、')+'。':rank?'例如，'+rank.platform+' 的 '+rank.period+' 记录中列第 '+rank.rank+' 名。':'目前只核实了当前页面所列的署名。');
  return display(note,f,esc,out);
 }
+function expandAppleGenreNote(entry){
+ if(!entry?.notePattern)return entry;
+ const m=/^https:\/\/music\.apple\.com\/([a-z]{2})\/(album|song)\/(?:[^/?]+\/)?(\d+)(?:\?([^#]*))?$/.exec(entry.source??'');
+ if(!m||!['a','b'].includes(entry.notePattern)||entry.note!==undefined||entry.noteRef!==undefined)throw Error('Invalid exact genre note pattern');
+ const t=/(?:^|&)i=(\d+)(?:&|$)/.exec(m[4]??'')?.[1]??m[3], region=m[1].toUpperCase(), album=m[3];
+ const note=entry.notePattern==='a'?`Apple iTunes 精确曲目ID ${t}（${region}）与曲名匹配；primaryGenreName 仅为平台曲目分类，不作为具体编曲风格。`:`Apple iTunes 地区 ${region} 精确发行ID ${album}；盘号、曲序及曲名匹配曲目ID ${t}。primaryGenreName 仅为平台曲目分类，不推断具体编曲风格。`;
+ const {notePattern,...rest}=entry;return {...rest,note};
+}
 function genre(id,kind,esc,out,record){
  const db=window.TracklineSongGenres??{}, map=kind==='track'?db.tracks:db.songs;
- const raw=record??(map&&db.records?.[map[id]]);
+ const raw=expandAppleGenreNote(record??(map&&db.records?.[map[id]]));
  const data=raw?.noteRef&&typeof db.noteTemplates?.[raw.noteRef]==='string'?{...raw,note:db.noteTemplates[raw.noteRef]}:raw;
  const valid=data&&typeof data.primary==='string'&&data.primary.trim()&&typeof data.source==='string'&&/^https:\/\//.test(data.source);
  return '<div class="panel details"><h2>曲风</h2>'+(valid?'<p><strong>'+(data.kind==='platform-category'?'平台分类：':'主要曲风：')+'</strong>'+esc(data.primary)+'</p>'+((data.secondary??[]).length?'<p><strong>融合／补充风格：</strong>'+data.secondary.map(esc).join('、')+'</p>':'')+(data.kind==='platform-category'?'<p class="muted">具体曲风待核；平台分类不等同于录音的细分音乐风格。</p>':'')+(data.note?'<p class="muted">'+esc(data.note)+'</p>':'')+'<p>'+out(data.source,'曲风出处')+'</p>':'<p class="muted">待核：尚无足够的该录音曲风证据，暂不推断。</p>')+'</div>';

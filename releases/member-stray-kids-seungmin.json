@@ -168,12 +168,13 @@
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
       "routeId": "e233d4de34259562c1df0",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b9/bc/58/b9bc58ce-2d5e-74a5-c1da-9c8e596a6625/738676860030_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1644436101",
-        "w": 100,
-        "h": 100,
-        "title": "MAXIDENT"
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27385bcbbac459056ad6ee9426b",
+        "source": "https://open.spotify.com/album/0T6hYH0UyDjNraWZk2mZWi",
+        "w": 640,
+        "h": 640,
+        "title": "MAXIDENT",
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。"
       },
       "catalogCount": 8,
       "catalogCountSource": "https://music.apple.com/us/album/maxident/1644436101?uo=4"
@@ -307,7 +308,7 @@
       "source": "https://music.apple.com/us/album/1800385825",
       "typeSource": "https://music.apple.com/us/album/1800385825",
       "credit": "Stray Kids",
-      "full": true,
+      "full": false,
       "tracks": [
         {
           "title": "Truman (HAN & Felix)",
@@ -316,10 +317,12 @@
           "number": 1,
           "url": "https://music.apple.com/us/album/truman-han-felix/1800385825",
           "routeId": "taddea3fb3538b7de889d",
-          "participationSource": "https://music.apple.com/us/album/1800385825"
+          "participationSource": "https://music.apple.com/us/album/1800385825",
+          "identityExcluded": true,
+          "identityNote": "原成员页错挂此录音；JYP官方明确实际演唱分队为HAN / Felix，不计入本成员个人作品；保留原始发行、音轨路由以查错，提供正确团体母版路径。"
         }
       ],
-      "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
+      "editionNote": "原成员页错挂此录音；JYP官方明确实际演唱分队为HAN / Felix，不计入本成员个人作品；保留原始发行、音轨路由以查错，提供正确团体母版路径。",
       "routeId": "e33c394c802d6f7d72351",
       "cover": {
         "provider": "Apple Music",
@@ -333,7 +336,20 @@
       "catalogCountSource": "https://music.apple.com/us/album/1800385825",
       "alternateSources": [
         "https://music.apple.com/us/album/truman-han-felix-single/1800385825?uo=4"
-      ]
+      ],
+      "identityExcluded": true,
+      "identityNote": "原成员页错挂此录音；JYP官方明确实际演唱分队为HAN / Felix，不计入本成员个人作品；保留原始发行、音轨路由以查错，提供正确团体母版路径。",
+      "identitySource": "https://straykids.jype.com/discography/57d8px76",
+      "identitySource2": "https://music.apple.com/us/album/mixtape-dominate-ep/1799804278",
+      "artistParticipationPositions": [],
+      "artistParticipationSource": "https://straykids.jype.com/discography/57d8px76",
+      "correctArtistIds": [
+        "member-stray-kids-han",
+        "member-stray-kids-felix"
+      ],
+      "correctArtistKey": "stray-kids",
+      "correctReleaseRouteId": "e0c45a5b13b0ee6bfa491",
+      "correctTrackRouteId": "te0530bc28f054c21cb57"
     },
     {
       "title": "SKZ-REPLAY 2026 Pt.1",
@@ -439,15 +455,45 @@
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
       "routeId": "e3bf95022ff12449cfb83",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/28/3a/8b283a10-46ec-fb86-b8d1-1ffc4d67f386/8809928959849_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/6844828720",
-        "w": 100,
-        "h": 100,
-        "title": "SKZ-REPLAY 2026 Pt.2"
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c3e9d7a6f66a31b4697d0a90",
+        "source": "https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA",
+        "w": 640,
+        "h": 640,
+        "title": "SKZ-REPLAY 2026 Pt.2",
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。"
       },
       "catalogCount": 21,
       "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=15675595"
+    },
+    {
+      "title": "CINEMA (Lee Know & Seungmin)",
+      "source": "https://music.apple.com/us/album/1800365212",
+      "date": "2025-03-21",
+      "type": "single",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/1800365212",
+      "full": true,
+      "credit": "Stray Kids",
+      "tracks": [
+        {
+          "title": "CINEMA (Lee Know & Seungmin)",
+          "credit": "Stray Kids",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1800365227",
+          "motherTrackRouteId": "t9f8f40e6622cdf5c8902",
+          "participationSource": "https://straykids.jype.com/discography/57d8px76",
+          "genre": "Ballad",
+          "genreSource": "https://music.apple.com/tm/album/giant-korean-ver/1799804278",
+          "routeId": "t360cf960ab51594a8a01"
+        }
+      ],
+      "identitySource": "https://straykids.jype.com/discography/57d8px76",
+      "additionalSource": "https://music.apple.com/tm/album/giant-korean-ver/1799804278",
+      "motherReleaseRouteId": "e2bf2b95cb7d268f6d043",
+      "editionNote": "JYP正式分队演唱+Apple单曲版一首音频；原团体署名不变，实际演唱分队为Lee Know / Seungmin；个人分队参与视图，生涯其余部分不据此宣称完整。",
+      "routeId": "eaa6a739871bea78f6ea8"
     }
   ],
   "routeHistory": []

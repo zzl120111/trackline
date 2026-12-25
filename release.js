@@ -70,7 +70,7 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  }
  href=address(x.routeId);currentRelease=x;
  if(x.identityPending){document.title=(track?.title??x.title)+' · 发行归属待核 · 音序';root.innerHTML='<h1>'+esc(track?.title??x.title)+'</h1><p>发行归属待核，暂不计作该艺人的已核实作品。</p><p>'+esc(x.identityNote)+'</p><p>'+out(x.identitySource,'平台原始记录')+' · '+out(x.identitySource2,'交叉核验来源')+'</p><a href="artists/">返回艺人目录</a>';return;}
- if(x.identityExcluded){root.innerHTML='<h1>'+esc(track?.title??x.title)+'</h1><p>'+esc(x.identityNote)+'</p><p>'+out(x.identitySource,'身份纠错出处')+' · '+out(x.identitySource2,'发行查证')+'</p><a href="artists/">返回艺人目录</a>';return;}
+ if(x.identityExcluded){const correct=/^[a-z0-9-]+$/.test(x.correctArtistKey??'')&&/^e[0-9a-f]{20}$/.test(x.correctReleaseRouteId??'')&&/^t[0-9a-f]{20}$/.test(x.correctTrackRouteId??'')?'<p><a href="release.html?artist='+encodeURIComponent(x.correctArtistKey)+'&amp;id='+encodeURIComponent(x.correctReleaseRouteId)+'&amp;track='+encodeURIComponent(x.correctTrackRouteId)+'">查看正确署名的曲目</a></p>':'';root.innerHTML='<h1>'+esc(track?.title??x.title)+'</h1><p>'+esc(x.identityNote)+'</p><p>'+out(x.identitySource,'身份纠错出处')+' · '+out(x.identitySource2,'发行查证')+'</p>'+correct+'<a href="artists/">返回艺人目录</a>';return;}
  const title=track?.title??x.title;document.title=title+' · 音序｜由 ChatGPT 制作';
  const selectedCredit=track?.credit||x.credit;
  const self=href+(t===null?'':'&track='+encodeURIComponent(track.routeId));
