@@ -106,12 +106,12 @@
       "routeId": "e5a533478417ffb425eaa",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fdedc267be570221d32362bd",
-        "title": "Prologue at the End",
+        "url": "https://i.scdn.co/image/ab67616d0000b273fdedc267be570221d32362bd",
         "source": "https://open.spotify.com/album/1ErHcIhtRJidkPcIRSvqE5",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "w": 640,
+        "h": 640,
+        "title": "Prologue at the End",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://open.spotify.com/album/1ErHcIhtRJidkPcIRSvqE5",
@@ -139,7 +139,16 @@
       "routeId": "eab04cd99cd3304123037",
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/5GnNm4HegoMWSaNKAbyT0m",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a84ef25ace0027471026beee",
+        "source": "https://open.spotify.com/album/5GnNm4HegoMWSaNKAbyT0m",
+        "w": 640,
+        "h": 640,
+        "title": "Cherry Road",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
     }
   ],
   "routeHistory": []

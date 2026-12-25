@@ -310,7 +310,7 @@
           "routeId": "tfac5bf5b51040c8998e7"
         }
       ],
-      "editionNote": "Apple Music US 数字发行；声明曲数与音频返回曲数一致；曲目原署名保留",
+      "editionNote": "同一发行ID完整母版索引；本艺人实际参与曲位：1、3。其余曲位原署名与原有路由均保留，不计为本艺人独立录音。",
       "rights": {
         "name": "℗ 2014 Danal Entertainment",
         "source": "https://music.apple.com/us/album/gold-tower-original-soundtrack-pt-1-single/1647527263?uo=4"
@@ -325,7 +325,12 @@
         "title": "Gold Tower (Original Soundtrack), Pt. 1 - Single"
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/gold-tower-original-soundtrack-pt-1-single/1647527263?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/gold-tower-original-soundtrack-pt-1-single/1647527263?uo=4",
+      "artistParticipationPositions": [
+        1,
+        3
+      ],
+      "artistParticipationSource": "https://itunes.apple.com/lookup?id=1647527263&entity=song&country=us&limit=200"
     },
     {
       "title": "My Lovely Girl (Original Television Soundtrack), Pt. 7 - Single",
@@ -361,7 +366,7 @@
           "routeId": "tedbcb07a880e1050524d"
         }
       ],
-      "editionNote": "Apple Music US 数字发行；声明曲数与音频返回曲数一致；曲目原署名保留",
+      "editionNote": "同一发行ID完整母版索引；本艺人实际参与曲位：1。其余曲位原署名与原有路由均保留，不计为本艺人独立录音。",
       "rights": {
         "name": "℗ 2014 ASTORY CO., LTD., under license to Dreamus",
         "source": "https://music.apple.com/us/album/my-lovely-girl-original-television-soundtrack-pt-7-single/1550954579?uo=4"
@@ -376,7 +381,11 @@
         "title": "My Lovely Girl (Original Television Soundtrack), Pt. 7 - Single"
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/my-lovely-girl-original-television-soundtrack-pt-7-single/1550954579?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/my-lovely-girl-original-television-soundtrack-pt-7-single/1550954579?uo=4",
+      "artistParticipationPositions": [
+        1
+      ],
+      "artistParticipationSource": "https://itunes.apple.com/lookup?id=1550954579&entity=song&country=us&limit=200"
     },
     {
       "title": "BLACK LABEL",
@@ -440,12 +449,12 @@
       "routeId": "e44b97c91b018848069a5",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0211e775512911343411545bd3",
-        "title": "BLACK LABEL",
+        "url": "https://i.scdn.co/image/ab67616d0000b27311e775512911343411545bd3",
         "source": "https://open.spotify.com/album/2xIzfxvkJFxQsi4tyWpZMc",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "w": 640,
+        "h": 640,
+        "title": "BLACK LABEL",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/black-label-ep/973327199"

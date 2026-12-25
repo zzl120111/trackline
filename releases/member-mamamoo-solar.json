@@ -1334,7 +1334,7 @@
       ],
       "note": "平台仅核实该艺人实际音频曲位；不可将合辑其他歌曲计入，或将平台仅显示部分的版本当作完整。 仅已证实的本人参与曲位；不纳入其他艺人的独立曲位。",
       "typeSource": "https://music.apple.com/us/album/1775575059",
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "editionNote": "Apple US发行ID的母版分母为2，但当前US区域仅返回/显示原第2曲Love Letter；原#1 First Love在韩国Bugs目录另有完整2曲版本。此版非缺艺人署名，也不补地区不可用音频；原#2编号保留。",
       "routeId": "ea69b8c3edfe286978f6a",
       "cover": {
         "provider": "Apple Music",
@@ -1345,7 +1345,11 @@
         "title": "Solar Gamsung Pt.8"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/id1775575059"
+      "catalogCountSource": "https://music.apple.com/us/album/id1775575059",
+      "artistParticipationPositions": [
+        2
+      ],
+      "artistParticipationSource": "https://itunes.apple.com/lookup?id=1775575059&entity=song&country=us&limit=200"
     },
     {
       "title": "Solar Gamsung Pt.8 (韩国版)",
@@ -1825,11 +1829,12 @@
       "routeId": "e0b7cca0c58d506791fae",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022c851fa761d56942e1454037",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732c851fa761d56942e1454037",
         "source": "https://open.spotify.com/album/3LiUU6i6FeECAv9pvU2pbs",
+        "w": 640,
+        "h": 640,
         "title": "Angel, DAB DAB",
-        "w": 300,
-        "h": 300
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/3LiUU6i6FeECAv9pvU2pbs",

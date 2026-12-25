@@ -579,12 +579,12 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025edb08bbd3be1f0a84c3da25",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735edb08bbd3be1f0a84c3da25",
         "source": "https://open.spotify.com/album/2OGyygNtDUboGIy7zmVhSl",
+        "w": 640,
+        "h": 640,
         "title": "Oh Sorry Ya",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/oh-sorry-ya-single/1815913774?uo=4"
@@ -707,12 +707,12 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d66a3cc63b420525a1659ada",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d66a3cc63b420525a1659ada",
         "source": "https://open.spotify.com/album/5WyawwlLnlCHeLGChPaJii",
+        "w": 640,
+        "h": 640,
         "title": "[BILLION MUSIC PROJECT VOL.1]",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/billion-music-project-vol-1-single/1698627297?uo=4"
@@ -796,12 +796,12 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0266b237ccb4beba99757a0f34",
+        "url": "https://i.scdn.co/image/ab67616d0000b27366b237ccb4beba99757a0f34",
         "source": "https://open.spotify.com/album/4RGoRtYQROGqNYU0ohmiL1",
+        "w": 640,
+        "h": 640,
         "title": "Balloon in Love",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/balloon-in-love-single/1814065736?uo=4"
@@ -1048,6 +1048,30 @@
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/forever-july-single/6788698406?uo=4"
+    },
+    {
+      "title": "NEW FESTA EPISODE.10",
+      "date": "2022-08-10",
+      "type": "single",
+      "source": "https://open.spotify.com/album/0JjawvrG5PCuvtTR2gkbRG",
+      "catalogCountSource": "https://open.spotify.com/album/0JjawvrG5PCuvtTR2gkbRG",
+      "catalogCount": 3,
+      "full": false,
+      "credit": "Lee So Jung, Danny Koo, KIM JAE HWAN, SUNMI",
+      "editionNote": "节目发行：母版3曲，本艺人参与原位第3曲。翻唱原唱Sunwoojunga；Spotify完整曲序核实。",
+      "additionalSource": "https://music.bugs.co.kr/album/4078585?wl_ref=list_tr_07_tr",
+      "tracks": [
+        {
+          "title": "SPRINGIRLS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/2SGQKOhwqtiK5E9Bf8yDEL",
+          "credit": "SUNMI",
+          "editionNote": "翻唱/重新编曲：原唱鲜于贞娥（Sunwoojunga），Bugs发行方逐曲介绍与Kakao官方制作资料一致。",
+          "routeId": "td94186a828f459455c59"
+        }
+      ],
+      "routeId": "e97921d321311120094f3"
     }
   ],
   "routeHistory": []

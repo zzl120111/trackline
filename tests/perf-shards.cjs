@@ -8,7 +8,7 @@ test('all 45967 track/song mappings preserved from canonical source in build-onl
  const shards=require('../scripts/build-genre-shards.cjs').build(root);
  const actual={track:{},song:{}};let max=0;
  for(const f of fs.readdirSync(path.join(root,'genre-shards'))){const p=path.join(root,'genre-shards',f),data=JSON.parse(fs.readFileSync(p));max=Math.max(max,fs.statSync(p).size);Object.assign(actual[f.split('-')[0]],data);}
- for(const kind of ['track','song']){const source=db[kind+'s'];assert.equal(Object.keys(source).length,Object.keys(actual[kind]).length);for(const [id,k] of Object.entries(source))assert.deepEqual(actual[kind][id],db.records[k]);}
+ for(const kind of ['track','song']){const source=db[kind+'s'];assert.equal(Object.keys(source).length,Object.keys(actual[kind]).length);for(const [id,k] of Object.entries(source)){const entry=db.records[k];if(entry.noteRef!==undefined){assert.equal(entry.kind,'platform-category');assert.equal(typeof db.noteTemplates[entry.noteRef],'string');assert.equal(entry.note,undefined);const {noteRef,...rest}=entry;assert.deepEqual(actual[kind][id],{...rest,note:db.noteTemplates[noteRef]});}else assert.deepEqual(actual[kind][id],entry);}}
  assert.ok(max<128*1024);console.log('Verified all mapping values; max request',max,'bytes; buckets',shards.size);
  }finally{fs.rmSync(root,{recursive:true,force:true});}
 });

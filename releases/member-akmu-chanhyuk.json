@@ -110,12 +110,12 @@
       "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0210c764163ced0777e83de59f",
-        "title": "ERROR",
+        "url": "https://i.scdn.co/image/ab67616d0000b27310c764163ced0777e83de59f",
         "source": "https://open.spotify.com/album/0rOZyialXbHAA4qAKi0YaL",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "title": "ERROR",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       }
     },
     {
@@ -207,12 +207,12 @@
       "routeId": "eb77f49c163cd393c94da",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c675edee6479e3f798d90716",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c675edee6479e3f798d90716",
         "source": "https://open.spotify.com/album/4ay1EPfn8KVGqO2CpV5Ws8",
+        "w": 640,
+        "h": 640,
         "title": "EROS",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 9,
       "catalogCountSource": "https://open.spotify.com/album/4ay1EPfn8KVGqO2CpV5Ws8",
@@ -246,12 +246,12 @@
       "routeId": "e131e21900b07d79af2c5",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201c69db8b9568de96117f1c1",
+        "url": "https://i.scdn.co/image/ab67616d0000b27301c69db8b9568de96117f1c1",
         "source": "https://open.spotify.com/album/5va1w2j4Wfcrwe7f5MDWtT",
+        "w": 640,
+        "h": 640,
         "title": "1 TRILLION",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/5va1w2j4Wfcrwe7f5MDWtT",

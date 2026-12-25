@@ -29,7 +29,8 @@ function entity(kind,id,x,esc,out){
 }
 function genre(id,kind,esc,out,record){
  const db=window.TracklineSongGenres??{}, map=kind==='track'?db.tracks:db.songs;
- const data=record??(map&&db.records?.[map[id]]);
+ const raw=record??(map&&db.records?.[map[id]]);
+ const data=raw?.noteRef&&typeof db.noteTemplates?.[raw.noteRef]==='string'?{...raw,note:db.noteTemplates[raw.noteRef]}:raw;
  const valid=data&&typeof data.primary==='string'&&data.primary.trim()&&typeof data.source==='string'&&/^https:\/\//.test(data.source);
  return '<div class="panel details"><h2>曲风</h2>'+(valid?'<p><strong>'+(data.kind==='platform-category'?'平台分类：':'主要曲风：')+'</strong>'+esc(data.primary)+'</p>'+((data.secondary??[]).length?'<p><strong>融合／补充风格：</strong>'+data.secondary.map(esc).join('、')+'</p>':'')+(data.kind==='platform-category'?'<p class="muted">具体曲风待核；平台分类不等同于录音的细分音乐风格。</p>':'')+(data.note?'<p class="muted">'+esc(data.note)+'</p>':'')+'<p>'+out(data.source,'曲风出处')+'</p>':'<p class="muted">待核：尚无足够的该录音曲风证据，暂不推断。</p>')+'</div>';
 }

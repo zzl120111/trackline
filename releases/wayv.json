@@ -44,11 +44,12 @@
       "additionalSource": "https://music.apple.com/us/album/the-vision-the-1st-digital-ep/1449461860?uo=4",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dec03ee84ba1eb0000926306",
+        "url": "https://i.scdn.co/image/ab67616d0000b273dec03ee84ba1eb0000926306",
         "source": "https://open.spotify.com/album/6zaHxIDk15FXpLaeIDmiBk",
-        "w": 300,
-        "h": 300,
-        "title": "The Vision - The 1st Digital EP"
+        "w": 640,
+        "h": 640,
+        "title": "The Vision - The 1st Digital EP",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 3,
       "catalogCountSource": "https://open.spotify.com/album/6zaHxIDk15FXpLaeIDmiBk"
@@ -1379,6 +1380,28 @@
         "h": 100,
         "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
       }
+    },
+    {
+      "title": "Everytime",
+      "date": "2021-07-30",
+      "type": "ost",
+      "source": "https://open.spotify.com/album/4Vd1e6CleqWw7qggwZRHJJ",
+      "catalogCountSource": "https://open.spotify.com/album/4Vd1e6CleqWw7qggwZRHJJ",
+      "catalogCount": 1,
+      "full": true,
+      "credit": "WayV",
+      "editionNote": "完整独立单曲，与此前OST合辑的同名曲分开记版次。",
+      "tracks": [
+        {
+          "title": "Everytime",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/1ToGBJEWxe0WBjCr6k12el",
+          "credit": "WayV",
+          "routeId": "t4f2cb2b50f0f3a9d9d54"
+        }
+      ],
+      "routeId": "e970cffb3e8e7469f6481"
     }
   ],
   "routeHistory": [

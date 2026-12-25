@@ -229,12 +229,12 @@
       "routeId": "e367fc44adb663806ceb4",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0228c6b21209d828c6a5c07014",
-        "title": "The 2nd Album ‘Romanticize’",
+        "url": "https://i.scdn.co/image/ab67616d0000b27328c6b21209d828c6a5c07014",
         "source": "https://open.spotify.com/album/3fObIBSeJ1Cf7cxpx7f1Bs",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "w": 640,
+        "h": 640,
+        "title": "The 2nd Album ‘Romanticize’",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 10,
       "catalogCountSource": "https://open.spotify.com/album/3fObIBSeJ1Cf7cxpx7f1Bs",
@@ -270,12 +270,12 @@
       "routeId": "e7b2beeec55bcf77f1ccf",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a0a4d134416b8be01d4f7a71",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a0a4d134416b8be01d4f7a71",
         "source": "https://open.spotify.com/album/2kol4AtxVszuo0MJoqoJ5R",
+        "w": 640,
+        "h": 640,
         "title": "The 5th Mini Album 'CANVAS'",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/2kol4AtxVszuo0MJoqoJ5R",

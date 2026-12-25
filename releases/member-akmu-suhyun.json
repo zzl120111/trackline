@@ -27,12 +27,12 @@
       "routeId": "eca8e8e37d47739996f60",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e2e78cd44259d73fd8069a22",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e2e78cd44259d73fd8069a22",
         "source": "https://open.spotify.com/album/0HZr4guEtGfg2IZnChcVgw",
+        "w": 640,
+        "h": 640,
         "title": "ALIEN",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/0HZr4guEtGfg2IZnChcVgw",
@@ -67,12 +67,12 @@
       "routeId": "e927dd21c78f18ff1524f",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f0ba409c9bdf2e9b11b1ce26",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f0ba409c9bdf2e9b11b1ce26",
         "source": "https://open.spotify.com/album/3Wev8hw90fqnhlnGuSSg3B",
+        "w": 640,
+        "h": 640,
         "title": "Lovestruck in the City (Original Television Soundtrack) Pt.3",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/3Wev8hw90fqnhlnGuSSg3B",
@@ -110,12 +110,12 @@
       "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0242529191511e4e2f67048908",
-        "title": "It's Okay to Not Be Okay (Original Television Soundtrack), Pt.4",
+        "url": "https://i.scdn.co/image/ab67616d0000b27342529191511e4e2f67048908",
         "source": "https://open.spotify.com/album/76vBXydusWbXsHibhixOoO",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "title": "It's Okay to Not Be Okay (Original Television Soundtrack), Pt.4",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       }
     },
     {
@@ -154,7 +154,16 @@
       "routeId": "e7ef402458b273a610ef4",
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/4GxoEwxFNoMkDLbammppO8",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735fa3198cad925fa40572e67e",
+        "source": "https://open.spotify.com/album/4GxoEwxFNoMkDLbammppO8",
+        "w": 640,
+        "h": 640,
+        "title": "My Liberation Notes OST Part 7",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
     },
     {
       "title": "Reflection (From \"Mulan\")",
@@ -190,13 +199,273 @@
       "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02595f6f0eb526f68eae7b8866",
-        "title": "Reflection (From \"Mulan\")",
+        "url": "https://i.scdn.co/image/ab67616d0000b273595f6f0eb526f68eae7b8866",
         "source": "https://open.spotify.com/album/6RcZ2wIvWPeLv6SRU1P9Rq",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "title": "Reflection (From \"Mulan\")",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       }
+    },
+    {
+      "title": "Mr. Sunshine, Pt. 4 (Original Television Soundtrack)",
+      "date": "2018-07-29",
+      "type": "ost",
+      "source": "https://open.spotify.com/album/412Amy5rlX2yLXqSXsOPdE",
+      "catalogCountSource": "https://open.spotify.com/album/412Amy5rlX2yLXqSXsOPdE",
+      "catalogCount": 1,
+      "full": true,
+      "credit": "LEE SUHYUN",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Sori",
+          "credit": "LEE SUHYUN",
+          "url": "https://open.spotify.com/track/1IdhC5rXh9tPOj7um8aRkt",
+          "genre": "Waltz Ballad",
+          "genreSource": "https://music.bugs.co.kr/album/20182897",
+          "routeId": "t266ff5d2541da26501b1"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/20182897",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，全版收录；",
+      "routeId": "ef465db125e65846252e7"
+    },
+    {
+      "title": "Your Letter (Original Motion Picture Soundtrack)",
+      "date": "2025-08-26",
+      "type": "ost",
+      "source": "https://open.spotify.com/album/4jds8P9MpsOKTJzmBXCMM1",
+      "catalogCountSource": "https://open.spotify.com/album/4jds8P9MpsOKTJzmBXCMM1",
+      "catalogCount": 19,
+      "full": false,
+      "credit": "Various Artists",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Your Letter",
+          "credit": "LEE SUHYUN",
+          "url": "https://open.spotify.com/track/3w1Q9xlMlm4NeG5ydVSfwP",
+          "routeId": "tbdcd80e8de74a40766fd"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/20749524",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，仅本人参与曲位；",
+      "routeId": "e755c6f6803d92cb60eff"
+    },
+    {
+      "title": "Mr. Sunshine (Original Television Soundtrack)",
+      "date": "2018-10-01",
+      "type": "ost",
+      "source": "https://open.spotify.com/album/2Mw3RBLHI7wDBjuqUxQh6i",
+      "catalogCountSource": "https://open.spotify.com/album/2Mw3RBLHI7wDBjuqUxQh6i",
+      "catalogCount": 31,
+      "full": false,
+      "credit": "Various Artists",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 3,
+          "title": "Sori",
+          "credit": "LEE SUHYUN",
+          "url": "https://open.spotify.com/track/7glRbMzMIcJuYGfQpARyM1",
+          "genre": "Waltz Ballad",
+          "genreSource": "https://music.bugs.co.kr/album/20182897",
+          "routeId": "t255d3dd5f308dea3a876"
+        }
+      ],
+      "additionalSource": "https://music.apple.com/us/album/1777767016",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，仅本人参与曲位；数字31曲母版，不混入实体CD专属曲。",
+      "routeId": "e0b57d14e45ff117b8238"
+    },
+    {
+      "title": "J-POP REMAKE Vol.3",
+      "date": "2026-08-18",
+      "type": "single",
+      "source": "https://open.spotify.com/album/0JsbhtOrp9IKyOSkIMY4yq",
+      "catalogCountSource": "https://open.spotify.com/album/0JsbhtOrp9IKyOSkIMY4yq",
+      "catalogCount": 3,
+      "full": true,
+      "credit": "LEE SUHYUN",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Blue Lagoon (Korean Ver.)",
+          "credit": "LEE SUHYUN",
+          "url": "https://open.spotify.com/track/1N0SRNLYwNQwblq7sxPBoh",
+          "routeId": "ta1f2e9fa5c13cad4d9ef"
+        },
+        {
+          "disc": 1,
+          "number": 2,
+          "title": "Blue Lagoon (Japanese Ver.)",
+          "credit": "LEE SUHYUN",
+          "url": "https://open.spotify.com/track/5qDoF8jjGAyTenWwBwoZny",
+          "routeId": "tbfe16af65620e3cbf60f"
+        },
+        {
+          "disc": 1,
+          "number": 3,
+          "title": "Blue Lagoon (Inst.)",
+          "credit": "LEE SUHYUN",
+          "url": "https://open.spotify.com/track/5XTN1AxtGayApv7e8z92wa",
+          "routeId": "ta1ba47770ddd09145844"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/4153573",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，全版收录；松田圣子1980年日语原曲之2026翻唱，韩日语及伴奏版。",
+      "routeId": "ec8f8abe81563722b2894"
+    },
+    {
+      "title": "5.2 (feat. LEE SUHYUN)",
+      "date": "2021-05-13",
+      "type": "single",
+      "source": "https://open.spotify.com/album/1aEMUc73KsSG53ysHl8x9f",
+      "catalogCountSource": "https://open.spotify.com/album/1aEMUc73KsSG53ysHl8x9f",
+      "catalogCount": 2,
+      "full": false,
+      "credit": "10CM",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Sleepless in Seoul (feat. LEE SUHYUN)",
+          "credit": "10CM, LEE SUHYUN",
+          "url": "https://open.spotify.com/track/3OrmrZSVQJ8Kt017K51aF2",
+          "routeId": "tf6596d272f543c284a23"
+        }
+      ],
+      "additionalSource": "https://music.apple.com/us/song/1566979911",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，仅本人参与曲位；仅第1曲客串演唱，伴奏曲不归本人。",
+      "routeId": "e2e067711cc25d13ce8cb"
+    },
+    {
+      "title": "Hopeless Romantic",
+      "date": "2023-02-28",
+      "type": "album",
+      "source": "https://open.spotify.com/album/1EVvzyt33kcS37UOcQIhYS",
+      "catalogCountSource": "https://open.spotify.com/album/1EVvzyt33kcS37UOcQIhYS",
+      "catalogCount": 7,
+      "full": false,
+      "credit": "BIG Naughty",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Hopeless Romantic (Feat. LEE SUHYUN)",
+          "credit": "BIG Naughty, LEE SUHYUN",
+          "url": "https://open.spotify.com/track/0LY4jOJChwNOYUp2dTNEss",
+          "routeId": "tbac7b3c289571b695b08"
+        }
+      ],
+      "additionalSource": "https://music.apple.com/us/album/1674117247",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，仅本人参与曲位；",
+      "routeId": "e8773ddd2fa99524b5f46"
+    },
+    {
+      "title": "2014 YG FAMILY CONCERT IN SEOUL LIVE",
+      "date": "2014-11-28",
+      "type": "live",
+      "source": "https://open.spotify.com/album/4uI4ZBpgii7V7BwMDSZD9F",
+      "catalogCountSource": "https://open.spotify.com/album/4uI4ZBpgii7V7BwMDSZD9F",
+      "catalogCount": 37,
+      "full": false,
+      "credit": "YG Family",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 7,
+          "title": "Umbrella - Live",
+          "credit": "Epik High, LEE SUHYUN",
+          "url": "https://open.spotify.com/track/5FcwulVK0mfEtHEES8b3ow",
+          "routeId": "t5c1f9bf31f964fb9a959"
+        }
+      ],
+      "additionalSource": "https://music.apple.com/us/album/1314318144",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，仅本人参与曲位；演唱会现场合作曲。",
+      "routeId": "efba4fc0ab6cbb88fd519"
+    },
+    {
+      "title": "[THE SEASONS VolⅡ. 13] <AKMU's Long day Long night> ReːWake x LEE SUHYUN",
+      "date": "2023-12-23",
+      "type": "single",
+      "source": "https://open.spotify.com/album/3CboovTlKxcgO4EMwjVJ6n",
+      "catalogCountSource": "https://open.spotify.com/album/3CboovTlKxcgO4EMwjVJ6n",
+      "catalogCount": 1,
+      "full": true,
+      "credit": "LEE SUHYUN",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "The Veiled Path",
+          "credit": "LEE SUHYUN",
+          "url": "https://open.spotify.com/track/0BmMoxLwTSWUXchbPisAYp",
+          "routeId": "tb305595c1d1006fc378b"
+        }
+      ],
+      "additionalSource": "https://music.apple.com/us/album/1722981060",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，全版收录；刘在夏（유재하）原曲翻唱。",
+      "routeId": "ee5327d5839bea394f8f2"
+    },
+    {
+      "title": "2022 Christmas VIBE - LEE SUHYUN",
+      "date": "2023-01-01",
+      "type": "single",
+      "source": "https://open.spotify.com/album/6aSldLanu6Xdg355cJeOsY",
+      "catalogCountSource": "https://open.spotify.com/album/6aSldLanu6Xdg355cJeOsY",
+      "catalogCount": 1,
+      "full": true,
+      "credit": "LEE SUHYUN",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Santa Claus Is Comin' to Town",
+          "credit": "LEE SUHYUN",
+          "url": "https://open.spotify.com/track/06YdLdF3tAahEUKybe3gci",
+          "routeId": "t7800685483ce30b0dcfb"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/4082724",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，全版收录；2022 VIBE圣诞翻唱企划；数字单曲2023年1月1日发行。",
+      "routeId": "ef96945ae28f97d9852c6"
+    },
+    {
+      "title": "Sound of Music pt.2 : LIFE",
+      "date": "2025-10-21",
+      "type": "album",
+      "source": "https://open.spotify.com/album/0VlH7KKpMs4UpXsne5EBtr",
+      "catalogCountSource": "https://open.spotify.com/album/0VlH7KKpMs4UpXsne5EBtr",
+      "catalogCount": 12,
+      "full": false,
+      "credit": "JANNABI",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 6,
+          "title": "Mother (feat. LEE SUHYUN)",
+          "credit": "JANNABI, LEE SUHYUN",
+          "url": "https://open.spotify.com/track/7FzlXcggBOnrLDBAYd3I0q",
+          "routeId": "tf189f935eb02d786c4e6"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/4131076",
+      "identitySource": "https://music.bugs.co.kr/artist/80203306",
+      "editionNote": "Spotify同版完整总曲数与原始曲位核验，仅本人参与曲位；",
+      "routeId": "efad2b9b26a98435238e7"
     }
   ],
   "routeHistory": [
