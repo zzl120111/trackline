@@ -239,12 +239,12 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f64542e7fbd6357430a4281b",
-        "title": "GORILLA",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f64542e7fbd6357430a4281b",
         "source": "https://open.spotify.com/album/1Kp3csvCJpeAmqIUSN4g42",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "w": 640,
+        "h": 640,
+        "title": "GORILLA",
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/1Kp3csvCJpeAmqIUSN4g42"
@@ -1275,11 +1275,10 @@
       "routeId": "e56a55884ba7d991562b4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d6/0d/1b/d60d1b73-3027-f813-81df-c05e9e527e26/cover_KM0015736_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/%ED%88%AC%EC%9C%A0%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-sugar-man3-episode-1-ep/1649549834",
-        "w": 100,
-        "h": 100,
-        "title": "투유프로젝트 - Sugar Man3, Episode. 1"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d6/0d/1b/d60d1b73-3027-f813-81df-c05e9e527e26/cover_KM0015736_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1649549834",
+        "w": 600,
+        "h": 600
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/%ED%88%AC%EC%9C%A0%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-sugar-man3-episode-1-ep/1649549834?uo=4"
@@ -2524,7 +2523,16 @@
       ],
       "editionNote": "CUBE联合企划官方发行4曲；第1及4曲以PENTAGON团体署名，第2及3曲分属明确成员合作；保留各自完整原始署名，不当作PENTAGON独立正规专辑。",
       "additionalSource": "https://linkco.re/nZU3mz7M?lang=en",
-      "routeId": "edce33ee58eab6ed4817a"
+      "routeId": "edce33ee58eab6ed4817a",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e7e762a1f46ae45feb62ac66",
+        "source": "https://open.spotify.com/album/3OTb2OdIb20jHUhttAQPul",
+        "w": 640,
+        "h": 640,
+        "title": "ONE",
+        "note": "同一Spotify发行ID及全部有序录音ID精确一致；名称/当地日期存在展示差异，保留既有显示；原图实际解码。"
+      }
     },
     {
       "title": "Young - Single",

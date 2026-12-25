@@ -2364,12 +2364,13 @@
       ],
       "routeId": "e1727b35d2c77061f8cb0",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/a2/eb/8ba2eb32-fe74-9482-e036-6d9bef2ffc81/888735950490_Cover.jpg/100x100bb.jpg",
         "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/k-pop-scream-1-single/1783820873",
-        "w": 100,
-        "h": 100,
-        "title": "K-POP ScreaM 1"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/a2/eb/8ba2eb32-fe74-9482-e036-6d9bef2ffc81/888735950490_Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/k-pop-scream-1-single/1783820873?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "K-POP ScreaM 1 - Single",
+        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
       },
       "artistParticipationPositions": [
         1,
@@ -3106,7 +3107,16 @@
           "routeId": "t640ae62af8e64849c3a2"
         }
       ],
-      "routeId": "e0344c70535fe5abcddb3"
+      "routeId": "e0344c70535fe5abcddb3",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b0e13013f8f4b673f811da85",
+        "source": "https://open.spotify.com/album/5Imx4Y371SPIOaH3Emtl9M",
+        "w": 640,
+        "h": 640,
+        "title": "WALK - The 6th Album",
+        "note": "同一Spotify发行ID及全部有序录音ID精确一致；名称/当地日期存在展示差异，保留既有显示；原图实际解码。"
+      }
     },
     {
       "title": "Let's Shut Up & Dance",
@@ -3132,7 +3142,14 @@
         "name": "℗ 2019 7SIX9 Entertainment",
         "source": "https://music.apple.com/us/album/lets-shut-up-dance-single/1451737750?uo=4"
       },
-      "routeId": "e168dd112fb1eb122cd20"
+      "routeId": "e168dd112fb1eb122cd20",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/06/bb/31/06bb31cf-289e-6938-f116-a4b6e58c4461/190296908903.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1451737750",
+        "w": 600,
+        "h": 600
+      }
     },
     {
       "title": "So Am I (feat. NCT 127)",
@@ -3192,7 +3209,14 @@
         "name": "℗ 2019 769 Entertainment,under license to Kakao M Corp.",
         "source": "https://music.apple.com/us/album/lets-shut-up-and-dance-single/1453837953?uo=4"
       },
-      "routeId": "ec43d6fc1d10093583776"
+      "routeId": "ec43d6fc1d10093583776",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/49/d4/8b/49d48b69-ff6c-ed86-92f0-15bb9747d837/cover-_LAY_NCT_127_Jason_Derulo_DS.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1453837953",
+        "w": 600,
+        "h": 600
+      }
     }
   ],
   "routeHistory": [

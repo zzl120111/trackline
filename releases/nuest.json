@@ -709,12 +709,12 @@
       "routeId": "eeac3c34f6a47a50bfe2c",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aabb23ff632a6a5b50348b63",
-        "title": "Access to You",
+        "url": "https://i.scdn.co/image/ab67616d0000b273aabb23ff632a6a5b50348b63",
         "source": "https://open.spotify.com/album/3fMVoCgaIKulI7Rrgqo2tJ",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "w": 640,
+        "h": 640,
+        "title": "Access to You",
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/3fMVoCgaIKulI7Rrgqo2tJ"
@@ -1122,12 +1122,12 @@
       "routeId": "ecebf614dc24c7509ede0",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027ebb34856b511b79cccbe8eb",
-        "title": "A Song For You",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737ebb34856b511b79cccbe8eb",
         "source": "https://open.spotify.com/album/4F7Q2zAAhywXzGWUWHv79X",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "w": 640,
+        "h": 640,
+        "title": "A Song For You",
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/4F7Q2zAAhywXzGWUWHv79X"
@@ -1789,7 +1789,16 @@
         "name": "℗ 플레디스 (Pledis), under license to LOEN Entertainment Inc.",
         "source": "https://music.apple.com/us/album/dashing-through-the-snow-in-highheels-feat-nuest-single/587298380?uo=4"
       },
-      "routeId": "e74128aae78ffd4e1acb3"
+      "routeId": "e74128aae78ffd4e1acb3",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7c/9e/6f/7c9e6f1b-da14-cfa1-bc47-25efc0a0ecfe/KM0001880-_DS-1213.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/dashing-through-the-snow-in-highheels-feat-nuest-single/587298380?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Dashing Through the Snow in Highheels (feat. NU'EST) - Single",
+        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+      }
     }
   ],
   "routeHistory": []

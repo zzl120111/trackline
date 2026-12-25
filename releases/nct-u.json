@@ -501,11 +501,12 @@
       "routeId": "ec9443d1f974896a94af7",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/3b/9d/643b9d92-decf-6abb-8299-419a560c2160/DC_Marine_Turtle.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/marine-turtle-nct-lab-single/1718882638",
-        "w": 100,
-        "h": 100,
-        "title": "Marine Turtle - NCT LAB"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/3b/9d/643b9d92-decf-6abb-8299-419a560c2160/DC_Marine_Turtle.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/marine-turtle-nct-lab-single/1718882638?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Marine Turtle - NCT LAB - Single",
+        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
       },
       "catalogCount": 3,
       "catalogCountSource": "https://music.apple.com/us/album/marine-turtle-nct-lab-single/1718882638"
@@ -628,7 +629,16 @@
         "name": "℗ 2016 SM Entertainment",
         "source": "https://music.apple.com/us/album/without-you-single/1101139429?uo=4"
       },
-      "routeId": "ea0280d1bade14389551c"
+      "routeId": "ea0280d1bade14389551c",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/dd/75/0a/dd750ab0-bd5d-a365-e736-0b4b7d282b21/WITHOUT_YOU.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/without-you-single/1101139429?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "WITHOUT YOU - Single",
+        "note": "Apple歌曲级lookup与既有曲位ID逐项同源，确认实际音频数；附加非音频项目不计，600原图解码。"
+      }
     },
     {
       "title": "Timeless",

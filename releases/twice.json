@@ -4003,7 +4003,16 @@
       },
       "routeId": "eb98044a5a8aea48b865d",
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/us/album/strategy/1774299753?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/strategy/1774299753?uo=4",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/65/0c/d3650c39-d01d-2453-6826-9aa21ad22559/8809928952925_Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/strategy/1774299753?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "STRATEGY",
+        "note": "Apple歌曲级lookup与既有曲位ID逐项同源，确认实际音频数；附加非音频项目不计，600原图解码。"
+      }
     },
     {
       "title": "Strategy 2.0 - Single",
@@ -4916,7 +4925,16 @@
       ],
       "additionalSource": "https://www.twicejapan.com/discography/detail/60/",
       "editionNote": "Spotify已实际返回全部音频曲目且无下一页；发行日期及版次由艺人官网/另一发行平台核实。",
-      "routeId": "e955ee827a41ed2c9c56b"
+      "routeId": "e955ee827a41ed2c9c56b",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ef7771b41d6d7136095c7677",
+        "source": "https://open.spotify.com/album/7hF6oiU4zaIQIGjLhje1eG",
+        "w": 640,
+        "h": 640,
+        "title": "Hare Hare",
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+      }
     },
     {
       "title": "Hare Hare（先行数字单曲）",
@@ -4939,7 +4957,16 @@
       ],
       "additionalSource": "https://www.twicejapan.com/news/detail/1214",
       "editionNote": "Spotify已实际返回全部音频曲目且无下一页；发行日期及版次由艺人官网/另一发行平台核实。",
-      "routeId": "e19d4a3028263071afedd"
+      "routeId": "e19d4a3028263071afedd",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733ca0cdd9472aa0e44e4ea444",
+        "source": "https://open.spotify.com/album/0ymqvaOiilJa797C3Y2mZh",
+        "w": 640,
+        "h": 640,
+        "title": "Hare Hare",
+        "note": "同一Spotify发行ID及全部有序录音ID精确一致；名称/当地日期存在展示差异，保留既有显示；原图实际解码。"
+      }
     },
     {
       "title": "#TWICE2（日本 CD 版）",

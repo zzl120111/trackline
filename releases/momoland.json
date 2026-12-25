@@ -1208,12 +1208,12 @@
       "routeId": "ec28c9f2bbabec3d2bee0",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c0/b4/fe/c0b4fefe-b573-0e9e-0299-60c45cfbad98/KICM-91846-1400.jpg/100x100bb.jpg",
-        "title": "BBoom BBoom",
-        "source": "https://music.apple.com/jp/album/bboom-bboom-ep/1388256279",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c0/b4/fe/c0b4fefe-b573-0e9e-0299-60c45cfbad98/KICM-91846-1400.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/bboom-bboom-ep/1388256279?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "BBoom BBoom - EP",
+        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
       }
     },
     {
@@ -1480,7 +1480,16 @@
         }
       ],
       "editionNote": "Spotify三轨，Qobuz同版为3曲；Apple当前公开同ID显示3曲，与旧美国区数据4曲标注冲突。韩国Bugs四轨含英文原曲，不能混为一版。",
-      "routeId": "e5445fd8d08e9dce3c9cc"
+      "routeId": "e5445fd8d08e9dce3c9cc",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734bc274b8a46c1bf4c5aeecf7",
+        "source": "https://open.spotify.com/album/6MXn7TTeSnLuF179cWlm4F",
+        "w": 640,
+        "h": 640,
+        "title": "Thumbs Up",
+        "note": "同一Spotify发行ID及全部有序录音ID精确一致；名称/当地日期存在展示差异，保留既有显示；原图实际解码。"
+      }
     }
   ],
   "routeHistory": [

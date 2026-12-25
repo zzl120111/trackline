@@ -100,11 +100,12 @@
       "routeId": "ec66c2c86f0d68056b4c6",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/87/a5/76/87a576fa-7634-eb90-a090-971f5065de4f/cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/be-natural-feat-taeyong-single/928353453",
-        "w": 100,
-        "h": 100,
-        "title": "Be Natural (feat. TAEYONG)"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/87/a5/76/87a576fa-7634-eb90-a090-971f5065de4f/cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/be-natural-feat-taeyong-single/928353453?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Be Natural (feat. TAEYONG) - Single",
+        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=928353453&entity=song&country=us&limit=200"
@@ -2971,7 +2972,16 @@
         }
       ],
       "editionNote": "Apple专辑网页明确列5首音频，iTunes API总项目6含额外MV；这里只统计音频曲位。与Spotify完整正规专辑／另一版本保留为不同发行母版。",
-      "routeId": "e85d71147fa4e1b1bc13c"
+      "routeId": "e85d71147fa4e1b1bc13c",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/36/4b/e2364b01-f3f9-c67f-7194-81854a14e540/dj.lcmtrdtw.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/the-perfect-red-velvet-the-2nd-album-repackage-ep/1341259280?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "The Perfect Red Velvet - The 2nd Album Repackage - EP",
+        "note": "Apple歌曲级lookup与既有曲位ID逐项同源，确认实际音频数；附加非音频项目不计，600原图解码。"
+      }
     },
     {
       "title": "Summer Magic - Summer Mini Album（Apple Music美国8音轨版）",
@@ -3049,7 +3059,16 @@
         }
       ],
       "editionNote": "Apple专辑网页明确列8首音频，iTunes API总项目9含额外MV；这里只统计音频曲位。与Spotify完整正规专辑／另一版本保留为不同发行母版。",
-      "routeId": "e8e4850c0bb7ce15916c9"
+      "routeId": "e8e4850c0bb7ce15916c9",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/e3/5a/47e35acd-e542-1f7b-73b7-a46b250c2252/RV-DIGITAL_COVER.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/summer-magic-summer-mini-album/1421648323?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Summer Magic - Summer Mini Album",
+        "note": "Apple歌曲级lookup与既有曲位ID逐项同源，确认实际音频数；附加非音频项目不计，600原图解码。"
+      }
     },
     {
       "title": "‘The ReVe Festival’ Finale（Apple Music美国4音轨EP版）",
@@ -3095,7 +3114,16 @@
         }
       ],
       "editionNote": "Apple专辑网页明确列4首音频，iTunes API总项目5含额外MV；这里只统计音频曲位。与Spotify完整正规专辑／另一版本保留为不同发行母版。",
-      "routeId": "e40c2302726df1b47a70a"
+      "routeId": "e40c2302726df1b47a70a",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/92/5d/da/925ddaf9-1108-ddc9-ce9c-34247d6ffce4/D-Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/the-reve-festival-finale-ep/1491888504?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "‘The ReVe Festival’ Finale - EP",
+        "note": "Apple歌曲级lookup与既有曲位ID逐项同源，确认实际音频数；附加非音频项目不计，600原图解码。"
+      }
     }
   ],
   "routeHistory": []
