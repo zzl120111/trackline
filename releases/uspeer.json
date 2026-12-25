@@ -43,12 +43,12 @@
       "routeId": "e26bf3e4e1c8502fb0439",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021fa6a3f8713a410f00998b37",
-        "title": "SPEED ZONE",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731fa6a3f8713a410f00998b37",
         "source": "https://open.spotify.com/album/6eWgaSgtuchEdVEuJ5TOiX",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "title": "SPEED ZONE",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       }
     },
     {
@@ -111,7 +111,48 @@
           "routeId": "t2c1f0cefc3dde50bcab1"
         }
       ],
-      "routeId": "eeb9994ab2b9acdeea29c"
+      "routeId": "eeb9994ab2b9acdeea29c",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730d7e5fc53d1a8674af347467",
+        "source": "https://open.spotify.com/album/3s56NS1vVdNnZ7sXbG5z4E",
+        "w": 640,
+        "h": 640,
+        "title": "USPEER 1st MINI ALBUM [BITE DISTRICT]",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
+    },
+    {
+      "title": "USPEER SPECIAL SINGLE [사랑타령]",
+      "date": "2026-12-25",
+      "type": "single",
+      "credit": "USPEER",
+      "source": "https://www.melon.com/album/detail.htm?albumId=15954395",
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=15954395",
+      "catalogCount": 1,
+      "full": true,
+      "tracks": [
+        {
+          "title": "사랑타령 (Narr.기안84)",
+          "credit": "USPEER",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.melon.com/song/detail.htm?songId=604425414",
+          "genre": "Dance",
+          "routeId": "t43311c4a52b901933b78"
+        }
+      ],
+      "editionNote": "Melon官方对应发行明确2026年12月25日正式发行1曲，非预告；其他曲目、跨区版不混。",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/395/15954395_20261223134226_500.jpg?_nz85_cl5RDucpYRqDxPZQ==",
+        "source": "https://www.melon.com/album/detail.htm?albumId=15954395",
+        "w": 500,
+        "h": 500,
+        "note": "Melon对应母版官方图片元数据，实际解码尺寸；保留源图引用，不永久复制。",
+        "title": "USPEER SPECIAL SINGLE [사랑타령]"
+      },
+      "routeId": "e4eac12c8bd8e0c03f3f6"
     }
   ],
   "routeHistory": []

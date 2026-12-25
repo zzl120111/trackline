@@ -23,7 +23,16 @@
       ],
       "additionalSource": "https://music.bugs.co.kr/album/254969",
       "editionNote": "7轨母版；只有第3曲有本人署名。",
-      "routeId": "e23ab3ec87ee941a18395"
+      "routeId": "e23ab3ec87ee941a18395",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735f953412a77104dbaf3e9d58",
+        "source": "https://open.spotify.com/album/1b1pprfE9qxdvsWqfLkQrO",
+        "w": 640,
+        "h": 640,
+        "title": "마이 프린세스 OST PART.1",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
     },
     {
       "title": "내게 거짓말을 해봐 Ost",
@@ -45,8 +54,21 @@
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/290591",
-      "editionNote": "总版10轨，仅第1本人。",
-      "routeId": "e96b2fc21acc626f50021"
+      "editionNote": "Spotify同版母版10曲；仅列本人署名/参与曲位：第1曲 뻔뻔한 거짓말（허가윤 4minute）；不代表个人整碟。",
+      "routeId": "e96b2fc21acc626f50021",
+      "artistParticipationPositions": [
+        1
+      ],
+      "artistParticipationSource": "https://open.spotify.com/album/2cWNyUlatT4e4GoyQSxf5G",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734eb0f71d50f2d51b1ac42239",
+        "source": "https://open.spotify.com/album/2cWNyUlatT4e4GoyQSxf5G",
+        "w": 640,
+        "h": 640,
+        "title": "내게 거짓말을 해봐 Ost",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
     },
     {
       "title": "내게 거짓말을 해봐 Ost Pt.1",
@@ -76,8 +98,54 @@
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/284089",
-      "editionNote": "Part.1 4轨仅第1及第3本人（含伴奏）；发行方说明第1首Pop Dance。",
-      "routeId": "ebbe53c957ae178642756"
+      "editionNote": "Spotify同版母版4曲；仅列本人署名/参与曲位：第1曲 뻔뻔한 거짓말（허가윤 4minute）、第3曲 뻔뻔한 거짓말 - Instrumental（허가윤 4minute）；不代表个人整碟。原发行说明首曲Pop Dance保留。",
+      "routeId": "ebbe53c957ae178642756",
+      "artistParticipationPositions": [
+        1,
+        3
+      ],
+      "artistParticipationSource": "https://open.spotify.com/album/3M8pryfYvYVD2KTiG94DvS",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f86ab9666b3e31ca0ef0a601",
+        "source": "https://open.spotify.com/album/3M8pryfYvYVD2KTiG94DvS",
+        "w": 640,
+        "h": 640,
+        "title": "내게 거짓말을 해봐 Ost Pt.1",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
+    },
+    {
+      "title": "4minute World",
+      "type": "ep",
+      "date": "2014-03-17",
+      "credit": "4Minute",
+      "source": "https://music.apple.com/us/album/4minute-world-ep/1344576970",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Come In",
+          "credit": "Heo Ga Yoon & HyunA",
+          "url": "https://music.apple.com/us/song/1344577201",
+          "disc": 1,
+          "number": 4,
+          "routeId": "t914c66316c2a01873c24"
+        }
+      ],
+      "typeSource": "https://music.apple.com/us/album/4minute-world-ep/1344576970",
+      "editionNote": "4minute母版不同版次保留。此成员个人页只展示母版明确单独署名或合作演唱的曲位，共5曲母版中的1个署名曲位；不是本人完整独立发行。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/73/c1/77/73c177cc-f53a-b303-b08b-ec444fd23600/cover-4minute_WORLD_new.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/4minute-world-ep/1344576970",
+        "w": 545,
+        "h": 600,
+        "title": "4minute World",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+      },
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.apple.com/us/album/4minute-world-ep/1344576970?uo=4",
+      "routeId": "e728922375ef4e6856c25"
     }
   ],
   "routeHistory": []

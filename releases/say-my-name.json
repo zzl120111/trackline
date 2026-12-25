@@ -336,7 +336,7 @@
       "source": "https://saymyname.jp/discography/",
       "typeSource": "https://saymyname.jp/discography/",
       "credit": "SAY MY NAME",
-      "full": false,
+      "full": true,
       "tracks": [
         {
           "title": "YOUR SCENT",
@@ -345,10 +345,18 @@
           "number": 1,
           "url": "https://saymyname.jp/discography/",
           "routeId": "tba60508acf813f38cde9"
+        },
+        {
+          "disc": 1,
+          "number": 2,
+          "title": "YOUR SCENT (Instrumental)",
+          "credit": "SAY MY NAME",
+          "url": "https://music.apple.com/us/album/your-scent-instrumental/6780317275?i=6780317281&uo=4",
+          "routeId": "t5e10834344305e19eced"
         }
       ],
       "routeId": "e4f0f8abe52f7f42f4571",
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "editionNote": "Apple和Bugs正式发行均确认两曲，含伴奏。",
       "additionalSource": "https://music.bugs.co.kr/album/20818585",
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/your-scent-20th-anniversary-of-the-korean-wave-pt-8-single/6780317275"
@@ -418,7 +426,7 @@
       },
       "sourceTrackCount": 4,
       "typeSource": "https://music.apple.com/us/album/absolute-value-of-romance-part-2-original-soundtrack-ep/1894966489?uo=4",
-      "editionNote": "仅核实当前可见曲位，不代表整张发行。",
+      "editionNote": "Apple母版4曲；SAY MY NAME只署名第1和3曲，第2和4曲是16演唱的男声版及其伴奏，属其他艺人，不计为SAY MY NAME曲位。母版曲目已完整验证。",
       "routeId": "e5231709b0d1289a68e98",
       "cover": {
         "provider": "Apple Music",
@@ -429,7 +437,12 @@
         "title": "Absolute Value of Romance Part 2 (Original Soundtrack)"
       },
       "catalogCount": 4,
-      "catalogCountSource": "https://music.apple.com/us/album/1894966489"
+      "catalogCountSource": "https://music.apple.com/us/album/1894966489",
+      "artistParticipationPositions": [
+        1,
+        3
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/1894966489"
     },
     {
       "title": "YOUR SCENT (20th Anniversary of the Korean Wave Pt.8)",

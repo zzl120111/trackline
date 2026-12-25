@@ -302,7 +302,7 @@
       ],
       "note": "合辑仅实际署名曲位",
       "typeSource": "https://music.apple.com/us/album/%EB%8D%94-%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8-part-2-single/1680816164",
-      "editionNote": "仅核实当前可见曲位，不代表整张发行。；Apple Music 该版共 3 首音频，本艺人目录仅存 1 个已核曲位；不代表该完整发行。",
+      "editionNote": "同版母版3曲；此处仅列对应艺人参与/署名曲位：第1曲 My Everything（Minzy）。不代表个人整碟。",
       "cover": {
         "provider": "Apple Music",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/3f/3a/853f3afc-9e7e-0188-f4f6-3a2d39227183/8809829780306_cover.jpg/100x100bb.jpg",
@@ -313,7 +313,11 @@
       },
       "routeId": "e0b5c1016a259d28e4741",
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/1680816164"
+      "catalogCountSource": "https://music.apple.com/us/album/1680816164",
+      "artistParticipationPositions": [
+        1
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/%EB%8D%94-%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8-part-2-single/1680816164"
     },
     {
       "title": "Watcha Original <DOUBLE TROUBLE> EPISODE.4 LEGEND DUET 'When We Disco'",
@@ -541,14 +545,15 @@
       ],
       "note": "团体发行内仅该成员实际独立或合作署名曲目；不是个人独立专辑。",
       "typeSource": "https://music.apple.com/us/album/to-anyone/1336366693",
-      "editionNote": "仅核实当前可见曲位，不代表整张发行。；Apple Music 该版共 12 首音频，本艺人目录仅存 1 个已核曲位；不代表该完整发行。",
+      "editionNote": "同版母版12曲；此处仅列对应艺人参与/署名曲位：第8曲 Please Don't Go（CL & Minzy）。不代表个人整碟。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/44/b4/88/44b48832-27a1-939d-923e-e703c89c223a/8806384554595.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/44/b4/88/44b48832-27a1-939d-923e-e703c89c223a/8806384554595.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/to-anyone/1336366693",
-        "w": 100,
-        "h": 100,
-        "title": "To Anyone"
+        "w": 600,
+        "h": 600,
+        "title": "To Anyone",
+        "note": "同一官方发行/封面真实资源，复用此前已实解码高清原图及哈希；展示引用。"
       },
       "routeId": "e31c5b82517db8b32fadd",
       "catalogCount": 12,
@@ -559,7 +564,11 @@
         "title": "To Anyone",
         "catalogCount": 12,
         "source": "https://music.apple.com/us/album/to-anyone/1336366693"
-      }
+      },
+      "artistParticipationPositions": [
+        8
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/to-anyone/1336366693"
     }
   ],
   "routeHistory": []

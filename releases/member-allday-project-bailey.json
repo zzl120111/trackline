@@ -32,7 +32,51 @@
         }
       ],
       "editionNote": "Spotify 两曲完整；Bugs 4155594 确认ALLDAY PROJECT BAILEY的个人音乐作品，第二曲伴奏。",
-      "routeId": "e871f946e1627fc1baad1"
+      "routeId": "e871f946e1627fc1baad1",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734e79544d06e1cd502ebe6336",
+        "source": "https://open.spotify.com/album/6jUhplonc2nrRrbSstHU2e",
+        "w": 640,
+        "h": 640,
+        "title": "CAN′T KILL ME",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
+    },
+    {
+      "title": "ALLDAY PROJECT",
+      "date": "2025-12-08",
+      "type": "ep",
+      "source": "https://open.spotify.com/album/2llGDqePFTgjCIxOW1RehG",
+      "catalogCountSource": "https://music.bugs.co.kr/album/4133502",
+      "catalogCount": 6,
+      "full": false,
+      "credit": "ALLDAY PROJECT",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 5,
+          "title": "HOT",
+          "credit": "ALLDAY PROJECT, TARZZAN, BAILEY",
+          "url": "https://open.spotify.com/track/3TaQqpSHkDw3Yox5FobK9E",
+          "genre": "2000s Hip-hop",
+          "genreSource": "https://music.bugs.co.kr/album/4133502",
+          "routeId": "t87ac51d567e7165743a0"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/album/4133502",
+      "additionalSource": "https://open.spotify.com/album/2llGDqePFTgjCIxOW1RehG",
+      "editionNote": "THEBLACKLABEL发行方明确担当的分组或独唱；母版6首，仅列本人专属参与曲位。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ef7020e16bdd8763ff470d20",
+        "source": "https://open.spotify.com/album/2llGDqePFTgjCIxOW1RehG",
+        "w": 640,
+        "h": 640,
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
+        "title": "ALLDAY PROJECT"
+      },
+      "routeId": "e8ec4ee735b5e45dd2805"
     }
   ],
   "routeHistory": []

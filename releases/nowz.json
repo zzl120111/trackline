@@ -209,7 +209,16 @@
         }
       ],
       "editionNote": "Spotify 1音轨；Apple韩国1818513557显示2项目，未确第二项，不合并。",
-      "routeId": "e9d105145179335714cb1"
+      "routeId": "e9d105145179335714cb1",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27332ac6ea0b6d19b4582bedaa8",
+        "source": "https://open.spotify.com/album/5laYcYQaoQDxegUrGBwVD0",
+        "w": 640,
+        "h": 640,
+        "title": "Fly to the youth (feat. YUQI)",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
     },
     {
       "title": "Fly to the youth (feat. YUQI) (Chinese Ver.)",
@@ -238,12 +247,12 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c70944bb545eaf0127022cf",
-        "title": "Fly to the youth (feat. YUQI) (Chinese Ver.)",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733c70944bb545eaf0127022cf",
         "source": "https://open.spotify.com/album/3oA4Nfb6iRMNtb0AAeo9WT",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "w": 640,
+        "h": 640,
+        "title": "Fly to the youth (feat. YUQI) (Chinese Ver.)",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "routeId": "e30544e6d4104941db9b6"
     },
@@ -318,7 +327,7 @@
           "credit": "NOWZ",
           "disc": 1,
           "number": 1,
-          "url": "https://open.spotify.com/album/3sPXGjwL3sZIlozHI7KhUr",
+          "url": "https://open.spotify.com/track/1RmhNHulNDNUZOHhXctkEE",
           "routeId": "t35236a1238fe0c115565"
         },
         {
@@ -326,7 +335,7 @@
           "credit": "NOWZ",
           "disc": 1,
           "number": 2,
-          "url": "https://open.spotify.com/album/3sPXGjwL3sZIlozHI7KhUr",
+          "url": "https://open.spotify.com/track/4iSlqDp8NdvTE3D8YEs751",
           "routeId": "t22c7916b50c6c4cf076d"
         },
         {
@@ -334,12 +343,21 @@
           "credit": "NOWZ",
           "disc": 1,
           "number": 3,
-          "url": "https://open.spotify.com/album/3sPXGjwL3sZIlozHI7KhUr",
+          "url": "https://open.spotify.com/track/1xgGPtqNbxEejJhVDZ6TAJ",
           "routeId": "t455685384eef5454b60e"
         }
       ],
       "editionNote": "官方 https://nowz.cubeent.co.jp/discography/2403/ 及Bugs 3音频；Apple KR 1851903821为4项目，未核额外项目。",
-      "routeId": "e62616159ba1ba8f8d734"
+      "routeId": "e62616159ba1ba8f8d734",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273022c0309d5b0aab42e69b273",
+        "source": "https://open.spotify.com/album/3sPXGjwL3sZIlozHI7KhUr",
+        "w": 640,
+        "h": 640,
+        "title": "Play Ball",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
     },
     {
       "title": "HOOKED",
@@ -498,7 +516,8 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04",
-          "routeId": "t47dfcdb4dd2aac857f48"
+          "routeId": "t47dfcdb4dd2aac857f48",
+          "participationSource": "https://music.bugs.co.kr/track/33995938?wl_ref=list_tr_08_ab"
         },
         {
           "title": "내 마음 어딘가에 (MR)",
@@ -506,11 +525,17 @@
           "disc": 1,
           "number": 5,
           "url": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04",
-          "routeId": "t74797424c1312229da63"
+          "routeId": "t74797424c1312229da63",
+          "participationSource": "https://music.bugs.co.kr/track/33995942?wl_ref=list_tr_08_ab"
         }
       ],
-      "editionNote": "仅录NOWZ本人作品位置；Bugs 7/11，Apple 7/12地区版；专辑全8曲，不标完整。",
-      "routeId": "e6c50b42d5101f971d583"
+      "editionNote": "仅本人参与曲位；同一Bugs母版8曲，已核NOWZ#1及#5（MR），其余6曲由另外三位艺人署名。参与视角2/8，非完整母版。",
+      "routeId": "e6c50b42d5101f971d583",
+      "artistParticipationPositions": [
+        1,
+        5
+      ],
+      "artistParticipationSource": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04"
     },
     {
       "title": "Achilles",
@@ -547,6 +572,52 @@
         "note": "实际解码原版封面，仅浏览器展示缓存"
       },
       "routeId": "e43856c5f3b938b62041f"
+    },
+    {
+      "title": "드라마 '공감세포' Original Soundtrack",
+      "date": "2026-07-25",
+      "credit": "NOWZ",
+      "type": "ost",
+      "source": "https://open.spotify.com/album/5cccnbOzBpCLKFlWBUxB1y",
+      "catalogCountSource": "https://open.spotify.com/album/5cccnbOzBpCLKFlWBUxB1y",
+      "catalogCount": 16,
+      "full": false,
+      "tracks": [
+        {
+          "title": "내 마음 어딘가에",
+          "credit": "NOWZ",
+          "number": 4,
+          "disc": 1,
+          "url": "https://open.spotify.com/track/5bjLjjT8wBTkUjAJEUNeUp",
+          "genre": "Pop Rock",
+          "genreSource": "https://music.bugs.co.kr/album/20823728?wl_ref=S_tr_01_04",
+          "participationSource": "https://music.bugs.co.kr/album/20827121?wl_ref=M_contents_01_04",
+          "routeId": "tb05c39a623871a3f3736"
+        },
+        {
+          "title": "내 마음 어딘가에 (MR)",
+          "credit": "NOWZ",
+          "number": 12,
+          "disc": 1,
+          "url": "https://open.spotify.com/track/2il5yF1s9naAJS5n5zboYl",
+          "genre": "Pop Rock / Instrumental",
+          "genreSource": "https://music.bugs.co.kr/album/20823728?wl_ref=S_tr_01_04",
+          "participationSource": "https://music.bugs.co.kr/album/20827121?wl_ref=M_contents_01_04",
+          "routeId": "td62f54063eb27333724c"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/20827121?wl_ref=M_contents_01_04",
+      "editionNote": "仅本人参与曲位；Spotify实际16/16与Bugs同一全OST母版核实NOWZ#4及#12（MR），其余14曲由其他艺人署名，不算NOWZ缺曲；韩国Bugs发行日期7月25日。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ce8b5c780432fc39749c4dcd",
+        "source": "https://open.spotify.com/album/5cccnbOzBpCLKFlWBUxB1y",
+        "w": 640,
+        "h": 640,
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
+        "title": "드라마 '공감세포' Original Soundtrack"
+      },
+      "routeId": "ed4bf18d1eff0792004f6"
     }
   ],
   "routeHistory": []

@@ -338,11 +338,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/3a/05/4a3a05a8-9965-305b-3d39-9018dc020dc8/cover_KM0021290_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/3a/05/4a3a05a8-9965-305b-3d39-9018dc020dc8/cover_KM0021290_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/be-there-single/1796062321?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Be there"
+        "w": 600,
+        "h": 600,
+        "title": "Be there",
+        "note": "同一官方发行/封面真实资源，复用此前已实解码高清原图及哈希；展示引用。"
       },
       "routeId": "eec91d16295cd90910fec"
     },
@@ -879,6 +880,38 @@
         "title": "Sea of Love",
         "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
       }
+    },
+    {
+      "title": "Let's Talk",
+      "date": "2014-10-30",
+      "type": "album",
+      "source": "https://music.apple.com/us/album/1695504250",
+      "typeSource": "https://music.apple.com/us/album/1695504250",
+      "credit": "2AM",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Loveskin",
+          "credit": "Lim Seul Ong",
+          "disc": 1,
+          "number": 13,
+          "url": "https://music.apple.com/us/album/loveskin/1695504250",
+          "routeId": "taab3d055e1f9672c921c"
+        }
+      ],
+      "editionNote": "2am母版不同版次保留。此成员个人页只展示母版明确单独署名或合作演唱的曲位，共13曲母版中的1个署名曲位；不是本人完整独立发行。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/33/72/13/33721384-935c-2ca5-3435-59057f4860d3/738676860269_Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1695504250",
+        "w": 600,
+        "h": 600,
+        "title": "Let's Talk",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+      },
+      "catalogCount": 13,
+      "catalogCountSource": "https://music.apple.com/us/album/lets-talk/1695504250?uo=4",
+      "routeId": "e6908e1b5c9faab6ce6a1"
     }
   ],
   "routeHistory": []

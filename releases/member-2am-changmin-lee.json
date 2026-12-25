@@ -196,7 +196,11 @@
         "h": 100,
         "title": "Breath"
       },
-      "routeId": "eb9487fe9528622412bbc"
+      "routeId": "eb9487fe9528622412bbc",
+      "identityExcluded": true,
+      "identityNote": "同名误关联纠错：SM THE BALLAD日语版Breath实际由东方神起MAX CHANGMIN（沈昌珉）与f(x) KRYSTAL演唱，并非2AM成员李昶旻。Apple原版记录也标TOHOSHINKI；平台当前展示映射混乱，以SM官方发行资料互证。保留历史路由纠错提示，不计李昶旻作品/曲位/完整率。",
+      "identitySource": "https://music.apple.com/us/album/breath-single/808631227?uo=4",
+      "identitySource2": "https://www.youtube.com/watch?v=25IfYq_DbzE"
     },
     {
       "title": "Captain",
@@ -769,6 +773,433 @@
         "title": "Feel like a dream"
       },
       "routeId": "eaef3abf8808b0822c6ba"
+    },
+    {
+      "title": "Let's Talk",
+      "date": "2014-10-30",
+      "type": "album",
+      "source": "https://music.apple.com/us/album/1695504250",
+      "typeSource": "https://music.apple.com/us/album/1695504250",
+      "credit": "2AM",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Be My Lady",
+          "credit": "Changmin Lee",
+          "disc": 1,
+          "number": 10,
+          "url": "https://music.apple.com/us/album/be-my-lady/1695504250",
+          "routeId": "t554f0efd110103e54ba3"
+        }
+      ],
+      "editionNote": "2am母版不同版次保留。此成员个人页只展示母版明确单独署名或合作演唱的曲位，共13曲母版中的1个署名曲位；不是本人完整独立发行。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/33/72/13/33721384-935c-2ca5-3435-59057f4860d3/738676860269_Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1695504250",
+        "w": 600,
+        "h": 600,
+        "title": "Let's Talk",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+      },
+      "catalogCount": 13,
+      "catalogCountSource": "https://music.apple.com/us/album/lets-talk/1695504250?uo=4",
+      "routeId": "ec13cb112fea79c84468e"
+    },
+    {
+      "title": "그냥 사랑하는 사이 OST Part.5",
+      "type": "ost",
+      "date": "2018-01-09",
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81019569",
+      "typeSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81019569",
+      "additionalSource": "https://music.apple.com/us/album/1444619975",
+      "catalogCount": 2,
+      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81019569",
+      "credit": "이창민",
+      "full": true,
+      "editionNote": "Genie与Bugs母版各2曲，名称、顺序、艺人和发行日期已核实；Apple同一发行同为2曲但API不返回曲目，采用韩国平台母版。",
+      "tracks": [
+        {
+          "title": "있어줘",
+          "credit": "이창민",
+          "url": "https://music.bugs.co.kr/track/30909271",
+          "disc": 1,
+          "number": 1,
+          "routeId": "t2aa1a6552374889fb5b6"
+        },
+        {
+          "title": "있어줘 (Inst.)",
+          "credit": "이창민",
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=81019569",
+          "disc": 1,
+          "number": 2,
+          "routeId": "t506624e3c7db08d82d85"
+        }
+      ],
+      "rights": {
+        "name": "Universal Music",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81019569"
+      },
+      "routeId": "eaa32cac49a860f4379b4"
+    },
+    {
+      "title": "BALLAD COVERS",
+      "type": "album",
+      "date": "2021-12-01",
+      "source": "https://hian.co.jp/news/557",
+      "typeSource": "https://hian.co.jp/news/557",
+      "additionalSource": "https://www.astage-ent.com/music/hian-changmin.html",
+      "catalogCount": 8,
+      "catalogCountSource": "https://hian.co.jp/news/557",
+      "credit": "Changmin Lee",
+      "full": true,
+      "editionNote": "HIAN官方确认日本歌曲翻唱专辑和数字发布日期；Apple实列8曲，媒体所载数字发行完整曲序与HIAN次年官方CD8曲同序。此为2021数字发行；不计生涯全覆盖。",
+      "tracks": [
+        {
+          "title": "さよならエレジー",
+          "credit": "Changmin Lee",
+          "url": "https://hian.co.jp/news/557",
+          "disc": 1,
+          "number": 1,
+          "routeId": "tb8d37732510de1deacbe"
+        },
+        {
+          "title": "even if",
+          "credit": "Changmin Lee",
+          "url": "https://hian.co.jp/news/557",
+          "disc": 1,
+          "number": 2,
+          "routeId": "tca54727eada7d77cf4e3"
+        },
+        {
+          "title": "全力少年",
+          "credit": "Changmin Lee",
+          "url": "https://hian.co.jp/news/557",
+          "disc": 1,
+          "number": 3,
+          "routeId": "t53f5e0a0d2bedffda6cf"
+        },
+        {
+          "title": "M",
+          "credit": "Changmin Lee",
+          "url": "https://hian.co.jp/news/557",
+          "disc": 1,
+          "number": 4,
+          "routeId": "tdd4ac4fff1f8e79178b1"
+        },
+        {
+          "title": "ウイスキーが、お好きでしょ",
+          "credit": "Changmin Lee",
+          "url": "https://hian.co.jp/news/557",
+          "disc": 1,
+          "number": 5,
+          "routeId": "te4785d9764804bf0e4bb"
+        },
+        {
+          "title": "なごり雪",
+          "credit": "Changmin Lee",
+          "url": "https://hian.co.jp/news/557",
+          "disc": 1,
+          "number": 6,
+          "routeId": "t00eb8d81d621a3afe6b4"
+        },
+        {
+          "title": "恋人よ",
+          "credit": "Changmin Lee",
+          "url": "https://hian.co.jp/news/557",
+          "disc": 1,
+          "number": 7,
+          "routeId": "tb621ed9397246a4aa9bd"
+        },
+        {
+          "title": "恋におちて -Fall in love-",
+          "credit": "Changmin Lee",
+          "url": "https://hian.co.jp/news/557",
+          "disc": 1,
+          "number": 8,
+          "routeId": "t7f0ec36e82c6906795e2"
+        }
+      ],
+      "rights": {
+        "name": "HIAN Inc.",
+        "source": "https://hian.co.jp/news/557"
+      },
+      "routeId": "eefea0f3cc74bf4398741"
+    },
+    {
+      "title": "호텔킹 (Original Television Soundtrack), Pt. 2 [feat. Changmin Lee]",
+      "type": "ost",
+      "date": "2014-05-08",
+      "source": "https://music.apple.com/us/album/%ED%98%B8%ED%85%94%ED%82%B9-original-television-soundtrack-pt-2-feat-changmin/1748740942?uo=4",
+      "typeSource": "https://music.apple.com/us/album/%ED%98%B8%ED%85%94%ED%82%B9-original-television-soundtrack-pt-2-feat-changmin/1748740942?uo=4",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/%ED%98%B8%ED%85%94%ED%82%B9-original-television-soundtrack-pt-2-feat-changmin/1748740942?uo=4",
+      "credit": "Jin Woon",
+      "full": true,
+      "editionNote": "Apple本人艺术家目录、同版母版总曲位及曲级署名核实。本展示页曲位完整，不保证个人完整生涯。",
+      "tracks": [
+        {
+          "title": "사랑한단 말 (feat. Changmin Lee)",
+          "credit": "Jin Woon",
+          "url": "https://music.apple.com/us/album/%EC%82%AC%EB%9E%91%ED%95%9C%EB%8B%A8-%EB%A7%90-feat-changmin-lee/1748740942?i=1748740943&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "tc6d025e701846641907f"
+        },
+        {
+          "title": "사랑한단 말 (inst.) [feat. Changmin Lee]",
+          "credit": "Jin Woon",
+          "url": "https://music.apple.com/us/album/%EC%82%AC%EB%9E%91%ED%95%9C%EB%8B%A8-%EB%A7%90-inst-feat-changmin-lee/1748740942?i=1748740944&uo=4",
+          "disc": 1,
+          "number": 2,
+          "routeId": "t2873c6ed59280dd82b32"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2024 Danal Entertainment",
+        "source": "https://music.apple.com/us/album/%ED%98%B8%ED%85%94%ED%82%B9-original-television-soundtrack-pt-2-feat-changmin/1748740942?uo=4"
+      },
+      "routeId": "e05671266462ce553b68a"
+    },
+    {
+      "title": "듀엣가요제 6회",
+      "type": "single",
+      "date": "2016-05-13",
+      "source": "https://music.apple.com/us/album/%EB%93%80%EC%97%A3%EA%B0%80%EC%9A%94%EC%A0%9C-6%ED%9A%8C-single/1653547271?uo=4",
+      "typeSource": "https://music.apple.com/us/album/%EB%93%80%EC%97%A3%EA%B0%80%EC%9A%94%EC%A0%9C-6%ED%9A%8C-single/1653547271?uo=4",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/%EB%93%80%EC%97%A3%EA%B0%80%EC%9A%94%EC%A0%9C-6%ED%9A%8C-single/1653547271?uo=4",
+      "credit": "KEN, CHOI SANG YEOP, Changmin Lee & JEON KEONHO",
+      "full": false,
+      "editionNote": "Apple本人艺术家目录、同版母版总曲位及曲级署名核实。完整母版2曲；本页只收明确参与的1个位置，不代表个人完整专辑。",
+      "tracks": [
+        {
+          "title": "잊지 말아요",
+          "credit": "Changmin Lee & JEON KEONHO",
+          "url": "https://music.apple.com/us/album/%EC%9E%8A%EC%A7%80-%EB%A7%90%EC%95%84%EC%9A%94/1653547271?i=1653547610&uo=4",
+          "disc": 1,
+          "number": 2,
+          "routeId": "t7fe69317b9106a9e4822"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2016 오지큐 블렌딩",
+        "source": "https://music.apple.com/us/album/%EB%93%80%EC%97%A3%EA%B0%80%EC%9A%94%EC%A0%9C-6%ED%9A%8C-single/1653547271?uo=4"
+      },
+      "routeId": "e505837f9cae946926e4d"
+    },
+    {
+      "title": "逢いたい... feat.ChangMin(2AM)",
+      "type": "single",
+      "date": "2017-06-28",
+      "source": "https://music.apple.com/us/album/%E9%80%A2%E3%81%84%E3%81%9F%E3%81%84-feat-changmin-2am-single/1248198385?uo=4",
+      "typeSource": "https://music.apple.com/us/album/%E9%80%A2%E3%81%84%E3%81%9F%E3%81%84-feat-changmin-2am-single/1248198385?uo=4",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/%E9%80%A2%E3%81%84%E3%81%9F%E3%81%84-feat-changmin-2am-single/1248198385?uo=4",
+      "credit": "SOLIDEMO COLLABORATION SOUNDS",
+      "full": true,
+      "editionNote": "Apple本人艺术家目录、同版母版总曲位及曲级署名核实。本展示页曲位完整，不保证个人完整生涯。",
+      "tracks": [
+        {
+          "title": "Aitai (feat. ChangMin)",
+          "credit": "SOLIDEMO COLLABORATION SOUNDS",
+          "url": "https://music.apple.com/us/album/aitai-feat-changmin/1248198385?i=1248198392&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "tfe778053595e7caa3a14"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2017 AVEX ENTERTAINMENT INC.",
+        "source": "https://music.apple.com/us/album/%E9%80%A2%E3%81%84%E3%81%9F%E3%81%84-feat-changmin-2am-single/1248198385?uo=4"
+      },
+      "routeId": "e696dffd11b982a98c419"
+    },
+    {
+      "title": "Welcome (feat. Changmin Lee)",
+      "type": "single",
+      "date": "2021-10-20",
+      "source": "https://music.apple.com/us/album/welcome-feat-changmin-lee-single/1695082139?uo=4",
+      "typeSource": "https://music.apple.com/us/album/welcome-feat-changmin-lee-single/1695082139?uo=4",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/welcome-feat-changmin-lee-single/1695082139?uo=4",
+      "credit": "HOONi YONGi",
+      "full": true,
+      "editionNote": "Apple本人艺术家目录、同版母版总曲位及曲级署名核实。本展示页曲位完整，不保证个人完整生涯。",
+      "tracks": [
+        {
+          "title": "Welcome (feat. Changmin Lee)",
+          "credit": "HOONi YONGi",
+          "url": "https://music.apple.com/us/album/welcome-feat-changmin-lee/1695082139?i=1695082140&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "tf496b820d3fbdcc14df4"
+        },
+        {
+          "title": "Welcome (feat. Changmin Lee) [Instrumental]",
+          "credit": "HOONi YONGi",
+          "url": "https://music.apple.com/us/album/welcome-feat-changmin-lee-instrumental/1695082139?i=1695082141&uo=4",
+          "disc": 1,
+          "number": 2,
+          "routeId": "tfd8b74c5c06e20b0f725"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2021 빛이나는 사람들, under license to NHN Bugs Corp",
+        "source": "https://music.apple.com/us/album/welcome-feat-changmin-lee-single/1695082139?uo=4"
+      },
+      "routeId": "ec5a75781c7cba00b3c18"
+    },
+    {
+      "title": "ぼくのともだち (feat. イ・チャンミン)",
+      "type": "single",
+      "date": "2023-11-29",
+      "source": "https://music.apple.com/us/album/%E3%81%BC%E3%81%8F%E3%81%AE%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1-feat-%E3%82%A4-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%9F%E3%83%B3-single/1713457991?uo=4",
+      "typeSource": "https://music.apple.com/us/album/%E3%81%BC%E3%81%8F%E3%81%AE%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1-feat-%E3%82%A4-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%9F%E3%83%B3-single/1713457991?uo=4",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/%E3%81%BC%E3%81%8F%E3%81%AE%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1-feat-%E3%82%A4-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%9F%E3%83%B3-single/1713457991?uo=4",
+      "credit": "ZEROSTYLE",
+      "full": true,
+      "editionNote": "Apple本人艺术家目录、同版母版总曲位及曲级署名核实。本展示页曲位完整，不保证个人完整生涯。",
+      "tracks": [
+        {
+          "title": "Boknotomodachi (feat. Changmin Lee)",
+          "credit": "ZEROSTYLE",
+          "url": "https://music.apple.com/us/album/boknotomodachi-feat-changmin-lee/1713457991?i=1713458214&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "tb792362507d1be932510"
+        }
+      ],
+      "rights": {
+        "name": "℗ WILDSEVEN",
+        "source": "https://music.apple.com/us/album/%E3%81%BC%E3%81%8F%E3%81%AE%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1-feat-%E3%82%A4-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%9F%E3%83%B3-single/1713457991?uo=4"
+      },
+      "routeId": "e216b75dc14fe7fa1a75c"
+    },
+    {
+      "title": "Into My Playlist Pt. 6",
+      "type": "single",
+      "date": "2023-12-23",
+      "source": "https://music.apple.com/us/album/into-my-playlist-pt-6-single/1722393850?uo=4",
+      "typeSource": "https://music.apple.com/us/album/into-my-playlist-pt-6-single/1722393850?uo=4",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.apple.com/us/album/into-my-playlist-pt-6-single/1722393850?uo=4",
+      "credit": "Bada, Jang Joon & Changmin Lee",
+      "full": false,
+      "editionNote": "Apple本人艺术家目录、同版母版总曲位及曲级署名核实。完整母版3曲；本页只收明确参与的1个位置，不代表个人完整专辑。",
+      "tracks": [
+        {
+          "title": "Expression Of Love",
+          "credit": "Changmin Lee",
+          "url": "https://music.apple.com/us/album/expression-of-love/1722393850?i=1722393851&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "t340392bd3c5e767998f9"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2023 A2Z Entertainment Co., Ltd under licence to Genie Music Corporation",
+        "source": "https://music.apple.com/us/album/into-my-playlist-pt-6-single/1722393850?uo=4"
+      },
+      "routeId": "e31b9281e116127c233b1"
+    },
+    {
+      "title": "Into My Playlist Pt. 11",
+      "type": "single",
+      "date": "2024-01-27",
+      "source": "https://music.apple.com/us/album/into-my-playlist-pt-11-single/1727498209?uo=4",
+      "typeSource": "https://music.apple.com/us/album/into-my-playlist-pt-11-single/1727498209?uo=4",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.apple.com/us/album/into-my-playlist-pt-11-single/1727498209?uo=4",
+      "credit": "BYUL, Cha Jun Ho & Changmin Lee",
+      "full": false,
+      "editionNote": "Apple本人艺术家目录、同版母版总曲位及曲级署名核实。完整母版3曲；本页只收明确参与的1个位置，不代表个人完整专辑。",
+      "tracks": [
+        {
+          "title": "Propose",
+          "credit": "Changmin Lee",
+          "url": "https://music.apple.com/us/album/propose/1727498209?i=1727498214&uo=4",
+          "disc": 1,
+          "number": 3,
+          "routeId": "td006d3aee7aadc89053a"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2024 A2Z Entertainment Co., Ltd under licence to Genie Music Corporation",
+        "source": "https://music.apple.com/us/album/into-my-playlist-pt-11-single/1727498209?uo=4"
+      },
+      "routeId": "ee8a3101fc9188b32b19f"
+    },
+    {
+      "title": "Into the Fire",
+      "type": "single",
+      "date": "2024-04-24",
+      "source": "https://music.apple.com/us/album/into-the-fire-single/1737171559?uo=4",
+      "typeSource": "https://music.apple.com/us/album/into-the-fire-single/1737171559?uo=4",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.apple.com/us/album/into-the-fire-single/1737171559?uo=4",
+      "credit": "CHANSUNG(2PM) & AK-69 feat. CHANGMIN(2AM)",
+      "full": true,
+      "editionNote": "Apple本人艺术家目录、同版母版总曲位及曲级署名核实。本展示页曲位完整，不保证个人完整生涯。",
+      "tracks": [
+        {
+          "title": "Into the Fire",
+          "credit": "CHANSUNG(2PM) & AK-69 feat. CHANGMIN(2AM)",
+          "url": "https://music.apple.com/us/album/into-the-fire/1737171559?i=1737171561&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "tba47e244a75b0dda47dc"
+        },
+        {
+          "title": "Into the Fire (DJ RYOW & SPACE DUST CLUB REMIX)",
+          "credit": "CHANSUNG(2PM) & AK-69 feat. CHANGMIN(2AM)",
+          "url": "https://music.apple.com/us/album/into-the-fire-dj-ryow-space-dust-club-remix/1737171559?i=1737171564&uo=4",
+          "disc": 1,
+          "number": 2,
+          "routeId": "tb4909b51c97c405267b9"
+        },
+        {
+          "title": "Into the Fire (Instrumental)",
+          "credit": "CHANSUNG(2PM) & AK-69 feat. CHANGMIN(2AM)",
+          "url": "https://music.apple.com/us/album/into-the-fire-instrumental/1737171559?i=1737171566&uo=4",
+          "disc": 1,
+          "number": 3,
+          "routeId": "tc88f7160edacc70ad8d0"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2024 AVEX MUSIC CREATIVE INC.",
+        "source": "https://music.apple.com/us/album/into-the-fire-single/1737171559?uo=4"
+      },
+      "routeId": "edebf9076a472a44f3417"
+    },
+    {
+      "title": "Look in the mirror (From \"SHOW MUSICAL Dream High\")",
+      "type": "single",
+      "date": "2025-02-07",
+      "source": "https://music.apple.com/us/album/look-in-the-mirror-from-show-musical-dream-high-single/1794065533?uo=4",
+      "typeSource": "https://music.apple.com/us/album/look-in-the-mirror-from-show-musical-dream-high-single/1794065533?uo=4",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/look-in-the-mirror-from-show-musical-dream-high-single/1794065533?uo=4",
+      "credit": "SE7EN & Changmin Lee",
+      "full": true,
+      "editionNote": "Apple本人艺术家目录、同版母版总曲位及曲级署名核实。本展示页曲位完整，不保证个人完整生涯。",
+      "tracks": [
+        {
+          "title": "Look in the mirror (From \"SHOW MUSICAL Dream High\")",
+          "credit": "SE7EN & Changmin Lee",
+          "url": "https://music.apple.com/us/album/look-in-the-mirror-from-show-musical-dream-high/1794065533?i=1794065535&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "td0b4f70690b7116401db"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2025 ARTONE COMPANY, KBS MEDIA",
+        "source": "https://music.apple.com/us/album/look-in-the-mirror-from-show-musical-dream-high-single/1794065533?uo=4"
+      },
+      "routeId": "ed0c95c7b1f2b5445a770"
     }
   ],
   "routeHistory": []

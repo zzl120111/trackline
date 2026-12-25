@@ -25,12 +25,12 @@
       "routeId": "e41ad589853ac248d476f",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cec9905099dc9197e458c8b7",
-        "title": "NA",
+        "url": "https://i.scdn.co/image/ab67616d0000b273cec9905099dc9197e458c8b7",
         "source": "https://open.spotify.com/album/5zQI9dFbS9TrhvC9clgjz7",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "title": "NA",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       }
     },
     {
@@ -75,7 +75,39 @@
         }
       ],
       "editionNote": "KISS OF LIFE母版6曲；本页仅列官方题名明确署名成员的独唱位置，非独立成员发布。Bugs：https://music.bugs.co.kr/album/4087845",
-      "routeId": "e7189ec33859cd37b9d70"
+      "routeId": "e7189ec33859cd37b9d70",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732ff7c76b0790cd3ad63cfc0c",
+        "source": "https://open.spotify.com/album/5k34rAvlw3WV7Kh6dAZnxG",
+        "w": 640,
+        "h": 640,
+        "title": "KISS OF LIFE",
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
+    },
+    {
+      "title": "BEAUTY FROM DIRTY",
+      "date": "2026-10-07",
+      "type": "ep",
+      "source": "https://music.bugs.co.kr/album/4156055",
+      "catalogCountSource": "https://music.bugs.co.kr/album/4156055",
+      "catalogCount": 3,
+      "full": false,
+      "credit": "APRO",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "DIVE (Feat. 쥴리 of KISS OF LIFE, PAAK, Para)",
+          "credit": "APRO, JULIE, PAAK, Para",
+          "url": "https://music.bugs.co.kr/album/4156055",
+          "routeId": "t3fec7e9c3abb34e57b84"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/album/4156055",
+      "editionNote": "正式合作署名，仅第1首；母版3首。",
+      "routeId": "e8efd9e9cb386333ee279"
     }
   ],
   "routeHistory": []

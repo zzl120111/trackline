@@ -151,13 +151,38 @@
       "routeId": "e7814bf352a1a9f63cca6",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ff7c76b0790cd3ad63cfc0c",
-        "title": "KISS OF LIFE",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732ff7c76b0790cd3ad63cfc0c",
         "source": "https://open.spotify.com/album/5k34rAvlw3WV7Kh6dAZnxG",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "title": "KISS OF LIFE",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       }
+    },
+    {
+      "title": "서울체크인 OST Part 12",
+      "date": "2022-12-12",
+      "type": "ost",
+      "source": "https://music.bugs.co.kr/album/4082183",
+      "catalogCountSource": "https://music.bugs.co.kr/album/4082183",
+      "catalogCount": 2,
+      "full": false,
+      "credit": "Moon Sujin",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Tropical",
+          "credit": "Moon Sujin; BELLE (chorus / co-composer)",
+          "url": "https://music.bugs.co.kr/album/4082183",
+          "genre": "R&B",
+          "genreSource": "https://music.bugs.co.kr/album/4082183",
+          "routeId": "t7ad064706618a20e83b1"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/artist/12368540",
+      "editionNote": "发行方明确BELLE担任和声和共同作曲，而非主唱；仅第1曲录音参与。",
+      "routeId": "e660a28141ec5a34464fe"
     }
   ],
   "routeHistory": []
