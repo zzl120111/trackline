@@ -220,6 +220,21 @@
   if(others.length){const area=document.createElement('div');area.className='profile-archive-related';const h=document.createElement('h3');h.textContent='相关资料';area.append(h,...others);card.append(area)}
   if(!dl.children.length)dl.remove();
  }
+
+// Sourced profile context, loaded only on profile pages.
+if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
+ fetch('profile-context-'+([...key].reduce((s,t)=>s+t.charCodeAt(0),0)%16)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(data=>{
+  const row=data?.[key];if(!row)return;
+  const block=document.createElement('section');block.className='panel artist-card';
+  const links=(row.links||[]).map(([id,label,detail])=>'<a href="'+e(id)+'.html">'+e(label)+'</a>'+(detail?' <small>'+e(detail)+'</small>':'')).join(' · ');
+  const facts=(row.fields||[]).map(([label,v,u])=>'<dt>'+e(label)+'</dt><dd>'+e(v)+' <small>'+href(u,'出处')+'</small></dd>').join('');
+  if(!links&&!facts)return;
+  block.innerHTML='<h2>'+e(row.heading)+'</h2>'+(facts?'<dl>'+facts+'</dl>':'')+(links?'<h3>'+e(row.caption)+'</h3><p style="line-height:2;overflow-wrap:anywhere">'+links+'</p>':'');
+  const card=root.querySelector('.profile-archive')||root.querySelector('section');
+  if(card)card.after(block);
+ }).catch(()=>{});
+}
+
  if(root&&key&&db.artists){const x=has(db.artists,key);if(x){const q=root.querySelector('section');if(q){
   if(typeof document.createElement==='function'&&root.children&&q.after)mergeProfile(root,x);
   else { // Minimal non-DOM compatibility for archived render tests.

@@ -46,6 +46,30 @@ if(!area||!name||!/^[a-z0-9-]+$/.test(name))return;
 const opt=(value,title)=>'<option value="'+e(value)+'">'+e(title)+'</option>';
 fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(x=>{
  if(!Array.isArray(x.releases))throw Error('catalog');
+
+ const works=x.releases.filter(w=>!w.identityPending && !w.sourceOnly && Array.isArray(w.tracks)&&w.tracks.length);
+ const dated=works.filter(w=>/^\d{4}(?:-\d{2}){0,2}$/.test(w.date)).sort((a,b)=>a.date.localeCompare(b.date));
+ const link=(w,t)=>'<a href="../release.html?artist='+encodeURIComponent(name)+'&amp;id='+encodeURIComponent(w.routeId)+(t?'&amp;track='+encodeURIComponent(t.routeId):'')+'">'+e(t?t.title:w.title)+'</a>';
+ if(works.length){
+  const info=document.createElement('section');info.className='panel artist-card';info.style.overflowWrap='anywhere';
+  const years=new Set(dated.map(w=>w.date.slice(0,4)));
+  const kinds=new Map();for(const w of works){const l=label(type(w));kinds.set(l,(kinds.get(l)||0)+1)}
+  const edge=w=>e(w.date)+' · '+link(w);
+  info.innerHTML='<h2>作品足迹</h2><p>已收录 '+works.length+' 个发行版本'+(years.size?'，分布在 '+years.size+' 个有记录的年份':'')+'。含合作及参与作品。</p><p>'+[...kinds].sort((a,b)=>b[1]-a[1]).map(([k,v])=>e(k)+' × '+v).join(' · ')+'</p>'+(dated.length?'<dl><dt>最早收录的发行</dt><dd>'+edge(dated[0])+'</dd>'+(dated.length>1?'<dt>最近收录的发行</dt><dd>'+edge(dated.at(-1))+'</dd>':'')+'</dl>':'');
+  area.before(info);
+  fetch('../artists/style-index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(index=>{
+   if(!index)return;const styles=new Map();
+   for(const w of works)for(const t of w.tracks){
+    const tags=index[t.routeId];if(!tags)continue;
+    for(const tag of tags){if(!styles.has(tag))styles.set(tag,new Map());const m=styles.get(tag);if(!m.has(t.title))m.set(t.title,link(w,t))}
+   }
+   if(!styles.size)return;
+   const list=[...styles].sort((a,b)=>b[1].size-a[1].size);
+   const rows=list.map(([k,v])=>'<dt>'+e(k)+'</dt><dd>'+[...v.values()].slice(0,3).join(' · ')+'</dd>');
+   info.insertAdjacentHTML('beforeend','<h3>曲风与听歌示例</h3><p class="muted">来自已核实的单曲风格及融合元素，点击曲名查看依据。</p><dl>'+rows.slice(0,5).join('')+'</dl>'+(rows.length>5?'<details><summary>另有 '+(rows.length-5)+' 种风格与元素</summary><dl>'+rows.slice(5).join('')+'</dl></details>':''));
+  }).catch(()=>{});
+ }
+
  const rows=prepare(x.releases,window.TracklineMetaData?.releases??[],name);
  const kinds=[...new Set(rows.map(r=>r.type))].sort((a,b)=>label(a).localeCompare(label(b),'zh-CN'));
  const years=[...new Set(rows.map(r=>r.year))].sort((a,b)=>a==='unknown'?1:b==='unknown'?-1:b.localeCompare(a));
