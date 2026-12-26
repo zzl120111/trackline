@@ -55,9 +55,12 @@
           "credit": "GFRIEND",
           "disc": 1,
           "number": 5,
-          "url": "https://open.spotify.com/album/6kfPGWOSabPMdO2AoSDeXY",
+          "url": "https://open.spotify.com/track/0dw61q88NqwLh8VnNGteBt",
           "routeId": "t1c30e722e6de82706d83",
-          "participationSource": "https://open.spotify.com/album/6kfPGWOSabPMdO2AoSDeXY"
+          "participationSource": "https://open.spotify.com/album/6kfPGWOSabPMdO2AoSDeXY",
+          "alternateSources": [
+            "https://open.spotify.com/album/6kfPGWOSabPMdO2AoSDeXY"
+          ]
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/80216536/albums?wl_ref=S_ar_01_03",
@@ -370,7 +373,16 @@
       "routeId": "e395d68676ad783a79eaf",
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/ready-set-love-ep/1703038408",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ff/3a/60/ff3a6034-49e7-042c-1268-0c7de678a6a3/191953300160.jpg/600x600bb.jpg",
+        "title": "[Ready, Set, LOVE] - EP",
+        "source": "https://music.apple.com/us/album/ready-set-love-ep/1703038408?uo=4",
+        "w": 600,
+        "h": 600,
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+      }
     },
     {
       "title": "Rewrite",

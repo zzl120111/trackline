@@ -49,3 +49,8 @@ test('Jongmin partial edition preserves wrong-credit historical link',async()=>{
 test('Italian VANNER recording remains a corrected historical route',async()=>{const data=JSON.parse(read('releases/vanner.json'));const r=data.releases.find(x=>x.routeId==='e70105bb131ca8de3e66a');assert.equal(r.identityExcluded,true);assert.equal(r.full,false);const [body]=await render('?artist=vanner&id='+r.routeId,data);assert.ok(body.includes('身份纠错')&&body.includes('返回艺人目录'));});
 
 test('SKZ corrected duo historical routes retain old addresses and link correct recording',async()=>{for(const [k,id] of [['member-stray-kids-lee-know','e96deb7313ce4c6fabbea'],['member-stray-kids-seungmin','e33c394c802d6f7d72351'],['member-stray-kids-han','efd0f289d2da74163e21e'],['member-stray-kids-felix','ebe3e3743f915bad5e04f']]){const d=JSON.parse(read('releases/'+k+'.json'));const r=d.releases.find(x=>x.routeId===id);assert.ok(r.identityExcluded&&!r.full);const [body]=await render('?artist='+k+'&id='+id,d);assert.ok(body.includes('查看正确署名的曲目')&&body.includes('artist=stray-kids&amp;id='+r.correctReleaseRouteId)&&body.includes('身份纠错'));}});
+test('alternate provider mother is linked without falsely claiming the same source edition',async()=>{
+ const d=JSON.parse(read('releases/aoa.json')),r=d.releases.find(x=>x.alternateFullEditionEvidence?.sameEditionVerified===false);
+ assert.ok(r&&!r.fullEditionLink);const [body]=await render('?artist=aoa&id='+r.routeId,d);
+ assert.match(body,/查看另一平台完整来源/);assert.match(body,/非原Bugs同版核验/);assert.doesNotMatch(body,/查看同版完整曲目/);
+});
