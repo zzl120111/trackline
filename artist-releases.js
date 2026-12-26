@@ -48,6 +48,9 @@ function pageSlice(rows,page=0,size=PAGE_SIZE){
 window.TracklineReleaseSearch={prepare,filter,ordered,pageSlice};
 const area=document.querySelector('#artist-releases'),name=area?.dataset.catalog;
 if(!area||!name||!/^[a-z0-9-]+$/.test(name))return;
+// Legacy profile pages may include this script twice; initialize each release panel only once.
+if(area.dataset.tracklineReleaseInitialized==='1')return;
+area.dataset.tracklineReleaseInitialized='1';
 const opt=(value,title)=>'<option value="'+e(value)+'">'+e(title)+'</option>';
 fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(x=>{
  if(!Array.isArray(x.releases))throw Error('catalog');
