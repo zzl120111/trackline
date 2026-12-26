@@ -75,12 +75,12 @@
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1621217580&entity=song&country=us&limit=200",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/23/14/e6/2314e622-9d9f-d451-37c8-b454bfc94854/8809856805645.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/23/14/e6/2314e622-9d9f-d451-37c8-b454bfc94854/8809856805645.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/is-you-single/1621217580",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Is you - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
       },
       "routeId": "e1f7d94051018224780d7"
     },
@@ -107,12 +107,12 @@
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1647539828&entity=song&country=us&limit=200",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9e/27/55/9e275545-d806-4ade-2e76-dc9aef8246f1/8809887705563.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9e/27/55/9e275545-d806-4ade-2e76-dc9aef8246f1/8809887705563.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/liar-single/1647539828",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "LIAR - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
       },
       "routeId": "ee21cfe9cf47d96ab42bb"
     },
@@ -220,12 +220,12 @@
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1707317172&entity=song&country=us&limit=200",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/0e/28/220e28b4-38e2-89db-638f-80cb1a8493a9/8809961000850.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/0e/28/220e28b4-38e2-89db-638f-80cb1a8493a9/8809961000850.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/id-do-anything-single/1707317172",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "I’d do anything - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
       },
       "routeId": "e7acebf02d42b71714b63"
     },
@@ -341,7 +341,23 @@
         }
       ],
       "editionNote": "发行说明列出演唱者及伴奏对应曲位；非个人完整母版。",
-      "routeId": "e715a763c9f7434d3deca"
+      "routeId": "e715a763c9f7434d3deca",
+      "fullEditionLink": {
+        "artist": "source-edition-3fa99c6cc111c2",
+        "routeId": "e099e1aec91aa247fc89e",
+        "source": "https://music.bugs.co.kr/album/20625658",
+        "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 2",
+        "catalogCount": 8
+      },
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/206256/20625658.jpg",
+        "source": "https://music.bugs.co.kr/album/20625658",
+        "w": 1200,
+        "h": 1200,
+        "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 2",
+        "note": "同一Bugs专辑ID原始页面OG封面；实际解码核验，浏览器缓存。"
+      }
     },
     {
       "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 4",
@@ -369,16 +385,34 @@
           "credit": "WUMUTI, 강하윤, Jay Chang",
           "disc": 1,
           "number": 3,
-          "url": "https://music.bugs.co.kr/album/20628289",
+          "url": "https://music.bugs.co.kr/track/33116624",
           "version": "翻唱／节目改编（伴奏）",
           "originalArtist": "J.Y. Park",
           "originalTitle": "FEVER",
           "versionSource": "https://music.bugs.co.kr/album/20628289",
-          "routeId": "t353f2958c30431ac809b"
+          "routeId": "t353f2958c30431ac809b",
+          "previousTrackSource": "https://music.bugs.co.kr/album/20628289",
+          "trackSourceEvidence": "https://music.bugs.co.kr/album/20628289"
         }
       ],
       "editionNote": "发行说明列出演唱者及伴奏对应曲位；非个人完整母版。",
-      "routeId": "e71e53ac7d25347426a0c"
+      "routeId": "e71e53ac7d25347426a0c",
+      "fullEditionLink": {
+        "artist": "source-edition-83ac133ceedc73",
+        "routeId": "e93df76a531a7154ff4fe",
+        "source": "https://music.bugs.co.kr/album/20628289",
+        "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 4",
+        "catalogCount": 4
+      },
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/206282/20628289.jpg",
+        "source": "https://music.bugs.co.kr/album/20628289",
+        "w": 1200,
+        "h": 1200,
+        "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 4",
+        "note": "同一Bugs专辑ID原始页面OG封面；实际解码核验，浏览器缓存。"
+      }
     },
     {
       "title": "Neighborhood - EP",
@@ -618,12 +652,12 @@
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1891021396&entity=song&country=us&limit=200",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/fa/8c/61fa8c48-1bc5-9d61-6d0f-7972cc3064ae/8718521087678.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/fa/8c/61fa8c48-1bc5-9d61-6d0f-7972cc3064ae/8718521087678.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/higher-single/1891021396",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "HIGHER - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
       },
       "routeId": "e583a3474c265f88789b9"
     },

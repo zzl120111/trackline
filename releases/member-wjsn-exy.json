@@ -192,8 +192,8 @@
       "type": "single",
       "source": "https://music.apple.com/us/album/second-world-episode-2-single/1643820641?uo=4",
       "typeSource": "https://music.apple.com/us/album/second-world-episode-2-single/1643820641?uo=4",
-      "credit": "Exy & Yubin",
-      "full": true,
+      "credit": "EXY",
+      "full": false,
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/second-world-episode-2-single/1643820641?uo=4",
       "rights": {
@@ -208,14 +208,6 @@
           "credit": "Exy",
           "url": "https://music.apple.com/us/album/gloomy-letters/1643820641?i=1643820642&uo=4",
           "routeId": "t643800d153dd0da75ed0"
-        },
-        {
-          "title": "Invitation",
-          "number": 2,
-          "disc": 1,
-          "credit": "Yubin",
-          "url": "https://music.apple.com/us/album/invitation/1643820641?i=1643820643&uo=4",
-          "routeId": "t609711e38135863577d7"
         }
       ],
       "platformGenre": "K-Pop",
@@ -228,7 +220,30 @@
         "w": 600,
         "h": 600,
         "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
-      }
+      },
+      "retiredTracks": {
+        "t609711e38135863577d7": {
+          "title": "Invitation",
+          "note": "来源母版明确第2曲为Yubin演唱，不属于EXY演唱曲位。原始曲目、署名及历史地址在此保留，可从完整来源母版查看。",
+          "source": "https://music.apple.com/us/album/invitation/1643820641?i=1643820643&uo=4",
+          "originalTrack": {
+            "title": "Invitation",
+            "number": 2,
+            "disc": 1,
+            "credit": "Yubin",
+            "url": "https://music.apple.com/us/album/invitation/1643820641?i=1643820643&uo=4",
+            "routeId": "t609711e38135863577d7"
+          }
+        }
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-4f15ec66b14cb7",
+        "routeId": "e8979e7d6ce99e658e3a1",
+        "source": "https://music.apple.com/us/album/1643820641",
+        "title": "〈Second World〉 Episode 2 - Single",
+        "catalogCount": 2
+      },
+      "editionNote": "仅列EXY演唱曲位。第2曲Yubin单独演唱，保留原链接纠错提示与完整母版。"
     },
     {
       "title": "〈Second World〉 Episode 7 - Single",
@@ -268,6 +283,96 @@
         "source": "https://music.apple.com/us/album/1650511237",
         "catalogCount": 3
       }
+    },
+    {
+      "title": "〈Second World〉 Episode 4",
+      "date": "2022-09-21",
+      "type": "compilation",
+      "source": "https://open.spotify.com/album/0Agawr46qk1rpifgxYiLk7",
+      "catalogCountSource": "https://open.spotify.com/album/0Agawr46qk1rpifgxYiLk7",
+      "catalogCount": 3,
+      "full": false,
+      "credit": "Various Artists",
+      "dateSource": "https://music.bugs.co.kr/album/4079918",
+      "editionNote": "节目原版母版3曲，仅收明确EXY署名曲位。Bugs官方曲序与节目署名：https://music.bugs.co.kr/album/4079918",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 2,
+          "title": "Energetic",
+          "credit": "SQS (MOON BYUL & EXY)",
+          "url": "https://open.spotify.com/track/44ZaCYwN9wyND6m6MHNEPp",
+          "routeId": "t908ee2b64f07b0116067"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-2c1ed57bba4165",
+        "routeId": "e435c8034c35f028ab8f6",
+        "source": "https://open.spotify.com/album/0Agawr46qk1rpifgxYiLk7",
+        "title": "〈Second World〉 Episode 4",
+        "catalogCount": 3
+      },
+      "routeId": "ed2ca5e726ac9262685fa"
+    },
+    {
+      "title": "〈Second World〉 Episode 5",
+      "date": "2022-10-05",
+      "type": "compilation",
+      "source": "https://open.spotify.com/album/6CU8Ylqv5o74Ktn9SECIAG",
+      "catalogCountSource": "https://open.spotify.com/album/6CU8Ylqv5o74Ktn9SECIAG",
+      "catalogCount": 5,
+      "full": false,
+      "credit": "Various Artists",
+      "dateSource": "https://music.bugs.co.kr/album/4080326",
+      "editionNote": "节目原版母版5曲，仅收明确EXY署名曲位。Bugs官方曲序与节目署名：https://music.bugs.co.kr/album/4080326",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 3,
+          "title": "Burinake (LATIN ver.)",
+          "credit": "EXY",
+          "url": "https://open.spotify.com/track/7ez9GJ5p91G0zIypn0mQDW",
+          "routeId": "tfed2d23286ddacf36e1a"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-ccbf90c9bf66a4",
+        "routeId": "e4168c924dc7ba818f798",
+        "source": "https://open.spotify.com/album/6CU8Ylqv5o74Ktn9SECIAG",
+        "title": "〈Second World〉 Episode 5",
+        "catalogCount": 5
+      },
+      "routeId": "eef65c4a270bb8a59af00"
+    },
+    {
+      "title": "〈Second World〉 FINAL",
+      "date": "2022-11-09",
+      "type": "compilation",
+      "source": "https://open.spotify.com/album/7EpLUXbyMXTU5Js29yUjyj",
+      "catalogCountSource": "https://open.spotify.com/album/7EpLUXbyMXTU5Js29yUjyj",
+      "catalogCount": 7,
+      "full": false,
+      "credit": "Various Artists",
+      "dateSource": "https://music.bugs.co.kr/album/4081351",
+      "editionNote": "节目原版母版7曲，仅收明确EXY署名曲位。Bugs官方曲序与节目署名：https://music.bugs.co.kr/album/4081351",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 2,
+          "title": "Birthday Party",
+          "credit": "EXY",
+          "url": "https://open.spotify.com/track/2pRSc4O9qKnVvCW6JSLA6Y",
+          "routeId": "td7c0597cbb9969b25f0e"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-9c421bff0fade5",
+        "routeId": "e1de216675d6420be4d02",
+        "source": "https://open.spotify.com/album/7EpLUXbyMXTU5Js29yUjyj",
+        "title": "〈Second World〉 FINAL",
+        "catalogCount": 7
+      },
+      "routeId": "eed4fccd6113115f2b3d5"
     }
   ],
   "routeHistory": []

@@ -1,0 +1,143 @@
+{
+  "schema": "trackline-catalog-round-audit.v1",
+  "timestampSGT": "2026-12-27T01:28:00+08:00",
+  "batch": "V–X／第五代",
+  "baseCommit": "e49eb6927d0eb71829e0b8b1135a2930fea7ca86",
+  "scope": {
+    "roots": 104,
+    "members": 548,
+    "ids": 652,
+    "releaseFiles": 652,
+    "existingIndependentCatalogFiles": 455
+  },
+  "fixedScopeMetricsBefore": {
+    "editions": 2506,
+    "positions": 6884,
+    "exact": 1940,
+    "cover": 2200,
+    "cover500": 1324,
+    "spotifyAlbumPlaceholder": 1,
+    "genre": 5593,
+    "genre_specific": 868,
+    "genre_platform-category": 4418,
+    "genre_unknown": 289,
+    "linked": 477,
+    "genre_specific-style": 17,
+    "genre_broad": 1
+  },
+  "fixedScopeMetricsAfter": {
+    "editions": 2568,
+    "positions": 7009,
+    "exact": 1973,
+    "cover": 2281,
+    "cover500": 1590,
+    "spotifyAlbumPlaceholder": 0,
+    "genre": 5621,
+    "genre_specific": 953,
+    "genre_platform-category": 4339,
+    "genre_unknown": 289,
+    "genre_specific-style": 39,
+    "linked": 554,
+    "genre_broad": 1
+  },
+  "strictPhotoBefore": {
+    "1": 73,
+    "0": 553,
+    "5-15": 6,
+    "2-4": 20
+  },
+  "strictPhotoAfter": {
+    "1": 74,
+    "0": 551,
+    "5-15": 7,
+    "2-4": 20
+  },
+  "memberIndependentAudioEvidence": {
+    "withAudio": 317,
+    "noFile": 197,
+    "noAudio": 34,
+    "note": "缺个人发行证据不能直接判定该成员没有作品。"
+  },
+  "ledger": {
+    "old_track_ids": 3274,
+    "old_edition_ids": 1110,
+    "artist_views_added": 62,
+    "artist_positions_net": 125,
+    "links_changed": 49,
+    "covers_changed": 264,
+    "track_urls_changed": 406,
+    "mother_views": 46,
+    "mother_positions": 292
+  },
+  "globalNet": {
+    "directProfileGenres": 0,
+    "profilesWithGenreContext": 0,
+    "sourceMotherEditions": 55,
+    "sourceMotherPositions": 301,
+    "sourceOnlyReleaseViews": 46,
+    "sourceOnlyTrackPositions": 292,
+    "artistAudioReleaseViews": 62,
+    "artistAudioExpectedCountMatch": 33,
+    "releaseHighCovers": 275,
+    "artistCatalogMissing": 0,
+    "artistCatalogEmpty": 0,
+    "artistCatalogPartial": 2,
+    "artistCatalogNonempty": 0,
+    "verifiedGenreTracks": 28,
+    "platformCategoryTracks": -79,
+    "specificGenreTracks": 85,
+    "styleOnlyGenreTracks": 22,
+    "verifiedGenreSongs": 0,
+    "songEntities": 0,
+    "explicitExpectedCountMatch": 79,
+    "identityPendingReleases": 0,
+    "memberCatalogUnresolved": 0,
+    "memberAudioCatalogUnresolved": 0,
+    "memberVideoOnlyCatalog": 0,
+    "videoOnlyViews": 0,
+    "videoOnlyPositions": 0,
+    "audioReleaseViews": 108,
+    "audioTrackPositions": 417,
+    "memberBirthdates": 0,
+    "memberNationalities": 0,
+    "memberPositions": 0,
+    "artists": 0,
+    "members": 0,
+    "releases": 108,
+    "tracks": 417,
+    "fullReleases": 79,
+    "partialReleases": 29,
+    "localPhotos": 1,
+    "localPhotoFiles": 6,
+    "verifiedUniquePhotoFiles": 6,
+    "photoProfilesZero": -2,
+    "photoProfilesOne": 1,
+    "photoProfilesTwoToFour": 0,
+    "photoProfilesFiveToFifteen": 1,
+    "photoProfilesOverFifteen": 0,
+    "photoProfilesAtLeastTwo": 1,
+    "photoProfilesAtLeastFive": 1,
+    "photoProfilesTotal": 0,
+    "releaseCovers": 92,
+    "trackCovers": 175
+  },
+  "gaps": {
+    "sourceEditionUnresolved": 41,
+    "coverDirectSourceUnresolved": 287,
+    "strictPhotosBelowFive": 645,
+    "notes": "来源版次曲数一致及母版关联不是全生涯、全字段准确率；Wikimedia 429停止请求，部分Apple、Bugs、Spotify超时或日期冲突保留待核。LOUD同一来源标题曲位匹配但平台日期冲突未合并。"
+  },
+  "facts": {
+    "scopedPages": 45,
+    "sourceFacts": 32,
+    "duplicateBirthRepairs": 22
+  },
+  "genre": {
+    "specificAndStyleCorrections": 107
+  },
+  "photo": {
+    "localLicensedPhotos": 6,
+    "profiles": 3
+  },
+  "newIdentityCount": 0
+}

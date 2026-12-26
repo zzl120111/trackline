@@ -517,18 +517,22 @@
           "credit": "NOWZ",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04",
+          "url": "https://music.bugs.co.kr/track/33995938",
           "routeId": "t47dfcdb4dd2aac857f48",
-          "participationSource": "https://music.bugs.co.kr/track/33995938?wl_ref=list_tr_08_ab"
+          "participationSource": "https://music.bugs.co.kr/track/33995938?wl_ref=list_tr_08_ab",
+          "previousTrackSource": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04",
+          "trackSourceEvidence": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04"
         },
         {
           "title": "내 마음 어딘가에 (MR)",
           "credit": "NOWZ",
           "disc": 1,
           "number": 5,
-          "url": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04",
+          "url": "https://music.bugs.co.kr/track/33995942",
           "routeId": "t74797424c1312229da63",
-          "participationSource": "https://music.bugs.co.kr/track/33995942?wl_ref=list_tr_08_ab"
+          "participationSource": "https://music.bugs.co.kr/track/33995942?wl_ref=list_tr_08_ab",
+          "previousTrackSource": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04",
+          "trackSourceEvidence": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04"
         }
       ],
       "editionNote": "仅本人参与曲位；同一Bugs母版8曲，已核NOWZ#1及#5（MR），其余6曲由另外三位艺人署名。参与视角2/8，非完整母版。",
@@ -537,7 +541,14 @@
         1,
         5
       ],
-      "artistParticipationSource": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04"
+      "artistParticipationSource": "https://music.bugs.co.kr/album/20823728?wl_ref=M_contents_01_04",
+      "fullEditionLink": {
+        "artist": "source-edition-d58b341c178d22",
+        "routeId": "e842f3a0a4ce64a3b8e94",
+        "title": "드라마 '공감세포' Original Soundtrack Part.2",
+        "source": "https://music.bugs.co.kr/album/20823728",
+        "catalogCount": 8
+      }
     },
     {
       "title": "드라마 '공감세포' Original Soundtrack",
@@ -627,6 +638,31 @@
         "note": "实际解码原版封面，仅浏览器展示缓存"
       },
       "routeId": "e43856c5f3b938b62041f"
+    },
+    {
+      "title": "AMMO (feat. YRD Leo)",
+      "date": "2026-02-25",
+      "type": "single",
+      "credit": "NOWZ, YRD Leo",
+      "source": "https://open.spotify.com/album/22YNyOJpQyPGV8GhAtIKKn",
+      "dateSource": "https://music.bugs.co.kr/album/39860589?wl_ref=S_tr_01_04",
+      "typeSource": "https://music.bugs.co.kr/album/39860589?wl_ref=S_tr_01_04",
+      "identitySource": "https://music.bugs.co.kr/album/39860589?wl_ref=S_tr_01_04",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/22YNyOJpQyPGV8GhAtIKKn",
+      "editionNote": "日本正式出道EP NOWZ前先行数字单曲；日本说唱歌手YRD Leo参与。",
+      "tracks": [
+        {
+          "title": "AMMO (feat. YRD Leo)",
+          "credit": "NOWZ, YRD Leo",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/6qQTiRUVoy7vDGO1gWzOAe",
+          "routeId": "td41fa74f5c2c57a806bb"
+        }
+      ],
+      "routeId": "eca52bb4f9f31d8cc2f99"
     }
   ],
   "routeHistory": []

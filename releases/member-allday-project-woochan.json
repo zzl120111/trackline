@@ -110,7 +110,14 @@
       "identitySource": "https://music.bugs.co.kr/artist/20042152",
       "additionalSource": "https://music.bugs.co.kr/album/20115642",
       "editionNote": "正式节目音源；发行方列该曲本人演唱/合作，保留完整母版分母，不将其余曲目记为个人参与。",
-      "routeId": "e65f272f08f0958d23d87"
+      "routeId": "e65f272f08f0958d23d87",
+      "fullEditionLink": {
+        "artist": "source-edition-bdcff25f0e3ac3",
+        "routeId": "e069ba7d4e4ae58c346e3",
+        "source": "https://music.bugs.co.kr/album/20115642",
+        "title": "Show Me the Money 6 Episode 4",
+        "catalogCount": 6
+      }
     },
     {
       "title": "Show Me the Money 6 Special",
@@ -303,7 +310,23 @@
       "identitySource": "https://music.bugs.co.kr/artist/20042152",
       "additionalSource": "https://music.bugs.co.kr/album/20310463",
       "editionNote": "正式节目音源；发行方列该曲本人演唱/合作，保留完整母版分母，不将其余曲目记为个人参与。",
-      "routeId": "eeaf45fe67236ed91e42b"
+      "routeId": "eeaf45fe67236ed91e42b",
+      "fullEditionLink": {
+        "artist": "source-edition-2db07fde0186ca",
+        "routeId": "ef827faacf24b7866081e",
+        "source": "https://music.bugs.co.kr/album/20310463",
+        "title": "너희가 힙합을 아느냐 Episode 1",
+        "catalogCount": 2
+      },
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/203104/20310463.jpg",
+        "source": "https://music.bugs.co.kr/album/20310463",
+        "w": 1200,
+        "h": 1200,
+        "title": "너희가 힙합을 아느냐 Episode 1",
+        "note": "同一Bugs专辑ID原始页面OG封面；实际解码核验，浏览器缓存。"
+      }
     },
     {
       "title": "ID schoolboy, Pt.3",
@@ -525,14 +548,32 @@
           "number": 3,
           "title": "WOULD YOU (feat. TARZZAN, WOOCHAN)",
           "credit": "TAEYANG, TARZZAN, WOOCHAN",
-          "url": "https://music.apple.com/us/song/6768878797",
-          "routeId": "t1b1b65bd249c281b58c9"
+          "url": "https://music.bugs.co.kr/track/6466984",
+          "routeId": "t1b1b65bd249c281b58c9",
+          "previousTrackSource": "https://music.apple.com/us/song/6768878797",
+          "trackSourceEvidence": "https://music.bugs.co.kr/album/4147961"
         }
       ],
       "identitySource": "https://music.bugs.co.kr/album/4147961",
       "additionalSource": "https://music.bugs.co.kr/track/6466984",
       "editionNote": "发行方明确两位ALLDAY PROJECT成员合作；母版10首，仅列第3首。",
-      "routeId": "e2498c5e03c2fe7e58a03"
+      "routeId": "e2498c5e03c2fe7e58a03",
+      "fullEditionLink": {
+        "artist": "source-edition-4ccab1def73058",
+        "routeId": "ec4e2b630cef2ccf17cca",
+        "source": "https://music.bugs.co.kr/album/4147961",
+        "title": "QUINTESSENCE",
+        "catalogCount": 10
+      },
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/41479/4147961.jpg",
+        "source": "https://music.bugs.co.kr/album/4147961",
+        "w": 1200,
+        "h": 1200,
+        "title": "QUINTESSENCE",
+        "note": "同一Bugs专辑ID原始页面OG封面；实际解码核验，浏览器缓存。"
+      }
     }
   ],
   "routeHistory": [
