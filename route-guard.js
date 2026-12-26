@@ -61,3 +61,24 @@ nav.addEventListener('click',e=>{const a=e.target.closest?.('a');if(!links.inclu
  try{sessionStorage.setItem(storageKey,JSON.stringify({from:current?.textContent.trim()??a.textContent.trim(),to:a.textContent.trim(),at:Date.now()}))}catch{}
 });
 })();
+
+// Preference-only feedback. A single short overlay, independent from persistence
+// and the actual inherited preference; never prevents click or rewrites a button.
+(()=>{if(typeof document==='undefined'||!document.body||!document.createElement||typeof window.matchMedia!=='function')return;
+const selector='#profile-actions button[aria-pressed],button[data-pref="follow"],button[data-pref="hide"]';
+let effect=null;
+document.addEventListener('click',event=>{
+ if(!event.isTrusted||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const b=event.target.closest?.(selector);if(!b||b.disabled)return;
+ const label=b.textContent.trim(),kind=b.dataset.pref??(/^(取消)?关注$/.test(label)?'follow':/^(取消)?不感兴趣$/.test(label)?'hide':'');
+ if(kind!=='follow'&&kind!=='hide')return;
+ const closing=b.getAttribute('aria-pressed')==='true',rect=b.getBoundingClientRect();
+ if(!rect.width||!rect.height)return;
+ effect?.remove();const el=document.createElement('span');effect=el;
+ el.className='tl-pref-feedback tl-pref-'+kind+(closing?' tl-pref-off':'');el.setAttribute('aria-hidden','true');
+ el.style.left=rect.left+rect.width/2+'px';el.style.top=rect.top+rect.height/2+'px';
+ const icon=document.createElement('span');icon.className='tl-pref-feedback-icon';icon.textContent=kind==='follow'?'♥':'−';el.append(icon);
+ if(!closing&&kind==='follow'){for(let i=0;i<3;i++){const dot=document.createElement('i');dot.className='tl-pref-spark tl-pref-spark-'+i;el.append(dot)}}
+ document.body.append(el);const remove=()=>{el.remove();if(effect===el)effect=null};el.addEventListener('animationend',ev=>{if(ev.target===el)remove()},{once:true});setTimeout(remove,720);
+},true);
+})();

@@ -215,3 +215,30 @@ main :where(a.textlink,a.wish-link),footer :where(a.textlink){
 @media(forced-colors:active){
   #platforms button[aria-pressed=true],#profile-actions button[aria-pressed=true]{background:Highlight;color:HighlightText;animation:none}
 }
+
+/* A brief, non-intercepting follow/hide response that survives a button rerender. */
+.tl-pref-feedback{
+  position:fixed;z-index:1250;width:1px;height:1px;pointer-events:none;user-select:none;
+  animation:tl-pref-float .62s cubic-bezier(.22,.7,.33,1) both;
+  color:#9c41bf
+}
+.tl-pref-feedback-icon{
+  position:absolute;left:-17px;top:-17px;display:grid;place-items:center;
+  width:34px;height:34px;line-height:1;font-size:21px;font-weight:800;
+  border:1px solid #e4cbf2;border-radius:50%;background:#fff8ff;
+  box-shadow:0 3px 9px #b54bc62b;animation:tl-pref-icon .38s cubic-bezier(.22,.84,.3,1.25) both
+}
+.tl-pref-hide{color:#626688;animation-name:tl-pref-contract}
+.tl-pref-hide .tl-pref-feedback-icon{background:#f5f5fb;border-color:#d7d6e7;box-shadow:0 2px 8px #57618c22}
+.tl-pref-off{animation-name:tl-pref-off;animation-duration:.43s}
+.tl-pref-off .tl-pref-feedback-icon{animation:none;box-shadow:none}
+.tl-pref-spark{position:absolute;left:-3px;top:-3px;width:6px;height:6px;background:#c99af3;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:tl-pref-star .54s ease-out both}
+.tl-pref-spark-0{--sx:-24px;--sy:-13px}
+.tl-pref-spark-1{--sx:19px;--sy:-22px;background:#eac2a5}
+.tl-pref-spark-2{--sx:27px;--sy:7px;background:#b89bf4}
+@keyframes tl-pref-float{0%{opacity:.05;transform:translateY(0)}18%{opacity:1}75%{opacity:.92}100%{opacity:0;transform:translateY(-29px)}}
+@keyframes tl-pref-icon{0%{transform:scale(.45)}55%{transform:scale(1.14)}100%{transform:scale(1)}}
+@keyframes tl-pref-star{0%{opacity:0;transform:translate(0,0) scale(.3)}28%{opacity:1}100%{opacity:0;transform:translate(var(--sx),var(--sy)) scale(.65)}}
+@keyframes tl-pref-contract{0%{opacity:0;transform:scale(1.22)}22%{opacity:.92}100%{opacity:0;transform:translateY(-10px) scale(.72)}}
+@keyframes tl-pref-off{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:translateY(10px) scale(.4)}}
+@media(prefers-reduced-motion:reduce){.tl-pref-feedback{display:none!important;animation:none!important}}

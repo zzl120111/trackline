@@ -1,6 +1,6 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const root=path.resolve(__dirname,'..'),all=fs.readFileSync(path.join(root,'route-guard.js'),'utf8'),code=all.slice(all.indexOf('// Five existing site links'));
+const root=path.resolve(__dirname,'..'),all=fs.readFileSync(path.join(root,'route-guard.js'),'utf8'),code=all.slice(all.indexOf('// Five existing site links'),all.indexOf('// Preference-only feedback'));
 const names=['分榜','新闻','艺人','月历','历史刊期'],hrefs=names.map((_,i)=>['charts.html','news.html','artists/','calendar.html','history/'][i]+'?v=test&tlroute=epoch');
 const make=(url,active,pending,motion=false)=>{
  const makeClass=()=>{const set=new Set();return {contains:x=>set.has(x),add:x=>set.add(x),remove:x=>set.delete(x)}};
@@ -34,4 +34,26 @@ test('control interactions vary by meaning without touching routes, form semanti
  assert.match(css,/input\[type="checkbox"\],input\[type="radio"\],input\[type="range"\]/);
  assert.match(css,/text-underline-offset:\.24em/);
  assert.match(css,/main :where\(button:not\(\[data-day\]\)\)/);
+});
+
+test('preference feedback uses bounded short-lived decoration and does not alter state',()=>{
+ const css=fs.readFileSync(path.join(root,'room.css'),'utf8');
+ const part=all.slice(all.indexOf('// Preference-only feedback'));
+ assert.match(part,/event\.isTrusted/);assert.match(part,/setTimeout\(remove,720\)/);
+ assert.doesNotMatch(part,/preventDefault|localStorage|sessionStorage|requestAnimationFrame/);
+ assert.match(part,/effect\?\.remove\(\)/);
+ assert.match(css,/\.tl-pref-feedback\{[\s\S]*?pointer-events:none/);
+ assert.match(css,/tl-pref-contract/);assert.match(css,/tl-pref-off/);
+});
+test('preference clicks paint only one visual burst, respect existing state and reduced motion',()=>{
+ const nodes=[],listeners={},timers=[];
+ const node=()=>({className:'',children:[],style:{},setAttribute(k,v){this[k]=v},append(...xs){this.children.push(...xs)},addEventListener(){},remove(){this.removed=true}});
+ const doc={body:{append:x=>nodes.push(x)},createElement:node,addEventListener(k,fn){listeners[k]=fn}};
+ let reduced=false;
+ vm.runInNewContext(all.slice(all.indexOf('// Preference-only feedback')),{document:doc,window:{matchMedia:()=>({matches:reduced})},setTimeout:f=>timers.push(f)});
+ const trigger=(label,pressed,pref,trust=true)=>{const b={textContent:label,dataset:pref?{pref}:{},getAttribute:()=>String(pressed),getBoundingClientRect:()=>({left:10,top:20,width:80,height:44})};listeners.click({isTrusted:trust,target:{closest:()=>b}});return b};
+ trigger('关注',false,null);assert.match(nodes[0].className,/tl-pref-follow$/);assert.equal(nodes[0].children.length,4);assert.equal(nodes[0].style.left,'50px');
+ trigger('不感兴趣',false,'hide');assert.equal(nodes[0].removed,true);assert.match(nodes[1].className,/tl-pref-hide$/);assert.equal(nodes[1].children.length,1);
+ trigger('取消关注',true,null);assert.match(nodes[2].className,/tl-pref-off$/);assert.equal(nodes[2].children.length,1);
+ reduced=true;trigger('关注',false,null);assert.equal(nodes.length,3);timers.forEach(fn=>fn());assert.ok(nodes.every(n=>n.removed));
 });
