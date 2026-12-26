@@ -636,11 +636,13 @@
       "routeId": "ec9181f2d8a19710935ec",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/dc/f8/86/dcf8860b-12f1-2d3e-a1cc-40236a666919/cover-STARSHIP_PLANET_2018_NEW.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/dc/f8/86/dcf8860b-12f1-2d3e-a1cc-40236a666919/cover-STARSHIP_PLANET_2018_NEW.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/christmas-time-single/1445673127?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Christmas Time"
+        "title": "Christmas Time",
+        "w": 600,
+        "h": 600,
+        "method": "Apple Music精确发行ID，实测解码原始封面，非截图，浏览器临时缓存。",
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/christmas-time-single/1445673127?uo=4"
@@ -1205,11 +1207,12 @@
       "routeId": "e6a7b2499a69c68eca18d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2a/4d/ae/2a4dae98-cc58-f57b-544c-e003a5f707d6/cover-_2017.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2a/4d/ae/2a4dae98-cc58-f57b-544c-e003a5f707d6/cover-_2017.jpg/600x600bb.jpg",
+        "title": "Christmas Day - Single",
         "source": "https://music.apple.com/us/album/christmas-day-single/1322938661?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Christmas Day"
+        "w": 600,
+        "h": 600,
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/christmas-day-single/1322938661?uo=4"
