@@ -35,12 +35,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/dc/85/73dc858a-9ee9-b9e5-9dac-da7578f3ae21/Digital_Cover_DONGHAE_California_Love.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/dc/85/73dc858a-9ee9-b9e5-9dac-da7578f3ae21/Digital_Cover_DONGHAE_California_Love.jpg/600x600bb.jpg",
         "title": "California Love",
         "source": "https://music.apple.com/us/album/california-love-single/1592441774",
-        "w": 100,
-        "h": 100,
-        "note": "与既有member-super-junior-donghae.json同一平台精确发行ID、题名、所列曲位/盘号对应；已重新解码原封面，仅引用来源。"
+        "w": 600,
+        "h": 600,
+        "note": "同一原始Artwork路径及发行ID、题名、日期、署名、曲数一致；复用现库已实际解码的大图，来源链接。"
       },
       "artistParticipationPositions": [
         1
@@ -79,6 +79,13 @@
         "h": 640,
         "title": "2021 Winter SMTOWN : SMCU EXPRESS",
         "note": "同一官方专辑ID、题名、发行日期／已核月份、总曲数来源及发行署名一致；两个参与视图重叠曲位无矛盾。复用库内同一精确版次现有高清封面引用，非完整曲目证明、非本地图。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-658b934372dc1a",
+        "routeId": "ecba28b287c6bcf74c6ac",
+        "title": "2021 Winter SMTOWN : SMCU EXPRESS",
+        "source": "https://open.spotify.com/album/3dn2in6doTc6zfA0G2UFDZ",
+        "catalogCount": 10
       }
     },
     {
@@ -110,6 +117,13 @@
         "h": 600,
         "title": "Beatbox - The 2nd Album Repackage",
         "note": "Apple歌曲级lookup与既有曲位ID逐项同源，确认实际音频数；附加非音频项目不计，600原图解码。"
+      },
+      "fullEditionLink": {
+        "artist": "nct-dream",
+        "routeId": "e157ffcc15fade1395403",
+        "title": "Beatbox - The 2nd Album Repackage",
+        "source": "https://music.apple.com/us/album/beatbox-the-2nd-album-repackage/1625246620?uo=4",
+        "catalogCount": 15
       }
     },
     {
@@ -214,6 +228,13 @@
         "w": 100,
         "h": 100,
         "title": "Beat It Up"
+      },
+      "fullEditionLink": {
+        "artist": "nct-dream",
+        "routeId": "e8b86e07484ce913b02ed",
+        "title": "Beat It Up",
+        "source": "https://music.apple.com/us/album/beat-it-up-ep/1849135853",
+        "catalogCount": 6
       }
     }
   ],

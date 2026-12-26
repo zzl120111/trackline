@@ -3,37 +3,6 @@
   "artistId": "member-diva-vickie",
   "releases": [
     {
-      "title": "Only Diva",
-      "date": "2005-08-29",
-      "type": "album",
-      "source": "https://music.bugs.co.kr/album/8010901",
-      "typeSource": "https://music.bugs.co.kr/album/8010901",
-      "credit": "DIVA",
-      "full": false,
-      "tracks": [
-        {
-          "title": "My Name Is V",
-          "number": 10,
-          "disc": 1,
-          "credit": "Vickie (DIVA)",
-          "url": "https://music.bugs.co.kr/album/8010901",
-          "routeId": "t7fb5a09fba3fcfc50d47"
-        }
-      ],
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
-      "routeId": "ebb0ef713af6e1f6380a2",
-      "catalogCount": 13,
-      "catalogCountSource": "https://music.bugs.co.kr/album/8010901",
-      "cover": {
-        "provider": "Bugs",
-        "source": "https://music.bugs.co.kr/album/8010901",
-        "title": "Only Diva",
-        "url": "https://image.bugsm.co.kr/album/images/1200/80109/8010901.jpg",
-        "w": 1200,
-        "h": 1200
-      }
-    },
-    {
       "title": "1999 대한민국",
       "date": "1999-02-01",
       "type": "compilation",
@@ -74,6 +43,13 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/5/507.jpg",
         "w": 1200,
         "h": 1149
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-514d885f939178",
+        "routeId": "ed6d0b18582591569cf0f",
+        "title": "1999 대한민국",
+        "source": "https://music.bugs.co.kr/album/507",
+        "catalogCount": 16
       }
     },
     {
@@ -107,6 +83,45 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/80018/8001813.jpg",
         "w": 1200,
         "h": 1200
+      }
+    },
+    {
+      "title": "Only Diva",
+      "date": "2005-08-29",
+      "type": "album",
+      "source": "https://music.bugs.co.kr/album/8010901",
+      "typeSource": "https://music.bugs.co.kr/album/8010901",
+      "credit": "DIVA",
+      "full": false,
+      "tracks": [
+        {
+          "title": "My Name Is V",
+          "number": 10,
+          "disc": 1,
+          "credit": "Vickie (DIVA)",
+          "url": "https://music.bugs.co.kr/track/80115517",
+          "routeId": "t7fb5a09fba3fcfc50d47",
+          "trackSource": "https://music.bugs.co.kr/album/8010901"
+        }
+      ],
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "routeId": "ebb0ef713af6e1f6380a2",
+      "catalogCount": 13,
+      "catalogCountSource": "https://music.bugs.co.kr/album/8010901",
+      "cover": {
+        "provider": "Bugs",
+        "source": "https://music.bugs.co.kr/album/8010901",
+        "title": "Only Diva",
+        "url": "https://image.bugsm.co.kr/album/images/1200/80109/8010901.jpg",
+        "w": 1200,
+        "h": 1200
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-a96bb89fa6b016",
+        "routeId": "e7aa057b71245f11ea417",
+        "title": "Only Diva",
+        "source": "https://music.bugs.co.kr/album/8010901",
+        "catalogCount": 13
       }
     }
   ],

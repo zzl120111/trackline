@@ -760,11 +760,12 @@
       "routeId": "eeeacfb2f10f490c0b7ff",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f9/41/67/f9416792-63b0-7e13-c10b-eca477574952/cover_KM0015738_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f9/41/67/f9416792-63b0-7e13-c10b-eca477574952/cover_KM0015738_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%ED%88%AC%EC%9C%A0%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-sugar-man3-episode-11-ep/1649550377?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "투유프로젝트 - Sugar Man3, Episode. 11"
+        "w": 600,
+        "h": 600,
+        "title": "투유프로젝트 - Sugar Man3, Episode. 11 - EP",
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/%ED%88%AC%EC%9C%A0%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-sugar-man3-episode-11-ep/1649550377?uo=4"
@@ -1379,12 +1380,12 @@
       "editionNote": "Apple美国区指定数字发行，曲目署名及原位核对；仅本艺人真实参与位置。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fc/2f/19/fc2f1943-3241-7698-ef92-761681ba9845/cover_KM0014398_1.jpg/100x100bb.jpg",
-        "title": "Hello Antenna, Hello Christmas",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fc/2f/19/fc2f1943-3241-7698-ef92-761681ba9845/cover_KM0014398_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/hello-antenna-hello-christmas-single/1598089101?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "Apple精确指定发行原图实际解码；仅显示来源。"
+        "w": 600,
+        "h": 600,
+        "title": "Hello Antenna, Hello Christmas - Single",
+        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
       },
       "artworkEvidenceSha256": "a8408280a6bd3e836821676ace262888cba96bd13d18aec6fcb24880fd00fbd9",
       "routeId": "eb6ebde2e344d4f0b5a45"
@@ -2399,26 +2400,31 @@
           "credit": "Jukjae",
           "disc": 1,
           "number": 1,
-          "url": "https://open.spotify.com/album/3vwZuvp8qJc5ihj9aLNOCi",
-          "routeId": "te4382afc7b4505c128c9"
+          "url": "https://open.spotify.com/track/1abMWECF9jaYmNJuKrl8RN",
+          "routeId": "te4382afc7b4505c128c9",
+          "trackSource": "https://open.spotify.com/album/3vwZuvp8qJc5ihj9aLNOCi"
         },
         {
           "title": "By Your Side (Once We Were Us X JUKJAE) - Instrumental",
           "credit": "Jukjae",
           "disc": 1,
           "number": 2,
-          "url": "https://open.spotify.com/album/3vwZuvp8qJc5ihj9aLNOCi",
-          "routeId": "te94a9f3ab43c97955979"
+          "url": "https://open.spotify.com/track/69qjubHSbEvKemteVYMiUI",
+          "routeId": "te94a9f3ab43c97955979",
+          "trackSource": "https://open.spotify.com/album/3vwZuvp8qJc5ihj9aLNOCi"
         }
       ],
       "additionalSource": "https://madeinheavenagency.com/ko/artists/jukjae",
       "routeId": "e29846e40da4f5a11221b",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0265fba4f030fef319a678956d",
+        "url": "https://i.scdn.co/image/ab67616d0000b27365fba4f030fef319a678956d",
+        "w": 640,
+        "h": 640,
         "source": "https://open.spotify.com/album/3vwZuvp8qJc5ihj9aLNOCi",
-        "w": 300,
-        "h": 300
+        "title": "Once We Were Us (Original Motion Picture Soundtrack) Special Track",
+        "note": "原平台同一发行ID的完整曲目及位次直接数据；实际高清图解码。展示来源引用。",
+        "sha256": "2aef4fdd5c6b048dfa03a2f64094814b6bb9f27b79858a0f7d57fe774045e642"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/3vwZuvp8qJc5ihj9aLNOCi"
@@ -2511,16 +2517,18 @@
           "credit": "Jukjae",
           "disc": 1,
           "number": 1,
-          "url": "https://open.spotify.com/album/68uS40vTP5a7Otysaez3t8",
-          "routeId": "tf23ea5cf0e35a7b20d5a"
+          "url": "https://open.spotify.com/track/67r3Dtdvlq4WwqYBbcwqBC",
+          "routeId": "tf23ea5cf0e35a7b20d5a",
+          "trackSource": "https://open.spotify.com/album/68uS40vTP5a7Otysaez3t8"
         },
         {
           "title": "Warmth, Where Memory Rests (Phantom Lawyer : Original Television Soundtrack) - Instrumental",
           "credit": "Jukjae",
           "disc": 1,
           "number": 2,
-          "url": "https://open.spotify.com/album/68uS40vTP5a7Otysaez3t8",
-          "routeId": "t1286d2a33d5907c383a1"
+          "url": "https://open.spotify.com/track/4f9jGpJwcwm7MaFUV3AbsT",
+          "routeId": "t1286d2a33d5907c383a1",
+          "trackSource": "https://open.spotify.com/album/68uS40vTP5a7Otysaez3t8"
         }
       ],
       "additionalSource": "https://madeinheavenagency.com/ko/artists/jukjae",
@@ -2531,10 +2539,13 @@
       "routeId": "e5c0088f7071d05c5931f",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dee0ada3185c6f6c7c32acc6",
+        "url": "https://i.scdn.co/image/ab67616d0000b273dee0ada3185c6f6c7c32acc6",
+        "w": 640,
+        "h": 640,
         "source": "https://open.spotify.com/album/68uS40vTP5a7Otysaez3t8",
-        "w": 300,
-        "h": 300
+        "title": "Phantom Lawyer, Pt. 1 (Original Soundtrack)",
+        "note": "原平台同一发行ID的完整曲目及位次直接数据；实际高清图解码。展示来源引用。",
+        "sha256": "69b6e02ea041dc31934dad18296408bdc450c485d8ef52c6559eb20be1a85750"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/68uS40vTP5a7Otysaez3t8"

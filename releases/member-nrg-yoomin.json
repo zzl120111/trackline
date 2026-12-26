@@ -3,6 +3,44 @@
   "artistId": "member-nrg-yoomin",
   "releases": [
     {
+      "title": "One Of Five : 따로 또 같이",
+      "date": "2005-11-22",
+      "type": "album",
+      "source": "https://music.bugs.co.kr/album/8013462",
+      "typeSource": "https://music.bugs.co.kr/album/8013462",
+      "credit": "노유민",
+      "full": false,
+      "tracks": [
+        {
+          "title": "널 보낸후 (유민 Solo)",
+          "credit": "노유민",
+          "disc": 1,
+          "number": 5,
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=21047844",
+          "routeId": "t47e47f302fb0aab5f7bf"
+        },
+        {
+          "title": "바램 (유민 Solo)",
+          "credit": "노유민",
+          "disc": 1,
+          "number": 10,
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=21047844",
+          "routeId": "t22db01723e48a0fa3b70"
+        }
+      ],
+      "catalogCount": 12,
+      "catalogCountSource": "https://music.bugs.co.kr/album/8013462",
+      "editionNote": "NRG专辑之成员个人演唱/演奏版本，非个人独立发行，原曲位编号保留。",
+      "routeId": "e3c99d419b09ac263fc99",
+      "fullEditionLink": {
+        "artist": "source-edition-8595fb353d6293",
+        "routeId": "ef3fc79c882a5f22ad1a8",
+        "title": "One Of Five: 따로 또 같이",
+        "source": "https://music.bugs.co.kr/album/8013462",
+        "catalogCount": 12
+      }
+    },
+    {
       "title": "사랑해 바보야",
       "date": "2011-02-21",
       "type": "single",
@@ -34,35 +72,50 @@
       "routeId": "e4044038273b78f07c724"
     },
     {
-      "title": "One Of Five : 따로 또 같이",
-      "date": "2005-11-22",
-      "type": "album",
-      "source": "https://music.bugs.co.kr/album/8013462",
-      "typeSource": "https://music.bugs.co.kr/album/8013462",
-      "credit": "노유민",
+      "title": "Never Going Back",
+      "date": "2022-02-14",
+      "type": "single",
+      "credit": "Cheon Myeong Hun",
+      "source": "https://open.spotify.com/album/6cwXLNtkBk85PplH76cnqX",
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/6cwXLNtkBk85PplH76cnqX",
+      "identitySource": "https://osen.co.kr/article/G1111763303",
+      "dateSource": "https://osen.co.kr/article/G1111763303",
       "full": false,
+      "participation": true,
+      "discSource": "https://open.spotify.com/album/6cwXLNtkBk85PplH76cnqX",
+      "editionNote": "2022年2月14日发行方消息确认原NRG成员文成勋、鲁裕敏客席演唱千明勋个人新曲。母版共2轨；仅将明确参与的正曲收录到该成员，伴奏不计独立录音。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/track/32464998"
+      ],
+      "routeId": "ec0e65c28cf5c5ca17560",
       "tracks": [
         {
-          "title": "널 보낸후 (유민 Solo)",
-          "credit": "노유민",
+          "title": "추어",
+          "credit": "Cheon Myeong Hun, Moon Sung Hoon, Noh Yoo Min, Lisa",
           "disc": 1,
-          "number": 5,
-          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=21047844",
-          "routeId": "t47e47f302fb0aab5f7bf"
-        },
-        {
-          "title": "바램 (유민 Solo)",
-          "credit": "노유민",
-          "disc": 1,
-          "number": 10,
-          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=21047844",
-          "routeId": "t22db01723e48a0fa3b70"
+          "number": 1,
+          "url": "https://open.spotify.com/track/5u8EjOB6RKiozGAfDrEQIm",
+          "flatPosition": 1,
+          "routeId": "t316d1e83035aaa774add"
         }
       ],
-      "catalogCount": 12,
-      "catalogCountSource": "https://music.bugs.co.kr/album/8013462",
-      "editionNote": "NRG专辑之成员个人演唱/演奏版本，非个人独立发行，原曲位编号保留。",
-      "routeId": "e3c99d419b09ac263fc99"
+      "fullEditionLink": {
+        "artist": "member-nrg-myunghoon",
+        "routeId": "ec9af75ed4b087894aec5",
+        "title": "Never Going Back",
+        "source": "https://open.spotify.com/album/6cwXLNtkBk85PplH76cnqX",
+        "catalogCount": 2
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27365c348de8baeb53020799245",
+        "source": "https://open.spotify.com/album/6cwXLNtkBk85PplH76cnqX",
+        "w": 640,
+        "h": 640,
+        "title": "Never Going Back",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+      }
     }
   ],
   "routeHistory": []
