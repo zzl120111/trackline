@@ -10,3 +10,5 @@ test('verified recording genres include evidence, unknown stays unknown',()=>{
 test('no missing registry links',()=>{
  for(const t of Object.values(db.tracks))assert.ok(db.records[t]?.source.startsWith('https://'));for(const t of Object.values(db.songs))assert.ok(db.records[t]?.source.startsWith('https://'));
 });
+
+test('style-only evidence is not labelled as the main genre',()=>{const h=fn('test','track',esc,out,{primary:'Lo-fi',kind:'specific-style',source:'https://example.com'});assert.match(h,/有出处的编曲风格/);assert.match(h,/不作为已核实的主曲风/);assert.doesNotMatch(h,/主要曲风：/);});

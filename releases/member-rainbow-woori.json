@@ -3,6 +3,42 @@
   "artistId": "member-rainbow-woori",
   "releases": [
     {
+      "title": "4th Part1... 다시 걷는다",
+      "type": "album",
+      "date": "2011-01-20",
+      "source": "https://music.bugs.co.kr/album/259349",
+      "typeSource": "https://music.bugs.co.kr/album/259349",
+      "catalogCount": 10,
+      "catalogCountSource": "https://music.bugs.co.kr/album/259349",
+      "credit": "The One feat. 공형진, 수호 (SUHO), 고우리",
+      "full": false,
+      "editionNote": "韩国Bugs/Genie母版曲序10；#1和#10均明确本人实际录音（后者Radio Edit无공형진）。国际Qobuz及Amazon线上9曲版本并非同一曲位分母；不混用。",
+      "tracks": [
+        {
+          "title": "Do It For You (feat. 공형진, 수호, 고우리 Of Rainbow)",
+          "credit": "The One feat. 공형진, 수호 (SUHO), 고우리",
+          "url": "https://music.bugs.co.kr/track/2235602",
+          "disc": 1,
+          "number": 1,
+          "routeId": "t7fc7e299edeb9c5b94c8"
+        },
+        {
+          "title": "Do It For You (Radio Edit) (feat. 수호, 고우리 Of Rainbow)",
+          "credit": "The One feat. 수호 (SUHO), 고우리",
+          "url": "https://music.bugs.co.kr/track/2235611",
+          "disc": 1,
+          "number": 10,
+          "routeId": "t5f48b55e92b979692334"
+        }
+      ],
+      "rights": {
+        "name": "에프앤에프엔터테인먼트",
+        "source": "https://music.bugs.co.kr/album/259349"
+      },
+      "additionalSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80236701",
+      "routeId": "e9ef6a4a6e4406350fdc1"
+    },
+    {
       "title": "사랑꽃",
       "type": "single",
       "date": "2015-05-07",
@@ -24,6 +60,33 @@
         }
       ],
       "routeId": "ef6330f09720074660208"
+    },
+    {
+      "title": "종쏘리 쏘리",
+      "type": "single",
+      "date": "2024-12-20",
+      "source": "https://music.bugs.co.kr/album/4112021",
+      "typeSource": "https://music.bugs.co.kr/album/4112021",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.bugs.co.kr/album/4112021",
+      "credit": "김홍남, 고우리, 조현영(레인보우)",
+      "full": true,
+      "editionNote": "Bugs母版1/1；三人共同发行，录音曲位有独立署名。",
+      "tracks": [
+        {
+          "title": "종쏘리 쏘리",
+          "credit": "김홍남, 고우리, 조현영(레인보우)",
+          "url": "https://music.bugs.co.kr/track/6278014",
+          "disc": 1,
+          "number": 1,
+          "routeId": "tcd84a313476c0fe0f820"
+        }
+      ],
+      "rights": {
+        "name": "홍남엔터",
+        "source": "https://music.bugs.co.kr/album/4112021"
+      },
+      "routeId": "eef7bd88774537e6f7281"
     },
     {
       "title": "FESTIVAL",
@@ -67,7 +130,14 @@
         "source": "https://music.apple.com/us/album/festival-ep/1830159369"
       },
       "additionalSource": "https://music.amazon.co.uk/albums/B0FKLVLX7H",
-      "routeId": "eeb33fbb9f18c3a95312c"
+      "routeId": "eeb33fbb9f18c3a95312c",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1830159369",
+        "routeId": "ed4678ea81b876c0d49d3",
+        "title": "FESTIVAL - EP",
+        "source": "https://music.apple.com/us/album/1830159369",
+        "catalogCount": 6
+      }
     },
     {
       "title": "Good In Smile",
@@ -92,69 +162,6 @@
       ],
       "additionalSource": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008344277",
       "routeId": "ee70dba15b583c346ad11"
-    },
-    {
-      "title": "종쏘리 쏘리",
-      "type": "single",
-      "date": "2024-12-20",
-      "source": "https://music.bugs.co.kr/album/4112021",
-      "typeSource": "https://music.bugs.co.kr/album/4112021",
-      "catalogCount": 1,
-      "catalogCountSource": "https://music.bugs.co.kr/album/4112021",
-      "credit": "김홍남, 고우리, 조현영(레인보우)",
-      "full": true,
-      "editionNote": "Bugs母版1/1；三人共同发行，录音曲位有独立署名。",
-      "tracks": [
-        {
-          "title": "종쏘리 쏘리",
-          "credit": "김홍남, 고우리, 조현영(레인보우)",
-          "url": "https://music.bugs.co.kr/track/6278014",
-          "disc": 1,
-          "number": 1,
-          "routeId": "tcd84a313476c0fe0f820"
-        }
-      ],
-      "rights": {
-        "name": "홍남엔터",
-        "source": "https://music.bugs.co.kr/album/4112021"
-      },
-      "routeId": "eef7bd88774537e6f7281"
-    },
-    {
-      "title": "4th Part1... 다시 걷는다",
-      "type": "album",
-      "date": "2011-01-20",
-      "source": "https://music.bugs.co.kr/album/259349",
-      "typeSource": "https://music.bugs.co.kr/album/259349",
-      "catalogCount": 10,
-      "catalogCountSource": "https://music.bugs.co.kr/album/259349",
-      "credit": "The One feat. 공형진, 수호 (SUHO), 고우리",
-      "full": false,
-      "editionNote": "韩国Bugs/Genie母版曲序10；#1和#10均明确本人实际录音（后者Radio Edit无공형진）。国际Qobuz及Amazon线上9曲版本并非同一曲位分母；不混用。",
-      "tracks": [
-        {
-          "title": "Do It For You (feat. 공형진, 수호, 고우리 Of Rainbow)",
-          "credit": "The One feat. 공형진, 수호 (SUHO), 고우리",
-          "url": "https://music.bugs.co.kr/track/2235602",
-          "disc": 1,
-          "number": 1,
-          "routeId": "t7fc7e299edeb9c5b94c8"
-        },
-        {
-          "title": "Do It For You (Radio Edit) (feat. 수호, 고우리 Of Rainbow)",
-          "credit": "The One feat. 수호 (SUHO), 고우리",
-          "url": "https://music.bugs.co.kr/track/2235611",
-          "disc": 1,
-          "number": 10,
-          "routeId": "t5f48b55e92b979692334"
-        }
-      ],
-      "rights": {
-        "name": "에프앤에프엔터테인먼트",
-        "source": "https://music.bugs.co.kr/album/259349"
-      },
-      "additionalSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80236701",
-      "routeId": "e9ef6a4a6e4406350fdc1"
     }
   ],
   "routeHistory": []

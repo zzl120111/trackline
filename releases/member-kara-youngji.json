@@ -171,6 +171,13 @@
         "h": 640,
         "title": "Hola Hola",
         "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-cdfa6683e8c4ca",
+        "routeId": "e4a9531b34c68f5c2eeeb",
+        "title": "KARD 1st Mini Album 'Hola Hola'",
+        "source": "https://open.spotify.com/album/5eJ58cjTjSRGxOPtVeke2Z",
+        "catalogCount": 6
       }
     },
     {
@@ -375,12 +382,19 @@
       "catalogCountSource": "https://music.apple.com/us/album/%EC%B2%B4%EC%9D%B8%EC%A7%80%EC%8A%A4%ED%8A%B8%EB%A6%BF-change-street-episode-11-single/1884269587?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/80/2e/29802e96-a73d-a204-0540-f4dab33fb5aa/8800366568358.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/80/2e/29802e96-a73d-a204-0540-f4dab33fb5aa/8800366568358.jpg/600x600bb.jpg",
         "title": "체인지스트릿 (Change Street) Episode 11",
         "source": "https://music.apple.com/us/album/1884269587",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1884269587",
+        "routeId": "e129e7c6c9640b89b3915",
+        "title": "체인지스트릿 (Change Street) Episode 11 - Single",
+        "source": "https://music.apple.com/us/album/1884269587",
+        "catalogCount": 2
       }
     }
   ],

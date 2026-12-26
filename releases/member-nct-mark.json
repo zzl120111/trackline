@@ -71,7 +71,16 @@
         "name": "℗ 2017 SM Entertainment",
         "source": "https://music.apple.com/us/album/young-free-single/1256529604?uo=4"
       },
-      "routeId": "eac11ebcfc6ccd43c7683"
+      "routeId": "eac11ebcfc6ccd43c7683",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/d8/76/85d8760a-7848-3769-1eb4-f17bc3420d0c/X_222.jpg/600x600bb.jpg",
+        "title": "Young & Free - Single",
+        "source": "https://music.apple.com/us/album/young-free-single/1256529604?uo=4",
+        "w": 600,
+        "h": 600,
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+      }
     },
     {
       "title": "Lemonade Love",
@@ -231,6 +240,13 @@
         "h": 600,
         "title": "Beatbox - The 2nd Album Repackage",
         "note": "Apple歌曲级lookup与既有曲位ID逐项同源，确认实际音频数；附加非音频项目不计，600原图解码。"
+      },
+      "fullEditionLink": {
+        "artist": "nct-dream",
+        "routeId": "e157ffcc15fade1395403",
+        "title": "Beatbox - The 2nd Album Repackage",
+        "source": "https://music.apple.com/us/album/beatbox-the-2nd-album-repackage/1625246620?uo=4",
+        "catalogCount": 15
       }
     },
     {
@@ -684,6 +700,13 @@
         "w": 100,
         "h": 100,
         "title": "Beat It Up"
+      },
+      "fullEditionLink": {
+        "artist": "nct-dream",
+        "routeId": "e8b86e07484ce913b02ed",
+        "title": "Beat It Up",
+        "source": "https://music.apple.com/us/album/beat-it-up-ep/1849135853",
+        "catalogCount": 6
       }
     },
     {
@@ -711,12 +734,12 @@
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=6806221471",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/99/69/bb9969da-55c1-1521-0a2f-995057c9697b/888272186932_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/99/69/bb9969da-55c1-1521-0a2f-995057c9697b/888272186932_Cover.jpg/600x600bb.jpg",
         "title": "My Friend",
         "source": "https://music.apple.com/us/album/my-friend-single/6806221471",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
       }
     },
     {
