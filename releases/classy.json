@@ -372,8 +372,10 @@
           "number": 1,
           "disc": 1,
           "credit": "CLASSy",
-          "url": "https://music.apple.com/us/album/crack-crack-crackle-single/1693944067",
-          "routeId": "tc34abcc13b091fd84ded"
+          "url": "https://music.apple.com/us/album/crack-crack-crackle/1693944067?i=1693944332&uo=4",
+          "routeId": "tc34abcc13b091fd84ded",
+          "previousTrackSource": "https://music.apple.com/us/album/crack-crack-crackle-single/1693944067",
+          "trackSource": "https://music.apple.com/us/album/crack-crack-crackle-single/1693944067"
         }
       ],
       "routeId": "ec9e0ec0fd8ea6d1bcfdd",
@@ -657,6 +659,51 @@
         "title": "뉴페스타 EPISODE.9",
         "source": "https://music.bugs.co.kr/album/4078334",
         "catalogCount": 3
+      }
+    },
+    {
+      "title": "White Lullaby",
+      "date": "2026-12-24",
+      "type": "single",
+      "credit": "CLASSy",
+      "source": "https://open.spotify.com/album/4ldQArnbGV5ywULvbTipYC",
+      "typeSource": "https://weverse.io/classy/notice/42039",
+      "dateSource": "https://weverse.io/classy/notice/42039",
+      "full": true,
+      "tracks": [
+        {
+          "title": "White Lullaby",
+          "credit": "CLASSy",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/4OGxbr6BnoDBZZbCtPBfrz",
+          "routeId": "t2f0e64d7973069a14e97"
+        }
+      ],
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/4ldQArnbGV5ywULvbTipYC",
+      "alternateSources": [
+        "https://weverse.io/classy/notice/42039",
+        "https://music.apple.com/us/album/6849072974"
+      ],
+      "editionNote": "2026年12月24日发行的冬季数字单曲，团员Yoon Chae-won参与词曲创作；官方七人演唱。仅标已发行，不记录争议的媒体发布时间。",
+      "additionalSource": "https://sports.khan.co.kr/en/article/202612240837007",
+      "routeId": "ef9e5b5732db8f4279785",
+      "coverCandidate": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27372e9ee1969cac0562860f6ed",
+        "source": "https://open.spotify.com/album/4ldQArnbGV5ywULvbTipYC",
+        "w": 640,
+        "h": 640,
+        "title": "White Lullaby",
+        "evidence": "https://open.spotify.com/album/4ldQArnbGV5ywULvbTipYC",
+        "note": "Spotify正式发行页原始Open Graph封面图，网站声明尺寸；未保存或重制，远程访问实测待核。",
+        "declaredDimensions": [
+          640,
+          640
+        ],
+        "status": "官方图源已确认，实际加载待核",
+        "directImageDecode": false
       }
     }
   ],

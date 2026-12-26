@@ -18,6 +18,11 @@ async function actual(){
  const h={innerHTML:''};ctx.document={querySelector:()=>h};ctx.location={search:'?artist=member-bigbang-g-dragon&id='+r.routeId+'&credit=1&contributor=ANH%20SUNG%20JAE'};ctx.fetch=async()=>({ok:true,json:async()=>d});
  vm.runInContext(read('release.js'),ctx);await new Promise(r=>setImmediate(r));
  assert(h.innerHTML.includes('<h1>ANH SUNG JAE</h1>'));assert(h.innerHTML.includes('返回Good Day'));
+ const ash=JSON.parse(read('releases/member-ashatree-bang-taeyeon.json')),ar=ash.releases.find(x=>x.source.includes('7kWnhS57aJ9Pt4b9V0n6w5'));
+ for(const q of ['?artist=member-ashatree-bang-taeyeon&id='+ar.routeId,'?artist=member-ashatree-bang-taeyeon&id='+ar.routeId+'&track='+ar.tracks[0].routeId]){
+  ctx.location={search:q};ctx.fetch=async()=>({ok:true,json:async()=>ash});vm.runInContext(read('release.js'),ctx);await new Promise(r=>setImmediate(r));
+  assert(h.innerHTML.includes('artists/member-ashatree-bang-taeyeon.html'));assert(!h.innerHTML.includes('member-snsd-taeyeon')&&!h.innerHTML.includes('artist-taeyeon.html'),'source-specific Taeyeon must not route to SNSD');
+ }
  console.log('PASS 20 original contributor links, direct verified profiles, attributed source detail, exact punctuation');
 }
 actual().catch(e=>{console.error(e);process.exitCode=1});

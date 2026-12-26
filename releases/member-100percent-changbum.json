@@ -12,7 +12,7 @@
       "catalogCountSource": "https://music.bugs.co.kr/album/20102416",
       "credit": "버뮤다(VERMUDA)",
       "full": false,
-      "editionNote": "退出100%后以U名义参加VERMUDA；该团首发母版6曲，只有#1直接明确U个人填词署名；本页列另团词作/参与视角，非个人独唱或整碟。同期新闻明确同一身份 https://www.kpopstarz.com/articles/285206/20170613/vermunda-kpop-dream-girl.htm；正式母版介绍称首张单曲，Bugs归类正規。",
+      "editionNote": "退出100%后以U名义参加VERMUDA；该团首发母版6曲，只有#1直接明确U个人填词署名；本页列另团词作/参与视角，非个人独唱或整碟。同期新闻明确同一身份 https://www.kpopstarz.com/articles/285206/20170613/vermunda-kpop-dream-girl.htm；正式母版介绍称首张单曲，Bugs归类正規；Spotify READY 6/6；另一平台同版候选：原发行题名、总曲数、本人曲位及署名对应；平台发行编号不同，Spotify本次未独立返回精确日期；原发行来源及个人署名保留；不将整碟计个人完整。",
       "tracks": [
         {
           "title": "Dream Girl",
@@ -20,7 +20,13 @@
           "url": "https://music.bugs.co.kr/album/20102416",
           "disc": 1,
           "number": 1,
-          "routeId": "ta70f4997ce31a3056c1c"
+          "routeId": "ta70f4997ce31a3056c1c",
+          "alternateTrackEvidence": {
+            "url": "https://open.spotify.com/track/7ellmazrw9t6X1b0Kijfln",
+            "source": "https://music.bugs.co.kr/album/20102416",
+            "sameEditionVerified": false,
+            "note": "对应曲位和署名已比对；另一平台发行版次仍待核。"
+          }
         }
       ],
       "additionalSource": "https://kpopping.com/profiles/idol/U6",
@@ -29,7 +35,19 @@
         "source": "https://music.bugs.co.kr/album/20102416"
       },
       "participationType": "other-group-writing",
-      "routeId": "ec3643cbfd04f935f8781"
+      "routeId": "ec3643cbfd04f935f8781",
+      "alternateFullEditionEvidence": {
+        "artist": "source-edition-a753483c363ed6",
+        "routeId": "e6bd2e0d0804f4a730db7",
+        "title": "Triangle",
+        "source": "https://open.spotify.com/album/2hnjTV2ZWxOExNGcGOcVzB",
+        "catalogCount": 6,
+        "sameEditionVerified": false,
+        "note": "Spotify与Amazon Music独立来源的发行日、版权／厂牌、全曲数及曲序对应；原平台完整曲表仍待独立核实，暂不计该原版完整率。",
+        "additionalSources": [
+          "https://music.amazon.com/albums/B081LMR9T6"
+        ]
+      }
     }
   ],
   "routeHistory": []

@@ -381,7 +381,7 @@
       "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80124373",
       "credit": "Chae Dong-ha",
       "full": false,
-      "editionNote": "Genie母版11曲，#4/#5明确本人演唱，#9/#10 MR不算个人声部。",
+      "editionNote": "Genie母版11曲，#4/#5明确本人演唱，#9/#10 MR不算个人声部；Genie官方发行均核完整逐曲位及明确日期；同一Genie发行ID。母版歌曲独立平台曲目ID未取得，仅使用实际母版原始链接，不伪造曲链；不把母版其他曲目计入本档。",
       "tracks": [
         {
           "title": "사랑이 말하죠 (Acoustic)",
@@ -401,7 +401,14 @@
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/221086",
-      "routeId": "e55063c7bd9a31b1eb914"
+      "routeId": "e55063c7bd9a31b1eb914",
+      "fullEditionLink": {
+        "artist": "source-edition-genie-80124373",
+        "routeId": "e2efccf74e9968c17d3e7",
+        "title": "세자매 Part.1 (SBS 일일드라마)",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80124373",
+        "catalogCount": 11
+      }
     },
     {
       "title": "시티홀 (SBS 수목드라마)",
@@ -436,7 +443,7 @@
       "catalogCountSource": "https://music.bugs.co.kr/album/158443",
       "credit": "Chae Dong-ha",
       "full": false,
-      "editionNote": "Bugs/Apple母版2，两歌手各自一曲，#2本人。",
+      "editionNote": "Bugs/Apple母版2，两歌手各自一曲，#2本人；Spotify READY 2/2；另一平台同版候选：原发行题名、总曲数、本人曲位及署名对应；平台发行编号不同，Spotify本次未独立返回精确日期；原发行来源及个人署名保留；不将整碟计个人完整。",
       "tracks": [
         {
           "title": "순애보",
@@ -448,7 +455,30 @@
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/1547812072",
-      "routeId": "e6b11e96f9fba1e918f6b"
+      "routeId": "e6b11e96f9fba1e918f6b",
+      "alternateFullEditionEvidence": {
+        "artist": "source-edition-71397efb904ed7",
+        "routeId": "e0792c7326ad609d547d6",
+        "title": "순애보 - 달콤한 나의 도시 (Original Soundtrack)",
+        "source": "https://open.spotify.com/album/4Iv95JuUQnSJBbw0XK1UG0",
+        "catalogCount": 2,
+        "sameEditionVerified": false,
+        "note": "另一平台完整曲目可查看，但发行日期与原平台存在冲突，不能判为同版或计原版完整率。",
+        "additionalSources": [
+          "https://www.genie.co.kr/detail/albumInfo?axnm=59970766"
+        ]
+      },
+      "dateNote": "原平台收录日期 2008-07-04 与Genie公开日期 2008-06-03 不一致；地区／版次待核，不合并为同一版。",
+      "dateConflictEvidence": [
+        {
+          "date": "2008-07-04",
+          "source": "https://music.bugs.co.kr/album/158443"
+        },
+        {
+          "date": "2008-06-03",
+          "source": "https://www.genie.co.kr/detail/albumInfo?axnm=59970766"
+        }
+      ]
     },
     {
       "title": "달콤한 나의 도시 (SBS 금요드라마)",

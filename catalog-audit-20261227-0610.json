@@ -1,0 +1,1427 @@
+{
+  "schema": "trackline-catalog-audit.v1",
+  "scope": {
+    "full": 2002,
+    "union": 703,
+    "alphaAC": 282,
+    "gen5": 483,
+    "roots": 153,
+    "members": 550
+  },
+  "parent": "a6c155d67acfa53b6ff93b5a416bd11f17f0eb2b",
+  "before": {
+    "globalCounts": {
+      "directProfileGenres": 567,
+      "profilesWithGenreContext": 1572,
+      "sourceMotherEditions": 750,
+      "sourceMotherPositions": 5601,
+      "sourceOnlyReleaseViews": 744,
+      "sourceOnlyTrackPositions": 5606,
+      "artistAudioReleaseViews": 18473,
+      "artistAudioExpectedCountMatch": 15534,
+      "releaseHighCovers": 10580,
+      "artistCatalogMissing": 0,
+      "artistCatalogEmpty": 1,
+      "artistCatalogPartial": 134,
+      "artistCatalogNonempty": 370,
+      "verifiedGenreTracks": 52598,
+      "platformCategoryTracks": 47703,
+      "specificGenreTracks": 4573,
+      "styleOnlyGenreTracks": 322,
+      "verifiedGenreSongs": 19,
+      "songEntities": 1272,
+      "explicitExpectedCountMatch": 16278,
+      "identityPendingReleases": 2,
+      "memberCatalogUnresolved": 372,
+      "memberAudioCatalogUnresolved": 410,
+      "memberVideoOnlyCatalog": 38,
+      "videoOnlyViews": 67,
+      "videoOnlyPositions": 70,
+      "audioReleaseViews": 19217,
+      "audioTrackPositions": 72244,
+      "memberBirthdates": 1597,
+      "memberNationalities": 1596,
+      "memberPositions": 1567,
+      "artists": 371,
+      "members": 1631,
+      "releases": 19284,
+      "tracks": 72314,
+      "fullReleases": 16287,
+      "partialReleases": 2997,
+      "localPhotos": 473,
+      "localPhotoFiles": 1242,
+      "verifiedUniquePhotoFiles": 1240,
+      "photoProfilesZero": 1535,
+      "photoProfilesOne": 288,
+      "photoProfilesTwoToFour": 113,
+      "photoProfilesFiveToFifteen": 58,
+      "photoProfilesOverFifteen": 8,
+      "photoProfilesAtLeastTwo": 179,
+      "photoProfilesAtLeastFive": 66,
+      "photoProfilesTotal": 2002,
+      "releaseCovers": 16695,
+      "trackCovers": 61536
+    },
+    "full": {
+      "profiles": 2002,
+      "catalogKeys": 1626,
+      "eligibleEditions": 18462,
+      "exact": 15525,
+      "linked": 2515,
+      "verified": 18040,
+      "pending": 422,
+      "rate": 97.7142,
+      "positions": 66608,
+      "photos": [
+        1535,
+        288,
+        113,
+        58,
+        8
+      ],
+      "photoAtLeastFive": 66,
+      "missingCatalogs": 373,
+      "gapExamples": [
+        [
+          "21",
+          "ef4b974402b5bbd63f22c",
+          "Plea",
+          null,
+          2
+        ],
+        [
+          "21",
+          "ea62edcd68cfa3a804bb5",
+          "YOU.YOU",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e76df1ebb8336bb66d3be",
+          "Endless Love",
+          null,
+          2
+        ],
+        [
+          "21",
+          "eb97658146b3a9cf26106",
+          "HOW MUCH",
+          null,
+          2
+        ],
+        [
+          "21",
+          "eea8e13d0af4450425a09",
+          "CRY",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e2f6feaabf73adb0ccc59",
+          "LOVE AGAIN (2025)",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e047fd9496e1f4abd094b",
+          "LOVE AGAIN (2026 GREEN ZONE Version)",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e8651af4d268f65a20bf6",
+          "MY LOVE(2025)",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e142aaa4b8923b317b2e8",
+          "동화 같은 우리의 크리스마스",
+          null,
+          2
+        ],
+        [
+          "21",
+          "eba8fda44b357bcdbffd4",
+          "싱어게인3 - 무명가수전 Episode.1",
+          null,
+          1
+        ],
+        [
+          "a-c-e",
+          "e66f73741abbf8ae47900",
+          "더 플레이리스트Part.4",
+          2,
+          1
+        ],
+        [
+          "a-jax",
+          "e2075c4833861a8fc6f34",
+          "뱀파이어의 꽃 OST",
+          5,
+          2
+        ],
+        [
+          "a-jax",
+          "e48961688aabd70102b7d",
+          "DSP Special Album 'White Letter'",
+          8,
+          2
+        ],
+        [
+          "ailee",
+          "e5d880ce5d263be0a7cd9",
+          "EVERYWHERE",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e4840f9a76ea89aba35c1",
+          "U.F.O",
+          13,
+          1
+        ],
+        [
+          "ailee",
+          "eacb28ed6327dbdc40621",
+          "2000won 1st Mini Album",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e45e03c70b1b9a8931547",
+          "Pro C 2nd Digital Single '더 사랑하는 쪽이 아프다'",
+          2,
+          1
+        ],
+        [
+          "ailee",
+          "e0a4134ce07439609e776",
+          "회복이 급해",
+          14,
+          1
+        ],
+        [
+          "alice",
+          "ef5528d189763124812e1",
+          "불후의 명곡 – 전설을 노래하다: 김종국X터보 편 1부",
+          6,
+          1
+        ],
+        [
+          "aoa",
+          "e4c1b333beddd515920fd",
+          "퀸덤 <커버곡 경연> Part.1",
+          3,
+          1
+        ]
+      ]
+    },
+    "union": {
+      "profiles": 703,
+      "catalogKeys": 491,
+      "eligibleEditions": 4090,
+      "exact": 3392,
+      "linked": 606,
+      "verified": 3998,
+      "pending": 92,
+      "rate": 97.7506,
+      "positions": 14766,
+      "photos": [
+        566,
+        93,
+        30,
+        11,
+        3
+      ],
+      "photoAtLeastFive": 14,
+      "missingCatalogs": 212,
+      "gapExamples": [
+        [
+          "21",
+          "ef4b974402b5bbd63f22c",
+          "Plea",
+          null,
+          2
+        ],
+        [
+          "21",
+          "ea62edcd68cfa3a804bb5",
+          "YOU.YOU",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e76df1ebb8336bb66d3be",
+          "Endless Love",
+          null,
+          2
+        ],
+        [
+          "21",
+          "eb97658146b3a9cf26106",
+          "HOW MUCH",
+          null,
+          2
+        ],
+        [
+          "21",
+          "eea8e13d0af4450425a09",
+          "CRY",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e2f6feaabf73adb0ccc59",
+          "LOVE AGAIN (2025)",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e047fd9496e1f4abd094b",
+          "LOVE AGAIN (2026 GREEN ZONE Version)",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e8651af4d268f65a20bf6",
+          "MY LOVE(2025)",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e142aaa4b8923b317b2e8",
+          "동화 같은 우리의 크리스마스",
+          null,
+          2
+        ],
+        [
+          "21",
+          "eba8fda44b357bcdbffd4",
+          "싱어게인3 - 무명가수전 Episode.1",
+          null,
+          1
+        ],
+        [
+          "a-c-e",
+          "e66f73741abbf8ae47900",
+          "더 플레이리스트Part.4",
+          2,
+          1
+        ],
+        [
+          "a-jax",
+          "e2075c4833861a8fc6f34",
+          "뱀파이어의 꽃 OST",
+          5,
+          2
+        ],
+        [
+          "a-jax",
+          "e48961688aabd70102b7d",
+          "DSP Special Album 'White Letter'",
+          8,
+          2
+        ],
+        [
+          "ailee",
+          "e5d880ce5d263be0a7cd9",
+          "EVERYWHERE",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e4840f9a76ea89aba35c1",
+          "U.F.O",
+          13,
+          1
+        ],
+        [
+          "ailee",
+          "eacb28ed6327dbdc40621",
+          "2000won 1st Mini Album",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e45e03c70b1b9a8931547",
+          "Pro C 2nd Digital Single '더 사랑하는 쪽이 아프다'",
+          2,
+          1
+        ],
+        [
+          "ailee",
+          "e0a4134ce07439609e776",
+          "회복이 급해",
+          14,
+          1
+        ],
+        [
+          "alice",
+          "ef5528d189763124812e1",
+          "불후의 명곡 – 전설을 노래하다: 김종국X터보 편 1부",
+          6,
+          1
+        ],
+        [
+          "aoa",
+          "e4c1b333beddd515920fd",
+          "퀸덤 <커버곡 경연> Part.1",
+          3,
+          1
+        ]
+      ]
+    },
+    "alpha": {
+      "profiles": 282,
+      "catalogKeys": 230,
+      "eligibleEditions": 2989,
+      "exact": 2616,
+      "linked": 303,
+      "verified": 2919,
+      "pending": 70,
+      "rate": 97.6581,
+      "positions": 12071,
+      "photos": [
+        201,
+        47,
+        22,
+        9,
+        3
+      ],
+      "photoAtLeastFive": 12,
+      "missingCatalogs": 52,
+      "gapExamples": [
+        [
+          "21",
+          "ef4b974402b5bbd63f22c",
+          "Plea",
+          null,
+          2
+        ],
+        [
+          "21",
+          "ea62edcd68cfa3a804bb5",
+          "YOU.YOU",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e76df1ebb8336bb66d3be",
+          "Endless Love",
+          null,
+          2
+        ],
+        [
+          "21",
+          "eb97658146b3a9cf26106",
+          "HOW MUCH",
+          null,
+          2
+        ],
+        [
+          "21",
+          "eea8e13d0af4450425a09",
+          "CRY",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e2f6feaabf73adb0ccc59",
+          "LOVE AGAIN (2025)",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e047fd9496e1f4abd094b",
+          "LOVE AGAIN (2026 GREEN ZONE Version)",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e8651af4d268f65a20bf6",
+          "MY LOVE(2025)",
+          null,
+          2
+        ],
+        [
+          "21",
+          "e142aaa4b8923b317b2e8",
+          "동화 같은 우리의 크리스마스",
+          null,
+          2
+        ],
+        [
+          "21",
+          "eba8fda44b357bcdbffd4",
+          "싱어게인3 - 무명가수전 Episode.1",
+          null,
+          1
+        ],
+        [
+          "a-c-e",
+          "e66f73741abbf8ae47900",
+          "더 플레이리스트Part.4",
+          2,
+          1
+        ],
+        [
+          "a-jax",
+          "e2075c4833861a8fc6f34",
+          "뱀파이어의 꽃 OST",
+          5,
+          2
+        ],
+        [
+          "a-jax",
+          "e48961688aabd70102b7d",
+          "DSP Special Album 'White Letter'",
+          8,
+          2
+        ],
+        [
+          "ailee",
+          "e5d880ce5d263be0a7cd9",
+          "EVERYWHERE",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e4840f9a76ea89aba35c1",
+          "U.F.O",
+          13,
+          1
+        ],
+        [
+          "ailee",
+          "eacb28ed6327dbdc40621",
+          "2000won 1st Mini Album",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e45e03c70b1b9a8931547",
+          "Pro C 2nd Digital Single '더 사랑하는 쪽이 아프다'",
+          2,
+          1
+        ],
+        [
+          "ailee",
+          "e0a4134ce07439609e776",
+          "회복이 급해",
+          14,
+          1
+        ],
+        [
+          "alice",
+          "ef5528d189763124812e1",
+          "불후의 명곡 – 전설을 노래하다: 김종국X터보 편 1부",
+          6,
+          1
+        ],
+        [
+          "aoa",
+          "e4c1b333beddd515920fd",
+          "퀸덤 <커버곡 경연> Part.1",
+          3,
+          1
+        ]
+      ]
+    },
+    "gen5": {
+      "profiles": 483,
+      "catalogKeys": 305,
+      "eligibleEditions": 1290,
+      "exact": 928,
+      "linked": 338,
+      "verified": 1266,
+      "pending": 24,
+      "rate": 98.1395,
+      "positions": 3294,
+      "photos": [
+        416,
+        54,
+        11,
+        2,
+        0
+      ],
+      "photoAtLeastFive": 2,
+      "missingCatalogs": 179,
+      "gapExamples": [
+        [
+          "member-ahof-shuaibo",
+          "ec8fb97a0e352ce537072",
+          "青春有你3 第8期 (Live)",
+          7,
+          1
+        ],
+        [
+          "member-allday-project-tarzzan",
+          "e29acdd8613d60e8986d9",
+          "GRANTED",
+          3,
+          1
+        ],
+        [
+          "member-allday-project-woochan",
+          "e9fc62cc14c736537071b",
+          "Show Me the Money 6 Special",
+          26,
+          3
+        ],
+        [
+          "member-hearts2hearts-yuha",
+          "e0dd2bedd2644e683d18d",
+          "사랑의 하츄핑: 고래보석의 전설 Special OST Part.1",
+          2,
+          1
+        ],
+        [
+          "member-kickflip-amaru",
+          "eff760fd037e1f4a74f8a",
+          "LOUD 2라운드 팀미션",
+          4,
+          1
+        ],
+        [
+          "member-kickflip-amaru",
+          "ed067e19186a1f9a7ad11",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-kickflip-donghyeon",
+          "e093e468081734ad0acbd",
+          "LOUD 2라운드 팀미션",
+          4,
+          1
+        ],
+        [
+          "member-kickflip-donghyeon",
+          "efd03b47b87facbdaae02",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-kickflip-donghyeon",
+          "e0e186411c7fd50e14df5",
+          "LOUD Live Round. Part1",
+          4,
+          1
+        ],
+        [
+          "member-kickflip-keiju",
+          "eb426ab8cb4dda97cb68a",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-kickflip-kyehoon",
+          "e505913c936754a197cad",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-kickflip-kyehoon",
+          "e97b670bf32ffc8ce02ee",
+          "LOUD Live Round. Part1",
+          4,
+          1
+        ],
+        [
+          "member-lngshot-louis",
+          "e1e0e3829a36480e59984",
+          "오싹한 연애 OST",
+          61,
+          1
+        ],
+        [
+          "member-lngshot-ohyul",
+          "e24a2ea398e54aa6dd822",
+          "결혼의 완성 Original Sound Track Final",
+          15,
+          1
+        ],
+        [
+          "member-madein-miu",
+          "ebc4d8cc6f5b75762586b",
+          "LAST DANCE",
+          18,
+          5
+        ],
+        [
+          "member-madein-nagomi",
+          "e53c30f41bb90b7d12ff5",
+          "PRODUCE 101 JAPAN THE GIRLS (CD YRCS-95117)",
+          10,
+          1
+        ],
+        [
+          "member-madein-serina",
+          "e8cfcb693a9d6c568c9c1",
+          "PRODUCE 101 JAPAN THE GIRLS (CD YRCS-95117)",
+          10,
+          1
+        ],
+        [
+          "member-madein-suhye",
+          "efed70ca095860b3722cf",
+          "LAST DANCE",
+          18,
+          3
+        ],
+        [
+          "member-nct-jaehee",
+          "e1c5133389ed67ffb7d54",
+          "사랑의 하츄핑: 고래보석의 전설 Special OST Part.1",
+          2,
+          1
+        ],
+        [
+          "member-nowz-jinhyuk",
+          "e8f704cc4a9f5e7aa6310",
+          "WHU IS ME : Complex",
+          4,
+          1
+        ]
+      ]
+    }
+  },
+  "after": {
+    "globalCounts": {
+      "directProfileGenres": 567,
+      "profilesWithGenreContext": 1572,
+      "sourceMotherEditions": 799,
+      "sourceMotherPositions": 6086,
+      "sourceOnlyReleaseViews": 793,
+      "sourceOnlyTrackPositions": 6091,
+      "artistAudioReleaseViews": 18562,
+      "artistAudioExpectedCountMatch": 15594,
+      "releaseHighCovers": 10684,
+      "artistCatalogMissing": 0,
+      "artistCatalogEmpty": 1,
+      "artistCatalogPartial": 134,
+      "artistCatalogNonempty": 370,
+      "verifiedGenreTracks": 52648,
+      "platformCategoryTracks": 47688,
+      "specificGenreTracks": 4614,
+      "styleOnlyGenreTracks": 346,
+      "verifiedGenreSongs": 19,
+      "songEntities": 1272,
+      "explicitExpectedCountMatch": 16387,
+      "identityPendingReleases": 2,
+      "memberCatalogUnresolved": 370,
+      "memberAudioCatalogUnresolved": 408,
+      "memberVideoOnlyCatalog": 38,
+      "videoOnlyViews": 67,
+      "videoOnlyPositions": 70,
+      "audioReleaseViews": 19355,
+      "audioTrackPositions": 72956,
+      "memberBirthdates": 1597,
+      "memberNationalities": 1596,
+      "memberPositions": 1567,
+      "artists": 371,
+      "members": 1631,
+      "releases": 19422,
+      "tracks": 73026,
+      "fullReleases": 16387,
+      "partialReleases": 3035,
+      "localPhotos": 475,
+      "localPhotoFiles": 1249,
+      "verifiedUniquePhotoFiles": 1247,
+      "photoProfilesZero": 1533,
+      "photoProfilesOne": 288,
+      "photoProfilesTwoToFour": 115,
+      "photoProfilesFiveToFifteen": 58,
+      "photoProfilesOverFifteen": 8,
+      "photoProfilesAtLeastTwo": 181,
+      "photoProfilesAtLeastFive": 66,
+      "photoProfilesTotal": 2002,
+      "releaseCovers": 16810,
+      "trackCovers": 61762
+    },
+    "full": {
+      "profiles": 2002,
+      "catalogKeys": 1628,
+      "eligibleEditions": 18551,
+      "exact": 15585,
+      "linked": 2565,
+      "verified": 18150,
+      "pending": 401,
+      "rate": 97.8384,
+      "positions": 66835,
+      "photos": [
+        1533,
+        288,
+        115,
+        58,
+        8
+      ],
+      "photoAtLeastFive": 66,
+      "missingCatalogs": 371,
+      "gapExamples": [
+        [
+          "a-c-e",
+          "e66f73741abbf8ae47900",
+          "더 플레이리스트Part.4",
+          2,
+          1
+        ],
+        [
+          "a-jax",
+          "e2075c4833861a8fc6f34",
+          "뱀파이어의 꽃 OST",
+          5,
+          2
+        ],
+        [
+          "a-jax",
+          "e48961688aabd70102b7d",
+          "DSP Special Album 'White Letter'",
+          8,
+          2
+        ],
+        [
+          "ailee",
+          "e5d880ce5d263be0a7cd9",
+          "EVERYWHERE",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e4840f9a76ea89aba35c1",
+          "U.F.O",
+          13,
+          1
+        ],
+        [
+          "ailee",
+          "eacb28ed6327dbdc40621",
+          "2000won 1st Mini Album",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e45e03c70b1b9a8931547",
+          "Pro C 2nd Digital Single '더 사랑하는 쪽이 아프다'",
+          2,
+          1
+        ],
+        [
+          "ailee",
+          "e0a4134ce07439609e776",
+          "회복이 급해",
+          14,
+          1
+        ],
+        [
+          "alice",
+          "ef5528d189763124812e1",
+          "불후의 명곡 – 전설을 노래하다: 김종국X터보 편 1부",
+          6,
+          1
+        ],
+        [
+          "aoa",
+          "e4c1b333beddd515920fd",
+          "퀸덤 <커버곡 경연> Part.1",
+          3,
+          1
+        ],
+        [
+          "aoa",
+          "ed1ff29b87035851ba35a",
+          "퀸덤 <FINAL 컴백 싱글>",
+          6,
+          1
+        ],
+        [
+          "aoa",
+          "edc3fd312a154e6d15487",
+          "SBS MTV 매시업 K-Pop Remix 제1탄",
+          7,
+          2
+        ],
+        [
+          "astro",
+          "eebf05fd161c0588ef75a",
+          "FM201.8",
+          12,
+          1
+        ],
+        [
+          "babyvox",
+          "ee7a5d7dcc15c4b1a7851",
+          "돈텔파파（团体参与曲目）",
+          6,
+          1
+        ],
+        [
+          "babyvox",
+          "e155b9fb08a78becee528",
+          "유명가수전-배틀어게인 Part.9（团体参与曲目）",
+          5,
+          1
+        ],
+        [
+          "bae173",
+          "e06fb20472f72f9798395",
+          "PEAK TIME - 1 Round <Rival match> Part.1",
+          7,
+          1
+        ],
+        [
+          "bae173",
+          "ef60ee9552a02dea6f756",
+          "PEAK TIME - <FINAL ROUND>",
+          7,
+          1
+        ],
+        [
+          "battle",
+          "ea2de24e3ff929c1cf654",
+          "Best 가요리믹스 1 (20 Hottest Korean Dance Hits From The Original Artists + New Remixs)",
+          42,
+          2
+        ],
+        [
+          "black-beat",
+          "ef022acae17963b2316a6",
+          "Summer Vacation In SMTown.com",
+          15,
+          1
+        ],
+        [
+          "black-beat",
+          "e6260919bb006fbfc043b",
+          "2002 Winter Vacation In SMTown.com",
+          20,
+          1
+        ]
+      ]
+    },
+    "union": {
+      "profiles": 703,
+      "catalogKeys": 493,
+      "eligibleEditions": 4179,
+      "exact": 3452,
+      "linked": 656,
+      "verified": 4108,
+      "pending": 71,
+      "rate": 98.301,
+      "positions": 14993,
+      "photos": [
+        564,
+        93,
+        32,
+        11,
+        3
+      ],
+      "photoAtLeastFive": 14,
+      "missingCatalogs": 210,
+      "gapExamples": [
+        [
+          "a-c-e",
+          "e66f73741abbf8ae47900",
+          "더 플레이리스트Part.4",
+          2,
+          1
+        ],
+        [
+          "a-jax",
+          "e2075c4833861a8fc6f34",
+          "뱀파이어의 꽃 OST",
+          5,
+          2
+        ],
+        [
+          "a-jax",
+          "e48961688aabd70102b7d",
+          "DSP Special Album 'White Letter'",
+          8,
+          2
+        ],
+        [
+          "ailee",
+          "e5d880ce5d263be0a7cd9",
+          "EVERYWHERE",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e4840f9a76ea89aba35c1",
+          "U.F.O",
+          13,
+          1
+        ],
+        [
+          "ailee",
+          "eacb28ed6327dbdc40621",
+          "2000won 1st Mini Album",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e45e03c70b1b9a8931547",
+          "Pro C 2nd Digital Single '더 사랑하는 쪽이 아프다'",
+          2,
+          1
+        ],
+        [
+          "ailee",
+          "e0a4134ce07439609e776",
+          "회복이 급해",
+          14,
+          1
+        ],
+        [
+          "alice",
+          "ef5528d189763124812e1",
+          "불후의 명곡 – 전설을 노래하다: 김종국X터보 편 1부",
+          6,
+          1
+        ],
+        [
+          "aoa",
+          "e4c1b333beddd515920fd",
+          "퀸덤 <커버곡 경연> Part.1",
+          3,
+          1
+        ],
+        [
+          "aoa",
+          "ed1ff29b87035851ba35a",
+          "퀸덤 <FINAL 컴백 싱글>",
+          6,
+          1
+        ],
+        [
+          "aoa",
+          "edc3fd312a154e6d15487",
+          "SBS MTV 매시업 K-Pop Remix 제1탄",
+          7,
+          2
+        ],
+        [
+          "astro",
+          "eebf05fd161c0588ef75a",
+          "FM201.8",
+          12,
+          1
+        ],
+        [
+          "babyvox",
+          "ee7a5d7dcc15c4b1a7851",
+          "돈텔파파（团体参与曲目）",
+          6,
+          1
+        ],
+        [
+          "babyvox",
+          "e155b9fb08a78becee528",
+          "유명가수전-배틀어게인 Part.9（团体参与曲目）",
+          5,
+          1
+        ],
+        [
+          "bae173",
+          "e06fb20472f72f9798395",
+          "PEAK TIME - 1 Round <Rival match> Part.1",
+          7,
+          1
+        ],
+        [
+          "bae173",
+          "ef60ee9552a02dea6f756",
+          "PEAK TIME - <FINAL ROUND>",
+          7,
+          1
+        ],
+        [
+          "battle",
+          "ea2de24e3ff929c1cf654",
+          "Best 가요리믹스 1 (20 Hottest Korean Dance Hits From The Original Artists + New Remixs)",
+          42,
+          2
+        ],
+        [
+          "black-beat",
+          "ef022acae17963b2316a6",
+          "Summer Vacation In SMTown.com",
+          15,
+          1
+        ],
+        [
+          "black-beat",
+          "e6260919bb006fbfc043b",
+          "2002 Winter Vacation In SMTown.com",
+          20,
+          1
+        ]
+      ]
+    },
+    "alpha": {
+      "profiles": 282,
+      "catalogKeys": 232,
+      "eligibleEditions": 3078,
+      "exact": 2676,
+      "linked": 346,
+      "verified": 3022,
+      "pending": 56,
+      "rate": 98.1806,
+      "positions": 12298,
+      "photos": [
+        199,
+        47,
+        24,
+        9,
+        3
+      ],
+      "photoAtLeastFive": 12,
+      "missingCatalogs": 50,
+      "gapExamples": [
+        [
+          "a-c-e",
+          "e66f73741abbf8ae47900",
+          "더 플레이리스트Part.4",
+          2,
+          1
+        ],
+        [
+          "a-jax",
+          "e2075c4833861a8fc6f34",
+          "뱀파이어의 꽃 OST",
+          5,
+          2
+        ],
+        [
+          "a-jax",
+          "e48961688aabd70102b7d",
+          "DSP Special Album 'White Letter'",
+          8,
+          2
+        ],
+        [
+          "ailee",
+          "e5d880ce5d263be0a7cd9",
+          "EVERYWHERE",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e4840f9a76ea89aba35c1",
+          "U.F.O",
+          13,
+          1
+        ],
+        [
+          "ailee",
+          "eacb28ed6327dbdc40621",
+          "2000won 1st Mini Album",
+          7,
+          1
+        ],
+        [
+          "ailee",
+          "e45e03c70b1b9a8931547",
+          "Pro C 2nd Digital Single '더 사랑하는 쪽이 아프다'",
+          2,
+          1
+        ],
+        [
+          "ailee",
+          "e0a4134ce07439609e776",
+          "회복이 급해",
+          14,
+          1
+        ],
+        [
+          "alice",
+          "ef5528d189763124812e1",
+          "불후의 명곡 – 전설을 노래하다: 김종국X터보 편 1부",
+          6,
+          1
+        ],
+        [
+          "aoa",
+          "e4c1b333beddd515920fd",
+          "퀸덤 <커버곡 경연> Part.1",
+          3,
+          1
+        ],
+        [
+          "aoa",
+          "ed1ff29b87035851ba35a",
+          "퀸덤 <FINAL 컴백 싱글>",
+          6,
+          1
+        ],
+        [
+          "aoa",
+          "edc3fd312a154e6d15487",
+          "SBS MTV 매시업 K-Pop Remix 제1탄",
+          7,
+          2
+        ],
+        [
+          "astro",
+          "eebf05fd161c0588ef75a",
+          "FM201.8",
+          12,
+          1
+        ],
+        [
+          "babyvox",
+          "ee7a5d7dcc15c4b1a7851",
+          "돈텔파파（团体参与曲目）",
+          6,
+          1
+        ],
+        [
+          "babyvox",
+          "e155b9fb08a78becee528",
+          "유명가수전-배틀어게인 Part.9（团体参与曲目）",
+          5,
+          1
+        ],
+        [
+          "bae173",
+          "e06fb20472f72f9798395",
+          "PEAK TIME - 1 Round <Rival match> Part.1",
+          7,
+          1
+        ],
+        [
+          "bae173",
+          "ef60ee9552a02dea6f756",
+          "PEAK TIME - <FINAL ROUND>",
+          7,
+          1
+        ],
+        [
+          "battle",
+          "ea2de24e3ff929c1cf654",
+          "Best 가요리믹스 1 (20 Hottest Korean Dance Hits From The Original Artists + New Remixs)",
+          42,
+          2
+        ],
+        [
+          "black-beat",
+          "ef022acae17963b2316a6",
+          "Summer Vacation In SMTown.com",
+          15,
+          1
+        ],
+        [
+          "black-beat",
+          "e6260919bb006fbfc043b",
+          "2002 Winter Vacation In SMTown.com",
+          20,
+          1
+        ]
+      ]
+    },
+    "gen5": {
+      "profiles": 483,
+      "catalogKeys": 305,
+      "eligibleEditions": 1290,
+      "exact": 928,
+      "linked": 345,
+      "verified": 1273,
+      "pending": 17,
+      "rate": 98.6822,
+      "positions": 3294,
+      "photos": [
+        416,
+        54,
+        11,
+        2,
+        0
+      ],
+      "photoAtLeastFive": 2,
+      "missingCatalogs": 179,
+      "gapExamples": [
+        [
+          "member-ahof-shuaibo",
+          "ec8fb97a0e352ce537072",
+          "青春有你3 第8期 (Live)",
+          7,
+          1
+        ],
+        [
+          "member-allday-project-tarzzan",
+          "e29acdd8613d60e8986d9",
+          "GRANTED",
+          3,
+          1
+        ],
+        [
+          "member-kickflip-amaru",
+          "eff760fd037e1f4a74f8a",
+          "LOUD 2라운드 팀미션",
+          4,
+          1
+        ],
+        [
+          "member-kickflip-amaru",
+          "ed067e19186a1f9a7ad11",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-kickflip-donghyeon",
+          "e093e468081734ad0acbd",
+          "LOUD 2라운드 팀미션",
+          4,
+          1
+        ],
+        [
+          "member-kickflip-donghyeon",
+          "efd03b47b87facbdaae02",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-kickflip-donghyeon",
+          "e0e186411c7fd50e14df5",
+          "LOUD Live Round. Part1",
+          4,
+          1
+        ],
+        [
+          "member-kickflip-keiju",
+          "eb426ab8cb4dda97cb68a",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-kickflip-kyehoon",
+          "e505913c936754a197cad",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-kickflip-kyehoon",
+          "e97b670bf32ffc8ce02ee",
+          "LOUD Live Round. Part1",
+          4,
+          1
+        ],
+        [
+          "member-lngshot-louis",
+          "e1e0e3829a36480e59984",
+          "오싹한 연애 OST",
+          61,
+          1
+        ],
+        [
+          "member-lngshot-ohyul",
+          "e24a2ea398e54aa6dd822",
+          "결혼의 완성 Original Sound Track Final",
+          15,
+          1
+        ],
+        [
+          "member-nowz-jinhyuk",
+          "e8f704cc4a9f5e7aa6310",
+          "WHU IS ME : Complex",
+          4,
+          1
+        ],
+        [
+          "member-one-pact-yedam",
+          "e09be78c03b79ee3daad1",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-pow-dongyeon",
+          "e49a9ccb99998d0f56902",
+          "LOUD 4라운드 PSY'S PICK Part.2",
+          3,
+          1
+        ],
+        [
+          "member-riize-sohee",
+          "e7f984ea785dba0da61e4",
+          "CALL BACK - The 1st Album",
+          10,
+          1
+        ],
+        [
+          "member-unchild-haeun",
+          "e89e89090625e65cd31e3",
+          "<불후의 명곡 – 전설을 노래하다> - 신동 특집",
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  "changes": {
+    "rootNewViews": 11,
+    "rootNewPositions": 87,
+    "memberViews": 78,
+    "memberPositions": 140,
+    "sourceMotherViews": 49,
+    "sourceMotherPositions": 485,
+    "newIndependentIdentities": 0,
+    "verifiedSpotifyCovers": 85,
+    "coversFilled": 66,
+    "smallCoversUpgraded": 19,
+    "coverDeclaredPending": 10,
+    "newLicensedMemberPortraits": 7,
+    "newPortraitProfiles": 2,
+    "strictIndividualPhotosAtLeastFive": 14,
+    "fixedMetadataFields": 60,
+    "staticProfileRepairs": 9,
+    "simplifiedUIAndTypeFields": 3,
+    "verifiedSpecificGenreNet": 41,
+    "verifiedStyleNet": 24,
+    "newMemberCatalogs": 2,
+    "directSourceLinks": 626,
+    "additionalAlreadyDirectSourceReferences": 15,
+    "alternateEvidenceViews": 31
+  },
+  "notes": [
+    "同来源完整曲数与真实母版链接的覆盖统计不是全生涯完整率。不同平台尚未独立核实同版的证据单独列出，不计原版完整。",
+    "照片仅计已授权、已解码、不同文件SHA的个人单人图或相应团体档案真实照片；20张xikers造型卡无逐图身份标注，不计个人图库。Wikimedia返回429后停止。",
+    "85条Spotify封面均真实下载解码以验证展示源，不永久复制第三方封面；10个官方声明图因图像访问超时仅保留待核候选。",
+    "音源与歌词仅核查公开作品元数据，无音频或保护歌词复制。已有身份、源曲位和路由保留。"
+  ],
+  "next": "07:10 D–F／第一代；独立扩容暂停至21:49:57 SGT"
+}

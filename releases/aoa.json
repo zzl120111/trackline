@@ -1478,13 +1478,19 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.bugs.co.kr/album/20284513",
-          "routeId": "t8f22f74d0af3a4321e05"
+          "routeId": "t8f22f74d0af3a4321e05",
+          "alternateTrackEvidence": {
+            "url": "https://open.spotify.com/track/0taFrzgJsxsIuoByaedUK1",
+            "source": "https://music.bugs.co.kr/album/20284513",
+            "sameEditionVerified": false,
+            "note": "对应曲位和署名已比对；另一平台发行版次仍待核。"
+          }
         }
       ],
       "routeId": "ed1ff29b87035851ba35a",
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/4s5vClNrHbNQ4ePFKM8Zru?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=cda06478-3716-4c62-9ed6-1ee879a99803",
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本；Spotify READY 6/6；另一平台同版候选：原发行题名、总曲数、本人曲位及署名对应；平台发行编号不同，Spotify本次未独立返回精确日期；原发行来源及个人署名保留；不将整碟计个人完整。",
       "cover": {
         "provider": "Bugs",
         "url": "https://image.bugsm.co.kr/album/images/1200/202845/20284513.jpg",
@@ -1503,7 +1509,7 @@
         "status": "not_same_edition_verified",
         "sameEditionVerified": false,
         "countsTowardCompleteness": false,
-        "note": "另一平台对应版本候选：已核Spotify完整音轨、曲数与参与曲位；非原Bugs同版核验，不能补计原版完整率，不覆盖原版曲目。",
+        "note": "另一平台对应版本候选：已核Spotify完整音轨、曲数与参与曲位；非原Bugs同版核验，不能补计原版完整率，不覆盖原版曲目。；本次复核曲位／署名，日期及原版关系仍待确认。",
         "artist": "source-edition-e0d81c90b7bd94",
         "routeId": "e79093bb99849742a6d5c",
         "date": "2019-10-25",

@@ -8,7 +8,7 @@ let href,currentRelease;
 function creditLink(value,idx=null){
  if(!value)return '';
  const target=href+(idx===null?'':'&track='+encodeURIComponent(currentRelease.tracks[idx].routeId))+'&credit=1';
- return window.TracklineCreditParts?.render(value,target,esc,{releaseId:currentRelease.routeId,contributors:idx===null?[]:currentRelease.tracks[idx].verifiedContributors})??'<a href="'+esc(target)+'">'+esc(value)+'</a>';
+ return window.TracklineCreditParts?.render(value,target,esc,{releaseId:currentRelease.routeId,contributors:idx===null?currentRelease.verifiedContributors:currentRelease.tracks[idx].verifiedContributors})??'<a href="'+esc(target)+'">'+esc(value)+'</a>';
 }
 // Explicit sourced contributor identities, not guesses from a song title. Original platform credit remains unchanged.
 function contributors(tr){
@@ -88,7 +88,7 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  root.innerHTML='<p class="eyebrow">'+(track?'TRACK':'RELEASE')+'</p><h1>'+esc(title)+'</h1><p>'+(sourceCreditOnly?creditLink(d.artist):'<a href="artists/'+profileId+'.html">'+esc(d.artist)+'</a>')+' · '+esc(window.TracklineReleaseTypes?.[x.type]??'类型待核')+' · '+esc(x.date??'日期待核')+' · 发行署名：'+creditLink(x.credit)+'</p>'+
  evidence+(window.TracklineMeta?.release(key,x.title,track?.title,{release:x,track,ambiguous})??'')+
  (window.TracklineWorkIntro?.release(key,x,track,ti,window.TracklineReleaseTypes,esc,out)??'')+(track?'<div class="panel details" data-trackline-genre><h2>曲风</h2><p class="muted">正在读取曲风资料…</p></div>'+lyricsReference(track)+versionInfo(track):'')+
- (track?'<p>Disc '+esc(track.disc??1)+' · 曲目 '+esc(track.number??(ti+1))+' · 曲目署名：'+creditLink(track.credit||x.credit,ti)+'</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(href)+'">'+esc(x.title)+'</a>'+(track.url?' · '+out(track.url,'原曲目页面'):'')+'</p>':'<p>'+(x.full?'该发行版本的曲目表':'仅列该艺人署名的曲目，不是整张唱片')+'</p>'+trackList(x.tracks))+
+ (track?'<p>Disc '+esc(track.disc??1)+' · 曲目 '+esc(track.number??(ti+1))+' · 曲目署名：'+creditLink(track.credit||x.credit,ti)+'</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(href)+'">'+esc(x.title)+'</a>'+(track.url?' · '+out(track.url,track.sourceLinkNote?'对应曲目来源（另一平台）':'原曲目页面'):'')+(track.alternateTrackEvidence?.sameEditionVerified===false&&out(track.alternateTrackEvidence.url,'另一平台对应曲目')?' · '+out(track.alternateTrackEvidence.url,'另一平台对应曲目（版次待核）'):'')+'</p>':'<p>'+(x.full?'该发行版本的曲目表':'仅列该艺人署名的曲目，不是整张唱片')+'</p>'+trackList(x.tracks))+
  (x.typeSource?'<p>'+out(x.typeSource,'发行类型出处')+'</p>':'')+
  (x.releaseLabel?.name?'<p>发行厂牌／企划：'+esc(x.releaseLabel.name)+(x.releaseLabel.source?' · '+out(x.releaseLabel.source,'出处'):'')+'</p>':'')+
  (x.distributor?.name?'<p>发行商／分销方：'+esc(x.distributor.name)+(x.distributor.source?' · '+out(x.distributor.source,'出处'):'')+'</p>':'')+

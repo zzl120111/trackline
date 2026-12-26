@@ -80,10 +80,16 @@ def counts(root):
  if overrides.exists():
   o=json.loads(overrides.read_text())
   if o.get('schema')!='trackline-genre-overrides.v1':raise ValueError('Invalid genre override schema')
+  for k,v in o.get('records',{}).items():
+   if not re.fullmatch(r'g[0-9a-f]+',k) or not isinstance(v,dict) or not isinstance(v.get('primary'),str) or not v['primary'].strip() or not isinstance(v.get('secondary'),list) or not all(isinstance(z,str) for z in v['secondary']) or v.get('kind') not in ('specific','specific-style','platform-category') or not str(v.get('source','')).startswith('https://') or not isinstance(v.get('note'),str) or not v['note'].strip():raise ValueError('Invalid genre evidence record '+k)
+   old=genres.setdefault('records',{}).get(k)
+   if old is not None and old!=v:raise ValueError('Genre record conflicts with base '+k)
+   genres['records'][k]=v
   for k,c in o.get('tracks',{}).items():
    target=genres.get('records',{}).get(c.get('to'),{})
    if genres.get('tracks',{}).get(k)==c.get('to'):continue
-   if genres.get('tracks',{}).get(k)!=c.get('from') or target.get('kind','specific') not in ('specific','specific-style') or not str(target.get('source','')).startswith('https://'):raise ValueError('Invalid genre override '+k)
+   if genres.get('tracks',{}).get(k)!=c.get('from') or target.get('kind','specific') not in ('specific','specific-style','platform-category') or not str(target.get('source','')).startswith('https://'):raise ValueError('Invalid genre override '+k)
+   if target.get('kind')=='platform-category' and c.get('from') is not None and genres.get('records',{}).get(c.get('from'),{}).get('kind')!='platform-category':raise ValueError('Do not downgrade concrete genre '+k)
    genres.setdefault('tracks',{})[k]=c['to']
  def verified_genre_id(table,k):
   row=genres.get('records',{}).get(genres.get(table,{}).get(k),{})
