@@ -26,3 +26,12 @@ test('detail pages retain contextual navigation, active highlight and bounded in
 test('mobile fixed bottom only and personalization button avoids overlap; native-nav fallback is preserved',()=>{
  const css=fs.readFileSync(path.join(root,'room.css'),'utf8');assert.match(css,/@media\(max-width:720px\)\{\s*html\.tl-motion-nav-ready body\{padding-bottom/);assert.match(css,/position:fixed;z-index:90;bottom:calc\(8px/);assert.match(css,/\.tl-personal\{bottom:calc\(82px/);assert.match(css,/@media\(prefers-reduced-motion:reduce\)/);assert.match(css,/tl-ink-bridge \.42s/);
 });
+test('control interactions vary by meaning without touching routes, form semantics or calendar states',()=>{
+ const css=fs.readFileSync(path.join(root,'room.css'),'utf8');
+ assert.match(css,/#platforms button\[aria-pressed=true\][\s\S]*?animation:tl-choice-glide/);
+ assert.match(css,/#profile-actions button\[aria-pressed=true\],main button\[data-pref\]\[aria-pressed=true\]\{\s*animation:tl-follow-press/);
+ assert.match(css,/main :where\(button:not\(:disabled\),\.primary,\.pagination a,\.textlink/);
+ assert.match(css,/input\[type="checkbox"\],input\[type="radio"\],input\[type="range"\]/);
+ assert.match(css,/text-underline-offset:\.24em/);
+ assert.match(css,/main :where\(button:not\(\[data-day\]\)\)/);
+});

@@ -163,3 +163,55 @@ footer{border-top-color:var(--tl-rule)}
   .top nav.tl-motion-nav>a[aria-current=page]{color:HighlightText;background:Highlight;forced-color-adjust:none}
   .top nav.tl-motion-nav>a::before{display:none}
 }
+
+/* Related but deliberately different interactions: press, selected glide,
+   follow spring and link underline. No continuous animation or extra listeners. */
+:root{--tl-control-accent:#6952c3;--tl-control-glow:#b9a9ef;--tl-control-curve:cubic-bezier(.22,.76,.3,1)}
+main :where(button,select,input[type="search"],input[type="text"]),footer :where(button,select){
+  transition:border-color .16s,background-color .16s,color .16s,box-shadow .18s,scale .18s var(--tl-control-curve)
+}
+main :where(button:not([data-day])),footer :where(button){border-radius:.75rem}
+main :where(input[type="checkbox"],input[type="radio"],input[type="range"]){accent-color:var(--tl-control-accent)}
+main :where(button,select,input,textarea,summary,a):focus-visible,footer :where(button,a,select):focus-visible{
+  outline:2px solid var(--tl-control-accent);outline-offset:3px
+}
+main :where(button:not(:disabled),.primary,.pagination a,.textlink,[role="button"]:not([aria-disabled="true"])):active{
+  scale:.97;transition-duration:.10s
+}
+main :where(button[aria-pressed=true],button[aria-selected=true]):not([data-day]){
+  box-shadow:inset 0 0 0 1px var(--tl-control-accent)
+}
+#platforms button[aria-pressed=true]{
+  background:linear-gradient(105deg,#4e42b8 10%,#6b4ab8 48%,#4e42b8 90%);
+  background-size:200% 100%;animation:tl-choice-glide .32s ease-out both
+}
+@keyframes tl-choice-glide{from{background-position:100% 0}to{background-position:0 0}}
+#profile-actions button[aria-pressed=true],main button[data-pref][aria-pressed=true]{
+  animation:tl-follow-press .25s var(--tl-control-curve) both
+}
+#profile-actions button[aria-pressed=true]{background:#eee8ff;border-color:#8265cd;color:#50349b}
+@keyframes tl-follow-press{0%{scale:.97}60%{scale:1.025}100%{scale:1}}
+main :where(a:not(.primary),summary),footer :where(a:not(.primary)){
+  text-underline-offset:.24em;text-decoration-thickness:.085em
+}
+main :where(a.textlink,a.wish-link),footer :where(a.textlink){
+  text-decoration-line:underline;text-decoration-color:#bdaee0;text-decoration-thickness:1px;
+  transition:text-decoration-color .18s,text-decoration-thickness .18s,color .18s
+}
+@media(hover:hover){
+  main :where(button:not(:disabled):not([aria-pressed=true]):not([aria-selected=true]):not([data-day]),select:not(:disabled)):hover,
+  footer :where(button:not(:disabled),select:not(:disabled)):hover{
+    border-color:var(--tl-control-accent);box-shadow:0 2px 7px #5743a313
+  }
+  main :where(a.primary):hover{filter:brightness(1.08)}
+  main :where(a:not(.primary)):hover,footer :where(a:not(.primary)):hover{
+    text-decoration-color:var(--tl-control-accent);text-decoration-thickness:.13em
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  main :where(button,select,a,input,summary),footer :where(button,select,a){transition:none!important;scale:none!important}
+  #platforms button[aria-pressed=true],#profile-actions button[aria-pressed=true],main button[data-pref][aria-pressed=true]{animation:none!important}
+}
+@media(forced-colors:active){
+  #platforms button[aria-pressed=true],#profile-actions button[aria-pressed=true]{background:Highlight;color:HighlightText;animation:none}
+}
