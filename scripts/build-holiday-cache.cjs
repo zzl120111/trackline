@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const VERSION='20261225-holiday8';
 function refreshHtml(html,assets={}){
- let revised=html.replace(/由\s*ChatGPT\s*制作/g,'ChatGPT Dot').replace(/(route-guard\.js\?v=)[^"'&\s<>]+/g, '$1'+VERSION);
+ let revised=html.replace(/由\s*ChatGPT\s*制作/g,'由 ChatGPT Dot 制作').replace(/(route-guard\.js\?v=)[^"'&\s<>]+/g, '$1'+VERSION);
  return revised.replace(/((?:src|href)=["'])([^"']+)(["'])/g,(all,start,value,end)=>{
   const [raw,query='']=value.split('?'),name=raw.split('/').pop(),hash=assets[name];
   if(!hash||!/^https:\/\/zzl120111\.github\.io\/trackline\/|^(?!https?:|data:|\/\/)/.test(raw))return all;

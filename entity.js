@@ -19,7 +19,7 @@ const selectedCredit=raw=>{const selected=window.TracklineCreditParts?.chosen(ra
 if(kind==='credit'&&!id&&!name&&sourceSong&&sourceSong.length<=128&&/^(?:[a-f0-9]{12,40}|[a-z0-9]+(?:-[a-z0-9]+)+)$/.test(sourceSong)){
  fetch('entities/song-'+sourceSong+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('song');return r.json()}).then(s=>{
   if(s.kind!=='song'||(s.id!=null&&s.id!==sourceSong)||!s.artist)throw Error('identity');
-  const selected=selectedCredit(s.artist);document.title=selected+' · 曲目署名 · 音序｜ChatGPT Dot';
+  const selected=selectedCredit(s.artist);document.title=selected+' · 曲目署名 · 音序｜由 ChatGPT Dot 制作';
   const period=(s.ranks??[]).find(r=>/^\d{4}-\d{2}-\d{2}/.test(r.period??''))?.period?.slice(0,10);
   const rest=s.cid?'credit.html?id='+encodeURIComponent(s.cid):period?'credit.html?date='+encodeURIComponent(period)+'&name='+encodeURIComponent(s.artist):null;
   host.innerHTML='<p class="eyebrow">SONG CREDIT</p><h1>'+esc(selected)+'</h1><p>曲目原始署名：'+esc(s.artist)+'。未据此推定独立艺人身份。</p><p><a href="song.html?id='+encodeURIComponent(sourceSong)+'">'+esc(s.title)+'</a></p>'+(rest?'<p><a href="'+esc(rest)+'">查看其他同署名曲目</a></p>':'');
@@ -32,11 +32,11 @@ if(kind==='credit'&&!id&&!name&&sourceSong&&sourceSong.length<=128&&/^(?:[a-f0-9
    if(!rows.length)return '';
    return '<div class="panel board"><h2>'+esc(t.name)+'</h2><p>'+esc(t.period??date)+'</p><ol>'+rows.map(r=>'<li value="'+(Number.isSafeInteger(r.rank)&&r.rank>0?r.rank:1)+'">'+(r.sid?'<a href="song.html?id='+encodeURIComponent(r.sid)+'">'+esc(r.title)+'</a>':esc(r.title))+'</li>').join('')+'</ol></div>';
   }).filter(Boolean);
-  if(!blocks.length)throw Error('name');const selected=selectedCredit(name);document.title=selected+' · 原榜署名 · 音序｜ChatGPT Dot';host.innerHTML='<p class="eyebrow">ARTIST CREDIT</p><h1>'+esc(selected)+'</h1><p>原始署名：'+esc(name)+' · '+esc(date)+' 刊 · 平台原始署名；不拆分合作艺人，不据此认定同名者。</p>'+blocks.join('')+'<a href="charts.html">返回分榜</a>';
+  if(!blocks.length)throw Error('name');const selected=selectedCredit(name);document.title=selected+' · 原榜署名 · 音序｜由 ChatGPT Dot 制作';host.innerHTML='<p class="eyebrow">ARTIST CREDIT</p><h1>'+esc(selected)+'</h1><p>原始署名：'+esc(name)+' · '+esc(date)+' 刊 · 平台原始署名；不拆分合作艺人，不据此认定同名者。</p>'+blocks.join('')+'<a href="charts.html">返回分榜</a>';
  }).catch(()=>{host.innerHTML='<p>这份刊期没有可核对的同名署名。<a href="charts.html">返回分榜</a></p>'});
 }else if(!['song','credit','album'].includes(kind)||!(/^[a-f0-9]{12,40}$/.test(id)||/^[a-z0-9]+(?:-[a-z0-9]+)+$/.test(id)&&id.length<=128))host.innerHTML='<p>没有对应的资料。<a href="charts.html">返回分榜</a></p>';
 else fetch('entities/'+kind+'-'+id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('not found');return r.json()}).then(x=>{
- if(x.kind!==kind)throw Error('bad type');document.title=x.title+' · 音序｜ChatGPT Dot';
+ if(x.kind!==kind)throw Error('bad type');document.title=x.title+' · 音序｜由 ChatGPT Dot 制作';
  let body='',displayTitle=kind==='credit'&&contributor?selectedCredit(x.artist||x.title):x.title;
  if(kind==='song'){
   body='<p>'+artist(x)+'</p><div class="panel board"><h2>榜单记录</h2>'+(x.ranks.length?'<div class="scroller"><table><thead><tr><th>平台</th><th>榜期 / 名次</th><th>变化</th><th>来源</th></tr></thead><tbody>'+x.ranks.map(r=>'<tr><td>'+esc(r.platform)+'</td><td>'+esc(r.period)+' · #'+esc(r.rank)+'</td><td>'+esc(r.movement==='new_entry'?'新进':r.movement==='reentry'?'回榜':Number.isInteger(r.delta)?(r.delta>0?'↑ '+r.delta:r.delta<0?'↓ '+(-r.delta):'持平'):r.officialDirection==='up'?'↑（幅度未公布）':r.officialDirection==='down'?'↓（幅度未公布）':'—')+'</td><td>'+link(r.source,'原榜')+' '+link(r.trackUrl,'曲目')+'</td></tr>').join('')+'</tbody></table></div>':'<p>本期未收录到可核榜位。</p>')+'</div><div class="panel details"><h2>已核实的专辑</h2>'+(Object.keys(x.albums).length?'<ul>'+paths(x.albums,'album')+'</ul>':'<p>还没有核实专辑关系，不自动猜测。</p>')+'</div>';

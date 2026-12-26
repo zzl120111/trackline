@@ -71,12 +71,12 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  href=address(x.routeId);currentRelease=x;
  if(x.identityPending){document.title=(track?.title??x.title)+' · 发行归属待核 · 音序';root.innerHTML='<h1>'+esc(track?.title??x.title)+'</h1><p>发行归属待核，暂不计作该艺人的已核实作品。</p><p>'+esc(x.identityNote)+'</p><p>'+out(x.identitySource,'平台原始记录')+' · '+out(x.identitySource2,'交叉核验来源')+'</p><a href="artists/">返回艺人目录</a>';return;}
  if(x.identityExcluded){const correct=/^[a-z0-9-]+$/.test(x.correctArtistKey??'')&&/^e[0-9a-f]{20}$/.test(x.correctReleaseRouteId??'')&&/^t[0-9a-f]{20}$/.test(x.correctTrackRouteId??'')?'<p><a href="release.html?artist='+encodeURIComponent(x.correctArtistKey)+'&amp;id='+encodeURIComponent(x.correctReleaseRouteId)+'&amp;track='+encodeURIComponent(x.correctTrackRouteId)+'">查看正确署名的曲目</a></p>':'';root.innerHTML='<h1>'+esc(track?.title??x.title)+'</h1><p>'+esc(x.identityNote)+'</p><p>'+out(x.identitySource,'身份纠错出处')+' · '+out(x.identitySource2,'发行查证')+'</p>'+correct+'<a href="artists/">返回艺人目录</a>';return;}
- const title=track?.title??x.title;document.title=title+' · 音序｜ChatGPT Dot';
+ const title=track?.title??x.title;document.title=title+' · 音序｜由 ChatGPT Dot 制作';
  const selectedCredit=track?.credit||x.credit;
  const self=href+(t===null?'':'&track='+encodeURIComponent(track.routeId));
  if(q.get('credit')==='1'){
   const selected=window.TracklineCreditParts?.chosen(selectedCredit,q.get('contributor'))??(q.get('contributor')?null:selectedCredit);if(!selected){fail();return;}
-  document.title=selected+' · 作品署名 · 音序｜ChatGPT Dot';
+  document.title=selected+' · 作品署名 · 音序｜由 ChatGPT Dot 制作';
   root.innerHTML='<p class="eyebrow">RELEASE CREDIT</p><h1>'+esc(selected)+'</h1><p>该署名尚未独立核实艺人身份。原始署名：'+creditLink(selectedCredit,track?ti:null)+'</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(self)+'">返回'+esc(title)+'</a>'+(track?' · <a href="'+esc(href)+'">所属发行：'+esc(x.title)+'</a>':'')+'</p><p>'+out(track?.url||x.source,'核对原始资料')+'</p>';return;
  }
  const count=x.tracks.length,expected=x.catalogCount,proof=Number.isInteger(expected)&&expected>0&&out(x.catalogCountSource,'曲位总数出处');
