@@ -1526,13 +1526,13 @@
         "https://music.apple.com/us/album/winter-story/1566838946"
       ],
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/2f/78/a82f7809-afe0-748a-2a68-1ddaf8ae8eea/cover.jpg/600x600bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/winter-story/1566838946",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273dd415492d4b6272d6a057f2b",
+        "source": "https://open.spotify.com/album/38CcRatzobZcs0jOy38F85",
         "title": "Winter Story",
-        "w": 600,
-        "h": 597,
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "w": 640,
+        "h": 637,
+        "note": "Spotify同一发行ID官方oEmbed原封面；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
       },
       "catalogCount": 14,
       "catalogCountSource": "https://music.apple.com/us/album/winter-story/1566838946?uo=4"
@@ -1715,12 +1715,12 @@
       "routeId": "ef5124f5ed3ce1e5b5733",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025fde19bbf40295dc9f220266",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735fde19bbf40295dc9f220266",
         "source": "https://open.spotify.com/album/0QurxsjaXAdcwztrt7HyNB",
         "title": "How Do I Say",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "note": "同一官方封面资源较大原版，已检验实际图像细节；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/embed/album/0QurxsjaXAdcwztrt7HyNB"
@@ -1969,6 +1969,15 @@
         "title": "신입사원 (Music from the Original TV Series)",
         "source": "https://open.spotify.com/album/7psya6ankXvMQUSbFDJMJK",
         "catalogCount": 17
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27320cc83cdd179ba9ae9c9041a",
+        "source": "https://open.spotify.com/album/7psya6ankXvMQUSbFDJMJK",
+        "title": "신입사원 (MBC 수목드라마)",
+        "w": 640,
+        "h": 640,
+        "note": "同一Spotify发行ID公开原封面，READY音频曲位与个人参与的直接曲目ID和实际署名、发售日已核对；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
       }
     },
     {

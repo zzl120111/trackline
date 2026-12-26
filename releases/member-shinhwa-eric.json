@@ -275,7 +275,14 @@
       "artistParticipationSource": "https://music.bugs.co.kr/artist/1634/albums?type=JOIN&wl_ref=S_ar_03_01",
       "alternateSources": [
         "https://open.spotify.com/album/7hQnt7MfVxgMVSMN3QAk6h"
-      ]
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-18556fc300d42f",
+        "routeId": "e877bdbdd0fa723f5babc",
+        "title": "The Road Not Taken",
+        "source": "https://music.bugs.co.kr/album/290242",
+        "catalogCount": 10
+      }
     },
     {
       "title": "Rocket Girl",
@@ -563,6 +570,41 @@
         "source": "https://music.bugs.co.kr/album/8003589",
         "catalogCount": 19
       }
+    },
+    {
+      "title": "The Road Not Taken",
+      "date": "2011-06-16",
+      "type": "album",
+      "credit": "Shin Hye Sung",
+      "source": "https://open.spotify.com/album/7hQnt7MfVxgMVSMN3QAk6h",
+      "catalogCountSource": "https://open.spotify.com/album/7hQnt7MfVxgMVSMN3QAk6h",
+      "catalogCount": 10,
+      "full": false,
+      "tracks": [
+        {
+          "title": "Hello and Goodbye",
+          "disc": 1,
+          "number": 10,
+          "credit": "Shin Hye Sung & Eric & 남규리",
+          "url": "https://open.spotify.com/track/7ebUIfNlKPzRyQMitk2Up1",
+          "creditSource": "https://music.bugs.co.kr/album/290242",
+          "routeId": "t25958f80014d3167e860"
+        }
+      ],
+      "typeSource": "https://music.bugs.co.kr/album/290242",
+      "dateSource": "https://music.bugs.co.kr/album/290242",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/290242"
+      ],
+      "editionNote": "仅列载明本人署名的参与曲位；不是个人独立全版。Spotify READY 精确发行音频曲位；发行日期与类型经另一公开源核实。Bugs发行曲序列明第4、10曲合作者，Spotify主唱标签未列出。",
+      "fullEditionLink": {
+        "artist": "member-shinhwa-hyesung",
+        "routeId": "ee7d25dd5655d3f0e9506",
+        "title": "The Road Not Taken",
+        "source": "https://open.spotify.com/album/7hQnt7MfVxgMVSMN3QAk6h",
+        "catalogCount": 10
+      },
+      "routeId": "e0432628a4591d8bc8f1d"
     }
   ],
   "routeHistory": []

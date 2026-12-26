@@ -117,12 +117,12 @@
       "routeId": "e5dfdc72f64e44499610b",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02318f5ccad78d7e4c653d59b7",
-        "title": "Elly Is So Hot",
+        "url": "https://i.scdn.co/image/ab67616d0000b273318f5ccad78d7e4c653d59b7",
         "source": "https://open.spotify.com/album/6ZuiQ62qkQmmwAhErAaa5Y",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "title": "Elly Is So Hot",
+        "w": 640,
+        "h": 640,
+        "note": "同一官方封面资源较大原版，已检验实际图像细节；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
       }
     },
     {
@@ -633,7 +633,16 @@
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
-      "routeId": "e5d3d0d05cc7a97d3d182"
+      "routeId": "e5d3d0d05cc7a97d3d182",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/fb/0d/1d/fb0d1dd4-0d35-f284-7073-5907b75812d5/cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/930795704",
+        "title": "Thinking of You",
+        "w": 600,
+        "h": 600,
+        "note": "官方 Apple 相同发行ID、日期、曲数以及直接曲目ID或原名/语言别名与艺人署名核实，实际解码原封面；图片真实解码及同版来源核验，仅来源引用，非本地存档。 本轮没有通过同版、实际清晰度核验的更佳Spotify候选；不代表已查尽所有平台。"
+      }
     },
     {
       "title": "Believe Me",
@@ -650,32 +659,44 @@
           "number": 1,
           "title": "편해졌니",
           "credit": "SEO IN YOUNG",
-          "url": "https://music.apple.com/us/album/1440559944",
-          "routeId": "t93110f5fc46e616e7a10"
+          "url": "https://music.apple.com/us/album/believe-me/1440559944?i=1440559945&uo=4",
+          "routeId": "t93110f5fc46e616e7a10",
+          "previousTrackSource": "https://music.apple.com/us/album/1440559944",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1440559944",
+          "providerTrackTitle": "Believe Me",
+          "providerTrackCredit": "Seo In Young"
         },
         {
           "disc": 1,
           "number": 2,
           "title": "Always",
           "credit": "SEO IN YOUNG",
-          "url": "https://music.apple.com/us/album/1440559944",
-          "routeId": "t1adb7b1c3e745a252a34"
+          "url": "https://music.apple.com/us/album/always/1440559944?i=1440559946&uo=4",
+          "routeId": "t1adb7b1c3e745a252a34",
+          "previousTrackSource": "https://music.apple.com/us/album/1440559944",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1440559944"
         },
         {
           "disc": 1,
           "number": 3,
           "title": "편해졌니 (Inst.)",
           "credit": "SEO IN YOUNG",
-          "url": "https://music.apple.com/us/album/1440559944",
-          "routeId": "tc22337fd07a68cd27507"
+          "url": "https://music.apple.com/us/album/believe-me-inst/1440559944?i=1440559947&uo=4",
+          "routeId": "tc22337fd07a68cd27507",
+          "previousTrackSource": "https://music.apple.com/us/album/1440559944",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1440559944",
+          "providerTrackTitle": "Believe Me (Inst.)",
+          "providerTrackCredit": "Seo In Young"
         },
         {
           "disc": 1,
           "number": 4,
           "title": "Always (Inst.)",
           "credit": "SEO IN YOUNG",
-          "url": "https://music.apple.com/us/album/1440559944",
-          "routeId": "t1ac0e1f3e964d43fa7f8"
+          "url": "https://music.apple.com/us/album/always-inst/1440559944?i=1440559948&uo=4",
+          "routeId": "t1ac0e1f3e964d43fa7f8",
+          "previousTrackSource": "https://music.apple.com/us/album/1440559944",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1440559944"
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
@@ -762,12 +783,25 @@
           "number": 1,
           "title": "우리의 밤은 당신의 낮보다 아름답다",
           "credit": "SEO IN YOUNG, Lee Seok Hoon, BrotherSu, Woo Tae Woon, Bomi, Kim Namjoo, Yang Da Il, ELLY, A.chi, CHANCELLOR, Jung Chae Yeon",
-          "url": "https://music.apple.com/us/album/merry-summer-single/1454924165",
-          "routeId": "t92499955157d38bb1b70"
+          "url": "https://music.apple.com/us/album/merry-summer/1454924165?i=1454924166&uo=4",
+          "routeId": "t92499955157d38bb1b70",
+          "previousTrackSource": "https://music.apple.com/us/album/merry-summer-single/1454924165",
+          "trackSourceEvidence": "https://music.apple.com/us/album/merry-summer-single/1454924165",
+          "providerTrackTitle": "Merry Summer",
+          "providerTrackCredit": "Seo In Young, Lee Seok Hoon, BrotherSu, Woo Tae Woon, Bomi, Kim Namjoo, Yang Da Il, ELLY, A.chi, CHANCELLOR & Jung Chae Yeon"
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
-      "routeId": "e1213674d0ff08ec1a208"
+      "routeId": "e1213674d0ff08ec1a208",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3f/50/f6/3f50f69a-ba5a-f907-eee7-da5f202849e4/577255.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/merry-summer-single/1454924165?uo=4",
+        "title": "Merry Summer",
+        "w": 600,
+        "h": 600,
+        "note": "同版次经来源、日期、曲名/曲位核对的较清晰图源；图片真实解码及同版来源核验，仅来源引用，非本地存档。 本轮没有通过同版、实际清晰度核验的更佳Spotify候选；不代表已查尽所有平台。"
+      }
     },
     {
       "title": "추리의 여왕 시즌2 (Original Television Soundtrack), Pt. 9",
@@ -784,16 +818,24 @@
           "number": 1,
           "title": "여전히 사랑하고 있어 (I Still Love You)",
           "credit": "SEO IN YOUNG",
-          "url": "https://music.apple.com/us/album/1796148684",
-          "routeId": "t87984a1671963453f378"
+          "url": "https://music.apple.com/us/album/%EC%97%AC%EC%A0%84%ED%9E%88-%EC%82%AC%EB%9E%91%ED%95%98%EA%B3%A0-%EC%9E%88%EC%96%B4/1796148684?i=1796148685&uo=4",
+          "routeId": "t87984a1671963453f378",
+          "previousTrackSource": "https://music.apple.com/us/album/1796148684",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1796148684",
+          "providerTrackTitle": "여전히 사랑하고 있어",
+          "providerTrackCredit": "Seo In Young"
         },
         {
           "disc": 1,
           "number": 2,
           "title": "여전히 사랑하고 있어 (I Still Love You) (Inst.)",
           "credit": "SEO IN YOUNG",
-          "url": "https://music.apple.com/us/album/1796148684",
-          "routeId": "tdeaa4cdca4b0b6d93f91"
+          "url": "https://music.apple.com/us/album/%EC%97%AC%EC%A0%84%ED%9E%88-%EC%82%AC%EB%9E%91%ED%95%98%EA%B3%A0-%EC%9E%88%EC%96%B4-instrumental/1796148684?i=1796148686&uo=4",
+          "routeId": "tdeaa4cdca4b0b6d93f91",
+          "previousTrackSource": "https://music.apple.com/us/album/1796148684",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1796148684",
+          "providerTrackTitle": "여전히 사랑하고 있어 (Instrumental)",
+          "providerTrackCredit": "Seo In Young"
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
@@ -814,12 +856,25 @@
           "number": 1,
           "title": "눈을 감아요",
           "credit": "SEO IN YOUNG",
-          "url": "https://music.apple.com/us/album/close-your-eyes-single/1419919754",
-          "routeId": "t0c5e7da661fd4cf91af0"
+          "url": "https://music.apple.com/us/album/close-your-eyes/1419919754?i=1419919761&uo=4",
+          "routeId": "t0c5e7da661fd4cf91af0",
+          "previousTrackSource": "https://music.apple.com/us/album/close-your-eyes-single/1419919754",
+          "trackSourceEvidence": "https://music.apple.com/us/album/close-your-eyes-single/1419919754",
+          "providerTrackTitle": "Close Your Eyes",
+          "providerTrackCredit": "Seo In Young"
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
-      "routeId": "e2030cfc124012434b296"
+      "routeId": "e2030cfc124012434b296",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/23/8f/c5/238fc5d0-59a6-dc00-61a0-b3f44e9f7728/asset.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/close-your-eyes-single/1419919754",
+        "title": "Close Your Eyes",
+        "w": 600,
+        "h": 600,
+        "note": "官方 Apple 相同发行ID、日期、曲数以及直接曲目ID或原名/语言别名与艺人署名核实，实际解码原封面；图片真实解码及同版来源核验，仅来源引用，非本地存档。 本轮没有通过同版、实际清晰度核验的更佳Spotify候选；不代表已查尽所有平台。"
+      }
     },
     {
       "title": "학교 2021 OST Part.5",
