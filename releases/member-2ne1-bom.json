@@ -768,11 +768,13 @@
       "editionNote": "同版母版41曲；此处仅列对应艺人参与/署名曲位：第1曲 I Want U Back（Park Bom）。不代表个人整碟。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/5b/e1/9f5be100-336a-6487-7f28-2ff4990771b1/8809902645713.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%AF%B8-ost/1862657184",
-        "w": 100,
-        "h": 100,
-        "title": "페이스 미 OST"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/5b/e1/9f5be100-336a-6487-7f28-2ff4990771b1/8809902645713.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1862657184",
+        "w": 600,
+        "h": 600,
+        "title": "페이스 미 OST",
+        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。",
+        "sha256": "c6d905cb5e1ca3f9fdee5867c65fa55620e5e54edcd3bc8e2c8c1a1c7cbeece5"
       },
       "routeId": "e27d9738ae2392d7a2006",
       "catalogCount": 41,
@@ -788,6 +790,46 @@
         "source": "https://music.apple.com/us/album/1862657184",
         "catalogCount": 41
       }
+    },
+    {
+      "title": "To Anyone",
+      "date": "2010-09-09",
+      "type": "album",
+      "credit": "2NE1",
+      "source": "https://music.apple.com/us/album/to-anyone/1336366693",
+      "typeSource": "https://music.apple.com/us/album/to-anyone/1336366693",
+      "catalogCount": 12,
+      "catalogCountSource": "https://music.apple.com/us/album/to-anyone/1336366693?uo=4",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/44/b4/88/44b48832-27a1-939d-923e-e703c89c223a/8806384554595.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/to-anyone/1336366693",
+        "w": 600,
+        "h": 600,
+        "title": "To Anyone",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+      },
+      "full": false,
+      "tracks": [
+        {
+          "title": "You and I",
+          "credit": "Park Bom",
+          "url": "https://music.apple.com/us/song/1336366706",
+          "disc": 1,
+          "number": 7,
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1336366693&entity=song&country=us",
+          "routeId": "t37bf49b670bdf32e05b5"
+        }
+      ],
+      "editionNote": "仅收录发行母版中明确个人或合作署名的音频曲位，非完整个人发行；以 Apple Music 对应版次及 iTunes lookup 的逐曲署名、曲序、ID 核实。",
+      "fullEditionLink": {
+        "artist": "2ne1",
+        "routeId": "e6179e7719ec31b2a0988",
+        "title": "To Anyone",
+        "source": "https://music.apple.com/us/album/to-anyone/1336366693",
+        "catalogCount": 12
+      },
+      "routeId": "ee1bf5cd81b1f2869de74"
     }
   ],
   "routeHistory": []
