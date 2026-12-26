@@ -51,11 +51,12 @@
       "routeId": "e663155238df3e4854004",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/e5/1b/1ce51bcd-68b1-aa25-92cc-d155244478d9/5021732519733.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/say-my-name-ep/1773253619?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "SAY MY NAME"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/e5/1b/1ce51bcd-68b1-aa25-92cc-d155244478d9/5021732519733.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1773253619",
+        "w": 600,
+        "h": 600,
+        "title": "SAY MY NAME - EP",
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/say-my-name-ep/1773253619?uo=4"
@@ -222,11 +223,12 @@
       "catalogCountSource": "https://in-kode.com/album_saymyname.html",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/6c/ea/4d6ceae8-b5c8-35f4-9335-884a108bf260/5021732866325.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/ily-single/1825595827?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/6c/ea/4d6ceae8-b5c8-35f4-9335-884a108bf260/5021732866325.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1825595827",
+        "w": 600,
+        "h": 600,
         "title": "iLy - Single",
-        "w": 100,
-        "h": 100
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
       }
     },
     {
@@ -516,11 +518,12 @@
       "routeId": "e90dc17fcf49dd8badb1e",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/5d/b6/015db6be-faf0-712c-8f43-006ba5dacd2d/8800362305483.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/your-scent-20th-anniversary-of-the-korean-wave-pt-8-single/6780317275?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "YOUR SCENT (20th Anniversary of the Korean Wave Pt.8)"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/5d/b6/015db6be-faf0-712c-8f43-006ba5dacd2d/8800362305483.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/6780317275",
+        "w": 600,
+        "h": 600,
+        "title": "YOUR SCENT (20th Anniversary of the Korean Wave Pt.8) - Single",
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/your-scent-20th-anniversary-of-the-korean-wave-pt-8-single/6780317275?uo=4"
@@ -558,6 +561,41 @@
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/over-the-new-world-single/6836657827?uo=4"
+    },
+    {
+      "title": "My lovely journey OST (Soundtrack)",
+      "date": "2025-09-02",
+      "type": "ost",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/44jWG74uhclLf7BIfumDOK",
+      "identitySource": "https://open.spotify.com/album/44jWG74uhclLf7BIfumDOK",
+      "catalogCount": 26,
+      "catalogCountSource": "https://open.spotify.com/album/44jWG74uhclLf7BIfumDOK",
+      "full": false,
+      "participationEdition": true,
+      "sourceEditionAlternative": true,
+      "relatedOriginalRouteId": "eb32b4c4aff95ac73a081",
+      "relatedOriginalSource": "https://music.bugs.co.kr/album/20751540?wl_ref=M_contents_01_04",
+      "editionNote": "Spotify 实际完整来源版，日期及全部曲序已核实。与旧来源参与发行分开保留，旧版不视为已补完整，不将不同平台版本ID等同。",
+      "tracks": [
+        {
+          "title": "Out the door (Vocal. SOHA)",
+          "credit": "SAY MY NAME",
+          "disc": 1,
+          "number": 6,
+          "url": "https://open.spotify.com/track/5s8ziVAGBkmdxMSDSwr3hZ",
+          "routeId": "tc8578af1472b3ba8196c"
+        }
+      ],
+      "dateEvidence": "https://open.spotify.com/album/44jWG74uhclLf7BIfumDOK",
+      "routeId": "ef2f62877db7037a8cf67",
+      "fullEditionLink": {
+        "artist": "source-edition-9c19d050754ae3",
+        "routeId": "ee74fc7843adce3826c97",
+        "title": "My lovely journey OST (Soundtrack)",
+        "source": "https://open.spotify.com/album/44jWG74uhclLf7BIfumDOK",
+        "catalogCount": 26
+      }
     }
   ],
   "routeHistory": [

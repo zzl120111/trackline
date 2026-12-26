@@ -611,6 +611,45 @@
         "w": 1200,
         "h": 1200,
         "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配2/2；原封面已解码，仅来源引用。"
+      },
+      "alternateFullEditionEvidence": {
+        "title": "NEW FESTA EPISODE.9",
+        "source": "https://open.spotify.com/album/6debWBM4u4V6we9OzzrtG2",
+        "provider": "Spotify",
+        "catalogCount": 3,
+        "scope": "alternate-provider-correspondence",
+        "status": "not_same_edition_verified",
+        "sameEditionVerified": false,
+        "countsTowardCompleteness": false,
+        "note": "另一平台对应版本候选：Spotify完整音轨、曲数与参与曲位经实际数据核对。未核为原Bugs同一版；不补计原版完整率，不替换原版曲目。",
+        "participantComparison": [
+          {
+            "disc": 1,
+            "number": 2,
+            "originalTitle": "여름 안에서",
+            "originalArtist": "CLASSy",
+            "originalTrackUrl": "https://music.bugs.co.kr/track/6171243",
+            "alternateTitle": "In Summer",
+            "alternateArtist": "CLASSy",
+            "alternateTrackUrl": "https://open.spotify.com/track/3E4RubRGzaa9OoyyPfmKgX"
+          },
+          {
+            "disc": 1,
+            "number": 3,
+            "originalTitle": "CLASSY",
+            "originalArtist": "CLASSy",
+            "originalTrackUrl": "https://music.bugs.co.kr/track/6171484",
+            "alternateTitle": "CLASSY",
+            "alternateArtist": "CLASSy",
+            "alternateTrackUrl": "https://open.spotify.com/track/5nlewTqBpdCA9K8mQw3QNl"
+          }
+        ],
+        "artist": "source-edition-76856a5c8d04c4",
+        "routeId": "e880107637c061e866fd1",
+        "date": "2022-08-03",
+        "dateEvidence": "https://open.spotify.com/album/6debWBM4u4V6we9OzzrtG2",
+        "publishEligible": true,
+        "sourceMotherAlreadyExists": false
       }
     }
   ],

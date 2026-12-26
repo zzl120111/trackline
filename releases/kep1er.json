@@ -200,8 +200,11 @@
           "number": 3,
           "title": "THE GIRLS (Can't turn me down)",
           "credit": "Kep1er",
-          "url": "https://open.spotify.com/track/5bZ9iEjZ0iLq6Hr6GPWsUR",
-          "routeId": "t368f69467bd8b028c7f8"
+          "url": "https://open.spotify.com/track/5bZ8iEjZ0iLq6Hr6GPWsUR",
+          "routeId": "t368f69467bd8b028c7f8",
+          "previousTrackSource": "https://open.spotify.com/track/5bZ9iEjZ0iLq6Hr6GPWsUR",
+          "trackSourceEvidence": "https://open.spotify.com/album/5ZorEUDqewnEygf4FAOjhm",
+          "platformTitle": "THE GIRLS (Can’t turn me down)"
         }
       ],
       "editionNote": "已明确署名的合作/参与位置；非完整母版或个人独立新发行。",
@@ -213,6 +216,35 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/204704/20470473.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "alternateFullEditionEvidence": {
+        "title": "<Queendom2> FINAL",
+        "source": "https://open.spotify.com/album/5ZorEUDqewnEygf4FAOjhm",
+        "provider": "Spotify",
+        "catalogCount": 6,
+        "scope": "alternate-provider-correspondence",
+        "status": "not_same_edition_verified",
+        "sameEditionVerified": false,
+        "countsTowardCompleteness": false,
+        "note": "另一平台对应版本候选：Spotify完整音轨、曲数与参与曲位经实际数据核对。未核为原Bugs同一版；不补计原版完整率，不替换原版曲目。",
+        "participantComparison": [
+          {
+            "disc": 1,
+            "number": 3,
+            "originalTitle": "THE GIRLS (Can't turn me down)",
+            "originalArtist": "Kep1er",
+            "originalTrackUrl": "https://open.spotify.com/track/5bZ9iEjZ0iLq6Hr6GPWsUR",
+            "alternateTitle": "THE GIRLS (Can’t turn me down)",
+            "alternateArtist": "Kep1er",
+            "alternateTrackUrl": "https://open.spotify.com/track/5bZ8iEjZ0iLq6Hr6GPWsUR"
+          }
+        ],
+        "artist": "source-edition-81120cac5e5624",
+        "routeId": "efae64c2ae8ca540cc7a1",
+        "date": "2022-05-27",
+        "dateEvidence": "https://open.spotify.com/album/5ZorEUDqewnEygf4FAOjhm",
+        "publishEligible": true,
+        "sourceMotherAlreadyExists": false
       }
     },
     {

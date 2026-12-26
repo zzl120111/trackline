@@ -4070,8 +4070,10 @@
           "credit": "Stray Kids",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/cinema-lee-know-seungmin/1800365212",
-          "routeId": "t9f8f40e6622cdf5c8902"
+          "url": "https://music.apple.com/us/song/1800365227",
+          "routeId": "t9f8f40e6622cdf5c8902",
+          "previousTrackSource": "https://music.apple.com/us/album/cinema-lee-know-seungmin/1800365212",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1800365212"
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
@@ -4173,8 +4175,10 @@
           "credit": "Stray Kids",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/truman-han-felix/1800385825",
-          "routeId": "te0530bc28f054c21cb57"
+          "url": "https://music.apple.com/us/album/truman-han-felix/1800385825?i=1800386108&uo=4",
+          "routeId": "te0530bc28f054c21cb57",
+          "previousTrackSource": "https://music.apple.com/us/album/truman-han-felix/1800385825",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1800385825"
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
@@ -7385,6 +7389,37 @@
       },
       "catalogCount": 11,
       "catalogCountSource": "https://music.apple.com/us/album/this-that-cool-edition/6798751931"
+    },
+    {
+      "title": "In The Dark - Single",
+      "date": "2025-11-06",
+      "type": "single",
+      "credit": "DJ Snake & Stray Kids",
+      "source": "https://music.apple.com/us/album/1848038151",
+      "identitySource": "https://music.apple.com/us/artist/1304823362",
+      "catalogCount": 1,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1848038151&country=us&entity=song&limit=200",
+      "full": true,
+      "participationEdition": true,
+      "editionNote": "实际联合署名DJ Snake & Stray Kids，Apple美国源2025-11-06，独立1曲数字版。",
+      "rights": {
+        "name": "℗ 2025 DJ Snake Music Productions Limited, under exclusive license to Interscope Records",
+        "source": "https://music.apple.com/us/album/1848038151"
+      },
+      "tracks": [
+        {
+          "title": "In The Dark",
+          "credit": "DJ Snake & Stray Kids",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1848038152",
+          "genre": "Dance",
+          "genreScope": "platform-category",
+          "genreSource": "https://music.apple.com/us/album/1848038151",
+          "routeId": "t55404fd8182b2aa775d6"
+        }
+      ],
+      "routeId": "e5759da9efe3cdbbf97a6"
     }
   ],
   "routeHistory": []

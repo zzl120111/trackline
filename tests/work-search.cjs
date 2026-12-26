@@ -5,7 +5,7 @@ assert.ok(a.length>=1700);
 for(const [q,scope,expected] of [['我想听Love Options','song','Love Options'],['NMIXX O.O 这首','song','O.O'],['想找花樣年華 Part.1','album','The Most Beautiful Moment in Life'],['Pink Tape','album','Pink Tape'],['初智齒','song','Rum Pum Pum Pum']]){
  const rows=search(a,q,scope),match=rows.find(r=>r.name.includes(expected));assert.ok(match,q);assert.ok(match.matchReason.term,q);assert.ok(match.href.startsWith('../'),q);assert.ok(rows.every(r=>r.scope===scope),q);
 }
-assert.ok(search(a,'NMIXX','').every(r=>r.matchReason.term==='NMIXX'));
+assert.ok(search(a,'NMIXX','').every(r=>r.matchReason.term.replace(/[^A-Za-z0-9]/g,'').toUpperCase()==='NMIXX')); // A real N=MIXX edition title also exactly normalizes to the query.
 assert.equal(prepare([['song','bad','a','javascript:bad',[]]]).length,0);
 assert.ok(search(a,'','album').length>250);
 console.log('Passed: work filters, Chinese title aliases, sentence keywords and same-site links.');
