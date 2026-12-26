@@ -909,15 +909,24 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/31/07/e831071d-5e15-f2c5-cfb4-924264ed102b/8800307195797_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/31/07/e831071d-5e15-f2c5-cfb4-924264ed102b/8800307195797_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/haze-single/6813296250?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Haze"
+        "w": 600,
+        "h": 600,
+        "title": "Haze - Single",
+        "sha256": "ca8149316311ae27699c65de0bbcfd15a0338f966ccc15e4a6a5b62d5d7d73f1",
+        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
       },
       "routeId": "e8ccb3d04d1a130a5a3e1",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/6813296250"
+      "catalogCountSource": "https://music.apple.com/us/album/6813296250",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-6813296250",
+        "routeId": "e9335846492798dbe74a6",
+        "title": "Haze - Single",
+        "source": "https://music.apple.com/us/album/6813296250",
+        "catalogCount": 2
+      }
     },
     {
       "title": "GO AHEAD",

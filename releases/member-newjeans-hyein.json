@@ -28,12 +28,20 @@
       "routeId": "ec99c1e0242e7222d4562",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3e/43/d2/3e43d2dc-acd4-5db6-9ae7-99299a044584/cover_KM0019422_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3e/43/d2/3e43d2dc-acd4-5db6-9ae7-99299a044584/cover_KM0019422_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/the-winning-ep/1731352613?uo=4",
+        "w": 600,
+        "h": 600,
         "title": "The Winning - EP",
-        "source": "https://music.apple.com/us/album/the-winning-ep/1731352613",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "sha256": "edac5241703640df7f445199144d6545c40b022df2a41c9474a1bb87a1e63053",
+        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1731352613",
+        "routeId": "ec69f76086839f6705109",
+        "title": "The Winning - EP",
+        "source": "https://music.apple.com/us/album/1731352613",
+        "catalogCount": 5
       }
     }
   ],

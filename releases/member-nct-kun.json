@@ -3,32 +3,6 @@
   "artistId": "member-nct-kun",
   "releases": [
     {
-      "title": "I'll be there (with KUN, XIAOJUN)",
-      "date": "2020-02-28",
-      "type": "single",
-      "source": "https://music.apple.com/us/album/ill-be-there-with-kun-xiaojun-single/1500359399?uo=4",
-      "catalogCountSource": "https://music.apple.com/us/album/ill-be-there-with-kun-xiaojun-single/1500359399?uo=4",
-      "catalogCount": 1,
-      "full": true,
-      "credit": "ZHOUMI",
-      "editionNote": "Apple Music 美国目录，同版曲位和逐曲元数据已核实；合作或独立发行，保留原署名；不等同于完整生涯。",
-      "tracks": [
-        {
-          "disc": 1,
-          "number": 1,
-          "title": "I'll be there (with KUN, XIAOJUN)",
-          "url": "https://music.apple.com/us/album/ill-be-there-with-kun-xiaojun/1500359399?i=1500359404&uo=4",
-          "credit": "ZHOUMI",
-          "routeId": "t1b15e9513ec1e4c334be"
-        }
-      ],
-      "rights": {
-        "name": "℗ 2020 SM Entertainment, Label SJ",
-        "source": "https://music.apple.com/us/album/ill-be-there-with-kun-xiaojun-single/1500359399?uo=4"
-      },
-      "routeId": "eb42d3401d0a6a9c74d19"
-    },
-    {
       "title": "WITHOUT YOU",
       "date": "2016-04-10",
       "type": "single",
@@ -61,7 +35,40 @@
         "h": 600,
         "title": "WITHOUT YOU - Single",
         "note": "Apple歌曲级lookup与既有曲位ID逐项同源，确认实际音频数；附加非音频项目不计，600原图解码。"
+      },
+      "fullEditionLink": {
+        "artist": "member-nct-doyoung",
+        "routeId": "e53aab7fe7126479e1c7d",
+        "title": "WITHOUT YOU",
+        "source": "https://music.apple.com/us/album/without-you-single/1101139429?uo=4",
+        "catalogCount": 2
       }
+    },
+    {
+      "title": "I'll be there (with KUN, XIAOJUN)",
+      "date": "2020-02-28",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/ill-be-there-with-kun-xiaojun-single/1500359399?uo=4",
+      "catalogCountSource": "https://music.apple.com/us/album/ill-be-there-with-kun-xiaojun-single/1500359399?uo=4",
+      "catalogCount": 1,
+      "full": true,
+      "credit": "ZHOUMI",
+      "editionNote": "Apple Music 美国目录，同版曲位和逐曲元数据已核实；合作或独立发行，保留原署名；不等同于完整生涯。",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "I'll be there (with KUN, XIAOJUN)",
+          "url": "https://music.apple.com/us/album/ill-be-there-with-kun-xiaojun/1500359399?i=1500359404&uo=4",
+          "credit": "ZHOUMI",
+          "routeId": "t1b15e9513ec1e4c334be"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2020 SM Entertainment, Label SJ",
+        "source": "https://music.apple.com/us/album/ill-be-there-with-kun-xiaojun-single/1500359399?uo=4"
+      },
+      "routeId": "eb42d3401d0a6a9c74d19"
     },
     {
       "title": "Back To You",
@@ -130,7 +137,14 @@
           "routeId": "td55abf7af69c9457d698"
         }
       ],
-      "routeId": "e036cbb8c196ad7bba2f0"
+      "routeId": "e036cbb8c196ad7bba2f0",
+      "fullEditionLink": {
+        "artist": "nct-u",
+        "routeId": "e2027bb01f2d37611aae7",
+        "title": "Rain Day - SM STATION : NCT LAB",
+        "source": "https://music.apple.com/us/album/rain-day-sm-station-nct-lab-single/1632385429",
+        "catalogCount": 2
+      }
     },
     {
       "title": "Marine Turtle - NCT LAB",
@@ -169,6 +183,13 @@
         "h": 600,
         "title": "Marine Turtle - NCT LAB - Single",
         "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+      },
+      "fullEditionLink": {
+        "artist": "nct-u",
+        "routeId": "ec9443d1f974896a94af7",
+        "title": "Marine Turtle - NCT LAB",
+        "source": "https://music.apple.com/us/album/marine-turtle-nct-lab-single/1718882638",
+        "catalogCount": 3
       }
     }
   ],

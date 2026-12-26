@@ -230,11 +230,12 @@
       "routeId": "ee568d133a8a1880a5d32",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/fa/fd/41fafd2e-4676-7fbd-3b17-631eb44b867e/WayV_LoveTalk_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/fa/fd/41fafd2e-4676-7fbd-3b17-631eb44b867e/WayV_LoveTalk_Cover.jpg/600x600bb.jpg",
+        "title": "Love Talk (English Version) - Single",
         "source": "https://music.apple.com/us/album/love-talk-english-version-single/1485708140?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Love Talk (English Version)"
+        "w": 600,
+        "h": 600,
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/love-talk-english-version-single/1485708140?uo=4"
@@ -451,11 +452,12 @@
       "routeId": "ec7e418168d5f04996fa8",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/be/80/0a/be800a33-6496-31c2-1b19-b36b14357070/Digital_Cover_WayV_Awaken_The_World_-_The_1st_Album.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/be/80/0a/be800a33-6496-31c2-1b19-b36b14357070/Digital_Cover_WayV_Awaken_The_World_-_The_1st_Album.jpg/600x600bb.jpg",
+        "title": "Turn Back Time (Korean Version) - Single",
         "source": "https://music.apple.com/us/album/turn-back-time-korean-version-single/1518516606?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Turn Back Time (Korean Version)"
+        "w": 600,
+        "h": 600,
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/turn-back-time-korean-version-single/1518516606?uo=4"
@@ -569,6 +571,75 @@
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/kick-back-the-3rd-mini-album-ep/1556595473?uo=4"
+    },
+    {
+      "title": "Falling into Your Smile (Music from the Original TV Series)",
+      "date": "2021-06-23",
+      "type": "ost",
+      "source": "https://music.apple.com/us/album/1576362808",
+      "typeSource": "https://music.apple.com/us/song/1576362998",
+      "credit": "Various Artists",
+      "full": false,
+      "editionNote": "Apple Music 美国版完整11个实际音频曲位，按实际署名核实本人参与位置 8；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
+      "tracks": [
+        {
+          "title": "Everytime",
+          "disc": 1,
+          "number": 8,
+          "credit": "WayV",
+          "url": "https://music.apple.com/us/song/1576362998",
+          "genrePlatform": "Mandopop",
+          "genrePlatformSource": "https://music.apple.com/us/song/1576362998",
+          "routeId": "t480add6f1475f46e5309",
+          "participationSource": "https://music.apple.com/us/album/1576362808"
+        }
+      ],
+      "routeId": "e8eb9430d51ecfc5d5f4e",
+      "catalogCount": 11,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1576362808&entity=song&country=us",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/dc/c2/cfdcc240-d6b4-9b9a-0d3b-d74cf823d377/8720205830661.png/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/falling-into-your-smile-music-from-the-original-tv-series/1576362808?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Falling into Your Smile (Music from the Original TV Series)",
+        "sha256": "8de26b4cc35506ec50a22e37e78304536660a25e6fc757ab80d81c74a50c8055",
+        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+      },
+      "artistParticipationPositions": [
+        8
+      ],
+      "artistParticipationSource": "https://music.apple.com/us/album/1576362808",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1576362808",
+        "routeId": "e09b6e19445b770f3b2ed",
+        "title": "Falling into Your Smile (Music from the Original TV Series)",
+        "source": "https://music.apple.com/us/album/1576362808",
+        "catalogCount": 11
+      }
+    },
+    {
+      "title": "Everytime",
+      "date": "2021-07-30",
+      "type": "ost",
+      "source": "https://open.spotify.com/album/4Vd1e6CleqWw7qggwZRHJJ",
+      "catalogCountSource": "https://open.spotify.com/album/4Vd1e6CleqWw7qggwZRHJJ",
+      "catalogCount": 1,
+      "full": true,
+      "credit": "WayV",
+      "editionNote": "完整独立单曲，与此前OST合辑的同名曲分开记版次。",
+      "tracks": [
+        {
+          "title": "Everytime",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/1ToGBJEWxe0WBjCr6k12el",
+          "credit": "WayV",
+          "routeId": "t4f2cb2b50f0f3a9d9d54"
+        }
+      ],
+      "routeId": "e970cffb3e8e7469f6481"
     },
     {
       "title": "Phantom - The 4th Mini Album",
@@ -1346,67 +1417,6 @@
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/vision-wings-the-8th-mini-album/6793823334?uo=4"
-    },
-    {
-      "title": "Falling into Your Smile (Music from the Original TV Series)",
-      "date": "2021-06-23",
-      "type": "ost",
-      "source": "https://music.apple.com/us/album/1576362808",
-      "typeSource": "https://music.apple.com/us/song/1576362998",
-      "credit": "Various Artists",
-      "full": false,
-      "editionNote": "Apple Music 美国版完整11个实际音频曲位，按实际署名核实本人参与位置 8；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
-      "tracks": [
-        {
-          "title": "Everytime",
-          "disc": 1,
-          "number": 8,
-          "credit": "WayV",
-          "url": "https://music.apple.com/us/song/1576362998",
-          "genrePlatform": "Mandopop",
-          "genrePlatformSource": "https://music.apple.com/us/song/1576362998",
-          "routeId": "t480add6f1475f46e5309",
-          "participationSource": "https://music.apple.com/us/album/1576362808"
-        }
-      ],
-      "routeId": "e8eb9430d51ecfc5d5f4e",
-      "catalogCount": 11,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1576362808&entity=song&country=us",
-      "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/dc/c2/cfdcc240-d6b4-9b9a-0d3b-d74cf823d377/8720205830661.png/100x100bb.jpg",
-        "title": "Falling into Your Smile (Music from the Original TV Series)",
-        "source": "https://music.apple.com/us/album/1576362808",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      },
-      "artistParticipationPositions": [
-        8
-      ],
-      "artistParticipationSource": "https://music.apple.com/us/album/1576362808"
-    },
-    {
-      "title": "Everytime",
-      "date": "2021-07-30",
-      "type": "ost",
-      "source": "https://open.spotify.com/album/4Vd1e6CleqWw7qggwZRHJJ",
-      "catalogCountSource": "https://open.spotify.com/album/4Vd1e6CleqWw7qggwZRHJJ",
-      "catalogCount": 1,
-      "full": true,
-      "credit": "WayV",
-      "editionNote": "完整独立单曲，与此前OST合辑的同名曲分开记版次。",
-      "tracks": [
-        {
-          "title": "Everytime",
-          "disc": 1,
-          "number": 1,
-          "url": "https://open.spotify.com/track/1ToGBJEWxe0WBjCr6k12el",
-          "credit": "WayV",
-          "routeId": "t4f2cb2b50f0f3a9d9d54"
-        }
-      ],
-      "routeId": "e970cffb3e8e7469f6481"
     }
   ],
   "routeHistory": [
