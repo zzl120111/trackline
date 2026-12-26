@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const VERSION='20261227-inknav2';
+const VERSION='20261227-inknav3';
 function refreshHtml(html,assets={}){
  let revised=html.replace(/由\s*ChatGPT\s*制作/g,'由 ChatGPT Dot 制作').replace(/(route-guard\.js\?v=)[^"'&\s<>]+/g, '$1'+VERSION);
  return revised.replace(/((?:src|href)=["'])([^"']+)(["'])/g,(all,start,value,end)=>{

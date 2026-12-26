@@ -26,10 +26,11 @@ document.addEventListener('click',event=>{const a=event.target?.closest?.('a[hre
 // Global Trackline Christmas + New Year logo; UTC cutoff, standard logo is untouched.
 (()=>{if(typeof document==='undefined'||!document.head||!document.createElement||typeof location==='undefined'||location.hostname!=='zzl120111.github.io'||!location.pathname.startsWith('/trackline/'))return;if(document.querySelector?.('#tl-holiday-logo-js'))return;const script=document.createElement('script');script.id='tl-holiday-logo-js';script.src='https://zzl120111.github.io/trackline/holiday-mark.js?v=20261225-6';script.defer=true;document.head.append(script)})();
 
-// Five existing site links, native navigation and a short CSS ink motion.
+// Six site links (the original five plus Home), native navigation and short CSS ink motion.
 // No routing interception, page fetch, scrolling listener or animation loop.
 (()=>{if(typeof document==='undefined'||typeof location==='undefined'||!document.createElementNS||!document.documentElement)return;
 const icons={
+ '首页':'<path d="M3.5 11 12 3.8 20.5 11v8.2a1.2 1.2 0 0 1-1.2 1.2h-4.4v-6.1H9.1v6.1H4.7a1.2 1.2 0 0 1-1.2-1.2z"/>',
  '分榜':'<path d="M3 21h18M5 18v-6h3v6m3 0V5h3v13m3 0V9h3v9"/>',
  '新闻':'<rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/>',
  '艺人':'<circle cx="9" cy="8" r="3"/><path d="M3 19v-1a6 6 0 0 1 12 0v1m1-14a3 3 0 0 1 0 6m1 3a5 5 0 0 1 4 5"/>',
@@ -38,11 +39,17 @@ const icons={
 };
 const nav=document.querySelector('.top nav[aria-label="页面导航"]');if(!nav||nav.classList.contains('tl-motion-nav'))return;
 const links=Array.from(nav.children).filter(a=>a.tagName==='A');const labels=links.map(a=>a.textContent.trim());
-if(links.length!==5||new Set(labels).size!==5||labels.some(x=>!Object.hasOwn(icons,x)))return;
+if(links.length!==5||new Set(labels).size!==5||labels.some(x=>x==='首页'||!Object.hasOwn(icons,x)))return;
+// Preserve the same canonical homepage already used by the brand, not a new route.
+const brand=document.querySelector('.top .brand[href]'),home=document.createElement('a');
+const original=brand?.getAttribute('href')??'https://zzl120111.github.io/trackline/?tlroute=20261223-0152';
+const homeUrl=new URL(original,location.href);
+if(homeUrl.hostname!=='zzl120111.github.io'||!/^\/trackline\/(?:index\.html)?$/.test(homeUrl.pathname))return;
+home.href=homeUrl.href;home.textContent='首页';nav.prepend(home);links.unshift(home);labels.unshift('首页');
 let current=links.find(a=>a.getAttribute('aria-current')==='page');
 if(!current){
  const p=location.pathname.replace(/^\/trackline\//,'');
- const label=/^(song|album|release|credit)\.html$/.test(p)?'艺人':/^(activity|event)\.html$/.test(p)?'月历':p.startsWith('history/')?'历史刊期':null;
+ const label=(!p||p==='index.html')?'首页':/^(song|album|release|credit)\.html$/.test(p)?'艺人':/^(activity|event)\.html$/.test(p)?'月历':p.startsWith('history/')?'历史刊期':null;
  if(label){current=links[labels.indexOf(label)];current.setAttribute('aria-current','page')}
 }
 for(let i=0;i<links.length;i++){

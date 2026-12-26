@@ -107,7 +107,7 @@ footer{border-top-color:var(--tl-rule)}
 /* Trackline navigation: a lightweight capsule with a transient ink-bridge.
    Only the primary navigation is enhanced, never content, routes or data. */
 .top nav.tl-motion-nav{
-  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:center;
   padding:4px;gap:3px;position:relative;isolation:isolate;width:auto;max-width:100%;
   border:1px solid #ded9ee;border-radius:999px;background:#fffdfd;
   box-shadow:0 5px 18px #30265912,inset 0 1px 1px #fff;overflow:visible
