@@ -103,3 +103,63 @@ footer{border-top-color:var(--tl-rule)}
   main.artist-profile:not(:has(>#event-detail,>#activity-detail,>#bighit))>.artist-card>dl>:is(dt,dd),main#main:has(>section.artist-card>h1):has(>section.artist-card>dl)>.artist-card>dl>:is(dt,dd){min-width:0;overflow-wrap:anywhere}
   main.artist-profile:not(:has(>#event-detail,>#activity-detail,>#bighit))>.artist-card>dl>dt:nth-child(4n+3),main#main:has(>section.artist-card>h1):has(>section.artist-card>dl)>.artist-card>dl>dt:nth-child(4n+3){padding-inline-start:.65rem;border-inline-start:1px solid var(--line)}
 }
+
+/* Trackline navigation: a lightweight capsule with a transient ink-bridge.
+   Only the primary navigation is enhanced, never content, routes or data. */
+.top nav.tl-motion-nav{
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;
+  padding:4px;gap:3px;position:relative;isolation:isolate;width:auto;max-width:100%;
+  border:1px solid #ded9ee;border-radius:999px;background:#fffdfd;
+  box-shadow:0 5px 18px #30265912,inset 0 1px 1px #fff;overflow:visible
+}
+.top nav.tl-motion-nav>a{
+  position:relative;display:flex;align-items:center;justify-content:center;gap:5px;
+  min-width:0;min-height:44px;border-radius:999px;padding:8px 11px;
+  font-size:.83rem;line-height:1.2;white-space:nowrap;text-decoration:none;
+  color:#534b71;font-weight:700;isolation:isolate;
+  transition:color .18s,transform .18s cubic-bezier(.2,.75,.3,1)
+}
+.top nav.tl-motion-nav>a>.tl-nav-icon{width:21px;height:21px;flex:none;display:block;transition:transform .22s cubic-bezier(.2,.8,.3,1.25)}
+.top nav.tl-motion-nav>a>.tl-nav-label{position:relative}
+.top nav.tl-motion-nav>a:focus-visible{outline:2px solid #6545ca;outline-offset:2px}
+.top nav.tl-motion-nav>a[aria-current=page]{color:#fff;text-decoration:none;background:linear-gradient(115deg,#4b43ae,#7442ac);box-shadow:0 3px 9px #5145b02e}
+.top nav.tl-motion-nav>a[aria-current=page]::before{
+  content:"";position:absolute;inset:2px;border-radius:inherit;pointer-events:none;
+  z-index:-1;background:linear-gradient(110deg,#665ed0,#b465b9);opacity:0
+}
+.top nav.tl-motion-nav>a.tl-nav-travel[aria-current=page]::before{
+  animation:tl-ink-bridge .42s cubic-bezier(.19,.72,.3,1) both
+}
+@keyframes tl-ink-bridge{
+  0%{transform:translateX(calc(var(--tl-nav-travel,0px)*.8)) scale(.46,.8);opacity:.35}
+  38%{transform:translateX(calc(var(--tl-nav-travel,0px)*.35)) scale(1.6,.70);opacity:.48}
+  72%{transform:translateX(0) scale(1.08,1);opacity:.22}
+  100%{transform:translateX(0) scale(1);opacity:0}
+}
+@media(hover:hover){.top nav.tl-motion-nav>a:not([aria-current]):hover{color:#5939bb;background:#f5f0ff}.top nav.tl-motion-nav>a:hover>.tl-nav-icon{transform:translateY(-2px)}}
+.top nav.tl-motion-nav>a:active{transform:scale(.93)}
+@media(max-width:900px){
+  .top nav.tl-motion-nav{justify-content:stretch;max-width:100%;width:100%;flex-basis:100%}
+}
+@media(max-width:720px){
+  html.tl-motion-nav-ready body{padding-bottom:calc(77px + env(safe-area-inset-bottom,0px))}
+  .top nav.tl-motion-nav{
+    position:fixed;z-index:90;bottom:calc(8px + env(safe-area-inset-bottom,0px));
+    left:50%;transform:translateX(-50%);width:min(calc(100% - 16px),460px);max-width:460px;
+    gap:2px;padding:5px;border-radius:28px;
+    box-shadow:0 8px 28px #34275a29,0 2px 6px #34275a0c
+  }
+  .top nav.tl-motion-nav>a{flex-direction:column;gap:3px;min-height:54px;padding:5px 1px;font-size:clamp(.67rem,2.75vw,.78rem);border-radius:22px}
+  .top nav.tl-motion-nav>a>.tl-nav-icon{width:22px;height:22px}
+  html.tl-motion-nav-ready .tl-personal{bottom:calc(82px + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){
+  .top nav.tl-motion-nav>a,.top nav.tl-motion-nav>a>.tl-nav-icon{transition:none!important;transform:none!important}
+  .top nav.tl-motion-nav>a.tl-nav-travel::before{animation:none!important}
+}
+@media(forced-colors:active){
+  .top nav.tl-motion-nav{background:Canvas;border-color:ButtonText;box-shadow:none}
+  .top nav.tl-motion-nav>a{color:LinkText}
+  .top nav.tl-motion-nav>a[aria-current=page]{color:HighlightText;background:Highlight;forced-color-adjust:none}
+  .top nav.tl-motion-nav>a::before{display:none}
+}

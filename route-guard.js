@@ -25,3 +25,39 @@ document.addEventListener('click',event=>{const a=event.target?.closest?.('a[hre
 
 // Global Trackline Christmas + New Year logo; UTC cutoff, standard logo is untouched.
 (()=>{if(typeof document==='undefined'||!document.head||!document.createElement||typeof location==='undefined'||location.hostname!=='zzl120111.github.io'||!location.pathname.startsWith('/trackline/'))return;if(document.querySelector?.('#tl-holiday-logo-js'))return;const script=document.createElement('script');script.id='tl-holiday-logo-js';script.src='https://zzl120111.github.io/trackline/holiday-mark.js?v=20261225-6';script.defer=true;document.head.append(script)})();
+
+// Five existing site links, native navigation and a short CSS ink motion.
+// No routing interception, page fetch, scrolling listener or animation loop.
+(()=>{if(typeof document==='undefined'||typeof location==='undefined'||!document.createElementNS||!document.documentElement)return;
+const icons={
+ '分榜':'<path d="M3 21h18M5 18v-6h3v6m3 0V5h3v13m3 0V9h3v9"/>',
+ '新闻':'<rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+ '艺人':'<circle cx="9" cy="8" r="3"/><path d="M3 19v-1a6 6 0 0 1 12 0v1m1-14a3 3 0 0 1 0 6m1 3a5 5 0 0 1 4 5"/>',
+ '月历':'<rect x="3.5" y="5.5" width="17" height="15" rx="2.4"/><path d="M7.5 3v5m9-5v5m-13 2h17M8 14h1m6 0h1m-8 3.5h1"/>',
+ '历史刊期':'<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2M3 6v5h5"/>'
+};
+const nav=document.querySelector('.top nav[aria-label="页面导航"]');if(!nav||nav.classList.contains('tl-motion-nav'))return;
+const links=Array.from(nav.children).filter(a=>a.tagName==='A');const labels=links.map(a=>a.textContent.trim());
+if(links.length!==5||new Set(labels).size!==5||labels.some(x=>!Object.hasOwn(icons,x)))return;
+let current=links.find(a=>a.getAttribute('aria-current')==='page');
+if(!current){
+ const p=location.pathname.replace(/^\/trackline\//,'');
+ const label=/^(song|album|release|credit)\.html$/.test(p)?'艺人':/^(activity|event)\.html$/.test(p)?'月历':p.startsWith('history/')?'历史刊期':null;
+ if(label){current=links[labels.indexOf(label)];current.setAttribute('aria-current','page')}
+}
+for(let i=0;i<links.length;i++){
+ const a=links[i],svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),label=document.createElement('span');
+ for(const [key,value] of Object.entries({viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':'1.8','stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true',focusable:'false',class:'tl-nav-icon'}))svg.setAttribute(key,value);
+ svg.innerHTML=icons[labels[i]];label.className='tl-nav-label';label.textContent=labels[i];a.replaceChildren(svg,label);
+}
+nav.classList.add('tl-motion-nav');document.documentElement.classList.add('tl-motion-nav-ready');
+const storageKey='tl-nav-ink-transition-v1';
+let pending=null;try{pending=JSON.parse(sessionStorage.getItem(storageKey));sessionStorage.removeItem(storageKey)}catch{}
+if(current&&pending&&pending.to===current.textContent.trim()&&Date.now()-pending.at>=0&&Date.now()-pending.at<8000&&labels.includes(pending.from)&&!(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)){
+ const prev=links[labels.indexOf(pending.from)],offset=prev.getBoundingClientRect().left-current.getBoundingClientRect().left;
+ if(Number.isFinite(offset)){current.style.setProperty('--tl-nav-travel',Math.max(-220,Math.min(220,offset))+'px');current.classList.add('tl-nav-travel');current.addEventListener('animationend',()=>current.classList.remove('tl-nav-travel'),{once:true})}
+}
+nav.addEventListener('click',e=>{const a=e.target.closest?.('a');if(!links.includes(a)||a===current||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+ try{sessionStorage.setItem(storageKey,JSON.stringify({from:current?.textContent.trim()??a.textContent.trim(),to:a.textContent.trim(),at:Date.now()}))}catch{}
+});
+})();
