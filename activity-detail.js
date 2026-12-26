@@ -16,7 +16,7 @@ function unavailable(){root.innerHTML='<h1>暂未找到这条历史动态</h1><p
  else {const rows=kind==='birthday'?window.RoomCalendar?.birthdays:window.RoomCalendar?.debuts;row=rows?.find(n=>String(n.id)===id&&n.date.slice(5)===date.slice(5));if(row){artist=row.stage??row.artist;title=artist+(kind==='birthday'?(row.deceased?' 诞辰纪念':' 的生日'):' 出道纪念');tag=kind==='birthday'?(row.deceased?'诞辰纪念':'生日'):'出道纪念';description='资料日期：'+row.date+'；'+(kind==='birthday'&&row.deceased?'已故'+(Number.isInteger(row.ageAtDeath)?' · 享年 '+row.ageAtDeath+' 岁':''):(kind==='birthday'?'周年年龄':'出道周年')+' '+(Number(date.slice(0,4))-Number(row.date.slice(0,4))));other='<a href="calendar.html">返回月历</a>';}}
  if(!row){unavailable();return}
  const pr=api.profile({...row,artist},kind);
- document.title=title+' · 音序｜由 ChatGPT 制作';
+ document.title=title+' · 音序｜ChatGPT Dot';
  root.innerHTML='<p class="eyebrow">FOLLOWING ACTIVITY</p><h1>'+e(title)+'</h1><dl>'+dl('动态类型',tag)+dl('日期',date)+dl('时间',row.time)+dl('地点',row.place)+dl('关联艺人',artist)+'</dl><p>'+e(description??'')+'</p>'+(pr?'<p><a href="'+e(pr)+'">查看关联艺人资料</a></p>':'')+'<p>'+ext(api.source(row),'核对原始出处')+'</p><p>'+other+' · <a href="./">返回我的关注</a></p>';
 })().catch(unavailable);
 })();

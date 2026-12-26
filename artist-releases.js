@@ -7,12 +7,10 @@ const array=x=>Array.isArray(x)?x.flatMap(array):typeof x==='string'?[x]:[];
 const label=x=>window.TracklineReleaseTypes?.[x]??'类型待核';
 const type=w=>Object.prototype.hasOwnProperty.call(window.TracklineReleaseTypes??{},w.type)?w.type:'unknown';
 const year=w=>/^\d{4}(?:-|$)/.test(w.date??'')?w.date.slice(0,4):'unknown';
-const matches=(parts,q)=>{
- const query=n(q);if(!query)return true;
- const a=parts.map(n).filter(Boolean),clean=loose(query);
- return a.some(s=>s.includes(query)||(clean.length>1&&loose(s).includes(clean)))||
-  query.split(/\s+/).every(t=>a.some(s=>s.includes(t)));
-};
+// Normalize once for each catalog item and once per query, not once per keystroke per alias.
+const indexed=parts=>parts.map(n).filter(Boolean).map(text=>({text,clean:loose(text)}));
+const searchQuery=q=>{const text=n(q);return {text,clean:loose(text),tokens:text.split(/\s+/)}};
+const matches=(parts,q)=>!q.text||parts.some(s=>s.text.includes(q.text)||(q.clean.length>1&&s.clean.includes(q.clean)))||q.tokens.every(t=>parts.some(s=>s.text.includes(t)));
 const extra=x=>(x?.fields??[]).filter(([k])=>/别名|中文名|原名|其他写法|译名|异名|原曲/.test(k)).flatMap(([,v])=>array(v));
 function prepare(releases,metadata=[],name=''){
  const aliases=new Map();
@@ -23,15 +21,16 @@ function prepare(releases,metadata=[],name=''){
  return releases.map((w,i)=>{
   const parts=[w.title,w.credit,...array(w.aliases),...array(w.altTitles),...array(w.zhTitle),...aliases.get(n(w.title)+'\0')??[]];
   const tracks=(w.tracks??[]).map((t,j)=>({t,j,parts:[t.title,t.credit,...array(t.aliases),...array(t.altTitles),...array(t.zhTitle),...aliases.get(n(w.title)+'\0'+n(t.title))??[]]})).sort((a,b)=>(Number(a.t.disc)||1)-(Number(b.t.disc)||1)||(Number(a.t.number)||a.j+1)-(Number(b.t.number)||b.j+1)||a.j-b.j);
-  return {w,i,parts,tracks,type:type(w),year:year(w)};
+  return {w,i,parts,search:indexed(parts),tracks:tracks.map(t=>({...t,search:indexed(t.parts)})),type:type(w),year:year(w)};
  }).filter(r=>!r.w.identityExcluded);
 }
 function filter(rows,{q='',scope='all',kind='',y=''}={}){
+ const query=searchQuery(q);
  return rows.flatMap(row=>{
   if((kind&&row.type!==kind)||(y&&row.year!==y))return [];
-  if(!n(q))return [{...row,matchedTracks:row.tracks,trackOnly:false}];
-  const releaseMatch=scope!=='song'&&matches(row.parts,q);
-  const matched=scope==='release'?[]:row.tracks.filter(t=>matches(t.parts,q));
+  if(!query.text)return [{...row,matchedTracks:row.tracks,trackOnly:false}];
+  const releaseMatch=scope!=='song'&&matches(row.search??indexed(row.parts),query);
+  const matched=scope==='release'?[]:row.tracks.filter(t=>matches(t.search??indexed(t.parts),query));
   if(!releaseMatch&&!matched.length)return [];
   return [{...row,matchedTracks:releaseMatch?row.tracks:matched,trackOnly:!releaseMatch}];
  });
@@ -40,7 +39,13 @@ function ordered(rows,order='asc'){
  const valid=r=>/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(r.w.date??'');
  return [...rows].sort((a,b)=>{const av=valid(a),bv=valid(b);if(av!==bv)return av?-1:1;return (av?(order==='desc'?-1:1)*a.w.date.localeCompare(b.w.date):0)||a.i-b.i;});
 }
-window.TracklineReleaseSearch={prepare,filter,ordered};
+const PAGE_SIZE=24;
+function pageSlice(rows,page=0,size=PAGE_SIZE){
+ const pages=Math.max(1,Math.ceil(rows.length/size));
+ const index=Math.min(pages-1,Math.max(0,Math.floor(page)||0));
+ return {pages,index,rows:rows.slice(index*size,(index+1)*size)};
+}
+window.TracklineReleaseSearch={prepare,filter,ordered,pageSlice};
 const area=document.querySelector('#artist-releases'),name=area?.dataset.catalog;
 if(!area||!name||!/^[a-z0-9-]+$/.test(name))return;
 const opt=(value,title)=>'<option value="'+e(value)+'">'+e(title)+'</option>';
@@ -82,8 +87,12 @@ fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Er
  '<label>排列顺序<select id="release-sort">'+opt('asc','从早到晚')+opt('desc','从新到旧')+'</select></label>'+
  '<label class="release-filter-jump">快速定位发行<select id="release-jump"><option value="">选择一份发行</option></select></label>'+
  '<button type="button" id="release-clear">清除筛选</button></div>'+
- '<p id="release-result-count" class="muted" role="status" aria-live="polite"></p><div id="release-results"></div>';
+ '<p id="release-result-count" class="muted" role="status" aria-live="polite"></p><div id="release-results"></div><div role="navigation" id="release-pages" aria-label="发行结果分页" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem;padding:.5rem 0" hidden><button type="button" id="release-prev">上一页</button><span id="release-page-number" aria-live="polite"></span><button type="button" id="release-next">下一页</button></div>';
  const q=area.querySelector('#release-query'),scope=area.querySelector('#release-scope'),kind=area.querySelector('#release-kind'),y=area.querySelector('#release-year'),sort=area.querySelector('#release-sort'),jump=area.querySelector('#release-jump'),status=area.querySelector('#release-result-count'),results=area.querySelector('#release-results');
+ const pages=area.querySelector('#release-pages'),prev=area.querySelector('#release-prev'),next=area.querySelector('#release-next'),pageNumber=area.querySelector('#release-page-number');
+ // Preserve all matches in memory and all jump options; mount only the current result page.
+ const asc=ordered(rows,'asc'),desc=ordered(rows,'desc');
+ let filtered=[],page=0,lastOpts='',searching=false;
  function trackList(items,url){
   const discs=new Map();
   for(const x of items){const d=Number.isInteger(x.t.disc)&&x.t.disc>0?x.t.disc:1;if(!discs.has(d))discs.set(d,[]);discs.get(d).push(x);}
@@ -92,25 +101,39 @@ fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Er
  let pendingDetails=new Map();
  function populate(el){const data=pendingDetails.get(el.id);if(!data)return;const target=el.querySelector("[data-release-tracks]");if(target){target.innerHTML=trackList(data.tracks,data.url);pendingDetails.delete(el.id);}}
  results.addEventListener("toggle",ev=>{if(ev.target.open)populate(ev.target)},true);
- function render(){
+ function renderPage(){
   pendingDetails=new Map();
-  const opts={q:q.value,scope:scope.value,kind:kind.value,y:y.value};
-  const filtered=ordered(filter(rows,opts),sort.value);
-  const searching=!!n(opts.q), count=filtered.reduce((a,r)=>a+r.matchedTracks.length,0);
-  status.textContent='显示 '+filtered.length+' / '+rows.length+' 份发行 · '+count+' 条'+(searching?'显示曲目':'曲目')+(searching?'（搜索命中所属发行或曲目）':'');
-  jump.innerHTML=opt('','选择一份发行')+filtered.map(({w,i})=>opt(i,w.title+' · '+(w.date??'日期待核')+' · '+label(type(w)))).join('');
-  jump.disabled=!filtered.length;
-  results.innerHTML=filtered.length?filtered.map(({w,i,tracks,matchedTracks,trackOnly})=>{
+  const part=pageSlice(filtered,page);page=part.index;
+  pages.hidden=part.pages<=1;pages.style.display=part.pages<=1?'none':'flex';
+  pageNumber.textContent='第 '+(page+1)+' / '+part.pages+' 页';
+  prev.disabled=page===0;next.disabled=page+1>=part.pages;
+  results.innerHTML=filtered.length?part.rows.map(({w,i,tracks,matchedTracks,trackOnly})=>{
    const url='../release.html?artist='+encodeURIComponent(name)+'&amp;id='+encodeURIComponent(w.routeId||i);
-   if(w.identityPending)return '<details class="panel details release-entry"><summary><strong>'+e(w.title)+'</strong> <span class="badge">归属待核</span></summary><p>'+e(w.identityNote)+'</p><p><a href="'+url+'">查看待核版本及出处</a></p></details>';
+   if(w.identityPending)return '<details class="panel details release-entry" id="release-entry-'+i+'"><summary><strong>'+e(w.title)+'</strong> <span class="badge">归属待核</span></summary><p>'+e(w.identityNote)+'</p><p><a href="'+url+'">查看待核版本及出处</a></p></details>';
    if(!trackOnly)pendingDetails.set('release-entry-'+i,{tracks:matchedTracks,url});
    return '<details class="panel details release-entry" id="release-entry-'+i+'"'+(trackOnly?' open':'')+'><summary><strong>'+e(w.title)+'</strong> <span class="badge">'+e(label(type(w)))+'</span> <span class="release-meta">'+e(w.date??'日期待核')+' · '+tracks.length+(Number.isInteger(w.catalogCount)&&w.catalogCount>tracks.length?' / '+w.catalogCount+' 个曲位（部分）':' 首')+(trackOnly?'（匹配 '+matchedTracks.length+' 首）':'')+'</span></summary><h3><a href="'+url+'">'+e(w.title)+'</a></h3><p>'+e(w.credit)+(Array.isArray(w.artistParticipationPositions)?' · 完整母版，本团参与 '+w.artistParticipationPositions.length+' 首':w.full?'':' · 仅收录该艺人署名曲目')+'</p><h4>曲目'+(trackOnly?'（仅显示匹配项目）':'')+'</h4>'+(trackOnly?trackList(matchedTracks,url):'<div data-release-tracks></div>')+(trackOnly&&matchedTracks.length<tracks.length?'<p class="muted"><a href="'+url+'">查看所属发行的完整曲目</a></p>':'')+(w.rights?.name?'<p class="muted">录音版权署名：'+e(w.rights.name)+'</p>':'')+'</details>';
   }).join(''):'<p class="muted">没有匹配项。试试其他名称、别名，或清除筛选。</p>';
  }
- q.addEventListener('input',render);
+ function render(){
+  const opts={q:q.value,scope:scope.value,kind:kind.value,y:y.value};
+  const signature=JSON.stringify([n(opts.q),opts.scope,opts.kind,opts.y,sort.value]);
+  if(signature===lastOpts)return;lastOpts=signature;
+  page=0;filtered=filter(sort.value==='desc'?desc:asc,opts);
+  searching=!!n(opts.q);
+  const count=filtered.reduce((a,r)=>a+r.matchedTracks.length,0);
+  status.textContent='显示 '+filtered.length+' / '+rows.length+' 份发行 · '+count+' 条'+(searching?'显示曲目':'曲目')+(searching?'（搜索命中所属发行或曲目）':'');
+  jump.innerHTML=opt('','选择一份发行')+filtered.map(({w,i})=>opt(i,w.title+' · '+(w.date??'日期待核')+' · '+label(type(w)))).join('');
+  jump.disabled=!filtered.length;
+  renderPage();
+ }
+ let frame=0;
+ q.addEventListener('input',()=>{if(frame)cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{frame=0;render()})});
+ q.addEventListener('compositionend',render);
  for(const ctl of [scope,kind,y,sort])ctl.addEventListener('change',render);
  area.querySelector('#release-clear').addEventListener('click',()=>{q.value='';scope.value='all';kind.value='';y.value='';sort.value='asc';render();q.focus()});
- jump.addEventListener('change',()=>{if(!/^\d+$/.test(jump.value))return;const target=area.querySelector('#release-entry-'+jump.value);if(!target)return;target.open=true;populate(target);target.scrollIntoView({block:'start',behavior:'auto'});target.querySelector('summary')?.focus({preventScroll:true})});
+ prev.addEventListener('click',()=>{page--;renderPage();results.scrollIntoView({block:'start',behavior:'auto'})});
+ next.addEventListener('click',()=>{page++;renderPage();results.scrollIntoView({block:'start',behavior:'auto'})});
+ jump.addEventListener('change',()=>{if(!/^\d+$/.test(jump.value))return;const index=filtered.findIndex(r=>r.i===Number(jump.value));if(index<0)return;const selected=Math.floor(index/PAGE_SIZE);if(selected!==page){page=selected;renderPage();}const target=area.querySelector('#release-entry-'+jump.value);if(!target)return;target.open=true;populate(target);target.scrollIntoView({block:'start',behavior:'auto'});target.querySelector('summary')?.focus({preventScroll:true})});
  render();
 }).catch(()=>{area.innerHTML='<h2>发行与曲目</h2><p>发行资料暂时读取失败，请刷新后重试。</p>'});
 })();

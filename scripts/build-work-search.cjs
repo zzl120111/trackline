@@ -37,6 +37,7 @@ const index=buildWorkIndex(paths,p=>fs.readFileSync(path.join(root,p),'utf8'));
 if(!index.length)throw new Error('No indexed work records');
 fs.writeFileSync(path.join(root,'artists','work-index.json'),JSON.stringify(index)+'\n');
 console.log('Indexed '+index.length+' verified work routes.');
+require('./build-directory-meta.cjs').build(root);
 // Only the staged Pages artifact needs a new shared-script URL, preventing stale browser cache.
 // Leave source HTML unchanged when catalog jobs build indexes in their worktrees.
-if(path.basename(path.resolve(root))==='public'){require('./build-genre-shards.cjs').build(root);console.log('Holiday brand cache version:',require('./build-holiday-cache.cjs').refresh(root));}
+if(path.basename(path.resolve(root))==='public'){require('./build-genre-shards.cjs').build(root);console.log('Profile metadata shards:',require('./build-profile-meta-shards.cjs').build(root));console.log('Holiday brand cache version:',require('./build-holiday-cache.cjs').refresh(root));}

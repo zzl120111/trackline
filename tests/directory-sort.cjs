@@ -7,7 +7,7 @@ const node=id=>{if(!nodes.has(id))nodes.set(id,{value:'',options:options.slice()
 const fire=(id,ev,x={})=>callbacks.get(id+':'+ev)?.(x);
 const flush=()=>{for(const [id,fn] of [...timers]){timers.delete(id);fn();}};
 const ctx=vm.createContext({window:{},document:{querySelector:node},history:{replaceState(_,__,u){href=u}},location:{search:''},URLSearchParams,setTimeout:cb=>{const id=++seq;timers.set(id,cb);return id},clearTimeout:id=>timers.delete(id),fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve(JSON.parse(read('artists/work-index.json')))})});
-for(const f of ['artists/catalog.js','artists/member-search.js','metadata-data.js','artists/search-pinyin.js','artists/search.js','artists/work-search.js','artists/index.js'])vm.runInContext(read(f),ctx);
+for(const f of ['artists/catalog.js','artists/member-search.js','metadata-data.js','artists/search-pinyin.js','artists/search.js','artists/work-search.js','artists/directory-sort.js','artists/index.js'])vm.runInContext(read(f),ctx);
 const S=ctx.window.TracklineDirectorySort,A=ctx.window.TracklineArtistSearch;const rows=A.prepare(ctx.window.ArtistIndex,ctx.window.TracklineMemberSearch,ctx.window.TracklineMetaData.artists);S.attach(rows,ctx.window.TracklineMetaData.artists);
 const test=[{name:'Z'},{name:'9Muses'},{name:'+Unit'},{name:'小明'},{name:'A'},{name:'방탄',aliases:['Bangtan']},{name:'2AM'},{name:'(G)'}];
 assert.equal(S.ordered(test,'alpha',false).map(x=>x.name).join('|'),'A|방탄|小明|Z|2AM|9Muses|(G)|+Unit');

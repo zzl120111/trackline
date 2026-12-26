@@ -39,26 +39,32 @@ window.TracklineArtistSearch=(()=>{
   return r.filter(x=>x.key);
  }
  function prepare(artists,members,meta={}){
+  // Repeated stage names, aliases and member variants share normalization
+  // work. The preparation cache is discarded before any user query.
+  const normalized=new Map(),compacted=new Map(),pinyins=new Map(),folds=new Map();
+  const memo=(map,fn,v)=>{if(!map.has(v))map.set(v,fn(v));return map.get(v);};
+  const n=v=>memo(normalized,normal,v),c=v=>memo(compacted,x=>n(x).replace(/[^\p{L}\p{N}]/gu,''),v);
+  const py=v=>memo(pinyins,x=>window.TracklinePinyin?.(x)??[],v),fold=v=>memo(folds,window.TracklineHanFold??(x=>x),v);
   const basic=artists.filter(x=>/^artist-[a-z0-9-]+$/.test(x.id)).map(x=>({...x,name:decode(x.name),scope:'artist',aliases:[...new Set([x.name,...(names[x.id]??[]),...(Array.isArray(x.aliases)?x.aliases:[]),...(x.find??'').split(/[\/／、]/).map(x=>x.trim())].filter(Boolean))]}));
   const personal=members.filter(([id])=>/^[a-z0-9-]+$/.test(id)).map(([id,name,native,group,aliases])=>({id:'member-'+id,name:decode(name),status:'成员档案',meta:group,group,scope:'member',aliases:[name,native,...aliases].filter(Boolean)}));
   return [...basic,...personal].map(row=>{
    const explicit=[row.name,...(row.scope==='member'?row.aliases:row.aliases.filter(x=>!(x??'').includes(' '))),...(names[row.id]??[])];
-   const alias=[...row.aliases,...row.aliases.flatMap(s=>normal(s).match(/[가-힣]+|\p{Script=Han}+/gu)??[])];
-   const focused=[...new Set([...explicit,...alias.flatMap(s=>normal(s).match(/[가-힣]+|\p{Script=Han}+/gu)??[])])];
-   const variants=[...new Set(alias.map(compact).filter(Boolean))];
-   const roman=[...new Set([compact(row.name),...token(row.name),...alias.map(compact)].filter(x=>/^[a-z][a-z0-9]{2,22}$/.test(x)))];
-   const initials=[...new Set(alias.filter(s=>/^[가-힣]+$/u.test(normal(s))).map(initial).filter(Boolean))];
-   const terms=token([row.name,...alias].join(' ')),group=compact(row.group??'');
+   const alias=[...row.aliases,...row.aliases.flatMap(s=>n(s).match(/[가-힣]+|\p{Script=Han}+/gu)??[])];
+   const focused=[...new Set([...explicit,...alias.flatMap(s=>n(s).match(/[가-힣]+|\p{Script=Han}+/gu)??[])])];
+   const variants=[...new Set(alias.map(c).filter(Boolean))];
+   const roman=[...new Set([c(row.name),...token(row.name),...alias.map(c)].filter(x=>/^[a-z][a-z0-9]{2,22}$/.test(x)))];
+   const initials=[...new Set(alias.filter(s=>/^[가-힣]+$/u.test(n(s))).map(initial).filter(Boolean))];
+   const terms=token([row.name,...alias].join(' ')),group=c(row.group??'');
    const keyWords=new Map();
-   for(const term of [row.name,...alias,...alias.flatMap(s=>normal(s).match(/\p{Script=Han}{2,}/gu)??[])]){
-    const key=compact(term);if(key&&!keyWords.has(key))keyWords.set(key,term);
+   for(const term of [row.name,...alias,...alias.flatMap(s=>n(s).match(/\p{Script=Han}{2,}/gu)??[])]){
+    const key=c(term);if(key&&!keyWords.has(key))keyWords.set(key,term);
    }
    const keys=[...keyWords.keys()].filter(k=>k.length>=2&&!/^\d+$/.test(k)).sort((a,b)=>b.length-a.length);
    const named=related(meta,row.id);
-   const simple=[...new Map([...focused.map(term=>({term,key:compact(term),label:'名称或别名'})),...named].filter(x=>x.key).map(x=>[x.key,x])).values()];
-   const pinyin=simple.flatMap(x=>(window.TracklinePinyin?.(x.key)??[]).filter(v=>v.length>=2).map(v=>({term:x.term,key:v,label:'拼音'})));
-   const hanFold=window.TracklineHanFold??(x=>x);for(const x of simple)x.fold=hanFold(x.key);
-   return {...row,keys,keyWords,simple,pinyin,related:named,main:compact(row.name),variants,roman,initials,terms,group};
+   const simple=[...new Map([...focused.map(term=>({term,key:c(term),label:'名称或别名'})),...named].filter(x=>x.key).map(x=>[x.key,x])).values()];
+   const pinyin=simple.flatMap(x=>py(x.key).filter(v=>v.length>=2).map(v=>({term:x.term,key:v,label:'拼音'})));
+   for(const x of simple)x.fold=fold(x.key);
+   return {...row,keys,keyWords,simple,pinyin,related:named,main:c(row.name),variants,roman,initials,terms,group};
   });
  }
  function search(rows,raw,{generation='',scope=''}={}){
