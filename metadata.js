@@ -236,7 +236,11 @@ if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
  }).catch(()=>{});
 }
 
- if(root&&key&&db.artists){const x=has(db.artists,key);if(x){const q=root.querySelector('section');if(q){
+ if(root&&key&&db.artists){const record=has(db.artists,key);if(record){
+ const individualPhoto=p=>p&&p.contextOnly!==true&&p.sharedGroupPhoto!==true&&p.fullGroupPortrait!==true&&p.personalPortrait!==false&&!/非个人肖像|团体合照|成员合照|多人合照/.test(String(p.alt??''));
+ // A member gallery is never a fallback for a group image. Archived context stays in the source record, not the rendered gallery.
+ const x=key.startsWith('member-')?{...record,photo:individualPhoto(record.photo)?record.photo:null,photos:(record.photos??[]).filter(individualPhoto)}:record;
+ const q=root.querySelector('section');if(q){
   if(typeof document.createElement==='function'&&root.children&&q.after)mergeProfile(root,x);
   else { // Minimal non-DOM compatibility for archived render tests.
    const existing=Array.from(root.querySelectorAll?.('dt')??[]).map(dt=>{const dd=dt.nextElementSibling;if(!dd||dd.tagName!=='DD')return null;return [dt.textContent.trim(),dd.textContent.trim().replace(/\s*·\s*出处\s*$/,'').trim(),Array.from(dd.querySelectorAll('a[href]')).map(a=>a.href)]}).filter(Boolean);

@@ -76,6 +76,15 @@ def counts(root):
  rp=rt=full=pc=tc=explicit=verified_genre=platform_genre=style_genre=identity_pending=video_views=video_positions=0
  source_mother_views=source_mother_positions=source_only_views=source_only_positions=artist_audio_views=artist_audio_exact=release_high_covers=0
  genres=parse_javascript(root/'song-genres-data.js') if (root/'song-genres-data.js').exists() else {}
+ overrides=root/'song-genre-overrides.json'
+ if overrides.exists():
+  o=json.loads(overrides.read_text())
+  if o.get('schema')!='trackline-genre-overrides.v1':raise ValueError('Invalid genre override schema')
+  for k,c in o.get('tracks',{}).items():
+   target=genres.get('records',{}).get(c.get('to'),{})
+   if genres.get('tracks',{}).get(k)==c.get('to'):continue
+   if genres.get('tracks',{}).get(k)!=c.get('from') or target.get('kind','specific') not in ('specific','specific-style') or not str(target.get('source','')).startswith('https://'):raise ValueError('Invalid genre override '+k)
+   genres.setdefault('tracks',{})[k]=c['to']
  def verified_genre_id(table,k):
   row=genres.get('records',{}).get(genres.get(table,{}).get(k),{})
   return isinstance(row.get('primary'),str) and bool(row['primary'].strip()) and str(row.get('source','')).startswith('https://')
@@ -117,6 +126,7 @@ def counts(root):
   paths=set();valid=set()
   for v in [rec.get('photo',{}),*(rec.get('photos') or [])]:
    if not isinstance(v,dict):continue
+   if k.startswith('member-') and (v.get('contextOnly') is True or v.get('sharedGroupPhoto') is True or v.get('fullGroupPortrait') is True or v.get('personalPortrait') is False or re.search(r'非个人肖像|团体合照|成员合照|多人合照',str(v.get('alt','')))):continue
    path=v.get('localPath')
    if not (isinstance(path,str) and re.fullmatch(r'assets/artist-photos/(?:artist|member)-[a-z0-9-]+\.(?:jpg|png|webp)',path) and (root/path).is_file() and v.get('license')):continue
    paths.add(path)

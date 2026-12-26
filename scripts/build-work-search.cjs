@@ -40,4 +40,4 @@ console.log('Indexed '+index.length+' verified work routes.');
 require('./build-directory-meta.cjs').build(root);
 // Only the staged Pages artifact needs a new shared-script URL, preventing stale browser cache.
 // Leave source HTML unchanged when catalog jobs build indexes in their worktrees.
-if(path.basename(path.resolve(root))==='public'){require('./build-genre-shards.cjs').build(root);console.log('Profile metadata shards:',require('./build-profile-meta-shards.cjs').build(root));console.log('Holiday brand cache version:',require('./build-holiday-cache.cjs').refresh(root));}
+if(path.basename(path.resolve(root))==='public'){console.log('Verified genre overrides:',require('./apply-genre-overrides.cjs').apply(root));require('./build-genre-shards.cjs').build(root);console.log('Profile metadata shards:',require('./build-profile-meta-shards.cjs').build(root));console.log('Holiday brand cache version:',require('./build-holiday-cache.cjs').refresh(root));}
