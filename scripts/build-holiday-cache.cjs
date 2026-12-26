@@ -1,8 +1,14 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const VERSION='20261227-inknav3';
+// Only exact authored eyebrow labels are translated; content, official titles and
+// search aliases never enter this map. The generated public HTML is localized.
+const EYEBROW_ZH=Object.freeze({'MEMBER PROFILE':'成员档案','ARTIST FILE':'艺人档案','ARTIST DIRECTORY':'艺人目录','MUSIC PROJECT':'音乐企划','LABEL DIRECTORY':'厂牌目录','WISH POOL · COMMUNITY FEEDBACK':'许愿池 · 用户反馈','THE BRIEF':'新闻简报','ISSUE ARCHIVE':'历史刊期','FOLLOWING':'关注动态','DAILY MUSIC DESK':'每日音乐成绩','CHART DESK':'分榜','CATALOG STATUS':'资料库更新状态'});
+function localizeEyebrows(html){
+ return html.replace(/(<p\b[^>]*\bclass=["']eyebrow["'][^>]*>)([^<]*)(<\/p>)/g,(all,start,label,end)=>Object.hasOwn(EYEBROW_ZH,label.trim())?start+EYEBROW_ZH[label.trim()]+end:all);
+}
 function refreshHtml(html,assets={}){
- let revised=html.replace(/由\s*ChatGPT\s*制作/g,'由 ChatGPT Dot 制作').replace(/(route-guard\.js\?v=)[^"'&\s<>]+/g, '$1'+VERSION);
+ let revised=localizeEyebrows(html).replace(/由\s*ChatGPT\s*制作/g,'由 ChatGPT Dot 制作').replace(/(route-guard\.js\?v=)[^"'&\s<>]+/g, '$1'+VERSION);
  return revised.replace(/((?:src|href)=["'])([^"']+)(["'])/g,(all,start,value,end)=>{
   const [preFragment,fragment]=value.split('#',2),[raw,query='']=preFragment.split('?'),name=raw.split('/').pop(),hash=assets[name];
   // Calendar navigation uses the current data/content version, never an old fixed date.

@@ -35,7 +35,7 @@ function versionInfo(track,compact=false){
 function trackList(tracks){
  const discs=new Map();
  tracks.forEach((r,n)=>{const disc=Number.isInteger(r.disc)&&r.disc>0?r.disc:1;if(!discs.has(disc))discs.set(disc,[]);discs.get(disc).push({r,n});});
- return [...discs].sort((a,b)=>a[0]-b[0]).map(([disc,items])=>(discs.size>1?'<h3>Disc '+disc+'</h3>':'')+'<ol>'+items.sort((a,b)=>(Number(a.r.number)||a.n+1)-(Number(b.r.number)||b.n+1)||a.n-b.n).map(({r,n})=>'<li value="'+(Number.isInteger(r.number)&&r.number>0?r.number:n+1)+'"><a href="'+esc(href)+'&amp;track='+r.routeId+'">'+esc(r.title)+'</a>'+(r.credit?' · '+creditLink(r.credit,n):'')+(contributors(r)?' · '+contributors(r):'')+versionInfo(r,true)+'</li>').join('')+'</ol>').join('');
+ return [...discs].sort((a,b)=>a[0]-b[0]).map(([disc,items])=>(discs.size>1?'<h3>第'+disc+'碟</h3>':'')+'<ol>'+items.sort((a,b)=>(Number(a.r.number)||a.n+1)-(Number(b.r.number)||b.n+1)||a.n-b.n).map(({r,n})=>'<li value="'+(Number.isInteger(r.number)&&r.number>0?r.number:n+1)+'"><a href="'+esc(href)+'&amp;track='+r.routeId+'">'+esc(r.title)+'</a>'+(r.credit?' · '+creditLink(r.credit,n):'')+(contributors(r)?' · '+contributors(r):'')+versionInfo(r,true)+'</li>').join('')+'</ol>').join('');
 }
 function fail(){root.innerHTML='<p>没有找到这份发行资料。</p><a href="artists/">返回艺人目录</a>'}
 if(!/^[a-z0-9-]+$/.test(key)){fail();return}
@@ -77,7 +77,7 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  if(q.get('credit')==='1'){
   const selected=window.TracklineCreditParts?.chosen(selectedCredit,q.get('contributor'))??(q.get('contributor')?null:selectedCredit);if(!selected){fail();return;}
   document.title=selected+' · 作品署名 · 音序｜由 ChatGPT Dot 制作';
-  root.innerHTML='<p class="eyebrow">RELEASE CREDIT</p><h1>'+esc(selected)+'</h1><p>该署名尚未独立核实艺人身份。原始署名：'+creditLink(selectedCredit,track?ti:null)+'</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(self)+'">返回'+esc(title)+'</a>'+(track?' · <a href="'+esc(href)+'">所属发行：'+esc(x.title)+'</a>':'')+'</p><p>'+out(track?.url||x.source,'核对原始资料')+'</p>';return;
+  root.innerHTML='<p class="eyebrow">发行署名</p><h1>'+esc(selected)+'</h1><p>该署名尚未独立核实艺人身份。原始署名：'+creditLink(selectedCredit,track?ti:null)+'</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(self)+'">返回'+esc(title)+'</a>'+(track?' · <a href="'+esc(href)+'">所属发行：'+esc(x.title)+'</a>':'')+'</p><p>'+out(track?.url||x.source,'核对原始资料')+'</p>';return;
  }
  const count=x.tracks.length,expected=x.catalogCount,proof=Number.isInteger(expected)&&expected>0&&out(x.catalogCountSource,'曲位总数出处');
  const status=proof?(count===expected?'对应发行来源曲位 '+count+'/'+expected+'（数量一致）':'本站列录 '+count+'/'+expected+' 个曲位（部分收录）'):'本站列录 '+count+' 个曲位 · 该发行总曲位数待核';
@@ -85,10 +85,10 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  const alt=x.alternateFullEditionEvidence,alternateLink=alt&&alt.sameEditionVerified===false&&/^[a-z0-9-]+$/.test(alt.artist??'')&&eid(alt.routeId)&&Number.isInteger(alt.catalogCount)&&out(alt.source,'另一平台来源')?'<p><a href="release.html?artist='+encodeURIComponent(alt.artist)+'&amp;id='+encodeURIComponent(alt.routeId)+'">查看另一平台完整来源（'+esc(alt.catalogCount)+'个曲位）</a> · '+esc(alt.title)+' · '+esc(alt.note??'未核为同版，不计原版完整率')+'</p>':'';
  const evidence='<p class="muted" aria-label="发行版本核验状态">'+esc(status)+(proof?' · '+proof:'')+(x.editionNote?' · '+esc(x.editionNote):'')+'</p>'+fullLink+alternateLink;
  const norm=s=>String(s??'').normalize('NFKC').toLowerCase().trim(), ambiguous=d.releases.filter(r=>norm(r.title)===norm(x.title)).length>1;
- root.innerHTML='<p class="eyebrow">'+(track?'TRACK':'RELEASE')+'</p><h1>'+esc(title)+'</h1><p>'+(sourceCreditOnly?creditLink(d.artist):'<a href="artists/'+profileId+'.html">'+esc(d.artist)+'</a>')+' · '+esc(window.TracklineReleaseTypes?.[x.type]??'类型待核')+' · '+esc(x.date??'日期待核')+' · 发行署名：'+creditLink(x.credit)+'</p>'+
+ root.innerHTML='<p class="eyebrow">'+(track?'歌曲':'发行')+'</p><h1>'+esc(title)+'</h1><p>'+(sourceCreditOnly?creditLink(d.artist):'<a href="artists/'+profileId+'.html">'+esc(d.artist)+'</a>')+' · '+esc(window.TracklineReleaseTypes?.[x.type]??'类型待核')+' · '+esc(x.date??'日期待核')+' · 发行署名：'+creditLink(x.credit)+'</p>'+
  evidence+(window.TracklineMeta?.release(key,x.title,track?.title,{release:x,track,ambiguous})??'')+
  (window.TracklineWorkIntro?.release(key,x,track,ti,window.TracklineReleaseTypes,esc,out)??'')+(track?'<div class="panel details" data-trackline-genre><h2>曲风</h2><p class="muted">正在读取曲风资料…</p></div>'+lyricsReference(track)+versionInfo(track):'')+
- (track?'<p>Disc '+esc(track.disc??1)+' · 曲目 '+esc(track.number??(ti+1))+' · 曲目署名：'+creditLink(track.credit||x.credit,ti)+'</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(href)+'">'+esc(x.title)+'</a>'+(track.url?' · '+out(track.url,track.sourceLinkNote?'对应曲目来源（另一平台）':'原曲目页面'):'')+(track.alternateTrackEvidence?.sameEditionVerified===false&&out(track.alternateTrackEvidence.url,'另一平台对应曲目')?' · '+out(track.alternateTrackEvidence.url,'另一平台对应曲目（版次待核）'):'')+'</p>':'<p>'+(x.full?'该发行版本的曲目表':'仅列该艺人署名的曲目，不是整张唱片')+'</p>'+trackList(x.tracks))+
+ (track?'<p>第'+esc(track.disc??1)+'碟 · 曲目 '+esc(track.number??(ti+1))+' · 曲目署名：'+creditLink(track.credit||x.credit,ti)+'</p>'+(contributors(track)?'<p>'+contributors(track)+'</p>':'')+'<p><a href="'+esc(href)+'">'+esc(x.title)+'</a>'+(track.url?' · '+out(track.url,track.sourceLinkNote?'对应曲目来源（另一平台）':'原曲目页面'):'')+(track.alternateTrackEvidence?.sameEditionVerified===false&&out(track.alternateTrackEvidence.url,'另一平台对应曲目')?' · '+out(track.alternateTrackEvidence.url,'另一平台对应曲目（版次待核）'):'')+'</p>':'<p>'+(x.full?'该发行版本的曲目表':'仅列该艺人署名的曲目，不是整张唱片')+'</p>'+trackList(x.tracks))+
  (x.typeSource?'<p>'+out(x.typeSource,'发行类型出处')+'</p>':'')+
  (x.releaseLabel?.name?'<p>发行厂牌／企划：'+esc(x.releaseLabel.name)+(x.releaseLabel.source?' · '+out(x.releaseLabel.source,'出处'):'')+'</p>':'')+
  (x.distributor?.name?'<p>发行商／分销方：'+esc(x.distributor.name)+(x.distributor.source?' · '+out(x.distributor.source,'出处'):'')+'</p>':'')+

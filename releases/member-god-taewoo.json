@@ -206,16 +206,27 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a7b48451bcabfb647bcee1d0",
-        "title": "T-VIRUS",
         "source": "https://open.spotify.com/album/0mb4NZoWTLUlkrMKmieekh",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "url": "https://i.scdn.co/image/ab67616d0000b273a7b48451bcabfb647bcee1d0",
+        "w": 400,
+        "h": 400,
+        "title": "T-VIRUS",
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。旧图实际300×300；封面一致性MAE 0.51，原图对旧图放大残差1.94。"
       },
       "editionNote": "；同日期、同顺序的Spotify／Apple不同文本或语种标签合并引用，不重复计算同版。",
       "catalogCount": 6,
-      "catalogCountSource": "https://open.spotify.com/album/0mb4NZoWTLUlkrMKmieekh"
+      "catalogCountSource": "https://open.spotify.com/album/0mb4NZoWTLUlkrMKmieekh",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a7b48451bcabfb647bcee1d0",
+          "title": "T-VIRUS",
+          "source": "https://open.spotify.com/album/0mb4NZoWTLUlkrMKmieekh",
+          "w": 300,
+          "h": 300,
+          "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        }
+      ]
     },
     {
       "title": "Love Snow (feat. Droplet Slrhyme & Slime)",

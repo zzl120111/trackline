@@ -32,7 +32,7 @@ if(kind==='credit'&&!id&&!name&&sourceSong&&sourceSong.length<=128&&/^(?:[a-f0-9
    if(!rows.length)return '';
    return '<div class="panel board"><h2>'+esc(t.name)+'</h2><p>'+esc(t.period??date)+'</p><ol>'+rows.map(r=>'<li value="'+(Number.isSafeInteger(r.rank)&&r.rank>0?r.rank:1)+'">'+(r.sid?'<a href="song.html?id='+encodeURIComponent(r.sid)+'">'+esc(r.title)+'</a>':esc(r.title))+'</li>').join('')+'</ol></div>';
   }).filter(Boolean);
-  if(!blocks.length)throw Error('name');const selected=selectedCredit(name);document.title=selected+' · 原榜署名 · 音序｜由 ChatGPT Dot 制作';host.innerHTML='<p class="eyebrow">ARTIST CREDIT</p><h1>'+esc(selected)+'</h1><p>原始署名：'+esc(name)+' · '+esc(date)+' 刊 · 平台原始署名；不拆分合作艺人，不据此认定同名者。</p>'+blocks.join('')+'<a href="charts.html">返回分榜</a>';
+  if(!blocks.length)throw Error('name');const selected=selectedCredit(name);document.title=selected+' · 原榜署名 · 音序｜由 ChatGPT Dot 制作';host.innerHTML='<p class="eyebrow">艺人署名</p><h1>'+esc(selected)+'</h1><p>原始署名：'+esc(name)+' · '+esc(date)+' 刊 · 平台原始署名；不拆分合作艺人，不据此认定同名者。</p>'+blocks.join('')+'<a href="charts.html">返回分榜</a>';
  }).catch(()=>{host.innerHTML='<p>这份刊期没有可核对的同名署名。<a href="charts.html">返回分榜</a></p>'});
 }else if(!['song','credit','album'].includes(kind)||!(/^[a-f0-9]{12,40}$/.test(id)||/^[a-z0-9]+(?:-[a-z0-9]+)+$/.test(id)&&id.length<=128))host.innerHTML='<p>没有对应的资料。<a href="charts.html">返回分榜</a></p>';
 else fetch('entities/'+kind+'-'+id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('not found');return r.json()}).then(x=>{
@@ -45,6 +45,6 @@ else fetch('entities/'+kind+'-'+id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok
  }else{
   body='<p>'+artist(x)+' · '+esc(x.date)+' · '+esc(x.count)+' 首</p><div class="panel board"><h2>发行资料</h2><p>'+esc(x.rights)+'</p><p>'+link(x.url,'原始发行页面')+'</p>'+(Object.keys(x.links).length?'<h3>本站已接通的曲目</h3><ul>'+paths(x.links,'song')+'</ul>':'<p>本站暂未接入本专辑曲目页。</p>')+'</div>';
  }
- host.innerHTML='<p class="eyebrow">'+({song:'SONG',credit:'ARTIST CREDIT',album:'ALBUM'}[kind])+'</p><h1>'+esc(displayTitle)+'</h1>'+ (window.TracklineMeta?.entity(kind,id)??'')+ (kind==='credit'?'':(window.TracklineWorkIntro?.entity(kind,id,x,esc,link)??''))+(kind==='song'?'<div class="panel details" data-trackline-genre><h2>曲风</h2><p class="muted">正在读取曲风资料…</p></div>':'') +body;
+ host.innerHTML='<p class="eyebrow">'+({song:'歌曲',credit:'艺人署名',album:'专辑'}[kind])+'</p><h1>'+esc(displayTitle)+'</h1>'+ (window.TracklineMeta?.entity(kind,id)??'')+ (kind==='credit'?'':(window.TracklineWorkIntro?.entity(kind,id,x,esc,link)??''))+(kind==='song'?'<div class="panel details" data-trackline-genre><h2>曲风</h2><p class="muted">正在读取曲风资料…</p></div>':'') +body;
  if(kind==='song')window.TracklineWorkIntro?.drawGenre?.(host,id,'song',esc,link);
 }).catch(()=>{host.innerHTML='<p>暂时读取不到这份资料。<a href="charts.html">返回分榜</a></p>'});

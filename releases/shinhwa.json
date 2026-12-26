@@ -1891,14 +1891,25 @@
           "number": 3,
           "disc": 1,
           "credit": "SHINHWA",
-          "url": "https://music.bugs.co.kr/album/8005116",
-          "routeId": "t0f383cad9c55b9dda7b8"
+          "url": "https://music.bugs.co.kr/track/80066604",
+          "routeId": "t0f383cad9c55b9dda7b8",
+          "previousSourceUrls": [
+            "https://music.bugs.co.kr/album/8005116"
+          ],
+          "directUrlSource": "https://music.bugs.co.kr/album/8005116"
         }
       ],
       "editionNote": "已核实指定版共14首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。",
       "routeId": "e0a95017f1974e7fc8192",
       "catalogCount": 14,
-      "catalogCountSource": "https://music.bugs.co.kr/album/8005116"
+      "catalogCountSource": "https://music.bugs.co.kr/album/8005116",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-8005116",
+        "routeId": "e707eadb0788676416f56",
+        "title": "백한번째 프로포즈 (한·중·일 합작드라마)",
+        "source": "https://music.bugs.co.kr/album/8005116",
+        "catalogCount": 14
+      }
     },
     {
       "title": "Hey, Dude!",
@@ -3017,15 +3028,26 @@
       "routeId": "e3de233ea44dace665450",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d3dfa225fdb843435b62a065",
         "source": "https://open.spotify.com/album/1Eg2lMay18cPFMHX6yZWRo",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d3dfa225fdb843435b62a065",
+        "w": 432,
+        "h": 640,
         "title": "SHINHWA 9th",
-        "w": 202,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。旧图实际202×300；封面一致性MAE 0.47，原图对旧图放大残差4.97。"
       },
       "catalogCount": 10,
-      "catalogCountSource": "https://open.spotify.com/embed/album/1Eg2lMay18cPFMHX6yZWRo"
+      "catalogCountSource": "https://open.spotify.com/embed/album/1Eg2lMay18cPFMHX6yZWRo",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d3dfa225fdb843435b62a065",
+          "source": "https://open.spotify.com/album/1Eg2lMay18cPFMHX6yZWRo",
+          "title": "SHINHWA 9th",
+          "w": 202,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "SHINHWA 9th (White Edition)",
