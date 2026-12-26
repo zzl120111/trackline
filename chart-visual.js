@@ -15,7 +15,7 @@
     const signed = new Map(), changes = [0,0,0,0,0,0];
     const base = chart.rows.filter(r => goodRank(r.rank));
     const ranked = rows.filter(r => goodRank(r.rank));
-    const validMovement = chart.movement === true && (chart.referenceOnly !== true || chart.rows.some(r=>r.raw_movement && (Number.isSafeInteger(r.delta)||r.movement||r.officialDirection))); 
+    const validMovement = chart.provisionalActual !== true && chart.movement === true && (chart.referenceOnly !== true || chart.rows.some(r=>r.raw_movement && (Number.isSafeInteger(r.delta)||r.movement||r.officialDirection))); 
     let anonymous = 0;
     for (const r of ranked) {
       const raw = String(r.artist ?? '').trim(), who=window.TracklineChartIdentity?.resolve(r), name=who?.name??raw, id=who?.key??raw.normalize('NFKC').toLowerCase().replace(/\s+/g,' ');
@@ -53,7 +53,7 @@
     return '<figure class="tv-heat" style="--tv-n:'+bins.length+'"><figcaption>榜位分布</figcaption><p class="tv-note">每格是该署名落在对应名次区间的席数。</p><div class="tv-key" aria-label="颜色深浅代表席数">'+['0','1','2–3','4+'].map((x,i)=>'<span><i aria-hidden="true" class="tv-l'+i+'"></i>'+x+' 席</span>').join('')+'</div><div class="tv-cells tv-bins" aria-hidden="true">'+bins.map(heading).join('')+'</div><ol>'+heat+'</ol><details class="tv-exact"><summary>查看精确名次（'+artists.length+' 组）</summary><ul>'+details+'</ul></details></figure>';
   }
   function render(chart, rows, date) {
-    const v = model(chart, rows), name=esc(chart.name), more=chart.referenceOnly ? ' · 参考榜' : '';
+    const v = model(chart, rows), name=esc(chart.name), more=chart.provisionalActual===true ? ' · 暂定实际（参考快照）' : chart.referenceOnly ? ' · 参考榜' : '';
     const begin='<section class="tviz" aria-label="'+name+'榜位图表"><header><h3>'+name+' · 榜位图表</h3><p>刊期 '+esc(date)+' · '+esc(chart.period ?? chart.chartDate ?? '平台统计期未注明')+more+'</p></header>';
     if (!v.ranked) return begin+'<p>'+(!chart.rows.length?'本榜尚无已收录榜位。':'当前筛选没有可绘制的榜位。')+'</p></section>';
     const show=v.artists.slice(0,8);
@@ -64,7 +64,7 @@
     let change='<p class="tv-foot">本榜未提供已核实的同口径升降，不绘制涨跌。</p>';
     if(v.validMovement) {
       const peak=Math.max(1,...v.changes);
-      change='<figure><figcaption>榜位变动 · '+(chart.referenceOnly?'参考来源口径（非正式）':'按原榜口径')+'</figcaption><ul>'+v.changes.map((n,i)=>'<li><div class="tv-label"><span>'+categories[i]+'</span><span>'+n+' 席</span></div><div class="tv-track" aria-hidden="true"><i style="width:'+(100*n/peak).toFixed(2)+'%"></i></div></li>').join('')+'</ul></figure>';
+      change='<figure><figcaption>榜位变动 · '+(chart.provisionalActual===true?'参考快照口径（暂定非正式）':chart.referenceOnly?'参考来源口径（非正式）':'按原榜口径')+'</figcaption><ul>'+v.changes.map((n,i)=>'<li><div class="tv-label"><span>'+categories[i]+'</span><span>'+n+' 席</span></div><div class="tv-track" aria-hidden="true"><i style="width:'+(100*n/peak).toFixed(2)+'%"></i></div></li>').join('')+'</ul></figure>';
     }
     return begin+'<p>'+num+' · '+v.artists.length+' 组署名'+(v.anonymous?' · '+v.anonymous+' 席未署名':'')+'</p><div class="tv-grid">'+artistFigure+distribution+'</div>'+change+'</section>';
   }
