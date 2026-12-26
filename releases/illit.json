@@ -546,16 +546,18 @@
           "credit": "ILLIT",
           "disc": 1,
           "number": 1,
-          "url": "https://open.spotify.com/album/6vw2GCTaDdPhzCvgMRcIjW",
-          "routeId": "td9aeb41c16e41270b686"
+          "url": "https://open.spotify.com/track/7rDleP2IpI5dpyzEcXcAUr",
+          "routeId": "td9aeb41c16e41270b686",
+          "trackSource": "https://open.spotify.com/album/6vw2GCTaDdPhzCvgMRcIjW"
         },
         {
           "title": "Sunday Morning",
           "credit": "ILLIT",
           "disc": 1,
           "number": 2,
-          "url": "https://open.spotify.com/album/6vw2GCTaDdPhzCvgMRcIjW",
-          "routeId": "t7192a60e9cf88c824374"
+          "url": "https://open.spotify.com/track/4IwKLwKIWvIRkTM6QqoSYE",
+          "routeId": "t7192a60e9cf88c824374",
+          "trackSource": "https://open.spotify.com/album/6vw2GCTaDdPhzCvgMRcIjW"
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/i-got-your-back-single/6792947885",
@@ -590,8 +592,9 @@
           "credit": "ILLIT & HANA",
           "disc": 1,
           "number": 1,
-          "url": "https://open.spotify.com/album/5zWqyu7P02AZnAtvKKYWlR",
-          "routeId": "tfaf2e1b598e614cc1f7a"
+          "url": "https://open.spotify.com/track/5WQXbjIEvVoLazCwTaaKE7",
+          "routeId": "tfaf2e1b598e614cc1f7a",
+          "trackSource": "https://open.spotify.com/album/5zWqyu7P02AZnAtvKKYWlR"
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/i-got-your-back-korean-ver-single/6798516738",
@@ -1571,11 +1574,10 @@
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/4a/10/f44a1055-dcc0-d080-e186-ec6559cc644a/823375193111_Cover.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
-        "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
-        "source": "https://music.apple.com/us/album/iconic-by-mistake-instrumental-single/6776076719",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/4a/10/f44a1055-dcc0-d080-e186-ec6559cc644a/823375193111_Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/6776076719",
+        "w": 600,
+        "h": 600,
         "title": "ICONIC BY MISTAKE (Instrumental)"
       },
       "routeId": "eb667c38529a88695ec23"

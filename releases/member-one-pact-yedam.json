@@ -3,6 +3,33 @@
   "artistId": "member-one-pact-yedam",
   "releases": [
     {
+      "title": "LOUD 4라운드 PSY'S PICK Part.2",
+      "date": "2021-07-25",
+      "type": "project",
+      "source": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+      "full": false,
+      "credit": "Various Artists",
+      "identitySource": "https://www.genie.co.kr/detail/artistInfo?xxnm=81164317",
+      "additionalSource": "https://www.maniadb.com/album/925707",
+      "tracks": [
+        {
+          "title": "달라달라 X New Face",
+          "disc": 1,
+          "number": 3,
+          "credit": "이예담, 케이주, 장현수, 김정민",
+          "url": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+          "genre": "流行舞曲混搭",
+          "genreSource": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+          "cover": true,
+          "routeId": "ta11a7946534d56611ad1"
+        }
+      ],
+      "editionNote": "选秀合作录音，保留原始发行曲位。Bugs曲位与唱片介绍署名清晰，但发行日期字段误为节目播出前2021-02-25，日期按Maniadb 2021-07-25及SBS节目2021-07-24确认；不是个人独立整张发行。",
+      "routeId": "e09be78c03b79ee3daad1"
+    },
+    {
       "title": "ONE PACK",
       "date": "2025-07-01",
       "type": "ep",
@@ -30,6 +57,13 @@
         "w": 640,
         "h": 640,
         "note": "独立Spotify版次：艺人、完整母版曲位及日期匹配，官方封面解码；原Apple发行来源保留。"
+      },
+      "fullEditionLink": {
+        "artist": "one-pact",
+        "routeId": "e6ef0694b0910d80695b4",
+        "title": "ONE PACK",
+        "source": "https://music.apple.com/us/album/one-pack-ep/1822814356",
+        "catalogCount": 5
       }
     },
     {
@@ -60,34 +94,14 @@
         "w": 640,
         "h": 640,
         "note": "独立Spotify版次：艺人、完整母版曲位及日期匹配，官方封面解码；原Apple发行来源保留。"
+      },
+      "fullEditionLink": {
+        "artist": "one-pact",
+        "routeId": "e2588274146fdb2851154",
+        "title": "ONE FACT",
+        "source": "https://music.apple.com/us/album/one-fact/1826667215",
+        "catalogCount": 8
       }
-    },
-    {
-      "title": "LOUD 4라운드 PSY'S PICK Part.2",
-      "date": "2021-07-25",
-      "type": "project",
-      "source": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
-      "catalogCount": 3,
-      "catalogCountSource": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
-      "full": false,
-      "credit": "Various Artists",
-      "identitySource": "https://www.genie.co.kr/detail/artistInfo?xxnm=81164317",
-      "additionalSource": "https://www.maniadb.com/album/925707",
-      "tracks": [
-        {
-          "title": "달라달라 X New Face",
-          "disc": 1,
-          "number": 3,
-          "credit": "이예담, 케이주, 장현수, 김정민",
-          "url": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
-          "genre": "流行舞曲混搭",
-          "genreSource": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
-          "cover": true,
-          "routeId": "ta11a7946534d56611ad1"
-        }
-      ],
-      "editionNote": "选秀合作录音，保留原始发行曲位。Bugs曲位与唱片介绍署名清晰，但发行日期字段误为节目播出前2021-02-25，日期按Maniadb 2021-07-25及SBS节目2021-07-24确认；不是个人独立整张发行。",
-      "routeId": "e09be78c03b79ee3daad1"
     }
   ],
   "routeHistory": []

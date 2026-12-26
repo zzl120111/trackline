@@ -533,11 +533,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/e8/b0/f7e8b0cd-0311-e76d-f0df-8af00baa06b5/888272112191_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/e8/b0/f7e8b0cd-0311-e76d-f0df-8af00baa06b5/888272112191_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/love-to-hate-you-pt-1-original-soundtrack-from-the/1668045022",
-        "w": 100,
-        "h": 100,
-        "title": "Love to Hate You, Pt. 1 (Original Soundtrack from the Netflix Series)"
+        "w": 600,
+        "h": 600,
+        "title": "Love to Hate You, Pt. 1 (Original Soundtrack from the Netflix Series)",
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
       },
       "routeId": "eb6fc8bb30102509201da",
       "catalogCount": 2,
@@ -906,11 +907,10 @@
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/0e/89/6d0e89ac-ca5c-2cc8-f006-fc9a3d0c9db5/Album_Cover.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
-        "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/0e/89/6d0e89ac-ca5c-2cc8-f006-fc9a3d0c9db5/Album_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/glow-up-hearts-series-vol-1-single/1807705715",
+        "w": 600,
+        "h": 600,
         "title": "Glow Up ('Hearts' Series Vol. 1)"
       },
       "routeId": "e7d0a729ea37102ad95cb"
@@ -1308,10 +1308,11 @@
           "credit": "MIYEON",
           "disc": 1,
           "number": 1,
-          "url": "https://open.spotify.com/album/29JJIB8MEMbE92zkUe5RHv",
+          "url": "https://open.spotify.com/track/2QPeSmdAS0O7EkZKLYgR5E",
           "genre": "流行摇滚（动态摇滚乐队编制）",
           "genreSource": "https://prtimes.com/main/html/rd/p/000000017.000175332.html",
-          "routeId": "t92b913e43ac14ebaad6d"
+          "routeId": "t92b913e43ac14ebaad6d",
+          "trackSource": "https://open.spotify.com/album/29JJIB8MEMbE92zkUe5RHv"
         }
       ],
       "editionNote": "CUBE日本首张个人数字单曲；Apple同一版1曲，Bugs J-POP。",
@@ -1349,12 +1350,13 @@
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/14/66/9314660a-8ec2-2e26-652b-62c82b14fb80/823375358930_Cover.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/14/66/9314660a-8ec2-2e26-652b-62c82b14fb80/823375358930_Cover.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
         "source": "https://music.apple.com/us/album/firestarter-feat-sophie-powers-miyeon-soyeon-single/6813196868",
-        "title": "FIRESTARTER (feat. Sophie Powers, MIYEON & SOYEON)"
+        "title": "FIRESTARTER (feat. Sophie Powers, MIYEON & SOYEON)",
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
       },
       "routeId": "eae594829f10a98be2630"
     }

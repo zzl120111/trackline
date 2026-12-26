@@ -335,12 +335,13 @@
       "routeId": "e0d8f4f1bb58cde067c60",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/91/ec/4391ec2d-5605-1fce-99fb-74d4ceb9cd51/4547366810110.jpg/100x100bb.jpg",
-        "title": "Rock'n Rouge",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/91/ec/4391ec2d-5605-1fce-99fb-74d4ceb9cd51/4547366810110.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
+        "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
         "source": "https://music.apple.com/us/album/rockn-rouge-single/1876883370",
-        "w": 100,
-        "h": 100,
-        "note": "与既有member-ive-rei.json同一平台精确发行ID、题名、所列曲位/盘号对应；已重新解码原封面，仅引用来源。"
+        "title": "Rock'n Rouge",
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
       }
     }
   ],

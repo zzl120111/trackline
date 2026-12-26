@@ -548,10 +548,10 @@
       "editionNote": "仅核实当前可见曲位，不代表整张发行。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/99/8e/95/998e959e-4c0e-a102-7d3e-ba0a022fb854/888272093124_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/99/8e/95/998e959e-4c0e-a102-7d3e-ba0a022fb854/888272093124_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/street-dance-girls-fighter-sgf-special-single/1603086713",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Street Dance Girls Fighter(SGF) Special"
       },
       "routeId": "e0f282b6e8c3450d1ff77",
@@ -727,12 +727,13 @@
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/14/66/9314660a-8ec2-2e26-652b-62c82b14fb80/823375358930_Cover.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/14/66/9314660a-8ec2-2e26-652b-62c82b14fb80/823375358930_Cover.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
         "source": "https://music.apple.com/us/album/firestarter-feat-sophie-powers-miyeon-soyeon-single/6813196868",
-        "title": "FIRESTARTER (feat. Sophie Powers, MIYEON & SOYEON)"
+        "title": "FIRESTARTER (feat. Sophie Powers, MIYEON & SOYEON)",
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
       },
       "routeId": "ed20e49e79d9938666451"
     },
@@ -888,12 +889,12 @@
       "routeId": "e8af06ea3c5312d6cabe8",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dd/69/16/dd691658-2074-fe98-5bdf-8879d40b6515/8809484117721_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dd/69/16/dd691658-2074-fe98-5bdf-8879d40b6515/8809484117721_Cover.jpg/600x600bb.jpg",
         "title": "Scary (From UNPRETTY RAPSTAR 3 Track 3)",
         "source": "https://music.apple.com/us/album/scary-from-unpretty-rapstar-3-track-3-single/1637549874",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
       }
     },
     {
@@ -920,12 +921,12 @@
       "routeId": "e23005c35609a1494b28a",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/b0/6f/b8b06f50-aca2-c2ef-029e-f50ca8ad8490/840471814368.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/b0/6f/b8b06f50-aca2-c2ef-029e-f50ca8ad8490/840471814368.png/600x600bb.jpg",
         "title": "DON'T DIE",
         "source": "https://music.apple.com/us/album/dont-die-single/6804854732",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
       }
     },
     {
@@ -952,12 +953,12 @@
       "routeId": "ee3462128ff8c57b987f2",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/eb/7d/72eb7dbd-727b-1f9d-0828-4a209a573a36/8809848750168.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/eb/7d/72eb7dbd-727b-1f9d-0828-4a209a573a36/8809848750168.jpg/600x600bb.jpg",
         "title": "New Vision",
         "source": "https://music.apple.com/us/album/new-vision-single/6839134059",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
       }
     },
     {
