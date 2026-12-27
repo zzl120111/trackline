@@ -32,6 +32,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1547210675",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1547210675",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -78,6 +83,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1523607472",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1523607472",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -119,7 +129,18 @@
           "title": "Happy Ending is Mine - Instrumental",
           "credit": "SEOLA",
           "url": "https://open.spotify.com/track/2qj8LZgDI9OorYmF8393EO",
-          "routeId": "t2a6f660182b6a6fedb35"
+          "routeId": "t2a6f660182b6a6fedb35",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2qj8LZgDI9OorYmF8393EO",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2qj8LZgDI9OorYmF8393EO",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/1590856889",
@@ -166,6 +187,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1602488738",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1602488738",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -212,6 +238,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1659347898",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1659347898",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -259,6 +290,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1822693973",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1822693973",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -305,6 +341,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1697464537",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1697464537",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -474,6 +515,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1808844474",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1808844474",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -595,11 +641,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/e5/fd/0ae5fd0c-f2f6-8945-2106-a00ccb022f52/123.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/e5/fd/0ae5fd0c-f2f6-8945-2106-a00ccb022f52/123.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/my-attitude-single/1566551799?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "My Attitude"
+        "w": 600,
+        "h": 600,
+        "title": "My Attitude",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1566551799&entity=song&country=us&limit=200",

@@ -70,6 +70,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1147431515",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1147431515",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -77,11 +82,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a3/f5/71/a3f5718f-2c80-1e3a-b28d-31b85c55f804/station-triple_t.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a3/f5/71/a3f5718f-2c80-1e3a-b28d-31b85c55f804/station-triple_t.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/born-to-be-wild-feat-j-y-park-single/1147431424",
-        "w": 100,
-        "h": 100,
-        "title": "Born to be Wild (feat.J.Y. Park)"
+        "w": 600,
+        "h": 600,
+        "title": "Born to be Wild (feat.J.Y. Park)",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "routeId": "ec078c6200398a3097608",
       "catalogCount": 2,
@@ -115,6 +121,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1181710278",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1181710278",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -160,6 +171,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1241871405",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1241871405",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -827,6 +843,190 @@
       "routeId": "ea9796303464f6e0017ea",
       "catalogCount": 1,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1884502879"
+    },
+    {
+      "title": "GOOD GIRL FINAL",
+      "date": "2020-07-03",
+      "type": "compilation",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/6cqrsUYt9rpZ0lvbO1kGjx",
+      "catalogCount": 6,
+      "full": false,
+      "sourceMotherEdition": true,
+      "catalogCountSource": "https://open.spotify.com/album/6cqrsUYt9rpZ0lvbO1kGjx",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 5,
+          "title": "I Do What I Want",
+          "credit": "HYOYEON & Lee Young Ji",
+          "url": "https://open.spotify.com/track/5XjAtrWNjn742WsLv5CKWI",
+          "routeId": "t6f7780518903b1048e64",
+          "participationSource": "https://open.spotify.com/album/6cqrsUYt9rpZ0lvbO1kGjx"
+        }
+      ],
+      "routeId": "e56c24b4111c3483d484a",
+      "fullEditionLink": {
+        "artist": "source-edition-eb2130bea6ce74",
+        "routeId": "e89315781b3acf4551e36",
+        "title": "GOOD GIRL FINAL",
+        "catalogCount": 6,
+        "source": "https://open.spotify.com/album/6cqrsUYt9rpZ0lvbO1kGjx"
+      }
+    },
+    {
+      "title": "GOOD GIRL Episode 4",
+      "date": "2020-06-26",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/1Iqx7WGIcmuv9KmjIUCS8D",
+      "type": "compilation",
+      "typeSource": "https://open.spotify.com/album/1Iqx7WGIcmuv9KmjIUCS8D",
+      "full": false,
+      "catalogCount": 4,
+      "catalogCountSource": "https://open.spotify.com/album/1Iqx7WGIcmuv9KmjIUCS8D",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "routeId": "ee7e62be29e83a69ebeba",
+      "tracks": [
+        {
+          "title": "GG",
+          "credit": "AILEE, HYOYEON, JIWOO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/6qTlhYxVJ5cE3cnuS8ooNK",
+          "routeId": "t8190f9f420aa2f1dbb4c",
+          "participationSource": "https://open.spotify.com/album/1Iqx7WGIcmuv9KmjIUCS8D"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "fullEditionLink": {
+        "artist": "source-edition-b27e1942f8783c",
+        "routeId": "e05d1819e23c5f5368456",
+        "title": "GOOD GIRL Episode 4",
+        "catalogCount": 4,
+        "source": "https://open.spotify.com/album/1Iqx7WGIcmuv9KmjIUCS8D"
+      }
+    },
+    {
+      "title": "GOOD GIRL Episode 3",
+      "date": "2020-06-19",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/2iY5eEAH23aCB9JGCNZO5k",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/2iY5eEAH23aCB9JGCNZO5k",
+      "full": false,
+      "catalogCount": 3,
+      "catalogCountSource": "https://open.spotify.com/album/2iY5eEAH23aCB9JGCNZO5k",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "routeId": "e17537a75b4a8fb70ac47",
+      "tracks": [
+        {
+          "title": "WITCH",
+          "credit": "Yeeun, JIWOO, JAMIE, CHEETAH, HYOYEON",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/2NAJnW4wgLcmyplAPHqCRE",
+          "routeId": "tea22d1ece4fa6acbb524",
+          "participationSource": "https://open.spotify.com/album/2iY5eEAH23aCB9JGCNZO5k"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "fullEditionLink": {
+        "artist": "source-edition-97ebff18a57414",
+        "routeId": "eeeb591ac46e924acc326",
+        "title": "GOOD GIRL Episode 3",
+        "catalogCount": 3,
+        "source": "https://open.spotify.com/album/2iY5eEAH23aCB9JGCNZO5k"
+      }
+    },
+    {
+      "title": "GOOD GIRL Episode 1",
+      "date": "2020-06-05",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/4uikzBR5QCvx2YBZQsgIDD",
+      "type": "compilation",
+      "typeSource": "https://open.spotify.com/album/4uikzBR5QCvx2YBZQsgIDD",
+      "full": false,
+      "catalogCount": 5,
+      "catalogCountSource": "https://open.spotify.com/album/4uikzBR5QCvx2YBZQsgIDD",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "routeId": "ed618a06db9f5654eb90f",
+      "tracks": [
+        {
+          "title": "TURL",
+          "credit": "HYOYEON, CHEETAH",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/3H6LUC4J5W24IW6QOpQ1zK",
+          "routeId": "t494efe38886ff7ad4b86",
+          "participationSource": "https://open.spotify.com/album/4uikzBR5QCvx2YBZQsgIDD"
+        }
+      ],
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c651adbee19186f9be5b03de",
+        "w": 640,
+        "h": 640,
+        "source": "https://open.spotify.com/album/4uikzBR5QCvx2YBZQsgIDD",
+        "title": "GOOD GIRL Episode 1",
+        "note": "原平台同一发行ID的完整曲目及位次直接数据；实际高清图解码。展示来源引用。",
+        "sha256": "de6dba2d6f01a24737923b1dc6ae28e219f1d103a1288868432bc5b2b5d51f68"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-68eac334b94c4a",
+        "routeId": "e55d5f9e902d137e10200",
+        "title": "GOOD GIRL Episode 1",
+        "catalogCount": 5,
+        "source": "https://open.spotify.com/album/4uikzBR5QCvx2YBZQsgIDD"
+      }
+    },
+    {
+      "title": "2011 Girls’ Generation Tour",
+      "date": "2013-04-11",
+      "type": "live",
+      "credit": "Girls’ Generation",
+      "source": "https://open.spotify.com/album/5qFec1Z5GtW5wbUsaCRsWg",
+      "typeSource": "https://music.apple.com/us/album/854905911",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Don't Stop the Music - Live",
+          "credit": "HYOYEON",
+          "disc": 1,
+          "number": 11,
+          "url": "https://open.spotify.com/track/5vFBANNZp78umWqKFLQXo5",
+          "routeId": "t5667c101955ccf161922",
+          "trackSource": "https://open.spotify.com/album/5qFec1Z5GtW5wbUsaCRsWg",
+          "participationSource": "https://open.spotify.com/album/5qFec1Z5GtW5wbUsaCRsWg"
+        }
+      ],
+      "additionalSource": "https://music.apple.com/us/album/854905911",
+      "routeId": "ea92bfe5871aa21dd3709",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273db0c30d57f2ea2d680b30160",
+        "source": "https://open.spotify.com/album/5qFec1Z5GtW5wbUsaCRsWg",
+        "w": 640,
+        "h": 640,
+        "title": "2011 Girls’ Generation Tour",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+      },
+      "catalogCount": 34,
+      "catalogCountSource": "https://open.spotify.com/album/5qFec1Z5GtW5wbUsaCRsWg",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "fullEditionLink": {
+        "artist": "girls-generation",
+        "routeId": "e62e8268d4bfd7333de54",
+        "title": "2011 Girls’ Generation Tour",
+        "catalogCount": 34,
+        "source": "https://open.spotify.com/album/5qFec1Z5GtW5wbUsaCRsWg"
+      }
     }
   ],
   "routeHistory": []

@@ -80,6 +80,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/greetings-instrumental/1641472691?i=1641472693&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/greetings-instrumental/1641472691?i=1641472693&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -159,7 +164,18 @@
           "number": 2,
           "url": "https://open.spotify.com/track/0acEWNgj8uPG4n6okxbVoo",
           "credit": "SUNYE, Lim Seul Ong",
-          "routeId": "t1e999c9fd21a7f60ac9b"
+          "routeId": "t1e999c9fd21a7f60ac9b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0acEWNgj8uPG4n6okxbVoo",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0acEWNgj8uPG4n6okxbVoo",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          }
         }
       ],
       "editionNote": "Spotify此发行完整曲位已核；不代表整个生涯完整。",
@@ -355,7 +371,18 @@
           "number": 2,
           "url": "https://open.spotify.com/track/77l0EaG1ZfEXSHFnsGXeLM",
           "credit": "SUNYE",
-          "routeId": "t50dbee9b74dcf522cd65"
+          "routeId": "t50dbee9b74dcf522cd65",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/77l0EaG1ZfEXSHFnsGXeLM",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/77l0EaG1ZfEXSHFnsGXeLM",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          }
         }
       ],
       "editionNote": "Spotify此发行完整曲位已核；不代表整个生涯完整。",
@@ -368,6 +395,186 @@
         "h": 640,
         "title": "That's Me",
         "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+      }
+    },
+    {
+      "title": "Love, ing - Single",
+      "date": "2022-03-04",
+      "type": "single",
+      "credit": "SunYe",
+      "source": "https://music.apple.com/us/album/love-ing-single/1612793326",
+      "typeSource": "https://music.apple.com/us/album/love-ing-single/1612793326",
+      "identitySource": "https://music.apple.com/us/album/sing-for-eternity-feat-%EC%86%8C%ED%96%A5-%EB%A3%A8%EB%82%98-%EC%9D%B4%EB%B3%B4%EB%9E%8C-%EC%9D%B4%EC%A7%80%ED%9B%88-%EA%B9%80%EB%8B%A4%ED%98%84-%EC%A1%B0%EA%B6%8C-%EB%B2%94%ED%82%A4-single/1728871350?uo=4",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/love-ing-single/1612793326",
+      "dateEvidence": "https://music.apple.com/us/album/love-ing-single/1612793326",
+      "full": true,
+      "country": "US",
+      "editionNote": "Apple Music 美国区同艺人ID（已有确证版次种子）完整发行，逐曲位、曲名与署名核实；不把其他地区同名版视为同一发行ID。",
+      "tracks": [
+        {
+          "title": "Love, ing",
+          "credit": "SunYe",
+          "url": "https://music.apple.com/us/album/love-ing/1612793326?i=1612793329&uo=4",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1612793329,
+          "routeId": "t25a9db9a0c57c3279899"
+        },
+        {
+          "title": "Love, ing (Instrumental)",
+          "credit": "SunYe",
+          "url": "https://music.apple.com/us/album/love-ing-instrumental/1612793326?i=1612793335&uo=4",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1612793335,
+          "routeId": "t5f2eb5ccfdce1a0d2ea8",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/love-ing-instrumental/1612793326?i=1612793335&uo=4",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/love-ing-instrumental/1612793326?i=1612793335&uo=4",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          }
+        }
+      ],
+      "routeId": "e743045c56d00e5934bad",
+      "rights": {
+        "name": "℗ 2022 Room Casting,under license to Kakao Entertainment",
+        "source": "https://music.apple.com/us/album/love-ing-single/1612793326"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/49/da/c449dadb-ed14-b812-8404-5f2738e50324/cover_KM0014908_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/love-ing-single/1612793326",
+        "w": 600,
+        "h": 600,
+        "title": "Love, ing - Single",
+        "note": "同一Apple发行ID、名称、署名及全部曲位完成核实；原图实际解码，Apple平台来源展示，后续优先更清晰Spotify同版。"
+      }
+    },
+    {
+      "title": "Won’t Cry - Single",
+      "date": "2022-05-08",
+      "type": "single",
+      "credit": "SunYe",
+      "source": "https://music.apple.com/us/album/wont-cry-single/1622167393",
+      "typeSource": "https://music.apple.com/us/album/wont-cry-single/1622167393",
+      "identitySource": "https://music.apple.com/us/album/sing-for-eternity-feat-%EC%86%8C%ED%96%A5-%EB%A3%A8%EB%82%98-%EC%9D%B4%EB%B3%B4%EB%9E%8C-%EC%9D%B4%EC%A7%80%ED%9B%88-%EA%B9%80%EB%8B%A4%ED%98%84-%EC%A1%B0%EA%B6%8C-%EB%B2%94%ED%82%A4-single/1728871350?uo=4",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/wont-cry-single/1622167393",
+      "dateEvidence": "https://music.apple.com/us/album/wont-cry-single/1622167393",
+      "full": true,
+      "country": "US",
+      "editionNote": "Apple Music 美国区同艺人ID（已有确证版次种子）完整发行，逐曲位、曲名与署名核实；不把其他地区同名版视为同一发行ID。",
+      "tracks": [
+        {
+          "title": "Won’t Cry",
+          "credit": "SunYe",
+          "url": "https://music.apple.com/us/album/wont-cry/1622167393?i=1622167395&uo=4",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1622167395,
+          "routeId": "t151d0d51ba63056444ae"
+        },
+        {
+          "title": "Won’t Cry (Instrumental)",
+          "credit": "SunYe",
+          "url": "https://music.apple.com/us/album/wont-cry-instrumental/1622167393?i=1622167396&uo=4",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1622167396,
+          "routeId": "t229202df5211bed47828",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/wont-cry-instrumental/1622167393?i=1622167396&uo=4",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/wont-cry-instrumental/1622167393?i=1622167396&uo=4",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          }
+        }
+      ],
+      "routeId": "e608fe65cc1eb319dba93",
+      "rights": {
+        "name": "℗ 2022 Exhibition Track,under license to Kakao Entertainment",
+        "source": "https://music.apple.com/us/album/wont-cry-single/1622167393"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/68/df/82/68df82d3-e41c-7a66-d899-ddd687a8e028/cover_KM0015219_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/wont-cry-single/1622167393",
+        "w": 600,
+        "h": 600,
+        "title": "Won’t Cry - Single",
+        "note": "同一Apple发行ID、名称、署名及全部曲位完成核实；原图实际解码，Apple平台来源展示，后续优先更清晰Spotify同版。"
+      }
+    },
+    {
+      "title": "MBC Drama Feast of Gods (Original Soundtrack), Pt. 3 - Single",
+      "date": "2012-04-16",
+      "type": "ost",
+      "credit": "SunYe",
+      "source": "https://music.apple.com/us/album/mbc-drama-feast-of-gods-original-soundtrack-pt-3-single/1640665748",
+      "typeSource": "https://music.apple.com/us/album/mbc-drama-feast-of-gods-original-soundtrack-pt-3-single/1640665748",
+      "identitySource": "https://music.apple.com/us/album/sing-for-eternity-feat-%EC%86%8C%ED%96%A5-%EB%A3%A8%EB%82%98-%EC%9D%B4%EB%B3%B4%EB%9E%8C-%EC%9D%B4%EC%A7%80%ED%9B%88-%EA%B9%80%EB%8B%A4%ED%98%84-%EC%A1%B0%EA%B6%8C-%EB%B2%94%ED%82%A4-single/1728871350?uo=4",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/mbc-drama-feast-of-gods-original-soundtrack-pt-3-single/1640665748",
+      "dateEvidence": "https://music.apple.com/us/album/mbc-drama-feast-of-gods-original-soundtrack-pt-3-single/1640665748",
+      "full": true,
+      "country": "US",
+      "editionNote": "Apple Music 美国区同艺人ID（已有确证版次种子）完整发行，逐曲位、曲名与署名核实；不把其他地区同名版视为同一发行ID。",
+      "tracks": [
+        {
+          "title": "Love Sound",
+          "credit": "SunYe",
+          "url": "https://music.apple.com/us/album/love-sound/1640665748?i=1640665749&uo=4",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1640665749,
+          "routeId": "t8a9433ac67eddc557404"
+        },
+        {
+          "title": "Love Sound (Instrumental)",
+          "credit": "SunYe",
+          "url": "https://music.apple.com/us/album/love-sound-instrumental/1640665748?i=1640665750&uo=4",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1640665750,
+          "routeId": "t1921755e9c9149b75805",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/love-sound-instrumental/1640665748?i=1640665750&uo=4",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/love-sound-instrumental/1640665748?i=1640665750&uo=4",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          }
+        }
+      ],
+      "routeId": "e782cdb45bfce02136dbe",
+      "rights": {
+        "name": "℗ 2012 Danal Entertainment",
+        "source": "https://music.apple.com/us/album/mbc-drama-feast-of-gods-original-soundtrack-pt-3-single/1640665748"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cc/12/22/cc122217-4a4a-bba4-caf9-2ecd17e440d6/8809501321094_cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/mbc-drama-feast-of-gods-original-soundtrack-pt-3-single/1640665748",
+        "w": 600,
+        "h": 600,
+        "title": "MBC Drama Feast of Gods (Original Soundtrack), Pt. 3 - Single",
+        "note": "同一Apple发行ID、名称、署名及全部曲位完成核实；原图实际解码，Apple平台来源展示，后续优先更清晰Spotify同版。"
       }
     }
   ],

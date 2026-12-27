@@ -33,6 +33,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1754654165",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1754654165",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -116,11 +121,24 @@
           "url": "https://music.bugs.co.kr/album/383965?wl_ref=list_ab_03_ab",
           "genre": "说唱／嘻哈",
           "genreSource": "https://music.bugs.co.kr/album/383965?wl_ref=list_ab_03_ab",
-          "routeId": "tf800e8e0825dc3618304"
+          "routeId": "tf800e8e0825dc3618304",
+          "alternateTrackEvidence": {
+            "url": "https://music.bugs.co.kr/track/3165354",
+            "source": "https://music.bugs.co.kr/album/383965",
+            "sameEditionVerified": true,
+            "note": "已有完整来源曲位、日期、总数及署名对应；同平台相同发行 ID。"
+          }
         }
       ],
       "editionNote": "Bugs当前3音轨（厂牌简介原4首），本人仅明确参与曲位1；不代表整张合集完整或无缺。",
-      "routeId": "e6cc424fbf4ba688a3e0b"
+      "routeId": "e6cc424fbf4ba688a3e0b",
+      "fullEditionLink": {
+        "artist": "source-edition-f058905f946ccd",
+        "routeId": "ee2c509a4cd3854c15d88",
+        "source": "https://music.bugs.co.kr/album/383965",
+        "catalogCount": 3,
+        "title": "SBS 맨발의 친구들 마이스토리 마이송"
+      }
     },
     {
       "title": "Between Us… - Single",

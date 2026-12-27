@@ -175,6 +175,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/662803122",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/662803122",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -508,6 +513,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1536272882",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1536272882",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -688,6 +698,43 @@
         "h": 768,
         "note": "发行方官网对应的独立版次/数字发行原图，实下载解码并目视核实；仅用于网页引用。"
       }
+    },
+    {
+      "title": "Classic",
+      "date": "2012-09-17",
+      "type": "single",
+      "credit": "J.Y. Park, Jang Wooyoung, TAECYEON & Suzy",
+      "source": "https://music.apple.com/us/album/1695695945",
+      "typeSource": "https://music.apple.com/us/album/1695695945",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&entity=song&id=1695695945",
+      "editionNote": "Apple公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "tracks": [
+        {
+          "title": "Classic",
+          "credit": "J.Y. Park, Jang Wooyoung, TAECYEON & Suzy",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1695695947",
+          "routeId": "t7df9c24b0d6a7839e278",
+          "participationSource": "https://music.apple.com/us/album/1695695945"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2012 JYP Entertainment",
+        "source": "https://music.apple.com/us/album/1695695945"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ab/06/d1/ab06d193-8bb8-ac2c-6f39-d692c93d1cc0/608641038583_Cover.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/1695695945",
+        "title": "Classic",
+        "w": 100,
+        "h": 100,
+        "method": "Apple原始封面文件解码，非截图；浏览器临时缓存。"
+      },
+      "routeId": "e6a196615f144ddb4c6cb"
     }
   ],
   "routeHistory": []

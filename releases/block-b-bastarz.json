@@ -81,7 +81,18 @@
           "trackSourceEvidence": "https://open.spotify.com/album/70GS7jj4O8UbBaU2VPMeDW",
           "sourceLinkNote": "同艺人及发行题名（原来源与Spotify语言可能不同）、原年份搜录、Spotify READY完整有序6首，对应盘/曲位/题名（含可识别原名或译名）核对；Spotify未独立返回精确日，保留原发行、署名及日期，不宣称同一版ID。",
           "spotifyTrackTitle": "Zero For Conduct (Inst.)",
-          "spotifyTrackCredit": "Block B - BASTARZ"
+          "spotifyTrackCredit": "Block B - BASTARZ",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2skRzZaEof2xQS9uwmS0os",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2skRzZaEof2xQS9uwmS0os",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          }
         }
       ],
       "routeId": "ed4495dc2b311cfecd4df",
@@ -416,11 +427,12 @@
       "routeId": "e2cefaaf58495c894b74d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/27/bd/da/27bddaa8-8893-345b-75ad-9f8814581837/886447639627.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/27/bd/da/27bddaa8-8893-345b-75ad-9f8814581837/886447639627.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/im-a-mess/1457335937?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "I'm a mess."
+        "w": 600,
+        "h": 600,
+        "title": "I'm a mess.",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "catalogCount": 8,
       "catalogCountSource": "https://music.apple.com/us/album/im-a-mess/1457335937?uo=4",

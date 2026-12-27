@@ -127,6 +127,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/you-kiss-your-sky-instrumental-version/1593378247?i=1593378252&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/you-kiss-your-sky-instrumental-version/1593378247?i=1593378252&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         },
         {
@@ -142,6 +147,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/lilac-instrumental-version/1593378247?i=1593378254&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/lilac-instrumental-version/1593378247?i=1593378254&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -516,6 +526,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/how-much-love-do-you-have-in-your-wallet-instrumental/1895826122?i=6764542309&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/how-much-love-do-you-have-in-your-wallet-instrumental/1895826122?i=6764542309&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -663,11 +678,12 @@
       "credit": "TVXQ!",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ed/fc/17/mzi.wvqokwrm.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ed/fc/17/mzi.wvqokwrm.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/273135276",
-        "w": 100,
-        "h": 100,
-        "title": "Runaway / My Girlfriend (YUCHUN from 東方神起)"
+        "w": 600,
+        "h": 600,
+        "title": "Runaway / My Girlfriend (YUCHUN from 東方神起)",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/runaway-my-girlfriend-yuchun-from-%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7-single/273135276?uo=4",

@@ -103,6 +103,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/upper-instrumental/1551296746?i=1551296957&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/upper-instrumental/1551296746?i=1551296957&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         },
         {
@@ -117,6 +122,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/better-do-better-instrumental/1551296746?i=1551296958&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/better-do-better-instrumental/1551296746?i=1551296958&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         },
         {
@@ -131,6 +141,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/without-you-instrumental/1551296746?i=1551296959&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/without-you-instrumental/1551296746?i=1551296959&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -166,7 +181,10 @@
           "number": 1,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/purge-day/1641847429?i=1641847433&uo=4",
-          "routeId": "t4da08f926b00d0f82536"
+          "routeId": "t4da08f926b00d0f82536",
+          "alternateSources": [
+            "https://open.spotify.com/track/1OkDBeQ8X3NiAfey65qZdd"
+          ]
         },
         {
           "title": "Crazy Love",
@@ -174,7 +192,10 @@
           "number": 2,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/crazy-love/1641847429?i=1641847448&uo=4",
-          "routeId": "t951400a8af6d33bbee4d"
+          "routeId": "t951400a8af6d33bbee4d",
+          "alternateSources": [
+            "https://open.spotify.com/track/5Of5XD7MqMPfpLWU0HUumc"
+          ]
         },
         {
           "title": "Crying",
@@ -182,7 +203,10 @@
           "number": 3,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/crying/1641847429?i=1641847453&uo=4",
-          "routeId": "tf405ec7b869381080b18"
+          "routeId": "tf405ec7b869381080b18",
+          "alternateSources": [
+            "https://open.spotify.com/track/0OJ7xsu1fGqygyuwqJPhdH"
+          ]
         }
       ],
       "editionNote": "Apple Music US 数字发行；返回音轨与声明一致",
@@ -201,7 +225,11 @@
         "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/5cean-v-single/1641847429?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/5cean-v-single/1641847429?uo=4",
+      "alternateSources": [
+        "https://open.spotify.com/album/2xT1E4e3kH3VKhOaTe59TL"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Life",
@@ -237,11 +265,12 @@
       "routeId": "e3bf8bd233c8e879a0aef",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/b7/90/9cb79095-4803-5b63-1684-cf047269619b/8809717511401.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/b7/90/9cb79095-4803-5b63-1684-cf047269619b/8809717511401.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/life-single/1542578130?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Life"
+        "w": 600,
+        "h": 600,
+        "title": "Life",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/life-single/1542578130?uo=4"
@@ -261,7 +290,10 @@
           "number": 1,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/rollin/1611300234?i=1611300236&uo=4",
-          "routeId": "tb53120aa4efc97ad3ea9"
+          "routeId": "tb53120aa4efc97ad3ea9",
+          "alternateSources": [
+            "https://open.spotify.com/track/11WZXVtFOITrYD2LuxC2jT"
+          ]
         },
         {
           "title": "Rollin (Instrumental)",
@@ -275,6 +307,14 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/rollin-instrumental/1611300234?i=1611300239&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "alternateSources": [
+            "https://open.spotify.com/track/66CC68RPhmirCOgAAaFSWm"
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/rollin-instrumental/1611300234?i=1611300239&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -286,14 +326,19 @@
       "routeId": "e83e840cd40b3adaae249",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/35/59/07355992-b7ad-335b-d90c-1b9ccdd6b077/8809856775092.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/35/59/07355992-b7ad-335b-d90c-1b9ccdd6b077/8809856775092.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/take-off-single/1611300234?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Take off"
+        "w": 600,
+        "h": 600,
+        "title": "Take off",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/take-off-single/1611300234?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/take-off-single/1611300234?uo=4",
+      "alternateSources": [
+        "https://open.spotify.com/album/2m8ne2CmFOMnfuOi52wN4H"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "VENI VIDI VICI",
@@ -310,7 +355,10 @@
           "number": 1,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/performer/1703219713?i=1703219714&uo=4",
-          "routeId": "t5115b64956c4e5674c9b"
+          "routeId": "t5115b64956c4e5674c9b",
+          "alternateSources": [
+            "https://open.spotify.com/track/2arrxX2BubTq86E4N067WY"
+          ]
         },
         {
           "title": "Diamonds",
@@ -318,7 +366,10 @@
           "number": 2,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/diamonds/1703219713?i=1703219715&uo=4",
-          "routeId": "tcaaec7ec468f1f1b8e30"
+          "routeId": "tcaaec7ec468f1f1b8e30",
+          "alternateSources": [
+            "https://open.spotify.com/track/3y7qRvnsWJTvHWHcYJMGhX"
+          ]
         },
         {
           "title": "TBH",
@@ -326,7 +377,10 @@
           "number": 3,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/tbh/1703219713?i=1703220016&uo=4",
-          "routeId": "t1b913ce0a16cd7be8288"
+          "routeId": "t1b913ce0a16cd7be8288",
+          "alternateSources": [
+            "https://open.spotify.com/track/0IL49FYiliPOWFbaGXxpfB"
+          ]
         },
         {
           "title": "WANT U BACK",
@@ -334,7 +388,10 @@
           "number": 4,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/want-u-back/1703219713?i=1703220017&uo=4",
-          "routeId": "t309bf8702e13a88dff6b"
+          "routeId": "t309bf8702e13a88dff6b",
+          "alternateSources": [
+            "https://open.spotify.com/track/4XJZMt4XzO7357U69CPc4g"
+          ]
         },
         {
           "title": "Savior",
@@ -342,7 +399,10 @@
           "number": 5,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/savior/1703219713?i=1703220018&uo=4",
-          "routeId": "ta9e8812183f9d2667968"
+          "routeId": "ta9e8812183f9d2667968",
+          "alternateSources": [
+            "https://open.spotify.com/track/2aIUIy2jwwvXQGsEgfiPLH"
+          ]
         },
         {
           "title": "(FORM) [2023 Version]",
@@ -350,7 +410,10 @@
           "number": 6,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/form-2023-version/1703219713?i=1703220019&uo=4",
-          "routeId": "t7cb1766c28efdf3f70bb"
+          "routeId": "t7cb1766c28efdf3f70bb",
+          "alternateSources": [
+            "https://open.spotify.com/track/7b8GEXcAqvFDKhKTcdvOhV"
+          ]
         }
       ],
       "editionNote": "Apple Music US 数字发行；独立当前 storefront 核实 6首，iTunes 声称7",
@@ -361,14 +424,19 @@
       "routeId": "eafb1ce0f437cc2264b42",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/48/35/6b/48356b33-744c-5b01-ee19-4d90a6a48e7a/888272121797.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/48/35/6b/48356b33-744c-5b01-ee19-4d90a6a48e7a/888272121797.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/veni-vidi-vici-ep/1703219713?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "VENI VIDI VICI"
+        "w": 600,
+        "h": 600,
+        "title": "VENI VIDI VICI",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/veni-vidi-vici-ep/1703219713?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/veni-vidi-vici-ep/1703219713?uo=4",
+      "alternateSources": [
+        "https://open.spotify.com/album/6s5By8sGoiYLpQmtYYvmGO"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "PERFORMER -Japanese ver.-",
@@ -416,7 +484,10 @@
           "number": 1,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/1720635451?i=1720635452&uo=4",
-          "routeId": "t81409842385c20fbb177"
+          "routeId": "t81409842385c20fbb177",
+          "alternateSources": [
+            "https://open.spotify.com/track/3HPUVsxz0LABOAecH2J24U"
+          ]
         }
       ],
       "editionNote": "Apple Music US 数字发行；返回音轨与声明一致",
@@ -435,7 +506,11 @@
         "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you-single/1720635451?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you-single/1720635451?uo=4",
+      "alternateSources": [
+        "https://open.spotify.com/album/1rTjAoFMezuaQ6kwQ16rxP"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "CAPTURE THE FLAG",
@@ -452,7 +527,10 @@
           "number": 1,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/jackpot/1727651034?i=1727651035&uo=4",
-          "routeId": "tc0d21ea128cf8830ed18"
+          "routeId": "tc0d21ea128cf8830ed18",
+          "alternateSources": [
+            "https://open.spotify.com/track/4e4RlMOWUnoVkIYyjNjN57"
+          ]
         },
         {
           "title": "PONYTAIL (KOR Version)",
@@ -460,7 +538,10 @@
           "number": 2,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/ponytail-kor-version/1727651034?i=1727651036&uo=4",
-          "routeId": "t74116366b840204fffac"
+          "routeId": "t74116366b840204fffac",
+          "alternateSources": [
+            "https://open.spotify.com/track/5W9lN08eeWPTPcN8phIVYc"
+          ]
         },
         {
           "title": "After Party",
@@ -468,7 +549,10 @@
           "number": 3,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/after-party/1727651034?i=1727651038&uo=4",
-          "routeId": "tc29d80a8f4650d4e0943"
+          "routeId": "tc29d80a8f4650d4e0943",
+          "alternateSources": [
+            "https://open.spotify.com/track/2qA5pel4bqkG9qzO7Yp5jV"
+          ]
         },
         {
           "title": "Be My Love",
@@ -476,7 +560,10 @@
           "number": 4,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/be-my-love/1727651034?i=1727651040&uo=4",
-          "routeId": "t3535c5b99287499052dd"
+          "routeId": "t3535c5b99287499052dd",
+          "alternateSources": [
+            "https://open.spotify.com/track/3Uu9XBcetKQA8WA4mIYrM8"
+          ]
         },
         {
           "title": "CIRCUIT",
@@ -484,7 +571,10 @@
           "number": 5,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/circuit/1727651034?i=1727651041&uo=4",
-          "routeId": "tea92dc34636f807720b4"
+          "routeId": "tea92dc34636f807720b4",
+          "alternateSources": [
+            "https://open.spotify.com/track/2fI4ycChxAIZM2m29yPPoD"
+          ]
         },
         {
           "title": "Across The Stars",
@@ -492,7 +582,10 @@
           "number": 6,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/across-the-stars/1727651034?i=1727651042&uo=4",
-          "routeId": "t97d2f880612fdf854d16"
+          "routeId": "t97d2f880612fdf854d16",
+          "alternateSources": [
+            "https://open.spotify.com/track/5vthXCCGziH2IsaIyOnu0l"
+          ]
         }
       ],
       "editionNote": "Apple Music US 数字发行；返回音轨与声明一致",
@@ -503,14 +596,19 @@
       "routeId": "e045521d723c527f059f1",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7a/32/e8/7a32e80b-be7e-608d-b05f-7b63a3749e3c/888272129649.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7a/32/e8/7a32e80b-be7e-608d-b05f-7b63a3749e3c/888272129649.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/capture-the-flag-ep/1727651034?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "CAPTURE THE FLAG"
+        "w": 600,
+        "h": 600,
+        "title": "CAPTURE THE FLAG",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/capture-the-flag-ep/1727651034?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/capture-the-flag-ep/1727651034?uo=4",
+      "alternateSources": [
+        "https://open.spotify.com/album/2gQepXItf8PffuK3DgEpiY"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "I don′t think that I like her (cover.)",
@@ -527,7 +625,10 @@
           "number": 1,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/i-don-t-think-that-i-like-her-cover/1767764792?i=1767764793&uo=4",
-          "routeId": "te5c6dcc84d9cd5f86807"
+          "routeId": "te5c6dcc84d9cd5f86807",
+          "alternateSources": [
+            "https://open.spotify.com/track/1YSS9N0MU8jVgVipzJZFok"
+          ]
         }
       ],
       "editionNote": "Apple Music US 数字发行；返回音轨与声明一致",
@@ -538,14 +639,19 @@
       "routeId": "eb6b90d417dfdc03ed2d4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/b8/a3/73b8a3ff-772e-ad83-2f62-9a33e5bbe67d/888272139792.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/b8/a3/73b8a3ff-772e-ad83-2f62-9a33e5bbe67d/888272139792.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/i-don-t-think-that-i-like-her-cover-single/1767764792?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "I don′t think that I like her (cover.)"
+        "w": 600,
+        "h": 600,
+        "title": "I don′t think that I like her (cover.)",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/i-don-t-think-that-i-like-her-cover-single/1767764792?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/i-don-t-think-that-i-like-her-cover-single/1767764792?uo=4",
+      "alternateSources": [
+        "https://open.spotify.com/album/5Ac7c5kSLcHEp9DyOOvdHb"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "BURN",
@@ -562,7 +668,10 @@
           "number": 1,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/revolver/1770011970?i=1770011971&uo=4",
-          "routeId": "te22e9247460675e68638"
+          "routeId": "te22e9247460675e68638",
+          "alternateSources": [
+            "https://open.spotify.com/track/6CfpUaWj4qpJQWIqp5AYKk"
+          ]
         },
         {
           "title": "Automatic",
@@ -570,7 +679,10 @@
           "number": 2,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/automatic/1770011970?i=1770011973&uo=4",
-          "routeId": "ta3c75e8e0fbc9785dcf6"
+          "routeId": "ta3c75e8e0fbc9785dcf6",
+          "alternateSources": [
+            "https://open.spotify.com/track/2nynjVyEYneNyGqV7fwvNv"
+          ]
         },
         {
           "title": "New Heights",
@@ -578,7 +690,10 @@
           "number": 3,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/new-heights/1770011970?i=1770011974&uo=4",
-          "routeId": "t7efc076ddbeb1fa1fbbc"
+          "routeId": "t7efc076ddbeb1fa1fbbc",
+          "alternateSources": [
+            "https://open.spotify.com/track/0TdHxKDRaa3AX6TuUTowDl"
+          ]
         },
         {
           "title": "Blossom",
@@ -586,7 +701,10 @@
           "number": 4,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/blossom/1770011970?i=1770011975&uo=4",
-          "routeId": "tf702122efe2b75e7fad1"
+          "routeId": "tf702122efe2b75e7fad1",
+          "alternateSources": [
+            "https://open.spotify.com/track/4EhFzCDkUIltDfbPbLi7GS"
+          ]
         },
         {
           "title": "Xcellerate",
@@ -594,7 +712,10 @@
           "number": 5,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/xcellerate/1770011970?i=1770011976&uo=4",
-          "routeId": "t7b3ee935e4fe39d4c698"
+          "routeId": "t7b3ee935e4fe39d4c698",
+          "alternateSources": [
+            "https://open.spotify.com/track/22ikUVISpXNpfiG1kQHjfZ"
+          ]
         },
         {
           "title": "Be Together",
@@ -602,7 +723,10 @@
           "number": 6,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/be-together/1770011970?i=1770011979&uo=4",
-          "routeId": "tb00fe7fcf98eb805c5a5"
+          "routeId": "tb00fe7fcf98eb805c5a5",
+          "alternateSources": [
+            "https://open.spotify.com/track/7fK7ChT3CKr4KLZ17BYzZc"
+          ]
         }
       ],
       "editionNote": "Apple Music US 数字发行；返回音轨与声明一致",
@@ -620,7 +744,11 @@
         "title": "BURN"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/burn-ep/1770011970?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/burn-ep/1770011970?uo=4",
+      "alternateSources": [
+        "https://open.spotify.com/album/0lXBzEH64vsXEaqYfSbdRT"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Goodbye & Hello",
@@ -637,7 +765,10 @@
           "number": 1,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/goodbye-hello/1815215471?i=1815215472&uo=4",
-          "routeId": "te383e5cdf24bc8db7332"
+          "routeId": "te383e5cdf24bc8db7332",
+          "alternateSources": [
+            "https://open.spotify.com/track/4B131HnHQYxbOdSwktnCec"
+          ]
         },
         {
           "title": "Pinch Me",
@@ -645,7 +776,10 @@
           "number": 2,
           "credit": "VANNER",
           "url": "https://music.apple.com/us/album/pinch-me/1815215471?i=1815215473&uo=4",
-          "routeId": "ta01c8c6a9335d3762c35"
+          "routeId": "ta01c8c6a9335d3762c35",
+          "alternateSources": [
+            "https://open.spotify.com/track/3lgqjxSp5jn7CknPEM4hEB"
+          ]
         },
         {
           "title": "New Heights (ENG Version)",
@@ -661,7 +795,10 @@
             ],
             "source": "https://music.apple.com/us/album/new-heights-eng-version/1815215471?i=1815215474&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
-          }
+          },
+          "alternateSources": [
+            "https://open.spotify.com/track/0IFybf8NH8YDDgH6tR6Wcj"
+          ]
         }
       ],
       "editionNote": "Apple Music US 数字发行；返回音轨与声明一致",
@@ -680,7 +817,11 @@
         "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/goodbye-hello-single/1815215471?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/goodbye-hello-single/1815215471?uo=4",
+      "alternateSources": [
+        "https://open.spotify.com/album/1cvHtcyEb4aKUDuKBXEeyO"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Red Lights on My Skin (Vanner)",

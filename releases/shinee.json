@@ -1913,7 +1913,15 @@
           "routeId": "t03d9dcfb624f69300618",
           "alternateSources": [
             "https://open.spotify.com/album/2Mfisiv88pNRQNugqrEUHQ"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/58odzD4sVaiRyWCbiUFm4s",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确注明语言版本；不排除使用其他语言。"
+          }
         },
         {
           "title": "Honesty",
@@ -2694,6 +2702,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/green-rain-from-the-queens-classroom-instrumental/854923999?i=854924214&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/green-rain-from-the-queens-classroom-instrumental/854923999?i=854924214&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -6261,6 +6274,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/good-evening-instrumental/1389879997?i=1389880314&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/good-evening-instrumental/1389879997?i=1389880314&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -6385,6 +6403,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/i-want-you-instrumental/1395915810?i=1395916310&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/i-want-you-instrumental/1395915810?i=1395916310&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -6509,6 +6532,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/our-page-instrumental/1401960740?i=1401961307&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/our-page-instrumental/1401960740?i=1401961307&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -7647,7 +7675,16 @@
           "routeId": "t63a8fa4396ca687c133d"
         }
       ],
-      "routeId": "e0e2f6b174b5b75f62da7"
+      "routeId": "e0e2f6b174b5b75f62da7",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ca97986ca52ba32e4ae7a476",
+        "source": "https://open.spotify.com/album/0iyZ0E6cbCJgKO533uGnM2",
+        "title": "D×D×D",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。"
+      }
     },
     {
       "title": "3 2 1 (Drama Ver.) - Single",

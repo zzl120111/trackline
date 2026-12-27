@@ -63,6 +63,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/our-story-instrumental/1721102887?i=1721103276&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/our-story-instrumental/1721102887?i=1721103276&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -208,6 +213,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/late-regret-inst/1569612136?i=1569612138&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/late-regret-inst/1569612136?i=1569612138&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -220,6 +230,40 @@
         "title": "More than friends (Original Television Soundtrack), Pt.6 - Single"
       },
       "routeId": "e24449f539a709f3c9ee1"
+    },
+    {
+      "title": "More than friends (Original Television Soundtrack) Special",
+      "date": "2020-11-28",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/6MtB2sXafz8rKZnkhW1lNg",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/6MtB2sXafz8rKZnkhW1lNg",
+      "full": false,
+      "catalogCount": 35,
+      "catalogCountSource": "https://open.spotify.com/album/6MtB2sXafz8rKZnkhW1lNg",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "routeId": "e4cfe44c812f8244ac676",
+      "tracks": [
+        {
+          "title": "Late Regret",
+          "credit": "ONG SEONG WU",
+          "disc": 1,
+          "number": 6,
+          "url": "https://open.spotify.com/track/4TahTGkG3SlUph9PXykwqd",
+          "routeId": "t5382726e3e7066966761",
+          "participationSource": "https://open.spotify.com/album/6MtB2sXafz8rKZnkhW1lNg"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "fullEditionLink": {
+        "artist": "source-edition-dc84f0221131c1",
+        "routeId": "e66339972e867128755b8",
+        "title": "More than friends (Original Television Soundtrack) Special",
+        "catalogCount": 35,
+        "source": "https://open.spotify.com/album/6MtB2sXafz8rKZnkhW1lNg"
+      }
     }
   ],
   "routeHistory": []

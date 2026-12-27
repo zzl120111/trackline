@@ -34,6 +34,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1655668557",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1655668557",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -84,6 +89,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1147431515",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1147431515",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -94,12 +104,13 @@
       "routeId": "ecd2117c3d0a86db01bb1",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a3/f5/71/a3f5718f-2c80-1e3a-b28d-31b85c55f804/station-triple_t.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a3/f5/71/a3f5718f-2c80-1e3a-b28d-31b85c55f804/station-triple_t.jpg/600x600bb.jpg",
         "title": "Born to be Wild (feat.J.Y. Park)",
         "source": "https://music.apple.com/us/album/1147431424",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       }
     },
     {

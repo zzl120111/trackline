@@ -655,6 +655,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/happy-ending-from-rooftop-prince-instrumental/1860404844?i=1860404846&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/happy-ending-from-rooftop-prince-instrumental/1860404844?i=1860404846&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -951,6 +956,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/nana-instrumental/1660910200?i=1660910536&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/nana-instrumental/1660910200?i=1660910536&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -1295,6 +1305,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/eyes-instrumental/1635715934?i=1635716135&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/eyes-instrumental/1635715934?i=1635716135&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -2812,6 +2827,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/upside-down-instrumental/1670589500?i=1670589513&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/upside-down-instrumental/1670589500?i=1670589513&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -6735,7 +6755,15 @@
           "url": "https://open.spotify.com/track/19GCCxQhWuDRfuK0aqIwrL",
           "disc": 1,
           "number": 1,
-          "routeId": "t180ca2dfa607995a2aca"
+          "routeId": "t180ca2dfa607995a2aca",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/19GCCxQhWuDRfuK0aqIwrL",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确注明语言版本；不排除使用其他语言。"
+          }
         },
         {
           "title": "Whenever (English Ver.)",
@@ -6743,7 +6771,15 @@
           "url": "https://open.spotify.com/track/4DXSvlEotPMiGvq5JnXPT9",
           "disc": 1,
           "number": 2,
-          "routeId": "t39391d7a4d5a0b71c8f5"
+          "routeId": "t39391d7a4d5a0b71c8f5",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/4DXSvlEotPMiGvq5JnXPT9",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确注明语言版本；不排除使用其他语言。"
+          }
         }
       ],
       "rights": {
@@ -7378,6 +7414,206 @@
         "source": "https://music.apple.com/us/album/best-worst-feat-jay-park-dimo-rex-single/6839927220?uo=4"
       },
       "routeId": "ee0f18f00fa31ee13694a"
+    },
+    {
+      "title": "SHOW ME THE MONEY 11 Final",
+      "date": "2022-12-31",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/19q6Bi6uVIVWUwWcsj1Ld0",
+      "type": "compilation",
+      "typeSource": "https://open.spotify.com/album/19q6Bi6uVIVWUwWcsj1Ld0",
+      "full": false,
+      "catalogCount": 9,
+      "catalogCountSource": "https://open.spotify.com/album/19q6Bi6uVIVWUwWcsj1Ld0",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "routeId": "e1f510af44e8f8c10b221",
+      "tracks": [
+        {
+          "title": "DEJAVU (Feat. Jay Park) (Prod. by Slom)",
+          "credit": "Lee Young Ji, Jay Park",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/3SB8fH05CZEkPTWJAgkAB2",
+          "routeId": "tafe9ad4499fe1bad6c0d",
+          "participationSource": "https://open.spotify.com/album/19q6Bi6uVIVWUwWcsj1Ld0"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "dateEvidence": "https://music.bugs.co.kr/album/20537688",
+      "positionEvidence": "Spotify READY collection exact IDs, full order; corresponding official single ordered digital release on Bugs https://music.bugs.co.kr/album/20537688",
+      "fullEditionLink": {
+        "artist": "source-edition-f37c63acdaeca9",
+        "routeId": "e44a4675bde4d0cf85a4b",
+        "title": "SHOW ME THE MONEY 11 Final",
+        "catalogCount": 9,
+        "source": "https://open.spotify.com/album/19q6Bi6uVIVWUwWcsj1Ld0"
+      }
+    },
+    {
+      "title": "EVERYWHERE",
+      "date": "2017-07-24",
+      "credit": "GroovyRoom",
+      "source": "https://open.spotify.com/album/3046u4AKfbzmAxslPFkiP7",
+      "type": "ep",
+      "typeSource": "https://music.bugs.co.kr/album/20109762",
+      "full": false,
+      "catalogCount": 7,
+      "catalogCountSource": "https://open.spotify.com/album/3046u4AKfbzmAxslPFkiP7",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "tracks": [
+        {
+          "title": "Sunday (feat. HEIZE, Jay Park)",
+          "credit": "GroovyRoom, Heize, Jay Park",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/0JJeoiCAa1hwcBsPxBN2w4",
+          "routeId": "t6f865514dab992f0b784",
+          "participationSource": "https://open.spotify.com/album/3046u4AKfbzmAxslPFkiP7"
+        }
+      ],
+      "dateEvidence": "原发行来源：https://music.bugs.co.kr/album/20109762；Spotify本次READY完整有序曲目未提供独立发行日期。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/20109762"
+      ],
+      "routeId": "e59b13552ae2221e9aed2",
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "typeVerification": "沿用对应来源版次标签；Spotify本次未独立返回发行分类。",
+      "dateSource": "https://music.bugs.co.kr/album/20109762",
+      "fullEditionLink": {
+        "artist": "source-edition-b7d48f70035acd",
+        "routeId": "e7d27280947f5cd06b504",
+        "title": "EVERYWHERE",
+        "catalogCount": 7,
+        "source": "https://open.spotify.com/album/3046u4AKfbzmAxslPFkiP7"
+      }
+    },
+    {
+      "title": "Show Me The Money 12 Semi Final",
+      "type": "compilation",
+      "date": "2026-03-27",
+      "source": "https://open.spotify.com/album/4mj2mIydZYvONlklytC17S",
+      "credit": "Various Artists",
+      "full": false,
+      "catalogCount": 9,
+      "catalogCountSource": "https://open.spotify.com/album/4mj2mIydZYvONlklytC17S",
+      "typeSource": "https://music.apple.com/us/album/show-me-the-money-12-semi-final/1887821101",
+      "additionalSource": "https://music.apple.com/us/album/show-me-the-money-12-semi-final/1887821101",
+      "tracks": [
+        {
+          "title": "BAOW (Feat. Jay Park) (Prod. by Lil Moshpit)",
+          "credit": "Tray B, Lil Moshpit, Jay Park",
+          "url": "https://open.spotify.com/track/7uZ2OWKKrWTyqycyVmxJQQ",
+          "disc": 1,
+          "number": 6,
+          "routeId": "t4d87f251e9976b539de3",
+          "participationSource": "https://open.spotify.com/album/4mj2mIydZYvONlklytC17S"
+        }
+      ],
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "additionalSource2": "https://music.bugs.co.kr/album/4144102",
+      "routeId": "e08e0032b8f89501e1a85",
+      "fullEditionLink": {
+        "artist": "source-edition-ad35d5d10f6eff",
+        "routeId": "ee7c96cc2935ab2e15bd3",
+        "title": "Show Me The Money 12 Semi Final",
+        "catalogCount": 9,
+        "source": "https://open.spotify.com/album/4mj2mIydZYvONlklytC17S"
+      }
+    },
+    {
+      "title": "Show Me the Money 6 Special",
+      "date": "2017-09-16",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/1E4KlgcGjq8ren6PDStS7y",
+      "type": "compilation",
+      "typeSource": "https://open.spotify.com/album/1E4KlgcGjq8ren6PDStS7y",
+      "full": false,
+      "catalogCount": 26,
+      "catalogCountSource": "https://open.spotify.com/album/1E4KlgcGjq8ren6PDStS7y",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "tracks": [
+        {
+          "title": "Life Is a Gamble",
+          "credit": "Ja Mezz, Ness, Woodie Gochild, Junoflo, Jay Park, DOK2",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/4PoobbgPn0bZKB0alr3oSO",
+          "routeId": "tbee49c3eef42274814bd",
+          "participationSource": "https://open.spotify.com/album/1E4KlgcGjq8ren6PDStS7y"
+        },
+        {
+          "title": "Birthday",
+          "credit": "Ja Mezz, Jay Park, DOK2",
+          "disc": 1,
+          "number": 11,
+          "url": "https://open.spotify.com/track/5vvx197zvCAsIszH29m9Mz",
+          "routeId": "t99f48737e58391eec70d",
+          "participationSource": "https://open.spotify.com/album/1E4KlgcGjq8ren6PDStS7y"
+        }
+      ],
+      "dateEvidence": "原发行来源：https://open.spotify.com/album/1E4KlgcGjq8ren6PDStS7y；Spotify本次READY完整有序曲目未提供独立发行日期。",
+      "routeId": "e1165ca43179e1ffa5447",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d1181185446e9fb7d276a9dd",
+        "source": "https://open.spotify.com/album/1E4KlgcGjq8ren6PDStS7y",
+        "w": 640,
+        "h": 640,
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
+        "title": "Show Me the Money 6 Special"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-992b954327409a",
+        "routeId": "e9d89e8a18784f31df6f9",
+        "title": "Show Me the Money 6 Special",
+        "catalogCount": 26,
+        "source": "https://open.spotify.com/album/1E4KlgcGjq8ren6PDStS7y"
+      }
+    },
+    {
+      "title": "Show Me The Money 12 Episode 2",
+      "type": "compilation",
+      "date": "2026-03-20",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/1rLmqXt57Fcdp6MCVhAgTJ",
+      "typeSource": "https://open.spotify.com/album/1rLmqXt57Fcdp6MCVhAgTJ",
+      "full": false,
+      "catalogCount": 10,
+      "catalogCountSource": "https://open.spotify.com/album/1rLmqXt57Fcdp6MCVhAgTJ",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "tracks": [
+        {
+          "title": "BOUNCE BACK (Feat. Jay Park) (Prod. by Lil Moshpit)",
+          "credit": "Lil Moshpit, Flowsik, Jay Park",
+          "disc": 1,
+          "number": 9,
+          "url": "https://open.spotify.com/track/7LAehmIkKXv2ag7WoKQjcl",
+          "routeId": "t45ce31996260dc4ff13b",
+          "participationSource": "https://open.spotify.com/album/1rLmqXt57Fcdp6MCVhAgTJ"
+        }
+      ],
+      "routeId": "ef96eb69f9b059e397ce6",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2736ac4312a155a95bb06fc6532",
+        "source": "https://open.spotify.com/album/1rLmqXt57Fcdp6MCVhAgTJ",
+        "w": 640,
+        "h": 640,
+        "title": "Show Me The Money 12 Episode 2",
+        "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-96caef46df7894",
+        "routeId": "ee21097b0312033623391",
+        "title": "Show Me The Money 12 Episode 2",
+        "catalogCount": 10,
+        "source": "https://open.spotify.com/album/1rLmqXt57Fcdp6MCVhAgTJ"
+      }
     }
   ],
   "routeHistory": []

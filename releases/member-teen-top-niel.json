@@ -159,12 +159,13 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/b1/75/a1b17561-f142-3b01-b2c4-6b1cde21adc5/191953087924.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/b1/75/a1b17561-f142-3b01-b2c4-6b1cde21adc5/191953087924.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/destiny-from-cool-summer-project-single/1525654282?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Destiny (from Cool Summer Project) - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       }
     },
     {
@@ -374,6 +375,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/steps-forward-instrumental/1769583585?i=1769583588&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/steps-forward-instrumental/1769583585?i=1769583588&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -462,6 +468,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/she-instrumental/1809761098?i=1809761365&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/she-instrumental/1809761098?i=1809761365&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],

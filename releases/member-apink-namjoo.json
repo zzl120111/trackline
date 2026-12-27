@@ -34,6 +34,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/a-year-ago-instrumental/1078138137?i=1078138142&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/a-year-ago-instrumental/1078138137?i=1078138142&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -84,6 +89,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/photograph-instrumental/1000953366?i=1000953425&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/photograph-instrumental/1000953366?i=1000953425&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -166,12 +176,13 @@
       "routeId": "e317e41e598a5868f1b26",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/b1/75/a1b17561-f142-3b01-b2c4-6b1cde21adc5/191953087924.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/b1/75/a1b17561-f142-3b01-b2c4-6b1cde21adc5/191953087924.jpg/600x600bb.jpg",
         "title": "Destiny (from Cool Summer Project) - Single",
         "source": "https://music.apple.com/us/album/destiny-from-cool-summer-project-single/1525654282?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "相同平台发行ID与已核目录交叉匹配；本次复查真实封面解码，通过同一发行关联引用。"
+        "w": 600,
+        "h": 600,
+        "note": "相同平台发行ID与已核目录交叉匹配；本次复查真实封面解码，通过同一发行关联引用。",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       }
     },
     {
@@ -242,6 +253,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/bird-instrumental/1530785705?i=1530786007&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/bird-instrumental/1530785705?i=1530786007&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -292,6 +308,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/last-trip-instrumental/1571852226?i=1571852228&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/last-trip-instrumental/1571852226?i=1571852228&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -414,6 +435,42 @@
         "title": "2026 Winter With US : Christmas Recipe",
         "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88528151",
         "catalogCount": 4
+      }
+    },
+    {
+      "title": "투유 프로젝트 - 슈가맨 Pt.1",
+      "date": "2015-10-21",
+      "dateSource": "https://music.bugs.co.kr/album/20003909",
+      "source": "https://open.spotify.com/album/6KzekXIgSpDKbFPlNPNDC7",
+      "type": "single",
+      "typeSource": "https://music.bugs.co.kr/album/20003909",
+      "credit": "Various Artists",
+      "tracks": [
+        {
+          "title": "잊었니",
+          "credit": "Nam Joo, Bomi",
+          "url": "https://open.spotify.com/track/4mFY9hHVX0HlnH09h0hiZf",
+          "number": 2,
+          "disc": 1,
+          "trackSourceEvidence": "https://open.spotify.com/album/6KzekXIgSpDKbFPlNPNDC7",
+          "routeId": "t4d721b493326238cfda3",
+          "participationSource": "https://open.spotify.com/album/6KzekXIgSpDKbFPlNPNDC7"
+        }
+      ],
+      "full": false,
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/6KzekXIgSpDKbFPlNPNDC7",
+      "identitySource": "https://tv.jtbc.co.kr/clip/pr10010383/pm10031604/vo10083116/view",
+      "additionalSource": "https://music.bugs.co.kr/album/20003909",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "routeId": "e9bdeb0cf0fb6dc5dc332",
+      "fullEditionLink": {
+        "artist": "source-edition-cdcd03168c3365",
+        "routeId": "ea34235ebf32866a1a6a3",
+        "title": "투유 프로젝트 - 슈가맨 Pt.1",
+        "catalogCount": 2,
+        "source": "https://open.spotify.com/album/6KzekXIgSpDKbFPlNPNDC7"
       }
     }
   ],

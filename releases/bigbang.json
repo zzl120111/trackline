@@ -520,7 +520,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/6EIRmz5GCPDHtgS1zfAhhw",
-          "routeId": "t57ec5bc2c545d6abb408"
+          "routeId": "t57ec5bc2c545d6abb408",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6EIRmz5GCPDHtgS1zfAhhw",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6EIRmz5GCPDHtgS1zfAhhw",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          }
         }
       ],
       "routeId": "efe290f54573e503bc33c",
@@ -4110,11 +4121,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/85/e0/3c85e041-1e86-12f0-9198-266da0509e27/AVBY-58295.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/85/e0/3c85e041-1e86-12f0-9198-266da0509e27/AVBY-58295.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/bigbang-japan-dome-tour-2014-2015-x/975964421",
-        "w": 100,
-        "h": 100,
-        "title": "BIGBANG JAPAN DOME TOUR 2014~2015 \"X\""
+        "w": 600,
+        "h": 600,
+        "title": "BIGBANG JAPAN DOME TOUR 2014~2015 \"X\"",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "routeId": "e5e570c482d14a3d47568",
       "catalogCount": 17,
@@ -5465,11 +5477,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ae/97/fb/ae97fbda-5a7c-409c-5cdb-512b78695dd3/AVBY-58142.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ae/97/fb/ae97fbda-5a7c-409c-5cdb-512b78695dd3/AVBY-58142.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/bigbang-alive-tour-2012-in-japan-special-final-in-dome/615287353",
-        "w": 100,
-        "h": 100,
-        "title": "BIGBANG ALIVE TOUR 2012 IN JAPAN SPECIAL FINAL IN DOME -TOKYO DOME 2012.12.05-"
+        "w": 600,
+        "h": 600,
+        "title": "BIGBANG ALIVE TOUR 2012 IN JAPAN SPECIAL FINAL IN DOME -TOKYO DOME 2012.12.05-",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "routeId": "e048036bcf7b0c544c955",
       "catalogCount": 18,

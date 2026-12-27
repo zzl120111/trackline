@@ -544,7 +544,18 @@
           "number": 2,
           "url": "https://open.spotify.com/track/2v1L4T9ZywZIIIDAlhZUs1",
           "credit": "HA:TFELT, Kim Bo Hyung, SURAN",
-          "routeId": "tc37c1c869625f716e41e"
+          "routeId": "tc37c1c869625f716e41e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2v1L4T9ZywZIIIDAlhZUs1",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2v1L4T9ZywZIIIDAlhZUs1",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          }
         }
       ],
       "editionNote": "Spotify此发行完整曲位已核；不代表整个生涯完整。",
@@ -557,6 +568,193 @@
         "h": 640,
         "title": "Cross Country OST Part.4",
         "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+      }
+    },
+    {
+      "title": "Dream High 2 (Original Television Soundtrack)",
+      "date": "2012-03-26",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv",
+      "full": false,
+      "catalogCount": 11,
+      "catalogCountSource": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "routeId": "eb10f47ab8d6ebed89871",
+      "tracks": [
+        {
+          "title": "Hello To Myself",
+          "credit": "HA:TFELT",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/5zK4vw8keUrlopMzuhCY8J",
+          "routeId": "teb9f956efb68e47c3808",
+          "participationSource": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv"
+        }
+      ],
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273fdd8ae201233eece24ec3a07",
+        "w": 640,
+        "h": 640,
+        "source": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv",
+        "title": "Dream High 2 (Original Television Soundtrack)",
+        "note": "原平台同一发行ID的完整曲目及位次直接数据；实际高清图解码。展示来源引用。",
+        "sha256": "c4b33416eac4694689b7a2d670633993e7a6f447f17fe249494f61875c9da83a"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-e740c10591f700",
+        "routeId": "e052450e13d1a96ab505a",
+        "title": "Dream High 2 (Original Television Soundtrack)",
+        "catalogCount": 11,
+        "source": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv"
+      }
+    },
+    {
+      "title": "Dream High 2 (Original Soundtrack)",
+      "date": "2012-03-26",
+      "type": "ost",
+      "credit": "J.Y. Park",
+      "source": "https://music.apple.com/us/album/512993607",
+      "full": false,
+      "catalogCount": 11,
+      "catalogCountSource": "https://music.apple.com/us/album/512993607",
+      "dateEvidence": "https://music.apple.com/us/album/512993607",
+      "typeSource": "https://music.apple.com/us/album/512993607",
+      "sourceMotherEdition": true,
+      "editionNote": "Apple公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "positionEvidence": "https://itunes.apple.com/lookup?id=512993607&entity=song&country=us",
+      "routeId": "ec07cd45405f45a6bc3d2",
+      "tracks": [
+        {
+          "title": "Hello to Myself",
+          "credit": "HA:TFELT",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/512993631",
+          "trackId": 512993631,
+          "routeId": "t394b03c3a0985baf5c01",
+          "participationSource": "https://music.apple.com/us/album/512993607"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2012 Holym",
+        "source": "https://music.apple.com/us/album/512993607"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/ba/f0/6bbaf011-b482-9531-3b69-fa6774417a18/DH2OffLine.jpg/100x100bb.jpg",
+        "title": "Dream High 2 (Original Soundtrack)",
+        "source": "https://music.apple.com/us/album/dream-high-2-original-soundtrack/512993607?uo=4",
+        "w": 100,
+        "h": 100,
+        "note": "Apple精确指定发行原图实际解码；仅显示来源。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-apple-512993607",
+        "routeId": "ee175d3fe6849458ffa9f",
+        "title": "Dream High 2 (Original Soundtrack)",
+        "catalogCount": 11,
+        "source": "https://music.apple.com/us/album/512993607"
+      }
+    },
+    {
+      "title": "natural mineral",
+      "type": "single",
+      "date": "2020-10-08",
+      "credit": "Dynamicduo, HA:TFELT, snzae, THAMA & SOLE",
+      "source": "https://music.apple.com/us/album/natural-mineral-single/1630759717?uo=4",
+      "full": true,
+      "tracks": [
+        {
+          "title": "natural mineral",
+          "credit": "Dynamicduo, HA:TFELT, snzae, THAMA & SOLE",
+          "url": "https://music.apple.com/us/album/natural-mineral/1630759717?i=1630759719&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "t9fe12981618a42d8db40",
+          "participationSource": "https://music.apple.com/us/album/natural-mineral-single/1630759717?uo=4"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2020 Amoeba Culture",
+        "source": "https://music.apple.com/us/album/natural-mineral-single/1630759717?uo=4"
+      },
+      "typeSource": "https://music.apple.com/us/album/natural-mineral-single/1630759717?uo=4",
+      "editionNote": "Apple公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "routeId": "e6ad7beb909a8f729a871",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/e4/2a/2be42a80-71fc-1cef-e392-2b0f767330fc/888272069341_Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/natural-mineral-single/1630759717?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "natural mineral"
+      },
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/natural-mineral-single/1630759717?uo=4"
+    },
+    {
+      "title": "Cross Country (Original Television Soundtrack), Pt. 1 - Single",
+      "date": "2017-03-12",
+      "type": "ost",
+      "credit": "HA:TFELT",
+      "source": "https://music.apple.com/us/album/cross-country-original-television-soundtrack-pt-1-single/1214760219",
+      "typeSource": "https://music.apple.com/us/album/cross-country-original-television-soundtrack-pt-1-single/1214760219",
+      "identitySource": "https://music.apple.com/us/album/me/904660942?uo=4",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/cross-country-original-television-soundtrack-pt-1-single/1214760219",
+      "dateEvidence": "https://music.apple.com/us/album/cross-country-original-television-soundtrack-pt-1-single/1214760219",
+      "full": true,
+      "country": "US",
+      "editionNote": "Apple Music 美国区同艺人ID（已有确证版次种子）完整发行，逐曲位、曲名与署名核实；不把其他地区同名版视为同一发行ID。",
+      "tracks": [
+        {
+          "title": "Thru the Sky",
+          "credit": "HA:TFELT",
+          "url": "https://music.apple.com/us/album/thru-the-sky/1214760219?i=1214760326&uo=4",
+          "disc": 1,
+          "number": 1,
+          "trackId": 1214760326,
+          "routeId": "t34e475a908dd3310d2b3"
+        },
+        {
+          "title": "Thru the Sky (Instrumental)",
+          "credit": "HA:TFELT",
+          "url": "https://music.apple.com/us/album/thru-the-sky-instrumental/1214760219?i=1214760327&uo=4",
+          "disc": 1,
+          "number": 2,
+          "trackId": 1214760327,
+          "routeId": "t693d4155a4b644451bdc",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/thru-the-sky-instrumental/1214760219?i=1214760327&uo=4",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/thru-the-sky-instrumental/1214760219?i=1214760327&uo=4",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          }
+        }
+      ],
+      "routeId": "ee8355629c222adf7cec4",
+      "rights": {
+        "name": "℗ 유한회사 에이비플래닛(AB Planet), 코니컨텐츠(Connie Contents), 클래프컴퍼니(CLEF Company),under license to Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/cross-country-original-television-soundtrack-pt-1-single/1214760219"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/50/5f/a6/505fa6a0-57a6-1e9d-76fc-eab5f86a3ff1/cover-_OST_Part.1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/cross-country-original-television-soundtrack-pt-1-single/1214760219",
+        "w": 600,
+        "h": 600,
+        "title": "Cross Country (Original Television Soundtrack), Pt. 1 - Single",
+        "note": "同一Apple发行ID、名称、署名及全部曲位完成核实；原图实际解码，Apple平台来源展示，后续优先更清晰Spotify同版。"
       }
     }
   ],

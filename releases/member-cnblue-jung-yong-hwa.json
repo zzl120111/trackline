@@ -877,6 +877,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1562643847",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1562643847",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -1190,6 +1195,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1537946776",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1537946776",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -2465,6 +2475,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6809718117",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6809718117",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -2762,24 +2777,39 @@
           "credit": "ジョン・ヨンファ",
           "number": 1,
           "disc": 1,
-          "url": "https://music.apple.com/jp/album/night-runner-shooting-star-japanese-ver/1871445569",
-          "routeId": "t3dee457bf8b722c36f38"
+          "url": "https://music.apple.com/jp/album/night-runner-shooting-star-japanese-ver/1871445569?i=1871445573&uo=4",
+          "routeId": "t3dee457bf8b722c36f38",
+          "trackSourceEvidence": "https://music.apple.com/jp/album/1871445569",
+          "sourceLinkNote": "iTunes precision album ID 1871445569; 3 audio tracks; release date 2026-02-11; exact disc 1 track 1, title and artist credit.",
+          "alternateSources": [
+            "https://music.apple.com/jp/album/night-runner-shooting-star-japanese-ver/1871445569"
+          ]
         },
         {
           "title": "Chocolate",
           "credit": "ジョン・ヨンファ",
           "number": 2,
           "disc": 1,
-          "url": "https://music.apple.com/jp/album/chocolate/1871445569",
-          "routeId": "t67ac44a3a6418ce20d09"
+          "url": "https://music.apple.com/jp/album/chocolate/1871445569?i=1871445575&uo=4",
+          "routeId": "t67ac44a3a6418ce20d09",
+          "trackSourceEvidence": "https://music.apple.com/jp/album/1871445569",
+          "sourceLinkNote": "iTunes precision album ID 1871445569; 3 audio tracks; release date 2026-02-11; exact disc 1 track 2, title and artist credit.",
+          "alternateSources": [
+            "https://music.apple.com/jp/album/chocolate/1871445569"
+          ]
         },
         {
           "title": "Dance on glass",
           "credit": "ジョン・ヨンファ",
           "number": 3,
           "disc": 1,
-          "url": "https://music.apple.com/jp/album/dance-on-glass/1871445569",
-          "routeId": "tea23dce0e36c68b325a8"
+          "url": "https://music.apple.com/jp/album/dance-on-glass/1871445569?i=1871445788&uo=4",
+          "routeId": "tea23dce0e36c68b325a8",
+          "trackSourceEvidence": "https://music.apple.com/jp/album/1871445569",
+          "sourceLinkNote": "iTunes precision album ID 1871445569; 3 audio tracks; release date 2026-02-11; exact disc 1 track 3, title and artist credit.",
+          "alternateSources": [
+            "https://music.apple.com/jp/album/dance-on-glass/1871445569"
+          ]
         }
       ],
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
@@ -2809,8 +2839,13 @@
           "credit": "ジョン・ヨンファ",
           "number": 1,
           "disc": 1,
-          "url": "https://music.apple.com/jp/album/10-000-hours-%E5%9C%8B%E9%9A%9B%E4%B8%AD%E6%96%87%E7%89%88/1566143575",
-          "routeId": "t61185b03c5d3498edb10"
+          "url": "https://music.apple.com/jp/album/10-000-hours-%E5%9C%8B%E9%9A%9B%E4%B8%AD%E6%96%87%E7%89%88/1566143575?i=1566143579&uo=4",
+          "routeId": "t61185b03c5d3498edb10",
+          "trackSourceEvidence": "https://music.apple.com/jp/album/1566143575",
+          "sourceLinkNote": "iTunes precision album ID 1566143575; 1 audio tracks; release date 2021-05-19; exact disc 1 track 1, title and artist credit.",
+          "alternateSources": [
+            "https://music.apple.com/jp/album/10-000-hours-%E5%9C%8B%E9%9A%9B%E4%B8%AD%E6%96%87%E7%89%88/1566143575"
+          ]
         }
       ],
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
@@ -3938,7 +3973,18 @@
           "disc": 1,
           "url": "https://music.apple.com/us/song/6809648352",
           "routeId": "t00d47bc932f52128ff41",
-          "trackSource": "https://music.apple.com/jp/album/heartstrings-original-television-soundtrack-part-3/6809648350"
+          "trackSource": "https://music.apple.com/jp/album/heartstrings-original-television-soundtrack-part-3/6809648350",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6809648352",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/6809648352",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          }
         },
         {
           "title": "Because I Miss You (Inst.)",
@@ -3947,7 +3993,18 @@
           "disc": 1,
           "url": "https://music.apple.com/us/song/6809648353",
           "routeId": "te0d0abca3de7244f6e57",
-          "trackSource": "https://music.apple.com/jp/album/heartstrings-original-television-soundtrack-part-3/6809648350"
+          "trackSource": "https://music.apple.com/jp/album/heartstrings-original-television-soundtrack-part-3/6809648350",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6809648353",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/6809648353",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          }
         },
         {
           "title": "Readdy To Fight?",
@@ -4025,7 +4082,18 @@
           "disc": 1,
           "url": "https://music.apple.com/us/song/6809717981",
           "routeId": "t7be076a7b91a80020ebd",
-          "trackSource": "https://music.apple.com/jp/album/reply-project-vol-1-single/6809717978"
+          "trackSource": "https://music.apple.com/jp/album/reply-project-vol-1-single/6809717978",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6809717981",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/6809717981",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          }
         }
       ],
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",

@@ -96,7 +96,18 @@
           "title": "손끝의 사랑 (Inst.)",
           "credit": "B1A4、서은광 & 이창섭、허영지(KARA)、A-JAX、APRIL、OH MY GIRL、케이시",
           "url": "https://music.bugs.co.kr/track/30277447",
-          "routeId": "tc463092614cc5b82901d"
+          "routeId": "tc463092614cc5b82901d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/30277447",
+            "note": "已存平台精确录音直链的正式元数据名称明确标注为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/30277447",
+            "note": "已存平台精确录音直链的正式元数据名称明确标注为伴奏版。"
+          }
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
@@ -208,6 +219,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1275475157",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1275475157",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -261,6 +277,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1575843876",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1575843876",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -357,11 +378,24 @@
           "title": "잊지 말아요 (Change Street Ver.)",
           "credit": "HUR YOUNGJI",
           "url": "https://music.bugs.co.kr/track/33855197",
-          "routeId": "t7a69a1a4df4ef048b353"
+          "routeId": "t7a69a1a4df4ef048b353",
+          "alternateTrackEvidence": {
+            "url": "https://open.spotify.com/track/3qJ77nOTtgWLrQ8n3FNVKs",
+            "source": "https://open.spotify.com/album/7rf6cWIhlmOR8tDsCueJP6",
+            "sameEditionVerified": false,
+            "note": "Spotify READY 4曲，公开发行日期2026-02-28，第四曲 Don’t Forget - Change Street Version 对应잊지 말아요 (Change Street Ver.)，署名HUR YOUNG JI对应；仅跨平台候选。"
+          }
         }
       ],
       "editionNote": "白智英同名曲翻唱，母版4曲。",
-      "routeId": "ec59a5c7120465322d033"
+      "routeId": "ec59a5c7120465322d033",
+      "alternateFullEditionEvidence": {
+        "artist": "source-edition-0a0b8231712bf8",
+        "routeId": "ee2def446022918734275",
+        "source": "https://open.spotify.com/album/7rf6cWIhlmOR8tDsCueJP6",
+        "catalogCount": 4,
+        "title": "Change Street Episode 9"
+      }
     },
     {
       "title": "체인지스트릿 (Change Street) Episode 11",

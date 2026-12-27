@@ -22,7 +22,10 @@
           "url": "https://music.apple.com/us/song/weeekly-day/1520356232",
           "disc": 1,
           "number": 1,
-          "routeId": "tbd048142bcf961d339b5"
+          "routeId": "tbd048142bcf961d339b5",
+          "alternateSources": [
+            "https://open.spotify.com/track/2c9U3dCAq63W5vm9B12XlQ"
+          ]
         },
         {
           "title": "Universe",
@@ -30,7 +33,10 @@
           "url": "https://music.apple.com/us/song/universe/1520356233",
           "disc": 1,
           "number": 2,
-          "routeId": "td16251156ba394f298ba"
+          "routeId": "td16251156ba394f298ba",
+          "alternateSources": [
+            "https://open.spotify.com/track/0IAyB6bQiODsZxYdyYF9F3"
+          ]
         },
         {
           "title": "Tag Me (@Me)",
@@ -38,7 +44,10 @@
           "url": "https://music.apple.com/us/song/tag-me-me/1520356234",
           "disc": 1,
           "number": 3,
-          "routeId": "t6348d537d2c84359222a"
+          "routeId": "t6348d537d2c84359222a",
+          "alternateSources": [
+            "https://open.spotify.com/track/4Zv9jfmPxCmn7NFHvSCwO4"
+          ]
         },
         {
           "title": "Hello",
@@ -46,7 +55,10 @@
           "url": "https://music.apple.com/us/song/hello/1520356235",
           "disc": 1,
           "number": 4,
-          "routeId": "t806e2e65c39a8d5af0ad"
+          "routeId": "t806e2e65c39a8d5af0ad",
+          "alternateSources": [
+            "https://open.spotify.com/track/1lQIem7Dg5do127SfpcKZ1"
+          ]
         },
         {
           "title": "Reality",
@@ -54,7 +66,10 @@
           "url": "https://music.apple.com/us/song/reality/1520356506",
           "disc": 1,
           "number": 5,
-          "routeId": "tf5a7a62060e566b6ca9c"
+          "routeId": "tf5a7a62060e566b6ca9c",
+          "alternateSources": [
+            "https://open.spotify.com/track/60JyYQjGgWL1jlOcobpHvJ"
+          ]
         }
       ],
       "routeId": "e8d5222e0974ca99e8cd2",
@@ -67,7 +82,11 @@
         "title": "We Are"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1520356230&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1520356230&entity=song&country=us&limit=200",
+      "alternateSources": [
+        "https://open.spotify.com/album/0qx1YZJgVYPhs8YpeMGUoE"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Wanna Be Ryan (Original Soundtrack)",
@@ -102,6 +121,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/boom-chi-ki-instrumental/1533405870?i=1533405873&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/boom-chi-ki-instrumental/1533405870?i=1533405873&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -214,7 +238,18 @@
           "number": 2,
           "credit": "Weeekly",
           "url": "https://music.bugs.co.kr/track/6076442",
-          "routeId": "t05892d9170cf44ef3a0f"
+          "routeId": "t05892d9170cf44ef3a0f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/6076442",
+            "note": "已存平台精确录音直链的正式元数据名称明确标注为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/6076442",
+            "note": "已存平台精确录音直链的正式元数据名称明确标注为伴奏版。"
+          }
         }
       ],
       "editionNote": "Bugs 韩国版完整曲序，Nuvocity 作曲。Apple 日期与曲数交叉核对。；同版音频曲位及题名逐项核对一致。",
@@ -248,7 +283,10 @@
           "url": "https://music.apple.com/us/album/yummy/1558430429?i=1558430430&uo=4",
           "routeId": "tc43ac2f3d60a2f6cbc41",
           "previousTrackSource": "https://music.apple.com/us/album/yummy/1558430429",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/0ZSM8ZM4fS9qauAsa6hwSr"
+          ]
         },
         {
           "title": "Lucky",
@@ -258,7 +296,10 @@
           "url": "https://music.apple.com/us/album/lucky/1558430429?i=1558430432&uo=4",
           "routeId": "t9d93c3f57a4c826b48ee",
           "previousTrackSource": "https://music.apple.com/us/album/lucky/1558430429",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/7C6XUqAlRDGQHbTCei0hIZ"
+          ]
         },
         {
           "title": "After School",
@@ -268,7 +309,10 @@
           "url": "https://music.apple.com/us/album/after-school/1558430429?i=1558430433&uo=4",
           "routeId": "t520ef4825a301b71759c",
           "previousTrackSource": "https://music.apple.com/us/album/after-school/1558430429",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/52CBUrIdyf8tbZaUY9iawE"
+          ]
         },
         {
           "title": "Uni",
@@ -278,7 +322,10 @@
           "url": "https://music.apple.com/us/album/uni/1558430429?i=1558430434&uo=4",
           "routeId": "tb1565957a43db0b7139c",
           "previousTrackSource": "https://music.apple.com/us/album/uni/1558430429",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/7kYazJ5817vqWiychEyHCX"
+          ]
         },
         {
           "title": "Butterfly",
@@ -288,7 +335,10 @@
           "url": "https://music.apple.com/us/album/butterfly/1558430429?i=1558430435&uo=4",
           "routeId": "t82f7516d5d904ee9a03e",
           "previousTrackSource": "https://music.apple.com/us/album/butterfly/1558430429",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/0XPgftiheW0wdIWOUNii78"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
@@ -302,7 +352,11 @@
         "title": "We Play"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1558430429&entity=song&country=us&limit=200",
+      "alternateSources": [
+        "https://open.spotify.com/album/4kU6DFVgZKoDYQPZk1OZp9"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "7days Tension",
@@ -337,6 +391,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/7days-tension-instrumental/1569174650?i=1569174653&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/7days-tension-instrumental/1569174650?i=1569174653&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -370,7 +429,10 @@
           "url": "https://music.apple.com/us/album/weekend/1578842456?i=1578842457&uo=4",
           "routeId": "t3e9863ddcfaee81d7871",
           "previousTrackSource": "https://music.apple.com/us/album/weekend/1578842456",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/3eJf2YWHfv8glZ8YwVcPTt"
+          ]
         },
         {
           "title": "Check It Out",
@@ -380,7 +442,10 @@
           "url": "https://music.apple.com/us/album/check-it-out/1578842456?i=1578842458&uo=4",
           "routeId": "tdaccb4ea2a28168527c6",
           "previousTrackSource": "https://music.apple.com/us/album/check-it-out/1578842456",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/5BCS0wrziNCgaiV4AqXzWh"
+          ]
         },
         {
           "title": "Holiday Party",
@@ -390,7 +455,10 @@
           "url": "https://music.apple.com/us/album/holiday-party/1578842456?i=1578842459&uo=4",
           "routeId": "t888f3d020ada19f46287",
           "previousTrackSource": "https://music.apple.com/us/album/holiday-party/1578842456",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/1oVEVmVaI590kt8bCZ90uU"
+          ]
         },
         {
           "title": "La Luna",
@@ -400,7 +468,10 @@
           "url": "https://music.apple.com/us/album/la-luna/1578842456?i=1578842460&uo=4",
           "routeId": "t58a3e0c9a41b60400af5",
           "previousTrackSource": "https://music.apple.com/us/album/la-luna/1578842456",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/10QUCUCNSVDw187Df6jvhV"
+          ]
         },
         {
           "title": "Memories of Summer Rain",
@@ -410,7 +481,10 @@
           "url": "https://music.apple.com/us/album/memories-of-summer-rain/1578842456?i=1578842461&uo=4",
           "routeId": "t6e867c907f45d32351e0",
           "previousTrackSource": "https://music.apple.com/us/album/memories-of-summer-rain/1578842456",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/6m17BWbA5nASaOf2iHR3Si"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
@@ -424,7 +498,11 @@
         "title": "Play Game : Holiday"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1578842456&entity=song&country=us&limit=200",
+      "alternateSources": [
+        "https://open.spotify.com/album/1FDlvA1PdZujiEhbXihIPJ"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Girls' World Season 2, Pt. 1 (Original Soundtrack)",
@@ -443,7 +521,10 @@
           "url": "https://music.apple.com/us/album/best-friend-we-can/1602474640?i=1602474643&uo=4",
           "routeId": "tb2754483b83d64221457",
           "previousTrackSource": "https://music.apple.com/us/album/best-friend-we-can/1602474640",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1602474640&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1602474640&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/6T98EGrtzGdjQkMoNzZkjU"
+          ]
         },
         {
           "title": "Best Friend (We Can) [Instrumental]",
@@ -459,6 +540,14 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/best-friend-we-can-instrumental/1602474640?i=1602474646&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "alternateSources": [
+            "https://open.spotify.com/track/4mL8p7UKonbBQ1Cdne0vus"
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/best-friend-we-can-instrumental/1602474640?i=1602474646&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -473,7 +562,11 @@
         "title": "Girls' World Season 2, Pt. 1 (Original Soundtrack)"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1602474640&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1602474640&entity=song&country=us&limit=200",
+      "alternateSources": [
+        "https://open.spotify.com/album/4FYuYv1HH7mVL9Wn0q864l"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Play Game : AWAKE",
@@ -492,7 +585,10 @@
           "url": "https://music.apple.com/us/album/ven-para/1612605042?i=1612605044&uo=4",
           "routeId": "t0e141e6ab59590c69d5c",
           "previousTrackSource": "https://music.apple.com/us/album/ven-para/1612605042",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1612605042&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1612605042&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/3kwr2hlIDwmwVAjKC7zshR"
+          ]
         },
         {
           "title": "Solar",
@@ -502,7 +598,10 @@
           "url": "https://music.apple.com/us/album/solar/1612605042?i=1612605045&uo=4",
           "routeId": "te355ed717b08d19f7e98",
           "previousTrackSource": "https://music.apple.com/us/album/solar/1612605042",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1612605042&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1612605042&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/4VJtWynaEkc0UOMSbXOnWg"
+          ]
         },
         {
           "title": "Where Is My Love?",
@@ -512,7 +611,10 @@
           "url": "https://music.apple.com/us/album/where-is-my-love/1612605042?i=1612605046&uo=4",
           "routeId": "t6c627c6668a6da67f904",
           "previousTrackSource": "https://music.apple.com/us/album/where-is-my-love/1612605042",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1612605042&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1612605042&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/0tyF2GmSsPllP9LeUIff8O"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
@@ -526,7 +628,11 @@
         "title": "Play Game : AWAKE"
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1612605042&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1612605042&entity=song&country=us&limit=200",
+      "alternateSources": [
+        "https://open.spotify.com/album/6ACwt54tvpe4XrMbxXzXXb"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Love(Kim Eana Project)",
@@ -561,6 +667,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/love-kim-eana-project-instrumental/1635724704?i=1635724706&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/love-kim-eana-project-instrumental/1635724704?i=1635724706&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -610,6 +721,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/happy-christmas-instrumental/1789775021?i=1789775179&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/happy-christmas-instrumental/1789775021?i=1789775179&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -643,7 +759,10 @@
           "url": "https://music.apple.com/us/album/good-day-special-daileee/1706035063?i=1706035186&uo=4",
           "routeId": "t24f5da51360280e4e775",
           "previousTrackSource": "https://music.apple.com/us/album/good-day-special-daileee/1706035063",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1706035063&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1706035063&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/2bxQoEPkVPlCNTUACMnEbh"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
@@ -657,7 +776,11 @@
         "title": "Good Day (Special Daileee)"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/1706035063"
+      "catalogCountSource": "https://music.apple.com/us/album/1706035063",
+      "alternateSources": [
+        "https://open.spotify.com/album/5iTWeHExLbtaLJPPFFD3Xq"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "ColoRise",
@@ -676,7 +799,10 @@
           "url": "https://music.apple.com/us/album/odyssey/1714197743?i=1714197744&uo=4",
           "routeId": "tb023580b96736eb8753c",
           "previousTrackSource": "https://music.apple.com/us/album/odyssey/1714197743",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/7hf0gThVJS19J6ZOITDCDp"
+          ]
         },
         {
           "title": "VROOM VROOM",
@@ -686,7 +812,10 @@
           "url": "https://music.apple.com/us/album/vroom-vroom/1714197743?i=1714197745&uo=4",
           "routeId": "t4261c825eb18eba26313",
           "previousTrackSource": "https://music.apple.com/us/album/vroom-vroom/1714197743",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/4lOlKcHOovGeQtCGWnEzKy"
+          ]
         },
         {
           "title": "Backwards",
@@ -696,7 +825,10 @@
           "url": "https://music.apple.com/us/album/backwards/1714197743?i=1714197746&uo=4",
           "routeId": "t6230e4f9ee7a2b29eb97",
           "previousTrackSource": "https://music.apple.com/us/album/backwards/1714197743",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/1pgKXLlRX9hnQGpIEdJbrW"
+          ]
         },
         {
           "title": "Sweet Dream",
@@ -706,7 +838,10 @@
           "url": "https://music.apple.com/us/album/sweet-dream/1714197743?i=1714197747&uo=4",
           "routeId": "t07c6ba73616cb1d03f45",
           "previousTrackSource": "https://music.apple.com/us/album/sweet-dream/1714197743",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/7dkQx3ZZgIKh4MZeOrKT2U"
+          ]
         },
         {
           "title": "A+",
@@ -716,7 +851,10 @@
           "url": "https://music.apple.com/us/album/a/1714197743?i=1714197748&uo=4",
           "routeId": "ted98f92ff9a41ea4f8b6",
           "previousTrackSource": "https://music.apple.com/us/album/a/1714197743",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/1ka1CLlcZWbcYBZUdZPChA"
+          ]
         },
         {
           "title": "RUBY-DUBY-DU",
@@ -726,7 +864,10 @@
           "url": "https://music.apple.com/us/album/ruby-duby-du/1714197743?i=1714197749&uo=4",
           "routeId": "t7ce25a90a9b8dfc4d42b",
           "previousTrackSource": "https://music.apple.com/us/album/ruby-duby-du/1714197743",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1714197743&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/6WL6kuwr6RhEDTKTDicbHQ"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
@@ -740,7 +881,11 @@
         "title": "ColoRise"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/1714197743"
+      "catalogCountSource": "https://music.apple.com/us/album/1714197743",
+      "alternateSources": [
+        "https://open.spotify.com/album/1VJ62OC6tQN9n5ss3uEQyr"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Strong Girl Nam-soon (Original Television Soundtrack), Pt.6",
@@ -759,7 +904,10 @@
           "url": "https://music.apple.com/us/album/i-wanna-fly/1715621322?i=1715621323&uo=4",
           "routeId": "t5b99f4c516079c10c95f",
           "previousTrackSource": "https://music.apple.com/us/album/i-wanna-fly/1715621322",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1715621322&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1715621322&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/5DCFLtJgcfbu2A4EPhmtLe"
+          ]
         },
         {
           "title": "I Wanna Fly (Inst.)",
@@ -775,6 +923,14 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/i-wanna-fly-inst/1715621322?i=1715621324&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "alternateSources": [
+            "https://open.spotify.com/track/2oQDBwW9kbgLPYnLV7e9Ti"
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/i-wanna-fly-inst/1715621322?i=1715621324&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -789,7 +945,11 @@
         "title": "Strong Girl Nam-soon (Original Television Soundtrack), Pt.6"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/1715621322"
+      "catalogCountSource": "https://music.apple.com/us/album/1715621322",
+      "alternateSources": [
+        "https://open.spotify.com/album/2w3uWGlXCbqujgX0rpagtN"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Stranger",
@@ -808,7 +968,10 @@
           "url": "https://music.apple.com/us/album/stranger/1726350955?i=1726350958&uo=4",
           "routeId": "t2e7b1db8460694dbabea",
           "previousTrackSource": "https://music.apple.com/us/album/stranger/1726350955",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1726350955&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1726350955&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/3lWNov4VlzcBZPLRgYFcHZ"
+          ]
         },
         {
           "title": "Stranger (English Ver.)",
@@ -826,7 +989,10 @@
             ],
             "source": "https://music.apple.com/us/album/stranger-english-ver/1726350955?i=1726350960&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
-          }
+          },
+          "alternateSources": [
+            "https://open.spotify.com/track/6mC0vZJFuCOhwMxgXZdD97"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
@@ -840,7 +1006,11 @@
         "title": "Stranger"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/1726350955"
+      "catalogCountSource": "https://music.apple.com/us/album/1726350955",
+      "alternateSources": [
+        "https://open.spotify.com/album/1XOdt7of67I6i0m3UNHaEF"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Bliss",
@@ -859,7 +1029,10 @@
           "url": "https://music.apple.com/us/album/twenties/1755132070?i=1755132073&uo=4",
           "routeId": "tb38a752e198600c394e4",
           "previousTrackSource": "https://music.apple.com/us/album/twenties/1755132070",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/7xNOeDidP4d1LCd4ZCCa1G"
+          ]
         },
         {
           "title": "LIGHTS ON",
@@ -869,7 +1042,10 @@
           "url": "https://music.apple.com/us/album/lights-on/1755132070?i=1755132076&uo=4",
           "routeId": "tb7e4da256c91a2e7e907",
           "previousTrackSource": "https://music.apple.com/us/album/lights-on/1755132070",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/2twVlgkEBjCecQXzathzlj"
+          ]
         },
         {
           "title": "Dance Dance Dance!",
@@ -879,7 +1055,10 @@
           "url": "https://music.apple.com/us/album/dance-dance-dance/1755132070?i=1755132077&uo=4",
           "routeId": "t77da09094f80aeba1187",
           "previousTrackSource": "https://music.apple.com/us/album/dance-dance-dance/1755132070",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/6odOE82SbVCmu46rs0hyn6"
+          ]
         },
         {
           "title": "Classic",
@@ -889,7 +1068,10 @@
           "url": "https://music.apple.com/us/album/classic/1755132070?i=1755132078&uo=4",
           "routeId": "t833c09a1a967f605d53a",
           "previousTrackSource": "https://music.apple.com/us/album/classic/1755132070",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/13AC4Ug8a80bI3hvGa5kUs"
+          ]
         },
         {
           "title": "Page (A Story That Reached Me)",
@@ -899,7 +1081,10 @@
           "url": "https://music.apple.com/us/album/page-a-story-that-reached-me/1755132070?i=1755132260&uo=4",
           "routeId": "tddd932e53e9d78d27477",
           "previousTrackSource": "https://music.apple.com/us/album/page-a-story-that-reached-me/1755132070",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1755132070&entity=song&country=us",
+          "alternateSources": [
+            "https://open.spotify.com/track/2YE1yw7ZvM2IE7GQgSp1nR"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
@@ -913,7 +1098,11 @@
         "title": "Bliss"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/1755132070"
+      "catalogCountSource": "https://music.apple.com/us/album/1755132070",
+      "alternateSources": [
+        "https://open.spotify.com/album/5L7D7qRVcgeuz9KqnbnxnK"
+      ],
+      "alternateSpotifyEvidenceNote": "Spotify READY完整列表与现有发行标题、曲数、逐曲题名及署名一致；仅列为另一平台对应版本的可核来源，未将不同发行平台编号等同。"
     },
     {
       "title": "Dailee",

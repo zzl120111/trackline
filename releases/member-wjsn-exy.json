@@ -96,6 +96,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1503297317",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1503297317",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -181,6 +186,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1616606983",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1616606983",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -474,11 +484,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/e5/fd/0ae5fd0c-f2f6-8945-2106-a00ccb022f52/123.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/e5/fd/0ae5fd0c-f2f6-8945-2106-a00ccb022f52/123.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/my-attitude-single/1566551799?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "My Attitude"
+        "w": 600,
+        "h": 600,
+        "title": "My Attitude",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1566551799&entity=song&country=us&limit=200",

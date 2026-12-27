@@ -496,6 +496,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/my-heart-inst/1726329642?i=1726329645&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/my-heart-inst/1726329642?i=1726329645&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -617,6 +622,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/through-the-wilderness-instrumental/6834183960?i=6834184136&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/through-the-wilderness-instrumental/6834183960?i=6834184136&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -633,6 +643,150 @@
         "title": "Through the Wilderness (Choir of God Original Soundtrack)"
       },
       "routeId": "eccf44c3f9d380dcc6530"
+    },
+    {
+      "title": "Dream High 2 (Original Television Soundtrack)",
+      "date": "2012-03-26",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv",
+      "full": false,
+      "catalogCount": 11,
+      "catalogCountSource": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "routeId": "e15389165c81009702f9c",
+      "tracks": [
+        {
+          "title": "B-Class Life",
+          "credit": "Jeong Jinwoon, Jinyoung, Kim Ji Soo, Kang So Ra",
+          "disc": 1,
+          "number": 7,
+          "url": "https://open.spotify.com/track/4QbQAYTuParXksxau0WwgR",
+          "routeId": "tb2de964af6988171855b",
+          "participationSource": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv"
+        },
+        {
+          "title": "B-Class Life - Instrumental",
+          "credit": "Jeong Jinwoon, Jinyoung, Kim Ji Soo, Kang So Ra",
+          "disc": 1,
+          "number": 11,
+          "url": "https://open.spotify.com/track/0QAXfDrwgpTRdCWRoLiFRZ",
+          "routeId": "ta9805e513409ae787636",
+          "participationSource": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0QAXfDrwgpTRdCWRoLiFRZ",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0QAXfDrwgpTRdCWRoLiFRZ",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。"
+          }
+        }
+      ],
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273fdd8ae201233eece24ec3a07",
+        "w": 640,
+        "h": 640,
+        "source": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv",
+        "title": "Dream High 2 (Original Television Soundtrack)",
+        "note": "原平台同一发行ID的完整曲目及位次直接数据；实际高清图解码。展示来源引用。",
+        "sha256": "c4b33416eac4694689b7a2d670633993e7a6f447f17fe249494f61875c9da83a"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-e740c10591f700",
+        "routeId": "e052450e13d1a96ab505a",
+        "title": "Dream High 2 (Original Television Soundtrack)",
+        "catalogCount": 11,
+        "source": "https://open.spotify.com/album/489NH9ZEQJtorGP0R3fxxv"
+      }
+    },
+    {
+      "title": "Dream High 2 (Original Soundtrack)",
+      "date": "2012-03-26",
+      "type": "ost",
+      "credit": "J.Y. Park",
+      "source": "https://music.apple.com/us/album/512993607",
+      "full": false,
+      "catalogCount": 11,
+      "catalogCountSource": "https://music.apple.com/us/album/512993607",
+      "dateEvidence": "https://music.apple.com/us/album/512993607",
+      "typeSource": "https://music.apple.com/us/album/512993607",
+      "sourceMotherEdition": true,
+      "editionNote": "Apple公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "positionEvidence": "https://itunes.apple.com/lookup?id=512993607&entity=song&country=us",
+      "routeId": "e88d9e51b12d2fb90dfd7",
+      "tracks": [
+        {
+          "title": "B Class Life",
+          "credit": "Jeong Jinwoon, Jr., Kim Ji-su & Kang Sora",
+          "disc": 1,
+          "number": 7,
+          "url": "https://music.apple.com/us/song/512993648",
+          "trackId": 512993648,
+          "routeId": "t04e8fe57fda51407e54c",
+          "participationSource": "https://music.apple.com/us/album/512993607"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2012 Holym",
+        "source": "https://music.apple.com/us/album/512993607"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/ba/f0/6bbaf011-b482-9531-3b69-fa6774417a18/DH2OffLine.jpg/100x100bb.jpg",
+        "title": "Dream High 2 (Original Soundtrack)",
+        "source": "https://music.apple.com/us/album/dream-high-2-original-soundtrack/512993607?uo=4",
+        "w": 100,
+        "h": 100,
+        "note": "Apple精确指定发行原图实际解码；仅显示来源。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-apple-512993607",
+        "routeId": "ee175d3fe6849458ffa9f",
+        "title": "Dream High 2 (Original Soundtrack)",
+        "catalogCount": 11,
+        "source": "https://music.apple.com/us/album/512993607"
+      }
+    },
+    {
+      "title": "KARA SoloCollection",
+      "date": "2012-11-30",
+      "credit": "KARA",
+      "source": "https://open.spotify.com/album/1fi6GZ530OpKvbzN6rWOJo",
+      "type": "album",
+      "typeSource": "https://open.spotify.com/album/1fi6GZ530OpKvbzN6rWOJo",
+      "full": false,
+      "catalogCount": 10,
+      "catalogCountSource": "https://open.spotify.com/album/1fi6GZ530OpKvbzN6rWOJo",
+      "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "sourceMotherEdition": true,
+      "routeId": "e4c85139336b120f0ae66",
+      "tracks": [
+        {
+          "title": "Lost (feat. Jeong Jinwoon)",
+          "credit": "Nicole, Jeong Jinwoon",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/1hg8eiDIrkPqXO4HkZYjMD",
+          "routeId": "t61cbc2414f5e58f4fb90",
+          "participationSource": "https://open.spotify.com/album/1fi6GZ530OpKvbzN6rWOJo"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "fullEditionLink": {
+        "artist": "source-edition-9538b1116ed331",
+        "routeId": "ed648a18895e8db3e1d48",
+        "title": "KARA SoloCollection",
+        "catalogCount": 10,
+        "source": "https://open.spotify.com/album/1fi6GZ530OpKvbzN6rWOJo"
+      }
     }
   ],
   "routeHistory": []
