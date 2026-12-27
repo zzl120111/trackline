@@ -393,7 +393,12 @@
           "number": 1,
           "credit": "KARD",
           "url": "https://music.apple.com/us/album/intro-humming/1417145456?i=1417145458&uo=4",
-          "routeId": "t02127758edf10e69b9e7"
+          "routeId": "t02127758edf10e69b9e7",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.apple.com/us/album/intro-humming/1417145456?i=1417145458&uo=4",
+            "note": "发行平台正式曲名明确标注Intro。"
+          }
         },
         {
           "title": "Moonlight",
@@ -401,7 +406,12 @@
           "number": 2,
           "credit": "KARD",
           "url": "https://music.apple.com/us/album/moonlight/1417145456?i=1417145459&uo=4",
-          "routeId": "t44ff271a178daa4a2eb3"
+          "routeId": "t44ff271a178daa4a2eb3",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/20182355?wl_ref=list_ab_01_ab",
+            "note": "DSP发行介绍区分主打与该版收录曲。"
+          }
         },
         {
           "title": "Ride on the Wind",
@@ -409,7 +419,12 @@
           "number": 3,
           "credit": "KARD",
           "url": "https://music.apple.com/us/album/ride-on-the-wind/1417145456?i=1417145460&uo=4",
-          "routeId": "t6a80b50beaf6215b0ab8"
+          "routeId": "t6a80b50beaf6215b0ab8",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20182355?wl_ref=list_ab_01_ab",
+            "note": "DSP发行介绍明确主打曲。"
+          }
         },
         {
           "title": "Knockin' on My Heaven's Door",
@@ -417,7 +432,12 @@
           "number": 4,
           "credit": "KARD",
           "url": "https://music.apple.com/us/album/knockin-on-my-heavens-door/1417145456?i=1417145461&uo=4",
-          "routeId": "t27ded52141dda3e7feb0"
+          "routeId": "t27ded52141dda3e7feb0",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/20182355?wl_ref=list_ab_01_ab",
+            "note": "DSP发行介绍区分主打与该版收录曲。"
+          }
         },
         {
           "title": "Dímelo",
@@ -425,7 +445,12 @@
           "number": 5,
           "credit": "KARD",
           "url": "https://music.apple.com/us/album/d%C3%ADmelo/1417145456?i=1417145462&uo=4",
-          "routeId": "tc6b5187bdcbbbd2e2014"
+          "routeId": "tc6b5187bdcbbbd2e2014",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/20182355?wl_ref=list_ab_01_ab",
+            "note": "DSP发行介绍区分主打与该版收录曲。"
+          }
         },
         {
           "title": "Ride on the Wind (Instrumental)",
@@ -433,7 +458,18 @@
           "number": 6,
           "credit": "KARD",
           "url": "https://music.apple.com/us/album/ride-on-the-wind-instrumental/1417145456?i=1417145463&uo=4",
-          "routeId": "tfad61d2bc262f5c9edbc"
+          "routeId": "tfad61d2bc262f5c9edbc",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/ride-on-the-wind-instrumental/1417145456?i=1417145463&uo=4",
+            "note": "发行平台明确标注为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/ride-on-the-wind-instrumental/1417145456?i=1417145463&uo=4",
+            "note": "发行平台正式标注为伴奏版本。"
+          }
         }
       ],
       "editionNote": "Apple Music US 数字发行；声明曲数与音频返回曲数一致；曲目原署名保留",
