@@ -477,7 +477,15 @@
           "disc": 1,
           "credit": "Double S 301",
           "url": "https://music.apple.com/jp/album/hello-mello-japanese-ver/1248675524?i=1248675525&uo=4",
-          "routeId": "t24880addc5b19d8b7f6d"
+          "routeId": "t24880addc5b19d8b7f6d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/hello-mello-japanese-ver/1248675524?i=1248675525&uo=4",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
+          }
         },
         {
           "title": "SUMMER LOVE",
@@ -501,7 +509,13 @@
           "disc": 1,
           "credit": "Double S 301",
           "url": "https://music.apple.com/jp/album/hello-mello-inst/1248675524?i=1248675539&uo=4",
-          "routeId": "tbc079c87df1d1e92f8ae"
+          "routeId": "tbc079c87df1d1e92f8ae",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/hello-mello-inst/1248675524?i=1248675539&uo=4",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          }
         }
       ],
       "platformGenre": "ポップ",
