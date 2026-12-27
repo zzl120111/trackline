@@ -828,13 +828,21 @@
       "catalogCount": 12,
       "catalogCountSource": "https://music.apple.com/us/album/to-anyone/1336366693?uo=4",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/44/b4/88/44b48832-27a1-939d-923e-e703c89c223a/8806384554595.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/to-anyone/1336366693",
+        "provider": "Wikimedia Commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/To_Anyone.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:To_Anyone.jpg",
+        "credit": "YG Entertainment",
+        "license": "YG Entertainment · CC BY 2.0",
+        "licenseCode": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "localPath": "assets/release-covers/2ne1-commons-fa4e018237fdf7.jpg",
         "w": 600,
         "h": 600,
+        "sourceSha1": "bd665275194397c4cfe25cf8ddf5825a4a4daa7d",
+        "localSha256": "fa4e018237fdf7432c22aa962718246d6f208978be34213d41584b788c59eb42",
+        "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "To Anyone",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "editionSource": "https://music.apple.com/us/album/to-anyone/1336366693"
       },
       "full": false,
       "tracks": [
@@ -856,7 +864,16 @@
         "source": "https://music.apple.com/us/album/to-anyone/1336366693",
         "catalogCount": 12
       },
-      "routeId": "ee1bf5cd81b1f2869de74"
+      "routeId": "ee1bf5cd81b1f2869de74",
+      "previousCover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/44/b4/88/44b48832-27a1-939d-923e-e703c89c223a/8806384554595.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/to-anyone/1336366693",
+        "w": 600,
+        "h": 600,
+        "title": "To Anyone",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+      }
     }
   ],
   "routeHistory": []
