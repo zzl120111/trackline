@@ -2785,7 +2785,13 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.apple.com/us/song/1155054506",
-          "routeId": "t4e066617690514d7591d"
+          "routeId": "t4e066617690514d7591d",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1155054506",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          }
         }
       ],
       "editionNote": "Apple Music艺人目录同ID，发行音频曲位与正式Lookup计数一致。",
@@ -3324,7 +3330,13 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.apple.com/us/song/1278809385",
-          "routeId": "t9d45c732ccbb4a7ffa3c"
+          "routeId": "t9d45c732ccbb4a7ffa3c",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1278809385",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          }
         }
       ],
       "editionNote": "Apple Music正式详情明确4首，iTunes同发行ID返回4个音频曲位；原metadata标示5含非音频差异，以正式音频页核准，不将视频计为歌曲。",
