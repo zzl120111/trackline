@@ -73,7 +73,18 @@
           "number": 8,
           "credit": "듀스 (DEUX)",
           "url": "https://music.bugs.co.kr/album/5251?wl_ref=list_ab_01_ab",
-          "routeId": "tbf9ae495088ae2dbbbee"
+          "routeId": "tbf9ae495088ae2dbbbee",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/5251?wl_ref=list_ab_01_ab",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/5251?wl_ref=list_ab_01_ab",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "credit": "DEUX",
@@ -432,6 +443,12 @@
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=15188179",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.melon.com/song/detail.htm?songId=604036839",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
           }
         },
         {
@@ -523,6 +540,12 @@
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=15188179",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.melon.com/song/detail.htm?songId=604036844",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
           }
         }
       ],
@@ -792,7 +815,12 @@
           "number": 3,
           "disc": 1,
           "url": "https://music.apple.com/us/song/1804591032",
-          "routeId": "t8bdc1bb08cd34179f333"
+          "routeId": "t8bdc1bb08cd34179f333",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1804591032",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         },
         {
           "title": "떠나버려 (Remix)",
@@ -800,7 +828,12 @@
           "number": 4,
           "disc": 1,
           "url": "https://music.apple.com/us/song/1804591033",
-          "routeId": "tb3d703cf0d8a4c399edf"
+          "routeId": "tb3d703cf0d8a4c399edf",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1804591033",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         },
         {
           "title": "무제",
@@ -1336,7 +1369,12 @@
           "number": 1,
           "disc": 1,
           "url": "https://music.apple.com/us/song/6834205844",
-          "routeId": "tb073cece66119dc5401f"
+          "routeId": "tb073cece66119dc5401f",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6834205844",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "rights": {

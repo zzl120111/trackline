@@ -20,7 +20,16 @@
           "number": 1,
           "url": "https://music.bugs.co.kr/track/32522574",
           "participationSource": "https://music.bugs.co.kr/album/20463385",
-          "routeId": "t5564bd669669378e60d3"
+          "routeId": "t5564bd669669378e60d3",
+          "verifiedContributors": [
+            {
+              "id": "member-the-rose-dojoon",
+              "name": "박도준 (The Rose)",
+              "role": "演唱署名",
+              "source": "https://music.bugs.co.kr/track/32522574",
+              "identitySource": "https://music.bugs.co.kr/album/20463385"
+            }
+          ]
         },
         {
           "title": "Burn (Inst.)",
@@ -40,11 +49,29 @@
             "codes": [],
             "source": "https://music.bugs.co.kr/track/32522575",
             "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
-          }
+          },
+          "verifiedContributors": [
+            {
+              "id": "member-the-rose-dojoon",
+              "name": "박도준 (The Rose)",
+              "role": "来源署名（伴奏版）",
+              "source": "https://music.bugs.co.kr/track/32522575",
+              "identitySource": "https://music.bugs.co.kr/album/20463385"
+            }
+          ]
         }
       ],
       "editionNote": "Bugs发行说明直接标注 박도준 (The Rose)。伴奏版本为该发行中的无主唱伴奏录音。",
-      "routeId": "e7adf0d315033705e4781"
+      "routeId": "e7adf0d315033705e4781",
+      "verifiedContributors": [
+        {
+          "id": "member-the-rose-dojoon",
+          "name": "박도준",
+          "role": "发行署名",
+          "source": "https://music.bugs.co.kr/album/20463385",
+          "identitySource": "https://music.bugs.co.kr/album/20463385"
+        }
+      ]
     },
     {
       "title": "어게인 마이 라이프 OST",
@@ -64,7 +91,16 @@
           "number": 3,
           "url": "https://music.bugs.co.kr/track/32557654",
           "participationSource": "https://music.bugs.co.kr/album/20471661",
-          "routeId": "t7c6905203039e555ff9c"
+          "routeId": "t7c6905203039e555ff9c",
+          "verifiedContributors": [
+            {
+              "id": "member-the-rose-dojoon",
+              "name": "박도준 (The Rose)",
+              "role": "演唱署名",
+              "source": "https://music.bugs.co.kr/track/32557654",
+              "identitySource": "https://music.bugs.co.kr/album/20471661"
+            }
+          ]
         },
         {
           "title": "Burn (Inst.)",
@@ -84,11 +120,29 @@
             "codes": [],
             "source": "https://music.bugs.co.kr/track/32557662",
             "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
-          }
+          },
+          "verifiedContributors": [
+            {
+              "id": "member-the-rose-dojoon",
+              "name": "박도준 (The Rose)",
+              "role": "来源署名（伴奏版）",
+              "source": "https://music.bugs.co.kr/track/32557662",
+              "identitySource": "https://music.bugs.co.kr/album/20471661"
+            }
+          ]
         }
       ],
       "editionNote": "仅显示正式原声合辑中署名该成员的两个曲位；不视为完整个人专辑。",
-      "routeId": "edb848d9ddc4ba75c911e"
+      "routeId": "edb848d9ddc4ba75c911e",
+      "alternateFullEditionEvidence": {
+        "routeId": "ee4db443e9378a1c6d8eb",
+        "title": "Again my life (Original Television Soundtrack)",
+        "source": "https://music.apple.com/us/album/1627431918",
+        "catalogCount": 16,
+        "artist": "source-edition-apple-1627431918",
+        "sameEditionVerified": false,
+        "note": "Apple Music US 2022-06-03公开16曲，#3 Burn及#11 Burn伴奏与既有Bugs参与曲位和身份相符；原Bugs无法访问，保留不同平台ID、仅替代证据。"
+      }
     }
   ],
   "routeHistory": []

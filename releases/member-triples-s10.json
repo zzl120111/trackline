@@ -274,7 +274,18 @@
           "credit": "Seo Dahyun",
           "url": "https://open.spotify.com/track/1DxKE68efOEqaid60wEHsS",
           "durationMs": 237000,
-          "routeId": "tdda21d1d66aff5f82aab"
+          "routeId": "tdda21d1d66aff5f82aab",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1DxKE68efOEqaid60wEHsS",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1DxKE68efOEqaid60wEHsS",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "editionNote": "Spotify 目录API状态READY，母版公开作品列表与曲位数量一致；Apple Music 1838646884 双曲交叉确认；伴奏版独立曲位。",

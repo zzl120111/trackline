@@ -75,7 +75,18 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.melon.com/album/detail.htm?albumId=2319553",
-          "routeId": "t335efe8949de06da10a2"
+          "routeId": "t335efe8949de06da10a2",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         },
         {
           "title": "우연히 봄 (Inst.)",
@@ -1798,7 +1809,18 @@
           "number": 2,
           "disc": 1,
           "url": "https://m.its-new.co.kr/music/library_detail.aspx?album_type=&lang=kr&pageNum=1&search=&seq=3128&type=digital",
-          "routeId": "t5c716f8c3736448375b9"
+          "routeId": "t5c716f8c3736448375b9",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://m.its-new.co.kr/music/library_detail.aspx?album_type=&lang=kr&pageNum=1&search=&seq=3128&type=digital",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://m.its-new.co.kr/music/library_detail.aspx?album_type=&lang=kr&pageNum=1&search=&seq=3128&type=digital",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "editionNote": "正式来源曲位已核；成员视图不代表完整生涯。",

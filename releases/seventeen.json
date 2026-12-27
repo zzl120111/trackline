@@ -1803,7 +1803,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.seventeen-17.jp/statics/24h",
-          "routeId": "t5f186d85283e7f9b7480"
+          "routeId": "t5f186d85283e7f9b7480",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.seventeen-17.jp/statics/24h",
+            "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          }
         },
         {
           "title": "247 -Japanese ver.-",
@@ -1811,7 +1819,15 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.seventeen-17.jp/statics/24h",
-          "routeId": "t7f4fe1fdd91c14873394"
+          "routeId": "t7f4fe1fdd91c14873394",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.seventeen-17.jp/statics/24h",
+            "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          }
         },
         {
           "title": "Chilli -Japanese ver.-",
@@ -1819,7 +1835,15 @@
           "disc": 1,
           "number": 4,
           "url": "https://www.seventeen-17.jp/statics/24h",
-          "routeId": "t3f64ade06dce5f0bef55"
+          "routeId": "t3f64ade06dce5f0bef55",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.seventeen-17.jp/statics/24h",
+            "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          }
         },
         {
           "title": "Together -Japanese ver.-",
@@ -1827,7 +1851,15 @@
           "disc": 1,
           "number": 5,
           "url": "https://www.seventeen-17.jp/statics/24h",
-          "routeId": "tcd2d8533939ad5c64c95"
+          "routeId": "tcd2d8533939ad5c64c95",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.seventeen-17.jp/statics/24h",
+            "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          }
         }
       ],
       "editionNote": "日本官方发行日2020-09-09；部分地区提前一天上架。",
@@ -5375,7 +5407,15 @@
           "number": 2,
           "credit": "SEVENTEEN, DJ Khaled",
           "url": "https://open.spotify.com/track/61HEVn08IpqpAHnqqc38RB",
-          "routeId": "tff628d2ace795ab5ee1d"
+          "routeId": "tff628d2ace795ab5ee1d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/61HEVn08IpqpAHnqqc38RB",
+            "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          }
         },
         {
           "title": "LOVE, MONEY, FAME - Sped Up Ver.",
@@ -5391,7 +5431,12 @@
           "number": 4,
           "credit": "SEVENTEEN",
           "url": "https://open.spotify.com/track/61r3yzUmILG3cIquKdFRZO",
-          "routeId": "t6969ce1f20b8b161d4fa"
+          "routeId": "t6969ce1f20b8b161d4fa",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/61r3yzUmILG3cIquKdFRZO",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         },
         {
           "title": "LOVE, MONEY, FAME - TAK Remix",
@@ -5399,10 +5444,25 @@
           "number": 5,
           "credit": "SEVENTEEN",
           "url": "https://open.spotify.com/track/2kMUi2FZkuj8d4lNo3UtzY",
-          "routeId": "ta133929ea444ecfa7a87"
+          "routeId": "ta133929ea444ecfa7a87",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/2kMUi2FZkuj8d4lNo3UtzY",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
-      "routeId": "e0f165df6ed5177f77b9c"
+      "routeId": "e0f165df6ed5177f77b9c",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731656387deb79081776473fed",
+        "source": "https://open.spotify.com/album/1hlYRB6IT9ycuy06uLgcP7",
+        "title": "LOVE, MONEY, FAME (Remixes)",
+        "w": 640,
+        "h": 640,
+        "sha256": "e6c92c5ee6166255f6a22830f3db5055738aee9140c12f691a9f24944b0cad01",
+        "note": "Spotify原始同版图片实际下载并解码；发行名、日期、艺人、曲序及同一曲目ID完全一致。仅合规展示引用。"
+      }
     },
     {
       "title": "Dirty Dancing (Dem Jointz Remix)",
@@ -5424,7 +5484,12 @@
           "number": 1,
           "credit": "New Kids On The Block, SEVENTEEN, Dem Jointz",
           "url": "https://open.spotify.com/track/6KfYVOicblNB8CaDZwbxiT",
-          "routeId": "t3677893549e58fc2ed2f"
+          "routeId": "t3677893549e58fc2ed2f",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/6KfYVOicblNB8CaDZwbxiT",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "routeId": "e4eb7788290e96bda50c7"

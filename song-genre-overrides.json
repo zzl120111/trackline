@@ -2112,6 +2112,42 @@
     "tb20538ced0b61578f3eb": {
       "from": null,
       "to": "g8f2a0395f034ff6176"
+    },
+    "t4bbe73e6cef6a9377d81": {
+      "from": "g6cf12603929825ee3",
+      "to": "gb773c3a86beda0466b"
+    },
+    "t1d0fa07ddaef5314126f": {
+      "from": "g2ce5b7da81da3d35f",
+      "to": "g4344dc230a19992b5a"
+    },
+    "tf3dcc59fc06f57630e09": {
+      "from": "g0be1c4b496ccf6230",
+      "to": "gcf2045d9f0d992dcf6"
+    },
+    "tf6b234cff35b10e961d0": {
+      "from": "g59a0706a774d65f16",
+      "to": "g6027ba8ba4f9a6a7b1"
+    },
+    "td9193733d59ab69fb418": {
+      "from": "ge56118f8fe91f090a",
+      "to": "g1af6041d429c52e100"
+    },
+    "t25876730728aaa6f0f4c": {
+      "from": "g301acf78d6f9259c0",
+      "to": "g02fd3804050241051c"
+    },
+    "t542476cf6ef9b1c72679": {
+      "from": "g4e97f204e846c8183",
+      "to": "g3fedd418896d660e6f"
+    },
+    "t5564bd669669378e60d3": {
+      "from": null,
+      "to": "g6e6f08ebfaf0f554d806"
+    },
+    "t7c6905203039e555ff9c": {
+      "from": null,
+      "to": "g6e6f08ebfaf0f554d806"
     }
   },
   "note": "原曲风登记表完整保留；具体曲风、声音特征与宽类记录分别追加，不将宽类假算细分曲风。",
@@ -4736,6 +4772,73 @@
       "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
       "note": "FNC明确为中速合成器流行。",
       "kind": "specific"
+    },
+    "gb773c3a86beda0466b": {
+      "primary": "流行舞曲（Dance-pop）",
+      "secondary": [],
+      "source": "https://fncent.com/?bid=album&m=bbs&ma_cate=1&ma_lang=1&mod=view&r=SF9&uid=60019",
+      "note": "官方逐曲介绍明确为流行舞曲，采用合成器、贝斯及铜管。",
+      "kind": "specific"
+    },
+    "g4344dc230a19992b5a": {
+      "primary": "流行舞曲（Dance-pop）",
+      "secondary": [],
+      "source": "https://fncent.com/?bid=album&m=bbs&ma_cate=1&ma_lang=1&mod=view&r=SF9&uid=60019",
+      "note": "官方逐曲介绍明确曲风，并描述吉他与弦乐。",
+      "kind": "specific"
+    },
+    "gcf2045d9f0d992dcf6": {
+      "primary": "节奏布鲁斯（R&B）",
+      "secondary": [
+        "陷阱音乐（Trap）"
+      ],
+      "source": "https://fncent.com/?bid=album&m=bbs&ma_cate=1&ma_lang=1&mod=view&r=SF9&uid=60019",
+      "note": "官方明确为带Trap元素的R&B。",
+      "kind": "specific"
+    },
+    "g6027ba8ba4f9a6a7b1": {
+      "primary": "放克（Funk）",
+      "secondary": [
+        "碎拍（Breakbeat）"
+      ],
+      "source": "https://fncent.com/?bid=album&m=bbs&ma_cate=1&ma_lang=1&mod=view&r=SF9&uid=60019",
+      "note": "官方说明采用合成器贝斯与碎拍的Funk风格。",
+      "kind": "specific"
+    },
+    "g1af6041d429c52e100": {
+      "primary": "另类节奏布鲁斯（Alternative R&B）",
+      "secondary": [
+        "迪斯科（Disco）"
+      ],
+      "source": "https://fncent.com/?bid=album&m=bbs&ma_cate=1&ma_lang=1&mod=view&r=SF9&uid=60019",
+      "note": "官方明确另类R&B结合Disco节奏。",
+      "kind": "specific"
+    },
+    "g02fd3804050241051c": {
+      "primary": "摇滚乐（Rock）",
+      "secondary": [
+        "80年代乐队／Shuffle节奏"
+      ],
+      "source": "https://day6.jype.com/discography/cd6qrtve",
+      "note": "JYP明确该曲用Shuffle节奏演绎80年代乐队音色。",
+      "kind": "specific-style"
+    },
+    "g3fedd418896d660e6f": {
+      "primary": "混合摇滚",
+      "secondary": [
+        "嘻哈节奏",
+        "抒情和弦"
+      ],
+      "source": "https://day6.jype.com/discography/cd6qrtve",
+      "note": "官方明确该曲为主打的英语录音版本，介绍该作的摇滚音色、嘻哈节奏及抒情和弦。",
+      "kind": "specific"
+    },
+    "g6e6f08ebfaf0f554d806": {
+      "primary": "摇滚／金属",
+      "secondary": [],
+      "source": "https://www.melon.com/album/detail.htm?albumId=10929038",
+      "note": "Melon该OST明确平台摇滚／金属分类；不推断细分曲风。",
+      "kind": "platform-category"
     }
   }
 }

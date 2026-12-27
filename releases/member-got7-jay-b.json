@@ -1510,6 +1510,15 @@
         "h": 300,
         "title": "nostalgia",
         "note": "精确发行ID对应原图实际解码；保留来源引用。"
+      },
+      "alternateFullEditionEvidence": {
+        "routeId": "e4196dee00096db2d5f6c",
+        "title": "nostalgia",
+        "source": "https://music.apple.com/us/album/nostalgia-single/1601927880?uo=4",
+        "catalogCount": 2,
+        "artist": "junny",
+        "sameEditionVerified": false,
+        "note": "现有完整Apple版2021-12-27 2曲与既有Spotify READY参与#1证据相符，精确Apple源URL含查询参数，跨平台不冒充同ID。"
       }
     },
     {
@@ -2784,7 +2793,18 @@
           "number": 7,
           "url": "https://open.spotify.com/track/5aIQp7EKALHTZkuz24p8Jq",
           "routeId": "t6eda561733d4ab357c3c",
-          "participationSource": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM"
+          "participationSource": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/5aIQp7EKALHTZkuz24p8Jq",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/5aIQp7EKALHTZkuz24p8Jq",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "cover": {
