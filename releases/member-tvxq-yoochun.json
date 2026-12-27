@@ -203,7 +203,15 @@
           "trackId": 1540580170,
           "disc": 1,
           "number": 5,
-          "routeId": "t91f42cf3620e63d0ed37"
+          "routeId": "t91f42cf3620e63d0ed37",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/somebody-to-love-me-english-version/1540579712?i=1540580170&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "SEE YOU AGAIN (Japanese Version)",
@@ -212,7 +220,15 @@
           "trackId": 1540580171,
           "disc": 1,
           "number": 6,
-          "routeId": "t0f18daba68b0f8b2cc6d"
+          "routeId": "t0f18daba68b0f8b2cc6d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/see-you-again-japanese-version/1540579712?i=1540580171&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "SEE YOU AGAIN (Thai Version)",
@@ -231,12 +247,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/42/34/73/42347316-a7f7-b51e-606c-527823ec0a82/190295064631.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/re-mind/1540579712?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/42/34/73/42347316-a7f7-b51e-606c-527823ec0a82/190295064631.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "RE: mind",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/re-mind/1540579712?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -321,7 +337,15 @@
           "trackId": 6764543091,
           "disc": 1,
           "number": 8,
-          "routeId": "t39a109fda9a981d8edb3"
+          "routeId": "t39a109fda9a981d8edb3",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/slow-dance-japanese-version/1895826303?i=6764543091&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Slow dance (Chinese Version)",
@@ -330,7 +354,15 @@
           "trackId": 6764543093,
           "disc": 1,
           "number": 9,
-          "routeId": "t408a7e6c1f03eadbfbfc"
+          "routeId": "t408a7e6c1f03eadbfbfc",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/slow-dance-chinese-version/1895826303?i=6764543093&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",
@@ -340,12 +372,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/1c/19/2b1c1976-87ed-7686-99b8-391338c8429d/8804775121944.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/slow-dance/1895826303?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/1c/19/2b1c1976-87ed-7686-99b8-391338c8429d/8804775121944.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Slow dance",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/slow-dance/1895826303?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -594,6 +626,49 @@
         "h": 600,
         "title": "MIROTIC -The 3rd Asia Tour Concert (Live)",
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      }
+    },
+    {
+      "title": "Runaway / My Girlfriend (YUCHUN from 東方神起)",
+      "date": "2008-02-20",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/273135276",
+      "typeSource": "https://music.apple.com/us/album/273135276",
+      "credit": "TVXQ!",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ed/fc/17/mzi.wvqokwrm.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/273135276",
+        "w": 100,
+        "h": 100,
+        "title": "Runaway / My Girlfriend (YUCHUN from 東方神起)"
+      },
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/runaway-my-girlfriend-yuchun-from-%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7-single/273135276?uo=4",
+      "full": false,
+      "routeId": "e020ba9f9434a9f427e3c",
+      "tracks": [
+        {
+          "title": "My Girlfriend",
+          "credit": "Park Yu Chun",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/my-girlfriend/273135276?i=273135309",
+          "routeId": "t421edc05bb5433d5f1dd",
+          "trackSourceEvidence": "https://music.apple.com/us/album/273135276",
+          "sourceLinkNote": "iTunes metadata collection 273135276, track 273135309, 2008-02-20, 2 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/my-girlfriend/273135276"
+          ]
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "tvxq",
+        "routeId": "e6f221b0cc37de0317657",
+        "title": "Runaway / My Girlfriend (YUCHUN from 東方神起)",
+        "source": "https://music.apple.com/us/album/273135276",
+        "catalogCount": 2
       }
     }
   ],

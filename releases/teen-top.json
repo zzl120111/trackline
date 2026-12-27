@@ -41,7 +41,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.apple.com/us/song/clap-instrumental/672109632",
-          "routeId": "t91b4ea137ee04f6419d7"
+          "routeId": "t91b4ea137ee04f6419d7",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/clap-instrumental/672109625?i=672109632&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/clap-instrumental/672109625?i=672109632&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Let's Dance (Instrumental)",
@@ -49,7 +60,18 @@
           "disc": 1,
           "number": 5,
           "url": "https://music.apple.com/us/song/lets-dance-instrumental/672109633",
-          "routeId": "tf6929259b86dc95afb56"
+          "routeId": "tf6929259b86dc95afb56",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/lets-dance-instrumental/672109625?i=672109633&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/lets-dance-instrumental/672109625?i=672109633&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "rights": {
@@ -60,11 +82,12 @@
       "routeId": "ed5755b38640fb1d8c088",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/22/f5/b5/22f5b58b-47dc-1377-32f9-08130b9deec3/KM0002170-_-_in-0710.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/672109625",
-        "w": 100,
-        "h": 100,
-        "title": "Come Into the World - EP"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/22/f5/b5/22f5b58b-47dc-1377-32f9-08130b9deec3/KM0002170-_-_in-0710.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
+        "title": "Come Into the World - EP",
+        "source": "https://music.apple.com/us/album/come-into-the-world-ep/672109625",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/come-into-the-world-ep/672109625?uo=4"
@@ -83,40 +106,65 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/transform/1038722921",
-          "routeId": "t888618b432530f7ede6c"
+          "url": "https://music.apple.com/us/album/transform/1038722921?i=1038722922",
+          "routeId": "t888618b432530f7ede6c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1038722921",
+          "sourceLinkNote": "iTunes metadata collection 1038722921, track 1038722922, 2011-01-13, 5 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/transform/1038722921"
+          ]
         },
         {
           "title": "Supa Luv",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/supa-luv/1038722921",
-          "routeId": "t8c2268c3810efc85ddc8"
+          "url": "https://music.apple.com/us/album/supa-luv/1038722921?i=1038722923",
+          "routeId": "t8c2268c3810efc85ddc8",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1038722921",
+          "sourceLinkNote": "iTunes metadata collection 1038722921, track 1038722923, 2011-01-13, 5 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/supa-luv/1038722921"
+          ]
         },
         {
           "title": "Angel",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/angel/1038722921",
-          "routeId": "tb1ee0ccf0be983011ca6"
+          "url": "https://music.apple.com/us/album/angel/1038722921?i=1038722924",
+          "routeId": "tb1ee0ccf0be983011ca6",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1038722921",
+          "sourceLinkNote": "iTunes metadata collection 1038722921, track 1038722924, 2011-01-13, 5 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/angel/1038722921"
+          ]
         },
         {
           "title": "Supa Luv (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/supa-luv-instrumental/1038722921",
-          "routeId": "t4b12a585780c295432dd"
+          "url": "https://music.apple.com/us/album/supa-luv-instrumental/1038722921?i=1038722925",
+          "routeId": "t4b12a585780c295432dd",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1038722921",
+          "sourceLinkNote": "iTunes metadata collection 1038722921, track 1038722925, 2011-01-13, 5 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/supa-luv-instrumental/1038722921"
+          ]
         },
         {
           "title": "Angel (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/angel-instrumental/1038722921",
-          "routeId": "tc50a6734cacfb3735d7e"
+          "url": "https://music.apple.com/us/album/angel-instrumental/1038722921?i=1038722926",
+          "routeId": "tc50a6734cacfb3735d7e",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1038722921",
+          "sourceLinkNote": "iTunes metadata collection 1038722921, track 1038722926, 2011-01-13, 5 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/angel-instrumental/1038722921"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -147,16 +195,26 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/supa-luv-a-rex-remix/1655665526",
-          "routeId": "tf04131ccd8cd3a6b1a70"
+          "url": "https://music.apple.com/us/album/supa-luv-a-rex-remix/1655665526?i=1655665527",
+          "routeId": "tf04131ccd8cd3a6b1a70",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1655665526",
+          "sourceLinkNote": "iTunes metadata collection 1655665526, track 1655665527, 2011-02-18, 2 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/supa-luv-a-rex-remix/1655665526"
+          ]
         },
         {
           "title": "Supa Luv (A-Rex Remix) [Instrumental]",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/supa-luv-a-rex-remix-instrumental/1655665526",
-          "routeId": "tbcd472d010ab79d952db"
+          "url": "https://music.apple.com/us/album/supa-luv-a-rex-remix-instrumental/1655665526?i=1655665528",
+          "routeId": "tbcd472d010ab79d952db",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1655665526",
+          "sourceLinkNote": "iTunes metadata collection 1655665526, track 1655665528, 2011-02-18, 2 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/supa-luv-a-rex-remix-instrumental/1655665526"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -187,48 +245,78 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/no-more-perfume-on-you/458027065",
-          "routeId": "t59878e071dc6c7e0dd49"
+          "url": "https://music.apple.com/us/album/no-more-perfume-on-you/458027065?i=458027068",
+          "routeId": "t59878e071dc6c7e0dd49",
+          "trackSourceEvidence": "https://music.apple.com/us/album/458027065",
+          "sourceLinkNote": "iTunes metadata collection 458027065, track 458027068, 2011-07-26, 6 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/no-more-perfume-on-you/458027065"
+          ]
         },
         {
           "title": "Beautiful Girl",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/beautiful-girl/458027065",
-          "routeId": "td00954aeaa09802fe6ff"
+          "url": "https://music.apple.com/us/album/beautiful-girl/458027065?i=458027069",
+          "routeId": "td00954aeaa09802fe6ff",
+          "trackSourceEvidence": "https://music.apple.com/us/album/458027065",
+          "sourceLinkNote": "iTunes metadata collection 458027065, track 458027069, 2011-07-26, 6 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/beautiful-girl/458027065"
+          ]
         },
         {
           "title": "First Kiss",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/first-kiss/458027065",
-          "routeId": "t137965bde358b2603cd3"
+          "url": "https://music.apple.com/us/album/first-kiss/458027065?i=458027070",
+          "routeId": "t137965bde358b2603cd3",
+          "trackSourceEvidence": "https://music.apple.com/us/album/458027065",
+          "sourceLinkNote": "iTunes metadata collection 458027065, track 458027070, 2011-07-26, 6 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/first-kiss/458027065"
+          ]
         },
         {
           "title": "The Back of My Hand Brushes Against",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/the-back-of-my-hand-brushes-against/458027065",
-          "routeId": "tf401e42f4f166e4c8a37"
+          "url": "https://music.apple.com/us/album/the-back-of-my-hand-brushes-against/458027065?i=458027076",
+          "routeId": "tf401e42f4f166e4c8a37",
+          "trackSourceEvidence": "https://music.apple.com/us/album/458027065",
+          "sourceLinkNote": "iTunes metadata collection 458027065, track 458027076, 2011-07-26, 6 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/the-back-of-my-hand-brushes-against/458027065"
+          ]
         },
         {
           "title": "Tell Me Why",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/tell-me-why/458027065",
-          "routeId": "tc846b9648210198a4bbc"
+          "url": "https://music.apple.com/us/album/tell-me-why/458027065?i=458027077",
+          "routeId": "tc846b9648210198a4bbc",
+          "trackSourceEvidence": "https://music.apple.com/us/album/458027065",
+          "sourceLinkNote": "iTunes metadata collection 458027065, track 458027077, 2011-07-26, 6 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/tell-me-why/458027065"
+          ]
         },
         {
           "title": "No More Perfume On You (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/no-more-perfume-on-you-instrumental/458027065",
-          "routeId": "t7973aa076e954dc61156"
+          "url": "https://music.apple.com/us/album/no-more-perfume-on-you-instrumental/458027065?i=458027088",
+          "routeId": "t7973aa076e954dc61156",
+          "trackSourceEvidence": "https://music.apple.com/us/album/458027065",
+          "sourceLinkNote": "iTunes metadata collection 458027065, track 458027088, 2011-07-26, 6 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/no-more-perfume-on-you-instrumental/458027065"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -259,48 +347,78 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/teen-top/494003120",
-          "routeId": "t8bb58fe84c18a7be4394"
+          "url": "https://music.apple.com/us/album/teen-top/494003120?i=494003123",
+          "routeId": "t8bb58fe84c18a7be4394",
+          "trackSourceEvidence": "https://music.apple.com/us/album/494003120",
+          "sourceLinkNote": "iTunes metadata collection 494003120, track 494003123, 2012-01-05, 6 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/teen-top/494003120"
+          ]
         },
         {
           "title": "I'm Gonna Crazy",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/im-gonna-crazy/494003120",
-          "routeId": "t7edd15b2c0ee3b07a2b3"
+          "url": "https://music.apple.com/us/album/im-gonna-crazy/494003120?i=494003125",
+          "routeId": "t7edd15b2c0ee3b07a2b3",
+          "trackSourceEvidence": "https://music.apple.com/us/album/494003120",
+          "sourceLinkNote": "iTunes metadata collection 494003120, track 494003125, 2012-01-05, 6 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/im-gonna-crazy/494003120"
+          ]
         },
         {
           "title": "Where’s Ma Girl",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/wheres-ma-girl/494003120",
-          "routeId": "t2a7d1b6ce18e98a972fd"
+          "url": "https://music.apple.com/us/album/wheres-ma-girl/494003120?i=494003126",
+          "routeId": "t2a7d1b6ce18e98a972fd",
+          "trackSourceEvidence": "https://music.apple.com/us/album/494003120",
+          "sourceLinkNote": "iTunes metadata collection 494003120, track 494003126, 2012-01-05, 6 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/wheres-ma-girl/494003120"
+          ]
         },
         {
           "title": "Girl Friend",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/girl-friend/494003120",
-          "routeId": "t0ebbaa3930b7f6b62ac9"
+          "url": "https://music.apple.com/us/album/girl-friend/494003120?i=494003127",
+          "routeId": "t0ebbaa3930b7f6b62ac9",
+          "trackSourceEvidence": "https://music.apple.com/us/album/494003120",
+          "sourceLinkNote": "iTunes metadata collection 494003120, track 494003127, 2012-01-05, 6 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/girl-friend/494003120"
+          ]
         },
         {
           "title": "I'm Gonna Crazy (R&B Slow Mix) [Remix]",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/im-gonna-crazy-r-b-slow-mix-remix/494003120",
-          "routeId": "t8d6249a4f9239dddc211"
+          "url": "https://music.apple.com/us/album/im-gonna-crazy-r-b-slow-mix-remix/494003120?i=494003130",
+          "routeId": "t8d6249a4f9239dddc211",
+          "trackSourceEvidence": "https://music.apple.com/us/album/494003120",
+          "sourceLinkNote": "iTunes metadata collection 494003120, track 494003130, 2012-01-05, 6 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/im-gonna-crazy-r-b-slow-mix-remix/494003120"
+          ]
         },
         {
           "title": "I'm Gonna Crazy (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/im-gonna-crazy-instrumental/494003120",
-          "routeId": "t6836a0ed017da040533a"
+          "url": "https://music.apple.com/us/album/im-gonna-crazy-instrumental/494003120?i=494003131",
+          "routeId": "t6836a0ed017da040533a",
+          "trackSourceEvidence": "https://music.apple.com/us/album/494003120",
+          "sourceLinkNote": "iTunes metadata collection 494003120, track 494003131, 2012-01-05, 6 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/im-gonna-crazy-instrumental/494003120"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -331,48 +449,78 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/artist/535378229",
-          "routeId": "t1267626c9fb87e7827e8"
+          "url": "https://music.apple.com/us/album/artist/535378229?i=535378230",
+          "routeId": "t1267626c9fb87e7827e8",
+          "trackSourceEvidence": "https://music.apple.com/us/album/535378229",
+          "sourceLinkNote": "iTunes metadata collection 535378229, track 535378230, 2012-05-30, 6 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/artist/535378229"
+          ]
         },
         {
           "title": "To You",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/to-you/535378229",
-          "routeId": "ta1f5114be5ad4ca5886f"
+          "url": "https://music.apple.com/us/album/to-you/535378229?i=535378231",
+          "routeId": "ta1f5114be5ad4ca5886f",
+          "trackSourceEvidence": "https://music.apple.com/us/album/535378229",
+          "sourceLinkNote": "iTunes metadata collection 535378229, track 535378231, 2012-05-30, 6 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/to-you/535378229"
+          ]
         },
         {
           "title": "Baby U",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/baby-u/535378229",
-          "routeId": "td4550ce6d6ff4b450679"
+          "url": "https://music.apple.com/us/album/baby-u/535378229?i=535378232",
+          "routeId": "td4550ce6d6ff4b450679",
+          "trackSourceEvidence": "https://music.apple.com/us/album/535378229",
+          "sourceLinkNote": "iTunes metadata collection 535378229, track 535378232, 2012-05-30, 6 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/baby-u/535378229"
+          ]
         },
         {
           "title": "Shake It!",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/shake-it/535378229",
-          "routeId": "tbc2b6a6c0081680815ee"
+          "url": "https://music.apple.com/us/album/shake-it/535378229?i=535378233",
+          "routeId": "tbc2b6a6c0081680815ee",
+          "trackSourceEvidence": "https://music.apple.com/us/album/535378229",
+          "sourceLinkNote": "iTunes metadata collection 535378229, track 535378233, 2012-05-30, 6 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/shake-it/535378229"
+          ]
         },
         {
           "title": "To You (Slow B. Version) [Remix]",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/to-you-slow-b-version-remix/535378229",
-          "routeId": "t25dd92893f4987f6125c"
+          "url": "https://music.apple.com/us/album/to-you-slow-b-version-remix/535378229?i=535378234",
+          "routeId": "t25dd92893f4987f6125c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/535378229",
+          "sourceLinkNote": "iTunes metadata collection 535378229, track 535378234, 2012-05-30, 6 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/to-you-slow-b-version-remix/535378229"
+          ]
         },
         {
           "title": "To You (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/to-you-instrumental/535378229",
-          "routeId": "t352b8d52d253eb82752f"
+          "url": "https://music.apple.com/us/album/to-you-instrumental/535378229?i=535378235",
+          "routeId": "t352b8d52d253eb82752f",
+          "trackSourceEvidence": "https://music.apple.com/us/album/535378229",
+          "sourceLinkNote": "iTunes metadata collection 535378229, track 535378235, 2012-05-30, 6 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/to-you-instrumental/535378229"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -403,32 +551,52 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/fall-in-love/550381681",
-          "routeId": "t5c0e31603ffc7c801fda"
+          "url": "https://music.apple.com/us/album/fall-in-love/550381681?i=550381682",
+          "routeId": "t5c0e31603ffc7c801fda",
+          "trackSourceEvidence": "https://music.apple.com/us/album/550381681",
+          "sourceLinkNote": "iTunes metadata collection 550381681, track 550381682, 2012-08-03, 4 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/fall-in-love/550381681"
+          ]
         },
         {
           "title": "Be Ma Girl",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/be-ma-girl/550381681",
-          "routeId": "tbaddfb37e31e274875f6"
+          "url": "https://music.apple.com/us/album/be-ma-girl/550381681?i=550381683",
+          "routeId": "tbaddfb37e31e274875f6",
+          "trackSourceEvidence": "https://music.apple.com/us/album/550381681",
+          "sourceLinkNote": "iTunes metadata collection 550381681, track 550381683, 2012-08-03, 4 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/be-ma-girl/550381681"
+          ]
         },
         {
           "title": "Party Tonight",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/party-tonight/550381681",
-          "routeId": "t1e4fe0c7c37f95256a9e"
+          "url": "https://music.apple.com/us/album/party-tonight/550381681?i=550381684",
+          "routeId": "t1e4fe0c7c37f95256a9e",
+          "trackSourceEvidence": "https://music.apple.com/us/album/550381681",
+          "sourceLinkNote": "iTunes metadata collection 550381681, track 550381684, 2012-08-03, 4 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/party-tonight/550381681"
+          ]
         },
         {
           "title": "Be Ma Girl (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/be-ma-girl-instrumental/550381681",
-          "routeId": "t9501581a7f45d34d59d6"
+          "url": "https://music.apple.com/us/album/be-ma-girl-instrumental/550381681?i=550381685",
+          "routeId": "t9501581a7f45d34d59d6",
+          "trackSourceEvidence": "https://music.apple.com/us/album/550381681",
+          "sourceLinkNote": "iTunes metadata collection 550381681, track 550381685, 2012-08-03, 4 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/be-ma-girl-instrumental/550381681"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -458,8 +626,13 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/i-wanna-love/603911379",
-          "routeId": "tfa279f3f9b0b0e9dcd19"
+          "url": "https://music.apple.com/us/album/i-wanna-love/603911379?i=603911381",
+          "routeId": "tfa279f3f9b0b0e9dcd19",
+          "trackSourceEvidence": "https://music.apple.com/us/album/603911379",
+          "sourceLinkNote": "iTunes metadata collection 603911379, track 603911381, 2013-02-15, 1 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/i-wanna-love/603911379"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -490,96 +663,156 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/no-1/608170324",
-          "routeId": "t11a8cd2924ffe8f7c2f9"
+          "url": "https://music.apple.com/us/album/no-1/608170324?i=608170660",
+          "routeId": "t11a8cd2924ffe8f7c2f9",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170660, 2013-02-25, 12 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/no-1/608170324"
+          ]
         },
         {
           "title": "Miss Right",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/miss-right/608170324",
-          "routeId": "tc29377c061bb807ee256"
+          "url": "https://music.apple.com/us/album/miss-right/608170324?i=608170661",
+          "routeId": "tc29377c061bb807ee256",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170661, 2013-02-25, 12 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/miss-right/608170324"
+          ]
         },
         {
           "title": "Missing you",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/missing-you/608170324",
-          "routeId": "ta39843115166d1096299"
+          "url": "https://music.apple.com/us/album/missing-you/608170324?i=608170662",
+          "routeId": "ta39843115166d1096299",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170662, 2013-02-25, 12 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/missing-you/608170324"
+          ]
         },
         {
           "title": "I Wanna Love",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/i-wanna-love/608170324",
-          "routeId": "t0707af47f1479b96236c"
+          "url": "https://music.apple.com/us/album/i-wanna-love/608170324?i=608170663",
+          "routeId": "t0707af47f1479b96236c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170663, 2013-02-25, 12 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/i-wanna-love/608170324"
+          ]
         },
         {
           "title": "Stop Girl",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/stop-girl/608170324",
-          "routeId": "t384d4b549a377c230967"
+          "url": "https://music.apple.com/us/album/stop-girl/608170324?i=608170664",
+          "routeId": "t384d4b549a377c230967",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170664, 2013-02-25, 12 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/stop-girl/608170324"
+          ]
         },
         {
           "title": "Why",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/why/608170324",
-          "routeId": "t1e7477e5d384fbd5f589"
+          "url": "https://music.apple.com/us/album/why/608170324?i=608170665",
+          "routeId": "t1e7477e5d384fbd5f589",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170665, 2013-02-25, 12 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/why/608170324"
+          ]
         },
         {
           "title": "Hello",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/hello/608170324",
-          "routeId": "tf0443a569d7567559d1e"
+          "url": "https://music.apple.com/us/album/hello/608170324?i=608170666",
+          "routeId": "tf0443a569d7567559d1e",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170666, 2013-02-25, 12 audio tracks, disc 1 track 7; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/hello/608170324"
+          ]
         },
         {
           "title": "Never Go Back",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 8,
-          "url": "https://music.apple.com/us/album/never-go-back/608170324",
-          "routeId": "t80a0337068980b618605"
+          "url": "https://music.apple.com/us/album/never-go-back/608170324?i=608170667",
+          "routeId": "t80a0337068980b618605",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170667, 2013-02-25, 12 audio tracks, disc 1 track 8; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/never-go-back/608170324"
+          ]
         },
         {
           "title": "Mad at U",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 9,
-          "url": "https://music.apple.com/us/album/mad-at-u/608170324",
-          "routeId": "td7d9e93269bc1d72ec07"
+          "url": "https://music.apple.com/us/album/mad-at-u/608170324?i=608170668",
+          "routeId": "td7d9e93269bc1d72ec07",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170668, 2013-02-25, 12 audio tracks, disc 1 track 9; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/mad-at-u/608170324"
+          ]
         },
         {
           "title": "So Sweet",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 10,
-          "url": "https://music.apple.com/us/album/so-sweet/608170324",
-          "routeId": "te6799c83129e805399ee"
+          "url": "https://music.apple.com/us/album/so-sweet/608170324?i=608170969",
+          "routeId": "te6799c83129e805399ee",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170969, 2013-02-25, 12 audio tracks, disc 1 track 10; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/so-sweet/608170324"
+          ]
         },
         {
           "title": "Get Crazy",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 11,
-          "url": "https://music.apple.com/us/album/get-crazy/608170324",
-          "routeId": "t8660b4bb6ace03566674"
+          "url": "https://music.apple.com/us/album/get-crazy/608170324?i=608170970",
+          "routeId": "t8660b4bb6ace03566674",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170970, 2013-02-25, 12 audio tracks, disc 1 track 11; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/get-crazy/608170324"
+          ]
         },
         {
           "title": "Mr.Bang (feat. Maboos & Chakun)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 12,
-          "url": "https://music.apple.com/us/album/mr-bang-feat-maboos-chakun/608170324",
-          "routeId": "tfc7fde51c69c2e878b18"
+          "url": "https://music.apple.com/us/album/mr-bang-feat-maboos-chakun/608170324?i=608170972",
+          "routeId": "tfc7fde51c69c2e878b18",
+          "trackSourceEvidence": "https://music.apple.com/us/album/608170324",
+          "sourceLinkNote": "iTunes metadata collection 608170324, track 608170972, 2013-02-25, 12 audio tracks, disc 1 track 12; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/mr-bang-feat-maboos-chakun/608170324"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -609,112 +842,182 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/walk-by/640917901",
-          "routeId": "t7a3e313f8c09fcd8418e"
+          "url": "https://music.apple.com/us/album/walk-by/640917901?i=640918176",
+          "routeId": "t7a3e313f8c09fcd8418e",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918176, 2013-04-25, 14 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/walk-by/640917901"
+          ]
         },
         {
           "title": "Jealousy",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/jealousy/640917901",
-          "routeId": "tec23ffd7d19abf34f352"
+          "url": "https://music.apple.com/us/album/jealousy/640917901?i=640918207",
+          "routeId": "tec23ffd7d19abf34f352",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918207, 2013-04-25, 14 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/jealousy/640917901"
+          ]
         },
         {
           "title": "Miss Right",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/miss-right/640917901",
-          "routeId": "tda36687272ba14fed483"
+          "url": "https://music.apple.com/us/album/miss-right/640917901?i=640918239",
+          "routeId": "tda36687272ba14fed483",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918239, 2013-04-25, 14 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/miss-right/640917901"
+          ]
         },
         {
           "title": "Missing You",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/missing-you/640917901",
-          "routeId": "td1f0fb6745484ee95b32"
+          "url": "https://music.apple.com/us/album/missing-you/640917901?i=640918273",
+          "routeId": "td1f0fb6745484ee95b32",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918273, 2013-04-25, 14 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/missing-you/640917901"
+          ]
         },
         {
           "title": "I Wanna Love",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/i-wanna-love/640917901",
-          "routeId": "t56792d1ae4ecf0e353e2"
+          "url": "https://music.apple.com/us/album/i-wanna-love/640917901?i=640918274",
+          "routeId": "t56792d1ae4ecf0e353e2",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918274, 2013-04-25, 14 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/i-wanna-love/640917901"
+          ]
         },
         {
           "title": "Stop Girl",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/stop-girl/640917901",
-          "routeId": "t95628b6b9d3e4c430c91"
+          "url": "https://music.apple.com/us/album/stop-girl/640917901?i=640918275",
+          "routeId": "t95628b6b9d3e4c430c91",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918275, 2013-04-25, 14 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/stop-girl/640917901"
+          ]
         },
         {
           "title": "Why",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/why/640917901",
-          "routeId": "tc4d02cda8d0d1ecfd888"
+          "url": "https://music.apple.com/us/album/why/640917901?i=640918276",
+          "routeId": "tc4d02cda8d0d1ecfd888",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918276, 2013-04-25, 14 audio tracks, disc 1 track 7; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/why/640917901"
+          ]
         },
         {
           "title": "Hello",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 8,
-          "url": "https://music.apple.com/us/album/hello/640917901",
-          "routeId": "t49ad1de8250b9940abee"
+          "url": "https://music.apple.com/us/album/hello/640917901?i=640918277",
+          "routeId": "t49ad1de8250b9940abee",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918277, 2013-04-25, 14 audio tracks, disc 1 track 8; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/hello/640917901"
+          ]
         },
         {
           "title": "Never Go Back",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 9,
-          "url": "https://music.apple.com/us/album/never-go-back/640917901",
-          "routeId": "t7da230e9d3f245c52bed"
+          "url": "https://music.apple.com/us/album/never-go-back/640917901?i=640918278",
+          "routeId": "t7da230e9d3f245c52bed",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918278, 2013-04-25, 14 audio tracks, disc 1 track 9; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/never-go-back/640917901"
+          ]
         },
         {
           "title": "Mad at U",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 10,
-          "url": "https://music.apple.com/us/album/mad-at-u/640917901",
-          "routeId": "t4ec78df6d1f6470ae0dd"
+          "url": "https://music.apple.com/us/album/mad-at-u/640917901?i=640918279",
+          "routeId": "t4ec78df6d1f6470ae0dd",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918279, 2013-04-25, 14 audio tracks, disc 1 track 10; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/mad-at-u/640917901"
+          ]
         },
         {
           "title": "So Sweet",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 11,
-          "url": "https://music.apple.com/us/album/so-sweet/640917901",
-          "routeId": "tbf0fb6d1c0a3299b842b"
+          "url": "https://music.apple.com/us/album/so-sweet/640917901?i=640918280",
+          "routeId": "tbf0fb6d1c0a3299b842b",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918280, 2013-04-25, 14 audio tracks, disc 1 track 11; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/so-sweet/640917901"
+          ]
         },
         {
           "title": "Get Crazy",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 12,
-          "url": "https://music.apple.com/us/album/get-crazy/640917901",
-          "routeId": "tb92b5f6462759e37cc31"
+          "url": "https://music.apple.com/us/album/get-crazy/640917901?i=640918281",
+          "routeId": "tb92b5f6462759e37cc31",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918281, 2013-04-25, 14 audio tracks, disc 1 track 12; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/get-crazy/640917901"
+          ]
         },
         {
           "title": "Mr. Bang (feat. Maboos & ChaKun)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 13,
-          "url": "https://music.apple.com/us/album/mr-bang-feat-maboos-chakun/640917901",
-          "routeId": "t6f4cd93e3a8d11ea41b0"
+          "url": "https://music.apple.com/us/album/mr-bang-feat-maboos-chakun/640917901?i=640918282",
+          "routeId": "t6f4cd93e3a8d11ea41b0",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918282, 2013-04-25, 14 audio tracks, disc 1 track 13; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/mr-bang-feat-maboos-chakun/640917901"
+          ]
         },
         {
           "title": "No. 1",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 14,
-          "url": "https://music.apple.com/us/album/no-1/640917901",
-          "routeId": "t912aaa33836ad6909005"
+          "url": "https://music.apple.com/us/album/no-1/640917901?i=640918286",
+          "routeId": "t912aaa33836ad6909005",
+          "trackSourceEvidence": "https://music.apple.com/us/album/640917901",
+          "sourceLinkNote": "iTunes metadata collection 640917901, track 640918286, 2013-04-25, 14 audio tracks, disc 1 track 14; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/no-1/640917901"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -744,48 +1047,78 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/teen-top-class/693895277",
-          "routeId": "tca0c7eaff0ed2bf6d1f5"
+          "url": "https://music.apple.com/us/album/teen-top-class/693895277?i=693895279",
+          "routeId": "tca0c7eaff0ed2bf6d1f5",
+          "trackSourceEvidence": "https://music.apple.com/us/album/693895277",
+          "sourceLinkNote": "iTunes metadata collection 693895277, track 693895279, 2013-08-26, 6 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/teen-top-class/693895277"
+          ]
         },
         {
           "title": "Rocking",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/rocking/693895277",
-          "routeId": "t5530fa78877a56a2ad7c"
+          "url": "https://music.apple.com/us/album/rocking/693895277?i=693895280",
+          "routeId": "t5530fa78877a56a2ad7c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/693895277",
+          "sourceLinkNote": "iTunes metadata collection 693895277, track 693895280, 2013-08-26, 6 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/rocking/693895277"
+          ]
         },
         {
           "title": "Don’t I",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/dont-i/693895277",
-          "routeId": "t11ba75dac8d143f9b08d"
+          "url": "https://music.apple.com/us/album/dont-i/693895277?i=693895281",
+          "routeId": "t11ba75dac8d143f9b08d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/693895277",
+          "sourceLinkNote": "iTunes metadata collection 693895277, track 693895281, 2013-08-26, 6 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/dont-i/693895277"
+          ]
         },
         {
           "title": "Oh! Good",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/oh-good/693895277",
-          "routeId": "t797537810bfd37d39273"
+          "url": "https://music.apple.com/us/album/oh-good/693895277?i=693895282",
+          "routeId": "t797537810bfd37d39273",
+          "trackSourceEvidence": "https://music.apple.com/us/album/693895277",
+          "sourceLinkNote": "iTunes metadata collection 693895277, track 693895282, 2013-08-26, 6 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/oh-good/693895277"
+          ]
         },
         {
           "title": "Date",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/date/693895277",
-          "routeId": "t13413977ebca4dab1e75"
+          "url": "https://music.apple.com/us/album/date/693895277?i=693895283",
+          "routeId": "t13413977ebca4dab1e75",
+          "trackSourceEvidence": "https://music.apple.com/us/album/693895277",
+          "sourceLinkNote": "iTunes metadata collection 693895277, track 693895283, 2013-08-26, 6 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/date/693895277"
+          ]
         },
         {
           "title": "Rock Star (feat. Maboos)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/rock-star-feat-maboos/693895277",
-          "routeId": "t790ed8290072ce015180"
+          "url": "https://music.apple.com/us/album/rock-star-feat-maboos/693895277?i=693895284",
+          "routeId": "t790ed8290072ce015180",
+          "trackSourceEvidence": "https://music.apple.com/us/album/693895277",
+          "sourceLinkNote": "iTunes metadata collection 693895277, track 693895284, 2013-08-26, 6 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/rock-star-feat-maboos/693895277"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -816,56 +1149,91 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/lovefool/731208288",
-          "routeId": "tc936833cb4e90006e1bd"
+          "url": "https://music.apple.com/us/album/lovefool/731208288?i=731208400",
+          "routeId": "tc936833cb4e90006e1bd",
+          "trackSourceEvidence": "https://music.apple.com/us/album/731208288",
+          "sourceLinkNote": "iTunes metadata collection 731208288, track 731208400, 2013-10-23, 7 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/lovefool/731208288"
+          ]
         },
         {
           "title": "Rocking",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/rocking/731208288",
-          "routeId": "t17497ff093638cb0e317"
+          "url": "https://music.apple.com/us/album/rocking/731208288?i=731208401",
+          "routeId": "t17497ff093638cb0e317",
+          "trackSourceEvidence": "https://music.apple.com/us/album/731208288",
+          "sourceLinkNote": "iTunes metadata collection 731208288, track 731208401, 2013-10-23, 7 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/rocking/731208288"
+          ]
         },
         {
           "title": "Don’t I",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/dont-i/731208288",
-          "routeId": "t2c01e87c1a2ebd566349"
+          "url": "https://music.apple.com/us/album/dont-i/731208288?i=731208402",
+          "routeId": "t2c01e87c1a2ebd566349",
+          "trackSourceEvidence": "https://music.apple.com/us/album/731208288",
+          "sourceLinkNote": "iTunes metadata collection 731208288, track 731208402, 2013-10-23, 7 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/dont-i/731208288"
+          ]
         },
         {
           "title": "Oh! Good",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/oh-good/731208288",
-          "routeId": "t315d98fb42c0ca345e86"
+          "url": "https://music.apple.com/us/album/oh-good/731208288?i=731208403",
+          "routeId": "t315d98fb42c0ca345e86",
+          "trackSourceEvidence": "https://music.apple.com/us/album/731208288",
+          "sourceLinkNote": "iTunes metadata collection 731208288, track 731208403, 2013-10-23, 7 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/oh-good/731208288"
+          ]
         },
         {
           "title": "Date",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/date/731208288",
-          "routeId": "t9610844ec8d36afa275c"
+          "url": "https://music.apple.com/us/album/date/731208288?i=731208404",
+          "routeId": "t9610844ec8d36afa275c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/731208288",
+          "sourceLinkNote": "iTunes metadata collection 731208288, track 731208404, 2013-10-23, 7 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/date/731208288"
+          ]
         },
         {
           "title": "Rock Star (feat. Maboos)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/rock-star-feat-maboos/731208288",
-          "routeId": "t8488c44565ccdc76ab1d"
+          "url": "https://music.apple.com/us/album/rock-star-feat-maboos/731208288?i=731208405",
+          "routeId": "t8488c44565ccdc76ab1d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/731208288",
+          "sourceLinkNote": "iTunes metadata collection 731208288, track 731208405, 2013-10-23, 7 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/rock-star-feat-maboos/731208288"
+          ]
         },
         {
           "title": "Teen Top Class",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/teen-top-class/731208288",
-          "routeId": "td6c08beb797f29cbc1ad"
+          "url": "https://music.apple.com/us/album/teen-top-class/731208288?i=731208406",
+          "routeId": "td6c08beb797f29cbc1ad",
+          "trackSourceEvidence": "https://music.apple.com/us/album/731208288",
+          "sourceLinkNote": "iTunes metadata collection 731208288, track 731208406, 2013-10-23, 7 audio tracks, disc 1 track 7; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/teen-top-class/731208288"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -896,48 +1264,78 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/missing/919010653",
-          "routeId": "t1b99c7987597268586c6"
+          "url": "https://music.apple.com/us/album/missing/919010653?i=919010662",
+          "routeId": "t1b99c7987597268586c6",
+          "trackSourceEvidence": "https://music.apple.com/us/album/919010653",
+          "sourceLinkNote": "iTunes metadata collection 919010653, track 919010662, 2014-09-15, 6 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/missing/919010653"
+          ]
         },
         {
           "title": "Alone?",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/alone/919010653",
-          "routeId": "t71ea3323199c45d35db9"
+          "url": "https://music.apple.com/us/album/alone/919010653?i=919010665",
+          "routeId": "t71ea3323199c45d35db9",
+          "trackSourceEvidence": "https://music.apple.com/us/album/919010653",
+          "sourceLinkNote": "iTunes metadata collection 919010653, track 919010665, 2014-09-15, 6 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/alone/919010653"
+          ]
         },
         {
           "title": "Cry",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/cry/919010653",
-          "routeId": "td8ee9dd62a9d80ac5fe2"
+          "url": "https://music.apple.com/us/album/cry/919010653?i=919010668",
+          "routeId": "td8ee9dd62a9d80ac5fe2",
+          "trackSourceEvidence": "https://music.apple.com/us/album/919010653",
+          "sourceLinkNote": "iTunes metadata collection 919010653, track 919010668, 2014-09-15, 6 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/cry/919010653"
+          ]
         },
         {
           "title": "Love is...",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/love-is/919010653",
-          "routeId": "t6ad4b3f6bcc381ccd56d"
+          "url": "https://music.apple.com/us/album/love-is/919010653?i=919010671",
+          "routeId": "t6ad4b3f6bcc381ccd56d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/919010653",
+          "sourceLinkNote": "iTunes metadata collection 919010653, track 919010671, 2014-09-15, 6 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/love-is/919010653"
+          ]
         },
         {
           "title": "Remote Control",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/remote-control/919010653",
-          "routeId": "tdf6acb4ae35f9e3af89f"
+          "url": "https://music.apple.com/us/album/remote-control/919010653?i=919010674",
+          "routeId": "tdf6acb4ae35f9e3af89f",
+          "trackSourceEvidence": "https://music.apple.com/us/album/919010653",
+          "sourceLinkNote": "iTunes metadata collection 919010653, track 919010674, 2014-09-15, 6 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/remote-control/919010653"
+          ]
         },
         {
           "title": "Love U",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/love-u/919010653",
-          "routeId": "t498a4e114f5d2f1fa2f4"
+          "url": "https://music.apple.com/us/album/love-u/919010653?i=919010677",
+          "routeId": "t498a4e114f5d2f1fa2f4",
+          "trackSourceEvidence": "https://music.apple.com/us/album/919010653",
+          "sourceLinkNote": "iTunes metadata collection 919010653, track 919010677, 2014-09-15, 6 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/love-u/919010653"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -967,64 +1365,104 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/im-sorry/939476702",
-          "routeId": "tb3f641d20f3cf7278137"
+          "url": "https://music.apple.com/us/album/im-sorry/939476702?i=939476827",
+          "routeId": "tb3f641d20f3cf7278137",
+          "trackSourceEvidence": "https://music.apple.com/us/album/939476702",
+          "sourceLinkNote": "iTunes metadata collection 939476702, track 939476827, 2014-11-10, 8 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/im-sorry/939476702"
+          ]
         },
         {
           "title": "No",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/no/939476702",
-          "routeId": "t5a079debc31669f479d9"
+          "url": "https://music.apple.com/us/album/no/939476702?i=939476828",
+          "routeId": "t5a079debc31669f479d9",
+          "trackSourceEvidence": "https://music.apple.com/us/album/939476702",
+          "sourceLinkNote": "iTunes metadata collection 939476702, track 939476828, 2014-11-10, 8 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/no/939476702"
+          ]
         },
         {
           "title": "Missing",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/missing/939476702",
-          "routeId": "t659526ac61161bd1f990"
+          "url": "https://music.apple.com/us/album/missing/939476702?i=939476829",
+          "routeId": "t659526ac61161bd1f990",
+          "trackSourceEvidence": "https://music.apple.com/us/album/939476702",
+          "sourceLinkNote": "iTunes metadata collection 939476702, track 939476829, 2014-11-10, 8 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/missing/939476702"
+          ]
         },
         {
           "title": "Alone?",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/alone/939476702",
-          "routeId": "t5f91da1e5ffbcc7f1785"
+          "url": "https://music.apple.com/us/album/alone/939476702?i=939476830",
+          "routeId": "t5f91da1e5ffbcc7f1785",
+          "trackSourceEvidence": "https://music.apple.com/us/album/939476702",
+          "sourceLinkNote": "iTunes metadata collection 939476702, track 939476830, 2014-11-10, 8 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/alone/939476702"
+          ]
         },
         {
           "title": "Cry",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/cry/939476702",
-          "routeId": "ta1ecc1b87968b448f674"
+          "url": "https://music.apple.com/us/album/cry/939476702?i=939476831",
+          "routeId": "ta1ecc1b87968b448f674",
+          "trackSourceEvidence": "https://music.apple.com/us/album/939476702",
+          "sourceLinkNote": "iTunes metadata collection 939476702, track 939476831, 2014-11-10, 8 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/cry/939476702"
+          ]
         },
         {
           "title": "Love Is...",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/love-is/939476702",
-          "routeId": "t9d36b1f63fbd9bb63f72"
+          "url": "https://music.apple.com/us/album/love-is/939476702?i=939476832",
+          "routeId": "t9d36b1f63fbd9bb63f72",
+          "trackSourceEvidence": "https://music.apple.com/us/album/939476702",
+          "sourceLinkNote": "iTunes metadata collection 939476702, track 939476832, 2014-11-10, 8 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/love-is/939476702"
+          ]
         },
         {
           "title": "Remote Control",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/remote-control/939476702",
-          "routeId": "t193b01e4acff2d565579"
+          "url": "https://music.apple.com/us/album/remote-control/939476702?i=939476833",
+          "routeId": "t193b01e4acff2d565579",
+          "trackSourceEvidence": "https://music.apple.com/us/album/939476702",
+          "sourceLinkNote": "iTunes metadata collection 939476702, track 939476833, 2014-11-10, 8 audio tracks, disc 1 track 7; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/remote-control/939476702"
+          ]
         },
         {
           "title": "Love U",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 8,
-          "url": "https://music.apple.com/us/album/love-u/939476702",
-          "routeId": "tc0792f27e7fff67b3126"
+          "url": "https://music.apple.com/us/album/love-u/939476702?i=939476834",
+          "routeId": "tc0792f27e7fff67b3126",
+          "trackSourceEvidence": "https://music.apple.com/us/album/939476702",
+          "sourceLinkNote": "iTunes metadata collection 939476702, track 939476834, 2014-11-10, 8 audio tracks, disc 1 track 8; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/love-u/939476702"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1054,24 +1492,39 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/snow-kiss/950124590",
-          "routeId": "t27d16b9af6e4468e2d34"
+          "url": "https://music.apple.com/us/album/snow-kiss/950124590?i=950124597",
+          "routeId": "t27d16b9af6e4468e2d34",
+          "trackSourceEvidence": "https://music.apple.com/us/album/950124590",
+          "sourceLinkNote": "iTunes metadata collection 950124590, track 950124597, 2014-12-10, 3 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/snow-kiss/950124590"
+          ]
         },
         {
           "title": "Merry Christmas",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/merry-christmas/950124590",
-          "routeId": "tbaf143ebc1c7e9dff940"
+          "url": "https://music.apple.com/us/album/merry-christmas/950124590?i=950124598",
+          "routeId": "tbaf143ebc1c7e9dff940",
+          "trackSourceEvidence": "https://music.apple.com/us/album/950124590",
+          "sourceLinkNote": "iTunes metadata collection 950124590, track 950124598, 2014-12-10, 3 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/merry-christmas/950124590"
+          ]
         },
         {
           "title": "Winter Song",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/winter-song/950124590",
-          "routeId": "te5a435d58964b5835741"
+          "url": "https://music.apple.com/us/album/winter-song/950124590?i=950124599",
+          "routeId": "te5a435d58964b5835741",
+          "trackSourceEvidence": "https://music.apple.com/us/album/950124590",
+          "sourceLinkNote": "iTunes metadata collection 950124590, track 950124599, 2014-12-10, 3 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/winter-song/950124590"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1102,48 +1555,78 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/hot-like-fire/1010513469",
-          "routeId": "tff31e2ac8103c44d6eae"
+          "url": "https://music.apple.com/us/album/hot-like-fire/1010513469?i=1010513470",
+          "routeId": "tff31e2ac8103c44d6eae",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1010513469",
+          "sourceLinkNote": "iTunes metadata collection 1010513469, track 1010513470, 2015-06-22, 6 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/hot-like-fire/1010513469"
+          ]
         },
         {
           "title": "Ah-Ah",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/ah-ah/1010513469",
-          "routeId": "tf49cb32e9a0a175a898d"
+          "url": "https://music.apple.com/us/album/ah-ah/1010513469?i=1010513481",
+          "routeId": "tf49cb32e9a0a175a898d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1010513469",
+          "sourceLinkNote": "iTunes metadata collection 1010513469, track 1010513481, 2015-06-22, 6 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/ah-ah/1010513469"
+          ]
         },
         {
           "title": "5 Seasons",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/5-seasons/1010513469",
-          "routeId": "t1a0ff3265152ff997e0d"
+          "url": "https://music.apple.com/us/album/5-seasons/1010513469?i=1010513485",
+          "routeId": "t1a0ff3265152ff997e0d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1010513469",
+          "sourceLinkNote": "iTunes metadata collection 1010513469, track 1010513485, 2015-06-22, 6 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/5-seasons/1010513469"
+          ]
         },
         {
           "title": "Please",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/please/1010513469",
-          "routeId": "ted889aa0c13afb463818"
+          "url": "https://music.apple.com/us/album/please/1010513469?i=1010513680",
+          "routeId": "ted889aa0c13afb463818",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1010513469",
+          "sourceLinkNote": "iTunes metadata collection 1010513469, track 1010513680, 2015-06-22, 6 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/please/1010513469"
+          ]
         },
         {
           "title": "I Love it",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/i-love-it/1010513469",
-          "routeId": "t5de6f425e6082f98d0fc"
+          "url": "https://music.apple.com/us/album/i-love-it/1010513469?i=1010513681",
+          "routeId": "t5de6f425e6082f98d0fc",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1010513469",
+          "sourceLinkNote": "iTunes metadata collection 1010513469, track 1010513681, 2015-06-22, 6 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/i-love-it/1010513469"
+          ]
         },
         {
           "title": "Confusing",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/confusing/1010513469",
-          "routeId": "t23229f9086a401ec75e4"
+          "url": "https://music.apple.com/us/album/confusing/1010513469?i=1010513682",
+          "routeId": "t23229f9086a401ec75e4",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1010513469",
+          "sourceLinkNote": "iTunes metadata collection 1010513469, track 1010513682, 2015-06-22, 6 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/confusing/1010513469"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1173,8 +1656,13 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/%EB%82%98%EB%A7%8C-%EB%B9%BC%EA%B3%A0/1626312960",
-          "routeId": "t24d793bb52d7027fde71"
+          "url": "https://music.apple.com/us/album/%EB%82%98%EB%A7%8C-%EB%B9%BC%EA%B3%A0/1626312960?i=1626312961",
+          "routeId": "t24d793bb52d7027fde71",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1626312960",
+          "sourceLinkNote": "iTunes metadata collection 1626312960, track 1626312961, 2015-07-31, 1 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/%EB%82%98%EB%A7%8C-%EB%B9%BC%EA%B3%A0/1626312960"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1204,48 +1692,78 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/warning-sign/1076203760",
-          "routeId": "ta33a02dc4d1acbec4090"
+          "url": "https://music.apple.com/us/album/warning-sign/1076203760?i=1076203761",
+          "routeId": "ta33a02dc4d1acbec4090",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1076203760",
+          "sourceLinkNote": "iTunes metadata collection 1076203760, track 1076203761, 2016-01-18, 6 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/warning-sign/1076203760"
+          ]
         },
         {
           "title": "Please, Don't Go",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/please-dont-go/1076203760",
-          "routeId": "t31bde5fe33e424fdaaad"
+          "url": "https://music.apple.com/us/album/please-dont-go/1076203760?i=1076203762",
+          "routeId": "t31bde5fe33e424fdaaad",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1076203760",
+          "sourceLinkNote": "iTunes metadata collection 1076203760, track 1076203762, 2016-01-18, 6 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/please-dont-go/1076203760"
+          ]
         },
         {
           "title": "Day",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/day/1076203760",
-          "routeId": "t586d5dcfc523fd136974"
+          "url": "https://music.apple.com/us/album/day/1076203760?i=1076203763",
+          "routeId": "t586d5dcfc523fd136974",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1076203760",
+          "sourceLinkNote": "iTunes metadata collection 1076203760, track 1076203763, 2016-01-18, 6 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/day/1076203760"
+          ]
         },
         {
           "title": "Liar",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/liar/1076203760",
-          "routeId": "t747004739ecc9ebf4dc5"
+          "url": "https://music.apple.com/us/album/liar/1076203760?i=1076203764",
+          "routeId": "t747004739ecc9ebf4dc5",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1076203760",
+          "sourceLinkNote": "iTunes metadata collection 1076203760, track 1076203764, 2016-01-18, 6 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/liar/1076203760"
+          ]
         },
         {
           "title": "Day After Day",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/day-after-day/1076203760",
-          "routeId": "t5c54bf67739726dd64ab"
+          "url": "https://music.apple.com/us/album/day-after-day/1076203760?i=1076203765",
+          "routeId": "t5c54bf67739726dd64ab",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1076203760",
+          "sourceLinkNote": "iTunes metadata collection 1076203760, track 1076203765, 2016-01-18, 6 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/day-after-day/1076203760"
+          ]
         },
         {
           "title": "Don’t Drink",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/dont-drink/1076203760",
-          "routeId": "te73a044ce7f19302bb84"
+          "url": "https://music.apple.com/us/album/dont-drink/1076203760?i=1076203766",
+          "routeId": "te73a044ce7f19302bb84",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1076203760",
+          "sourceLinkNote": "iTunes metadata collection 1076203760, track 1076203766, 2016-01-18, 6 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/dont-drink/1076203760"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1275,8 +1793,13 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/love-comes/1131937295",
-          "routeId": "t695bd5d55fd632860f00"
+          "url": "https://music.apple.com/us/album/love-comes/1131937295?i=1131937399",
+          "routeId": "t695bd5d55fd632860f00",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1131937295",
+          "sourceLinkNote": "iTunes metadata collection 1131937295, track 1131937399, 2016-07-07, 1 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/love-comes/1131937295"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1306,88 +1829,143 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/origin/1225135069",
-          "routeId": "t7782bf15e4c480b30af0"
+          "url": "https://music.apple.com/us/album/origin/1225135069?i=1225135084",
+          "routeId": "t7782bf15e4c480b30af0",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135084, 2017-04-10, 11 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/origin/1225135069"
+          ]
         },
         {
           "title": "Love Is",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/love-is/1225135069",
-          "routeId": "t726411dd5f23a6564e9b"
+          "url": "https://music.apple.com/us/album/love-is/1225135069?i=1225135085",
+          "routeId": "t726411dd5f23a6564e9b",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135085, 2017-04-10, 11 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/love-is/1225135069"
+          ]
         },
         {
           "title": "Because I Care",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/because-i-care/1225135069",
-          "routeId": "ta739930e9315ec1ef0d2"
+          "url": "https://music.apple.com/us/album/because-i-care/1225135069?i=1225135086",
+          "routeId": "ta739930e9315ec1ef0d2",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135086, 2017-04-10, 11 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/because-i-care/1225135069"
+          ]
         },
         {
           "title": "Call Me",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/call-me/1225135069",
-          "routeId": "tf0b3d6e75c149a0679c9"
+          "url": "https://music.apple.com/us/album/call-me/1225135069?i=1225135087",
+          "routeId": "tf0b3d6e75c149a0679c9",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135087, 2017-04-10, 11 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/call-me/1225135069"
+          ]
         },
         {
           "title": "I Love Girl",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/i-love-girl/1225135069",
-          "routeId": "t92ffb0b826c538b65c44"
+          "url": "https://music.apple.com/us/album/i-love-girl/1225135069?i=1225135088",
+          "routeId": "t92ffb0b826c538b65c44",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135088, 2017-04-10, 11 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/i-love-girl/1225135069"
+          ]
         },
         {
           "title": "Make Me Sick",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/make-me-sick/1225135069",
-          "routeId": "t5ccf23bd6e87be0d5439"
+          "url": "https://music.apple.com/us/album/make-me-sick/1225135069?i=1225135089",
+          "routeId": "t5ccf23bd6e87be0d5439",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135089, 2017-04-10, 11 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/make-me-sick/1225135069"
+          ]
         },
         {
           "title": "July",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/july/1225135069",
-          "routeId": "t9e4cb29b4cf301af723d"
+          "url": "https://music.apple.com/us/album/july/1225135069?i=1225135090",
+          "routeId": "t9e4cb29b4cf301af723d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135090, 2017-04-10, 11 audio tracks, disc 1 track 7; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/july/1225135069"
+          ]
         },
         {
           "title": "High Five",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 8,
-          "url": "https://music.apple.com/us/album/high-five/1225135069",
-          "routeId": "t8d43223fbeb95ca0e20f"
+          "url": "https://music.apple.com/us/album/high-five/1225135069?i=1225135152",
+          "routeId": "t8d43223fbeb95ca0e20f",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135152, 2017-04-10, 11 audio tracks, disc 1 track 8; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/high-five/1225135069"
+          ]
         },
         {
           "title": "What’s Problem",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 9,
-          "url": "https://music.apple.com/us/album/whats-problem/1225135069",
-          "routeId": "t5ec59e962b33f5b5b662"
+          "url": "https://music.apple.com/us/album/whats-problem/1225135069?i=1225135153",
+          "routeId": "t5ec59e962b33f5b5b662",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135153, 2017-04-10, 11 audio tracks, disc 1 track 9; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/whats-problem/1225135069"
+          ]
         },
         {
           "title": "You & I",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 10,
-          "url": "https://music.apple.com/us/album/you-i/1225135069",
-          "routeId": "tb8a67407d959f0722a32"
+          "url": "https://music.apple.com/us/album/you-i/1225135069?i=1225135154",
+          "routeId": "tb8a67407d959f0722a32",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135154, 2017-04-10, 11 audio tracks, disc 1 track 10; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/you-i/1225135069"
+          ]
         },
         {
           "title": "Mirror",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 11,
-          "url": "https://music.apple.com/us/album/mirror/1225135069",
-          "routeId": "t87fb974ab8418b436f51"
+          "url": "https://music.apple.com/us/album/mirror/1225135069?i=1225135155",
+          "routeId": "t87fb974ab8418b436f51",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1225135069",
+          "sourceLinkNote": "iTunes metadata collection 1225135069, track 1225135155, 2017-04-10, 11 audio tracks, disc 1 track 11; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/mirror/1225135069"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1418,16 +1996,26 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/crazy/1861147562",
-          "routeId": "tcd3f6239f7270d02ddb3"
+          "url": "https://music.apple.com/us/album/crazy/1861147562?i=1861147563",
+          "routeId": "tcd3f6239f7270d02ddb3",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1861147562",
+          "sourceLinkNote": "iTunes metadata collection 1861147562, track 1861147563, 2018-03-28, 2 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/crazy/1861147562"
+          ]
         },
         {
           "title": "Crazy (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/crazy-instrumental/1861147562",
-          "routeId": "t7d668023a62963c65420"
+          "url": "https://music.apple.com/us/album/crazy-instrumental/1861147562?i=1861147564",
+          "routeId": "t7d668023a62963c65420",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1861147562",
+          "sourceLinkNote": "iTunes metadata collection 1861147562, track 1861147564, 2018-03-28, 2 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/crazy-instrumental/1861147562"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1457,48 +2045,78 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/night/1382186144",
-          "routeId": "t0821f8a9950d8dda338c"
+          "url": "https://music.apple.com/us/album/night/1382186144?i=1382186154",
+          "routeId": "t0821f8a9950d8dda338c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1382186144",
+          "sourceLinkNote": "iTunes metadata collection 1382186144, track 1382186154, 2018-05-08, 6 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/night/1382186144"
+          ]
         },
         {
           "title": "Seoul Night",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/seoul-night/1382186144",
-          "routeId": "t4a01ea44413cd165ef5d"
+          "url": "https://music.apple.com/us/album/seoul-night/1382186144?i=1382186155",
+          "routeId": "t4a01ea44413cd165ef5d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1382186144",
+          "sourceLinkNote": "iTunes metadata collection 1382186144, track 1382186155, 2018-05-08, 6 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/seoul-night/1382186144"
+          ]
         },
         {
           "title": "Let's Play!",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/lets-play/1382186144",
-          "routeId": "t5f33af1ea7d8d9dd8534"
+          "url": "https://music.apple.com/us/album/lets-play/1382186144?i=1382186156",
+          "routeId": "t5f33af1ea7d8d9dd8534",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1382186144",
+          "sourceLinkNote": "iTunes metadata collection 1382186144, track 1382186156, 2018-05-08, 6 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/lets-play/1382186144"
+          ]
         },
         {
           "title": "S.O.S",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/s-o-s/1382186144",
-          "routeId": "t89fb7fdffd1905737642"
+          "url": "https://music.apple.com/us/album/s-o-s/1382186144?i=1382186157",
+          "routeId": "t89fb7fdffd1905737642",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1382186144",
+          "sourceLinkNote": "iTunes metadata collection 1382186144, track 1382186157, 2018-05-08, 6 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/s-o-s/1382186144"
+          ]
         },
         {
           "title": "Without You",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/without-you/1382186144",
-          "routeId": "t510e06753935454a1546"
+          "url": "https://music.apple.com/us/album/without-you/1382186144?i=1382186158",
+          "routeId": "t510e06753935454a1546",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1382186144",
+          "sourceLinkNote": "iTunes metadata collection 1382186144, track 1382186158, 2018-05-08, 6 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/without-you/1382186144"
+          ]
         },
         {
           "title": "Go Away",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/go-away/1382186144",
-          "routeId": "t75c1bebe3f421c0ecb92"
+          "url": "https://music.apple.com/us/album/go-away/1382186144?i=1382186159",
+          "routeId": "t75c1bebe3f421c0ecb92",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1382186144",
+          "sourceLinkNote": "iTunes metadata collection 1382186144, track 1382186159, 2018-05-08, 6 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/go-away/1382186144"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1528,83 +2146,151 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/lover/1406732382",
-          "routeId": "t4eb7fc6817c6fc35ce45"
+          "url": "https://music.apple.com/us/album/lover/1406732382?i=1406732385",
+          "routeId": "t4eb7fc6817c6fc35ce45",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1406732382",
+          "sourceLinkNote": "iTunes metadata collection 1406732382, track 1406732385, 2018-07-03, 9 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/lover/1406732382"
+          ]
         },
         {
           "title": "Take My Hand",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/take-my-hand/1406732382",
-          "routeId": "t2dc98c050d680a8dcfb1"
+          "url": "https://music.apple.com/us/album/take-my-hand/1406732382?i=1406732386",
+          "routeId": "t2dc98c050d680a8dcfb1",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1406732382",
+          "sourceLinkNote": "iTunes metadata collection 1406732382, track 1406732386, 2018-07-03, 9 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/take-my-hand/1406732382"
+          ]
         },
         {
           "title": "Seoul Night",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/seoul-night/1406732382",
-          "routeId": "t6a925ba8a3073681e628"
+          "url": "https://music.apple.com/us/album/seoul-night/1406732382?i=1406732387",
+          "routeId": "t6a925ba8a3073681e628",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1406732382",
+          "sourceLinkNote": "iTunes metadata collection 1406732382, track 1406732387, 2018-07-03, 9 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/seoul-night/1406732382"
+          ]
         },
         {
           "title": "Let's Play!",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/lets-play/1406732382",
-          "routeId": "ta19f9748b77d74a3b41a"
+          "url": "https://music.apple.com/us/album/lets-play/1406732382?i=1406732388",
+          "routeId": "ta19f9748b77d74a3b41a",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1406732382",
+          "sourceLinkNote": "iTunes metadata collection 1406732382, track 1406732388, 2018-07-03, 9 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/lets-play/1406732382"
+          ]
         },
         {
           "title": "S.O.S",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/s-o-s/1406732382",
-          "routeId": "tb03b55619db6aec4ca58"
+          "url": "https://music.apple.com/us/album/s-o-s/1406732382?i=1406732389",
+          "routeId": "tb03b55619db6aec4ca58",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1406732382",
+          "sourceLinkNote": "iTunes metadata collection 1406732382, track 1406732389, 2018-07-03, 9 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/s-o-s/1406732382"
+          ]
         },
         {
           "title": "Without You",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/without-you/1406732382",
-          "routeId": "t1092602785032f24e407"
+          "url": "https://music.apple.com/us/album/without-you/1406732382?i=1406732390",
+          "routeId": "t1092602785032f24e407",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1406732382",
+          "sourceLinkNote": "iTunes metadata collection 1406732382, track 1406732390, 2018-07-03, 9 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/without-you/1406732382"
+          ]
         },
         {
           "title": "Go Away",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/go-away/1406732382",
-          "routeId": "t0de249883ad7f4cf559c"
+          "url": "https://music.apple.com/us/album/go-away/1406732382?i=1406732391",
+          "routeId": "t0de249883ad7f4cf559c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1406732382",
+          "sourceLinkNote": "iTunes metadata collection 1406732382, track 1406732391, 2018-07-03, 9 audio tracks, disc 1 track 7; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/go-away/1406732382"
+          ]
         },
         {
           "title": "Seoul Night (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 8,
-          "url": "https://music.apple.com/us/album/seoul-night-instrumental/1406732382",
-          "routeId": "te528c6c8b9bedbf20461"
+          "url": "https://music.apple.com/us/album/seoul-night-instrumental/1406732382?i=1406732392",
+          "routeId": "te528c6c8b9bedbf20461",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1406732382",
+          "sourceLinkNote": "iTunes metadata collection 1406732382, track 1406732392, 2018-07-03, 9 audio tracks, disc 1 track 8; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/seoul-night-instrumental/1406732382"
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/seoul-night-instrumental/1406732382?i=1406732392&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/seoul-night-instrumental/1406732382?i=1406732392&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Lover (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 9,
-          "url": "https://music.apple.com/us/album/lover-instrumental/1406732382",
-          "routeId": "t108f267d252854bcd655"
+          "url": "https://music.apple.com/us/album/lover-instrumental/1406732382?i=1406732393",
+          "routeId": "t108f267d252854bcd655",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1406732382",
+          "sourceLinkNote": "iTunes metadata collection 1406732382, track 1406732393, 2018-07-03, 9 audio tracks, disc 1 track 9; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/lover-instrumental/1406732382"
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/lover-instrumental/1406732382?i=1406732393&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/lover-instrumental/1406732382?i=1406732393&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "ed8657f1966d270c32028",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/17/af/5317afb0-4377-f6d9-cfba-50d9fe4f0364/cover-_new.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/17/af/5317afb0-4377-f6d9-cfba-50d9fe4f0364/cover-_new.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
+        "title": "TEEN TOP Story : 8pisode",
         "source": "https://music.apple.com/us/album/1406732382",
-        "w": 100,
-        "h": 100,
-        "title": "TEEN TOP Story : 8pisode"
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       },
       "catalogCount": 9,
       "catalogCountSource": "https://music.apple.com/us/album/teen-top-story-8pisode/1406732382?uo=4"
@@ -1623,48 +2309,78 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/run-away/1466753395",
-          "routeId": "t8c3041cf93588326fd4a"
+          "url": "https://music.apple.com/us/album/run-away/1466753395?i=1466753396",
+          "routeId": "t8c3041cf93588326fd4a",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1466753395",
+          "sourceLinkNote": "iTunes metadata collection 1466753395, track 1466753396, 2019-06-04, 6 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/run-away/1466753395"
+          ]
         },
         {
           "title": "Your Man",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/your-man/1466753395",
-          "routeId": "tbcc8b07c03f9639fb984"
+          "url": "https://music.apple.com/us/album/your-man/1466753395?i=1466753397",
+          "routeId": "tbcc8b07c03f9639fb984",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1466753395",
+          "sourceLinkNote": "iTunes metadata collection 1466753395, track 1466753397, 2019-06-04, 6 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/your-man/1466753395"
+          ]
         },
         {
           "title": "Swag",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/swag/1466753395",
-          "routeId": "t4e5edc6d668a22a8283a"
+          "url": "https://music.apple.com/us/album/swag/1466753395?i=1466753399",
+          "routeId": "t4e5edc6d668a22a8283a",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1466753395",
+          "sourceLinkNote": "iTunes metadata collection 1466753395, track 1466753399, 2019-06-04, 6 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/swag/1466753395"
+          ]
         },
         {
           "title": "What Do You Think",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/what-do-you-think/1466753395",
-          "routeId": "t31cdbb54b12a906b5116"
+          "url": "https://music.apple.com/us/album/what-do-you-think/1466753395?i=1466753400",
+          "routeId": "t31cdbb54b12a906b5116",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1466753395",
+          "sourceLinkNote": "iTunes metadata collection 1466753395, track 1466753400, 2019-06-04, 6 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/what-do-you-think/1466753395"
+          ]
         },
         {
           "title": "That Night",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/that-night/1466753395",
-          "routeId": "t28e768f3b215233d59e6"
+          "url": "https://music.apple.com/us/album/that-night/1466753395?i=1466753401",
+          "routeId": "t28e768f3b215233d59e6",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1466753395",
+          "sourceLinkNote": "iTunes metadata collection 1466753395, track 1466753401, 2019-06-04, 6 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/that-night/1466753395"
+          ]
         },
         {
           "title": "Happy Ending",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/happy-ending/1466753395",
-          "routeId": "tdce0a06aee7a072b101c"
+          "url": "https://music.apple.com/us/album/happy-ending/1466753395?i=1466753402",
+          "routeId": "tdce0a06aee7a072b101c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1466753395",
+          "sourceLinkNote": "iTunes metadata collection 1466753395, track 1466753402, 2019-06-04, 6 audio tracks, disc 1 track 6; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/happy-ending/1466753395"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1694,16 +2410,26 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/to-you-2020/1523023725",
-          "routeId": "t3b8fe581091da91d5cb8"
+          "url": "https://music.apple.com/us/album/to-you-2020/1523023725?i=1523023726",
+          "routeId": "t3b8fe581091da91d5cb8",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1523023725",
+          "sourceLinkNote": "iTunes metadata collection 1523023725, track 1523023726, 2020-07-10, 2 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/to-you-2020/1523023725"
+          ]
         },
         {
           "title": "Pancake",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/pancake/1523023725",
-          "routeId": "t328e9046d5bcc290101d"
+          "url": "https://music.apple.com/us/album/pancake/1523023725?i=1523023727",
+          "routeId": "t328e9046d5bcc290101d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1523023725",
+          "sourceLinkNote": "iTunes metadata collection 1523023725, track 1523023727, 2020-07-10, 2 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/pancake/1523023725"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1733,40 +2459,65 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/hweek/1695517448",
-          "routeId": "t212956ba2b8b5840205c"
+          "url": "https://music.apple.com/us/album/hweek/1695517448?i=1695517449",
+          "routeId": "t212956ba2b8b5840205c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1695517448",
+          "sourceLinkNote": "iTunes metadata collection 1695517448, track 1695517449, 2023-07-04, 5 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/hweek/1695517448"
+          ]
         },
         {
           "title": "NEXT YOU",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/next-you/1695517448",
-          "routeId": "tf6d1c1605b309f5959ca"
+          "url": "https://music.apple.com/us/album/next-you/1695517448?i=1695517450",
+          "routeId": "tf6d1c1605b309f5959ca",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1695517448",
+          "sourceLinkNote": "iTunes metadata collection 1695517448, track 1695517450, 2023-07-04, 5 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/next-you/1695517448"
+          ]
         },
         {
           "title": "Missing You 2023",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/missing-you-2023/1695517448",
-          "routeId": "t312dc18ad0fd0c0e4338"
+          "url": "https://music.apple.com/us/album/missing-you-2023/1695517448?i=1695517451",
+          "routeId": "t312dc18ad0fd0c0e4338",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1695517448",
+          "sourceLinkNote": "iTunes metadata collection 1695517448, track 1695517451, 2023-07-04, 5 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/missing-you-2023/1695517448"
+          ]
         },
         {
           "title": "HWEEK (Instrumental)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/hweek-instrumental/1695517448",
-          "routeId": "tda839d53eefe410345b4"
+          "url": "https://music.apple.com/us/album/hweek-instrumental/1695517448?i=1695517452",
+          "routeId": "tda839d53eefe410345b4",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1695517448",
+          "sourceLinkNote": "iTunes metadata collection 1695517448, track 1695517452, 2023-07-04, 5 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/hweek-instrumental/1695517448"
+          ]
         },
         {
           "title": "HWEEK (Sped Up)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/hweek-sped-up/1695517448",
-          "routeId": "t9fa62258621a942fa549"
+          "url": "https://music.apple.com/us/album/hweek-sped-up/1695517448?i=1695517453",
+          "routeId": "t9fa62258621a942fa549",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1695517448",
+          "sourceLinkNote": "iTunes metadata collection 1695517448, track 1695517453, 2023-07-04, 5 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/hweek-sped-up/1695517448"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1796,40 +2547,65 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/umbrella/1834076154",
-          "routeId": "t1e9a03c48f8e925e1c6b"
+          "url": "https://music.apple.com/us/album/umbrella/1834076154?i=1834076155",
+          "routeId": "t1e9a03c48f8e925e1c6b",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1834076154",
+          "sourceLinkNote": "iTunes metadata collection 1834076154, track 1834076155, 2025-08-21, 5 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/umbrella/1834076154"
+          ]
         },
         {
           "title": "Cherry Pie",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/cherry-pie/1834076154",
-          "routeId": "t93ddb1ab0c7a35d1dc70"
+          "url": "https://music.apple.com/us/album/cherry-pie/1834076154?i=1834076156",
+          "routeId": "t93ddb1ab0c7a35d1dc70",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1834076154",
+          "sourceLinkNote": "iTunes metadata collection 1834076154, track 1834076156, 2025-08-21, 5 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/cherry-pie/1834076154"
+          ]
         },
         {
           "title": "Home Alone (But U)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/home-alone-but-u/1834076154",
-          "routeId": "ta4ac31326210f5658c18"
+          "url": "https://music.apple.com/us/album/home-alone-but-u/1834076154?i=1834076159",
+          "routeId": "ta4ac31326210f5658c18",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1834076154",
+          "sourceLinkNote": "iTunes metadata collection 1834076154, track 1834076159, 2025-08-21, 5 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/home-alone-but-u/1834076154"
+          ]
         },
         {
           "title": "Ce Chaos",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/ce-chaos/1834076154",
-          "routeId": "t010a06d4ad44f1788ba1"
+          "url": "https://music.apple.com/us/album/ce-chaos/1834076154?i=1834076165",
+          "routeId": "t010a06d4ad44f1788ba1",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1834076154",
+          "sourceLinkNote": "iTunes metadata collection 1834076154, track 1834076165, 2025-08-21, 5 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/ce-chaos/1834076154"
+          ]
         },
         {
           "title": "I Wanna Love 2025",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/i-wanna-love-2025/1834076154",
-          "routeId": "t23ee35de11b926fe0488"
+          "url": "https://music.apple.com/us/album/i-wanna-love-2025/1834076154?i=1834076167",
+          "routeId": "t23ee35de11b926fe0488",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1834076154",
+          "sourceLinkNote": "iTunes metadata collection 1834076154, track 1834076167, 2025-08-21, 5 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/i-wanna-love-2025/1834076154"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -1859,40 +2635,65 @@
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/dont-stop/6822546730",
-          "routeId": "ted557583645fc475527c"
+          "url": "https://music.apple.com/us/album/dont-stop/6822546730?i=6822546731",
+          "routeId": "ted557583645fc475527c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/6822546730",
+          "sourceLinkNote": "iTunes metadata collection 6822546730, track 6822546731, 2026-10-15, 5 audio tracks, disc 1 track 1; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/dont-stop/6822546730"
+          ]
         },
         {
           "title": "Everglow",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/everglow/6822546730",
-          "routeId": "tbe9450b60ebae7464b0d"
+          "url": "https://music.apple.com/us/album/everglow/6822546730?i=6822546855",
+          "routeId": "tbe9450b60ebae7464b0d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/6822546730",
+          "sourceLinkNote": "iTunes metadata collection 6822546730, track 6822546855, 2026-10-15, 5 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/everglow/6822546730"
+          ]
         },
         {
           "title": "Come Over",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/come-over/6822546730",
-          "routeId": "t2de5fc33563cb79bcc80"
+          "url": "https://music.apple.com/us/album/come-over/6822546730?i=6822546856",
+          "routeId": "t2de5fc33563cb79bcc80",
+          "trackSourceEvidence": "https://music.apple.com/us/album/6822546730",
+          "sourceLinkNote": "iTunes metadata collection 6822546730, track 6822546856, 2026-10-15, 5 audio tracks, disc 1 track 3; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/come-over/6822546730"
+          ]
         },
         {
           "title": "See My Angel",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/see-my-angel/6822546730",
-          "routeId": "t317e72255756361c6c4a"
+          "url": "https://music.apple.com/us/album/see-my-angel/6822546730?i=6822546857",
+          "routeId": "t317e72255756361c6c4a",
+          "trackSourceEvidence": "https://music.apple.com/us/album/6822546730",
+          "sourceLinkNote": "iTunes metadata collection 6822546730, track 6822546857, 2026-10-15, 5 audio tracks, disc 1 track 4; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/see-my-angel/6822546730"
+          ]
         },
         {
           "title": "Miss Right (DJ Remix)",
           "credit": "TEEN TOP",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/miss-right-dj-remix/6822546730",
-          "routeId": "tdfc0486c04ca08771cdb"
+          "url": "https://music.apple.com/us/album/miss-right-dj-remix/6822546730?i=6822546864",
+          "routeId": "tdfc0486c04ca08771cdb",
+          "trackSourceEvidence": "https://music.apple.com/us/album/6822546730",
+          "sourceLinkNote": "iTunes metadata collection 6822546730, track 6822546864, 2026-10-15, 5 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/miss-right-dj-remix/6822546730"
+          ]
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",

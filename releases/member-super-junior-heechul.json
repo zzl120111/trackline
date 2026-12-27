@@ -387,13 +387,13 @@
       "editionNote": "Spotify完整1轨；Apple明确同版日期，Melon发行说明传统摇滚抒情；本人作词、东海参与作曲。",
       "routeId": "e0e499ccf69ad7c2965dc",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/be/5c/a0/be5ca0ea-2bca-5847-a307-d5800ea77735/Old_Movi.jpg/600x600bb.jpg",
-        "title": "Old Movie - Single",
-        "source": "https://music.apple.com/us/album/old-movie-single/1460553920?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27346d50dd59a867af0b478fd4c",
+        "source": "https://open.spotify.com/album/76jD9lWVRVUipbbw8MNZ7v",
+        "title": "Old Movie",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       }
     },
     {
@@ -465,6 +465,92 @@
         "title": "Promise - The 1st Mini Album",
         "source": "https://open.spotify.com/album/4TNdy1GSqUfZs6Ehjl2W60",
         "catalogCount": 6
+      }
+    },
+    {
+      "title": "Super Show 2 (Live)",
+      "date": "2009-12-10",
+      "type": "live",
+      "source": "https://music.apple.com/us/album/854888529",
+      "typeSource": "https://music.apple.com/us/album/854888529",
+      "credit": "SUPER JUNIOR",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/ab/c3/f8abc325-4e39-f4b3-2ab3-3a60ebce58cc/asset.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/854888529",
+        "w": 100,
+        "h": 100,
+        "title": "Super Show 2 (Live)"
+      },
+      "catalogCount": 39,
+      "catalogCountSource": "https://music.apple.com/us/album/super-show-2-live/854888529?uo=4",
+      "full": false,
+      "routeId": "e360e903b99bcc3a8b8c1",
+      "tracks": [
+        {
+          "title": "Soul (Live)",
+          "credit": "Kim Hee Chul",
+          "disc": 1,
+          "number": 10,
+          "url": "https://music.apple.com/us/album/soul-live/854888529?i=854888545",
+          "routeId": "td0d9f2eee25ee5341689",
+          "trackSourceEvidence": "https://music.apple.com/us/album/854888529",
+          "sourceLinkNote": "iTunes metadata collection 854888529, track 854888545, 2009-12-10, 39 audio tracks, disc 1 track 10; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/soul-live/854888529"
+          ]
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "super-junior",
+        "routeId": "e8a912d24019bd4f02a30",
+        "title": "Super Show 2 (Live)",
+        "source": "https://music.apple.com/us/album/854888529",
+        "catalogCount": 39
+      }
+    },
+    {
+      "title": "Super Show 3 - The 3rd Asia Tour (Live)",
+      "date": "2011-10-24",
+      "type": "live",
+      "source": "https://music.apple.com/us/album/854898960",
+      "typeSource": "https://music.apple.com/us/album/854898960",
+      "credit": "SUPER JUNIOR",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/854898960",
+        "w": 100,
+        "h": 100,
+        "title": "Super Show 3 - The 3rd Asia Tour (Live)"
+      },
+      "catalogCount": 37,
+      "catalogCountSource": "https://music.apple.com/us/album/super-show-3-the-3rd-asia-tour-live/854898960?uo=4",
+      "full": false,
+      "routeId": "e95886daafefafe0a649c",
+      "tracks": [
+        {
+          "title": "The Way an Idol Breaks Up (Live)",
+          "credit": "Kim Hee Chul",
+          "disc": 1,
+          "number": 14,
+          "url": "https://music.apple.com/us/album/the-way-an-idol-breaks-up-live/854898960?i=854898982",
+          "routeId": "t127cec8ee0058245efb5",
+          "trackSourceEvidence": "https://music.apple.com/us/album/854898960",
+          "sourceLinkNote": "iTunes metadata collection 854898960, track 854898982, 2011-10-24, 37 audio tracks, disc 1 track 14; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/the-way-an-idol-breaks-up-live/854898960"
+          ]
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "super-junior",
+        "routeId": "e8f77c8007c2d61ce16e6",
+        "title": "Super Show 3 - The 3rd Asia Tour (Live)",
+        "source": "https://music.apple.com/us/album/854898960",
+        "catalogCount": 37
       }
     }
   ],

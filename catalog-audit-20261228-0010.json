@@ -1,0 +1,2350 @@
+{
+  "date": "2026-12-28",
+  "batch": "00:10 SGT",
+  "sourceCommit": "adb0056236f511ee75dcf961319bed8f8c26995f",
+  "scope": {
+    "profiles": 668,
+    "roots": 85,
+    "members": 583
+  },
+  "before": {
+    "profileWithAudio": 536,
+    "profileNoAudio": 132,
+    "editions": 5290,
+    "positions": 21538,
+    "exact": 4195,
+    "sourceLinked": 956,
+    "gaps": 139
+  },
+  "after": {
+    "profileWithAudio": 536,
+    "profileNoAudio": 132,
+    "editions": 5421,
+    "positions": 21789,
+    "exact": 4226,
+    "sourceLinked": 1075,
+    "gaps": 120
+  },
+  "gaps": [
+    {
+      "id": "artist-finkl",
+      "catalog": "finkl",
+      "title": "몽(夢)",
+      "routeId": "ecee9ff984ba0ab7c212e",
+      "count": 10,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/3444"
+    },
+    {
+      "id": "artist-finkl",
+      "catalog": "finkl",
+      "title": "2002 \"Soccer Festival\"",
+      "routeId": "ee225276b2157d5886027",
+      "count": 12,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/33004"
+    },
+    {
+      "id": "artist-finkl",
+      "catalog": "finkl",
+      "title": "응답하라 청춘뮤직 1990s",
+      "routeId": "ec45db3f40b683a31ed1c",
+      "count": 33,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/421133?wl_ref=list_tr_11"
+    },
+    {
+      "id": "artist-god",
+      "catalog": "god",
+      "title": "브람스를 좋아하세요? OST",
+      "routeId": "e7d13e0efd0fa8d1a1a3d",
+      "count": 28,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/998227"
+    },
+    {
+      "id": "artist-koyote",
+      "catalog": "koyote",
+      "title": "1999",
+      "routeId": "e94c021deb1446311edf8",
+      "count": 4,
+      "positions": 4,
+      "source": "https://music.apple.com/us/album/1999-ep/804455526?uo=4"
+    },
+    {
+      "id": "artist-secret",
+      "catalog": "secret",
+      "title": "Secret",
+      "routeId": "e6baffb027c2b80501985",
+      "count": 2,
+      "positions": 2,
+      "source": "https://music.apple.com/jp/album/secret-single/6827125159"
+    },
+    {
+      "id": "artist-click-b",
+      "catalog": "click-b",
+      "title": "내사랑 싸가지",
+      "routeId": "e7d1dce852dbbed8f5673",
+      "count": 22,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8000056"
+    },
+    {
+      "id": "artist-diva",
+      "catalog": "diva",
+      "title": "신라의 달밤 OST",
+      "routeId": "e13bb1e35064a6d6fe08f",
+      "count": 18,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8257"
+    },
+    {
+      "id": "artist-diva",
+      "catalog": "diva",
+      "title": "응답하라 청춘뮤직 1990s",
+      "routeId": "e35440d62e2069e4c2b2d",
+      "count": 33,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/421133?wl_ref=list_tr_11"
+    },
+    {
+      "id": "artist-sharp",
+      "catalog": "sharp",
+      "title": "4ever Feel So Good (NONE)",
+      "routeId": "e9a70c37c1c5d8da273ff",
+      "count": 12,
+      "positions": 12,
+      "source": "https://music.apple.com/us/album/4ever-feel-so-good-none/1618872508?uo=4"
+    },
+    {
+      "id": "artist-unb",
+      "catalog": "unb",
+      "title": "Sugar Man 2, Pt. 17 - Single",
+      "routeId": "eb98f3a4792292777b0e6",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.apple.com/us/album/sugar-man-2-pt-17-single/1383667477?uo=4"
+    },
+    {
+      "id": "member-ahof-shuaibo",
+      "catalog": "member-ahof-shuaibo",
+      "title": "青春有你3 第8期 (Live)",
+      "routeId": "ec8fb97a0e352ce537072",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.amazon.in/albums/B0G1RB1X1P"
+    },
+    {
+      "id": "member-billlie-suhyeon",
+      "catalog": "member-billlie-suhyeon",
+      "title": "The Explorer X : Lotty-Friends (Original Soundtrack)",
+      "routeId": "e1a14c6c0fc69c93763e3",
+      "count": 4,
+      "positions": 2,
+      "source": "https://music.amazon.in/albums/B0GDDLBR4M"
+    },
+    {
+      "id": "member-twice-nayeon",
+      "catalog": "nayeon",
+      "title": "투유 프로젝트 - 슈가맨 Pt.11",
+      "routeId": "e416e32fb68198863075a",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20015264"
+    },
+    {
+      "id": "member-fly-to-the-sky-brian",
+      "catalog": "member-fly-to-the-sky-brian",
+      "title": "In My Head",
+      "routeId": "e03cebca89980f04f443d",
+      "count": 1,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/218122"
+    },
+    {
+      "id": "member-fly-to-the-sky-brian",
+      "catalog": "member-fly-to-the-sky-brian",
+      "title": "Propose (Original Soundtrack)",
+      "routeId": "e385c0e78de831298594a",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/273427"
+    },
+    {
+      "id": "member-diva-jeenie",
+      "catalog": "member-diva-jeenie",
+      "title": "JP3",
+      "routeId": "e1aad56e6bde9765e751e",
+      "count": 18,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/2623"
+    },
+    {
+      "id": "member-diva-jeenie",
+      "catalog": "member-diva-jeenie",
+      "title": "Gaia’s Producing Album - Divas Plus",
+      "routeId": "efa2d50a8b17f2ae3892c",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8001813"
+    },
+    {
+      "id": "member-diva-jeenie",
+      "catalog": "member-diva-jeenie",
+      "title": "때려 (SBS 드라마 스페셜) OST",
+      "routeId": "e63a1fe2035e10fbf351f",
+      "count": 19,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/32858"
+    },
+    {
+      "id": "member-diva-jeenie",
+      "catalog": "member-diva-jeenie",
+      "title": "Only Diva",
+      "routeId": "e39e1d3ca346a14a2bcd2",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8010901"
+    },
+    {
+      "id": "member-diva-vickie",
+      "catalog": "member-diva-vickie",
+      "title": "Gaia’s Producing Album - Divas Plus",
+      "routeId": "ea9451a62f8481945dbd8",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8001813"
+    },
+    {
+      "id": "member-diva-minkyung",
+      "catalog": "member-diva-minkyung",
+      "title": "The Friends Volume 1",
+      "routeId": "e099e56ca03095a0de64c",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8013997?wl_ref=list_ab_01_ar"
+    },
+    {
+      "id": "member-diva-minkyung",
+      "catalog": "member-diva-minkyung",
+      "title": "바다낚시",
+      "routeId": "eb1ecfd749940feb971d1",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/577472?wl_ref=S_tr_01_01"
+    },
+    {
+      "id": "member-sechskies-jaeduck",
+      "catalog": "member-sechskies-jaeduck",
+      "title": "하늘정원 (OST)",
+      "routeId": "e1c934789f536aae9efff",
+      "count": 18,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/30860"
+    },
+    {
+      "id": "member-sechskies-suwon",
+      "catalog": "member-sechskies-suwon",
+      "title": "하늘정원 (OST)",
+      "routeId": "e28aea4ade55f543c0e0b",
+      "count": 18,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/30860"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "S.E.S. 2",
+      "routeId": "e627b5d7623eaf0ae5228",
+      "count": 10,
+      "positions": 3,
+      "source": "https://music.bugs.co.kr/album/5407"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "Love",
+      "routeId": "ea9ea548a06a6c815d63a",
+      "count": 27,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/5394"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "Watch",
+      "routeId": "e2df93befb6cb08f9176b",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/264789"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "노스텔지아",
+      "routeId": "ef88df347322636ef97b2",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/350186"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "M+TEN",
+      "routeId": "ef074844d22996824927e",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/412092"
+    },
+    {
+      "id": "member-chakra-ryeowon",
+      "catalog": "member-chakra-ryeowon",
+      "title": "Chakra",
+      "routeId": "effa6c1c0a3369ff50ecc",
+      "count": 11,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/197"
+    },
+    {
+      "id": "member-jewelry-jungah",
+      "catalog": "member-jewelry-jungah",
+      "title": "<불후의 명곡> - 작곡가 박근태 편 2부",
+      "routeId": "e0dcf133c809529b2de5f",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4156739"
+    },
+    {
+      "id": "member-jewelry-minah",
+      "catalog": "member-jewelry-minah",
+      "title": "두근두근 달콤 (KBS 2TV 아침드라마)",
+      "routeId": "ef7a5bd4d563713a48fd1",
+      "count": 11,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/294229"
+    },
+    {
+      "id": "member-jewelry-inyoung",
+      "catalog": "member-jewelry-inyoung",
+      "title": "학교 2021 OST",
+      "routeId": "e88a938af549839fab510",
+      "count": 17,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4070375"
+    },
+    {
+      "id": "member-cross-gene-seyoung",
+      "catalog": "member-cross-gene-seyoung",
+      "title": "파워레인저 다이노포스 브레이브 OST",
+      "routeId": "e8e0a2b894811b9e4233c",
+      "count": 14,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20090871"
+    },
+    {
+      "id": "member-cix-seunghun",
+      "catalog": "member-cix-seunghun",
+      "title": "CRONICLE",
+      "routeId": "e42c96ea1f08aca9e4ac8",
+      "count": 15,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4077003"
+    },
+    {
+      "id": "member-cix-seunghun",
+      "catalog": "member-cix-seunghun",
+      "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 3",
+      "routeId": "ebcb0d750fb2c2606f04f",
+      "count": 6,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20627071"
+    },
+    {
+      "id": "member-cix-seunghun",
+      "catalog": "member-cix-seunghun",
+      "title": "빌드업 : 보컬 보이그룹 서바이벌 SEMI FINAL",
+      "routeId": "ec9c256bd55e679111446",
+      "count": 8,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20631451"
+    },
+    {
+      "id": "member-aoa-seolhyun",
+      "catalog": "member-aoa-seolhyun",
+      "title": "Colors",
+      "routeId": "e83173726892b0235e258",
+      "count": 16,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/32970582"
+    },
+    {
+      "id": "member-aoa-seolhyun",
+      "catalog": "member-aoa-seolhyun",
+      "title": "안 본 눈 삽니다",
+      "routeId": "ef06ef9f0cac2bab3e686",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20272002"
+    },
+    {
+      "id": "member-clc-seunghee",
+      "catalog": "member-clc-seunghee",
+      "title": "오늘부터 계약연애 (Original Soundtrack)",
+      "routeId": "e09ef5127f35c692287f3",
+      "count": 23,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20392991"
+    },
+    {
+      "id": "member-clc-seungyeon",
+      "catalog": "member-clc-seungyeon",
+      "title": "오늘부터 계약연애 (Original Soundtrack)",
+      "routeId": "e7d5462aecfd799483d23",
+      "count": 23,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20392991"
+    },
+    {
+      "id": "member-spica-narae",
+      "catalog": "member-spica-narae",
+      "title": "오늘의 탐정 (KBS2 수목드라마) OST",
+      "routeId": "ed679422f6c910fde7c0a",
+      "count": 8,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20204289"
+    },
+    {
+      "id": "member-spica-bohyung",
+      "catalog": "member-spica-bohyung",
+      "title": "아이돌보컬리그-걸스피릿 EPISODE 05 - Single",
+      "routeId": "ea961232773925210bf4d",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.apple.com/us/album/1267768621"
+    },
+    {
+      "id": "member-gfriend-sinb",
+      "catalog": "member-gfriend-sinb",
+      "title": "신데렐라와 네 명의 기사 OST Part.3",
+      "routeId": "ea9fd9e62bd81bd83e2c2",
+      "count": 4,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/585692"
+    },
+    {
+      "id": "member-rocket-punch-sohee",
+      "catalog": "member-rocket-punch-sohee",
+      "title": "SODA",
+      "routeId": "e388dd512a41981c6cdc2",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20580963"
+    },
+    {
+      "id": "member-the-rose-dojoon",
+      "catalog": "member-the-rose-dojoon",
+      "title": "어게인 마이 라이프 OST",
+      "routeId": "edb848d9ddc4ba75c911e",
+      "count": 16,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20471661"
+    },
+    {
+      "id": "member-teen-top-ricky",
+      "catalog": "member-teen-top-ricky",
+      "title": "<불후의 명곡 - 전설을 노래하다> - 박정운&김민우 편",
+      "routeId": "e0184a00af80d3b7d9e6e",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20082800"
+    },
+    {
+      "id": "member-ukiss-eli",
+      "catalog": "member-ukiss-eli",
+      "title": "Together",
+      "routeId": "efb7fe9e2ca8facc69d3a",
+      "count": 4,
+      "positions": 2,
+      "source": "https://www.avexnet.jp/release/1003500"
+    },
+    {
+      "id": "member-ukiss-alexander",
+      "catalog": "member-ukiss-alexander",
+      "title": "Your Love",
+      "routeId": "e489cb6ce0e5fb93f5d7c",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/266209"
+    },
+    {
+      "id": "member-ukiss-alexander",
+      "catalog": "member-ukiss-alexander",
+      "title": "Passionate",
+      "routeId": "ec26fef61d4db2ff7c1c1",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.amazon.in/albums/B0B2DGX4YZ"
+    },
+    {
+      "id": "member-teen-top-cap",
+      "catalog": "member-teen-top-cap",
+      "title": "Niel 1st Solo \"oNIELy\"",
+      "routeId": "e2045bfc2272e9055a090",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/484869"
+    },
+    {
+      "id": "member-teen-top-cap",
+      "catalog": "member-teen-top-cap",
+      "title": "oNIELy 'Spring Love'",
+      "routeId": "eb7dcaeab4b71e0be4fde",
+      "count": 9,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/496389"
+    },
+    {
+      "id": "member-teen-top-ljoe",
+      "catalog": "member-teen-top-ljoe",
+      "title": "Top Secret",
+      "routeId": "e60710c16d2f4eefa15bd",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20002590"
+    },
+    {
+      "id": "member-finkl-hyori",
+      "catalog": "member-finkl-hyori",
+      "title": "H-Logic",
+      "routeId": "e7e2d547f069dc6203e20",
+      "count": 7,
+      "positions": 7,
+      "source": "https://music.apple.com/us/album/1389706026"
+    },
+    {
+      "id": "member-finkl-jin",
+      "catalog": "member-finkl-jin",
+      "title": "Hooxi, the Beginning",
+      "routeId": "e5bde19f796ee03fbb75d",
+      "count": 6,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20073386"
+    },
+    {
+      "id": "member-finkl-yuri",
+      "catalog": "member-finkl-yuri",
+      "title": "연인선언",
+      "routeId": "e8c2d2db147ca5c9ce1d6",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/234377?wl_ref=S_mv_03"
+    },
+    {
+      "id": "member-vav-st-van",
+      "catalog": "member-vav-st-van",
+      "title": "어쩌다 가족 OST Special Album",
+      "routeId": "e75042af29b5f8498508d",
+      "count": 45,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20419255"
+    },
+    {
+      "id": "member-vanner-sungkook",
+      "catalog": "member-vanner-sungkook",
+      "title": "PEAK TIME - 2Round <Union match> Part.1",
+      "routeId": "e0c7529d6a51a49376aca",
+      "count": 4,
+      "positions": 1,
+      "source": "https://www.melon.com/album/detail.htm?albumId=11199557"
+    },
+    {
+      "id": "member-clon-kang-won-rae",
+      "catalog": "member-clon-kang-won-rae",
+      "title": "Live & More",
+      "routeId": "ed5dc64b8513f474aaf7c",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20049809?wl_ref=S_tr_01_04"
+    },
+    {
+      "id": "member-turbo-mikey",
+      "catalog": "member-turbo-mikey",
+      "title": "New Story Part.4",
+      "routeId": "ef01fc244fa6ccf1b3aa8",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/334380"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡 – 전설을 노래하다> - 양수경 2편",
+      "routeId": "e97921e56f93fda4b4832",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20045716"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡 – 전설을 노래하다> - 대한민국이 사랑하는 명품 발라더 김범수",
+      "routeId": "e7f845adfbd7ddaca21d9",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20269392"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡 - 전설을 노래하다> - 맨발의 디바 이은미",
+      "routeId": "e410bfe5f228804451b7d",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20279473"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡 – 전설을 노래하다> - 여름특집 1탄-친구 특집",
+      "routeId": "e1b4405fb63e735263f36",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20338587"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "사랑의 콜센타 PART18",
+      "routeId": "ec3371aed141000e7c1d9",
+      "count": 24,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20342534"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "사랑의 콜센타 PART19",
+      "routeId": "e6c895d0faea0a5661f34",
+      "count": 18,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20343872"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "당신의 운명을 쓰고 있습니다 OST",
+      "routeId": "e1bf33d3d0df654fe9502",
+      "count": 17,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20386909"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡> - 아티스트 백두산 유현상 편",
+      "routeId": "e286debdd0805691af6f8",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4067793"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡> - 아티스트 김창완 편 1부",
+      "routeId": "ef2874801d9f6a05efa68",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4072728"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "DNA 싱어 - 판타스틱 패밀리 Round 2&3",
+      "routeId": "ed99f3156318658a2a608",
+      "count": 11,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20474299"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "뉴페스타 EPISODE.3",
+      "routeId": "ec9543bb05a2b049dda71",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4076982"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 예선전 마녀사냥 PART 1",
+      "routeId": "e2da5c51840691a9b328d",
+      "count": 22,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4136615"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 본선 1차전 주홍글씨 PART 1",
+      "routeId": "e42b4a2e901e4abc65896",
+      "count": 20,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4137557"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 본선 3차전 2R 팔자전쟁",
+      "routeId": "e1b08884dfb5049816d50",
+      "count": 28,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4140527"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 준결승 1R 국민트롯대첩",
+      "routeId": "e093c5eae09920fed07ed",
+      "count": 22,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4140824"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 준결승 2R 뒤집기 한 판",
+      "routeId": "e13b7ec17a929743988a4",
+      "count": 24,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4141419"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 결승 1차 신곡 대첩",
+      "routeId": "e3c5c3b71558fb36edd82",
+      "count": 20,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4142312"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 결승 2차 현역의 노래",
+      "routeId": "eaacce1720b1737328865",
+      "count": 16,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4142888"
+    },
+    {
+      "id": "member-1tym-song-baek-kyung",
+      "catalog": "member-1tym-song-baek-kyung",
+      "title": "거침없이 하이킥 Digital OST",
+      "routeId": "e1e27d074ee8d131833fe",
+      "count": 4,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=45893032"
+    },
+    {
+      "id": "member-1tym-song-baek-kyung",
+      "catalog": "member-1tym-song-baek-kyung",
+      "title": "Rain",
+      "routeId": "ea5143e2b67c60a65b9ed",
+      "count": 12,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=48933794"
+    },
+    {
+      "id": "member-riize-sohee",
+      "catalog": "member-riize-sohee",
+      "title": "CALL BACK - The 1st Album",
+      "routeId": "e7f984ea785dba0da61e4",
+      "count": 10,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4109315"
+    },
+    {
+      "id": "member-sg-wannabe-yongjun",
+      "catalog": "member-sg-wannabe-yongjun",
+      "title": "SG워너비 & 브라운아이드걸스 싱글",
+      "routeId": "eb278994f6c9188fd5043",
+      "count": 6,
+      "positions": 2,
+      "source": "https://www.melon.com/album/detail.htm?albumId=331377"
+    },
+    {
+      "id": "member-sg-wannabe-yongjun",
+      "catalog": "member-sg-wannabe-yongjun",
+      "title": "복면가왕 44회",
+      "routeId": "e32bdc1a985a4e1bddf1a",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/546731"
+    },
+    {
+      "id": "member-sg-wannabe-yongjun",
+      "catalog": "member-sg-wannabe-yongjun",
+      "title": "Brillant Change",
+      "routeId": "e358a99bdd3771978ea31",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/164383"
+    },
+    {
+      "id": "member-sg-wannabe-dongha",
+      "catalog": "member-sg-wannabe-dongha",
+      "title": "시티홀 (SBS 수목드라마)",
+      "routeId": "e5f97d025f5a72e723504",
+      "count": 21,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/184201"
+    },
+    {
+      "id": "member-sg-wannabe-dongha",
+      "catalog": "member-sg-wannabe-dongha",
+      "title": "순애보 - 달콤한 나의 도시",
+      "routeId": "e6b11e96f9fba1e918f6b",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/158443"
+    },
+    {
+      "id": "member-sg-wannabe-dongha",
+      "catalog": "member-sg-wannabe-dongha",
+      "title": "달콤한 나의 도시 (SBS 금요드라마)",
+      "routeId": "e5812736e63ce506ca362",
+      "count": 21,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/156363"
+    },
+    {
+      "id": "member-mamamoo-solar",
+      "catalog": "member-mamamoo-solar",
+      "title": "Solar Gamsung Pt.8",
+      "routeId": "ea69b8c3edfe286978f6a",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.apple.com/us/album/1775575059"
+    },
+    {
+      "id": "member-dalshabet-serri",
+      "catalog": "member-dalshabet-serri",
+      "title": "겨울연가",
+      "routeId": "e6dbb03c69ad02381898c",
+      "count": 6,
+      "positions": 1,
+      "source": "https://www.yes24.com/Product/Goods/6127895"
+    },
+    {
+      "id": "member-dreamcatcher-siyeon",
+      "catalog": "member-dreamcatcher-siyeon",
+      "title": "Roll the dice",
+      "routeId": "ee3ee44a5e6ef3785e04e",
+      "count": 2,
+      "positions": 1,
+      "source": "https://www.melon.com/album/detail.htm?albumId=13309946"
+    },
+    {
+      "id": "member-ftisland-seung-hyun",
+      "catalog": "member-ftisland-seung-hyun",
+      "title": "오 나의 어시님(Oh! My assistant) OST",
+      "routeId": "eecb83a677e21ec058695",
+      "count": 10,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20534863"
+    },
+    {
+      "id": "member-super-junior-kangin",
+      "catalog": "member-super-junior-kangin",
+      "title": "디데이 (JTBC 금토드라마) OST",
+      "routeId": "e453be4411259cf01f2bb",
+      "count": 21,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20008854"
+    },
+    {
+      "id": "member-super-junior-kibum",
+      "catalog": "member-super-junior-kibum",
+      "title": "레인보우 로망스 OST",
+      "routeId": "e3f195edaaa00c6ee6444",
+      "count": 15,
+      "positions": 1,
+      "source": "https://www.melon.com/album/music.htm?albumId=321376"
+    },
+    {
+      "id": "member-kara-sunghee",
+      "catalog": "member-kara-sunghee",
+      "title": "세잎 클로버 (SBS 월화드라마)",
+      "routeId": "ef36a6c2c6e0d03102d74",
+      "count": 17,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8006761"
+    },
+    {
+      "id": "member-kara-sunghee",
+      "catalog": "member-kara-sunghee",
+      "title": "Love Back",
+      "routeId": "e2a28f1fda13573712f03",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/197604"
+    },
+    {
+      "id": "member-secret-sunhwa",
+      "catalog": "member-secret-sunhwa",
+      "title": "Untouchable Mini Album 1st",
+      "routeId": "e5e734b2c5b45b31a7dc6",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/187323"
+    },
+    {
+      "id": "member-secret-sunhwa",
+      "catalog": "member-secret-sunhwa",
+      "title": "퍼스트 라이드 (Original Motion Picture Soundtrack)",
+      "routeId": "ecd35396ea5197b0cb621",
+      "count": 22,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86878975"
+    },
+    {
+      "id": "member-monsta-x-shownu",
+      "catalog": "member-monsta-x-shownu",
+      "title": "보스를 지켜라 (SBS 수목드라마) Part.6",
+      "routeId": "e9a83b8975e71494afdea",
+      "count": 5,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/297389"
+    },
+    {
+      "id": "member-momoland-taeha",
+      "catalog": "member-momoland-taeha",
+      "title": "6.25 정전 75주년 노근리 사건 추모앨범",
+      "routeId": "eefcc37830eec3d53c9fc",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20735350"
+    },
+    {
+      "id": "member-momoland-taeha",
+      "catalog": "member-momoland-taeha",
+      "title": "위대한 유혹자 (MBC 월화드라마) OST - Part.1",
+      "routeId": "e277824b7c162bc920585",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20154752"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 3, 4",
+      "routeId": "ef2127cab32aa16ccb911",
+      "count": 8,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20251213"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 7",
+      "routeId": "e4daf83936f661cdb3851",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20255961"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 9",
+      "routeId": "e5fb40b5d75522980131a",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20258796"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 11",
+      "routeId": "e2c50d5d729ce857f3d5d",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20261700"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "WHEN I LOVE♥",
+      "routeId": "ef9bdaac04d5bc554bcba",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20732623"
+    },
+    {
+      "id": "member-unchild-haeun",
+      "catalog": "member-unchild-haeun",
+      "title": "<불후의 명곡 – 전설을 노래하다> - 신동 특집",
+      "routeId": "e89e89090625e65cd31e3",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20313702?wl_ref=list_tr_11_mab"
+    },
+    {
+      "id": "member-unb-daewon",
+      "catalog": "member-unb-daewon",
+      "title": "동네앨범 충주",
+      "routeId": "e5695eb3ffbde8d136d94",
+      "count": 6,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81242711"
+    },
+    {
+      "id": "member-turtles-leegang",
+      "catalog": "member-turtles-leegang",
+      "title": "DayZ",
+      "routeId": "e3f1614f50a328dc97344",
+      "count": 7,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=79931557"
+    },
+    {
+      "id": "member-turtles-leegang",
+      "catalog": "member-turtles-leegang",
+      "title": "All About U",
+      "routeId": "e8586162a8c8f9821026f",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/155706"
+    },
+    {
+      "id": "member-sugar-hwangjungeum",
+      "catalog": "member-sugar-hwangjungeum",
+      "title": "Brillant Change",
+      "routeId": "ed4adbbc9a785586e39d9",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/164383"
+    },
+    {
+      "id": "member-sugar-hwangjungeum",
+      "catalog": "member-sugar-hwangjungeum",
+      "title": "내 마음이 들리니 (MBC 주말드라마)",
+      "routeId": "e00ffbc9e126930dd1f5a",
+      "count": 19,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/291149"
+    },
+    {
+      "id": "member-sugar-parksoojin",
+      "catalog": "member-sugar-parksoojin",
+      "title": "Soul Mate",
+      "routeId": "e567a3c3a0f2ac19e496f",
+      "count": 14,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8025468"
+    },
+    {
+      "id": "member-sugar-yookhyeseung",
+      "catalog": "member-sugar-yookhyeseung",
+      "title": "Winter7 Project - Snow Party",
+      "routeId": "e03dd06218e4b8d409fb6",
+      "count": 4,
+      "positions": 2,
+      "source": "https://music.amazon.it/albums/B081TQ3BRJ"
+    },
+    {
+      "id": "member-sugar-leeharin",
+      "catalog": "member-sugar-leeharin",
+      "title": "Winter7 Project - Snow Party",
+      "routeId": "e7ab6ee852fb88ada6cff",
+      "count": 4,
+      "positions": 2,
+      "source": "https://music.amazon.it/albums/B081TQ3BRJ"
+    },
+    {
+      "id": "member-sugar-leeharin",
+      "catalog": "member-sugar-leeharin",
+      "title": "Happy Ending",
+      "routeId": "eacad39a2080ee0a62cb1",
+      "count": 3,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/173725"
+    },
+    {
+      "id": "member-papaya-se-jung",
+      "catalog": "member-papaya-se-jung",
+      "title": "환상의 타이밍 OST (KBC 광주방송)",
+      "routeId": "e5ca418d4c85091ac27fc",
+      "count": 10,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20284948"
+    },
+    {
+      "id": "member-a4-steve",
+      "catalog": "member-a4-steve",
+      "title": "Round One",
+      "routeId": "ef4ba32429a49cb71b9bd",
+      "count": 10,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/67"
+    },
+    {
+      "id": "member-f-ve-dolls-seunghee",
+      "catalog": "member-f-ve-dolls-seunghee",
+      "title": "트라이앵글 (MBC 월화드라마) OST - Part.6",
+      "routeId": "e622785c78ee714a08785",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/442768"
+    },
+    {
+      "id": "member-f-ve-dolls-seunghee",
+      "catalog": "member-f-ve-dolls-seunghee",
+      "title": "<불후의 명곡> - 트롯 전국체전 특집 2부",
+      "routeId": "e4c00b17e93c73965c3be",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4016504"
+    }
+  ],
+  "sourceUnresolved": [
+    {
+      "id": "artist-finkl",
+      "catalog": "finkl",
+      "title": "몽(夢)",
+      "routeId": "ecee9ff984ba0ab7c212e",
+      "count": 10,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/3444",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "artist-finkl",
+      "catalog": "finkl",
+      "title": "2002 \"Soccer Festival\"",
+      "routeId": "ee225276b2157d5886027",
+      "count": 12,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/33004",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "artist-finkl",
+      "catalog": "finkl",
+      "title": "응답하라 청춘뮤직 1990s",
+      "routeId": "ec45db3f40b683a31ed1c",
+      "count": 33,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/421133?wl_ref=list_tr_11",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "artist-god",
+      "catalog": "god",
+      "title": "브람스를 좋아하세요? OST",
+      "routeId": "e7d13e0efd0fa8d1a1a3d",
+      "count": 28,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/998227",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "artist-koyote",
+      "catalog": "koyote",
+      "title": "1999",
+      "routeId": "e94c021deb1446311edf8",
+      "count": 4,
+      "positions": 4,
+      "source": "https://music.apple.com/us/album/1999-ep/804455526?uo=4",
+      "reason": "iTunes 可见曲数与记录相符，但曲位存在缺号、不能视为原始完整发行。"
+    },
+    {
+      "id": "artist-secret",
+      "catalog": "secret",
+      "title": "Secret",
+      "routeId": "e6baffb027c2b80501985",
+      "count": 2,
+      "positions": 2,
+      "source": "https://music.apple.com/jp/album/secret-single/6827125159",
+      "reason": "同名艺人身份存疑（日本区Secret - Single 2025，Cent/Pilot），不归并为K-pop SECRET。"
+    },
+    {
+      "id": "artist-click-b",
+      "catalog": "click-b",
+      "title": "내사랑 싸가지",
+      "routeId": "e7d1dce852dbbed8f5673",
+      "count": 22,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8000056",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "artist-diva",
+      "catalog": "diva",
+      "title": "신라의 달밤 OST",
+      "routeId": "e13bb1e35064a6d6fe08f",
+      "count": 18,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8257",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "artist-diva",
+      "catalog": "diva",
+      "title": "응답하라 청춘뮤직 1990s",
+      "routeId": "e35440d62e2069e4c2b2d",
+      "count": 33,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/421133?wl_ref=list_tr_11",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "artist-sharp",
+      "catalog": "sharp",
+      "title": "4ever Feel So Good (NONE)",
+      "routeId": "e9a70c37c1c5d8da273ff",
+      "count": 12,
+      "positions": 12,
+      "source": "https://music.apple.com/us/album/4ever-feel-so-good-none/1618872508?uo=4",
+      "reason": "iTunes 可见曲数与记录相符，但曲位存在缺号、不能视为原始完整发行。"
+    },
+    {
+      "id": "artist-unb",
+      "catalog": "unb",
+      "title": "Sugar Man 2, Pt. 17 - Single",
+      "routeId": "eb98f3a4792292777b0e6",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.apple.com/us/album/sugar-man-2-pt-17-single/1383667477?uo=4",
+      "reason": "iTunes 返回曲数不足，原版未完整。"
+    },
+    {
+      "id": "member-ahof-shuaibo",
+      "catalog": "member-ahof-shuaibo",
+      "title": "青春有你3 第8期 (Live)",
+      "routeId": "ec8fb97a0e352ce537072",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.amazon.in/albums/B0G1RB1X1P",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-billlie-suhyeon",
+      "catalog": "member-billlie-suhyeon",
+      "title": "The Explorer X : Lotty-Friends (Original Soundtrack)",
+      "routeId": "e1a14c6c0fc69c93763e3",
+      "count": 4,
+      "positions": 2,
+      "source": "https://music.amazon.in/albums/B0GDDLBR4M",
+      "reason": "本次未获得完整同平台来源。 已附其他平台候选，未计原版完整。"
+    },
+    {
+      "id": "member-twice-nayeon",
+      "catalog": "nayeon",
+      "title": "투유 프로젝트 - 슈가맨 Pt.11",
+      "routeId": "e416e32fb68198863075a",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20015264",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-fly-to-the-sky-brian",
+      "catalog": "member-fly-to-the-sky-brian",
+      "title": "In My Head",
+      "routeId": "e03cebca89980f04f443d",
+      "count": 1,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/218122",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-fly-to-the-sky-brian",
+      "catalog": "member-fly-to-the-sky-brian",
+      "title": "Propose (Original Soundtrack)",
+      "routeId": "e385c0e78de831298594a",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/273427",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-diva-jeenie",
+      "catalog": "member-diva-jeenie",
+      "title": "JP3",
+      "routeId": "e1aad56e6bde9765e751e",
+      "count": 18,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/2623",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-diva-jeenie",
+      "catalog": "member-diva-jeenie",
+      "title": "Gaia’s Producing Album - Divas Plus",
+      "routeId": "efa2d50a8b17f2ae3892c",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8001813",
+      "reason": "Bugs HTTP 503"
+    },
+    {
+      "id": "member-diva-jeenie",
+      "catalog": "member-diva-jeenie",
+      "title": "때려 (SBS 드라마 스페셜) OST",
+      "routeId": "e63a1fe2035e10fbf351f",
+      "count": 19,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/32858",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-diva-jeenie",
+      "catalog": "member-diva-jeenie",
+      "title": "Only Diva",
+      "routeId": "e39e1d3ca346a14a2bcd2",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8010901",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。 已附其他平台候选，未计原版完整。"
+    },
+    {
+      "id": "member-diva-vickie",
+      "catalog": "member-diva-vickie",
+      "title": "Gaia’s Producing Album - Divas Plus",
+      "routeId": "ea9451a62f8481945dbd8",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8001813",
+      "reason": "Bugs HTTP 503"
+    },
+    {
+      "id": "member-diva-minkyung",
+      "catalog": "member-diva-minkyung",
+      "title": "The Friends Volume 1",
+      "routeId": "e099e56ca03095a0de64c",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8013997?wl_ref=list_ab_01_ar",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-diva-minkyung",
+      "catalog": "member-diva-minkyung",
+      "title": "바다낚시",
+      "routeId": "eb1ecfd749940feb971d1",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/577472?wl_ref=S_tr_01_01",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-sechskies-jaeduck",
+      "catalog": "member-sechskies-jaeduck",
+      "title": "하늘정원 (OST)",
+      "routeId": "e1c934789f536aae9efff",
+      "count": 18,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/30860",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-sechskies-suwon",
+      "catalog": "member-sechskies-suwon",
+      "title": "하늘정원 (OST)",
+      "routeId": "e28aea4ade55f543c0e0b",
+      "count": 18,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/30860",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "S.E.S. 2",
+      "routeId": "e627b5d7623eaf0ae5228",
+      "count": 10,
+      "positions": 3,
+      "source": "https://music.bugs.co.kr/album/5407",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "Love",
+      "routeId": "ea9ea548a06a6c815d63a",
+      "count": 27,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/5394",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "Watch",
+      "routeId": "e2df93befb6cb08f9176b",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/264789",
+      "reason": "Bugs HTTP 429"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "노스텔지아",
+      "routeId": "ef88df347322636ef97b2",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/350186",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-shinhwa-eric",
+      "catalog": "member-shinhwa-eric",
+      "title": "M+TEN",
+      "routeId": "ef074844d22996824927e",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/412092",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列5"
+    },
+    {
+      "id": "member-chakra-ryeowon",
+      "catalog": "member-chakra-ryeowon",
+      "title": "Chakra",
+      "routeId": "effa6c1c0a3369ff50ecc",
+      "count": 11,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/197",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-jewelry-jungah",
+      "catalog": "member-jewelry-jungah",
+      "title": "<불후의 명곡> - 작곡가 박근태 편 2부",
+      "routeId": "e0dcf133c809529b2de5f",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4156739",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列4"
+    },
+    {
+      "id": "member-jewelry-minah",
+      "catalog": "member-jewelry-minah",
+      "title": "두근두근 달콤 (KBS 2TV 아침드라마)",
+      "routeId": "ef7a5bd4d563713a48fd1",
+      "count": 11,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/294229",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-jewelry-inyoung",
+      "catalog": "member-jewelry-inyoung",
+      "title": "학교 2021 OST",
+      "routeId": "e88a938af549839fab510",
+      "count": 17,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4070375",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-cross-gene-seyoung",
+      "catalog": "member-cross-gene-seyoung",
+      "title": "파워레인저 다이노포스 브레이브 OST",
+      "routeId": "e8e0a2b894811b9e4233c",
+      "count": 14,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20090871",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-cix-seunghun",
+      "catalog": "member-cix-seunghun",
+      "title": "CRONICLE",
+      "routeId": "e42c96ea1f08aca9e4ac8",
+      "count": 15,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4077003",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-cix-seunghun",
+      "catalog": "member-cix-seunghun",
+      "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 3",
+      "routeId": "ebcb0d750fb2c2606f04f",
+      "count": 6,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20627071",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列6"
+    },
+    {
+      "id": "member-cix-seunghun",
+      "catalog": "member-cix-seunghun",
+      "title": "빌드업 : 보컬 보이그룹 서바이벌 SEMI FINAL",
+      "routeId": "ec9c256bd55e679111446",
+      "count": 8,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20631451",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-aoa-seolhyun",
+      "catalog": "member-aoa-seolhyun",
+      "title": "Colors",
+      "routeId": "e83173726892b0235e258",
+      "count": 16,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/32970582",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-aoa-seolhyun",
+      "catalog": "member-aoa-seolhyun",
+      "title": "안 본 눈 삽니다",
+      "routeId": "ef06ef9f0cac2bab3e686",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20272002",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-clc-seunghee",
+      "catalog": "member-clc-seunghee",
+      "title": "오늘부터 계약연애 (Original Soundtrack)",
+      "routeId": "e09ef5127f35c692287f3",
+      "count": 23,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20392991",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-clc-seungyeon",
+      "catalog": "member-clc-seungyeon",
+      "title": "오늘부터 계약연애 (Original Soundtrack)",
+      "routeId": "e7d5462aecfd799483d23",
+      "count": 23,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20392991",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-spica-narae",
+      "catalog": "member-spica-narae",
+      "title": "오늘의 탐정 (KBS2 수목드라마) OST",
+      "routeId": "ed679422f6c910fde7c0a",
+      "count": 8,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20204289",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-spica-bohyung",
+      "catalog": "member-spica-bohyung",
+      "title": "아이돌보컬리그-걸스피릿 EPISODE 05 - Single",
+      "routeId": "ea961232773925210bf4d",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.apple.com/us/album/1267768621",
+      "reason": "iTunes 返回曲数不足，原版未完整。"
+    },
+    {
+      "id": "member-gfriend-sinb",
+      "catalog": "member-gfriend-sinb",
+      "title": "신데렐라와 네 명의 기사 OST Part.3",
+      "routeId": "ea9fd9e62bd81bd83e2c2",
+      "count": 4,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/585692",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列4"
+    },
+    {
+      "id": "member-rocket-punch-sohee",
+      "catalog": "member-rocket-punch-sohee",
+      "title": "SODA",
+      "routeId": "e388dd512a41981c6cdc2",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20580963",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2 已附其他平台候选，未计原版完整。"
+    },
+    {
+      "id": "member-the-rose-dojoon",
+      "catalog": "member-the-rose-dojoon",
+      "title": "어게인 마이 라이프 OST",
+      "routeId": "edb848d9ddc4ba75c911e",
+      "count": 16,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20471661",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-teen-top-ricky",
+      "catalog": "member-teen-top-ricky",
+      "title": "<불후의 명곡 - 전설을 노래하다> - 박정운&김민우 편",
+      "routeId": "e0184a00af80d3b7d9e6e",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20082800",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-ukiss-eli",
+      "catalog": "member-ukiss-eli",
+      "title": "Together",
+      "routeId": "efb7fe9e2ca8facc69d3a",
+      "count": 4,
+      "positions": 2,
+      "source": "https://www.avexnet.jp/release/1003500",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-ukiss-alexander",
+      "catalog": "member-ukiss-alexander",
+      "title": "Your Love",
+      "routeId": "e489cb6ce0e5fb93f5d7c",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/266209",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-ukiss-alexander",
+      "catalog": "member-ukiss-alexander",
+      "title": "Passionate",
+      "routeId": "ec26fef61d4db2ff7c1c1",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.amazon.in/albums/B0B2DGX4YZ",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-teen-top-cap",
+      "catalog": "member-teen-top-cap",
+      "title": "Niel 1st Solo \"oNIELy\"",
+      "routeId": "e2045bfc2272e9055a090",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/484869",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列7"
+    },
+    {
+      "id": "member-teen-top-cap",
+      "catalog": "member-teen-top-cap",
+      "title": "oNIELy 'Spring Love'",
+      "routeId": "eb7dcaeab4b71e0be4fde",
+      "count": 9,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/496389",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-teen-top-ljoe",
+      "catalog": "member-teen-top-ljoe",
+      "title": "Top Secret",
+      "routeId": "e60710c16d2f4eefa15bd",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20002590",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-finkl-hyori",
+      "catalog": "member-finkl-hyori",
+      "title": "H-Logic",
+      "routeId": "e7e2d547f069dc6203e20",
+      "count": 7,
+      "positions": 7,
+      "source": "https://music.apple.com/us/album/1389706026",
+      "reason": "iTunes 可见曲数与记录相符，但曲位存在缺号、不能视为原始完整发行。"
+    },
+    {
+      "id": "member-finkl-jin",
+      "catalog": "member-finkl-jin",
+      "title": "Hooxi, the Beginning",
+      "routeId": "e5bde19f796ee03fbb75d",
+      "count": 6,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20073386",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列6"
+    },
+    {
+      "id": "member-finkl-yuri",
+      "catalog": "member-finkl-yuri",
+      "title": "연인선언",
+      "routeId": "e8c2d2db147ca5c9ce1d6",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/234377?wl_ref=S_mv_03",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-vav-st-van",
+      "catalog": "member-vav-st-van",
+      "title": "어쩌다 가족 OST Special Album",
+      "routeId": "e75042af29b5f8498508d",
+      "count": 45,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20419255",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-vanner-sungkook",
+      "catalog": "member-vanner-sungkook",
+      "title": "PEAK TIME - 2Round <Union match> Part.1",
+      "routeId": "e0c7529d6a51a49376aca",
+      "count": 4,
+      "positions": 1,
+      "source": "https://www.melon.com/album/detail.htm?albumId=11199557",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-clon-kang-won-rae",
+      "catalog": "member-clon-kang-won-rae",
+      "title": "Live & More",
+      "routeId": "ed5dc64b8513f474aaf7c",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20049809?wl_ref=S_tr_01_04",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-turbo-mikey",
+      "catalog": "member-turbo-mikey",
+      "title": "New Story Part.4",
+      "routeId": "ef01fc244fa6ccf1b3aa8",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/334380",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡 – 전설을 노래하다> - 양수경 2편",
+      "routeId": "e97921e56f93fda4b4832",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20045716",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡 – 전설을 노래하다> - 대한민국이 사랑하는 명품 발라더 김범수",
+      "routeId": "e7f845adfbd7ddaca21d9",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20269392",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡 - 전설을 노래하다> - 맨발의 디바 이은미",
+      "routeId": "e410bfe5f228804451b7d",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20279473",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡 – 전설을 노래하다> - 여름특집 1탄-친구 특집",
+      "routeId": "e1b4405fb63e735263f36",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20338587",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "사랑의 콜센타 PART18",
+      "routeId": "ec3371aed141000e7c1d9",
+      "count": 24,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20342534",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "사랑의 콜센타 PART19",
+      "routeId": "e6c895d0faea0a5661f34",
+      "count": 18,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20343872",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "당신의 운명을 쓰고 있습니다 OST",
+      "routeId": "e1bf33d3d0df654fe9502",
+      "count": 17,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20386909",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡> - 아티스트 백두산 유현상 편",
+      "routeId": "e286debdd0805691af6f8",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4067793",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "<불후의 명곡> - 아티스트 김창완 편 1부",
+      "routeId": "ef2874801d9f6a05efa68",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4072728",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "DNA 싱어 - 판타스틱 패밀리 Round 2&3",
+      "routeId": "ed99f3156318658a2a608",
+      "count": 11,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20474299",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "뉴페스타 EPISODE.3",
+      "routeId": "ec9543bb05a2b049dda71",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4076982",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列5"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 예선전 마녀사냥 PART 1",
+      "routeId": "e2da5c51840691a9b328d",
+      "count": 22,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4136615",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 본선 1차전 주홍글씨 PART 1",
+      "routeId": "e42b4a2e901e4abc65896",
+      "count": 20,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4137557",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 본선 3차전 2R 팔자전쟁",
+      "routeId": "e1b08884dfb5049816d50",
+      "count": 28,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4140527",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 준결승 1R 국민트롯대첩",
+      "routeId": "e093c5eae09920fed07ed",
+      "count": 22,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4140824",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 준결승 2R 뒤집기 한 판",
+      "routeId": "e13b7ec17a929743988a4",
+      "count": 24,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4141419",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 결승 1차 신곡 대첩",
+      "routeId": "e3c5c3b71558fb36edd82",
+      "count": 20,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4142312",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-exid-solji",
+      "catalog": "member-exid-solji",
+      "title": "현역가왕3 결승 2차 현역의 노래",
+      "routeId": "eaacce1720b1737328865",
+      "count": 16,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/4142888",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-1tym-song-baek-kyung",
+      "catalog": "member-1tym-song-baek-kyung",
+      "title": "거침없이 하이킥 Digital OST",
+      "routeId": "e1e27d074ee8d131833fe",
+      "count": 4,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=45893032",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-1tym-song-baek-kyung",
+      "catalog": "member-1tym-song-baek-kyung",
+      "title": "Rain",
+      "routeId": "ea5143e2b67c60a65b9ed",
+      "count": 12,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=48933794",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-riize-sohee",
+      "catalog": "member-riize-sohee",
+      "title": "CALL BACK - The 1st Album",
+      "routeId": "e7f984ea785dba0da61e4",
+      "count": 10,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4109315",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-sg-wannabe-yongjun",
+      "catalog": "member-sg-wannabe-yongjun",
+      "title": "SG워너비 & 브라운아이드걸스 싱글",
+      "routeId": "eb278994f6c9188fd5043",
+      "count": 6,
+      "positions": 2,
+      "source": "https://www.melon.com/album/detail.htm?albumId=331377",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-sg-wannabe-yongjun",
+      "catalog": "member-sg-wannabe-yongjun",
+      "title": "복면가왕 44회",
+      "routeId": "e32bdc1a985a4e1bddf1a",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/546731",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列3"
+    },
+    {
+      "id": "member-sg-wannabe-yongjun",
+      "catalog": "member-sg-wannabe-yongjun",
+      "title": "Brillant Change",
+      "routeId": "e358a99bdd3771978ea31",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/164383",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列13"
+    },
+    {
+      "id": "member-sg-wannabe-dongha",
+      "catalog": "member-sg-wannabe-dongha",
+      "title": "시티홀 (SBS 수목드라마)",
+      "routeId": "e5f97d025f5a72e723504",
+      "count": 21,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/184201",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-sg-wannabe-dongha",
+      "catalog": "member-sg-wannabe-dongha",
+      "title": "순애보 - 달콤한 나의 도시",
+      "routeId": "e6b11e96f9fba1e918f6b",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/158443",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-sg-wannabe-dongha",
+      "catalog": "member-sg-wannabe-dongha",
+      "title": "달콤한 나의 도시 (SBS 금요드라마)",
+      "routeId": "e5812736e63ce506ca362",
+      "count": 21,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/156363",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-mamamoo-solar",
+      "catalog": "member-mamamoo-solar",
+      "title": "Solar Gamsung Pt.8",
+      "routeId": "ea69b8c3edfe286978f6a",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.apple.com/us/album/1775575059",
+      "reason": "iTunes 返回曲数不足，原版未完整。"
+    },
+    {
+      "id": "member-dalshabet-serri",
+      "catalog": "member-dalshabet-serri",
+      "title": "겨울연가",
+      "routeId": "e6dbb03c69ad02381898c",
+      "count": 6,
+      "positions": 1,
+      "source": "https://www.yes24.com/Product/Goods/6127895",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-dreamcatcher-siyeon",
+      "catalog": "member-dreamcatcher-siyeon",
+      "title": "Roll the dice",
+      "routeId": "ee3ee44a5e6ef3785e04e",
+      "count": 2,
+      "positions": 1,
+      "source": "https://www.melon.com/album/detail.htm?albumId=13309946",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-ftisland-seung-hyun",
+      "catalog": "member-ftisland-seung-hyun",
+      "title": "오 나의 어시님(Oh! My assistant) OST",
+      "routeId": "eecb83a677e21ec058695",
+      "count": 10,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20534863",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-super-junior-kangin",
+      "catalog": "member-super-junior-kangin",
+      "title": "디데이 (JTBC 금토드라마) OST",
+      "routeId": "e453be4411259cf01f2bb",
+      "count": 21,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20008854",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-super-junior-kibum",
+      "catalog": "member-super-junior-kibum",
+      "title": "레인보우 로망스 OST",
+      "routeId": "e3f195edaaa00c6ee6444",
+      "count": 15,
+      "positions": 1,
+      "source": "https://www.melon.com/album/music.htm?albumId=321376",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-kara-sunghee",
+      "catalog": "member-kara-sunghee",
+      "title": "세잎 클로버 (SBS 월화드라마)",
+      "routeId": "ef36a6c2c6e0d03102d74",
+      "count": 17,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8006761",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-kara-sunghee",
+      "catalog": "member-kara-sunghee",
+      "title": "Love Back",
+      "routeId": "e2a28f1fda13573712f03",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/197604",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-secret-sunhwa",
+      "catalog": "member-secret-sunhwa",
+      "title": "Untouchable Mini Album 1st",
+      "routeId": "e5e734b2c5b45b31a7dc6",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/187323",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列5"
+    },
+    {
+      "id": "member-secret-sunhwa",
+      "catalog": "member-secret-sunhwa",
+      "title": "퍼스트 라이드 (Original Motion Picture Soundtrack)",
+      "routeId": "ecd35396ea5197b0cb621",
+      "count": 22,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86878975",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-monsta-x-shownu",
+      "catalog": "member-monsta-x-shownu",
+      "title": "보스를 지켜라 (SBS 수목드라마) Part.6",
+      "routeId": "e9a83b8975e71494afdea",
+      "count": 5,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/297389",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-momoland-taeha",
+      "catalog": "member-momoland-taeha",
+      "title": "6.25 정전 75주년 노근리 사건 추모앨범",
+      "routeId": "eefcc37830eec3d53c9fc",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20735350",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列3"
+    },
+    {
+      "id": "member-momoland-taeha",
+      "catalog": "member-momoland-taeha",
+      "title": "위대한 유혹자 (MBC 월화드라마) OST - Part.1",
+      "routeId": "e277824b7c162bc920585",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20154752",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 3, 4",
+      "routeId": "ef2127cab32aa16ccb911",
+      "count": 8,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20251213",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 7",
+      "routeId": "e4daf83936f661cdb3851",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20255961",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列6"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 9",
+      "routeId": "e5fb40b5d75522980131a",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20258796",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列5"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 11",
+      "routeId": "e2c50d5d729ce857f3d5d",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20261700",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列4"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "WHEN I LOVE♥",
+      "routeId": "ef9bdaac04d5bc554bcba",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20732623",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列5"
+    },
+    {
+      "id": "member-unchild-haeun",
+      "catalog": "member-unchild-haeun",
+      "title": "<불후의 명곡 – 전설을 노래하다> - 신동 특집",
+      "routeId": "e89e89090625e65cd31e3",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20313702?wl_ref=list_tr_11_mab",
+      "reason": "Bugs HTTP 200"
+    },
+    {
+      "id": "member-unb-daewon",
+      "catalog": "member-unb-daewon",
+      "title": "동네앨범 충주",
+      "routeId": "e5695eb3ffbde8d136d94",
+      "count": 6,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81242711",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-turtles-leegang",
+      "catalog": "member-turtles-leegang",
+      "title": "DayZ",
+      "routeId": "e3f1614f50a328dc97344",
+      "count": 7,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=79931557",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-turtles-leegang",
+      "catalog": "member-turtles-leegang",
+      "title": "All About U",
+      "routeId": "e8586162a8c8f9821026f",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/155706",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-sugar-hwangjungeum",
+      "catalog": "member-sugar-hwangjungeum",
+      "title": "Brillant Change",
+      "routeId": "ed4adbbc9a785586e39d9",
+      "count": 13,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/164383",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列13"
+    },
+    {
+      "id": "member-sugar-hwangjungeum",
+      "catalog": "member-sugar-hwangjungeum",
+      "title": "내 마음이 들리니 (MBC 주말드라마)",
+      "routeId": "e00ffbc9e126930dd1f5a",
+      "count": 19,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/291149",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-sugar-parksoojin",
+      "catalog": "member-sugar-parksoojin",
+      "title": "Soul Mate",
+      "routeId": "e567a3c3a0f2ac19e496f",
+      "count": 14,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/8025468",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-sugar-yookhyeseung",
+      "catalog": "member-sugar-yookhyeseung",
+      "title": "Winter7 Project - Snow Party",
+      "routeId": "e03dd06218e4b8d409fb6",
+      "count": 4,
+      "positions": 2,
+      "source": "https://music.amazon.it/albums/B081TQ3BRJ",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-sugar-leeharin",
+      "catalog": "member-sugar-leeharin",
+      "title": "Winter7 Project - Snow Party",
+      "routeId": "e7ab6ee852fb88ada6cff",
+      "count": 4,
+      "positions": 2,
+      "source": "https://music.amazon.it/albums/B081TQ3BRJ",
+      "reason": "本次未获得完整同平台来源。"
+    },
+    {
+      "id": "member-sugar-leeharin",
+      "catalog": "member-sugar-leeharin",
+      "title": "Happy Ending",
+      "routeId": "eacad39a2080ee0a62cb1",
+      "count": 3,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/173725",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列3"
+    },
+    {
+      "id": "member-papaya-se-jung",
+      "catalog": "member-papaya-se-jung",
+      "title": "환상의 타이밍 OST (KBC 광주방송)",
+      "routeId": "e5ca418d4c85091ac27fc",
+      "count": 10,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20284948",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-a4-steve",
+      "catalog": "member-a4-steve",
+      "title": "Round One",
+      "routeId": "ef4ba32429a49cb71b9bd",
+      "count": 10,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/67",
+      "reason": "Bugs 429，后续停止；该版待下一轮重新核实。"
+    },
+    {
+      "id": "member-f-ve-dolls-seunghee",
+      "catalog": "member-f-ve-dolls-seunghee",
+      "title": "트라이앵글 (MBC 월화드라마) OST - Part.6",
+      "routeId": "e622785c78ee714a08785",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/442768",
+      "reason": "Bugs 当前曲数/发行日/标题/曲位不完全匹配，实列2"
+    },
+    {
+      "id": "member-f-ve-dolls-seunghee",
+      "catalog": "member-f-ve-dolls-seunghee",
+      "title": "<불후의 명곡> - 트롯 전국체전 특집 2부",
+      "routeId": "e4c00b17e93c73965c3be",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4016504",
+      "reason": "Bugs HTTP 200"
+    }
+  ],
+  "photos": {
+    "photoProfilesZero": 454,
+    "photoProfilesOne": 89,
+    "photoProfilesTwoToFour": 67,
+    "photoProfilesFiveToFifteen": 56,
+    "photoProfilesOverFifteen": 2,
+    "photoProfilesAtLeastTwo": 125,
+    "photoProfilesAtLeastFive": 58,
+    "photoProfilesTotal": 668
+  },
+  "changes": {
+    "roots": 10,
+    "rootPositions": 21,
+    "memberViews": 121,
+    "memberPositions": 230,
+    "mothers": 19,
+    "motherPositions": 68,
+    "directTrackRepairs": 2145,
+    "rootAlternateSpotifyLinks": 16,
+    "alternateEditionLinks": 5,
+    "alternateMotherLinksNotCounted": 2,
+    "profileFields": 22,
+    "photos": 5,
+    "role": 227,
+    "language": 472,
+    "genre": 186,
+    "coverMissing": 55,
+    "coverUpgraded": 71,
+    "possibleCoverVariantsUnverified": 23
+  },
+  "globalTrackRole": 765,
+  "globalTrackLanguage": 799,
+  "newIndependentIdentities": 0,
+  "photoReview": "catalog-audit-20261228-photo-review-0010.json",
+  "limitations": [
+    "版次率仅指现有明确曲位/完整母版，不等于全部生涯目录完整率。",
+    "Bugs 429停止；跨平台候选不算同版。23封面候选未核实为合法不同版次，保留现有封面。"
+  ]
+}

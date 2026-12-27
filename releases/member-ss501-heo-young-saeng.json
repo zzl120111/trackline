@@ -1456,7 +1456,15 @@
           "number": 1,
           "url": "https://music.apple.com/us/album/sayonara-japanese-version/6827374253?i=6827374255&uo=4",
           "trackId": 6827374255,
-          "routeId": "tec53af63466df1c2ca51"
+          "routeId": "tec53af63466df1c2ca51",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/sayonara-japanese-version/6827374253?i=6827374255&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "moshimo (Korean Version)",
@@ -1465,7 +1473,15 @@
           "number": 2,
           "url": "https://music.apple.com/us/album/moshimo-korean-version/6827374253?i=6827374260&uo=4",
           "trackId": 6827374260,
-          "routeId": "tef636a1aa8296dc7c9d1"
+          "routeId": "tef636a1aa8296dc7c9d1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/moshimo-korean-version/6827374253?i=6827374260&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Sayonara (Korean Version)",
@@ -1474,7 +1490,15 @@
           "number": 3,
           "url": "https://music.apple.com/us/album/sayonara-korean-version/6827374253?i=6827374262&uo=4",
           "trackId": 6827374262,
-          "routeId": "tb709e2f359d4f26d709f"
+          "routeId": "tb709e2f359d4f26d709f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/sayonara-korean-version/6827374253?i=6827374262&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "moshimo (Japanese Version)",
@@ -1483,7 +1507,15 @@
           "number": 4,
           "url": "https://music.apple.com/us/album/moshimo-japanese-version/6827374253?i=6827374552&uo=4",
           "trackId": 6827374552,
-          "routeId": "t91a9e7fd1b14e453956b"
+          "routeId": "t91a9e7fd1b14e453956b",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/moshimo-japanese-version/6827374253?i=6827374552&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Sayonara (Instrumental)",
@@ -1492,7 +1524,18 @@
           "number": 5,
           "url": "https://music.apple.com/us/album/sayonara-instrumental/6827374253?i=6827374555&uo=4",
           "trackId": 6827374555,
-          "routeId": "t6d2d8107ee712601a595"
+          "routeId": "t6d2d8107ee712601a595",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/sayonara-instrumental/6827374253?i=6827374555&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/sayonara-instrumental/6827374253?i=6827374555&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "もしも (Instrumental)",
@@ -1501,7 +1544,18 @@
           "number": 6,
           "url": "https://music.apple.com/us/album/%E3%82%82%E3%81%97%E3%82%82-instrumental/6827374253?i=6827374556&uo=4",
           "trackId": 6827374556,
-          "routeId": "t08c852197b38386c05cb"
+          "routeId": "t08c852197b38386c05cb",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/%E3%82%82%E3%81%97%E3%82%82-instrumental/6827374253?i=6827374556&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/%E3%82%82%E3%81%97%E3%82%82-instrumental/6827374253?i=6827374556&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "eedc6c053f9aa8f385f48",
@@ -1512,12 +1566,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/40/dc/0f40dc9d-3574-c4c6-bb78-f0f15c0d44bc/8800422152712.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/look-back-ep/6827374253?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/40/dc/0f40dc9d-3574-c4c6-bb78-f0f15c0d44bc/8800422152712.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "LOOK BACK - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/look-back-ep/6827374253?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     }
   ],

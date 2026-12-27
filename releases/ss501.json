@@ -146,12 +146,12 @@
       "routeId": "e993ea8bf12d9a5e6c0b3",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026b2060fcec805288c38ab7a1",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736b2060fcec805288c38ab7a1",
         "source": "https://open.spotify.com/album/5r0EVa4QA5EHKSzFQLwFeq",
         "title": "SS501 (Single) 2집",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/5r0EVa4QA5EHKSzFQLwFeq",
@@ -906,7 +906,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/5JbpdaxTLzyJISm4pJpfIn",
-          "routeId": "t239f80a6a7627e0aa834"
+          "routeId": "t239f80a6a7627e0aa834",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/5JbpdaxTLzyJISm4pJpfIn",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/5JbpdaxTLzyJISm4pJpfIn",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         },
         {
           "title": "Be a Star - Instrumental",
@@ -914,7 +925,18 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/1VlxYHW0N4lRs0bOo5Jn5n",
-          "routeId": "t5de520737c074f46e895"
+          "routeId": "t5de520737c074f46e895",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1VlxYHW0N4lRs0bOo5Jn5n",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1VlxYHW0N4lRs0bOo5Jn5n",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         },
         {
           "title": "Hajimete Miru Sora Datta - Instrumental",
@@ -922,9 +944,29 @@
           "disc": 1,
           "number": 6,
           "url": "https://open.spotify.com/track/6BHBDOysXtCy2YNGC8PW6S",
-          "routeId": "t0e66ca1002d434834975"
+          "routeId": "t0e66ca1002d434834975",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6BHBDOysXtCy2YNGC8PW6S",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6BHBDOysXtCy2YNGC8PW6S",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2735dfab5edc55738364b135b80",
+        "source": "https://open.spotify.com/album/5DK4GwUPUtWgcyDMhyu03b",
+        "title": "Kokoro [First Edition (Young-Saeng Version)]",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "Distance - Kimi to no Kyori (First Edition B)",
@@ -977,7 +1019,18 @@
           "routeId": "tec853b61c465384e5d1d",
           "alternateSources": [
             "https://open.spotify.com/album/39YVlxWS0JFGRAL7iwhrTC"
-          ]
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6nyGM3b30CjiNv2Scnwyj7",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6nyGM3b30CjiNv2Scnwyj7",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         },
         {
           "title": "Gleaming Star - Instrumental",
@@ -988,7 +1041,18 @@
           "routeId": "t4c02e3b23baad06d7854",
           "alternateSources": [
             "https://open.spotify.com/album/39YVlxWS0JFGRAL7iwhrTC"
-          ]
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4xvjniJUuP3LSkTxJBgtQD",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4xvjniJUuP3LSkTxJBgtQD",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         },
         {
           "title": "Yowamushi - Okubyo na Boku - Instrumental",
@@ -999,18 +1063,29 @@
           "routeId": "t46680e2f200267f61d65",
           "alternateSources": [
             "https://open.spotify.com/album/39YVlxWS0JFGRAL7iwhrTC"
-          ]
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1bzCxcnr2E2vpOCPtHru18",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1bzCxcnr2E2vpOCPtHru18",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         }
       ],
       "routeId": "e184c9f509d1926140dd1",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02741b0a92303eb6498a2adb96",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273741b0a92303eb6498a2adb96",
         "source": "https://open.spotify.com/album/39YVlxWS0JFGRAL7iwhrTC",
         "title": "Distance - Kimi to no Kyori (First Edition B)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/39YVlxWS0JFGRAL7iwhrTC"
@@ -1591,7 +1666,18 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/6ZorIqI4tohly3ZOvnHEJH",
-          "routeId": "t76f2528ad55a1f202067"
+          "routeId": "t76f2528ad55a1f202067",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6ZorIqI4tohly3ZOvnHEJH",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6ZorIqI4tohly3ZOvnHEJH",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         },
         {
           "title": "Find - Instrumental",
@@ -1599,7 +1685,18 @@
           "disc": 1,
           "number": 6,
           "url": "https://open.spotify.com/track/58LxweWDxwt6HlJh8cTMh5",
-          "routeId": "t4b1b73a2733ae1f0ef59"
+          "routeId": "t4b1b73a2733ae1f0ef59",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/58LxweWDxwt6HlJh8cTMh5",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/58LxweWDxwt6HlJh8cTMh5",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         },
         {
           "title": "사랑해x5",
@@ -1617,7 +1714,16 @@
           "url": "https://open.spotify.com/track/6PYQzfe3NUCgGfRo3AyHkk",
           "routeId": "taa8832a3d1a3973f1705"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e9457f33f53b6dc6fa4b689d",
+        "source": "https://open.spotify.com/album/3OK0y5AjwAGUxTQ4sls8fM",
+        "title": "Find",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "Heartbreak Library (Theme Single)",
@@ -1661,7 +1767,16 @@
           "url": "https://open.spotify.com/track/5HoJckwmkF5w2wjQBjUToS",
           "routeId": "t3a825fed66a60e928556"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273ded13dd6cded91e2ea78f495",
+        "source": "https://open.spotify.com/album/3vYzEJLKq01ENIrOFzEOAX",
+        "title": "Heartbreak Library (Theme Single)",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "SS501 스페셜 앨범",
@@ -1788,12 +1903,12 @@
       "routeId": "e3bde8d65a7e5f852083d",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a380c123d1832b328630df27",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273a380c123d1832b328630df27",
         "source": "https://open.spotify.com/album/4dx3zqc1Mv5qKkNJdaLNYb",
         "title": "U R Man (Remix Edition)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/4dx3zqc1Mv5qKkNJdaLNYb",
@@ -1994,7 +2109,16 @@
           "url": "https://open.spotify.com/track/0ieIMW7HTWDM3lEe5rc6Bh",
           "routeId": "t675a17c0cfe94982f6ff"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273a8eda0b6207a49edc811ae6a",
+        "source": "https://open.spotify.com/album/0oxi4BrOrM7neWUrI5GLtC",
+        "title": "We Can Fly",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "SS501 Collection",
@@ -2178,12 +2302,12 @@
       "routeId": "e41f386b3b8483d1d74e0",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0220391f7a71056d03442964a0",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27320391f7a71056d03442964a0",
         "source": "https://open.spotify.com/album/45b7ZY0JnkHSXOvIph0a0s",
         "title": "SS501 / Rebirth",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/45b7ZY0JnkHSXOvIph0a0s",
@@ -2262,18 +2386,29 @@
           "routeId": "t9610c6ef975e2ab2c98a",
           "alternateSources": [
             "https://open.spotify.com/album/6k16yhvezz8OZfMFw7gsoC"
-          ]
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2Cqz3bzPuYBOoKWxHkMish",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2Cqz3bzPuYBOoKWxHkMish",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         }
       ],
       "routeId": "e1a5dc121b6b3abccd875",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0267be268a7e2e435227b3fd1d",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27367be268a7e2e435227b3fd1d",
         "source": "https://open.spotify.com/album/6k16yhvezz8OZfMFw7gsoC",
         "title": "Destination",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/6k16yhvezz8OZfMFw7gsoC",

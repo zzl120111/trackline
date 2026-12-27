@@ -44,7 +44,16 @@
           "durationMs": 315240,
           "routeId": "t0e12acbba7ced5f21180"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737f336c59890b431d9f36c2f5",
+        "source": "https://open.spotify.com/album/4hXzerWbH8neY7UkYxfTMD",
+        "title": "U-KISS solo&unit ALBUM",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "Got It - Single",
@@ -388,6 +397,160 @@
         "catalogCount": 20
       },
       "routeId": "e3c3c168409b6d865bbfc"
+    },
+    {
+      "title": "Top Management OST",
+      "date": "2018-11-15",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/5pO92rNEMQ1tfV551EQ5c6",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/5pO92rNEMQ1tfV551EQ5c6",
+      "catalogCount": 10,
+      "catalogCountSource": "https://open.spotify.com/album/5pO92rNEMQ1tfV551EQ5c6",
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27344ef3efeb41b56f9f4a2534e",
+        "w": 640,
+        "h": 640,
+        "source": "https://open.spotify.com/album/5pO92rNEMQ1tfV551EQ5c6",
+        "title": "Top Management OST",
+        "note": "原平台同一发行ID的完整曲目及位次直接数据；实际高清图解码。展示来源引用。",
+        "sha256": "05965a99430956cd3dba652605f41059e43c13d2a090b6396a375b779ffcdd27"
+      },
+      "full": false,
+      "routeId": "ed137a990359c66107b24",
+      "tracks": [
+        {
+          "title": "Camouflage",
+          "credit": "KEVIN WOO",
+          "disc": 1,
+          "number": 9,
+          "url": "https://open.spotify.com/track/0gDOP3cbQG5ZJpq8ElPCRC",
+          "routeId": "tfacadc9857c87e43c3bb",
+          "trackSourceEvidence": "https://open.spotify.com/album/5pO92rNEMQ1tfV551EQ5c6"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-7ffc9b8bfc241b",
+        "routeId": "e5469e048fe5c56a4619d",
+        "title": "Top Management OST",
+        "source": "https://open.spotify.com/album/5pO92rNEMQ1tfV551EQ5c6",
+        "catalogCount": 10
+      }
+    },
+    {
+      "title": "KPOP (Original Broadway Cast Recording)",
+      "date": "2023-05-08",
+      "dateSource": "https://music.apple.com/us/album/1674946336",
+      "source": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+      "type": "album",
+      "typeSource": "https://music.apple.com/us/album/1674946336",
+      "credit": "Original Broadway Cast of KPOP",
+      "catalogCount": 19,
+      "catalogCountSource": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+      "identitySource": "https://omdkc.com/cast-announced-for-broadways-kpop/",
+      "additionalSource": "https://music.apple.com/us/album/1674946336",
+      "full": false,
+      "routeId": "eead580db6a5be8b5eb14",
+      "tracks": [
+        {
+          "title": "F8 Intro",
+          "credit": "Major Curda, Jiho Kang, James Kho, Eddy Lee, Joshua Lee, Timothy H. Lee, Abraham Lim, Patrick Park, Zachary Noah Piser, KEVIN WOO, John Yi, Original Broadway Cast of KPOP",
+          "url": "https://open.spotify.com/track/1Wr9J6uA0oaRhQzxOf4j1B",
+          "number": 4,
+          "disc": 1,
+          "trackSourceEvidence": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+          "routeId": "tb8d83278fdff9849a2c8"
+        },
+        {
+          "title": "Hanguknom (Korean Man)",
+          "credit": "Major Curda, Jiho Kang, James Kho, Eddy Lee, Joshua Lee, Timothy H. Lee, Abraham Lim, Patrick Park, Zachary Noah Piser, KEVIN WOO, John Yi, Original Broadway Cast of KPOP",
+          "url": "https://open.spotify.com/track/1LLiNPo1x7we0vUn1hwqtD",
+          "number": 5,
+          "disc": 1,
+          "trackSourceEvidence": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+          "routeId": "tf7962071d29a1aa3929b"
+        },
+        {
+          "title": "Amerika (Checkmate)",
+          "credit": "Major Curda, Jiho Kang, James Kho, Eddy Lee, Joshua Lee, Abraham Lim, Zachary Noah Piser, KEVIN WOO, John Yi, Patrick Park, Timothy H. Lee, Original Broadway Cast of KPOP",
+          "url": "https://open.spotify.com/track/4gIHjuqclqwWaJX9qtgK4K",
+          "number": 13,
+          "disc": 1,
+          "trackSourceEvidence": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+          "routeId": "tab5c43595416dcae7f11"
+        },
+        {
+          "title": "Meant 2 B",
+          "credit": "Major Curda, Jiho Kang, James Kho, Eddy Lee, Joshua Lee, Abraham Lim, Zachary Noah Piser, KEVIN WOO, John Yi, Patrick Park, Timothy H. Lee, Original Broadway Cast of KPOP",
+          "url": "https://open.spotify.com/track/5V4Dzjsgr9W5OZZVR2cFhd",
+          "number": 16,
+          "disc": 1,
+          "trackSourceEvidence": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+          "routeId": "te2b8edc095fd89310ba4"
+        },
+        {
+          "title": "Hunduruh (Shake It)",
+          "credit": "Major Curda, Jiho Kang, James Kho, Eddy Lee, Joshua Lee, Abraham Lim, Zachary Noah Piser, KEVIN WOO, John Yi, Patrick Park, Timothy H. Lee, Original Broadway Cast of KPOP",
+          "url": "https://open.spotify.com/track/2bpN86tH33qBtwT9SXvSPi",
+          "number": 17,
+          "disc": 1,
+          "trackSourceEvidence": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+          "routeId": "tdecb260b5a983d3dd07c"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-2f3ace7df51dba",
+        "routeId": "ef2505b2653262091f8a5",
+        "title": "KPOP (Original Broadway Cast Recording)",
+        "source": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+        "catalogCount": 19
+      }
+    },
+    {
+      "title": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+      "date": "2025-06-20",
+      "credit": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
+      "source": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9",
+      "catalogCount": 12,
+      "catalogCountSource": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9",
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "full": false,
+      "routeId": "e904580d357bf1d5d3a75",
+      "tracks": [
+        {
+          "title": "Soda Pop",
+          "credit": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee, KPop Demon Hunters Cast",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/02sy7FAs8dkDNYsHp4Ul3f",
+          "routeId": "t421822b1a3b29f0b9762",
+          "trackSourceEvidence": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9"
+        },
+        {
+          "title": "Your Idol",
+          "credit": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee, KPop Demon Hunters Cast",
+          "disc": 1,
+          "number": 7,
+          "url": "https://open.spotify.com/track/1I37Zz2g3hk9eWxaNkj031",
+          "routeId": "tab6207e6b822337d0af0",
+          "trackSourceEvidence": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-b7f9d02385023f",
+        "routeId": "e19b68d118fe4e47182a8",
+        "title": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+        "source": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9",
+        "catalogCount": 12
+      }
     }
   ],
   "routeHistory": []

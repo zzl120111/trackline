@@ -121,7 +121,18 @@
           "number": 3,
           "url": "https://music.apple.com/us/album/a-book-of-memories-instrumental/1743136208?i=1743136212&uo=4",
           "trackId": 1743136212,
-          "routeId": "t59afec6b82fac819bbff"
+          "routeId": "t59afec6b82fac819bbff",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/a-book-of-memories-instrumental/1743136208?i=1743136212&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/a-book-of-memories-instrumental/1743136208?i=1743136212&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Take Care (Instrumental)",
@@ -130,7 +141,18 @@
           "number": 4,
           "url": "https://music.apple.com/us/album/take-care-instrumental/1743136208?i=1743136214&uo=4",
           "trackId": 1743136214,
-          "routeId": "tccc4fed5dc55705fb6a5"
+          "routeId": "tccc4fed5dc55705fb6a5",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/take-care-instrumental/1743136208?i=1743136214&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/take-care-instrumental/1743136208?i=1743136214&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "e3a1e21be107b569db8e8",
@@ -141,12 +163,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/2a/7d/5d2a7dbc-e892-44e0-8b0a-79253120c7e3/888272133592.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/a-precious-memory-ep/1743136208?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/2a/7d/5d2a7dbc-e892-44e0-8b0a-79253120c7e3/888272133592.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "a precious memory - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/a-precious-memory-ep/1743136208?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {

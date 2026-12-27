@@ -1633,7 +1633,15 @@
           "trackId": 1580004290,
           "disc": 1,
           "number": 16,
-          "routeId": "t336033cbb3ff701b3259"
+          "routeId": "t336033cbb3ff701b3259",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/were-korean-ver/1580004050?i=1580004290&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "We're (Japanese Ver.)",
@@ -1642,7 +1650,15 @@
           "trackId": 1580004291,
           "disc": 1,
           "number": 17,
-          "routeId": "te99fa5a7ecdba583f41f"
+          "routeId": "te99fa5a7ecdba583f41f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/were-japanese-ver/1580004050?i=1580004291&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",
@@ -1652,12 +1668,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/23/0f/54/230f54d8-baf6-6d8a-83fe-2e349a9acfd4/21UMGIM65870.rgb.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/j-jun-on-the-road-an-artists-journey/1580004050?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/23/0f/54/230f54d8-baf6-6d8a-83fe-2e349a9acfd4/21UMGIM65870.rgb.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "J-JUN : ON THE ROAD an artist's journey",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/j-jun-on-the-road-an-artists-journey/1580004050?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -2635,6 +2651,49 @@
         "w": 600,
         "h": 600,
         "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+      }
+    },
+    {
+      "title": "Keyword / Maze (JEJUNG from 東方神起)",
+      "date": "2008-03-19",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/275572994",
+      "typeSource": "https://music.apple.com/us/album/275572994",
+      "credit": "TVXQ!",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/67/b8/40/mzi.hkjqqsef.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/275572994",
+        "w": 100,
+        "h": 100,
+        "title": "Keyword / Maze (JEJUNG from 東方神起)"
+      },
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/keyword-maze-jejung-from-%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7-single/275572994?uo=4",
+      "full": false,
+      "routeId": "edd004d6e5535586666df",
+      "tracks": [
+        {
+          "title": "Maze",
+          "credit": "Kim Jae Joong",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/maze/275572994?i=275573019",
+          "routeId": "td8bfc3bcbf9ef00ad23e",
+          "trackSourceEvidence": "https://music.apple.com/us/album/275572994",
+          "sourceLinkNote": "iTunes metadata collection 275572994, track 275573019, 2008-03-19, 2 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/maze/275572994"
+          ]
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "tvxq",
+        "routeId": "ea38ff1e443e6b870e78c",
+        "title": "Keyword / Maze (JEJUNG from 東方神起)",
+        "source": "https://music.apple.com/us/album/275572994",
+        "catalogCount": 2
       }
     }
   ],

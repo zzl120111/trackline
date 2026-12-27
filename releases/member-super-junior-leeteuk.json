@@ -31,7 +31,16 @@
       ],
       "additionalSource": "https://music.bugs.co.kr/album/258269",
       "editionNote": "Spotify完整2轨（含伴奏）；Bugs发行方说明为MBC电视节目双人演唱的Trot项目；非单人发行。",
-      "routeId": "e0d898cf47d80217970d2"
+      "routeId": "e0d898cf47d80217970d2",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273dbc56c24c688a8ccf7c69a6d",
+        "source": "https://open.spotify.com/album/2hHkS2UwE0wHgwP9CpNmZI",
+        "title": "SSN Carpe diem Trot Project-Please Give me",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "History of a Salaryman OST Part.2 (Soundtrack)",
@@ -274,12 +283,12 @@
       "routeId": "ecac6f02f5247a6c69167",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027396028c52b68e45e66681cb",
-        "title": "Star",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737396028c52b68e45e66681cb",
         "source": "https://open.spotify.com/album/2rKWBsMfhY7yUd6KczLAod",
-        "w": 300,
-        "h": 300,
-        "note": "精确Spotify原发行ID和相同题名；官方oEmbed封面原图已解码；按用户偏好替换已有Apple原图引用。"
+        "title": "Star",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "fullEditionLink": {
         "artist": "source-edition-fb8cfcf282c926",

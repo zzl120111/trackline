@@ -236,7 +236,18 @@
           "trackId": 1804558859,
           "disc": 1,
           "number": 4,
-          "routeId": "t497eb9d919580273625e"
+          "routeId": "t497eb9d919580273625e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/nice-body-instrumental/1804558855?i=1804558859&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/nice-body-instrumental/1804558855?i=1804558859&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "척했어 (Instrumental)",
@@ -245,7 +256,18 @@
           "trackId": 1804558860,
           "disc": 1,
           "number": 5,
-          "routeId": "te4e9ba346aeee31d1962"
+          "routeId": "te4e9ba346aeee31d1962",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/%EC%B2%99%ED%96%88%EC%96%B4-instrumental/1804558855?i=1804558860&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/%EC%B2%99%ED%96%88%EC%96%B4-instrumental/1804558855?i=1804558860&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",
@@ -255,12 +277,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/6e/f6/f26ef6c4-87ce-68ba-895f-fd4d84ce5520/cover_KM0021040_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/make-up-ep/1804558855?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/6e/f6/f26ef6c4-87ce-68ba-895f-fd4d84ce5520/cover_KM0021040_1.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Make Up - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/make-up-ep/1804558855?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -427,8 +449,13 @@
           "credit": "T-ara",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/ooh-la-la-hyomin-solo-version/1804712798",
-          "routeId": "tfcec99a2182d02d87087"
+          "url": "https://music.apple.com/us/album/ooh-la-la-hyomin-solo-version/1804712798?i=1804712803",
+          "routeId": "tfcec99a2182d02d87087",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1804712798",
+          "sourceLinkNote": "iTunes metadata collection 1804712798, track 1804712803, 2017-06-14, 9 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/ooh-la-la-hyomin-solo-version/1804712798"
+          ]
         }
       ],
       "routeId": "e7e5d3aaa29573e7ef85b",
@@ -522,7 +549,15 @@
           "trackId": 1436015397,
           "disc": 1,
           "number": 2,
-          "routeId": "tdfa11754b1e649b3a01f"
+          "routeId": "tdfa11754b1e649b3a01f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/mango-chinese-version/1436015394?i=1436015397&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "MANGO (Instrumental)",
@@ -531,7 +566,18 @@
           "trackId": 1436015398,
           "disc": 1,
           "number": 3,
-          "routeId": "tf1a816a1f439afb0b454"
+          "routeId": "tf1a816a1f439afb0b454",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/mango-instrumental/1436015394?i=1436015398&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/mango-instrumental/1436015394?i=1436015398&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",
@@ -577,7 +623,15 @@
           "trackId": 1450159765,
           "disc": 1,
           "number": 2,
-          "routeId": "t53661a2003496564113b"
+          "routeId": "t53661a2003496564113b",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/u-um-u-um-chinese-version/1450159763?i=1450159765&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "U Um U Um (Instrumental)",
@@ -586,7 +640,18 @@
           "trackId": 1450159856,
           "disc": 1,
           "number": 3,
-          "routeId": "t244e70177c6ce9d16373"
+          "routeId": "t244e70177c6ce9d16373",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/u-um-u-um-instrumental/1450159763?i=1450159856&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/u-um-u-um-instrumental/1450159763?i=1450159856&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",
@@ -668,7 +733,15 @@
           "trackId": 1453673554,
           "disc": 1,
           "number": 6,
-          "routeId": "tc29f8837f856b1bd97b3"
+          "routeId": "tc29f8837f856b1bd97b3",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/allure-chinese-version/1453673548?i=1453673554&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "U Um U Um (Chinese Version)",
@@ -677,7 +750,15 @@
           "trackId": 1453673555,
           "disc": 1,
           "number": 7,
-          "routeId": "tacf37ef01978e71986af"
+          "routeId": "tacf37ef01978e71986af",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/u-um-u-um-chinese-version/1453673548?i=1453673555&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Mango (Chinese Version)",
@@ -686,7 +767,15 @@
           "trackId": 1453673556,
           "disc": 1,
           "number": 8,
-          "routeId": "t70175bb56feb46477f34"
+          "routeId": "t70175bb56feb46477f34",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/mango-chinese-version/1453673548?i=1453673556&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",

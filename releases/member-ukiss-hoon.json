@@ -75,7 +75,16 @@
           "durationMs": 218253,
           "routeId": "t49b07a77d7eea9de8f86"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737f336c59890b431d9f36c2f5",
+        "source": "https://open.spotify.com/album/4hXzerWbH8neY7UkYxfTMD",
+        "title": "U-KISS solo&unit ALBUM",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "Anniversary - Single",
@@ -158,7 +167,16 @@
           "durationMs": 311286,
           "routeId": "t1e0c3f2110f5b180f484"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273412f233c414e4c47b722794b",
+        "source": "https://open.spotify.com/album/0HAnyxMIQqrTZk6retcOPF",
+        "title": "LINK",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "Train/Milk Tea - EP",
@@ -176,7 +194,15 @@
           "title": "Train (JP version)",
           "credit": "KISEOP&HOON(from U-KISS)",
           "url": "https://music.apple.com/us/song/1397818536",
-          "routeId": "tbca98343ebe05f7ad4ea"
+          "routeId": "tbca98343ebe05f7ad4ea",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/train-jp-version/1397818519?i=1397818536&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "disc": 1,
@@ -184,7 +210,15 @@
           "title": "Milk Tea (JP version)",
           "credit": "KISEOP&HOON(from U-KISS)",
           "url": "https://music.apple.com/us/song/1397818540",
-          "routeId": "t5ca01b23e2c5609297f2"
+          "routeId": "t5ca01b23e2c5609297f2",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/milk-tea-jp-version/1397818519?i=1397818540&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "disc": 1,
@@ -192,7 +226,18 @@
           "title": "Train(Instrumental)",
           "credit": "KISEOP&HOON(from U-KISS)",
           "url": "https://music.apple.com/us/song/1397818631",
-          "routeId": "t1733cfb658e6a6e97f83"
+          "routeId": "t1733cfb658e6a6e97f83",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/train-instrumental/1397818519?i=1397818631&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/train-instrumental/1397818519?i=1397818631&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "disc": 1,
@@ -200,7 +245,18 @@
           "title": "Milk Tea(Instrumental)",
           "credit": "KISEOP&HOON(from U-KISS)",
           "url": "https://music.apple.com/us/song/1397818632",
-          "routeId": "tc875f5200899c41fcdc8"
+          "routeId": "tc875f5200899c41fcdc8",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/milk-tea-instrumental/1397818519?i=1397818632&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/milk-tea-instrumental/1397818519?i=1397818632&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "KISEOP 和 HOON 原版联合署名；两位成员分别引用共同发行，非个人独唱。",
@@ -300,7 +356,18 @@
           "title": "AMAOTO (Instrumental)",
           "credit": "KISEOP&HOON(from U-KISS)",
           "url": "https://music.apple.com/us/song/1454505010",
-          "routeId": "t31c899b7c2bacf3d483f"
+          "routeId": "t31c899b7c2bacf3d483f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/amaoto-instrumental/1454505005?i=1454505010&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/amaoto-instrumental/1454505005?i=1454505010&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "disc": 1,
@@ -308,7 +375,18 @@
           "title": "SOMEDAY SOMEWHERE (Instrumental)",
           "credit": "KISEOP&HOON(from U-KISS)",
           "url": "https://music.apple.com/us/song/1454505011",
-          "routeId": "t097a5cf2b9f0fc78b14d"
+          "routeId": "t097a5cf2b9f0fc78b14d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/someday-somewhere-instrumental/1454505005?i=1454505011&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/someday-somewhere-instrumental/1454505005?i=1454505011&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "KISEOP 和 HOON 原版联合署名；两位成员分别引用共同发行，非个人独唱。",

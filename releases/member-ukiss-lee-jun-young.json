@@ -35,7 +35,16 @@
           "durationMs": 198120,
           "routeId": "t09765be971320b115d17"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737f336c59890b431d9f36c2f5",
+        "source": "https://open.spotify.com/album/4hXzerWbH8neY7UkYxfTMD",
+        "title": "U-KISS solo&unit ALBUM",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "LINK",
@@ -79,7 +88,16 @@
           "durationMs": 248069,
           "routeId": "t688469fb19c8d0fbb503"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273412f233c414e4c47b722794b",
+        "source": "https://open.spotify.com/album/0HAnyxMIQqrTZk6retcOPF",
+        "title": "LINK",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "Glory",
@@ -157,7 +175,18 @@
           "title": "Phenomenal World(Instrumental)",
           "credit": "JUN (from U-KISS)",
           "url": "https://music.apple.com/us/song/1456258626",
-          "routeId": "t9c0f93b29c77c394e4a5"
+          "routeId": "t9c0f93b29c77c394e4a5",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/phenomenal-world-instrumental/1456258621?i=1456258626&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/phenomenal-world-instrumental/1456258621?i=1456258626&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "disc": 1,
@@ -165,7 +194,18 @@
           "title": "Never too late(Instrumental)",
           "credit": "JUN (from U-KISS)",
           "url": "https://music.apple.com/us/song/1456258627",
-          "routeId": "t4f18af65a8f2aa035c20"
+          "routeId": "t4f18af65a8f2aa035c20",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/never-too-late-instrumental/1456258621?i=1456258627&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/never-too-late-instrumental/1456258621?i=1456258627&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple 精确同发行 ID、音频实际全曲位核查；生涯目录不是完整性证明。",
@@ -561,6 +601,47 @@
         "catalogCount": 10
       },
       "routeId": "e1adb876df332d795ff0d"
+    },
+    {
+      "title": "Melo Movie (Original Soundtrack from the Netflix Series)",
+      "date": "2025-02-14",
+      "type": "ost",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/5PlWD3jtXFnEGFm00Y6End",
+      "typeSource": "https://open.spotify.com/album/5PlWD3jtXFnEGFm00Y6End",
+      "catalogCount": 22,
+      "catalogCountSource": "https://open.spotify.com/album/5PlWD3jtXFnEGFm00Y6End",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738c4813021c2ccbcfd42b3ac8",
+        "source": "https://open.spotify.com/album/5PlWD3jtXFnEGFm00Y6End",
+        "w": 640,
+        "h": 640,
+        "title": "Melo Movie (Original Soundtrack from the Netflix Series)",
+        "sha256": "0ad5d368fb9e9210fdb1f4dcea6c4ab4077c6f06becf9774f00f0e98781cf7e0",
+        "note": "official album OG original art decoded, not persisted"
+      },
+      "full": false,
+      "routeId": "e8d8833abed79a56aa363",
+      "tracks": [
+        {
+          "title": "Under Sunset - Male Version",
+          "credit": "Lee Jun Young",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/00nuSmZaep5RdkmcNQu7AY",
+          "routeId": "te2ad33fcd9ac2b402eff",
+          "trackSourceEvidence": "https://open.spotify.com/album/5PlWD3jtXFnEGFm00Y6End"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-dbf4443c2b75b5",
+        "routeId": "efccdb37f03939d4d6f24",
+        "title": "Melo Movie (Original Soundtrack from the Netflix Series)",
+        "source": "https://open.spotify.com/album/5PlWD3jtXFnEGFm00Y6End",
+        "catalogCount": 22
+      }
     }
   ],
   "routeHistory": []

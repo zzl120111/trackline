@@ -2813,7 +2813,13 @@
           "url": "https://music.bugs.co.kr/album/4102728",
           "isCover": true,
           "note": "节目翻唱：윤종신作品",
-          "routeId": "tec9f011e7d235c1ecb55"
+          "routeId": "tec9f011e7d235c1ecb55",
+          "alternateTrackEvidence": {
+            "url": "https://music.bugs.co.kr/track/6248678",
+            "source": "https://music.bugs.co.kr/album/4102728",
+            "sameEditionVerified": true,
+            "note": "平台明确曲目位置及署名，经逐曲位核实。"
+          }
         }
       ],
       "routeId": "efa8a6f5d9ee2448feaed",
@@ -2824,6 +2830,13 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/41027/4102728.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-040197c7e48fbe",
+        "routeId": "eaf9bd66d252a3db02b66",
+        "source": "https://music.bugs.co.kr/album/4102728",
+        "catalogCount": 3,
+        "title": "<불후의 명곡> - 아티스트 윤종신 편"
       }
     },
     {

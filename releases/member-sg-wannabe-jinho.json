@@ -229,7 +229,15 @@
           "number": 1,
           "url": "https://music.apple.com/us/album/the-best-of-me-korean-ver/757641976?i=757642128&uo=4",
           "trackId": 757642128,
-          "routeId": "t5ae2137e15e9e429489a"
+          "routeId": "t5ae2137e15e9e429489a",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/the-best-of-me-korean-ver/757641976?i=757642128&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "The Best of Me (English Ver)",
@@ -238,7 +246,15 @@
           "number": 2,
           "url": "https://music.apple.com/us/album/the-best-of-me-english-ver/757641976?i=757642130&uo=4",
           "trackId": 757642130,
-          "routeId": "t860ffcb44b7d6a765c70"
+          "routeId": "t860ffcb44b7d6a765c70",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/the-best-of-me-english-ver/757641976?i=757642130&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "The Best of Me (inst) [Instrumental]",
@@ -247,7 +263,18 @@
           "number": 3,
           "url": "https://music.apple.com/us/album/the-best-of-me-inst-instrumental/757641976?i=757642132&uo=4",
           "trackId": 757642132,
-          "routeId": "tcdb9ee6008be50fdf058"
+          "routeId": "tcdb9ee6008be50fdf058",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-best-of-me-inst-instrumental/757641976?i=757642132&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/the-best-of-me-inst-instrumental/757641976?i=757642132&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "e28051040f39cb53a1e13",
@@ -258,12 +285,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ad/2d/51/ad2d5107-cdca-b6ae-22c0-56f7cab43806/KM0002402-HITMAN_PROJECT_7_SG_-0924.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/hitman-project-7-a-tribute-to-the-hitman-david-foster-single/757641976?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ad/2d/51/ad2d5107-cdca-b6ae-22c0-56f7cab43806/KM0002402-HITMAN_PROJECT_7_SG_-0924.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "HITMAN PROJECT #7 : A Tribute To the Hitman, David Foster - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/hitman-project-7-a-tribute-to-the-hitman-david-foster-single/757641976?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {

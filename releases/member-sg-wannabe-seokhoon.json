@@ -486,7 +486,18 @@
           "number": 9,
           "url": "https://music.apple.com/us/album/as-a-man-rather-than-a-friend-instrumental/1526608517?i=1526608529&uo=4",
           "trackId": 1526608529,
-          "routeId": "t025093357890d3047f1f"
+          "routeId": "t025093357890d3047f1f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/as-a-man-rather-than-a-friend-instrumental/1526608517?i=1526608529&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/as-a-man-rather-than-a-friend-instrumental/1526608517?i=1526608529&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Because I Love You (Instrumental)",
@@ -495,7 +506,18 @@
           "number": 10,
           "url": "https://music.apple.com/us/album/because-i-love-you-instrumental/1526608517?i=1526608530&uo=4",
           "trackId": 1526608530,
-          "routeId": "tad9f7c9b2973833e0b05"
+          "routeId": "tad9f7c9b2973833e0b05",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/because-i-love-you-instrumental/1526608517?i=1526608530&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/because-i-love-you-instrumental/1526608517?i=1526608530&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Your Place (Instrumental)",
@@ -504,7 +526,18 @@
           "number": 11,
           "url": "https://music.apple.com/us/album/your-place-instrumental/1526608517?i=1526608531&uo=4",
           "trackId": 1526608531,
-          "routeId": "t05960ebc03d64f8d60a4"
+          "routeId": "t05960ebc03d64f8d60a4",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/your-place-instrumental/1526608517?i=1526608531&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/your-place-instrumental/1526608517?i=1526608531&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "e3c6f524131b66c559d92",
@@ -515,12 +548,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/47/65/d0476570-f6ea-f0fd-95f7-eb6f7efd6331/29..jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/as-a-man-rather-than-a-friend/1526608517?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/47/65/d0476570-f6ea-f0fd-95f7-eb6f7efd6331/29..jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "As a Man Rather than a Friend",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/as-a-man-rather-than-a-friend/1526608517?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -2096,6 +2129,93 @@
         "h": 100,
         "title": "Playlist 109 - Single",
         "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+      }
+    },
+    {
+      "title": "Goodbye With a Smile",
+      "date": "2009-02-05",
+      "type": "compilation",
+      "credit": "SG Wannabe & Suki",
+      "source": "https://music.apple.com/us/album/338812611",
+      "catalogCount": 4,
+      "catalogCountSource": "https://music.apple.com/us/album/338812611",
+      "dateEvidence": "https://music.apple.com/us/album/338812611",
+      "typeSource": "https://music.apple.com/us/album/goodbye-with-a-smile/338812611",
+      "positionEvidence": "https://itunes.apple.com/lookup?id=338812611&entity=song&country=us",
+      "rights": {
+        "name": "℗ Nextar Ent.",
+        "source": "https://music.apple.com/us/album/338812611"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/goodbye-with-a-smile/338812611",
+        "w": 100,
+        "h": 100,
+        "title": "Goodbye With a Smile"
+      },
+      "full": false,
+      "routeId": "e4db00ce392b43212a596",
+      "tracks": [
+        {
+          "title": "Goodbye With a Smile",
+          "credit": "Lee Seok Hoon",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/338812622",
+          "trackId": 338812622,
+          "routeId": "tb922155d852c34aa6254"
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-338812611",
+        "routeId": "ec5d8ab0e7e8eb6940fdb",
+        "title": "Goodbye With a Smile",
+        "source": "https://music.apple.com/us/album/338812611",
+        "catalogCount": 4
+      }
+    },
+    {
+      "title": "Mask Singer 26th (Live Version)",
+      "date": "2015-09-27",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/0XZV6jdggLsRiwORDUN81s",
+      "type": "compilation",
+      "typeSource": "https://open.spotify.com/album/0XZV6jdggLsRiwORDUN81s",
+      "catalogCount": 5,
+      "catalogCountSource": "https://open.spotify.com/album/0XZV6jdggLsRiwORDUN81s",
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "full": false,
+      "routeId": "e16a61590751517f91a6c",
+      "tracks": [
+        {
+          "title": "나보다 조금 더 높은 곳에 니가 있을 뿐 (십오야 밝은 둥근달)",
+          "credit": "Lee Seok Hoon",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/6ZjHk9lnWuO3PSw62HRxak",
+          "routeId": "t2b76b08f23c626a93ea5",
+          "trackSourceEvidence": "https://open.spotify.com/album/0XZV6jdggLsRiwORDUN81s"
+        },
+        {
+          "title": "기억속으로 (십오야 밝은 둥근달)",
+          "credit": "Lee Seok Hoon",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/7aRDz03t5c0Ym9hOCUamzP",
+          "routeId": "tf96ae3cc3a26cb9b8ddf",
+          "trackSourceEvidence": "https://open.spotify.com/album/0XZV6jdggLsRiwORDUN81s"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-7c66d06026b19a",
+        "routeId": "e674faaab0d9fd35083d0",
+        "title": "Mask Singer 26th (Live Version)",
+        "source": "https://open.spotify.com/album/0XZV6jdggLsRiwORDUN81s",
+        "catalogCount": 5
       }
     }
   ],

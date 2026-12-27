@@ -17,7 +17,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1555401293",
-          "routeId": "tab186c085a40ccf12300"
+          "routeId": "tab186c085a40ccf12300",
+          "trackRole": {
+            "code": "title",
+            "source": "https://twice.jype.com/discography/jqpvqq2k",
+            "note": "JYP官方发行介绍明确称该录音为主打曲，完整曲目表逐曲吻合。"
+          }
         },
         {
           "title": "Do It Again",
@@ -715,7 +720,18 @@
           "disc": 1,
           "number": 3,
           "url": "https://music.apple.com/us/song/1288112883",
-          "routeId": "tf23c8e250d38a0417a3d"
+          "routeId": "tf23c8e250d38a0417a3d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/one-more-time-instrumental/1288112870?i=1288112883&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/one-more-time-instrumental/1288112870?i=1288112883&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "LUV ME (Instrumental)",
@@ -723,7 +739,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.apple.com/us/song/1288112884",
-          "routeId": "t6434ef4131b70676738e"
+          "routeId": "t6434ef4131b70676738e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/luv-me-instrumental/1288112870?i=1288112884&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/luv-me-instrumental/1288112870?i=1288112884&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "rights": {
@@ -758,7 +785,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1555405145",
-          "routeId": "t63ce9a0fb3bec4bc41ba"
+          "routeId": "t63ce9a0fb3bec4bc41ba",
+          "trackRole": {
+            "code": "title",
+            "source": "https://twice.jype.com/discography/cpzs0rno",
+            "note": "JYP官方发行介绍明确称该录音为主打曲，完整曲目表逐曲吻合。"
+          }
         },
         {
           "title": "TURTLE",
@@ -888,7 +920,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1555410490",
-          "routeId": "t60f75006322c4cd58a1d"
+          "routeId": "t60f75006322c4cd58a1d",
+          "trackRole": {
+            "code": "title",
+            "source": "https://twice.jype.com/discography/hu3q4v3u",
+            "note": "JYP官方发行介绍明确称该录音为主打曲，完整曲目表逐曲吻合。"
+          }
         },
         {
           "title": "Merry & Happy",
@@ -1416,7 +1453,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.apple.com/us/song/1555390658",
-          "routeId": "t4ae4b23eee35b748ccc7"
+          "routeId": "t4ae4b23eee35b748ccc7",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/be-as-one-korean-version/1555390354?i=1555390658&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "YES or YES",
@@ -1472,7 +1517,15 @@
           "disc": 1,
           "number": 9,
           "url": "https://music.apple.com/us/song/1555390671",
-          "routeId": "t62a980d4f6c1fe941b9c"
+          "routeId": "t62a980d4f6c1fe941b9c",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/bdz-korean-version/1555390354?i=1555390671&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "rights": {
@@ -1482,11 +1535,12 @@
       "routeId": "ea6d378fdf046cf7352f8",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/7f/75/0a7f75b9-80d4-049d-e427-c811c9791394/00602508875205_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1555390354",
-        "w": 100,
-        "h": 100,
-        "title": "The year of \"YES\""
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/7f/75/0a7f75b9-80d4-049d-e427-c811c9791394/00602508875205_Cover.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
+        "title": "The year of \"YES\"",
+        "source": "https://music.apple.com/us/album/the-year-of-yes/1555390354",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       },
       "catalogCount": 9,
       "catalogCountSource": "https://music.apple.com/us/album/the-year-of-yes/1555390354?uo=4"
@@ -1516,7 +1570,15 @@
           "number": 2,
           "url": "https://music.apple.com/us/song/1695485941",
           "routeId": "t0396452a3e4970540f64",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1695485939&country=us&entity=song"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1695485939&country=us&entity=song",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/be-as-one-korean-ver/1695485939?i=1695485941&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "YES or YES",
@@ -1579,17 +1641,26 @@
           "number": 9,
           "url": "https://music.apple.com/us/song/1695485948",
           "routeId": "t1efb2278488ddfdd2e4d",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1695485939&country=us&entity=song"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1695485939&country=us&entity=song",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/bdz-korean-ver/1695485939?i=1695485948&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/18/e3/6f/18e36fd5-1680-d7ae-a91d-9e920d17f614/738676857153.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/18/e3/6f/18e36fd5-1680-d7ae-a91d-9e920d17f614/738676857153.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
+        "title": "The year of \"YES\"",
         "source": "https://music.apple.com/us/album/1695485939",
-        "w": 100,
-        "h": 100,
-        "title": "The year of \"YES\""
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       },
       "routeId": "e9565f9747f52e4dace16",
       "catalogCount": 9,
@@ -1610,7 +1681,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1555390187",
-          "routeId": "t8192ce1577dd2692140b"
+          "routeId": "t8192ce1577dd2692140b",
+          "trackRole": {
+            "code": "title",
+            "source": "https://twice.jype.com/discography/dwedyf51",
+            "note": "JYP官方发行介绍明确称该录音为主打曲，完整曲目表逐曲吻合。"
+          }
         },
         {
           "title": "STUCK IN MY HEAD",
@@ -2242,7 +2318,18 @@
           "disc": 1,
           "number": 5,
           "url": "https://music.apple.com/us/song/1607381015",
-          "routeId": "tb0568639c2d175250fe1"
+          "routeId": "tb0568639c2d175250fe1",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-feels-instrumental/1607381002?i=1607381015&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/the-feels-instrumental/1607381002?i=1607381015&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "The Feels (Benny Benassi Remix Extended)",
@@ -2258,7 +2345,18 @@
           "disc": 1,
           "number": 7,
           "url": "https://music.apple.com/us/song/1607381377",
-          "routeId": "t530df65ee8d1d365e63f"
+          "routeId": "t530df65ee8d1d365e63f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-feels-the-stereotypes-remix-instrumental/1607381002?i=1607381377&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/the-feels-the-stereotypes-remix-instrumental/1607381002?i=1607381377&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "The Feels (YVES V Remix) [Instrumental]",
@@ -2266,7 +2364,18 @@
           "disc": 1,
           "number": 8,
           "url": "https://music.apple.com/us/song/1607381378",
-          "routeId": "ta77d82e77b7033c2c43a"
+          "routeId": "ta77d82e77b7033c2c43a",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-feels-yves-v-remix-instrumental/1607381002?i=1607381378&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/the-feels-yves-v-remix-instrumental/1607381002?i=1607381378&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "The Feels (Benny Benassi Remix) [Instrumental]",
@@ -2274,7 +2383,18 @@
           "disc": 1,
           "number": 9,
           "url": "https://music.apple.com/us/song/1607381381",
-          "routeId": "t1d58acefcc63cf1e6224"
+          "routeId": "t1d58acefcc63cf1e6224",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-feels-benny-benassi-remix-instrumental/1607381002?i=1607381381&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/the-feels-benny-benassi-remix-instrumental/1607381002?i=1607381381&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "rights": {
@@ -3373,7 +3493,15 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.apple.com/us/song/1716428412",
-          "routeId": "ta5f2352053b7f0b76126"
+          "routeId": "ta5f2352053b7f0b76126",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/alcohol-free-english-ver/1716428392?i=1716428412&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "CRY FOR ME (English ver.)",
@@ -3381,7 +3509,15 @@
           "disc": 1,
           "number": 5,
           "url": "https://music.apple.com/us/song/1716428414",
-          "routeId": "tc2de6c7fc05a00be03e8"
+          "routeId": "tc2de6c7fc05a00be03e8",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/cry-for-me-english-ver/1716428392?i=1716428414&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "I CAN’T STOP ME",
@@ -3407,11 +3543,12 @@
       "routeId": "e48971873406b33457fb1",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/ce/a6/62cea6db-01bf-eb39-5076-43c5ac5744fc/8809928950211_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1716428392",
-        "w": 100,
-        "h": 100,
-        "title": "THE REMIXES"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/ce/a6/62cea6db-01bf-eb39-5076-43c5ac5744fc/8809928950211_Cover.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
+        "title": "THE REMIXES",
+        "source": "https://music.apple.com/us/album/the-remixes/1716428392",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/the-remixes/1716428392?uo=4"
@@ -6689,6 +6826,137 @@
       ],
       "editionNote": "日本官方唱片目录所列 CD 音频全部曲位；DVD、Blu-ray附赠视频不计入音频曲数。",
       "routeId": "e097c41c86ffda2ac72fb"
+    },
+    {
+      "title": "STAY BY MY SIDE",
+      "date": "2018-10-22",
+      "type": "single",
+      "credit": "TWICE",
+      "source": "https://open.spotify.com/album/7lbNjJbfXVb5HjmtApXLY2",
+      "typeSource": "https://open.spotify.com/album/7lbNjJbfXVb5HjmtApXLY2",
+      "identitySource": "https://www.twicejapan.com/news/detail/352",
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/7lbNjJbfXVb5HjmtApXLY2",
+      "dateEvidence": "https://www.twicejapan.com/news/detail/352",
+      "full": true,
+      "country": "JP",
+      "editionNote": "独立数字单曲；2018-12-26日本《BDZ -Repackage-》正式专辑另列。 Spotify READY曲位及署名已核；Apple独立发行与官方日期用于交叉校验，不等同平台发行编号。",
+      "alternateSources": [
+        "https://music.apple.com/us/album/stay-by-my-side-single/1439570598"
+      ],
+      "tracks": [
+        {
+          "title": "STAY BY MY SIDE",
+          "credit": "TWICE",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/7x2I2T56E162miRzBh2Rpw",
+          "routeId": "ta181282298074a69e916"
+        }
+      ],
+      "routeId": "eb534a9ca88583d02a7e2"
+    },
+    {
+      "title": "The wish",
+      "date": "2024-12-16",
+      "type": "single",
+      "credit": "TWICE",
+      "source": "https://open.spotify.com/album/3lyPz62SgsRODphFZBGCfL",
+      "typeSource": "https://open.spotify.com/album/3lyPz62SgsRODphFZBGCfL",
+      "identitySource": "https://www.twicejapan.com/news/detail/1647",
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/3lyPz62SgsRODphFZBGCfL",
+      "dateEvidence": "https://www.twicejapan.com/news/detail/1647",
+      "full": true,
+      "country": "JP",
+      "editionNote": "Family Mart合作曲，日本官方当地12月16日数位发行；Apple美国区显示12月15日。 Spotify READY曲位及署名已核；Apple独立发行与官方日期用于交叉校验，不等同平台发行编号。",
+      "alternateSources": [
+        "https://music.apple.com/us/album/the-wish-single/1781860012"
+      ],
+      "tracks": [
+        {
+          "title": "The wish",
+          "credit": "TWICE",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/6aNGSMws5ZqvuKJiq2rOGV",
+          "trackRole": {
+            "code": "promotional",
+            "source": "https://www.twicejapan.com/news/detail/1647",
+            "note": "官方确认商业合作曲。"
+          },
+          "routeId": "ta698b5668438e5594375"
+        }
+      ],
+      "routeId": "e66ce291d31820c3e12e8"
+    },
+    {
+      "title": "Dance Again",
+      "date": "2023-12-12",
+      "type": "single",
+      "credit": "TWICE",
+      "source": "https://open.spotify.com/album/1Z7QoKOpqAWfiHnurlsiti",
+      "typeSource": "https://open.spotify.com/album/1Z7QoKOpqAWfiHnurlsiti",
+      "identitySource": "https://www.twicejapan.com/news/detail/1379",
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/1Z7QoKOpqAWfiHnurlsiti",
+      "dateEvidence": "https://www.twicejapan.com/news/detail/1379",
+      "full": true,
+      "country": "JP",
+      "editionNote": "Family Mart圣诞合作曲，日本官方当地12月12日发布；Apple美国区显示12月11日。 Spotify READY曲位及署名已核；Apple独立发行与官方日期用于交叉校验，不等同平台发行编号。",
+      "alternateSources": [
+        "https://music.apple.com/us/album/dance-again-single/1717884700"
+      ],
+      "tracks": [
+        {
+          "title": "Dance Again",
+          "credit": "TWICE",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/79ypLbXeRsgNgd3uZTOcY4",
+          "trackRole": {
+            "code": "promotional",
+            "source": "https://www.twicejapan.com/news/detail/1379",
+            "note": "官方确认商业合作曲。"
+          },
+          "routeId": "t94069ed6d32dc1f93c72"
+        }
+      ],
+      "routeId": "e4cf0056a94fee21b9107"
+    },
+    {
+      "title": "Just be yourself",
+      "date": "2022-03-22",
+      "type": "single",
+      "credit": "TWICE",
+      "source": "https://open.spotify.com/album/580je4ls7G3Ul39rZzqXOC",
+      "typeSource": "https://open.spotify.com/album/580je4ls7G3Ul39rZzqXOC",
+      "identitySource": "https://www.twicejapan.com/news/detail/940",
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/580je4ls7G3Ul39rZzqXOC",
+      "dateEvidence": "https://www.twicejapan.com/news/detail/940",
+      "full": true,
+      "country": "JP",
+      "editionNote": "LUX合作曲，日本官方当地3月22日发布；Apple美国区显示3月21日。后续《Celebrate》另列。 Spotify READY曲位及署名已核；Apple独立发行与官方日期用于交叉校验，不等同平台发行编号。",
+      "alternateSources": [
+        "https://music.apple.com/us/album/just-be-yourself-single/1613516516"
+      ],
+      "tracks": [
+        {
+          "title": "Just be yourself",
+          "credit": "TWICE",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/6JQejkZXevMZeRBq8BpBFp",
+          "trackRole": {
+            "code": "promotional",
+            "source": "https://www.twicejapan.com/news/detail/940",
+            "note": "官方确认商业合作曲。"
+          },
+          "routeId": "tf37839504827c398746e"
+        }
+      ],
+      "routeId": "e4aee83756edf02e67a71"
     }
   ],
   "routeHistory": [

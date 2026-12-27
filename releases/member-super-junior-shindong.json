@@ -31,7 +31,16 @@
       ],
       "additionalSource": "https://music.bugs.co.kr/album/258269",
       "editionNote": "Spotify完整2轨（含伴奏）；Bugs发行方说明为MBC电视节目双人演唱的Trot项目；非单人发行。",
-      "routeId": "e1722c6ca8ee5c1d71cbe"
+      "routeId": "e1722c6ca8ee5c1d71cbe",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273dbc56c24c688a8ccf7c69a6d",
+        "source": "https://open.spotify.com/album/2hHkS2UwE0wHgwP9CpNmZI",
+        "title": "SSN Carpe diem Trot Project-Please Give me",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "SUPER SHOW 6 - SUPER JUNIOR The 6th WORLD TOUR (Live)",
@@ -257,6 +266,49 @@
       "participationPositions": [
         1
       ]
+    },
+    {
+      "title": "Super Show 3 - The 3rd Asia Tour (Live)",
+      "date": "2011-10-24",
+      "type": "live",
+      "source": "https://music.apple.com/us/album/854898960",
+      "typeSource": "https://music.apple.com/us/album/854898960",
+      "credit": "SUPER JUNIOR",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/854898960",
+        "w": 100,
+        "h": 100,
+        "title": "Super Show 3 - The 3rd Asia Tour (Live)"
+      },
+      "catalogCount": 37,
+      "catalogCountSource": "https://music.apple.com/us/album/super-show-3-the-3rd-asia-tour-live/854898960?uo=4",
+      "full": false,
+      "routeId": "e6feffc1c98460717ce1c",
+      "tracks": [
+        {
+          "title": "Champion (Live)",
+          "credit": "Shin Dong",
+          "disc": 1,
+          "number": 15,
+          "url": "https://music.apple.com/us/album/champion-live/854898960?i=854898983",
+          "routeId": "tc9c7769d6a7492d5fc90",
+          "trackSourceEvidence": "https://music.apple.com/us/album/854898960",
+          "sourceLinkNote": "iTunes metadata collection 854898960, track 854898983, 2011-10-24, 37 audio tracks, disc 1 track 15; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/champion-live/854898960"
+          ]
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "super-junior",
+        "routeId": "e8f77c8007c2d61ce16e6",
+        "title": "Super Show 3 - The 3rd Asia Tour (Live)",
+        "source": "https://music.apple.com/us/album/854898960",
+        "catalogCount": 37
+      }
     }
   ],
   "routeHistory": []

@@ -71,12 +71,12 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024bc2cfd4ff3436c37b5ad255",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2734bc2cfd4ff3436c37b5ad255",
         "source": "https://open.spotify.com/album/2RhEisiqycAq2YrXJcUL4r",
         "title": "Slow",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/slow-single/1612797101?uo=4"
@@ -144,12 +144,12 @@
       "routeId": "e643f48eacb1db7dea381",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ae91ecabd628e3066c7a010c",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273ae91ecabd628e3066c7a010c",
         "source": "https://open.spotify.com/album/3nTPSrFSU515qZW6xASdF7",
         "title": "How we live",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/how-we-live-ep/1614586137?uo=4"
@@ -186,12 +186,13 @@
       ],
       "routeId": "e0a86bec6ae0b8b1fff83",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ce/8a/8d/ce8a8d92-3d33-6beb-6366-d8b428127156/8809704415262_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/happiness-single/1623572859?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "haPPiness"
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27376db7ed244d1d041d6c97588",
+        "source": "https://open.spotify.com/album/6L2Oq83HbjGqV54Mdq7ga6",
+        "title": "haPPiness",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "rights": {
         "name": "℗ 2020 Amoeba Culture",
@@ -233,12 +234,12 @@
       "routeId": "e5e5c5bbe4a0009c785e7",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a5e13996691738cce79cf5be",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273a5e13996691738cce79cf5be",
         "source": "https://open.spotify.com/album/4XdRqwWMaqajrsAguE0sTw",
         "title": "Mm Mm",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/embed/album/4XdRqwWMaqajrsAguE0sTw"
@@ -270,18 +271,29 @@
           "url": "https://open.spotify.com/track/7nK7RFakAl89nAQ2IfcYRQ",
           "routeId": "t1564fa2d959b8cee815c",
           "previousTrackSource": "https://open.spotify.com/album/1VAsho3I1KCVhrAOOWyvo1",
-          "trackSourceEvidence": "https://open.spotify.com/album/1VAsho3I1KCVhrAOOWyvo1"
+          "trackSourceEvidence": "https://open.spotify.com/album/1VAsho3I1KCVhrAOOWyvo1",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/7nK7RFakAl89nAQ2IfcYRQ",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/7nK7RFakAl89nAQ2IfcYRQ",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         }
       ],
       "routeId": "e90dd3c8d69db5634d87a",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f8744529897b1b539944936d",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273f8744529897b1b539944936d",
         "source": "https://open.spotify.com/album/1VAsho3I1KCVhrAOOWyvo1",
         "title": "Twenty-Twenty Part.3",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/embed/album/1VAsho3I1KCVhrAOOWyvo1"
@@ -313,18 +325,29 @@
           "url": "https://open.spotify.com/track/0gBegPcYdR1LP3xSojsTHP",
           "routeId": "tf8eff928eb9385841a5c",
           "previousTrackSource": "https://open.spotify.com/album/6NJJoP1FigQdlif0uk1jN6",
-          "trackSourceEvidence": "https://open.spotify.com/album/6NJJoP1FigQdlif0uk1jN6"
+          "trackSourceEvidence": "https://open.spotify.com/album/6NJJoP1FigQdlif0uk1jN6",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0gBegPcYdR1LP3xSojsTHP",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0gBegPcYdR1LP3xSojsTHP",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         }
       ],
       "routeId": "e86a19acdb82dbdb5ace8",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025b2080ed48744b87d6195b1e",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2735b2080ed48744b87d6195b1e",
         "source": "https://open.spotify.com/album/6NJJoP1FigQdlif0uk1jN6",
         "title": "Google Map with KozyPop",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/google-map-with-kozypop-single/1711155370?uo=4"
@@ -395,12 +418,12 @@
       "routeId": "eb9b0b04f4bba8df5c7c6",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f438b31399b42a8c567b64ca",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273f438b31399b42a8c567b64ca",
         "source": "https://open.spotify.com/album/4JILWoE6FaQltScDKW4kbO",
         "title": "Why",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/4JILWoE6FaQltScDKW4kbO",
@@ -439,12 +462,12 @@
       "routeId": "e9fd3d0a4cdafa254942b",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ad46c4fb9e90d32efabd53d6",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273ad46c4fb9e90d32efabd53d6",
         "source": "https://open.spotify.com/album/6nXniCnh7NNFB6DN3N8128",
         "title": "Stay with me",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/stay-with-me-single/1578029962?uo=4"
@@ -472,12 +495,12 @@
       "routeId": "e429df602ca6aba7d7880",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b239abf513e5df00dac39405",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b239abf513e5df00dac39405",
         "source": "https://open.spotify.com/album/1eG8TAlZ1cpGjsWfwFdq0K",
         "title": "HANG OUT : HIPHOPPLAYA COMPILATION ALBUM 2021 Part 7",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/1eG8TAlZ1cpGjsWfwFdq0K",
@@ -526,12 +549,12 @@
       "routeId": "e08a2d023ffbbdab3bd80",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b46b92db7e10d3893659039",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737b46b92db7e10d3893659039",
         "source": "https://open.spotify.com/album/0u4kQYJsfOrpnew817qr5q",
         "title": "merry merry",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "rights": {
         "name": "℗ 2021 Amoeba Culture",
@@ -567,18 +590,29 @@
           "url": "https://open.spotify.com/track/73Ref45i0WHBcqVUWNWLMQ",
           "routeId": "tf02a2c982a8cab08de31",
           "previousTrackSource": "https://open.spotify.com/album/7l6dDeN2rIh2t4QHx2Trf5",
-          "trackSourceEvidence": "https://open.spotify.com/album/7l6dDeN2rIh2t4QHx2Trf5"
+          "trackSourceEvidence": "https://open.spotify.com/album/7l6dDeN2rIh2t4QHx2Trf5",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/73Ref45i0WHBcqVUWNWLMQ",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/73Ref45i0WHBcqVUWNWLMQ",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         }
       ],
       "routeId": "ef31ee89de8c0f26bb132",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fa926fcbb4718944fcf69d09",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273fa926fcbb4718944fcf69d09",
         "source": "https://open.spotify.com/album/7l6dDeN2rIh2t4QHx2Trf5",
         "title": "Seoul Check-in OST Part 8",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/7l6dDeN2rIh2t4QHx2Trf5",
@@ -697,12 +731,12 @@
       "routeId": "e105444605e004da12f42",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028286a499c8b03d8307618c5a",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2738286a499c8b03d8307618c5a",
         "source": "https://open.spotify.com/album/1Fhu3FJHqttNA1d6e7VXxC",
         "title": "imagine club",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "catalogCount": 10,
       "catalogCountSource": "https://music.apple.com/us/album/imagine-club/1645046285?uo=4"
@@ -734,18 +768,29 @@
           "url": "https://open.spotify.com/track/7C5ree5Mieg2etxhn5nxtz",
           "routeId": "t34da36a2c3677e17097c",
           "previousTrackSource": "https://open.spotify.com/album/2AoSgorhPk4logk3wEufL6",
-          "trackSourceEvidence": "https://open.spotify.com/album/2AoSgorhPk4logk3wEufL6"
+          "trackSourceEvidence": "https://open.spotify.com/album/2AoSgorhPk4logk3wEufL6",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/7C5ree5Mieg2etxhn5nxtz",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/7C5ree5Mieg2etxhn5nxtz",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         }
       ],
       "routeId": "e9fc0de1bf1bfe65de25c",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025158cd11c0567f97e4627f92",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2735158cd11c0567f97e4627f92",
         "source": "https://open.spotify.com/album/2AoSgorhPk4logk3wEufL6",
         "title": "Little Women, Pt. 2 (Original Television Soundtrack)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "rights": {
         "name": "℗ 2022 STONE MUSIC",

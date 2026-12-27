@@ -438,7 +438,15 @@
           "url": "https://music.apple.com/us/song/1345820272",
           "disc": 1,
           "number": 4,
-          "routeId": "t28d614ca5daf4fbae0ec"
+          "routeId": "t28d614ca5daf4fbae0ec",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/ill-be-there-english-version/1345819924?i=1345820272&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Wedding Dress (English Version)",
@@ -446,7 +454,15 @@
           "url": "https://music.apple.com/us/song/1345820275",
           "disc": 1,
           "number": 5,
-          "routeId": "t455da6037160cf549e16"
+          "routeId": "t455da6037160cf549e16",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/wedding-dress-english-version/1345819924?i=1345820275&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Connection (English Version) [feat. Bigtone]",
@@ -502,7 +518,15 @@
           "url": "https://music.apple.com/us/song/1345820286",
           "disc": 1,
           "number": 12,
-          "routeId": "tee8fdbd6014a9774b301"
+          "routeId": "tee8fdbd6014a9774b301",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/ill-be-there-korean-version/1345819924?i=1345820286&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "rights": {
@@ -737,7 +761,16 @@
           "durationMs": 234186,
           "routeId": "tbdb784a83e00139ec857"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27345e36a892f70c2a71746ab48",
+        "source": "https://open.spotify.com/album/56IQipLniHLUdWVZ0kl32s",
+        "title": "BIGBANG JAPAN DOME TOUR 2013~2014",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "2014 BIGBANG +α IN SEOUL",
@@ -772,7 +805,16 @@
           "durationMs": 227320,
           "routeId": "t75f4228e2e374538fdfd"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2731e7420b38dd8ababbf162b0f",
+        "source": "https://open.spotify.com/album/5YCwwhPQwNhsKU7CULV2WC",
+        "title": "2014 BIGBANG +α IN SEOUL",
+        "w": 600,
+        "h": 600,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "Rise",

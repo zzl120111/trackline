@@ -206,12 +206,12 @@
       },
       "cover": {
         "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273a7b48451bcabfb647bcee1d0",
         "source": "https://open.spotify.com/album/0mb4NZoWTLUlkrMKmieekh",
-        "url": "https://i.scdn.co/image/ab67616d0000b273a7b48451bcabfb647bcee1d0",
+        "title": "T-VIRUS",
         "w": 400,
         "h": 400,
-        "title": "T-VIRUS",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。旧图实际300×300；封面一致性MAE 0.51，原图对旧图放大残差1.94。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
       },
       "editionNote": "；同日期、同顺序的Spotify／Apple不同文本或语种标签合并引用，不重复计算同版。",
       "catalogCount": 6,
@@ -1910,6 +1910,173 @@
       "routeId": "e730c957d36e3065a09f2",
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/the-night-i-miss-you-single/1683786606?uo=4"
+    },
+    {
+      "title": "Personal Taste (Original Television Soundtrack) Pt. 1",
+      "date": "2010-03-31",
+      "type": "ost",
+      "source": "https://music.apple.com/us/album/1628273764",
+      "credit": "Younha & Kim Tae Woo",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/1628273764",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/71/47/37/7147374b-639a-4c7e-8d0b-ceb447572dce/8809856826992.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/personal-taste-original-television-soundtrack-pt-1-single/1628273764?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "Personal Taste (Original Television Soundtrack) Pt. 1"
+      },
+      "full": false,
+      "routeId": "e4953ff04a497fa04f3b5",
+      "tracks": [
+        {
+          "title": "Rain dropping",
+          "credit": "Kim Tae Woo",
+          "url": "https://music.apple.com/us/album/rain-dropping/1628273764?i=1628274517&uo=4",
+          "disc": 1,
+          "number": 2,
+          "routeId": "t1abf90f2e31190e3a6a1"
+        }
+      ],
+      "typeSource": "https://music.apple.com/us/album/1628273764",
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-5fdbc56f23c347",
+        "routeId": "e4f5b2ecca1622734ffe4",
+        "title": "Personal Taste (Original Television Soundtrack) Pt. 1",
+        "source": "https://music.apple.com/us/album/1628273764",
+        "catalogCount": 2
+      }
+    },
+    {
+      "title": "Sing For You (Original Television Soundtrack)",
+      "date": "2017-06-24",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/7MPkiUqjpkGf7lSvaLUhEM",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/7MPkiUqjpkGf7lSvaLUhEM",
+      "catalogCount": 24,
+      "catalogCountSource": "https://open.spotify.com/album/7MPkiUqjpkGf7lSvaLUhEM",
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "full": false,
+      "routeId": "eab16fe599878ec30c551",
+      "tracks": [
+        {
+          "title": "Sing For U",
+          "credit": "Kim Tae Woo, ChoA",
+          "disc": 1,
+          "number": 22,
+          "url": "https://open.spotify.com/track/2hZPtVK8IVEwK5RB3F6Au7",
+          "routeId": "tecf9b149d237fc84db8a",
+          "trackSourceEvidence": "https://open.spotify.com/album/7MPkiUqjpkGf7lSvaLUhEM"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-d7fa8ab58a15f2",
+        "routeId": "e8b08867e609a86918bda",
+        "title": "Sing For You (Original Television Soundtrack)",
+        "source": "https://open.spotify.com/album/7MPkiUqjpkGf7lSvaLUhEM",
+        "catalogCount": 24
+      }
+    },
+    {
+      "title": "2021 Now N New",
+      "type": "single",
+      "date": "2021-05-17",
+      "source": "https://music.apple.com/us/album/2021-now-n-new-single/1567848233?uo=4",
+      "typeSource": "https://music.apple.com/us/album/2021-now-n-new-single/1567848233?uo=4",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.apple.com/us/album/2021-now-n-new-single/1567848233?uo=4",
+      "credit": "DOYOUNG, SEULGI, Baek Z Young, SEO EUNKWANG, LEECHANGSUB, Hyunjae, Minyoung, MJ, KIM JAE HWAN, HA SUNG WOON, 10CM, Insooni, Ok Joo Hyun, Park Bom, Kim Tae Woo, Hwang Chi Yeul, Y, Tiger JK, Bizzy, WEi, Lee Soo Jung, JI SUYEON, SUYUN, JANE, Jooyi, AHIN, Cha Jun Ho, Hyung Ho Kang, Johan Kim, Letteamor, SIYEON, Yoohyeon, SINCHONTIGER, IZ, WAX, Lee Sang Min, CHEETAH, TEO & TRI.BE",
+      "rights": {
+        "name": "℗ 2021 (사)한국연예제작자협회(korea entertainment producers' association),under license to Kakao Entertainment",
+        "source": "https://music.apple.com/us/album/2021-now-n-new-single/1567848233?uo=4"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/35/63/cf356304-fa56-24c1-672e-5c6cac22d514/dj.djozxteo.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1567848233",
+        "w": 600,
+        "h": 600,
+        "title": "2021 Now N New - Single",
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。"
+      },
+      "full": true,
+      "routeId": "e43165542642d26861623",
+      "tracks": [
+        {
+          "title": "Now N New 2021",
+          "credit": "DOYOUNG, SEULGI, Baek Z Young, SEO EUNKWANG, LEECHANGSUB, Hyunjae, Minyoung, MJ, KIM JAE HWAN, HA SUNG WOON, 10CM, Insooni, Ok Joo Hyun, Park Bom, Kim Tae Woo, Hwang Chi Yeul, Y, Tiger JK, Bizzy, WEi, Lee Soo Jung, JI SUYEON, SUYUN, JANE, Jooyi, AHIN, Cha Jun Ho, Hyung Ho Kang, Johan Kim, Letteamor, SIYEON, Yoohyeon, SINCHONTIGER, IZ, WAX, Lee Sang Min, CHEETAH, TEO & TRI.BE",
+          "url": "https://music.apple.com/us/album/now-n-new-2021/1567848233?i=1567848236&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "t07c186d7d4fd8543750e"
+        },
+        {
+          "title": "Now N New 2021 (3D Sound)",
+          "credit": "DOYOUNG, SEULGI, Baek Z Young, SEO EUNKWANG, LEECHANGSUB, Hyunjae, Minyoung, MJ, KIM JAE HWAN, HA SUNG WOON, 10CM, Insooni, Ok Joo Hyun, Park Bom, Kim Tae Woo, Hwang Chi Yeul, Y, Tiger JK, Bizzy, WEi, Lee Soo Jung, JI SUYEON, SUYUN, JANE, Jooyi, AHIN, Cha Jun Ho, Hyung Ho Kang, Johan Kim, Letteamor, SIYEON, Yoohyeon, SINCHONTIGER, IZ, WAX, Lee Sang Min, CHEETAH, TEO & TRI.BE",
+          "url": "https://music.apple.com/us/album/now-n-new-2021-3d-sound/1567848233?i=1567848238&uo=4",
+          "disc": 1,
+          "number": 2,
+          "routeId": "t4e7fe455797111780580"
+        },
+        {
+          "title": "Now N New 2021 (Instrumental)",
+          "credit": "DOYOUNG, SEULGI, Baek Z Young, SEO EUNKWANG, LEECHANGSUB, Hyunjae, Minyoung, MJ, KIM JAE HWAN, HA SUNG WOON, 10CM, Insooni, Ok Joo Hyun, Park Bom, Kim Tae Woo, Hwang Chi Yeul, Y, Tiger JK, Bizzy, WEi, Lee Soo Jung, JI SUYEON, SUYUN, JANE, Jooyi, AHIN, Cha Jun Ho, Hyung Ho Kang, Johan Kim, Letteamor, SIYEON, Yoohyeon, SINCHONTIGER, IZ, WAX, Lee Sang Min, CHEETAH, TEO & TRI.BE",
+          "url": "https://music.apple.com/us/album/now-n-new-2021-instrumental/1567848233?i=1567848240&uo=4",
+          "disc": 1,
+          "number": 3,
+          "routeId": "t50111be5f7a2c2d6b549"
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。全部曲位均有个人或合作署名；并非默认复制团体作品。",
+      "fullEditionLink": {
+        "artist": "10cm",
+        "routeId": "e9c7bc256e5a0f0ee56f3",
+        "title": "2021 Now N New",
+        "source": "https://music.apple.com/us/album/2021-now-n-new-single/1567848233?uo=4",
+        "catalogCount": 3
+      }
+    },
+    {
+      "title": "더 플레이리스트 Part. 4",
+      "date": "2021-08-12",
+      "credit": "SHY, A.C.E",
+      "source": "https://open.spotify.com/album/1nxFoHukj3tpTUbnXrlDdE",
+      "type": "single",
+      "typeSource": "https://open.spotify.com/album/1nxFoHukj3tpTUbnXrlDdE",
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/1nxFoHukj3tpTUbnXrlDdE",
+      "dateEvidence": "原发行来源：https://music.bugs.co.kr/album/20414423；Spotify本次READY完整有序曲目未提供独立发行日期。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/20414423"
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "typeVerification": "Spotify官方发行分类",
+      "full": false,
+      "routeId": "e7607bdd160ecc93b062f",
+      "tracks": [
+        {
+          "title": "사랑은 이별을 데리고 오다 (Live)",
+          "credit": "SHY, Kim Tae Woo, 데니안",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/4kz6erwUT8dQarcFkqqiqR",
+          "routeId": "t461cda9d8ebef81bfe1d",
+          "trackSourceEvidence": "https://open.spotify.com/album/1nxFoHukj3tpTUbnXrlDdE"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-205a82d73b347a",
+        "routeId": "eda0b3838dc24ec52b368",
+        "title": "더 플레이리스트 Part. 4",
+        "source": "https://open.spotify.com/album/1nxFoHukj3tpTUbnXrlDdE",
+        "catalogCount": 2
+      }
     }
   ],
   "routeHistory": [

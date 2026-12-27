@@ -339,7 +339,18 @@
           "trackId": 1804559041,
           "disc": 1,
           "number": 4,
-          "routeId": "t6ba2b3a1cba5eef406d0"
+          "routeId": "t6ba2b3a1cba5eef406d0",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/1%EB%B6%841%EC%B4%88-instrumental/1804559037?i=1804559041&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/1%EB%B6%841%EC%B4%88-instrumental/1804559037?i=1804559041&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "여의도 벚꽃길 (Instrumental)",
@@ -348,7 +359,18 @@
           "trackId": 1804559042,
           "disc": 1,
           "number": 5,
-          "routeId": "t8c1191065d3979d7d045"
+          "routeId": "t8c1191065d3979d7d045",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/%EC%97%AC%EC%9D%98%EB%8F%84-%EB%B2%9A%EA%BD%83%EA%B8%B8-instrumental/1804559037?i=1804559042&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/%EC%97%AC%EC%9D%98%EB%8F%84-%EB%B2%9A%EA%BD%83%EA%B8%B8-instrumental/1804559037?i=1804559042&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "꼭두각시 (Instrumental)",
@@ -357,7 +379,18 @@
           "trackId": 1804559043,
           "disc": 1,
           "number": 6,
-          "routeId": "t2d9739acbb9aef7b83d9"
+          "routeId": "t2d9739acbb9aef7b83d9",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/%EA%BC%AD%EB%91%90%EA%B0%81%EC%8B%9C-instrumental/1804559037?i=1804559043&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/%EA%BC%AD%EB%91%90%EA%B0%81%EC%8B%9C-instrumental/1804559037?i=1804559043&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",
@@ -367,12 +400,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/13/2c/c0132c4b-08f8-2ebc-c9d8-0a480ee19e01/cover_KM0021046_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/never-ever-ep/1804559037?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/13/2c/c0132c4b-08f8-2ebc-c9d8-0a480ee19e01/cover_KM0021046_1.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Never Ever - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/never-ever-ep/1804559037?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -540,8 +573,13 @@
           "credit": "T-ara",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/lullaby-jiyeon-solo-version/1804712798",
-          "routeId": "tc9b8a489ca11d8d73087"
+          "url": "https://music.apple.com/us/album/lullaby-jiyeon-solo-version/1804712798?i=1804712805",
+          "routeId": "tc9b8a489ca11d8d73087",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1804712798",
+          "sourceLinkNote": "iTunes metadata collection 1804712798, track 1804712805, 2017-06-14, 9 audio tracks, disc 1 track 7; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/lullaby-jiyeon-solo-version/1804712798"
+          ]
         }
       ],
       "routeId": "efa8912bbf4a5e469ce0e",
@@ -682,7 +720,15 @@
           "trackId": 1447789199,
           "disc": 1,
           "number": 2,
-          "routeId": "t9ddaecc467acc760b599"
+          "routeId": "t9ddaecc467acc760b599",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/one-day-chinese-version/1447789197?i=1447789199&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "One Day (Instrumental)",
@@ -691,7 +737,18 @@
           "trackId": 1447789200,
           "disc": 1,
           "number": 3,
-          "routeId": "tcd8767a1a2f8b6306d89"
+          "routeId": "tcd8767a1a2f8b6306d89",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/one-day-instrumental/1447789197?i=1447789200&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/one-day-instrumental/1447789197?i=1447789200&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",
@@ -701,12 +758,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/2b/f8/672bf800-782f-130a-48c7-fd88f31fb991/cover-_DS.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/one-day-single/1447789197?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/2b/f8/672bf800-782f-130a-48c7-fd88f31fb991/cover-_DS.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "One Day - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/one-day-single/1447789197?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -838,7 +895,15 @@
           "trackId": 1492898767,
           "disc": 1,
           "number": 3,
-          "routeId": "t816ab8e89e6c8f063f8e"
+          "routeId": "t816ab8e89e6c8f063f8e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/take-a-hike-chinese-version/1492898583?i=1492898767&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Black & White",
@@ -856,7 +921,18 @@
           "trackId": 1492898769,
           "disc": 1,
           "number": 5,
-          "routeId": "t83e7e0a6ba65e038cc0b"
+          "routeId": "t83e7e0a6ba65e038cc0b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/take-a-hike-instrumental/1492898583?i=1492898769&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/take-a-hike-instrumental/1492898583?i=1492898769&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",

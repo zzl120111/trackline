@@ -601,7 +601,18 @@
           "number": 11,
           "url": "https://open.spotify.com/track/5FUkG0zlKKDJ6gUX9NlVFY",
           "version": "伴奏",
-          "routeId": "tf96a309a5a70425669c4"
+          "routeId": "tf96a309a5a70425669c4",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/5FUkG0zlKKDJ6gUX9NlVFY",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/5FUkG0zlKKDJ6gUX9NlVFY",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         },
         {
           "title": "Always - Instrumental",
@@ -610,7 +621,18 @@
           "number": 12,
           "url": "https://open.spotify.com/track/1UNC4HbI5HfJUYKC7GOSap",
           "version": "伴奏",
-          "routeId": "t3e8c55b032883d1e4543"
+          "routeId": "t3e8c55b032883d1e4543",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1UNC4HbI5HfJUYKC7GOSap",
+            "note": "Spotify精确录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1UNC4HbI5HfJUYKC7GOSap",
+            "note": "Spotify精确录音ID、题名、署名已核对；正式录音标题明确为伴奏版。"
+          }
         }
       ],
       "spotifySource": "https://open.spotify.com/album/5GwnF7UWI9CuuIi3idTw5p",
@@ -1308,6 +1330,317 @@
         "h": 600,
         "title": "When I Close My Eyes - SM STATION - Single",
         "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+      }
+    },
+    {
+      "title": "Winter Vacation in SMTOWN.com - Angel Eyes",
+      "date": "2001-12-18",
+      "type": "compilation",
+      "credit": "SMTOWN",
+      "source": "https://open.spotify.com/album/3nHNulZ1pybkNcM5NeErQA",
+      "catalogCount": 16,
+      "catalogCountSource": "https://open.spotify.com/album/3nHNulZ1pybkNcM5NeErQA",
+      "dateEvidence": "https://open.spotify.com/album/3nHNulZ1pybkNcM5NeErQA",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f71f1e4153af39acb0c5046c",
+        "source": "https://open.spotify.com/album/3nHNulZ1pybkNcM5NeErQA",
+        "title": "Listen to Winter Vacation in SMTOWN.com - Angel Eyes - Album by SMTOWN | Spotify",
+        "w": 640,
+        "h": 640,
+        "note": "发行官方页面原封面URL，实际下载解码核实尺寸；不以截图或上采样替代，页面显示来源引用。"
+      },
+      "full": false,
+      "routeId": "e6831ffe7b515dee43349",
+      "tracks": [
+        {
+          "title": "White",
+          "credit": "KANGTA",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/6hOsDCZPwd7vD9GOBhPf4I",
+          "routeId": "t5fd27c209357b8fd6d7a",
+          "trackSourceEvidence": "https://open.spotify.com/album/3nHNulZ1pybkNcM5NeErQA"
+        },
+        {
+          "title": "The first noel",
+          "credit": "KANGTA",
+          "disc": 1,
+          "number": 10,
+          "url": "https://open.spotify.com/track/4QGG8OYWvBB4h1gHCGxymV",
+          "routeId": "tb1868b6edf698d6f1af6",
+          "trackSourceEvidence": "https://open.spotify.com/album/3nHNulZ1pybkNcM5NeErQA"
+        }
+      ],
+      "typeSource": "https://open.spotify.com/album/3nHNulZ1pybkNcM5NeErQA",
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-a000b7b41289e8",
+        "routeId": "ea0d2897fbc48896b7cd6",
+        "title": "Winter Vacation in SMTOWN.com - Angel Eyes",
+        "source": "https://open.spotify.com/album/3nHNulZ1pybkNcM5NeErQA",
+        "catalogCount": 16
+      }
+    },
+    {
+      "title": "2002 SUMMER VACATION in SMTOWN.COM",
+      "date": "2002-06-11",
+      "credit": "SMTOWN",
+      "source": "https://open.spotify.com/album/59KnIxsURaQ1wabZZpyf67",
+      "type": "compilation",
+      "typeSource": "https://music.bugs.co.kr/album/16485",
+      "catalogCount": 15,
+      "catalogCountSource": "https://open.spotify.com/album/59KnIxsURaQ1wabZZpyf67",
+      "dateEvidence": "原发行来源：https://music.bugs.co.kr/album/16485；Spotify本次READY完整有序曲目未提供独立发行日期。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/16485"
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "typeVerification": "沿用对应来源版次标签；Spotify本次未独立返回发行分类。",
+      "dateSource": "https://music.bugs.co.kr/album/16485",
+      "full": false,
+      "routeId": "ed6055a7cf911b86a7bea",
+      "tracks": [
+        {
+          "title": "Blue…",
+          "credit": "KANGTA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/1eMBsHmG4cShtOwBSrM15V",
+          "routeId": "t48cc82b24c14e5ee250a",
+          "trackSourceEvidence": "https://open.spotify.com/album/59KnIxsURaQ1wabZZpyf67"
+        },
+        {
+          "title": "여름날의 추억",
+          "credit": "KANGTA",
+          "disc": 1,
+          "number": 12,
+          "url": "https://open.spotify.com/track/6CZoBQGRYM1pAABnVy4lR3",
+          "routeId": "t01b756e3a9d350fb0fa6",
+          "trackSourceEvidence": "https://open.spotify.com/album/59KnIxsURaQ1wabZZpyf67"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-6b97f12d3dacfc",
+        "routeId": "e6d661977eb059be46c54",
+        "title": "2002 SUMMER VACATION in SMTOWN.COM",
+        "source": "https://open.spotify.com/album/59KnIxsURaQ1wabZZpyf67",
+        "catalogCount": 15
+      }
+    },
+    {
+      "title": "2002 Winter Vacation in SMTOWN.com",
+      "date": "2002-12",
+      "credit": "SMTOWN",
+      "source": "https://open.spotify.com/album/4pdwJZhAyJ16LurCp7hG4a",
+      "type": "compilation",
+      "typeSource": "https://music.bugs.co.kr/album/25387",
+      "catalogCount": 20,
+      "catalogCountSource": "https://open.spotify.com/album/4pdwJZhAyJ16LurCp7hG4a",
+      "dateEvidence": "原发行来源：https://music.bugs.co.kr/album/25387；Spotify本次READY完整有序曲目未提供独立发行日期。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/25387"
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "typeVerification": "沿用对应来源版次标签；Spotify本次未独立返回发行分类。",
+      "dateSource": "https://music.bugs.co.kr/album/25387",
+      "full": false,
+      "routeId": "efc8849083cd042df9f06",
+      "tracks": [
+        {
+          "title": "보내는 글",
+          "credit": "KANGTA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/0R9pLKyTdX9VEsaSV91Buq",
+          "routeId": "t27811c0d7f749cbabefd",
+          "trackSourceEvidence": "https://open.spotify.com/album/4pdwJZhAyJ16LurCp7hG4a"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-632cbf59c9db68",
+        "routeId": "e21ad3f3ae7532768f694",
+        "title": "2002 Winter Vacation in SMTOWN.com",
+        "source": "https://open.spotify.com/album/4pdwJZhAyJ16LurCp7hG4a",
+        "catalogCount": 20
+      }
+    },
+    {
+      "title": "2003 Winter Vacation in SMTOWN.com",
+      "date": "2003-12-08",
+      "credit": "SMTOWN",
+      "source": "https://open.spotify.com/album/7mvRWLuHQSyDVOQG7Ls8Th",
+      "type": "compilation",
+      "typeSource": "https://music.bugs.co.kr/album/8000016",
+      "catalogCount": 11,
+      "catalogCountSource": "https://open.spotify.com/album/7mvRWLuHQSyDVOQG7Ls8Th",
+      "dateEvidence": "原发行来源：https://music.bugs.co.kr/album/8000016；Spotify本次READY完整有序曲目未提供独立发行日期。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/8000016"
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "typeVerification": "沿用对应来源版次标签；Spotify本次未独立返回发行分类。",
+      "dateSource": "https://music.bugs.co.kr/album/8000016",
+      "full": false,
+      "routeId": "e8801bd7d1a97991beb6b",
+      "tracks": [
+        {
+          "title": "The Christmas Song",
+          "credit": "KANGTA",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0KKhHvkkaKOPHtKHTJw2ov",
+          "routeId": "ta934cdbad849f49d32be",
+          "trackSourceEvidence": "https://open.spotify.com/album/7mvRWLuHQSyDVOQG7Ls8Th"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-9c03295a81a76b",
+        "routeId": "e422a48cc9ec3010c7d16",
+        "title": "2003 Winter Vacation in SMTOWN.com",
+        "source": "https://open.spotify.com/album/7mvRWLuHQSyDVOQG7Ls8Th",
+        "catalogCount": 11
+      }
+    },
+    {
+      "title": "2004 Summer Vacation in SMTOWN.com",
+      "date": "2004-06-29",
+      "credit": "SMTOWN",
+      "source": "https://open.spotify.com/album/3lI3tUXxEtKmfCb1JPTYVi",
+      "type": "compilation",
+      "typeSource": "https://music.bugs.co.kr/album/8000358",
+      "catalogCount": 16,
+      "catalogCountSource": "https://open.spotify.com/album/3lI3tUXxEtKmfCb1JPTYVi",
+      "dateEvidence": "原发行来源：https://music.bugs.co.kr/album/8000358；Spotify本次READY完整有序曲目未提供独立发行日期。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/8000358"
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "typeVerification": "沿用对应来源版次标签；Spotify本次未独立返回发行分类。",
+      "dateSource": "https://music.bugs.co.kr/album/8000358",
+      "full": false,
+      "routeId": "e5ecaa3f7c10d7307d5e7",
+      "tracks": [
+        {
+          "title": "미쳐가나봐",
+          "credit": "KANGTA",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/1cs4wPaaKmzZrYuVkXaL5T",
+          "routeId": "tcf1b855e11f5feee1890",
+          "trackSourceEvidence": "https://open.spotify.com/album/3lI3tUXxEtKmfCb1JPTYVi"
+        },
+        {
+          "title": "Just One",
+          "credit": "Moon Hee Jun, KANGTA, Isak N Jiyeon",
+          "disc": 1,
+          "number": 10,
+          "url": "https://open.spotify.com/track/6RmadBWVvSctHDpce9UF1E",
+          "routeId": "tdb54cd377d2d279d475c",
+          "trackSourceEvidence": "https://open.spotify.com/album/3lI3tUXxEtKmfCb1JPTYVi"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-665aa79bbbce3f",
+        "routeId": "e6c77c468b2abdc8d0a8d",
+        "title": "2004 Summer Vacation in SMTOWN.com",
+        "source": "https://open.spotify.com/album/3lI3tUXxEtKmfCb1JPTYVi",
+        "catalogCount": 16
+      }
+    },
+    {
+      "title": "Girls' Generation",
+      "date": "2007-11-01",
+      "type": "album",
+      "credit": "Girls’ Generation",
+      "source": "https://open.spotify.com/album/2U1BPwhkzHt05OFugiSB3g",
+      "typeSource": "https://music.bugs.co.kr/artist/80026432/albums",
+      "additionalSource": "https://music.bugs.co.kr/artist/80026432/albums",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731111b7562b4b46870d27f98b",
+        "source": "https://open.spotify.com/album/2U1BPwhkzHt05OFugiSB3g",
+        "w": 640,
+        "h": 640,
+        "title": "Girls' Generation",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+      },
+      "catalogCount": 11,
+      "catalogCountSource": "https://open.spotify.com/album/2U1BPwhkzHt05OFugiSB3g",
+      "full": false,
+      "routeId": "efcac74d6110ea5dba479",
+      "tracks": [
+        {
+          "title": "7989 (KANGTA & TAEYEON)",
+          "credit": "Girls' Generation, KANGTA, TAEYEON",
+          "disc": 1,
+          "number": 9,
+          "url": "https://open.spotify.com/track/3oFUrTsSshYJMCClIBMfiU",
+          "routeId": "t58e5f5fc207bcc06bcb1",
+          "trackSource": "https://open.spotify.com/album/2U1BPwhkzHt05OFugiSB3g",
+          "trackSourceEvidence": "https://open.spotify.com/album/2U1BPwhkzHt05OFugiSB3g"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "girls-generation",
+        "routeId": "ecd181dd2445276b6a1c7",
+        "title": "Girls' Generation",
+        "source": "https://open.spotify.com/album/2U1BPwhkzHt05OFugiSB3g",
+        "catalogCount": 11
+      }
+    },
+    {
+      "title": "2022 Winter SMTOWN : SMCU PALACE",
+      "date": "2022-12-26",
+      "type": "compilation",
+      "credit": "SMTOWN",
+      "source": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw",
+      "typeSource": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw",
+      "catalogCount": 10,
+      "catalogCountSource": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f184dfda8eaeac06fff5e14e",
+        "source": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw",
+        "w": 640,
+        "h": 640,
+        "title": "2022 Winter SMTOWN : SMCU PALACE",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+      },
+      "full": false,
+      "routeId": "eda80f553e186756448ad",
+      "tracks": [
+        {
+          "title": "The Cure",
+          "credit": "KANGTA, BoA, U-KNOW, LEETEUK, TAEYEON, ONEW, SUHO, IRENE, TAEYONG, Mark Lee, KUN, KARINA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/4fzm0dCKiZm6T1yWIkPUiO",
+          "routeId": "t549640dd713c7c296f22",
+          "trackSourceEvidence": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw"
+        },
+        {
+          "title": "Happier",
+          "credit": "KANGTA, YESUNG, SUHO, TAEIL, RENJUN",
+          "disc": 1,
+          "number": 9,
+          "url": "https://open.spotify.com/track/7vqXomPPC8z6VexoO6hWEY",
+          "routeId": "t1e243ba55251ea1c9861",
+          "trackSourceEvidence": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw"
+        }
+      ],
+      "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-faa1a19752e858",
+        "routeId": "eca307cc0d98339d425d9",
+        "title": "2022 Winter SMTOWN : SMCU PALACE",
+        "source": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw",
+        "catalogCount": 10
       }
     }
   ],

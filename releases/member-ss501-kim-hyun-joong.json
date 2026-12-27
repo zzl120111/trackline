@@ -707,7 +707,15 @@
           "number": 1,
           "url": "https://music.apple.com/jp/album/kiss-kiss-japanese-version/1444617964?i=1444617968&uo=4",
           "trackId": 1444617968,
-          "routeId": "t3e5a2f9c27f0e6f5ea96"
+          "routeId": "t3e5a2f9c27f0e6f5ea96",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/kiss-kiss-japanese-version/1444617964?i=1444617968&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Lucky Guy (JAPANESE VERSION)",
@@ -716,7 +724,15 @@
           "number": 2,
           "url": "https://music.apple.com/jp/album/lucky-guy-japanese-version/1444617964?i=1444618215&uo=4",
           "trackId": 1444618215,
-          "routeId": "tab125ac20316db182009"
+          "routeId": "tab125ac20316db182009",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/lucky-guy-japanese-version/1444617964?i=1444618215&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "BREAK DOWN (feat. DOUBLE K) [JAPANESE VERSION]",
@@ -725,7 +741,15 @@
           "number": 3,
           "url": "https://music.apple.com/jp/album/break-down-feat-double-k-japanese-version/1444617964?i=1444618216&uo=4",
           "trackId": 1444618216,
-          "routeId": "tc421cf3213ea31d0d02d"
+          "routeId": "tc421cf3213ea31d0d02d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/break-down-feat-double-k-japanese-version/1444617964?i=1444618216&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "ほほえみのちから",
@@ -743,7 +767,18 @@
           "number": 5,
           "url": "https://music.apple.com/jp/album/kiss-kiss-japanese-version-instrumental/1444617964?i=1444618223&uo=4",
           "trackId": 1444618223,
-          "routeId": "t466995d178814b702898"
+          "routeId": "t466995d178814b702898",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/kiss-kiss-japanese-version-instrumental/1444617964?i=1444618223&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/kiss-kiss-japanese-version-instrumental/1444617964?i=1444618223&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Lucky Guy (JAPANESE VERSION / Instrumental)",
@@ -752,7 +787,18 @@
           "number": 6,
           "url": "https://music.apple.com/jp/album/lucky-guy-japanese-version-instrumental/1444617964?i=1444618224&uo=4",
           "trackId": 1444618224,
-          "routeId": "tc3117bbd688d98730d98"
+          "routeId": "tc3117bbd688d98730d98",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/lucky-guy-japanese-version-instrumental/1444617964?i=1444618224&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/lucky-guy-japanese-version-instrumental/1444617964?i=1444618224&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "BREAK DOWN (feat. DOUBLE K) [JAPANESE VERSION / Instrumental]",
@@ -761,7 +807,18 @@
           "number": 7,
           "url": "https://music.apple.com/jp/album/break-down-feat-double-k-japanese-version-instrumental/1444617964?i=1444618227&uo=4",
           "trackId": 1444618227,
-          "routeId": "t173b471de42d36d5f921"
+          "routeId": "t173b471de42d36d5f921",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/break-down-feat-double-k-japanese-version-instrumental/1444617964?i=1444618227&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/break-down-feat-double-k-japanese-version-instrumental/1444617964?i=1444618227&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "e3ee9fe3e900e70d84cbf",
@@ -772,12 +829,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c2/e0/b6/c2e0b652-325e-5a3d-5b95-9a03cfafedf7/00600406162700.rgb.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/jp/album/kiss-kiss-lucky-guy/1444617964?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c2/e0/b6/c2e0b652-325e-5a3d-5b95-9a03cfafedf7/00600406162700.rgb.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Kiss Kiss / Lucky Guy",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/jp/album/kiss-kiss-lucky-guy/1444617964?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -798,7 +855,15 @@
           "number": 1,
           "url": "https://music.apple.com/us/album/kiss-kiss-japanese-version/1445305249?i=1445305263&uo=4",
           "trackId": 1445305263,
-          "routeId": "t55073f67f79984c6476d"
+          "routeId": "t55073f67f79984c6476d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/kiss-kiss-japanese-version/1445305249?i=1445305263&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Lucky Guy (Japanese Version)",
@@ -807,7 +872,15 @@
           "number": 2,
           "url": "https://music.apple.com/us/album/lucky-guy-japanese-version/1445305249?i=1445305397&uo=4",
           "trackId": 1445305397,
-          "routeId": "t5058c5062139b5c716c7"
+          "routeId": "t5058c5062139b5c716c7",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/lucky-guy-japanese-version/1445305249?i=1445305397&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Break Down (feat. Double K) [Japanese Version]",
@@ -816,7 +889,15 @@
           "number": 3,
           "url": "https://music.apple.com/us/album/break-down-feat-double-k-japanese-version/1445305249?i=1445305400&uo=4",
           "trackId": 1445305400,
-          "routeId": "tb91c5de2d3d50047ba6e"
+          "routeId": "tb91c5de2d3d50047ba6e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/break-down-feat-double-k-japanese-version/1445305249?i=1445305400&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Kiss Kiss (Japanese Version - Instrumental)",
@@ -825,7 +906,18 @@
           "number": 4,
           "url": "https://music.apple.com/us/album/kiss-kiss-japanese-version-instrumental/1445305249?i=1445305404&uo=4",
           "trackId": 1445305404,
-          "routeId": "tbe07587e59cbe18da3e8"
+          "routeId": "tbe07587e59cbe18da3e8",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/kiss-kiss-japanese-version-instrumental/1445305249?i=1445305404&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/kiss-kiss-japanese-version-instrumental/1445305249?i=1445305404&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Lucky Guy (Japanese Version - Instrumental)",
@@ -834,7 +926,18 @@
           "number": 5,
           "url": "https://music.apple.com/us/album/lucky-guy-japanese-version-instrumental/1445305249?i=1445305409&uo=4",
           "trackId": 1445305409,
-          "routeId": "ta36e4688ab7a16a7b864"
+          "routeId": "ta36e4688ab7a16a7b864",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/lucky-guy-japanese-version-instrumental/1445305249?i=1445305409&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/lucky-guy-japanese-version-instrumental/1445305249?i=1445305409&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Break Down (feat. Double K) [Japanese Version - Instrumental]",
@@ -843,7 +946,18 @@
           "number": 6,
           "url": "https://music.apple.com/us/album/break-down-feat-double-k-japanese-version-instrumental/1445305249?i=1445305413&uo=4",
           "trackId": 1445305413,
-          "routeId": "t6d1e43c71df11780e746"
+          "routeId": "t6d1e43c71df11780e746",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/break-down-feat-double-k-japanese-version-instrumental/1445305249?i=1445305413&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/break-down-feat-double-k-japanese-version-instrumental/1445305249?i=1445305413&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "e642d51307cee55fc0df7",
@@ -854,12 +968,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/19/53/74/19537479-3965-d27f-27aa-3e7500ffa0d2/00600406174659.rgb.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/kiss-kiss-lucky-guy-ep/1445305249?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/19/53/74/19537479-3965-d27f-27aa-3e7500ffa0d2/00600406174659.rgb.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Kiss Kiss / Lucky Guy - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/kiss-kiss-lucky-guy-ep/1445305249?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -898,7 +1012,15 @@
           "number": 3,
           "url": "https://music.apple.com/us/album/u-japanese-version/1443081294?i=1443081686&uo=4",
           "trackId": 1443081686,
-          "routeId": "t281708201725744dc59d"
+          "routeId": "t281708201725744dc59d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/u-japanese-version/1443081294?i=1443081686&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Kiss Kiss (Japanese Version)",
@@ -907,7 +1029,15 @@
           "number": 4,
           "url": "https://music.apple.com/us/album/kiss-kiss-japanese-version/1443081294?i=1443081798&uo=4",
           "trackId": 1443081798,
-          "routeId": "t2dc3024988b167095310"
+          "routeId": "t2dc3024988b167095310",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/kiss-kiss-japanese-version/1443081294?i=1443081798&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "I'm Yours",
@@ -934,7 +1064,15 @@
           "number": 7,
           "url": "https://music.apple.com/us/album/bokuwa-kimino-mono-japanese-version/1443081294?i=1443082025&uo=4",
           "trackId": 1443082025,
-          "routeId": "t49a43697aeca02ec1734"
+          "routeId": "t49a43697aeca02ec1734",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/bokuwa-kimino-mono-japanese-version/1443081294?i=1443082025&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Marry Me (Japanese Version)",
@@ -943,7 +1081,15 @@
           "number": 8,
           "url": "https://music.apple.com/us/album/marry-me-japanese-version/1443081294?i=1443082155&uo=4",
           "trackId": 1443082155,
-          "routeId": "t05597230b4c2e513ccba"
+          "routeId": "t05597230b4c2e513ccba",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/marry-me-japanese-version/1443081294?i=1443082155&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Lucky Guy (Japanese Version)",
@@ -952,7 +1098,15 @@
           "number": 9,
           "url": "https://music.apple.com/us/album/lucky-guy-japanese-version/1443081294?i=1443082164&uo=4",
           "trackId": 1443082164,
-          "routeId": "t8934a97f0d71c07a25b9"
+          "routeId": "t8934a97f0d71c07a25b9",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/lucky-guy-japanese-version/1443081294?i=1443082164&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Break Down (feat. Double K) [Japanese Version]",
@@ -961,7 +1115,15 @@
           "number": 10,
           "url": "https://music.apple.com/us/album/break-down-feat-double-k-japanese-version/1443081294?i=1443082171&uo=4",
           "trackId": 1443082171,
-          "routeId": "t49ae620f5ec003c43395"
+          "routeId": "t49ae620f5ec003c43395",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/break-down-feat-double-k-japanese-version/1443081294?i=1443082171&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Heat",
@@ -979,7 +1141,18 @@
           "number": 12,
           "url": "https://music.apple.com/us/album/your-story-instrumental/1443081294?i=1443082397&uo=4",
           "trackId": 1443082397,
-          "routeId": "t1bc0cb79c04855b5fca5"
+          "routeId": "t1bc0cb79c04855b5fca5",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/your-story-instrumental/1443081294?i=1443082397&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/your-story-instrumental/1443081294?i=1443082397&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Save Today (Instrumental)",
@@ -988,7 +1161,18 @@
           "number": 13,
           "url": "https://music.apple.com/us/album/save-today-instrumental/1443081294?i=1443082403&uo=4",
           "trackId": 1443082403,
-          "routeId": "tda16fb64681a3a290b85"
+          "routeId": "tda16fb64681a3a290b85",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/save-today-instrumental/1443081294?i=1443082403&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/save-today-instrumental/1443081294?i=1443082403&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "I'm Yours (Instrumental)",
@@ -997,7 +1181,18 @@
           "number": 14,
           "url": "https://music.apple.com/us/album/im-yours-instrumental/1443081294?i=1443082409&uo=4",
           "trackId": 1443082409,
-          "routeId": "ta719b93f0b980065e083"
+          "routeId": "ta719b93f0b980065e083",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/im-yours-instrumental/1443081294?i=1443082409&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/im-yours-instrumental/1443081294?i=1443082409&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "e06ef641bb9e9024342da",
@@ -1008,12 +1203,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/dd/1d/69/dd1d697e-4971-8c02-5ca4-8d916681bff3/00600406261625.rgb.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/unlimited/1443081294?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/dd/1d/69/dd1d697e-4971-8c02-5ca4-8d916681bff3/00600406261625.rgb.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Unlimited",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/unlimited/1443081294?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -1218,7 +1413,18 @@
           "number": 4,
           "url": "https://music.apple.com/us/album/tonight-instrumental/1444609680?i=1444609920&uo=4",
           "trackId": 1444609920,
-          "routeId": "t85baae1cba5ca3813cc3"
+          "routeId": "t85baae1cba5ca3813cc3",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/tonight-instrumental/1444609680?i=1444609920&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/tonight-instrumental/1444609680?i=1444609920&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Cappuccino (Instrumental)",
@@ -1227,7 +1433,18 @@
           "number": 5,
           "url": "https://music.apple.com/us/album/cappuccino-instrumental/1444609680?i=1444609925&uo=4",
           "trackId": 1444609925,
-          "routeId": "t0a919d5b4eaaf4422b74"
+          "routeId": "t0a919d5b4eaaf4422b74",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/cappuccino-instrumental/1444609680?i=1444609925&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/cappuccino-instrumental/1444609680?i=1444609925&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Kimi Dake Wo Kesenakute (Instrumental)",
@@ -1236,7 +1453,18 @@
           "number": 6,
           "url": "https://music.apple.com/us/album/kimi-dake-wo-kesenakute-instrumental/1444609680?i=1444609926&uo=4",
           "trackId": 1444609926,
-          "routeId": "t0d7b649e41ba42cae646"
+          "routeId": "t0d7b649e41ba42cae646",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/kimi-dake-wo-kesenakute-instrumental/1444609680?i=1444609926&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/kimi-dake-wo-kesenakute-instrumental/1444609680?i=1444609926&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "e168abf848ca8b3cb07b2",
@@ -1247,12 +1475,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0f/d0/6e/0fd06eab-e41d-d39e-f169-f06455b62ce2/00600406314215.rgb.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/tonight-ep/1444609680?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0f/d0/6e/0fd06eab-e41d-d39e-f169-f06455b62ce2/00600406314215.rgb.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Tonight - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/tonight-ep/1444609680?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -1578,7 +1806,18 @@
           "number": 4,
           "url": "https://music.apple.com/jp/album/hot-sun-instrumental/1445315725?i=1445316073&uo=4",
           "trackId": 1445316073,
-          "routeId": "tf6f398233db6efe97361"
+          "routeId": "tf6f398233db6efe97361",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/hot-sun-instrumental/1445315725?i=1445316073&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/hot-sun-instrumental/1445315725?i=1445316073&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "TIMING (feat. SKY-HI) ‐Instrumental",
@@ -1587,7 +1826,18 @@
           "number": 5,
           "url": "https://music.apple.com/jp/album/timing-feat-sky-hi-instrumental/1445315725?i=1445316076&uo=4",
           "trackId": 1445316076,
-          "routeId": "taccfa7a42feba1282161"
+          "routeId": "taccfa7a42feba1282161",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/timing-feat-sky-hi-instrumental/1445315725?i=1445316076&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/timing-feat-sky-hi-instrumental/1445315725?i=1445316076&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "B.I.N.G.O (Instrumental)",
@@ -1596,7 +1846,18 @@
           "number": 6,
           "url": "https://music.apple.com/jp/album/b-i-n-g-o-instrumental/1445315725?i=1445316080&uo=4",
           "trackId": 1445316080,
-          "routeId": "tfa12278bec96d90caea5"
+          "routeId": "tfa12278bec96d90caea5",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/b-i-n-g-o-instrumental/1445315725?i=1445316080&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/b-i-n-g-o-instrumental/1445315725?i=1445316080&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "ec22a98f1a263f659e990",
@@ -1607,12 +1868,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fd/2a/ea/fd2aead5-e5b3-e423-ace4-5ba1333206ef/00600406474377.rgb.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/jp/album/hot-sun-limited-edition-type-d-ep/1445315725?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fd/2a/ea/fd2aead5-e5b3-e423-ace4-5ba1333206ef/00600406474377.rgb.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Hot Sun (Limited Edition Type D) - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/jp/album/hot-sun-limited-edition-type-d-ep/1445315725?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -1724,7 +1985,18 @@
           "number": 4,
           "url": "https://music.apple.com/jp/album/hot-sun-instrumental/1445309423?i=1445309434&uo=4",
           "trackId": 1445309434,
-          "routeId": "te1f304651a697406562b"
+          "routeId": "te1f304651a697406562b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/hot-sun-instrumental/1445309423?i=1445309434&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/hot-sun-instrumental/1445309423?i=1445309434&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "TIMING (feat. SKY-HI) ‐Instrumental",
@@ -1733,7 +2005,18 @@
           "number": 5,
           "url": "https://music.apple.com/jp/album/timing-feat-sky-hi-instrumental/1445309423?i=1445309436&uo=4",
           "trackId": 1445309436,
-          "routeId": "tc77cf9266b33aec4983e"
+          "routeId": "tc77cf9266b33aec4983e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/timing-feat-sky-hi-instrumental/1445309423?i=1445309436&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/timing-feat-sky-hi-instrumental/1445309423?i=1445309436&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Good-Bye (Instrumental)",
@@ -1742,7 +2025,18 @@
           "number": 6,
           "url": "https://music.apple.com/jp/album/good-bye-instrumental/1445309423?i=1445309438&uo=4",
           "trackId": 1445309438,
-          "routeId": "t2bd9dc8a58655cf96aef"
+          "routeId": "t2bd9dc8a58655cf96aef",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/good-bye-instrumental/1445309423?i=1445309438&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/good-bye-instrumental/1445309423?i=1445309438&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "e928dc04cd6badd95adfc",
@@ -1916,7 +2210,15 @@
           "number": 3,
           "url": "https://music.apple.com/us/album/gentleman-japanese-version/1443273754?i=1443274020&uo=4",
           "trackId": 1443274020,
-          "routeId": "t69bdaef099f43b6dca12"
+          "routeId": "t69bdaef099f43b6dca12",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/gentleman-japanese-version/1443273754?i=1443274020&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Tsutaetai Kotoba (Japanese Version)",
@@ -1925,7 +2227,15 @@
           "number": 4,
           "url": "https://music.apple.com/us/album/tsutaetai-kotoba-japanese-version/1443273754?i=1443274211&uo=4",
           "trackId": 1443274211,
-          "routeId": "tf8119cbd292fa4743aa1"
+          "routeId": "tf8119cbd292fa4743aa1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/tsutaetai-kotoba-japanese-version/1443273754?i=1443274211&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Imademo",
@@ -1970,7 +2280,15 @@
           "number": 9,
           "url": "https://music.apple.com/us/album/beauty-beauty-japanese-version/1443273754?i=1443274512&uo=4",
           "trackId": 1443274512,
-          "routeId": "t73054c2d76be84d2bb06"
+          "routeId": "t73054c2d76be84d2bb06",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/beauty-beauty-japanese-version/1443273754?i=1443274512&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Nothing On You (feat. Hanhae) [Japanese Version]",
@@ -1979,7 +2297,15 @@
           "number": 10,
           "url": "https://music.apple.com/us/album/nothing-on-you-feat-hanhae-japanese-version/1443273754?i=1443274519&uo=4",
           "trackId": 1443274519,
-          "routeId": "tfe3568b19744d506243d"
+          "routeId": "tfe3568b19744d506243d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/nothing-on-you-feat-hanhae-japanese-version/1443273754?i=1443274519&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "B.I.N.G.O",
@@ -2008,12 +2334,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f5/18/a8/f518a86a-975d-6c21-7862-2a6d8d9b8e68/00600406566546.rgb.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/imademo/1443273754?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f5/18/a8/f518a86a-975d-6c21-7862-2a6d8d9b8e68/00600406566546.rgb.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Imademo",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/imademo/1443273754?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {
@@ -2043,7 +2369,15 @@
           "number": 2,
           "url": "https://music.apple.com/jp/album/kiss-kiss-japanese-version/1442606589?i=1442607037&uo=4",
           "trackId": 1442607037,
-          "routeId": "t4ee317252f447103e78f"
+          "routeId": "t4ee317252f447103e78f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/kiss-kiss-japanese-version/1442606589?i=1442607037&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Let's Party (JAPANESE VERSION)",
@@ -2052,7 +2386,15 @@
           "number": 3,
           "url": "https://music.apple.com/jp/album/lets-party-japanese-version/1442606589?i=1442607080&uo=4",
           "trackId": 1442607080,
-          "routeId": "tfa1a132850beb6071bc6"
+          "routeId": "tfa1a132850beb6071bc6",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/lets-party-japanese-version/1442606589?i=1442607080&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "TIMING (feat. SKY-HI)",
@@ -2070,7 +2412,15 @@
           "number": 5,
           "url": "https://music.apple.com/jp/album/lucky-guy-japanese-version/1442606589?i=1442607099&uo=4",
           "trackId": 1442607099,
-          "routeId": "tb8d9f2fe6247a6b3dd7f"
+          "routeId": "tb8d9f2fe6247a6b3dd7f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/lucky-guy-japanese-version/1442606589?i=1442607099&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "TONIGHT",
@@ -2106,7 +2456,15 @@
           "number": 9,
           "url": "https://music.apple.com/jp/album/u-japanese-version/1442606589?i=1442607187&uo=4",
           "trackId": 1442607187,
-          "routeId": "t1d0e0feaed70f4baeb01"
+          "routeId": "t1d0e0feaed70f4baeb01",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/u-japanese-version/1442606589?i=1442607187&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "君だけを消せなくて",
@@ -2124,7 +2482,15 @@
           "number": 11,
           "url": "https://music.apple.com/jp/album/break-down-feat-double-k-japanese-version/1442606589?i=1442607388&uo=4",
           "trackId": 1442607388,
-          "routeId": "tdd5c6317e191ef9da709"
+          "routeId": "tdd5c6317e191ef9da709",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/break-down-feat-double-k-japanese-version/1442606589?i=1442607388&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "HOT SUN",
@@ -2169,7 +2535,15 @@
           "number": 1,
           "url": "https://music.apple.com/jp/album/%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E8%A8%80%E8%91%89-japanese-version/1442606589?i=1442607550&uo=4",
           "trackId": 1442607550,
-          "routeId": "t5806e0593079da7f34db"
+          "routeId": "t5806e0593079da7f34db",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E8%A8%80%E8%91%89-japanese-version/1442606589?i=1442607550&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Beauty Beauty (JAPANESE VERSION)",
@@ -2178,7 +2552,15 @@
           "number": 2,
           "url": "https://music.apple.com/jp/album/beauty-beauty-japanese-version/1442606589?i=1442607772&uo=4",
           "trackId": 1442607772,
-          "routeId": "t94f6d7ae5e3f463a8338"
+          "routeId": "t94f6d7ae5e3f463a8338",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/beauty-beauty-japanese-version/1442606589?i=1442607772&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "僕は君のもの (JAPANESE VERSION)",
@@ -2187,7 +2569,15 @@
           "number": 3,
           "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AF%E5%90%9B%E3%81%AE%E3%82%82%E3%81%AE-japanese-version/1442606589?i=1442607780&uo=4",
           "trackId": 1442607780,
-          "routeId": "t2b6d1767e67368af914c"
+          "routeId": "t2b6d1767e67368af914c",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AF%E5%90%9B%E3%81%AE%E3%82%82%E3%81%AE-japanese-version/1442606589?i=1442607780&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "I'm Yours",
@@ -2205,7 +2595,15 @@
           "number": 5,
           "url": "https://music.apple.com/jp/album/nothing-on-you-feat-hanhae-japanese-version/1442606589?i=1442607893&uo=4",
           "trackId": 1442607893,
-          "routeId": "tdc1511c4c555ff4d50a5"
+          "routeId": "tdc1511c4c555ff4d50a5",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/nothing-on-you-feat-hanhae-japanese-version/1442606589?i=1442607893&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Cappuccino",
@@ -2259,7 +2657,15 @@
           "number": 11,
           "url": "https://music.apple.com/jp/album/gentleman-japanese-version/1442606589?i=1442608236&uo=4",
           "trackId": 1442608236,
-          "routeId": "t7327c1b2e7f103fade7c"
+          "routeId": "t7327c1b2e7f103fade7c",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/gentleman-japanese-version/1442606589?i=1442608236&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Marry Me (JAPANESE VERSION)",
@@ -2268,7 +2674,15 @@
           "number": 12,
           "url": "https://music.apple.com/jp/album/marry-me-japanese-version/1442606589?i=1442608304&uo=4",
           "trackId": 1442608304,
-          "routeId": "tdf7d2beba4042450cea8"
+          "routeId": "tdf7d2beba4042450cea8",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/album/marry-me-japanese-version/1442606589?i=1442608304&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "ほほえみのちから",
@@ -2432,7 +2846,18 @@
           "number": 4,
           "url": "https://music.apple.com/jp/album/%E9%A2%A8%E8%BB%8A-re-wind-instrumental/1444297946?i=1444297955&uo=4",
           "trackId": 1444297955,
-          "routeId": "t170111f9ed5965edd3da"
+          "routeId": "t170111f9ed5965edd3da",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/%E9%A2%A8%E8%BB%8A-re-wind-instrumental/1444297946?i=1444297955&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/%E9%A2%A8%E8%BB%8A-re-wind-instrumental/1444297946?i=1444297955&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Stay here (Instrumental)",
@@ -2441,7 +2866,18 @@
           "number": 5,
           "url": "https://music.apple.com/jp/album/stay-here-instrumental/1444297946?i=1444297956&uo=4",
           "trackId": 1444297956,
-          "routeId": "tb44e34f2b416bafae27a"
+          "routeId": "tb44e34f2b416bafae27a",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/stay-here-instrumental/1444297946?i=1444297956&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/stay-here-instrumental/1444297946?i=1444297956&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Wake me up (Instrumental)",
@@ -2450,7 +2886,18 @@
           "number": 6,
           "url": "https://music.apple.com/jp/album/wake-me-up-instrumental/1444297946?i=1444297957&uo=4",
           "trackId": 1444297957,
-          "routeId": "t8cec9108c8c191685e2e"
+          "routeId": "t8cec9108c8c191685e2e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/wake-me-up-instrumental/1444297946?i=1444297957&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/wake-me-up-instrumental/1444297946?i=1444297957&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "edf3d8d47f62a424073da",
@@ -2461,12 +2908,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cc/cf/30/cccf3056-aca0-783d-21a7-509db70e9b7d/00602557697674.rgb.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/jp/album/kazaguruma-re-wind-ep/1444297946?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cc/cf/30/cccf3056-aca0-783d-21a7-509db70e9b7d/00602557697674.rgb.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "Kazaguruma - Re:wind - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/jp/album/kazaguruma-re-wind-ep/1444297946?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {

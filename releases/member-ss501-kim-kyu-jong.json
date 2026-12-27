@@ -1139,7 +1139,15 @@
           "number": 5,
           "url": "https://music.apple.com/us/album/simply-beautiful-english-version/6809655660?i=6809655676&uo=4",
           "trackId": 6809655676,
-          "routeId": "tbf8b7e9a6936292b41ca"
+          "routeId": "tbf8b7e9a6936292b41ca",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/simply-beautiful-english-version/6809655660?i=6809655676&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Simply Beautiful (Instrumental)",
@@ -1148,7 +1156,18 @@
           "number": 6,
           "url": "https://music.apple.com/us/album/simply-beautiful-instrumental/6809655660?i=6809655677&uo=4",
           "trackId": 6809655677,
-          "routeId": "t1183d6c7ce251f0dbe4f"
+          "routeId": "t1183d6c7ce251f0dbe4f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/simply-beautiful-instrumental/6809655660?i=6809655677&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/simply-beautiful-instrumental/6809655660?i=6809655677&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Simply Beautiful (Orchestral Version Instrumental)",
@@ -1157,7 +1176,18 @@
           "number": 7,
           "url": "https://music.apple.com/us/album/simply-beautiful-orchestral-version-instrumental/6809655660?i=6809655678&uo=4",
           "trackId": 6809655678,
-          "routeId": "t4169fb6c50a3d7e46dbd"
+          "routeId": "t4169fb6c50a3d7e46dbd",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/simply-beautiful-orchestral-version-instrumental/6809655660?i=6809655678&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/simply-beautiful-orchestral-version-instrumental/6809655660?i=6809655678&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "routeId": "ea59199cb8a55b8b67e6d",
@@ -1168,12 +1198,12 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/04/56/190456b4-83b5-047d-a45c-2ebfd72a4aab/8800366471276.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/simply-beautiful/6809655660?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/04/56/190456b4-83b5-047d-a45c-2ebfd72a4aab/8800366471276.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "title": "SIMPLY BEAUTIFUL",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "source": "https://music.apple.com/us/album/simply-beautiful/6809655660?uo=4",
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
       }
     },
     {

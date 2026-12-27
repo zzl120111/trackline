@@ -35,7 +35,16 @@
           "durationMs": 270973,
           "routeId": "t5f24d2b6febc98e88c62"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737f336c59890b431d9f36c2f5",
+        "source": "https://open.spotify.com/album/4hXzerWbH8neY7UkYxfTMD",
+        "title": "U-KISS solo&unit ALBUM",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "LINK",
@@ -97,7 +106,16 @@
           "durationMs": 233555,
           "routeId": "ta945797b2bc39916bc51"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273412f233c414e4c47b722794b",
+        "source": "https://open.spotify.com/album/0HAnyxMIQqrTZk6retcOPF",
+        "title": "LINK",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      }
     },
     {
       "title": "Glory - Single",
@@ -332,7 +350,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.apple.com/us/song/1797779104",
-          "routeId": "tb80c7297d09aa50f5c9e"
+          "routeId": "tb80c7297d09aa50f5c9e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/ridiculous-love-instrumental/1797779096?i=1797779104&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/ridiculous-love-instrumental/1797779096?i=1797779104&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Another Beginning (Instrumental)",
@@ -340,7 +369,18 @@
           "disc": 1,
           "number": 5,
           "url": "https://music.apple.com/us/song/1797779105",
-          "routeId": "td1eac381a47be48e865b"
+          "routeId": "td1eac381a47be48e865b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/another-beginning-instrumental/1797779096?i=1797779105&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/another-beginning-instrumental/1797779096?i=1797779105&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music同一艺人ID，并按同一专辑ID及来源曲位核对；个人音乐目录仍非全生涯。",

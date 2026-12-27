@@ -179,8 +179,13 @@
           "credit": "SUPER JUNIOR",
           "disc": 1,
           "number": 11,
-          "url": "https://music.apple.com/us/album/around-30s-sung-by-kangin-live/1056494486",
-          "routeId": "t63004d99742761a053fc"
+          "url": "https://music.apple.com/us/album/around-30s-sung-by-kangin-live/1056494486?i=1056494572",
+          "routeId": "t63004d99742761a053fc",
+          "trackSourceEvidence": "https://music.apple.com/us/album/1056494486",
+          "sourceLinkNote": "iTunes metadata collection 1056494486, track 1056494572, 2015-11-06, 31 audio tracks, disc 1 track 11; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/around-30s-sung-by-kangin-live/1056494486"
+          ]
         }
       ],
       "editionNote": "正式母版曲目名称明确标注Sung by及成员姓名；只呈现本人署名录音，非全团曲目。",
@@ -316,6 +321,49 @@
       ],
       "additionalSource": "https://open.spotify.com/album/5b4hZAKQlfAAfSq9YJI90P",
       "routeId": "e453be4411259cf01f2bb"
+    },
+    {
+      "title": "Super Show 2 (Live)",
+      "date": "2009-12-10",
+      "type": "live",
+      "source": "https://music.apple.com/us/album/854888529",
+      "typeSource": "https://music.apple.com/us/album/854888529",
+      "credit": "SUPER JUNIOR",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/ab/c3/f8abc325-4e39-f4b3-2ab3-3a60ebce58cc/asset.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/854888529",
+        "w": 100,
+        "h": 100,
+        "title": "Super Show 2 (Live)"
+      },
+      "catalogCount": 39,
+      "catalogCountSource": "https://music.apple.com/us/album/super-show-2-live/854888529?uo=4",
+      "full": false,
+      "routeId": "e19d1c9d037bdf7ae72cf",
+      "tracks": [
+        {
+          "title": "Dances with DOC + Run to You (Live)",
+          "credit": "KANGIN",
+          "disc": 1,
+          "number": 18,
+          "url": "https://music.apple.com/us/album/dances-with-doc-run-to-you-live/854888529?i=854888561",
+          "routeId": "t82c078c5e164ee284887",
+          "trackSourceEvidence": "https://music.apple.com/us/album/854888529",
+          "sourceLinkNote": "iTunes metadata collection 854888529, track 854888561, 2009-12-10, 39 audio tracks, disc 1 track 18; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/dances-with-doc-run-to-you-live/854888529"
+          ]
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "super-junior",
+        "routeId": "e8a912d24019bd4f02a30",
+        "title": "Super Show 2 (Live)",
+        "source": "https://music.apple.com/us/album/854888529",
+        "catalogCount": 39
+      }
     }
   ],
   "routeHistory": []

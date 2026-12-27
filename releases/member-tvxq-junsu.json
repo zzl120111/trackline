@@ -549,7 +549,18 @@
           "trackId": 552309671,
           "disc": 1,
           "number": 3,
-          "routeId": "t21368973c1e0ee2607ee"
+          "routeId": "t21368973c1e0ee2607ee",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/uncommitted-instrumental/552309641?i=552309671&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/uncommitted-instrumental/552309641?i=552309671&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Tarantallegra (feat. Flowsik) [Oriental Version] [Instrumental]",
@@ -558,7 +569,18 @@
           "trackId": 552309672,
           "disc": 1,
           "number": 4,
-          "routeId": "t40a5b3300f250e7505a6"
+          "routeId": "t40a5b3300f250e7505a6",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/tarantallegra-feat-flowsik-oriental-version-instrumental/552309641?i=552309672&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/tarantallegra-feat-flowsik-oriental-version-instrumental/552309641?i=552309672&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",
@@ -2851,7 +2873,15 @@
           "trackId": 1703681935,
           "disc": 1,
           "number": 1,
-          "routeId": "t431166baff8d84cac3b6"
+          "routeId": "t431166baff8d84cac3b6",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/red-diamond-korean-version/1703681934?i=1703681935&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Red Diamond (Japanese Version)",
@@ -2860,7 +2890,15 @@
           "trackId": 1703681936,
           "disc": 1,
           "number": 2,
-          "routeId": "t1e06a9b36bc20a657cee"
+          "routeId": "t1e06a9b36bc20a657cee",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/red-diamond-japanese-version/1703681934?i=1703681936&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         },
         {
           "title": "Red Diamond (Inst.)",
@@ -2869,7 +2907,18 @@
           "trackId": 1703681937,
           "disc": 1,
           "number": 3,
-          "routeId": "td4cf95b3aa59b1563359"
+          "routeId": "td4cf95b3aa59b1563359",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/red-diamond-inst/1703681934?i=1703681937&uo=4",
+            "note": "Apple正式曲目表明确标为伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/red-diamond-inst/1703681934?i=1703681937&uo=4",
+            "note": "Apple同一精确发行的正式曲位、题名、署名逐一比对通过；录音名明确标示伴奏或语言版。"
+          }
         }
       ],
       "editionNote": "Apple Music 该版数字上架日期；不等于演出或实体首发日期，仅录本人有明确署名的音轨。",
@@ -3141,6 +3190,154 @@
         "h": 100,
         "title": "GRAVITY",
         "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+      }
+    },
+    {
+      "title": "If...!? / Rainy Night (JUNSU from 東方神起)",
+      "date": "2008-03-05",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/274645237",
+      "typeSource": "https://music.apple.com/us/album/274645237",
+      "credit": "TVXQ!",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b8/3c/45/mzi.dozsdgmp.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/274645237",
+        "w": 100,
+        "h": 100,
+        "title": "If...!? / Rainy Night (JUNSU from 東方神起)"
+      },
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/if-rainy-night-junsu-from-%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7-single/274645237?uo=4",
+      "full": false,
+      "routeId": "e78e8d090df126948f399",
+      "tracks": [
+        {
+          "title": "Rainy Night",
+          "credit": "XIA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/rainy-night/274645237?i=274645680",
+          "routeId": "ted6372a54cb50d7981a6",
+          "trackSourceEvidence": "https://music.apple.com/us/album/274645237",
+          "sourceLinkNote": "iTunes metadata collection 274645237, track 274645680, 2008-03-05, 2 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/rainy-night/274645237"
+          ]
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "tvxq",
+        "routeId": "e998c5b84dbe6593b992d",
+        "title": "If...!? / Rainy Night (JUNSU from 東方神起)",
+        "source": "https://music.apple.com/us/album/274645237",
+        "catalogCount": 2
+      }
+    },
+    {
+      "title": "BREAK OUT!",
+      "date": "2010-01-27",
+      "type": "ep",
+      "source": "https://music.apple.com/us/album/350123008",
+      "typeSource": "https://music.apple.com/us/album/350123008",
+      "credit": "TVXQ!",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e4/46/6f/mzi.uadxjgns.jpg/600x600bb.jpg",
+        "title": "BREAK OUT! - EP",
+        "source": "https://music.apple.com/us/album/break-out-ep/350123008?uo=4",
+        "w": 600,
+        "h": 600,
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+      },
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.apple.com/us/album/break-out-ep/350123008?uo=4",
+      "full": false,
+      "routeId": "ee5c6d3a1d40c429bc2e7",
+      "tracks": [
+        {
+          "title": "XIAHTIC",
+          "credit": "XIA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/xiahtic/350123008?i=350123284",
+          "routeId": "teeb4d9fa1ec42e69fecc",
+          "trackSourceEvidence": "https://music.apple.com/us/album/350123008",
+          "sourceLinkNote": "iTunes metadata collection 350123008, track 350123284, 2010-01-27, 5 audio tracks, disc 1 track 2; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/xiahtic/350123008"
+          ]
+        },
+        {
+          "title": "XIAHTIC (Less Vocal)",
+          "credit": "XIA",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.apple.com/us/album/xiahtic-less-vocal/350123008?i=350123580",
+          "routeId": "t067a317f9b3cf890e610",
+          "trackSourceEvidence": "https://music.apple.com/us/album/350123008",
+          "sourceLinkNote": "iTunes metadata collection 350123008, track 350123580, 2010-01-27, 5 audio tracks, disc 1 track 5; exact title and credited artist.",
+          "alternateSources": [
+            "https://music.apple.com/us/album/xiahtic-less-vocal/350123008"
+          ]
+        }
+      ],
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
+      "fullEditionLink": {
+        "artist": "tvxq",
+        "routeId": "e337837757d7c8a767cf2",
+        "title": "BREAK OUT!",
+        "source": "https://music.apple.com/us/album/350123008",
+        "catalogCount": 5
+      }
+    },
+    {
+      "title": "Watcha Original <DOUBLE TROUBLE> EPISODE.3 SEXY 'Coming of age ceremony' - Single",
+      "type": "single",
+      "credit": "HYOLYN & XIA",
+      "date": "2022-01-28",
+      "source": "https://music.apple.com/us/album/1607242796",
+      "rights": null,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/watcha-original-double-trouble-episode-3-sexy-coming/1607242796?uo=4",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e5/3f/50/e53f5057-5e5e-9611-d986-2ffbbd231f3d/8809856819925.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/watcha-original-double-trouble-episode-3-sexy-coming/1607242796?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "Watcha Original <DOUBLE TROUBLE> EPISODE.3 SEXY 'Coming of age ceremony' - Single",
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+      },
+      "full": true,
+      "routeId": "e33c9bf0e15dd7ed2cf9e",
+      "tracks": [
+        {
+          "title": "Coming of age ceremony",
+          "credit": "HYOLYN & XIA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1607242803",
+          "routeId": "t32569e9d9645dfd784cd"
+        },
+        {
+          "title": "Coming of age ceremony (Instrumental)",
+          "credit": "HYOLYN & XIA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1607243173",
+          "routeId": "t9af8d41d54cb3f0293c2"
+        }
+      ],
+      "typeSource": "https://music.apple.com/us/album/1607242796",
+      "editionNote": "已核来源完整母版的实际录音位置和明确个人署名。全部曲位均有个人或合作署名；并非默认复制团体作品。",
+      "fullEditionLink": {
+        "artist": "hyolyn",
+        "routeId": "e0fc3f89c697b5947ec4e",
+        "title": "Watcha Original <DOUBLE TROUBLE> EPISODE.3 SEXY 'Coming of age ceremony' - Single",
+        "source": "https://music.apple.com/us/album/1607242796",
+        "catalogCount": 2
       }
     }
   ],
