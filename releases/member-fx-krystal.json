@@ -127,7 +127,16 @@
           "durationMs": 248040,
           "routeId": "t17ebac142da164219f04"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735a58accf4805f4097859eeac",
+        "source": "https://open.spotify.com/album/7LVMjDwcyhVhDTHddKPjIs",
+        "w": 640,
+        "h": 640,
+        "title": "Electric Shock - The 2nd Mini Album",
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      }
     },
     {
       "title": "아름다운 그대에게 (SBS 수목드라마) OST 'Butterfly'",
@@ -394,6 +403,60 @@
         "title": "PWLT",
         "note": "精确发行ID原始封面实际解码；保留官方来源引用。"
       }
+    },
+    {
+      "title": "공부의 신 OST Part 2",
+      "date": "2010-01-25",
+      "type": "ost",
+      "credit": "Various Artists",
+      "source": "https://music.bugs.co.kr/album/215391",
+      "typeSource": "https://music.bugs.co.kr/album/215391",
+      "catalogCountSource": "https://music.bugs.co.kr/album/215391",
+      "catalogCount": 10,
+      "full": false,
+      "editionNote": "本视图只列实际参与或原发行署名相关的曲位；完整发行见来源母版。",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "날개를 펴고(feat. Luna, Krystal, Amber)",
+          "credit": "f(x); Luna, Krystal, Amber",
+          "url": "https://music.bugs.co.kr/track/1903099",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/215391",
+            "note": "发行来源明确的主打或曲目版本标注。"
+          },
+          "verifiedContributors": [
+            {
+              "id": "member-fx-krystal",
+              "name": "Krystal",
+              "role": "实际演唱／客席参与",
+              "source": "https://music.bugs.co.kr/track/1903099",
+              "identitySource": "https://music.bugs.co.kr/album/215391"
+            }
+          ],
+          "routeId": "t60c76711a47f7d91637a"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/album/215391",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-215391",
+        "routeId": "ea3897b4a2e51f250001c",
+        "title": "공부의 신 OST Part 2",
+        "source": "https://music.bugs.co.kr/album/215391",
+        "catalogCount": 10
+      },
+      "verifiedContributors": [
+        {
+          "id": "member-fx-krystal",
+          "name": "Krystal",
+          "role": "实际演唱／客席参与",
+          "source": "https://music.bugs.co.kr/track/1903099",
+          "identitySource": "https://music.bugs.co.kr/album/215391"
+        }
+      ],
+      "routeId": "ec946c9bd7b67e698e568"
     }
   ],
   "routeHistory": []
