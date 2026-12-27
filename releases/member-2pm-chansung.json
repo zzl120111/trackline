@@ -579,7 +579,12 @@
           "url": "https://music.apple.com/us/song/1737171564",
           "disc": 1,
           "number": 2,
-          "routeId": "t6310944dbda7fc3a9b3c"
+          "routeId": "t6310944dbda7fc3a9b3c",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1737171564",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Into the Fire (Instrumental)",
@@ -723,7 +728,18 @@
           "url": "https://music.apple.com/us/song/1835843702",
           "disc": 1,
           "number": 2,
-          "routeId": "t2955c8817d2dc6a86567"
+          "routeId": "t2955c8817d2dc6a86567",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1835843702",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1835843702",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/%E6%80%9D%E5%BF%B5%E6%88%92%E6%96%AD%E5%8F%8D%E5%BA%94-single/1835843700",
@@ -762,7 +778,18 @@
           "url": "https://music.apple.com/us/song/1838886961",
           "disc": 1,
           "number": 2,
-          "routeId": "t8d822fe6d67c2a5eea10"
+          "routeId": "t8d822fe6d67c2a5eea10",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1838886961",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1838886961",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/far-away-single/1838886959",

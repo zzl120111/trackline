@@ -158,7 +158,18 @@
           "url": "https://open.spotify.com/track/5pC0TG8gPVPYirP6pFJ3Zh",
           "disc": 1,
           "number": 4,
-          "routeId": "t215516f64eb66086ebff"
+          "routeId": "t215516f64eb66086ebff",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/5pC0TG8gPVPYirP6pFJ3Zh",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/5pC0TG8gPVPYirP6pFJ3Zh",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "rights": {
@@ -178,6 +189,52 @@
         "title": "UNFOLDING COLORS",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       }
+    },
+    {
+      "title": "5NALLY",
+      "date": "2020-02-13",
+      "type": "ep",
+      "source": "https://open.spotify.com/album/5FFZIyxJB33f3kgpCyDURC",
+      "typeSource": "https://music.apple.com/us/album/5nally-ep/1498715008",
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.apple.com/us/album/5nally-ep/1498715008",
+      "credit": "AB6IX",
+      "rights": {
+        "name": "℗ 2020 BRANDNEW MUSIC",
+        "source": "https://music.apple.com/us/album/5nally-ep/1498715008"
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e0338a30355e330e4164bf19",
+        "source": "https://open.spotify.com/album/5FFZIyxJB33f3kgpCyDURC",
+        "w": 640,
+        "h": 640,
+        "title": "5NALLY",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+      },
+      "full": false,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://open.spotify.com/album/5FFZIyxJB33f3kgpCyDURC",
+      "fullEditionLink": {
+        "artist": "ab6ix",
+        "routeId": "eb317b520dbf33a90208f",
+        "source": "https://open.spotify.com/album/5FFZIyxJB33f3kgpCyDURC",
+        "catalogCount": 5
+      },
+      "routeId": "e57a8785a8a910573b279",
+      "tracks": [
+        {
+          "title": "BREAK UP",
+          "credit": "LIM YOUNG MIN / AB6IX",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/3cPl37Es32lxWY9AT3evat?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=2350e224-b043-4cd6-824d-582853f7f939",
+          "routeId": "t192f1c6f3d0c1e65a823",
+          "participationSource": "https://open.spotify.com/album/5FFZIyxJB33f3kgpCyDURC",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        }
+      ]
     }
   ],
   "routeHistory": [

@@ -295,7 +295,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/0BsPNqJHgzMgJfcSE7rjNe",
-          "routeId": "t3641fdb2c68cad7076d0"
+          "routeId": "t3641fdb2c68cad7076d0",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/0BsPNqJHgzMgJfcSE7rjNe",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "editionNote": "Spotify READY官方发行目录逐曲位核，原先Apple目录请求超时，现在以Spotify版本实证。",
@@ -392,6 +397,51 @@
         "title": "STUPID IN LOVE (feat. HUH YUNJIN of LE SSERAFIM) [Stripped Version]",
         "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
       }
+    },
+    {
+      "title": "HOPE ON THE STREET VOL.1",
+      "date": "2024-03-29",
+      "type": "ep",
+      "source": "https://music.apple.com/us/album/hope-on-the-street-vol-1-ep/1730608078?uo=4",
+      "typeSource": "https://music.apple.com/us/album/hope-on-the-street-vol-1-ep/1730608078?uo=4",
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.apple.com/us/album/hope-on-the-street-vol-1-ep/1730608078?uo=4",
+      "credit": "j-hope",
+      "rights": {
+        "name": "℗ 2024 BIGHIT MUSIC",
+        "source": "https://music.apple.com/us/album/hope-on-the-street-vol-1-ep/1730608078?uo=4"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d2/05/0f/d2050f71-95a3-1bad-daaf-b8922e0918d8/196922839696_Cover.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/hope-on-the-street-vol-1-ep/1730608078?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "HOPE ON THE STREET VOL.1"
+      },
+      "full": false,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://music.apple.com/us/album/hope-on-the-street-vol-1-ep/1730608078?uo=4",
+      "fullEditionLink": {
+        "artist": "member-bts-j-hope",
+        "routeId": "e383e6c59e6c562ad558d",
+        "source": "https://music.apple.com/us/album/hope-on-the-street-vol-1-ep/1730608078?uo=4",
+        "catalogCount": 6
+      },
+      "routeId": "e51c4d13226258e0f640a",
+      "tracks": [
+        {
+          "title": "i don't know",
+          "credit": "j-hope & HUH YUNJIN",
+          "url": "https://music.apple.com/us/album/i-dont-know/1730608078?i=1730608084&uo=4",
+          "disc": 1,
+          "number": 4,
+          "routeId": "t82fa2129617151fbcea6",
+          "participationSource": "https://music.apple.com/us/album/hope-on-the-street-vol-1-ep/1730608078?uo=4",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        }
+      ]
     }
   ],
   "routeHistory": []

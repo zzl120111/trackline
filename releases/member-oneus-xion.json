@@ -79,7 +79,16 @@
       ],
       "additionalSource": "https://urbanemusic.com/218",
       "editionNote": "Apple Music指定版总曲位与韩国发行方艺人身份交叉验证；联合署名作品与其他艺人母版分开。",
-      "routeId": "ea59f0da12242493c7dcd"
+      "routeId": "ea59f0da12242493c7dcd",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/7d/c6/9b7dc66f-1955-6618-2073-4a440030c8d9/8800303169136.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/%ED%92%8B%ED%92%8B%ED%95%9C-%EB%A1%9C%EB%A7%A8%EC%8A%A4-original-television-soundtrack-pt-7-single/1825523047",
+        "w": 100,
+        "h": 100,
+        "title": "풋풋한 로맨스 (Original Television Soundtrack) Pt.7",
+        "note": "同平台发行ID、发行日期与来源曲数吻合；复用已记录、可溯源的同一来源封面。"
+      }
     },
     {
       "title": "UUU (Original Television Soundtrack)",
@@ -162,6 +171,69 @@
       "additionalSource": "https://music.bugs.co.kr/album/20741411",
       "editionNote": "Apple Music指定版总曲位与韩国发行方艺人身份交叉验证；联合署名作品与其他艺人母版分开。",
       "routeId": "ec04ce6501f89cacd081d"
+    },
+    {
+      "title": "UUU (CJ ENM 웹드라마) OST",
+      "date": "2024-10-18",
+      "type": "ost",
+      "source": "https://music.bugs.co.kr/album/20676995",
+      "typeSource": "https://music.bugs.co.kr/album/20676995",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20676995",
+      "credit": "최유진 (Kep1er), 최병찬 (빅톤), 시온 (ONEUS)",
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/206769/20676995.jpg",
+        "source": "https://music.bugs.co.kr/album/20676995",
+        "w": 1200,
+        "h": 1200,
+        "title": "UUU (CJ ENM 웹드라마) OST",
+        "note": "韩国Bugs同一官方发行详情页，题名日期署名母版曲数均对应，原图实际解码，来源引用。"
+      },
+      "full": true,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://music.bugs.co.kr/album/20676995",
+      "fullEditionLink": {
+        "artist": "member-clc-yujin",
+        "routeId": "e8fe62758ce39a524bd16",
+        "source": "https://music.bugs.co.kr/album/20676995",
+        "catalogCount": 2
+      },
+      "routeId": "ecebc719c4bce1a4df6ab",
+      "tracks": [
+        {
+          "title": "기다릴게, 그곳에서 (See U There)",
+          "number": 1,
+          "disc": 1,
+          "credit": "최유진 (Kep1er), 최병찬 (빅톤), 시온 (ONEUS)",
+          "url": "https://music.bugs.co.kr/album/20676995",
+          "routeId": "t1c831f761c1691e64d42",
+          "participationSource": "https://music.bugs.co.kr/album/20676995",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        },
+        {
+          "title": "기다릴게, 그곳에서 (See U There) (Inst.)",
+          "number": 2,
+          "disc": 1,
+          "credit": "최유진 (Kep1er), 최병찬 (빅톤), 시온 (ONEUS)",
+          "url": "https://music.bugs.co.kr/album/20676995",
+          "routeId": "tec601e6d43da84291d44",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20676995",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20676995",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          },
+          "participationSource": "https://music.bugs.co.kr/album/20676995",
+          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。"
+        }
+      ]
     }
   ],
   "routeHistory": []

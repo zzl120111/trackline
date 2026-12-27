@@ -158,7 +158,18 @@
           "trackSourceEvidence": "https://open.spotify.com/album/7I1r6cQgn0ZI6keCKC6FpQ",
           "sourceLinkNote": "同艺人及发行题名（原来源与Spotify语言可能不同）、原年份搜录、Spotify READY完整有序5首，对应盘/曲位/题名（含可识别原名或译名）核对；Spotify未独立返回精确日，保留原发行、署名及日期，不宣称同一版ID。",
           "spotifyTrackTitle": "사랑했다 - Instrumental",
-          "spotifyTrackCredit": "BAE173"
+          "spotifyTrackCredit": "BAE173",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3KqW78NzhL0fTncNQETVAF",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3KqW78NzhL0fTncNQETVAF",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "routeId": "e1eef6ae89eae1a963aa2",
@@ -807,6 +818,12 @@
         "catalogCount": 7,
         "sameEditionVerified": false,
         "note": "另一平台的发行题名、曲数及本档所列曲位／署名对应；该平台精确发行日或同版关系仍待独立复核，不计原版完整率。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4085669",
+        "routeId": "e35cbbb234c234a090355",
+        "source": "https://music.bugs.co.kr/album/4085669",
+        "catalogCount": 7
       }
     }
   ],

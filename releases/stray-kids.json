@@ -566,6 +566,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/%EB%81%9D%EB%82%98%EC%A7%80-%EC%95%8A%EC%9D%84-%EC%9D%B4%EC%95%BC%EA%B8%B0-instrumental/1486765377?i=1486765383",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/%EB%81%9D%EB%82%98%EC%A7%80-%EC%95%8A%EC%9D%84-%EC%9D%B4%EC%95%BC%EA%B8%B0-instrumental/1486765377?i=1486765383",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -1354,6 +1359,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/top-instrumental/1538138059?i=1538138062",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/top-instrumental/1538138059?i=1538138062",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         },
         {
@@ -1373,6 +1383,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/slump-instrumental/1538138059?i=1538138063",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/slump-instrumental/1538138059?i=1538138063",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -1568,6 +1583,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/hello-stranger-instrumental/1523814791?i=1523814793",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/hello-stranger-instrumental/1523814791?i=1523814793",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -2312,7 +2332,15 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/6wzj1D8LBGEkAJyVQIikX6",
-          "routeId": "tb03c1135daf13d2af8a0"
+          "routeId": "tb03c1135daf13d2af8a0",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/6wzj1D8LBGEkAJyVQIikX6",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "additionalSource": "https://straykids.jype.com/discography?PgIndex=7",
@@ -2345,7 +2373,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/5L8r1ipSDxf38EqLIsK8T9",
-          "routeId": "t566b8dbd7cfb9f09a6d1"
+          "routeId": "t566b8dbd7cfb9f09a6d1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/5L8r1ipSDxf38EqLIsK8T9",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "Awaken",
@@ -2885,7 +2921,15 @@
           "disc": 1,
           "number": 8,
           "url": "https://open.spotify.com/track/3JeLa5o0NxQjQHhVYaTLV0",
-          "routeId": "td42bd64ab4e765cad660"
+          "routeId": "td42bd64ab4e765cad660",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/3JeLa5o0NxQjQHhVYaTLV0",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/1644436101",
@@ -3588,7 +3632,15 @@
           "disc": 1,
           "number": 11,
           "url": "https://open.spotify.com/track/0q9IyhNXRse5fdfYEoFOdi",
-          "routeId": "t4e21a1b1af252d3500f8"
+          "routeId": "t4e21a1b1af252d3500f8",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/0q9IyhNXRse5fdfYEoFOdi",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "Mixtape : Time Out",
@@ -3767,7 +3819,18 @@
           "sourceLinkNote": "iTunes metadata collection 1704199108, track 1704199357, 2023-09-06, 5 audio tracks, disc 1 track 4; exact title and credited artist.",
           "alternateSources": [
             "https://music.apple.com/us/album/social-path-instrumental-feat-lisa/1704199108"
-          ]
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/social-path-instrumental-feat-lisa/1704199108?i=1704199357",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/social-path-instrumental-feat-lisa/1704199108?i=1704199357",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         },
         {
           "title": "Butterflies (Instrumental)",
@@ -3786,6 +3849,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/butterflies-instrumental/1704199108?i=1704199358",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/butterflies-instrumental/1704199108?i=1704199358",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -3868,7 +3936,15 @@
           "disc": 1,
           "number": 7,
           "url": "https://open.spotify.com/track/5w6HF09YaD6wWlC90NaeVP",
-          "routeId": "t89a43229d891b53b8bc6"
+          "routeId": "t89a43229d891b53b8bc6",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/5w6HF09YaD6wWlC90NaeVP",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "LALALALA (Rock Ver.)",
@@ -3998,6 +4074,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/lose-my-breath-instrumental/1742296869?i=1742297007",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/lose-my-breath-instrumental/1742296869?i=1742297007",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -4238,6 +4319,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/chk-chk-boom-instrumental/1756821343?i=1756821345",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/chk-chk-boom-instrumental/1756821343?i=1756821345",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -4801,6 +4887,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/walkin-on-water-instrumental/1783180778?i=1783180780",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/walkin-on-water-instrumental/1783180778?i=1783180780",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -5155,7 +5246,12 @@
           "sourceLinkNote": "iTunes metadata collection 1803663122, track 1803663126, 2025-04-04, 2 audio tracks, disc 1 track 1; exact title and credited artist.",
           "alternateSources": [
             "https://music.apple.com/us/album/come-play-kordhell-remix-from-the-series-arcane/1803663122"
-          ]
+          ],
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/come-play-kordhell-remix-from-the-series-arcane/1803663122?i=1803663126",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Come Play (from the series Arcane League of Legends)",
@@ -5373,7 +5469,15 @@
           "disc": 1,
           "number": 11,
           "url": "https://open.spotify.com/track/4E0Qaiv0Fqm2DnIdigQTod",
-          "routeId": "t3466930faa42586d8f34"
+          "routeId": "t3466930faa42586d8f34",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/4E0Qaiv0Fqm2DnIdigQTod",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "additionalSource": "https://straykids.jype.com/discography?PgIndex=3",
@@ -5476,6 +5580,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/ceremony-instrumental/1834185629?i=1834185630",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/ceremony-instrumental/1834185629?i=1834185630",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -5865,6 +5974,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/do-it-instrumental/1853612668?i=1853612669",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/do-it-instrumental/1853612668?i=1853612669",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -6425,6 +6539,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/this-that-instrumental/6796783921?i=6796783923",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/this-that-instrumental/6796783921?i=6796783923",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -6740,7 +6859,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/0A0ZvMgfiBbrQEpgSBlRC0",
-          "routeId": "tb2d714bc39df733c9e55"
+          "routeId": "tb2d714bc39df733c9e55",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/0A0ZvMgfiBbrQEpgSBlRC0",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "VOLCANO",
@@ -7880,6 +8007,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1782966582",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1782966582",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -8065,6 +8197,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1756380588",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1756380588",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -8243,6 +8380,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1851332165",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1851332165",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -8307,6 +8449,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6796607608",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6796607608",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -8379,6 +8526,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1834185312",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1834185312",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -8443,6 +8595,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6796607709",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6796607709",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -8555,6 +8712,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6798507598",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6798507598",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         },
         {
@@ -8674,6 +8836,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6798752232",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6798752232",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         },
         {

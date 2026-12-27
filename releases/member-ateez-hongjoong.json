@@ -300,7 +300,18 @@
           "number": 3,
           "url": "https://open.spotify.com/track/4mowty4hFJhivHT2ybhgqq",
           "routeId": "t1ad7bde0b21c6ec525c3",
-          "trackSource": "https://open.spotify.com/album/3439SZK94dmxR1awfdci4y"
+          "trackSource": "https://open.spotify.com/album/3439SZK94dmxR1awfdci4y",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4mowty4hFJhivHT2ybhgqq",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4mowty4hFJhivHT2ybhgqq",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         },
         {
           "title": "Your Journey - Instrumental",
@@ -309,7 +320,18 @@
           "number": 4,
           "url": "https://open.spotify.com/track/4tFePPyP73aOCoCjon88Ln",
           "routeId": "td6178eaf945e66bd68f7",
-          "trackSource": "https://open.spotify.com/album/3439SZK94dmxR1awfdci4y"
+          "trackSource": "https://open.spotify.com/album/3439SZK94dmxR1awfdci4y",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4tFePPyP73aOCoCjon88Ln",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4tFePPyP73aOCoCjon88Ln",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "typeSource": "https://ateez.kqent.com/contents/69606b7dd074245d11f9a87f",
@@ -390,6 +412,49 @@
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/6831000296",
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。"
+    },
+    {
+      "title": "EENIE MEENIE",
+      "date": "2024-03-11",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/eenie-meenie-single/1734165446",
+      "typeSource": "https://music.apple.com/us/album/eenie-meenie-single/1734165446",
+      "catalogCount": 2,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1734165446&entity=song&country=us&limit=200",
+      "credit": "CHUNG HA",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7c/17/19/7c1719e1-d617-9835-dfee-756a37735cab/cover_KM0019581_1.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
+        "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
+        "source": "https://music.apple.com/us/album/eenie-meenie-single/1734165446",
+        "title": "EENIE MEENIE",
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+      },
+      "full": false,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://music.apple.com/us/album/eenie-meenie-single/1734165446",
+      "fullEditionLink": {
+        "artist": "member-ioi-chungha",
+        "routeId": "e138f9bada9af8074e48f",
+        "source": "https://music.apple.com/us/album/eenie-meenie-single/1734165446",
+        "catalogCount": 2
+      },
+      "routeId": "e1083c274583369c403c6",
+      "tracks": [
+        {
+          "title": "EENIE MEENIE (feat. HONGJOONG)",
+          "credit": "CHUNG HA feat. HONGJOONG",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1734165449",
+          "routeId": "te71a1ef803619d587792",
+          "participationSource": "https://music.apple.com/us/album/eenie-meenie-single/1734165446",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        }
+      ]
     }
   ],
   "routeHistory": [

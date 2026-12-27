@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-28",
+  "batch": "03:10 SGT",
+  "base": "b06deaa08a3a6bbdc8434dd3812feddf95ad6cbe",
+  "reviewedCandidates": [],
+  "previousReviewFiles": [
+    "catalog-audit-20261228-photo-review-0010.json",
+    "catalog-audit-20261228-photo-review-0110.json",
+    "catalog-audit-20261228-photo-review-0210.json"
+  ],
+  "removedReferences": [],
+  "fullRecheckAfterMerge": {
+    "refs": 3325,
+    "owners": 962,
+    "decodeUniquePaths": 3113,
+    "unavailableLocalRefs": 0,
+    "shaMismatches": 0,
+    "strictWithinGalleryDuplicates": 0,
+    "perceptualOrSourceCandidates": 214,
+    "crossOwnerExactSharedPhotos": 14,
+    "releaseCoverVariantCount": 26,
+    "sameCoverReferencesWithinVariantList": 0
+  },
+  "pendingCandidates": 0,
+  "note": "本轮9新图加入后全库实际解码、SHA与感知候选检查，214组旧候选的实际路径及SHA与之前人工复核一致，无新增候选，不重复人工审核，不删除合法照片或封面。"
+}

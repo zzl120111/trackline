@@ -372,7 +372,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/0bnikGzVjHzLEi4dkqO4QB",
-          "routeId": "tdf1351e67b5a59f7c770"
+          "routeId": "tdf1351e67b5a59f7c770",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0bnikGzVjHzLEi4dkqO4QB",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0bnikGzVjHzLEi4dkqO4QB",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "routeId": "e4e012dd1be45d525f42b",
@@ -504,7 +515,15 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/46ceKoEEIH4WzAaiNuFOG2",
-          "routeId": "t86203292a74ba3b51122"
+          "routeId": "t86203292a74ba3b51122",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/46ceKoEEIH4WzAaiNuFOG2",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "BYOB (bring your own best friend) - English Ver.",
@@ -512,7 +531,15 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/2DxWUrLJqhSWdgJBTi60Nn",
-          "routeId": "t3e6f3e20ba59d3a85a0e"
+          "routeId": "t3e6f3e20ba59d3a85a0e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/2DxWUrLJqhSWdgJBTi60Nn",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "routeId": "eeb802cf26748cbe3689f",
@@ -782,7 +809,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/2wGEMoUlM9VeWejVJZxt0Z",
-          "routeId": "t6392c92911a2ff2136f3"
+          "routeId": "t6392c92911a2ff2136f3",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2wGEMoUlM9VeWejVJZxt0Z",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2wGEMoUlM9VeWejVJZxt0Z",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "routeId": "edbb3d6fb0960c2b45e9f",
@@ -942,7 +980,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/3fy9BlzlvEMizv8CHH8hTs",
-          "routeId": "t241b2553f365b0645c4d"
+          "routeId": "t241b2553f365b0645c4d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3fy9BlzlvEMizv8CHH8hTs",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3fy9BlzlvEMizv8CHH8hTs",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "routeId": "e9872fbec7fc16083869c",
@@ -977,98 +1026,110 @@
         {
           "title": "$ECRET no more",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/%24ecret-no-more/1895807762",
+          "url": "https://music.apple.com/us/album/%24ecret-no-more/1895807762?i=6764497063&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "tc6cb71c7862e688be762"
+          "routeId": "tc6cb71c7862e688be762",
+          "trackSourceEvidence": "https://music.apple.com/us/album/%24ecret-no-more/1895807762?i=6764497063&uo=4"
         },
         {
           "title": "ZAP",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/zap/1895807762",
+          "url": "https://music.apple.com/us/album/zap/1895807762?i=6764497064&uo=4",
           "disc": 1,
           "number": 2,
-          "routeId": "t96779e05e8802f98e274"
+          "routeId": "t96779e05e8802f98e274",
+          "trackSourceEvidence": "https://music.apple.com/us/album/zap/1895807762?i=6764497064&uo=4"
         },
         {
           "title": "WORK",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/work/1895807762",
+          "url": "https://music.apple.com/us/album/work/1895807762?i=6764497065&uo=4",
           "disc": 1,
           "number": 3,
-          "routeId": "t8a6fd8d398576a9bdaae"
+          "routeId": "t8a6fd8d398576a9bdaae",
+          "trackSourceEvidence": "https://music.apple.com/us/album/work/1895807762?i=6764497065&uo=4"
         },
         {
           "title": "TBD",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/tbd/1895807762",
+          "url": "https://music.apple.com/us/album/tbd/1895807762?i=6764497066&uo=4",
           "disc": 1,
           "number": 4,
-          "routeId": "tb1836142794747f60a18"
+          "routeId": "tb1836142794747f60a18",
+          "trackSourceEvidence": "https://music.apple.com/us/album/tbd/1895807762?i=6764497066&uo=4"
         },
         {
           "title": "B'yond me",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/byond-me/1895807762",
+          "url": "https://music.apple.com/us/album/byond-me/1895807762?i=6764497067&uo=4",
           "disc": 1,
           "number": 5,
-          "routeId": "tf483062390f9700431c9"
+          "routeId": "tf483062390f9700431c9",
+          "trackSourceEvidence": "https://music.apple.com/us/album/byond-me/1895807762?i=6764497067&uo=4"
         },
         {
           "title": "SOUPASTA",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/soupasta/1895807762",
+          "url": "https://music.apple.com/us/album/soupasta/1895807762?i=6764497068&uo=4",
           "disc": 1,
           "number": 6,
-          "routeId": "t1f525c75aa9f80f93ea3"
+          "routeId": "t1f525c75aa9f80f93ea3",
+          "trackSourceEvidence": "https://music.apple.com/us/album/soupasta/1895807762?i=6764497068&uo=4"
         },
         {
           "title": "OFF-AIR",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/off-air/1895807762",
+          "url": "https://music.apple.com/us/album/off-air/1895807762?i=6764497069&uo=4",
           "disc": 1,
           "number": 7,
-          "routeId": "t2ecaf81f9f64f5c82d1a"
+          "routeId": "t2ecaf81f9f64f5c82d1a",
+          "trackSourceEvidence": "https://music.apple.com/us/album/off-air/1895807762?i=6764497069&uo=4"
         },
         {
           "title": "ZAP (ultraviolet remix)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/zap-ultraviolet-remix/1895807762",
+          "url": "https://music.apple.com/us/album/zap-ultraviolet-remix/1895807762?i=6764497070&uo=4",
           "disc": 1,
           "number": 8,
-          "routeId": "te5d1d3fb86ba55e15fcb"
+          "routeId": "te5d1d3fb86ba55e15fcb",
+          "trackSourceEvidence": "https://music.apple.com/us/album/zap-ultraviolet-remix/1895807762?i=6764497070&uo=4"
         },
         {
           "title": "WORK (anonymous remix)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/work-anonymous-remix/1895807762",
+          "url": "https://music.apple.com/us/album/work-anonymous-remix/1895807762?i=6764497071&uo=4",
           "disc": 1,
           "number": 9,
-          "routeId": "t269ea8dd1628b428405f"
+          "routeId": "t269ea8dd1628b428405f",
+          "trackSourceEvidence": "https://music.apple.com/us/album/work-anonymous-remix/1895807762?i=6764497071&uo=4"
         },
         {
           "title": "SOUPASTA (unconscious remix)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/soupasta-unconscious-remix/1895807762",
+          "url": "https://music.apple.com/us/album/soupasta-unconscious-remix/1895807762?i=6764497072&uo=4",
           "disc": 1,
           "number": 10,
-          "routeId": "tc6e344cde876b5a60ec9"
+          "routeId": "tc6e344cde876b5a60ec9",
+          "trackSourceEvidence": "https://music.apple.com/us/album/soupasta-unconscious-remix/1895807762?i=6764497072&uo=4"
         },
         {
           "title": "DOMINO ~ butterfly effect",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/domino-butterfly-effect/1895807762",
+          "url": "https://music.apple.com/us/album/domino-butterfly-effect/1895807762?i=6764497073&uo=4",
           "disc": 1,
           "number": 11,
-          "routeId": "t54e1ad5e03318377a76f"
+          "routeId": "t54e1ad5e03318377a76f",
+          "trackSourceEvidence": "https://music.apple.com/us/album/domino-butterfly-effect/1895807762?i=6764497073&uo=4"
         },
         {
           "title": "cloud palace (collective soul remix)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/cloud-palace-collective-soul-remix/1895807762",
+          "url": "https://music.apple.com/us/album/cloud-palace-collective-soul-remix/1895807762?i=6764497074&uo=4",
           "disc": 1,
           "number": 12,
-          "routeId": "t53f0ac07924faac8cab4"
+          "routeId": "t53f0ac07924faac8cab4",
+          "trackSourceEvidence": "https://music.apple.com/us/album/cloud-palace-collective-soul-remix/1895807762?i=6764497074&uo=4"
         }
       ],
       "rights": {

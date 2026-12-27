@@ -47,12 +47,18 @@
           "number": 7,
           "title": "결국 너",
           "credit": "GEONU, BAIN",
-          "url": "https://music.bugs.co.kr/album/4070375",
+          "url": "https://music.bugs.co.kr/track/6144166",
           "routeId": "ta32648ddba06da546a58"
         }
       ],
       "editionNote": "已明确署名的合作/参与位置；非完整母版或个人独立新发行。",
-      "routeId": "e3a690906baea25a38a9b"
+      "routeId": "e3a690906baea25a38a9b",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4070375",
+        "routeId": "ebd54ca88a5b0143693ff",
+        "source": "https://music.bugs.co.kr/album/4070375",
+        "catalogCount": 17
+      }
     },
     {
       "title": "로맨스 빌런 OST Part.3",
@@ -111,7 +117,61 @@
         "title": "로맨스 빌런 OST",
         "source": "https://music.bugs.co.kr/album/20576029",
         "catalogCount": 20
+      },
+      "cover": {
+        "provider": "Bugs",
+        "source": "https://music.bugs.co.kr/album/20576029",
+        "title": "로맨스 빌런 OST",
+        "url": "https://image.bugsm.co.kr/album/images/1200/205760/20576029.jpg",
+        "w": 1200,
+        "h": 1200,
+        "note": "同平台发行ID、发行日期与来源曲数吻合；复用已记录、可溯源的同一来源封面。"
       }
+    },
+    {
+      "title": "The Villain of Romance (Original Television Soundtrack) Pt. 3",
+      "date": "2023-06-09",
+      "type": "ost",
+      "source": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
+      "typeSource": "https://music.bugs.co.kr/album/20570686",
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
+      "credit": "GEONU (JUST B)",
+      "full": true,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
+      "fullEditionLink": {
+        "artist": "source-edition-47e8da7dbfe01f",
+        "routeId": "e9227ad3a3e35cfe94c3a",
+        "source": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
+        "catalogCount": 2
+      },
+      "routeId": "eed9f3736d7785ae38b98",
+      "tracks": [
+        {
+          "title": "BUMBUM (feat. Cha sunwoo)",
+          "credit": "GEONU (JUST B), Cha sunwoo",
+          "url": "https://open.spotify.com/track/5kWOEdrn1AaElmImyvtbpS",
+          "number": 1,
+          "disc": 1,
+          "trackSourceEvidence": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
+          "routeId": "t3d1a7bc50ea9cf3f96a7",
+          "participationSource": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        },
+        {
+          "title": "BUMBUM - Instrumental",
+          "credit": "GEONU (JUST B)",
+          "url": "https://open.spotify.com/track/3BmNqR97tUtZqbgh9tqY4q",
+          "number": 2,
+          "disc": 1,
+          "trackSourceEvidence": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
+          "routeId": "t11b45aa9d34acfd0ccc4",
+          "participationSource": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
+          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。"
+        }
+      ]
     }
   ],
   "routeHistory": []

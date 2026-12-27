@@ -100,6 +100,12 @@
         "sameEditionVerified": false,
         "reason": "另一平台完整同序曲目，韩发行日期有证据但新平台未返回独立发布日期或不同平台ID。",
         "note": "另一平台完整同序曲目，韩发行日期有证据但新平台未返回独立发布日期或不同平台ID。；不计原版完整率。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4091524",
+        "routeId": "e15d66e66cae0a6754a9c",
+        "source": "https://music.bugs.co.kr/album/4091524",
+        "catalogCount": 23
       }
     },
     {
@@ -149,7 +155,7 @@
           "number": 4,
           "disc": 1,
           "credit": "보라 (BORA)",
-          "url": "https://music.bugs.co.kr/album/4094259",
+          "url": "https://music.bugs.co.kr/track/6226297",
           "routeId": "t47ef01ff7049b393c074",
           "alternateTrackEvidence": {
             "url": "https://open.spotify.com/track/5gFqmhCVLYHBd3olXGREKp",
@@ -169,6 +175,12 @@
         "catalogCount": 9,
         "sameEditionVerified": false,
         "note": "另一平台的发行题名、曲数及本档所列曲位／署名对应；该平台精确发行日或同版关系仍待独立复核，不计原版完整率。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4094259",
+        "routeId": "e100594ed55b0de8a2384",
+        "source": "https://music.bugs.co.kr/album/4094259",
+        "catalogCount": 9
       }
     },
     {
@@ -218,12 +230,18 @@
           "number": 5,
           "disc": 1,
           "credit": "보라 (BORA)",
-          "url": "https://music.bugs.co.kr/album/20631217",
+          "url": "https://music.bugs.co.kr/track/33128223",
           "routeId": "tde0ccd42f2114b72e8fd"
         }
       ],
       "editionNote": "Bugs五十曲合辑中已核#5，部分。",
-      "routeId": "ee7bc45ea947cb449c613"
+      "routeId": "ee7bc45ea947cb449c613",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20631217",
+        "routeId": "e62aaa78691108ae34a6d",
+        "source": "https://music.bugs.co.kr/album/20631217",
+        "catalogCount": 50
+      }
     },
     {
       "title": "사랑의 안단테 OST",
@@ -241,7 +259,7 @@
           "number": 3,
           "disc": 1,
           "credit": "보라 (BORA)",
-          "url": "https://music.bugs.co.kr/album/20665064",
+          "url": "https://music.bugs.co.kr/track/33271388",
           "routeId": "t7a63c4770e55f31817e6",
           "alternateTrackEvidence": {
             "url": "https://open.spotify.com/track/3vQ91xh8SxsXg96LREMUrH",
@@ -255,7 +273,7 @@
           "number": 7,
           "disc": 1,
           "credit": "보라 (BORA)",
-          "url": "https://music.bugs.co.kr/album/20665064",
+          "url": "https://music.bugs.co.kr/track/33271392",
           "routeId": "tce9121add955b3f11fbb",
           "alternateTrackEvidence": {
             "url": "https://open.spotify.com/track/6uoUXnqsq08q4ewaYcTGK9",
@@ -275,6 +293,12 @@
         "catalogCount": 10,
         "sameEditionVerified": false,
         "note": "另一平台的发行题名、曲数及本档所列曲位／署名对应；该平台精确发行日或同版关系仍待独立复核，不计原版完整率。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20665064",
+        "routeId": "edc3ba86da8b2a7fe4daf",
+        "source": "https://music.bugs.co.kr/album/20665064",
+        "catalogCount": 10
       }
     },
     {
@@ -299,6 +323,117 @@
       ],
       "editionNote": "Bugs公开版本曲序与总数核对。",
       "routeId": "ee39e9d4e91802f091011"
+    },
+    {
+      "title": "The Matchmakers OST",
+      "date": "2023-12-18",
+      "type": "ost",
+      "source": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+      "typeSource": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+      "catalogCount": 9,
+      "catalogCountSource": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+      "credit": "Various Artists",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2736e18abfa288a455713f0db6d",
+        "source": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+        "w": 640,
+        "h": 640,
+        "title": "The Matchmakers OST",
+        "sha256": "7c025613f11073f3dcdf3533d5e19feb1d62e9635d6f70546ec9be3acc42bb1c",
+        "note": "official album OG original art decoded, not persisted"
+      },
+      "full": false,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+      "fullEditionLink": {
+        "artist": "source-edition-ff2bdd1c889592",
+        "routeId": "ed4377c95abbca0c4c4b7",
+        "source": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+        "catalogCount": 9
+      },
+      "routeId": "e289dc94293b82f71c640",
+      "tracks": [
+        {
+          "title": "I'm afraid love will come again",
+          "credit": "BO RA (Cherry Bullet)",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/5gFqmhCVLYHBd3olXGREKp",
+          "routeId": "t9430921ee91cdd7cfac6",
+          "participationSource": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        }
+      ]
+    },
+    {
+      "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 2",
+      "date": "2023-07-19",
+      "type": "ep",
+      "source": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+      "typeSource": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+      "catalogCount": 4,
+      "catalogCountSource": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+      "credit": "Various Artists",
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "full": false,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+      "fullEditionLink": {
+        "artist": "source-edition-de5aa3f19be243",
+        "routeId": "ee4d1457215214ffb4b42",
+        "source": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+        "catalogCount": 4
+      },
+      "routeId": "ea2530f93ed21bfc91e0d",
+      "tracks": [
+        {
+          "title": "WEB",
+          "credit": "RIINA, BO RA (Cherry Bullet), YEOREUM, YUKI, 조아, JIWON, Han Jihyo",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/60pKOKPlIRHFY0R9M1rfin",
+          "routeId": "t91d574c2b543dc9a94a1",
+          "participationSource": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        }
+      ]
+    },
+    {
+      "title": "QUEENDOM PUZZLE SEMI FINAL",
+      "date": "2023-08-09",
+      "type": "compilation",
+      "source": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+      "typeSource": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+      "catalogCount": 3,
+      "catalogCountSource": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+      "credit": "Various Artists",
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "full": false,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+      "fullEditionLink": {
+        "artist": "source-edition-c935cd0a45a9a5",
+        "routeId": "eff68e5a75a009d6a7a31",
+        "source": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+        "catalogCount": 3
+      },
+      "routeId": "e80128e306e7a6ca9c2a5",
+      "tracks": [
+        {
+          "title": "I Do",
+          "credit": "NANA, BO RA (Cherry Bullet), YEONHEE, 조아, JURI, JIWOO, Han Jihyo",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/3yqec4alHOppm37vPX0rCc",
+          "routeId": "t8ff5aad32622ee753afd",
+          "participationSource": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        }
+      ]
     }
   ],
   "routeHistory": []

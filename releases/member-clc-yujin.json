@@ -99,12 +99,18 @@
           "number": 4,
           "disc": 1,
           "credit": "Kep1er Yujin, Xiaoting, Youngeun, Yeseo",
-          "url": "https://music.bugs.co.kr/album/20593442",
+          "url": "https://music.bugs.co.kr/track/32971672",
           "routeId": "t33d33568a2755c11c641"
         }
       ],
       "editionNote": "Bugs五曲中#4明确分队署名。",
-      "routeId": "e1ff4cc740f5e5faf40f6"
+      "routeId": "e1ff4cc740f5e5faf40f6",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20593442",
+        "routeId": "e01eae821134e7b5ce6f2",
+        "source": "https://music.bugs.co.kr/album/20593442",
+        "catalogCount": 5
+      }
     },
     {
       "title": "ONE / UNITED CUBE",
@@ -144,6 +150,58 @@
         "source": "https://open.spotify.com/album/3OTb2OdIb20jHUhttAQPul",
         "catalogCount": 4
       }
+    },
+    {
+      "title": "UUU (Original Television Soundtrack)",
+      "date": "2024-10-18",
+      "type": "ost",
+      "source": "https://music.apple.com/us/album/uuu-original-television-soundtrack-single/1852646667?uo=4",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/uuu-original-television-soundtrack-single/1852646667?uo=4",
+      "full": true,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://music.apple.com/us/album/uuu-original-television-soundtrack-single/1852646667?uo=4",
+      "fullEditionLink": {
+        "artist": "member-oneus-xion",
+        "routeId": "e9df315e3f2e9247efe82",
+        "source": "https://music.apple.com/us/album/uuu-original-television-soundtrack-single/1852646667?uo=4",
+        "catalogCount": 2
+      },
+      "routeId": "e745ff6eb5e364e2ac553",
+      "tracks": [
+        {
+          "title": "See U There",
+          "credit": "Choi Yu-jin, Choi Byungchan & XION",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1852646668",
+          "routeId": "t847a4da064f5f0e3a3ae",
+          "participationSource": "https://music.apple.com/us/album/uuu-original-television-soundtrack-single/1852646667?uo=4",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        },
+        {
+          "title": "See U There (Instrumental)",
+          "credit": "Choi Yu-jin, Choi Byungchan & XION",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1852646669",
+          "routeId": "t1124a19173b29d3fe4dc",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1852646669",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1852646669",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
+          },
+          "participationSource": "https://music.apple.com/us/album/uuu-original-television-soundtrack-single/1852646667?uo=4",
+          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。"
+        }
+      ]
     }
   ],
   "routeHistory": []

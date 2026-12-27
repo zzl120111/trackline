@@ -29,7 +29,18 @@
           "number": 2,
           "disc": 1,
           "versionNote": "器乐版本，平台署名不等同于声乐。",
-          "routeId": "t4a44bb78e65f8e45843b"
+          "routeId": "t4a44bb78e65f8e45843b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/31313957",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/31313957",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "editionNote": "具体发行版本与来源；不代表全生涯。",
@@ -105,6 +116,39 @@
       ],
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "e680aa72a5f30db67f3dc"
+    },
+    {
+      "title": "RE:BOOT [AFTER TEARS]",
+      "date": "2026-06-23",
+      "type": "ep",
+      "source": "https://www.melon.com/musicstory/informView.htm?mstorySeq=17029",
+      "catalogCount": 9,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20820128?wl_ref=list_tr_07_mab",
+      "credit": "CLASSy",
+      "rights": "",
+      "full": false,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://www.melon.com/musicstory/informView.htm?mstorySeq=17029",
+      "fullEditionLink": {
+        "artist": "classy",
+        "routeId": "e6a6a79252beeda2e4eb2",
+        "source": "https://www.melon.com/musicstory/informView.htm?mstorySeq=17029",
+        "catalogCount": 9
+      },
+      "routeId": "ebbdb5977499f4168bb7e",
+      "tracks": [
+        {
+          "title": "On My Way (Prod. by EL CAPITXN) (MYUNG HYUNGSEO SOLO)",
+          "number": 3,
+          "disc": 1,
+          "credit": "MYUNG HYUNGSEO (CLASSy)",
+          "url": "https://www.melon.com/musicstory/informView.htm?mstorySeq=17029",
+          "routeId": "t4ef8a39b2529254b3acd",
+          "participationSource": "https://www.melon.com/musicstory/informView.htm?mstorySeq=17029",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        }
+      ]
     }
   ],
   "routeHistory": []

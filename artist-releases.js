@@ -56,6 +56,14 @@ fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Er
  if(!Array.isArray(x.releases))throw Error('catalog');
 
  const works=x.releases.filter(w=>!w.identityPending && !w.sourceOnly && Array.isArray(w.tracks)&&w.tracks.length);
+ // Keep the original fallback available when personal data fails or is unavailable.
+ // With a real loaded catalog, remove only the stale duplicate placeholder from display.
+ if(name.startsWith('member-')&&works.some(w=>!w.identityExcluded&&!w.videoOnly&&w.type!=='video-only')) {
+  for(const panel of document.querySelectorAll?.('section.panel.artist-card')??[]) {
+   if(panel===area)continue;const heading=panel.querySelector?.('h2'),p=panel.querySelector?.('p');
+   if(heading?.textContent?.trim()==='发行与曲目'&&p?.textContent?.trim()==='团体作品目录。个人发行待完整核实，不将团体发行算作个人。') panel.hidden=true;
+  }
+ }
  const dated=works.filter(w=>/^\d{4}(?:-\d{2}){0,2}$/.test(w.date)).sort((a,b)=>a.date.localeCompare(b.date));
  const link=(w,t)=>'<a href="../release.html?artist='+encodeURIComponent(name)+'&amp;id='+encodeURIComponent(w.routeId)+(t?'&amp;track='+encodeURIComponent(t.routeId):'')+'">'+e(t?t.title:w.title)+'</a>';
  if(works.length){

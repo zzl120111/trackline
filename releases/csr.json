@@ -450,6 +450,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/hbd-to-you-instrumental/1872955751?i=1872956022&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/hbd-to-you-instrumental/1872955751?i=1872956022&uo=4",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -536,7 +541,12 @@
           "url": "https://music.apple.com/us/album/hbd-to-you-midnight-jersey-club-remix-version/1872957850?i=1872958151&uo=4",
           "routeId": "t5347496e0c486da7f163",
           "previousTrackSource": "https://music.apple.com/us/album/1872957850",
-          "trackSource": "https://music.apple.com/us/album/1872957850"
+          "trackSource": "https://music.apple.com/us/album/1872957850",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/hbd-to-you-midnight-jersey-club-remix-version/1872957850?i=1872958151&uo=4",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "routeId": "ec7eccbcd60dc4c1cd039",
@@ -600,6 +610,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/hbd-to-you-instrumental/1872958107?i=1872958131&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/hbd-to-you-instrumental/1872958107?i=1872958131&uo=4",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -635,7 +650,7 @@
           "credit": "CSR",
           "number": 4,
           "disc": 1,
-          "url": "https://music.bugs.co.kr/album/20612427",
+          "url": "https://music.bugs.co.kr/track/33052647",
           "routeId": "tee02d05e6f42fbd022e0"
         },
         {
@@ -643,7 +658,7 @@
           "credit": "CSR",
           "number": 8,
           "disc": 1,
-          "url": "https://music.bugs.co.kr/album/20612427",
+          "url": "https://music.bugs.co.kr/track/33052651",
           "routeId": "t4f9f5696614d343674f4"
         }
       ],
@@ -659,6 +674,12 @@
         "w": 1200,
         "h": 1200,
         "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配2/2；原封面已解码，仅来源引用。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20612427",
+        "routeId": "e795a258245702b15d89c",
+        "source": "https://music.bugs.co.kr/album/20612427",
+        "catalogCount": 8
       }
     }
   ],

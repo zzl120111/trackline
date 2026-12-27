@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-28",
+  "batch": "03:10 SGT",
+  "sourceCommit": "b06deaa08a3a6bbdc8434dd3812feddf95ad6cbe",
+  "scope": {
+    "profiles": 508,
+    "roots": 73,
+    "members": 435
+  },
+  "before": {
+    "audioProfiles": 421,
+    "views": 3880,
+    "positions": 11535,
+    "exact": 3072,
+    "roles": 662,
+    "language": 1263,
+    "mother": 766,
+    "gaps": 42,
+    "noAudioProfiles": 87
+  },
+  "after": {
+    "audioProfiles": 421,
+    "views": 3983,
+    "positions": 11673,
+    "exact": 3108,
+    "roles": 1412,
+    "language": 1513,
+    "mother": 871,
+    "gaps": 4,
+    "noAudioProfiles": 87
+  },
+  "photoScope": {
+    "before": {
+      "scope": 508,
+      "buckets": [
+        289,
+        79,
+        68,
+        70,
+        2
+      ],
+      "atLeast2": 140,
+      "atLeast5": 72
+    },
+    "after": {
+      "scope": 508,
+      "buckets": [
+        283,
+        82,
+        71,
+        70,
+        2
+      ],
+      "atLeast2": 143,
+      "atLeast5": 72
+    }
+  },
+  "changes": {
+    "memberNew": 100,
+    "memberNewTracks": 126,
+    "rootNew": 3,
+    "rootNewTracks": 12,
+    "motherNew": 30,
+    "motherNewTracks": 264,
+    "motherLinks": 38,
+    "direct": 202,
+    "trackRole": 742,
+    "trackLanguage": 239,
+    "coverReuse": 19,
+    "facts": 36,
+    "photos": 9,
+    "genres": 12
+  },
+  "newIndependentIdentities": 0,
+  "photoReview": {
+    "refs": 3325,
+    "owners": 962,
+    "decodeUniquePaths": 3113,
+    "unavailableLocalRefs": 0,
+    "shaMismatches": 0,
+    "strictWithinGalleryDuplicates": 0,
+    "perceptualOrSourceCandidates": 214,
+    "crossOwnerExactSharedPhotos": 14,
+    "releaseCoverVariantCount": 26,
+    "sameCoverReferencesWithinVariantList": 0
+  },
+  "remainingExactGaps": [
+    {
+      "artist": "BAE173",
+      "edition": "PEAK TIME - 1 Round <Rival match> Part.1",
+      "source": "https://music.bugs.co.kr/album/4084030",
+      "reason": "平台超时，未获同版完整七曲清单"
+    },
+    {
+      "artist": "UNB",
+      "edition": "Sugar Man 2, Pt. 17 - Single",
+      "source": "https://music.apple.com/us/album/sugar-man-2-pt-17-single/1383667477?uo=4",
+      "reason": "Apple当前1/2；Melon同日2首只能作为另平台候选"
+    },
+    {
+      "artist": "DARA",
+      "edition": "Sandara",
+      "source": "https://music.apple.com/us/album/sandara/204526145",
+      "reason": "当前仅曲序1、2、6，保留6曲原版缺口"
+    },
+    {
+      "artist": "Hitomi",
+      "edition": "Twelve Type B",
+      "source": "https://store.universal-music.co.jp/products/upch20562",
+      "reason": "厂牌11曲，精确Type B曲序未确认"
+    }
+  ],
+  "limitations": [
+    "现有版次来源曲数与母版核验99.90%，并不等于全生涯、全部信息准确率。",
+    "9张新照片全部单独主体，不混团体合照。Commons429停止；图库≥5仍仅72/508。",
+    "19封面为同版来源复用，不称本轮新高清；独立图片请求未获可保留真实尺寸。",
+    "保留不同真实版次；改正LUMINI/PERFECTION为粉丝名。",
+    "无损隐藏已载入个人音频档案的重复静态占位，读取失败仍保留。"
+  ]
+}

@@ -115,6 +115,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1589042708",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1589042708",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -631,6 +636,84 @@
         "title": "FOR.EVER",
         "note": "同发行Spotify官方页面OG原图，页面标题、年份、曲数及稳定album ID已核，实际解码尺寸核验；浏览器展示引用。"
       }
+    },
+    {
+      "title": "Resident Playbook, Pt. 1 (Original Soundtrack) - Single",
+      "date": "2025-04-12",
+      "type": "ost",
+      "source": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+      "typeSource": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+      "credit": "Lee Know, Seungmin & I.N",
+      "rights": {
+        "name": "℗ 2025 Studio MaumC, eggiscoming",
+        "source": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/37/d3/a737d35b-7464-24dc-e861-73dcc063281e/888272151565_Cover.jpg/600x600bb.jpg",
+        "title": "Resident Playbook, Pt. 1 (Original Soundtrack) - Single",
+        "source": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+        "w": 600,
+        "h": 600,
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+      },
+      "full": true,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+      "fullEditionLink": {
+        "artist": "member-stray-kids-lee-know",
+        "routeId": "e05e689a8b715de3a955c",
+        "source": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+        "catalogCount": 2
+      },
+      "routeId": "e3e455944dfe6e33e7e7e",
+      "tracks": [
+        {
+          "title": "START!",
+          "credit": "Lee Know, Seungmin & I.N",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1807495434",
+          "routeId": "t6772d14ae2710c344f4d",
+          "verifiedContributors": [
+            {
+              "id": "member-stray-kids-seungmin",
+              "name": "Seungmin",
+              "role": "联合演唱",
+              "source": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+              "identitySource": "https://music.bugs.co.kr/album/20718588"
+            },
+            {
+              "id": "member-stray-kids-in",
+              "name": "I.N",
+              "role": "联合演唱",
+              "source": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+              "identitySource": "https://music.bugs.co.kr/album/20718588"
+            }
+          ],
+          "participationSource": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        },
+        {
+          "title": "START! (Instrumental)",
+          "credit": "Lee Know, Seungmin & I.N",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1807495436",
+          "routeId": "t04beeda2ab28d72c3f23",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1807495436",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "participationSource": "https://music.apple.com/us/album/resident-playbook-pt-1-original-soundtrack-single/1807495433",
+          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。"
+        }
+      ]
     }
   ],
   "routeHistory": []

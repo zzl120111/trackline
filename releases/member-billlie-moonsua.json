@@ -151,6 +151,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6774416469",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6774416469",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -191,7 +196,15 @@
           "title": "SNAP (feat. sokodomo) - English Ver.",
           "credit": "MOON SUA X SIYOON & sokodomo",
           "url": "https://open.spotify.com/track/2hEXhgxGpwMGhhzrSZftck",
-          "routeId": "t758caa458f30559d2507"
+          "routeId": "t758caa458f30559d2507",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/2hEXhgxGpwMGhhzrSZftck",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "editionNote": "正式二人分队发行；本轮不另建独立分队身份。Bugs https://music.bugs.co.kr/album/20717270",
@@ -205,6 +218,70 @@
         "title": "SNAP (feat. sokodomo)",
         "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
       }
+    },
+    {
+      "title": "〈Second World〉 Episode 5",
+      "date": "2022-10-05",
+      "type": "compilation",
+      "source": "https://open.spotify.com/album/6CU8Ylqv5o74Ktn9SECIAG",
+      "catalogCount": 5,
+      "catalogCountSource": "https://open.spotify.com/album/6CU8Ylqv5o74Ktn9SECIAG",
+      "credit": "Various Artists",
+      "full": false,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://open.spotify.com/album/6CU8Ylqv5o74Ktn9SECIAG",
+      "fullEditionLink": {
+        "artist": "source-edition-ccbf90c9bf66a4",
+        "routeId": "e4168c924dc7ba818f798",
+        "source": "https://open.spotify.com/album/6CU8Ylqv5o74Ktn9SECIAG",
+        "catalogCount": 5
+      },
+      "routeId": "ec3eec3900cfff0011282",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 4,
+          "title": "What Type of X",
+          "credit": "Who X (JOOE&MOON SUA)",
+          "url": "https://open.spotify.com/track/7KX5b1ee8hfobmCjnAT2Ea",
+          "routeId": "t639b7f2901fa30e87d1a",
+          "participationSource": "https://open.spotify.com/album/6CU8Ylqv5o74Ktn9SECIAG",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        }
+      ]
+    },
+    {
+      "title": "〈Second World〉 FINAL",
+      "date": "2022-11-09",
+      "type": "compilation",
+      "source": "https://open.spotify.com/album/7EpLUXbyMXTU5Js29yUjyj",
+      "catalogCount": 7,
+      "catalogCountSource": "https://open.spotify.com/album/7EpLUXbyMXTU5Js29yUjyj",
+      "credit": "Various Artists",
+      "full": false,
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "sourceMotherEdition": true,
+      "positionEvidence": "https://open.spotify.com/album/7EpLUXbyMXTU5Js29yUjyj",
+      "fullEditionLink": {
+        "artist": "source-edition-9c421bff0fade5",
+        "routeId": "e1de216675d6420be4d02",
+        "source": "https://open.spotify.com/album/7EpLUXbyMXTU5Js29yUjyj",
+        "catalogCount": 7
+      },
+      "routeId": "e37e6cd522725b336d471",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 3,
+          "title": "The Magic!an (Feat. SHEON, SIYOON of Billlie)",
+          "credit": "MOON SUA & SHEON & SIYOON",
+          "url": "https://open.spotify.com/track/77bMe8D4HQ4YramJVoHODw",
+          "routeId": "t86b16ec6963ceacdd418",
+          "participationSource": "https://open.spotify.com/album/7EpLUXbyMXTU5Js29yUjyj",
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+        }
+      ]
     }
   ],
   "routeHistory": []

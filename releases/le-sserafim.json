@@ -214,7 +214,15 @@
           "number": 1,
           "url": "https://open.spotify.com/track/3ovYlDqMHyuTssHN6XkM1C",
           "routeId": "t15ba80a6bf4d7d633477",
-          "trackSource": "https://open.spotify.com/album/3lkxVHwSi9lcHPWzYZ8eSu"
+          "trackSource": "https://open.spotify.com/album/3lkxVHwSi9lcHPWzYZ8eSu",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/3ovYlDqMHyuTssHN6XkM1C",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -571,7 +579,18 @@
           "number": 2,
           "url": "https://open.spotify.com/track/6zqql2TBM7fSWlM6kJPdqq",
           "routeId": "t3a15a82730dd88bb0f15",
-          "trackSource": "https://open.spotify.com/album/0pjWgLVCGDd3mEJIOIqE0k"
+          "trackSource": "https://open.spotify.com/album/0pjWgLVCGDd3mEJIOIqE0k",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6zqql2TBM7fSWlM6kJPdqq",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6zqql2TBM7fSWlM6kJPdqq",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -605,7 +624,15 @@
           "number": 1,
           "url": "https://open.spotify.com/track/1xaLyNaaZC3i5tmaDAWP76",
           "routeId": "tad1eaec46c8f2889110f",
-          "trackSource": "https://open.spotify.com/album/1FoKSB8Kc39zc9exXYtNu8"
+          "trackSource": "https://open.spotify.com/album/1FoKSB8Kc39zc9exXYtNu8",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/1xaLyNaaZC3i5tmaDAWP76",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -707,7 +734,12 @@
           "number": 1,
           "url": "https://open.spotify.com/track/7y2WZKii5EQkpGUef37XkR",
           "routeId": "t0c30e9cf31c5aa3cf72f",
-          "trackSource": "https://open.spotify.com/album/4snDidl0spOeD55YeH3HGh"
+          "trackSource": "https://open.spotify.com/album/4snDidl0spOeD55YeH3HGh",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/7y2WZKii5EQkpGUef37XkR",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -741,7 +773,15 @@
           "number": 1,
           "url": "https://open.spotify.com/track/07Kq5cRJkYNieu1rge3PZX",
           "routeId": "t491a6c692b1178b617f8",
-          "trackSource": "https://open.spotify.com/album/28unbkaJvfdbM5zffw9vpc"
+          "trackSource": "https://open.spotify.com/album/28unbkaJvfdbM5zffw9vpc",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/07Kq5cRJkYNieu1rge3PZX",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -955,7 +995,12 @@
           "number": 1,
           "url": "https://open.spotify.com/track/40CJrEAyXS8qe0BBFbYbJO",
           "routeId": "tc1befaf73335f90dc05f",
-          "trackSource": "https://open.spotify.com/album/0YaaIvxu7OH0OxUSnM9WFH"
+          "trackSource": "https://open.spotify.com/album/0YaaIvxu7OH0OxUSnM9WFH",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/40CJrEAyXS8qe0BBFbYbJO",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/song/1716807766",
@@ -1124,7 +1169,15 @@
           "number": 1,
           "url": "https://open.spotify.com/track/3y5nzCgwQPoaYWTdoKxWTo",
           "routeId": "t939702c09de0df52ae82",
-          "trackSource": "https://open.spotify.com/album/5jdhMhfZ5gdaQnLsrFgcw4"
+          "trackSource": "https://open.spotify.com/album/5jdhMhfZ5gdaQnLsrFgcw4",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/3y5nzCgwQPoaYWTdoKxWTo",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "EASY - English ver. (Sped Up ver.)",
@@ -1184,7 +1237,12 @@
           "number": 2,
           "url": "https://open.spotify.com/track/4tVBXvmQDYaBMuVnazDU7P",
           "routeId": "t825e21c7e034d0abcf8c",
-          "trackSource": "https://open.spotify.com/album/75rFaEWO9nufjSlTcg3wPS"
+          "trackSource": "https://open.spotify.com/album/75rFaEWO9nufjSlTcg3wPS",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/4tVBXvmQDYaBMuVnazDU7P",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "EASY - Drum & Bass Remix",
@@ -1193,7 +1251,12 @@
           "number": 3,
           "url": "https://open.spotify.com/track/16TyjAiSkhVm5pmSccJcsW",
           "routeId": "t6de4174f6c09395f3e31",
-          "trackSource": "https://open.spotify.com/album/75rFaEWO9nufjSlTcg3wPS"
+          "trackSource": "https://open.spotify.com/album/75rFaEWO9nufjSlTcg3wPS",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/16TyjAiSkhVm5pmSccJcsW",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "EASY - Sped Up ver.",
@@ -1220,7 +1283,18 @@
           "number": 6,
           "url": "https://open.spotify.com/track/3MAX1blv9P12wBOPgHMfra",
           "routeId": "ta775f9ff6266d77f651d",
-          "trackSource": "https://open.spotify.com/album/75rFaEWO9nufjSlTcg3wPS"
+          "trackSource": "https://open.spotify.com/album/75rFaEWO9nufjSlTcg3wPS",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3MAX1blv9P12wBOPgHMfra",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3MAX1blv9P12wBOPgHMfra",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -1263,7 +1337,15 @@
           "number": 2,
           "url": "https://open.spotify.com/track/0Q8NdNYJUr07b2ZX4y8EXR",
           "routeId": "tc2d1d932f5c65117aac5",
-          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh"
+          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/0Q8NdNYJUr07b2ZX4y8EXR",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "Smart (Smartest Remix)",
@@ -1272,7 +1354,12 @@
           "number": 3,
           "url": "https://open.spotify.com/track/0oOSnYGTkjLjOcrXLleVNq",
           "routeId": "t653426aaf945b0aa8a8f",
-          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh"
+          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/0oOSnYGTkjLjOcrXLleVNq",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Smart (Chill Remix)",
@@ -1281,7 +1368,12 @@
           "number": 4,
           "url": "https://open.spotify.com/track/3Ts8EnvvGTHzFTh7eNlwTy",
           "routeId": "t7ccbfdbff4773ae307e3",
-          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh"
+          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/3Ts8EnvvGTHzFTh7eNlwTy",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Smart (Miami Bass Remix)",
@@ -1290,7 +1382,12 @@
           "number": 5,
           "url": "https://open.spotify.com/track/1nl8gp0bYw46iB5zxU02NJ",
           "routeId": "te1e7167ea1e0c826f89e",
-          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh"
+          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/1nl8gp0bYw46iB5zxU02NJ",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Smart (Festival House Remix)",
@@ -1299,7 +1396,12 @@
           "number": 6,
           "url": "https://open.spotify.com/track/2TkiEnJWisllOpk8LNjVhy",
           "routeId": "t2ac503149e4ee7a5a9ce",
-          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh"
+          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/2TkiEnJWisllOpk8LNjVhy",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Smart (Sped Up ver.)",
@@ -1326,7 +1428,18 @@
           "number": 9,
           "url": "https://open.spotify.com/track/72hd8FOZdrqNV4sK6lA4lA",
           "routeId": "t688a580e51c6512d973a",
-          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh"
+          "trackSource": "https://open.spotify.com/album/4IqfdL14SOkeFN2c5ASmGh",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/72hd8FOZdrqNV4sK6lA4lA",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/72hd8FOZdrqNV4sK6lA4lA",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -1505,7 +1618,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/69MMbwpvp5I9QTIzJeinpe",
-          "routeId": "t78ac1bf7f3169f7a625b"
+          "routeId": "t78ac1bf7f3169f7a625b",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/69MMbwpvp5I9QTIzJeinpe",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "CRAZY (Vogue Remix) (feat. Dashaun Wesley)",
@@ -1513,7 +1634,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/3s31zhHgCzJKhXGXPiTs4F",
-          "routeId": "tf6f4de8301eb16a46d19"
+          "routeId": "tf6f4de8301eb16a46d19",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/3s31zhHgCzJKhXGXPiTs4F",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "CRAZY (Bounce Up Remix)",
@@ -1521,7 +1647,12 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/1PW3XIvHX9HLKjSfUs2mEV",
-          "routeId": "tda23b3faa58b7d79adcd"
+          "routeId": "tda23b3faa58b7d79adcd",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/1PW3XIvHX9HLKjSfUs2mEV",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "CRAZY (Dance Remix)",
@@ -1529,7 +1660,12 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/5qg6dX7tOVlT5XtySVRRhY",
-          "routeId": "t31894e6c1f04cd62c990"
+          "routeId": "t31894e6c1f04cd62c990",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/5qg6dX7tOVlT5XtySVRRhY",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "CRAZY (Sped Up ver.)",
@@ -1553,7 +1689,18 @@
           "disc": 1,
           "number": 8,
           "url": "https://open.spotify.com/track/0ZnkkW6pf3S9e9IKBZNrm9",
-          "routeId": "t90ad416689d6385b8d0b"
+          "routeId": "t90ad416689d6385b8d0b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0ZnkkW6pf3S9e9IKBZNrm9",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0ZnkkW6pf3S9e9IKBZNrm9",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -1625,7 +1772,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/3aNNxSj1e0pgaUUxV2GFoD",
-          "routeId": "t5427f13399977266ce12"
+          "routeId": "t5427f13399977266ce12",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/3aNNxSj1e0pgaUUxV2GFoD",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "CRAZY",
@@ -1641,7 +1793,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/5BmNq23RD16LCN9FP6NN0l",
-          "routeId": "t8cb06fda6cb4717737f6"
+          "routeId": "t8cb06fda6cb4717737f6",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/5BmNq23RD16LCN9FP6NN0l",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -1681,7 +1838,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/4JBnvbMM77hCe4FQXF1Ft6",
-          "routeId": "tb725d95b85cf006d39a9"
+          "routeId": "tb725d95b85cf006d39a9",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/4JBnvbMM77hCe4FQXF1Ft6",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "CRAZY - Super CRAZY Remix",
@@ -1689,7 +1851,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/1mFWhADyS2osgjFRVsSofx",
-          "routeId": "t2ce555aabfceb7e088f0"
+          "routeId": "t2ce555aabfceb7e088f0",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/1mFWhADyS2osgjFRVsSofx",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "CRAZY - Vamos Remix",
@@ -1697,7 +1864,12 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/4tGZWc5ZBr4DF03KH8Qh0B",
-          "routeId": "t171a1f6b550857365fbe"
+          "routeId": "t171a1f6b550857365fbe",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/4tGZWc5ZBr4DF03KH8Qh0B",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "CRAZY (Mash-up ver.) (feat. PinkPantheress, Dashaun Wesley)",
@@ -1738,7 +1910,15 @@
           "number": 1,
           "url": "https://open.spotify.com/track/7dVokhn14vnPmUK0HF5hV1",
           "routeId": "t3d887466972056a87203",
-          "trackSource": "https://open.spotify.com/album/2G4myfKwdL4C6sWYj6byB2"
+          "trackSource": "https://open.spotify.com/album/2G4myfKwdL4C6sWYj6byB2",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/7dVokhn14vnPmUK0HF5hV1",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "EASY - Japanese ver.",
@@ -1747,7 +1927,15 @@
           "number": 2,
           "url": "https://open.spotify.com/track/1LkxTuEZPsNAOhNLaZ2NOw",
           "routeId": "tea575da069cb567789d9",
-          "trackSource": "https://open.spotify.com/album/2G4myfKwdL4C6sWYj6byB2"
+          "trackSource": "https://open.spotify.com/album/2G4myfKwdL4C6sWYj6byB2",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/1LkxTuEZPsNAOhNLaZ2NOw",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "Star Signs",
@@ -1788,7 +1976,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/34dagzqtT7Gl5NpQc3aEgO",
-          "routeId": "td44c4e791d30607a11e3"
+          "routeId": "td44c4e791d30607a11e3",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/34dagzqtT7Gl5NpQc3aEgO",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "CRAZY (Japanese ver.) (feat. JP THE WAVY)",
@@ -1796,7 +1992,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/6SSLJHgQDShpZBAPoU94dK",
-          "routeId": "t8a08179dff1ad217e7e1"
+          "routeId": "t8a08179dff1ad217e7e1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/6SSLJHgQDShpZBAPoU94dK",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "CRAZY - Japanese ver. / Chaki Zulu Remix",
@@ -1804,7 +2008,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/53f0i5CNeNICVm67yqCXQM",
-          "routeId": "td2f1e6901d81a27d9ad4"
+          "routeId": "td2f1e6901d81a27d9ad4",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/53f0i5CNeNICVm67yqCXQM",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -1905,7 +2114,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/7DiNz8GX8Tw66ZVxJZNs9R",
-          "routeId": "tcbb633d12c5c75449eb0"
+          "routeId": "tcbb633d12c5c75449eb0",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/7DiNz8GX8Tw66ZVxJZNs9R",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "HOT",
@@ -1937,7 +2154,18 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/3blImx4cXQGUsT3E0GciWl",
-          "routeId": "t47e302a51a63cf429803"
+          "routeId": "t47e302a51a63cf429803",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3blImx4cXQGUsT3E0GciWl",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3blImx4cXQGUsT3E0GciWl",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -2050,7 +2278,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/6MZ8oSuvqMjnvCvwniPNPc",
-          "routeId": "t9f67e318577182938322"
+          "routeId": "t9f67e318577182938322",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/6MZ8oSuvqMjnvCvwniPNPc",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -2140,7 +2376,15 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/6xndk83L8mJQ4sKdGfP4ie",
-          "routeId": "t4839eef8105252d2d8d9"
+          "routeId": "t4839eef8105252d2d8d9",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/6xndk83L8mJQ4sKdGfP4ie",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         },
         {
           "title": "SPAGHETTI",
@@ -2172,7 +2416,15 @@
           "disc": 1,
           "number": 8,
           "url": "https://open.spotify.com/track/69B01HaubYdcIaJKkQXthI",
-          "routeId": "t09587720c92d7fc13128"
+          "routeId": "t09587720c92d7fc13128",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/69B01HaubYdcIaJKkQXthI",
+            "note": "来源曲位正式题名明确标注该语言版本。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/spaghetti/1846119152",
@@ -2253,7 +2505,18 @@
           "disc": 1,
           "number": 7,
           "url": "https://open.spotify.com/track/1UvfHwM1GMxD3I8fkf9Qlo",
-          "routeId": "tb2c358c4985dffab173d"
+          "routeId": "tb2c358c4985dffab173d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1UvfHwM1GMxD3I8fkf9Qlo",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1UvfHwM1GMxD3I8fkf9Qlo",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -2343,7 +2606,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/35hnV92UigWkSi8NBpn68i",
-          "routeId": "t59314763cda288c08b4e"
+          "routeId": "t59314763cda288c08b4e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/35hnV92UigWkSi8NBpn68i",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/35hnV92UigWkSi8NBpn68i",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         },
         {
           "title": "CELEBRATION - Karaoke ver.",
@@ -2385,7 +2659,12 @@
           "number": 1,
           "url": "https://open.spotify.com/track/6wU5RtdPK5Gp3qwUa987Ty",
           "routeId": "t2d57ad4c7812f5774430",
-          "trackSource": "https://open.spotify.com/album/0wti1ZxzH9QwP4J4DJaYMq"
+          "trackSource": "https://open.spotify.com/album/0wti1ZxzH9QwP4J4DJaYMq",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/6wU5RtdPK5Gp3qwUa987Ty",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -2590,7 +2869,18 @@
           "disc": 1,
           "number": 7,
           "url": "https://open.spotify.com/track/51xcAouzzzodU5HAoBAHR3",
-          "routeId": "t6f4a1ebec70fd42ad0d2"
+          "routeId": "t6f4a1ebec70fd42ad0d2",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/51xcAouzzzodU5HAoBAHR3",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/51xcAouzzzodU5HAoBAHR3",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -2735,7 +3025,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/11jeFzj2MaAaKo8YnSMFTH",
-          "routeId": "td5e93a60c95b9d9a3223"
+          "routeId": "td5e93a60c95b9d9a3223",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/11jeFzj2MaAaKo8YnSMFTH",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "BOOMPALA",
@@ -2871,7 +3166,18 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/33ao7QMxJkGE3ppMOntK2h",
-          "routeId": "t2cff35487629db2d334e"
+          "routeId": "t2cff35487629db2d334e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/33ao7QMxJkGE3ppMOntK2h",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/33ao7QMxJkGE3ppMOntK2h",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -3016,7 +3322,18 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/6SdYbnZGkhdaQ8xwc6J3Pz",
-          "routeId": "td1998b34b7af54b32016"
+          "routeId": "td1998b34b7af54b32016",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6SdYbnZGkhdaQ8xwc6J3Pz",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6SdYbnZGkhdaQ8xwc6J3Pz",
+            "note": "来源曲位正式题名明确标注伴奏，无歌词语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -3154,7 +3471,12 @@
           "number": 1,
           "url": "https://open.spotify.com/track/32TEHWUAoImaBAQ4sAa3Fn",
           "routeId": "td3272e3dcc3395b5a371",
-          "trackSource": "https://open.spotify.com/album/7IiehbeFMdgi1QPxBuS6Yv"
+          "trackSource": "https://open.spotify.com/album/7IiehbeFMdgi1QPxBuS6Yv",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/32TEHWUAoImaBAQ4sAa3Fn",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Made My Night",
@@ -3679,6 +4001,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6776076721",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6776076721",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -3749,7 +4076,12 @@
           "url": "https://music.apple.com/us/song/1765433421",
           "disc": 1,
           "number": 1,
-          "routeId": "te7a9ddb4084823c85add"
+          "routeId": "te7a9ddb4084823c85add",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1765433421",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/1765433287",
@@ -3825,6 +4157,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1691657254",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1691657254",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -3893,6 +4230,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1849062324",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1849062324",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -4062,6 +4404,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1765435628",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1765435628",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -4155,7 +4502,12 @@
           "url": "https://music.apple.com/us/song/1765435925",
           "disc": 1,
           "number": 1,
-          "routeId": "t24430a38fd7f270e62b6"
+          "routeId": "t24430a38fd7f270e62b6",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1765435925",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/1765435915",
@@ -4285,6 +4637,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1801426400",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1801426400",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -4316,7 +4673,12 @@
           "url": "https://music.apple.com/us/song/1765435860",
           "disc": 1,
           "number": 1,
-          "routeId": "t15aeb30ce99061288293"
+          "routeId": "t15aeb30ce99061288293",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1765435860",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/1765435859",
@@ -4789,7 +5151,12 @@
           "url": "https://music.apple.com/us/song/1765819795",
           "disc": 1,
           "number": 1,
-          "routeId": "t6bb0d216ab64513bdd27"
+          "routeId": "t6bb0d216ab64513bdd27",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1765819795",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/1765819792",
@@ -4820,7 +5187,12 @@
           "url": "https://music.apple.com/us/song/1765819707",
           "disc": 1,
           "number": 1,
-          "routeId": "t422c87760efa5bdd070c"
+          "routeId": "t422c87760efa5bdd070c",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1765819707",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/1765819706",
@@ -4851,7 +5223,12 @@
           "url": "https://music.apple.com/us/song/1765819701",
           "disc": 1,
           "number": 1,
-          "routeId": "t8c38d8ea0b2d20670786"
+          "routeId": "t8c38d8ea0b2d20670786",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1765819701",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/1765819700",
@@ -4919,6 +5296,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6810394952",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6810394952",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -5043,7 +5425,12 @@
           "url": "https://music.apple.com/us/song/6771669602",
           "disc": 1,
           "number": 1,
-          "routeId": "t09fa81a8aa3b8f8f77a6"
+          "routeId": "t09fa81a8aa3b8f8f77a6",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6771669602",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/6771669599",
@@ -5105,7 +5492,12 @@
           "url": "https://music.apple.com/us/song/6809517428",
           "disc": 1,
           "number": 1,
-          "routeId": "t7bfb63726a60c69e6f47"
+          "routeId": "t7bfb63726a60c69e6f47",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6809517428",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/6809517425",
@@ -5142,6 +5534,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6772026849",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6772026849",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -5235,7 +5632,12 @@
           "url": "https://music.apple.com/us/song/6810483984",
           "disc": 1,
           "number": 1,
-          "routeId": "t554f91e93a07fdfd17e0"
+          "routeId": "t554f91e93a07fdfd17e0",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6810483984",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/6810483861",
@@ -5334,6 +5736,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6763566048",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6763566048",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -5799,7 +6206,12 @@
           "url": "https://music.apple.com/us/song/6811814215",
           "disc": 1,
           "number": 1,
-          "routeId": "t9fd7c3cda9f845702583"
+          "routeId": "t9fd7c3cda9f845702583",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6811814215",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/6811814212",
@@ -5985,7 +6397,12 @@
           "url": "https://music.apple.com/us/song/1804827550",
           "disc": 1,
           "number": 1,
-          "routeId": "t76c837b97dc4cf54b156"
+          "routeId": "t76c837b97dc4cf54b156",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1804827550",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/1804827549",
@@ -6078,7 +6495,12 @@
           "url": "https://music.apple.com/us/song/6775696385",
           "disc": 1,
           "number": 1,
-          "routeId": "t81c7143f3124ca1dbb94"
+          "routeId": "t81c7143f3124ca1dbb94",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6775696385",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/6775696384",
@@ -6109,7 +6531,12 @@
           "url": "https://music.apple.com/us/song/1804829467",
           "disc": 1,
           "number": 1,
-          "routeId": "t03ea4433215f094a94e5"
+          "routeId": "t03ea4433215f094a94e5",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1804829467",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/1804829466",
@@ -6171,7 +6598,12 @@
           "url": "https://music.apple.com/us/song/6776583869",
           "disc": 1,
           "number": 1,
-          "routeId": "t9b1ec4cb1550700fbc12"
+          "routeId": "t9b1ec4cb1550700fbc12",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6776583869",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/6776583654",
@@ -6202,7 +6634,12 @@
           "url": "https://music.apple.com/us/song/1804831303",
           "disc": 1,
           "number": 1,
-          "routeId": "t8d59340b1d28aa5d2970"
+          "routeId": "t8d59340b1d28aa5d2970",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1804831303",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/1804831301",
@@ -6233,7 +6670,12 @@
           "url": "https://music.apple.com/us/song/6793041431",
           "disc": 1,
           "number": 1,
-          "routeId": "t0bd4660fc519d4824bc1"
+          "routeId": "t0bd4660fc519d4824bc1",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6793041431",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/6793041248",
@@ -6270,6 +6712,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1804833655",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1804833655",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
@@ -6490,7 +6937,12 @@
           "url": "https://music.apple.com/us/song/1804822539",
           "disc": 1,
           "number": 2,
-          "routeId": "tef334c75deb7435ef49c"
+          "routeId": "tef334c75deb7435ef49c",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1804822539",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Come Over (Bossa Nova Remix)",
@@ -6498,7 +6950,12 @@
           "url": "https://music.apple.com/us/song/1804822547",
           "disc": 1,
           "number": 3,
-          "routeId": "t580643fa4626354af8f5"
+          "routeId": "t580643fa4626354af8f5",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1804822547",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Come Over (Funk Remix)",
@@ -6506,7 +6963,12 @@
           "url": "https://music.apple.com/us/song/1804823962",
           "disc": 1,
           "number": 4,
-          "routeId": "tc6292cf0109e0326f369"
+          "routeId": "tc6292cf0109e0326f369",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1804823962",
+            "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          }
         },
         {
           "title": "Come Over (Sped Up ver.)",
@@ -6536,6 +6998,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1804823981",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1804823981",
+            "note": "现有来源确切发行曲位及正式曲名明确标注伴奏版本；不按曲序或热度猜测。"
           }
         }
       ],
