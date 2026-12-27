@@ -258,6 +258,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1696914276",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1696914276",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         }
       ],
@@ -2820,7 +2825,18 @@
           "number": 4,
           "credit": "S.E.S.",
           "url": "https://music.bugs.co.kr/track/33485527",
-          "routeId": "t51e013b151c21577f002"
+          "routeId": "t51e013b151c21577f002",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/33485527",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/33485527",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "editionNote": "Bugs原始版曲位；合集仅计确有署名的曲目。",

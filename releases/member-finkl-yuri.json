@@ -16,14 +16,22 @@
           "number": 1,
           "disc": 1,
           "credit": "Tim & Sung Yu-ri",
-          "url": "https://music.bugs.co.kr/album/234377?wl_ref=S_mv_03",
-          "routeId": "t4fb7c58705dc0f71913c"
+          "url": "https://music.bugs.co.kr/track/2059115",
+          "routeId": "t4fb7c58705dc0f71913c",
+          "positionSource": "https://music.bugs.co.kr/album/234377"
         }
       ],
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。；Bugs相同发行编号、日期、整版曲数及原曲位核实，链接完整来源母版。",
       "routeId": "e8c2d2db147ca5c9ce1d6",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.bugs.co.kr/album/234377?wl_ref=S_mv_03"
+      "catalogCountSource": "https://music.bugs.co.kr/album/234377?wl_ref=S_mv_03",
+      "fullEditionLink": {
+        "artist": "source-edition-9e45ae42907106",
+        "routeId": "e6de3a4cba0dcd6b1e7dd",
+        "title": "연인선언",
+        "source": "https://music.bugs.co.kr/album/234377",
+        "catalogCount": 2
+      }
     },
     {
       "title": "한 사람 ('론치 마이 라이프' 삽입곡)",
@@ -58,7 +66,18 @@
           "url": "https://music.bugs.co.kr/track/2505164",
           "artist": "성유리",
           "duration": "03:50",
-          "routeId": "t8a45bffc448ba02025d4"
+          "routeId": "t8a45bffc448ba02025d4",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/2505164",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/2505164",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "editionNote": "Bugs and CJ E&M video https://www.youtube.com/watch?v=x25znEWxQ9o confirm both title and date. First solo single, soundtrack insertion from her own reality series.",

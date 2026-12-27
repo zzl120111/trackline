@@ -17,7 +17,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/6TQBQhiMjS82EFHQEB2qt0",
-          "routeId": "tbb4e34668ffd23a7a876"
+          "routeId": "tbb4e34668ffd23a7a876",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/6TQBQhiMjS82EFHQEB2qt0",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "할 수 있어",
@@ -469,7 +474,18 @@
           "number": 13,
           "url": "https://music.apple.com/us/song/1567364625",
           "routeId": "td3c616d91e948778f8bf",
-          "trackSource": "https://music.apple.com/us/album/kiss-in-christmas/1567364243"
+          "trackSource": "https://music.apple.com/us/album/kiss-in-christmas/1567364243",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1567364625",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1567364625",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         },
         {
           "title": "작별 (Inst.)",
@@ -478,7 +494,18 @@
           "number": 14,
           "url": "https://music.apple.com/us/song/1567364628",
           "routeId": "t1956aba93848ab9d26e2",
-          "trackSource": "https://music.apple.com/us/album/kiss-in-christmas/1567364243"
+          "trackSource": "https://music.apple.com/us/album/kiss-in-christmas/1567364243",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1567364628",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1567364628",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "routeId": "e5e4cc018c22f7aaa9331",
@@ -620,7 +647,12 @@
           "number": 1,
           "credit": "엔알지(NRG)",
           "url": "https://music.bugs.co.kr/track/176058",
-          "routeId": "t56181984528a0cf59754"
+          "routeId": "t56181984528a0cf59754",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.bugs.co.kr/track/176058",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "Messenger, 미소+Ment",
@@ -909,7 +941,18 @@
           "number": 14,
           "url": "https://open.spotify.com/track/1ILrxzSm5qu28ryKY4MUVq",
           "routeId": "tf7ff928385a68ac2346c",
-          "trackSource": "https://open.spotify.com/album/3OFYmQWUYO6jFlHkVx1YuR"
+          "trackSource": "https://open.spotify.com/album/3OFYmQWUYO6jFlHkVx1YuR",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1ILrxzSm5qu28ryKY4MUVq",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1ILrxzSm5qu28ryKY4MUVq",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "routeId": "ef6bc336ed9cea0c67195",
@@ -942,7 +985,12 @@
           "number": 1,
           "credit": "엔알지(NRG)",
           "url": "https://music.bugs.co.kr/track/32312214",
-          "routeId": "t89734c968eae86b48f14"
+          "routeId": "t89734c968eae86b48f14",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.bugs.co.kr/track/32312214",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "메신저",
@@ -1136,112 +1184,182 @@
           "credit": "NRG",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "tcd83f41afd78d4113424"
+          "url": "https://www.melon.com/song/detail.htm?songId=417891",
+          "routeId": "tcd83f41afd78d4113424",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "친구",
           "credit": "NRG",
           "disc": 1,
           "number": 2,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t85d8dc9bf5218285f5a8"
+          "url": "https://www.melon.com/song/detail.htm?songId=417892",
+          "routeId": "t85d8dc9bf5218285f5a8",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "Hit Song",
           "credit": "NRG",
           "disc": 1,
           "number": 3,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t251a53a29d88926202df"
+          "url": "https://www.melon.com/song/detail.htm?songId=417893",
+          "routeId": "t251a53a29d88926202df",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "하루",
           "credit": "NRG",
           "disc": 1,
           "number": 4,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "tc00fbbb7c28e6722f65e"
+          "url": "https://www.melon.com/song/detail.htm?songId=417894",
+          "routeId": "tc00fbbb7c28e6722f65e",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "나 어떡해",
           "credit": "NRG",
           "disc": 1,
           "number": 5,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t1229b8ec7c0897bb6149"
+          "url": "https://www.melon.com/song/detail.htm?songId=417895",
+          "routeId": "t1229b8ec7c0897bb6149",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "Funk It Up",
           "credit": "NRG",
           "disc": 1,
           "number": 6,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t807a1cc5ac59f4a0aeca"
+          "url": "https://www.melon.com/song/detail.htm?songId=417898",
+          "routeId": "t807a1cc5ac59f4a0aeca",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "어색한 사랑",
           "credit": "NRG",
           "disc": 1,
           "number": 7,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t396c9e12c63a52405f4d"
+          "url": "https://www.melon.com/song/detail.htm?songId=417899",
+          "routeId": "t396c9e12c63a52405f4d",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "Remember",
           "credit": "NRG",
           "disc": 1,
           "number": 8,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t24ff81868c7f33586da3"
+          "url": "https://www.melon.com/song/detail.htm?songId=417900",
+          "routeId": "t24ff81868c7f33586da3",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "Oh Ah!",
           "credit": "NRG",
           "disc": 1,
           "number": 9,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t8e7718de26159af64d1e"
+          "url": "https://www.melon.com/song/detail.htm?songId=417901",
+          "routeId": "t8e7718de26159af64d1e",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "I Can Run",
           "credit": "NRG",
           "disc": 1,
           "number": 10,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t6dad7bd99e09fe069671"
+          "url": "https://www.melon.com/song/detail.htm?songId=417902",
+          "routeId": "t6dad7bd99e09fe069671",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "With Us",
           "credit": "NRG",
           "disc": 1,
           "number": 11,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t1522c4acc4b870e82527"
+          "url": "https://www.melon.com/song/detail.htm?songId=417903",
+          "routeId": "t1522c4acc4b870e82527",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "별이 빛나는 밤에 (Hit Song)",
           "credit": "NRG",
           "disc": 1,
           "number": 12,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t0620822c61c019140fe2"
+          "url": "https://www.melon.com/song/detail.htm?songId=417904",
+          "routeId": "t0620822c61c019140fe2",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "나 어떡해 (Remix)",
           "credit": "NRG",
           "disc": 1,
           "number": 13,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "ta20bbaf27f0867f89cc5"
+          "url": "https://www.melon.com/song/detail.htm?songId=417905",
+          "routeId": "ta20bbaf27f0867f89cc5",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         },
         {
           "title": "용서 (중국어 Ver.) (Bonus Track)",
           "credit": "NRG",
           "disc": 1,
           "number": 14,
-          "url": "https://music.bugs.co.kr/album/28453",
-          "routeId": "t817badd91caca7faa36b"
+          "url": "https://www.melon.com/song/detail.htm?songId=417906",
+          "routeId": "t817badd91caca7faa36b",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=28453",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/28453"
+          ]
         }
       ],
       "routeId": "ee9b95ac3f99e4be0de63",
@@ -1670,7 +1788,18 @@
           "number": 12,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=21047880",
           "routeId": "t48f00c77a84b32730eda",
-          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=21047844"
+          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=21047844",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.genie.co.kr/detail/songInfo?xgnm=21047880",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.genie.co.kr/detail/songInfo?xgnm=21047880",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "routeId": "eea3b95b2578d4158c9d0",
@@ -1737,40 +1866,65 @@
           "credit": "NRG",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab",
-          "routeId": "t334e97550b02d6657ff8"
+          "url": "https://www.melon.com/song/detail.htm?songId=30698771",
+          "routeId": "t334e97550b02d6657ff8",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=10106807",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab"
+          ]
         },
         {
           "title": "Boom(붐)",
           "credit": "NRG",
           "disc": 1,
           "number": 2,
-          "url": "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab",
-          "routeId": "t3a7de33d85d4e8f9e2fd"
+          "url": "https://www.melon.com/song/detail.htm?songId=30698772",
+          "routeId": "t3a7de33d85d4e8f9e2fd",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=10106807",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab"
+          ]
         },
         {
           "title": "티파니에서 아침을 remix",
           "credit": "NRG",
           "disc": 1,
           "number": 3,
-          "url": "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab",
-          "routeId": "te9d31cde1cfa39c3aa71"
+          "url": "https://www.melon.com/song/detail.htm?songId=30698773",
+          "routeId": "te9d31cde1cfa39c3aa71",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=10106807",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab"
+          ]
         },
         {
           "title": "Hit song(히트송)remix",
           "credit": "NRG",
           "disc": 1,
           "number": 4,
-          "url": "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab",
-          "routeId": "t7bf9efe54d970a12bf98"
+          "url": "https://www.melon.com/song/detail.htm?songId=30698774",
+          "routeId": "t7bf9efe54d970a12bf98",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=10106807",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab"
+          ]
         },
         {
           "title": "20th 세기 Night (INST)",
           "credit": "NRG",
           "disc": 1,
           "number": 5,
-          "url": "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab",
-          "routeId": "tfeab32b82aac47c2a3f5"
+          "url": "https://www.melon.com/song/detail.htm?songId=30698775",
+          "routeId": "tfeab32b82aac47c2a3f5",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=10106807",
+          "sourceLinkNote": "Melon同艺人同日正式发行整版曲数、顺序和曲名完全相符；另一平台同版曲目直达。保留原版来源。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/20126617?wl_ref=list_ab_03_ab"
+          ]
         }
       ],
       "routeId": "e7e8264f5de4d1a5e8f8f",

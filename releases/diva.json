@@ -456,7 +456,12 @@
           "disc": 1,
           "number": 12,
           "url": "https://open.spotify.com/track/2Zg52jjtBUP7p7FeVce8vD",
-          "routeId": "t78dbe85d1cd9e1c5c137"
+          "routeId": "t78dbe85d1cd9e1c5c137",
+          "trackRole": {
+            "code": "outro",
+            "source": "https://open.spotify.com/track/2Zg52jjtBUP7p7FeVce8vD",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         }
       ],
       "routeId": "e69f450ba35da7bb90af9",
@@ -575,7 +580,12 @@
           "number": 12,
           "disc": 1,
           "url": "https://music.apple.com/us/song/1700426094",
-          "routeId": "t29edee542b561038ad00"
+          "routeId": "t29edee542b561038ad00",
+          "trackRole": {
+            "code": "outro",
+            "source": "https://music.apple.com/us/song/1700426094",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/millennium/1700425452",
@@ -921,96 +931,216 @@
           "credit": "Diva",
           "disc": 1,
           "number": 1,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "t62df93e535ac3a6c475f"
+          "url": "https://www.melon.com/song/detail.htm?songId=316353",
+          "routeId": "t62df93e535ac3a6c475f",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "Action",
           "credit": "Diva",
           "disc": 1,
           "number": 2,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "t03395d8390040f5ba142"
+          "url": "https://www.melon.com/song/detail.htm?songId=316354",
+          "routeId": "t03395d8390040f5ba142",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "바람 바람 바람 (Lust In The Wind)",
           "credit": "Diva",
           "disc": 1,
           "number": 3,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "t46a918aebc02e0d310f6"
+          "url": "https://www.melon.com/song/detail.htm?songId=316355",
+          "routeId": "t46a918aebc02e0d310f6",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "지켜 준다더니",
           "credit": "Diva",
           "disc": 1,
           "number": 4,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "tf48c8da82f82a4220f13"
+          "url": "https://www.melon.com/song/detail.htm?songId=316356",
+          "routeId": "tf48c8da82f82a4220f13",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "Ah-man",
           "credit": "Diva",
           "disc": 1,
           "number": 5,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "t6726de5849385627ebdc"
+          "url": "https://www.melon.com/song/detail.htm?songId=316357",
+          "routeId": "t6726de5849385627ebdc",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "단심(丹心)",
           "credit": "Diva",
           "disc": 1,
           "number": 6,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "te655d5b68d6c31f87094"
+          "url": "https://www.melon.com/song/detail.htm?songId=316358",
+          "routeId": "te655d5b68d6c31f87094",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "Only One",
           "credit": "Diva",
           "disc": 1,
           "number": 7,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "tb66c76d1e1670496034a"
+          "url": "https://www.melon.com/song/detail.htm?songId=316359",
+          "routeId": "tb66c76d1e1670496034a",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "Jam Tonight",
           "credit": "Diva",
           "disc": 1,
           "number": 8,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "tfc7a5c555d70c356bca8"
+          "url": "https://www.melon.com/song/detail.htm?songId=316360",
+          "routeId": "tfc7a5c555d70c356bca8",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "Loving Time",
           "credit": "Diva",
           "disc": 1,
           "number": 9,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "te3f719825d709ff52625"
+          "url": "https://www.melon.com/song/detail.htm?songId=316361",
+          "routeId": "te3f719825d709ff52625",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "나비",
           "credit": "Diva",
           "disc": 1,
           "number": 10,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "t74756618636b78626887"
+          "url": "https://www.melon.com/song/detail.htm?songId=316362",
+          "routeId": "t74756618636b78626887",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "가봐",
           "credit": "Diva",
           "disc": 1,
           "number": 11,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "te5a05650c9cc3a1939ff"
+          "url": "https://www.melon.com/song/detail.htm?songId=316363",
+          "routeId": "te5a05650c9cc3a1939ff",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         },
         {
           "title": "Auction (Remix)",
           "credit": "Diva",
           "disc": 1,
           "number": 12,
-          "url": "https://www.melon.com/album/detail.htm?albumId=16671",
-          "routeId": "t230a541f003ce8a17344"
+          "url": "https://www.melon.com/song/detail.htm?songId=316364",
+          "routeId": "t230a541f003ce8a17344",
+          "trackSourceEvidence": "https://www.melon.com/album/detail.htm?albumId=16671",
+          "sourceLinkNote": "Melon原发行整版完整曲目位置及曲名一致；使用该平台曲目资料页。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=16671"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=16671",
+            "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          }
         }
       ],
       "routeId": "ea22b9346bc890cb7cfb3",

@@ -284,6 +284,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1829604512",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1829604512",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         }
       ],
@@ -334,6 +339,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1250734877",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1250734877",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         }
       ],
@@ -888,7 +898,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1519403551",
-          "routeId": "ta0cd10eb2f61d33d0327"
+          "routeId": "ta0cd10eb2f61d33d0327",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.apple.com/us/song/1519403551",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "Hiphop Rescue Team (feat. Epik High, 김진표, Eric, Joosuc, 조피디, 김창렬, BILL STAX & 이준)",

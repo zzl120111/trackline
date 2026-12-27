@@ -50,7 +50,7 @@
       "participation": true,
       "catalogCount": 3,
       "catalogCountSource": "https://music.bugs.co.kr/album/173725",
-      "editionNote": "Bugs与Maniadb均列2008-12-29三曲；前两轨客席。Apple官方艺人页Lee Ha Lin也列出两轨。Maniadb称数字单曲，Bugs分类为正規，保留版次实际曲数并注明.",
+      "editionNote": "Bugs与Maniadb均列2008-12-29三曲；前两轨客席。Apple官方艺人页Lee Ha Lin也列出两轨。Maniadb称数字单曲，Bugs分类为正規，保留版次实际曲数并注明.；Bugs相同发行编号、日期、整版曲数及原曲位核实，链接完整来源母版。",
       "routeId": "eacad39a2080ee0a62cb1",
       "tracks": [
         {
@@ -71,7 +71,14 @@
           "url": "https://music.bugs.co.kr/track/1675804",
           "routeId": "t34b2c1c52ec1cc655a68"
         }
-      ]
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-63b52dc48aa481",
+        "routeId": "e7ba3ad679ed86ebae4ed",
+        "title": "Happy Ending",
+        "source": "https://music.bugs.co.kr/album/173725",
+        "catalogCount": 3
+      }
     },
     {
       "title": "속마음 (The bottom heart)",
@@ -186,7 +193,18 @@
           "number": 2,
           "flatPosition": 2,
           "url": "https://music.bugs.co.kr/track/3143056",
-          "routeId": "t2d6e562823451d25b9c5"
+          "routeId": "t2d6e562823451d25b9c5",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/3143056",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/3143056",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         },
         {
           "title": "고장난 심장 (Piano ver.)",

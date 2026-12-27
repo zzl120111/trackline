@@ -66,7 +66,18 @@
           "credit": "Jewelry S",
           "url": "https://music.bugs.co.kr/track/1814825",
           "routeId": "t02930784bedbd2e657f0",
-          "trackSourceEvidence": "同平台正式发行ID、日期、标题、期望曲数及原盘曲位、曲名、署名一致的已核录音直达链接。"
+          "trackSourceEvidence": "同平台正式发行ID、日期、标题、期望曲数及原盘曲位、曲名、署名一致的已核录音直达链接。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/1814825",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/1814825",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "editionNote": "母版8曲，2009 Jewelry S两个参与曲位。",
@@ -150,6 +161,48 @@
         "source": "https://music.bugs.co.kr/album/335058",
         "catalogCount": 2
       }
+    },
+    {
+      "title": "Do You Know My Heart Pt.2",
+      "date": "2012-07-13",
+      "type": "single",
+      "credit": "MJ (써니사이드)",
+      "source": "https://open.spotify.com/album/7msybWQKuRGmXSTEIE31yC",
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/7msybWQKuRGmXSTEIE31yC",
+      "typeSource": "https://music.bugs.co.kr/album/335058",
+      "dateEvidence": "原发行来源：https://music.bugs.co.kr/album/335058；Spotify本次READY完整有序曲目未提供独立发行日期。",
+      "dateSource": "https://music.bugs.co.kr/album/335058",
+      "full": false,
+      "routeId": "e34ae10522789baa1febf",
+      "editionNote": "已有同源完整母版的具体署名／标题明确个人演唱或客串；保留对应原曲位，不把整版发行算作个人。",
+      "identitySource": "https://open.spotify.com/album/7msybWQKuRGmXSTEIE31yC",
+      "fullEditionLink": {
+        "artist": "source-edition-a02fa38c84c8c1",
+        "routeId": "e86df852af42cdda6b39a",
+        "title": "Do You Know My Heart Pt.2",
+        "source": "https://open.spotify.com/album/7msybWQKuRGmXSTEIE31yC",
+        "catalogCount": 2
+      },
+      "tracks": [
+        {
+          "title": "Do You Know My Heart Pt.2 (Feat. 하주연)",
+          "credit": "MJ (써니사이드), 하주연",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/2roq6fVrCPgo5WUOFM6b75",
+          "routeId": "t3d9302755d12b9389ddb",
+          "verifiedContributors": [
+            {
+              "id": "member-jewelry-jooyeon",
+              "name": "Baby J",
+              "role": "实际演唱或客串",
+              "source": "https://open.spotify.com/album/7msybWQKuRGmXSTEIE31yC",
+              "identitySource": "https://open.spotify.com/album/7msybWQKuRGmXSTEIE31yC"
+            }
+          ]
+        }
+      ]
     }
   ],
   "routeHistory": []

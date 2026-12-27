@@ -52,7 +52,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.bugs.co.kr/track/2113097",
-          "routeId": "tbaaaa0f64bce21109917"
+          "routeId": "tbaaaa0f64bce21109917",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/2113097",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/2113097",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ]
     },
@@ -67,7 +78,7 @@
       "typeSource": "https://music.bugs.co.kr/album/294229",
       "identitySource": "https://music.bugs.co.kr/artist/30914",
       "full": false,
-      "editionNote": "Bugs原声带完整母版共11轨，当前版权方禁止播放；仅第1轨明确署名조하랑，第10轨伴奏未署名，不归个人。",
+      "editionNote": "Bugs原声带完整母版共11轨，当前版权方禁止播放；仅第1轨明确署名조하랑，第10轨伴奏未署名，不归个人。；Bugs相同发行编号、日期、整版曲数及原曲位核实，链接完整来源母版。",
       "routeId": "ef7a5bd4d563713a48fd1",
       "tracks": [
         {
@@ -79,7 +90,14 @@
           "availabilityNote": "Bugs currently not playable due rightsholder request",
           "routeId": "ta0407542f1419480a014"
         }
-      ]
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-74e77a7012870a",
+        "routeId": "e3a371df3faebc0e2ea20",
+        "title": "두근두근 달콤 (KBS 2TV 아침드라마)",
+        "source": "https://music.bugs.co.kr/album/294229",
+        "catalogCount": 11
+      }
     },
     {
       "title": "내 사랑만은",
@@ -143,7 +161,18 @@
           "disc": 1,
           "number": 3,
           "url": "https://music.bugs.co.kr/track/2521114",
-          "routeId": "t708b6febd7ee139d1ac7"
+          "routeId": "t708b6febd7ee139d1ac7",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/2521114",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/2521114",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ]
     },
@@ -187,6 +216,17 @@
             "source": "https://music.bugs.co.kr/album/336912",
             "sameEditionVerified": true,
             "note": "平台明确曲目位置及署名，经逐曲位核实。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/2723420",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/2723420",
+            "note": "正式平台曲名明确标注伴奏版本。"
           }
         }
       ],

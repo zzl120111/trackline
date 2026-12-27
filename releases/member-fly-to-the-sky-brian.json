@@ -239,7 +239,7 @@
       "source": "https://music.bugs.co.kr/album/218122",
       "typeSource": "https://music.bugs.co.kr/album/218122",
       "credit": "Brian Joo",
-      "full": false,
+      "full": true,
       "tracks": [
         {
           "title": "In My Head",
@@ -255,12 +255,27 @@
           "originalArtist": "Jason Derulo",
           "versionSource": "https://www.genie.co.kr/playlist/detailView?plmSeq=92",
           "isCover": true
+        },
+        {
+          "title": "In My Head (inst.)",
+          "credit": "브라이언(Brian)",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.bugs.co.kr/track/1941549",
+          "routeId": "t79453aa81c1dfb37edb8",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/218122",
+            "note": "Bugs发行原曲名明确标注inst."
+          },
+          "version": "翻唱录音的伴奏版",
+          "versionSource": "https://music.bugs.co.kr/album/218122"
         }
       ],
-      "editionNote": "Korean rendition of Jason Derulo original https://music.bugs.co.kr/album/218123?wl_ref=S_tr_01_01; KBS confirms date. Exact edition total not confirmed.",
+      "editionNote": "Korean rendition of Jason Derulo original https://music.bugs.co.kr/album/218123?wl_ref=S_tr_01_01; KBS confirms date. Exact edition total not confirmed.；Bugs同一发行218122现完整可查2曲（正曲及伴奏），原条目旧数1是未完整核验的显示，保留原Genie直达及稳定ID。",
       "routeId": "e03cebca89980f04f443d",
-      "catalogCount": 1,
-      "catalogCountSource": "https://world.kbs.co.kr/service/contents_view.htm?board_code=music_artist&board_seq=233340&id=&lang=e&menu_cate=artist&page=52",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.bugs.co.kr/album/218122",
       "cover": {
         "provider": "Bugs",
         "source": "https://music.bugs.co.kr/album/218122",
@@ -272,7 +287,7 @@
     },
     {
       "title": "Propose (Original Soundtrack)",
-      "date": "2011-03-28",
+      "date": "2011-04-04",
       "type": "ost",
       "source": "https://music.bugs.co.kr/album/273427",
       "typeSource": "https://music.bugs.co.kr/album/273427",
@@ -284,11 +299,12 @@
           "number": 1,
           "disc": 1,
           "credit": "Brian Joo",
-          "url": "https://music.bugs.co.kr/album/273427",
-          "routeId": "t914e3b7bfba4ea8e8475"
+          "url": "https://music.bugs.co.kr/track/2286991",
+          "routeId": "t914e3b7bfba4ea8e8475",
+          "positionSource": "https://music.bugs.co.kr/album/273427"
         }
       ],
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。；原条目日期2011-03-28来源未定：Bugs实际指定发行编号273427为2011-04-04、6曲完整。日期修正，保留原稳定ID、英语发行题名及参与第1曲。",
       "routeId": "e385c0e78de831298594a",
       "catalogCount": 6,
       "catalogCountSource": "https://music.bugs.co.kr/album/273427",
@@ -299,6 +315,13 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/2734/273427.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-e73d594e99f493",
+        "routeId": "e9a7bc1f9d81eb07e5c22",
+        "title": "프로포즈 (Propose)",
+        "source": "https://music.bugs.co.kr/album/273427",
+        "catalogCount": 6
       }
     },
     {
@@ -604,7 +627,15 @@
           "number": 3,
           "url": "https://open.spotify.com/track/0AzKg3sm8vuE19wr9GRX5v",
           "routeId": "tc87897159d7c6583e584",
-          "trackSourceEvidence": "https://open.spotify.com/album/5MdvbhMAozSCD1t4zjayFr"
+          "trackSourceEvidence": "https://open.spotify.com/album/5MdvbhMAozSCD1t4zjayFr",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/0AzKg3sm8vuE19wr9GRX5v",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确注明语言版本；不排除使用其他语言。"
+          }
         }
       ],
       "editionNote": "Spotify READY 当前完整母版顺序、录音链接及个人署名逐项核对。按个人实际署名收录，非全个人发行；完整发行可跳转母版。",
@@ -614,6 +645,15 @@
         "title": "I Stand - EP",
         "source": "https://open.spotify.com/album/5MdvbhMAozSCD1t4zjayFr",
         "catalogCount": 5
+      },
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5MdvbhMAozSCD1t4zjayFr",
+        "url": "https://i.scdn.co/image/ab67616d0000b273af032366ea564e978f1dde7c",
+        "w": 640,
+        "h": 640,
+        "title": "I Stand - EP",
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
       }
     }
   ],

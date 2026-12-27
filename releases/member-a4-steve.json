@@ -14,7 +14,7 @@
       "participation": true,
       "catalogCount": 10,
       "catalogCountSource": "https://music.bugs.co.kr/album/67",
-      "editionNote": "Bugs数字版10轨第5/7明确署名Steve (A4)，第5曲Bugs参与信息注明客席，第7曲母版名单及Maniadb均确认。只记2曲实际参与，不复制整版；第7曲单独ID尚未核实，以母版出处标示。",
+      "editionNote": "Bugs数字版10轨第5/7明确署名Steve (A4)，第5曲Bugs参与信息注明客席，第7曲母版名单及Maniadb均确认。只记2曲实际参与，不复制整版；第7曲单独ID尚未核实，以母版出处标示。；Bugs相同发行编号、日期、整版曲数及原曲位核实，链接完整来源母版。",
       "routeId": "ef4ba32429a49cb71b9bd",
       "tracks": [
         {
@@ -32,10 +32,18 @@
           "disc": 1,
           "number": 7,
           "flatPosition": 7,
-          "url": "https://music.bugs.co.kr/album/67",
-          "routeId": "t3467a47b2584695ed76e"
+          "url": "https://music.bugs.co.kr/track/3375",
+          "routeId": "t3467a47b2584695ed76e",
+          "positionSource": "https://music.bugs.co.kr/album/67"
         }
-      ]
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-80caa70d3f538a",
+        "routeId": "eaf3622cbeb17a8f50b5d",
+        "title": "Round One",
+        "source": "https://music.bugs.co.kr/album/67",
+        "catalogCount": 10
+      }
     }
   ],
   "routeHistory": []

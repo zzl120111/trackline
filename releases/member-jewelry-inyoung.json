@@ -22,7 +22,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/7cEqb88buIEEHt01cNXddP",
-          "routeId": "t247cd45901065d86516c"
+          "routeId": "t247cd45901065d86516c",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/7cEqb88buIEEHt01cNXddP",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "Hit",
@@ -110,7 +115,18 @@
           "disc": 1,
           "number": 12,
           "url": "https://open.spotify.com/track/4B8o7iF0tPH160xP9gz2Hm",
-          "routeId": "ta21bf2d59bb11b4478b1"
+          "routeId": "ta21bf2d59bb11b4478b1",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4B8o7iF0tPH160xP9gz2Hm",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4B8o7iF0tPH160xP9gz2Hm",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "editionNote": "Spotify实际完整发行曲序；日期由所列独立来源核实，不声称此艺人全生涯发行已齐。",
@@ -236,7 +252,18 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/4T9OyuubQjO5tnz60BfJWx",
-          "routeId": "tffc90ed86b1ed6668f7d"
+          "routeId": "tffc90ed86b1ed6668f7d",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4T9OyuubQjO5tnz60BfJWx",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4T9OyuubQjO5tnz60BfJWx",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         },
         {
           "title": "Cinderella (Inst.)",
@@ -244,7 +271,18 @@
           "disc": 1,
           "number": 6,
           "url": "https://open.spotify.com/track/6e3EQXsDkFGviU8kqpZs4I",
-          "routeId": "t3728feb46e3b08296789"
+          "routeId": "t3728feb46e3b08296789",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6e3EQXsDkFGviU8kqpZs4I",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6e3EQXsDkFGviU8kqpZs4I",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "editionNote": "Spotify实际完整发行曲序；日期由所列独立来源核实，不声称此艺人全生涯发行已齐。",
@@ -686,7 +724,18 @@
           "previousTrackSource": "https://music.apple.com/us/album/1440559944",
           "trackSourceEvidence": "https://music.apple.com/us/album/1440559944",
           "providerTrackTitle": "Believe Me (Inst.)",
-          "providerTrackCredit": "Seo In Young"
+          "providerTrackCredit": "Seo In Young",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/believe-me-inst/1440559944?i=1440559947&uo=4",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/believe-me-inst/1440559944?i=1440559947&uo=4",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         },
         {
           "disc": 1,
@@ -702,6 +751,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/always-inst/1440559944?i=1440559948&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/always-inst/1440559944?i=1440559948&uo=4",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         }
       ],
@@ -849,7 +903,18 @@
           "previousTrackSource": "https://music.apple.com/us/album/1796148684",
           "trackSourceEvidence": "https://music.apple.com/us/album/1796148684",
           "providerTrackTitle": "여전히 사랑하고 있어 (Instrumental)",
-          "providerTrackCredit": "Seo In Young"
+          "providerTrackCredit": "Seo In Young",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/%EC%97%AC%EC%A0%84%ED%9E%88-%EC%82%AC%EB%9E%91%ED%95%98%EA%B3%A0-%EC%9E%88%EC%96%B4-instrumental/1796148684?i=1796148686&uo=4",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/%EC%97%AC%EC%A0%84%ED%9E%88-%EC%82%AC%EB%9E%91%ED%95%98%EA%B3%A0-%EC%9E%88%EC%96%B4-instrumental/1796148684?i=1796148686&uo=4",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
@@ -961,6 +1026,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/527798853",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/shooting-star-instrumental/527798734?i=527798853&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],
@@ -1003,7 +1073,73 @@
         "title": "투유 프로젝트 슈가맨, Pt. 38 - Single",
         "source": "https://music.apple.com/us/album/1267750725",
         "catalogCount": 2
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/73/93/8c/73938cca-6e3f-b6cb-05c1-b10fe867cb25/8809492063928.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1267750725",
+        "w": 600,
+        "h": 600,
+        "title": "투유 프로젝트 슈가맨, Pt. 38",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       }
+    },
+    {
+      "title": "돈의 화신 (SBS 주말드라마) OST",
+      "date": "2013-04-20",
+      "type": "ost",
+      "credit": "서인영",
+      "source": "https://music.bugs.co.kr/album/366208",
+      "catalogCount": 20,
+      "catalogCountSource": "https://music.bugs.co.kr/album/366208",
+      "typeSource": "https://music.bugs.co.kr/album/366208",
+      "full": false,
+      "routeId": "eb996bda3c164966c1e25",
+      "editionNote": "已有同源完整母版的具体署名／标题明确个人演唱或客串；保留对应原曲位，不把整版发行算作个人。",
+      "identitySource": "https://music.bugs.co.kr/album/366208",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-366208",
+        "routeId": "ed00dafa6ba88b1c29764",
+        "title": "돈의 화신 (SBS 주말드라마) OST",
+        "source": "https://music.bugs.co.kr/album/366208",
+        "catalogCount": 20
+      },
+      "tracks": [
+        {
+          "title": "너는 사랑이다",
+          "credit": "서인영",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.bugs.co.kr/track/2955635",
+          "routeId": "t39f37a27bdc76753c431",
+          "verifiedContributors": [
+            {
+              "id": "member-jewelry-inyoung",
+              "name": "Seo In-young",
+              "role": "实际演唱或客串",
+              "source": "https://music.bugs.co.kr/album/366208",
+              "identitySource": "https://music.bugs.co.kr/album/366208"
+            }
+          ]
+        },
+        {
+          "title": "너는 사랑이다 (Acoustic ver.)",
+          "credit": "서인영",
+          "disc": 1,
+          "number": 8,
+          "url": "https://music.bugs.co.kr/track/2955641",
+          "routeId": "t51657b4c9f54f3cf99bc",
+          "verifiedContributors": [
+            {
+              "id": "member-jewelry-inyoung",
+              "name": "Seo In-young",
+              "role": "实际演唱或客串",
+              "source": "https://music.bugs.co.kr/album/366208",
+              "identitySource": "https://music.bugs.co.kr/album/366208"
+            }
+          ]
+        }
+      ]
     }
   ],
   "routeHistory": []

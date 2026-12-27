@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-28",
+  "batch": "05:10 SGT",
+  "base": "ca5932f511bd288e6b294baf7bfe57e54a47eb8d",
+  "reviewedCandidates": [],
+  "previousReviewFiles": [
+    "catalog-audit-20261228-photo-review-0010.json",
+    "catalog-audit-20261228-photo-review-0110.json",
+    "catalog-audit-20261228-photo-review-0210.json",
+    "catalog-audit-20261228-photo-review-0310.json",
+    "catalog-audit-20261228-photo-review-0410.json"
+  ],
+  "removedReferences": [],
+  "fullRecheckAfterMerge": {
+    "refs": 3342,
+    "owners": 973,
+    "decodeUniquePaths": 3130,
+    "unavailableLocalRefs": 0,
+    "shaMismatches": 0,
+    "strictWithinGalleryDuplicates": 0,
+    "perceptualOrSourceCandidates": 214,
+    "crossOwnerExactSharedPhotos": 14,
+    "releaseCoverVariantCount": 27,
+    "sameCoverReferencesWithinVariantList": 0
+  },
+  "pendingCandidates": 0,
+  "note": "全库重新解码及SHA、硬重复、感知检查；214旧候选与前批同owner、path、SHA，不重复视觉。新增许可真图1张无新候选，未删除旧数据。"
+}

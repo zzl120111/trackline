@@ -544,7 +544,12 @@
           "number": 1,
           "disc": 1,
           "url": "https://open.spotify.com/track/7lRmBAmYMgMs69DpfkyHuS",
-          "routeId": "t01c6171d788ebd6f5c97"
+          "routeId": "t01c6171d788ebd6f5c97",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/7lRmBAmYMgMs69DpfkyHuS",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "다시 (feat. Yoo Jae Seok)",
@@ -836,6 +841,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1158863224",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1158863224",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         }
       ],
@@ -1212,6 +1222,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1547786787",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1547786787",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         },
         {
@@ -1226,6 +1241,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1547786788",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1547786788",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         }
       ],
@@ -1748,6 +1768,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1158867652",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1158867652",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         },
         {
@@ -1800,7 +1825,12 @@
           "number": 2,
           "disc": 1,
           "url": "https://music.apple.com/us/song/1158867309",
-          "routeId": "tfb742af4744485e4be13"
+          "routeId": "tfb742af4744485e4be13",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.apple.com/us/song/1158867309",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "회상",

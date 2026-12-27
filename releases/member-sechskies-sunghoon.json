@@ -161,7 +161,12 @@
           "number": 1,
           "credit": "Kang Sung Hoon",
           "url": "https://open.spotify.com/track/6Yw63pUkkPyfLDNAdOkNxU",
-          "routeId": "t66749984f9d68bd94217"
+          "routeId": "t66749984f9d68bd94217",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/6Yw63pUkkPyfLDNAdOkNxU",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "My girl",
@@ -409,7 +414,18 @@
           "number": 15,
           "credit": "Kang Sung Hoon",
           "url": "https://open.spotify.com/track/6MOyXHLJL0fYcsf7vjUd6C",
-          "routeId": "t5f23b9c3bc7123f99a98"
+          "routeId": "t5f23b9c3bc7123f99a98",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6MOyXHLJL0fYcsf7vjUd6C",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6MOyXHLJL0fYcsf7vjUd6C",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/song/1811528556",

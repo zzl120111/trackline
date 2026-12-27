@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-28",
+  "batch": "05:10 SGT 第二轮清欠／第一代",
+  "sourceCommit": "ca5932f511bd288e6b294baf7bfe57e54a47eb8d",
+  "scope": {
+    "profiles": 172,
+    "roots": 34,
+    "members": 138
+  },
+  "before": {
+    "audioProfiles": 149,
+    "views": 1233,
+    "positions": 8080,
+    "roles": 43,
+    "language": 255,
+    "exact": 1008,
+    "mother": 192,
+    "gaps": 33,
+    "noAudioProfiles": 23
+  },
+  "after": {
+    "audioProfiles": 149,
+    "views": 1263,
+    "positions": 8144,
+    "roles": 472,
+    "language": 391,
+    "exact": 1029,
+    "mother": 222,
+    "gaps": 12,
+    "noAudioProfiles": 23
+  },
+  "photoScope": {
+    "before": {
+      "scope": 172,
+      "buckets": [
+        130,
+        23,
+        17,
+        2,
+        0
+      ],
+      "atLeast2": 19,
+      "atLeast5": 2
+    },
+    "after": {
+      "scope": 172,
+      "buckets": [
+        129,
+        24,
+        17,
+        2,
+        0
+      ],
+      "atLeast2": 19,
+      "atLeast5": 2
+    }
+  },
+  "changes": {
+    "motherNew": 20,
+    "motherNewTracks": 208,
+    "memberNew": 30,
+    "memberNewTracks": 63,
+    "fullEditionLink": 20,
+    "editionNote": 20,
+    "motherAddedPosition": 1,
+    "tracks": 1,
+    "catalogCount": 1,
+    "catalogCountSource": 1,
+    "full": 1,
+    "date": 1,
+    "alternateFullEditionEvidence": 2,
+    "direct": 116,
+    "trackRole": 416,
+    "trackLanguage": 124,
+    "cover": 14,
+    "genres": 12,
+    "facts": 26,
+    "photos": 1
+  },
+  "newIndependentIdentities": 0,
+  "remainingExactGaps": [
+    {
+      "profile": "artist-click-b",
+      "artist": "Click-B",
+      "edition": "내사랑 싸가지",
+      "source": "https://music.bugs.co.kr/album/8000056",
+      "count": 22,
+      "positions": 1
+    },
+    {
+      "profile": "artist-diva",
+      "artist": "DIVA",
+      "edition": "신라의 달밤 OST",
+      "source": "https://music.bugs.co.kr/album/8257",
+      "count": 18,
+      "positions": 1
+    },
+    {
+      "profile": "artist-finkl",
+      "artist": "Fin.K.L",
+      "edition": "몽(夢)",
+      "source": "https://music.bugs.co.kr/album/3444",
+      "count": 10,
+      "positions": 1
+    },
+    {
+      "profile": "artist-koyote",
+      "artist": "KOYOTE",
+      "edition": "1999",
+      "source": "https://music.apple.com/us/album/1999-ep/804455526?uo=4",
+      "count": 4,
+      "positions": 4
+    },
+    {
+      "profile": "artist-sharp",
+      "artist": "S#arp",
+      "edition": "4ever Feel So Good (NONE)",
+      "source": "https://music.apple.com/us/album/4ever-feel-so-good-none/1618872508?uo=4",
+      "count": 12,
+      "positions": 12
+    },
+    {
+      "profile": "member-diva-jeenie",
+      "artist": "Various Artists",
+      "edition": "Only Diva",
+      "source": "https://music.bugs.co.kr/album/8010901",
+      "count": 13,
+      "positions": 1
+    },
+    {
+      "profile": "member-finkl-hyori",
+      "artist": "Lee Hyori",
+      "edition": "H-Logic",
+      "source": "https://music.apple.com/us/album/1389706026",
+      "count": 7,
+      "positions": 7
+    },
+    {
+      "profile": "member-papaya-se-jung",
+      "artist": "Kang Se-jung",
+      "edition": "환상의 타이밍 OST (KBC 광주방송)",
+      "source": "https://music.bugs.co.kr/album/20284948",
+      "count": 10,
+      "positions": 1
+    },
+    {
+      "profile": "member-shinhwa-eric",
+      "artist": "Eric",
+      "edition": "M+TEN",
+      "source": "https://music.bugs.co.kr/album/412092",
+      "count": 5,
+      "positions": 1
+    },
+    {
+      "profile": "member-sugar-leeharin",
+      "artist": "Lee Harin",
+      "edition": "Winter7 Project - Snow Party",
+      "source": "https://music.amazon.it/albums/B081TQ3BRJ",
+      "count": 4,
+      "positions": 2
+    },
+    {
+      "profile": "member-sugar-yookhyeseung",
+      "artist": "Yook Hye-seung",
+      "edition": "Winter7 Project - Snow Party",
+      "source": "https://music.amazon.it/albums/B081TQ3BRJ",
+      "count": 4,
+      "positions": 2
+    },
+    {
+      "profile": "member-turtles-leegang",
+      "artist": "Lee Kang",
+      "edition": "DayZ",
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=79931557",
+      "count": 7,
+      "positions": 1
+    }
+  ],
+  "additionalPriorCleanup": {
+    "alternateEvidence": 2,
+    "unresolved": [
+      [
+        "member-papaya-se-jung",
+        "https://music.bugs.co.kr/album/20284948",
+        "title/date/count conflict",
+        "환상의 타이밍 OST (KBC 광주방송)",
+        "2019-10-29",
+        9,
+        "2019-10-29",
+        10
+      ],
+      [
+        "member-diva-jeenie",
+        "https://music.bugs.co.kr/album/8010901",
+        "title/date/count conflict",
+        "Only Diva",
+        "2005-09-01",
+        13,
+        "2005-08-29",
+        13
+      ],
+      [
+        "finkl",
+        "https://music.bugs.co.kr/album/3444",
+        "title/date/count conflict",
+        "몽(夢)",
+        "1999-09",
+        10,
+        "1999-10",
+        10
+      ],
+      [
+        "diva",
+        "https://music.bugs.co.kr/album/8257",
+        "title/date/count conflict",
+        "신라의 달밤",
+        "2001",
+        18,
+        "2001-05-24",
+        18
+      ],
+      [
+        "click-b",
+        "https://music.bugs.co.kr/album/8000056",
+        "title/date/count conflict",
+        "내사랑 싸가지",
+        "2004-01-16",
+        20,
+        "2004-01-16",
+        22
+      ],
+      [
+        "member-turtles-leegang",
+        "https://www.genie.co.kr/detail/albumInfo?axnm=79931557",
+        "HTTP000 timeout, no retry"
+      ],
+      [
+        "member-sugar-leeharin/member-sugar-yookhyeseung",
+        "https://music.amazon.it/albums/B081TQ3BRJ",
+        "HTTP000 timeout, no retry"
+      ],
+      [
+        "member-shinhwa-eric",
+        "https://music.bugs.co.kr/album/412092",
+        "timeout, no retry"
+      ]
+    ]
+  },
+  "limitations": [
+    "固定172档，确切曲数1029+同版母版222等于1251/1263=99.05%，不等同全生涯曲库或全字段准确率。23档未确证独立音乐发行。",
+    "图库≥5 2/172、129零，远低于目标。实际下载台南市政府10张来源照片，仅保留真实个人演出许可原图1张；3 Commons 403、2超时后停止，无候选计数。",
+    "20个完整来源母版208曲位，20同版链接，其中Koojunyup原链接仅query修复；2个Yeeun他平台来源候选不冒同版。Brian《In My Head》Bugs实际2曲，保留原ID并追加真实伴奏；《Propose》Bugs确切日期修正，旧说明保留。",
+    "Apple KOYOTE 804455526 US返回4首实际位置1/2/3/6，KR无曲位；S#arp 1618872508 US 12首位置2–13，KR无曲位；保留原分母及待核缺口。",
+    "20 Wheesung完整发行51曲位，另10参与视图12位（同版母版），9原图≥596px，8小图实际解码仅无大图备用，3原图未得不写。",
+    "9张Seo Taiji官方真实封面496×500至500×500已实际解码，仅合规来源展示；其他5封面复用已核同版。未核定位不展示。",
+    "根104直达（45原源精确，59同版Melon），母版12；Bugs新ID逐条核对，无确认拒绝后绕过，25请求24成功1超时；分路独立，已核同日来源不重复。"
+  ],
+  "photoReview": {
+    "refs": 3342,
+    "owners": 973,
+    "decodeUniquePaths": 3130,
+    "unavailableLocalRefs": 0,
+    "shaMismatches": 0,
+    "strictWithinGalleryDuplicates": 0,
+    "perceptualOrSourceCandidates": 214,
+    "crossOwnerExactSharedPhotos": 14,
+    "releaseCoverVariantCount": 27,
+    "sameCoverReferencesWithinVariantList": 0
+  },
+  "globalGallery": {
+    "localPhotos": 919,
+    "localPhotoFiles": 3056,
+    "verifiedUniquePhotoFiles": 3056,
+    "photoProfilesZero": 1085,
+    "photoProfilesOne": 341,
+    "photoProfilesTwoToFour": 334,
+    "photoProfilesFiveToFifteen": 232,
+    "photoProfilesOverFifteen": 10,
+    "photoProfilesAtLeastTwo": 576,
+    "photoProfilesAtLeastFive": 242,
+    "photoProfilesTotal": 2002
+  }
+}

@@ -1106,6 +1106,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/ooops-instrumental/1264438856?i=1264438863&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/ooops-instrumental/1264438856?i=1264438863&uo=4",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         }
       ],
@@ -1304,7 +1309,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.bugs.co.kr/track/80357333",
-          "routeId": "tad9896e37417f000801f"
+          "routeId": "tad9896e37417f000801f",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/80357333",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/80357333",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "fullEditionLink": {

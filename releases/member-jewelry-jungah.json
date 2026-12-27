@@ -212,6 +212,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1526446264",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1526446264",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         }
       ],
@@ -242,12 +247,20 @@
           "number": 1,
           "title": "행복한 나를",
           "credit": "Park Jung A",
-          "url": "https://music.bugs.co.kr/album/4156739",
-          "routeId": "te3e8eecc7620d1b6e185"
+          "url": "https://music.bugs.co.kr/track/6512618",
+          "routeId": "te3e8eecc7620d1b6e185",
+          "positionSource": "https://music.bugs.co.kr/album/4156739"
         }
       ],
-      "editionNote": "真实署名参与；节目母版以实际曲数为分母。",
-      "routeId": "e0dcf133c809529b2de5f"
+      "editionNote": "真实署名参与；节目母版以实际曲数为分母。；Bugs相同发行编号、日期、整版曲数及原曲位核实，链接完整来源母版。",
+      "routeId": "e0dcf133c809529b2de5f",
+      "fullEditionLink": {
+        "artist": "source-edition-1509b57e26843c",
+        "routeId": "eef18c87be5ec2f72a15e",
+        "title": "<불후의 명곡> - 작곡가 박근태 편 2부",
+        "source": "https://music.bugs.co.kr/album/4156739",
+        "catalogCount": 4
+      }
     },
     {
       "title": "Star Empire - Single",
@@ -290,6 +303,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/527798853",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/shooting-star-instrumental/527798734?i=527798853&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         }
       ],

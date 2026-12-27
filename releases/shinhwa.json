@@ -162,7 +162,12 @@
           "disc": 1,
           "number": 1,
           "durationMs": 43266,
-          "routeId": "t80b64e1140ac5cfb209c"
+          "routeId": "t80b64e1140ac5cfb209c",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/39V8HeTRGUSUITJ9eJHPqQ",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "YO! 악동보고서",
@@ -307,7 +312,12 @@
           "disc": 1,
           "number": 1,
           "durationMs": 87293,
-          "routeId": "t78129d1b6fd662204f45"
+          "routeId": "t78129d1b6fd662204f45",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/4uYmKLHqHbxPbVjbUxJGeM",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "I Wanna Be",
@@ -2041,7 +2051,12 @@
           "disc": 1,
           "number": 1,
           "durationMs": 35854,
-          "routeId": "tae95cf3a01c9ee43b62f"
+          "routeId": "tae95cf3a01c9ee43b62f",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/5IoW1qUMer9OeeOIHlyBpf",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "Oh! - New Club-Mix Version",
@@ -3465,8 +3480,13 @@
           "number": 1,
           "disc": 1,
           "credit": "SHINHWA",
-          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80511670",
-          "routeId": "t59ad8cd60caf7422505a"
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=83355836",
+          "routeId": "t59ad8cd60caf7422505a",
+          "trackSourceEvidence": "https://www.genie.co.kr/detail/albumInfo?axnm=80511670",
+          "sourceLinkNote": "Genie原发行完整曲数、全部顺序曲名匹配，采用真实曲目详情ID。",
+          "alternateSources": [
+            "https://www.genie.co.kr/detail/albumInfo?axnm=80511670"
+          ]
         }
       ],
       "editionNote": "原平台正式独立先行单曲；实际原始发行完整1曲，专辑版本另行保留。",
@@ -4175,7 +4195,12 @@
           "number": 1,
           "disc": 1,
           "url": "https://music.apple.com/us/song/1060497506",
-          "routeId": "t84c4d7fd44fb76a932b5"
+          "routeId": "t84c4d7fd44fb76a932b5",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.apple.com/us/song/1060497506",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "I Wanna Be",
@@ -4948,6 +4973,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1567364307",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1567364307",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         },
         {
@@ -4962,6 +4992,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1567364308",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1567364308",
+            "note": "已核实正式曲名明确标注伴奏版；复用既有精确录音语言证据。"
           }
         }
       ],

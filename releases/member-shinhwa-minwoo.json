@@ -49,7 +49,12 @@
           "number": 1,
           "credit": "LEE MIN-WOO",
           "url": "https://open.spotify.com/track/37613TckCcwzd12UBwAIYw",
-          "routeId": "ta51f5bec22be08968192"
+          "routeId": "ta51f5bec22be08968192",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/37613TckCcwzd12UBwAIYw",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "Punch",
@@ -429,7 +434,12 @@
           "number": 7,
           "credit": "LEE MIN-WOO",
           "url": "https://open.spotify.com/track/6cv8hhK2hTiKxLjaGX6NwC",
-          "routeId": "tc23ad26a06ef7f8c83ff"
+          "routeId": "tc23ad26a06ef7f8c83ff",
+          "trackRole": {
+            "code": "interlude",
+            "source": "https://open.spotify.com/track/6cv8hhK2hTiKxLjaGX6NwC",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "Sometimes",
@@ -793,7 +803,12 @@
           "number": 7,
           "credit": "LEE MIN-WOO",
           "url": "https://open.spotify.com/track/2repcXYD4COd2PvIkTY2Vt",
-          "routeId": "t334f6b65d0f640c147e3"
+          "routeId": "t334f6b65d0f640c147e3",
+          "trackRole": {
+            "code": "interlude",
+            "source": "https://open.spotify.com/track/2repcXYD4COd2PvIkTY2Vt",
+            "note": "正式平台曲目名称明确为序曲、间奏曲或尾曲；仅按曲目明示位置分类。"
+          }
         },
         {
           "title": "Sometimes",
@@ -986,7 +1001,18 @@
           "number": 2,
           "credit": "LEE MIN-WOO",
           "url": "https://open.spotify.com/track/4tnFPrgIq9s34P1J3lxRKJ",
-          "routeId": "t60fb8d3285c3626ee077"
+          "routeId": "t60fb8d3285c3626ee077",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4tnFPrgIq9s34P1J3lxRKJ",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4tnFPrgIq9s34P1J3lxRKJ",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "dateSource": "https://music.apple.com/us/album/again-single/1739707909",

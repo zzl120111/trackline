@@ -1604,11 +1604,12 @@
           "number": 3,
           "disc": 1,
           "credit": "Fin.K.L",
-          "url": "https://music.bugs.co.kr/album/33004",
-          "routeId": "t6acc15b28f2f299ede60"
+          "url": "https://music.bugs.co.kr/track/492145",
+          "routeId": "t6acc15b28f2f299ede60",
+          "positionSource": "https://music.bugs.co.kr/album/33004"
         }
       ],
-      "editionNote": "已核实指定版共12首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。",
+      "editionNote": "已核实指定版共12首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。；Bugs同一ID的完整12曲目录，正式题名有韩文副标题、日期和第3曲题名均准确吻合。",
       "routeId": "ee225276b2157d5886027",
       "catalogCount": 12,
       "catalogCountSource": "https://music.bugs.co.kr/album/33004",
@@ -1620,6 +1621,13 @@
         "w": 1072,
         "h": 1200,
         "note": "对应发行平台封面实际解码，来源引用；不复制版权图像至仓库。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-961716ee56f9eb",
+        "routeId": "ee6100f52ff760d7ad0a8",
+        "title": "2002 Soccer Festival(함께하는 순간)",
+        "source": "https://music.bugs.co.kr/album/33004",
+        "catalogCount": 12
       }
     },
     {
@@ -1842,7 +1850,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/2UejtxK8HXijOJwxEMDDVJ",
-          "routeId": "tc268a7a9a1786f9c413e"
+          "routeId": "tc268a7a9a1786f9c413e",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2UejtxK8HXijOJwxEMDDVJ",
+            "note": "正式平台曲名明确标注伴奏版本；未判断其他录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2UejtxK8HXijOJwxEMDDVJ",
+            "note": "正式平台曲名明确标注伴奏版本。"
+          }
         }
       ],
       "rights": {
