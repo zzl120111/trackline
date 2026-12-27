@@ -99,7 +99,7 @@ fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Er
  function trackList(items,url){
   const discs=new Map();
   for(const x of items){const d=Number.isInteger(x.t.disc)&&x.t.disc>0?x.t.disc:1;if(!discs.has(d))discs.set(d,[]);discs.get(d).push(x);}
-  return [...discs].map(([d,ts])=>(discs.size>1||d>1?'<h5>第'+d+'碟</h5>':'')+'<ol>'+ts.map(({t,j})=>'<li value="'+(Number.isInteger(t.number)&&t.number>0?t.number:j+1)+'"><a href="'+url+'&amp;track='+encodeURIComponent(t.routeId||j)+'">'+e(t.title)+'</a>'+(t.credit?' <small>· '+e(t.credit)+'</small>':'')+((t.originalArtist||t.originalTitle||t.originalWork||t.coverSong===true||t.isCover===true||t.version==='cover')?' <span class="badge">'+e(t.version==='cover'?'翻唱版':t.version||'原作／版本资料')+'</span>':'')+'</li>').join('')+'</ol>').join('');
+  return [...discs].map(([d,ts])=>(discs.size>1||d>1?'<h5>第'+d+'碟</h5>':'')+'<ol>'+ts.map(({t,j})=>'<li value="'+(Number.isInteger(t.number)&&t.number>0?t.number:j+1)+'"><a href="'+url+'&amp;track='+encodeURIComponent(t.routeId||j)+'">'+e(t.title)+'</a>'+(window.TracklineTrackRoles?.render(t)??'')+(t.credit?' <small>· '+e(t.credit)+'</small>':'')+((t.originalArtist||t.originalTitle||t.originalWork||t.coverSong===true||t.isCover===true||t.version==='cover')?' <span class="badge">'+e(t.version==='cover'?'翻唱版':t.version||'原作／版本资料')+'</span>':'')+'</li>').join('')+'</ol>').join('');
  }
  let pendingDetails=new Map();
  function populate(el){const data=pendingDetails.get(el.id);if(!data)return;const target=el.querySelector("[data-release-tracks]");if(target){target.innerHTML=trackList(data.tracks,data.url);pendingDetails.delete(el.id);}}
