@@ -7373,10 +7373,10 @@
     },
     {
       "name": "Apple Music KR",
-      "kind": "dated_third_party_reference",
+      "kind": "snapshot",
       "source": "https://captunes.com/charts/kr/songs?date=2026-12-26",
-      "period": "2026-12-26 · Captunes韩国区第三方 Apple Music Top100 日期快照；06:01:49 SGT复查页面明确12/26及25日对比，与23:58 SGT所存同日期快照仅19/100同位ID，原快照留档；非Apple官方自然日结算，不提前转为暂定实际。",
-      "movement": true,
+      "period": "2026-12-26 · 暂定实际（参考快照）· Captunes 韩国 Apple Music Top100 第三方26日榜，完整100名。12/27 06:01:49 SGT采集，23:04 SGT复查日期与前一日对比，100/100曲目ID及榜位与当前留存完全一致；23:00已满24小时，仍无正式数据，按暂定实际展示。早期同日期快照仅19个同位ID，另留档不计；非Apple官方自然日结算，原始升降留档，不作正式可比升降，获正式榜后替换。",
+      "movement": false,
       "referenceOnly": true,
       "chartDate": "2026-12-26",
       "sourceObservedCount": 100,
@@ -8782,7 +8782,9 @@
           "sid": "issue-4a61bc0d913d4e091b9f",
           "cid": "d2e01909ce60eade4bd5"
         }
-      ]
+      ],
+      "provisionalActual": true,
+      "provisionalSince": "2026-12-27T23:00:00+08:00"
     }
   ],
   "news": [
@@ -14137,9 +14139,9 @@
   ],
   "chartCoverage": {
     "formalRows": 500,
-    "provisionalActualRows": 0,
-    "pureReferenceRows": 150,
-    "effectiveActualRows": 500,
+    "provisionalActualRows": 100,
+    "pureReferenceRows": 50,
+    "effectiveActualRows": 600,
     "totalUniquePositions": 650
   }
 }
