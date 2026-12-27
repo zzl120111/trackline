@@ -58,6 +58,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/nineteen-instrumental/1606702945?i=1606703044&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/nineteen-instrumental/1606702945?i=1606703044&uo=4",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
           }
         }
       ],
@@ -108,6 +113,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/teddy-bear-instrumental/1619747252?i=1619747467&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/teddy-bear-instrumental/1619747252?i=1619747467&uo=4",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
           }
         }
       ],
@@ -373,7 +383,68 @@
         "source": "https://open.spotify.com/album/4mj2mIydZYvONlklytC17S",
         "catalogCount": 9
       },
-      "routeId": "edcbd07f2d4c950cfb0c0"
+      "routeId": "edcbd07f2d4c950cfb0c0",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27348153d3b3401ef88b0730798",
+        "source": "https://open.spotify.com/album/4mj2mIydZYvONlklytC17S",
+        "w": 640,
+        "h": 640,
+        "title": "Show Me The Money 12 Semi Final",
+        "note": "准确发行源官方页面原封面URL，实际原图解码，非截图、非插值放大；使用浏览器临时缓存。"
+      }
+    },
+    {
+      "title": "SUPERPOWER",
+      "date": "2024-07-23",
+      "type": "ost",
+      "credit": "VALORANT, KISS OF LIFE, Mark Tuan",
+      "source": "https://open.spotify.com/album/2lRuBPNcFnHAxOXEZ3xAK4",
+      "typeSource": "https://music.bugs.co.kr/artist/20188383/albums?wl_ref=S_ar_01_03",
+      "full": false,
+      "tracks": [
+        {
+          "title": "SUPERPOWER",
+          "credit": "VALORANT, JULIE & NATTY (KISS OF LIFE), Mark Tuan",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/5ZenLPQegJ5KOIMntM6Qiu",
+          "routeId": "tf6e04247db6df0efa628",
+          "trackSource": "https://open.spotify.com/album/2lRuBPNcFnHAxOXEZ3xAK4",
+          "verifiedContributors": [
+            {
+              "id": "member-kiss-of-life-natty",
+              "name": "NATTY",
+              "role": "实际演唱或客串",
+              "source": "https://kissoflife.jp/biography/natty.html",
+              "identitySource": "https://kissoflife.jp/biography/natty.html"
+            }
+          ]
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/artist/20188383/albums?wl_ref=S_ar_01_03",
+      "editionNote": "KISS OF LIFE日本官网成员简介分别列明该曲演唱；发行保持企划署名，不标个人原创专辑。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737a41b637cc662288c975da31",
+        "source": "https://open.spotify.com/album/2lRuBPNcFnHAxOXEZ3xAK4",
+        "w": 640,
+        "h": 640,
+        "title": "SUPERPOWER",
+        "note": "同一官方发行/封面真实资源，复用此前已实解码高清原图及哈希；展示引用。"
+      },
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/2lRuBPNcFnHAxOXEZ3xAK4",
+      "identitySource": "https://kissoflife.jp/biography/natty.html",
+      "creditSource": "https://kissoflife.jp/biography/natty.html",
+      "fullEditionLink": {
+        "artist": "kiss-of-life",
+        "routeId": "e004cbb0f6cde94c5708c",
+        "title": "SUPERPOWER",
+        "source": "https://open.spotify.com/album/2lRuBPNcFnHAxOXEZ3xAK4",
+        "catalogCount": 1
+      },
+      "routeId": "e3ff429b7bac15233cf4a"
     }
   ],
   "routeHistory": []

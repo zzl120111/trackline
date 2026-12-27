@@ -299,7 +299,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.bugs.co.kr/album/4133505",
-          "routeId": "t97699ba7110d7061d61b"
+          "routeId": "t97699ba7110d7061d61b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4133505",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4133505",
+            "note": "已核来源版次曲位正式曲名注明伴奏版。"
+          }
         }
       ],
       "routeId": "e56e667088921144f9141",
@@ -364,40 +375,70 @@
           "credit": "izna",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/album/4149229",
-          "routeId": "t084156f1f1777cd427bd"
+          "url": "https://music.apple.com/us/album/metronome/6773562141?i=6773562144&uo=4",
+          "routeId": "t084156f1f1777cd427bd",
+          "trackSourceEvidence": "https://music.apple.com/us/album/set-the-tempo-ep/6773562141?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4149229",
+            "https://music.apple.com/us/album/set-the-tempo-ep/6773562141"
+          ]
         },
         {
           "title": "R.I.P.",
           "credit": "izna",
           "disc": 1,
           "number": 2,
-          "url": "https://music.bugs.co.kr/album/4149229",
-          "routeId": "t9c72fd4a116804663a9d"
+          "url": "https://music.apple.com/us/album/r-i-p/6773562141?i=6773562146&uo=4",
+          "routeId": "t9c72fd4a116804663a9d",
+          "trackSourceEvidence": "https://music.apple.com/us/album/set-the-tempo-ep/6773562141?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4149229",
+            "https://music.apple.com/us/album/set-the-tempo-ep/6773562141"
+          ]
         },
         {
           "title": "INFINITY",
           "credit": "izna",
           "disc": 1,
           "number": 3,
-          "url": "https://music.bugs.co.kr/album/4149229",
-          "routeId": "tacb2afced12076fcc64c"
+          "url": "https://music.apple.com/us/album/infinity/6773562141?i=6773562147&uo=4",
+          "routeId": "tacb2afced12076fcc64c",
+          "trackSourceEvidence": "https://music.apple.com/us/album/set-the-tempo-ep/6773562141?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4149229",
+            "https://music.apple.com/us/album/set-the-tempo-ep/6773562141"
+          ]
         },
         {
           "title": "ROCK, PAPER, SCISSORS",
           "credit": "izna",
           "disc": 1,
           "number": 4,
-          "url": "https://music.bugs.co.kr/album/4149229",
-          "routeId": "t5ca3f7fef6ff14fc4d88"
+          "url": "https://music.apple.com/us/album/rock-paper-scissors/6773562141?i=6773562148&uo=4",
+          "routeId": "t5ca3f7fef6ff14fc4d88",
+          "trackSourceEvidence": "https://music.apple.com/us/album/set-the-tempo-ep/6773562141?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4149229",
+            "https://music.apple.com/us/album/set-the-tempo-ep/6773562141"
+          ]
         },
         {
           "title": "LEAN ON ME",
           "credit": "izna",
           "disc": 1,
           "number": 5,
-          "url": "https://music.bugs.co.kr/album/4149229",
-          "routeId": "t11344b6d1dc8a4e18e72"
+          "url": "https://music.apple.com/us/album/lean-on-me/6773562141?i=6773562149&uo=4",
+          "routeId": "t11344b6d1dc8a4e18e72",
+          "trackSourceEvidence": "https://music.apple.com/us/album/set-the-tempo-ep/6773562141?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4149229",
+            "https://music.apple.com/us/album/set-the-tempo-ep/6773562141"
+          ]
         }
       ],
       "routeId": "e15b512bfd2735a2d6d84",
@@ -435,8 +476,13 @@
           "credit": "izna",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/artist/80401603/albums?type=RELEASE",
-          "routeId": "t2380678af98427947ca7"
+          "url": "https://open.spotify.com/track/1jpGUuKQqfdb1DctPQ963u",
+          "routeId": "t2380678af98427947ca7",
+          "trackSourceEvidence": "https://open.spotify.com/album/2IcNmYGjDug2nEzCD0LiTp",
+          "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/artist/80401603/albums?type=RELEASE"
+          ]
         }
       ],
       "routeId": "e7ff71e5098d04380bd7f",
@@ -458,40 +504,94 @@
           "credit": "izna",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/album/40842515",
-          "routeId": "t69b4c4ae597b4051d40a"
+          "url": "https://music.apple.com/us/album/dumb-hot/6795909372?i=6795909373&uo=4",
+          "routeId": "t69b4c4ae597b4051d40a",
+          "trackSourceEvidence": "https://music.apple.com/us/album/handle-with-care-ep/6795909372?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/40842515",
+            "https://music.apple.com/us/album/handle-with-care-ep/6795909372"
+          ]
         },
         {
           "title": "HEADACHE",
           "credit": "izna",
           "disc": 1,
           "number": 2,
-          "url": "https://music.bugs.co.kr/album/40842515",
-          "routeId": "t8e3f915614c09f9683bf"
+          "url": "https://music.apple.com/us/album/headache/6795909372?i=6795909494&uo=4",
+          "routeId": "t8e3f915614c09f9683bf",
+          "trackSourceEvidence": "https://music.apple.com/us/album/handle-with-care-ep/6795909372?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/40842515",
+            "https://music.apple.com/us/album/handle-with-care-ep/6795909372"
+          ]
         },
         {
           "title": "IZNA (Japanese Ver.)",
           "credit": "izna",
           "disc": 1,
           "number": 3,
-          "url": "https://music.bugs.co.kr/album/40842515",
-          "routeId": "t1c205e1ca7fd592dbff3"
+          "url": "https://music.apple.com/us/album/izna-japanese-ver/6795909372?i=6795909496&uo=4",
+          "routeId": "t1c205e1ca7fd592dbff3",
+          "trackSourceEvidence": "https://music.apple.com/us/album/handle-with-care-ep/6795909372?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/40842515",
+            "https://music.apple.com/us/album/handle-with-care-ep/6795909372"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.bugs.co.kr/album/40842515",
+            "note": "已核来源正式曲名明确标注该语言发行版本，未判断逐句语言。"
+          }
         },
         {
           "title": "SIGN (Japanese Ver.)",
           "credit": "izna",
           "disc": 1,
           "number": 4,
-          "url": "https://music.bugs.co.kr/album/40842515",
-          "routeId": "td7b591adc00583a75a25"
+          "url": "https://music.apple.com/us/album/sign-japanese-ver/6795909372?i=6795909497&uo=4",
+          "routeId": "td7b591adc00583a75a25",
+          "trackSourceEvidence": "https://music.apple.com/us/album/handle-with-care-ep/6795909372?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/40842515",
+            "https://music.apple.com/us/album/handle-with-care-ep/6795909372"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.bugs.co.kr/album/40842515",
+            "note": "已核来源正式曲名明确标注该语言发行版本，未判断逐句语言。"
+          }
         },
         {
           "title": "Mamma Mia (Japanese Ver.)",
           "credit": "izna",
           "disc": 1,
           "number": 5,
-          "url": "https://music.bugs.co.kr/album/40842515",
-          "routeId": "t2442163bc909c76b533f"
+          "url": "https://music.apple.com/us/album/mamma-mia-japanese-ver/6795909372?i=6795909498&uo=4",
+          "routeId": "t2442163bc909c76b533f",
+          "trackSourceEvidence": "https://music.apple.com/us/album/handle-with-care-ep/6795909372?uo=4",
+          "sourceLinkNote": "Apple官方iTunes公开元数据：同一母版ID、发行日、全部音频曲数，具体碟序曲序、曲名和署名一致。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/40842515",
+            "https://music.apple.com/us/album/handle-with-care-ep/6795909372"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.bugs.co.kr/album/40842515",
+            "note": "已核来源正式曲名明确标注该语言发行版本，未判断逐句语言。"
+          }
         }
       ],
       "routeId": "e98a863eb4b0329f41560",

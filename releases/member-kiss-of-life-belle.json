@@ -114,6 +114,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1752474563",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/my-sweet-mobster-original-television-soundtrack-pt/1752474561",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
           }
         }
       ],
@@ -209,7 +214,18 @@
           "credit": "BELLE",
           "disc": 1,
           "number": 2,
-          "routeId": "tb8913491cafd4bd5391e"
+          "routeId": "tb8913491cafd4bd5391e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/33829765",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/33829765",
+            "note": "已核来源版次曲位正式曲名注明伴奏版。"
+          }
         }
       ],
       "rights": {
@@ -221,6 +237,171 @@
       "catalogCount": 2,
       "typeSource": "https://music.bugs.co.kr/album/20787990",
       "routeId": "e55a13beca0a130facc5f"
+    },
+    {
+      "title": "Promise",
+      "type": "single",
+      "date": "2025-12-09",
+      "credit": "DOYOUNG",
+      "source": "https://music.apple.com/us/album/promise-single/1852427558?uo=4",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Whistle (feat. BELLE)",
+          "credit": "DOYOUNG, BELLE of KISS OF LIFE",
+          "url": "https://music.apple.com/us/album/whistle-feat-belle/1852427558?i=1852427561&uo=4",
+          "disc": 1,
+          "number": 2,
+          "routeId": "t3a8f6c6a9ddd82dbcaed",
+          "verifiedContributors": [
+            {
+              "id": "member-kiss-of-life-belle",
+              "name": "BELLE",
+              "role": "实际演唱或客串",
+              "source": "https://global.shop.smtown.com/products/doyoung-single-promise",
+              "identitySource": "https://global.shop.smtown.com/products/doyoung-single-promise"
+            }
+          ]
+        }
+      ],
+      "rights": {
+        "name": "℗ 2025 SM Entertainment",
+        "source": "https://music.apple.com/us/album/promise-single/1852427558?uo=4"
+      },
+      "typeSource": "https://music.apple.com/us/album/promise-single/1852427558?uo=4",
+      "editionNote": "SM官方商品明确两曲，其中第2曲为BELLE参与演唱。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/67/85/57678529-caae-ef1a-b5c5-fb60c4009542/888735954153.png/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/promise-single/1852427558?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "Promise"
+      },
+      "catalogCount": 2,
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1852427558",
+      "identitySource": "https://global.shop.smtown.com/products/doyoung-single-promise",
+      "creditSource": "https://global.shop.smtown.com/products/doyoung-single-promise",
+      "fullEditionLink": {
+        "artist": "member-nct-doyoung",
+        "routeId": "e4ac5c519cf9a68a5c365",
+        "title": "Promise",
+        "source": "https://music.apple.com/us/album/promise-single/1852427558?uo=4",
+        "catalogCount": 2
+      },
+      "routeId": "e8373e660203bda60c234"
+    },
+    {
+      "title": "Make it hot - The 2nd Mini Album",
+      "type": "ep",
+      "date": "2026-09-07",
+      "credit": "MINHO",
+      "source": "https://music.apple.com/us/album/6807374684",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Liquid (feat. BELLE)",
+          "credit": "MINHO, BELLE of KISS OF LIFE",
+          "url": "https://music.apple.com/us/song/6807374687",
+          "disc": 1,
+          "number": 2,
+          "routeId": "t9c37fe0cdc92e9f846fd",
+          "verifiedContributors": [
+            {
+              "id": "member-kiss-of-life-belle",
+              "name": "BELLE",
+              "role": "实际演唱或客串",
+              "source": "https://en.smtownandstore.com/product/video-call-event-minho-the-2nd-mini-album-make-it-hot-hot-island-ver/29653/category/148/display/1/",
+              "identitySource": "https://en.smtownandstore.com/product/video-call-event-minho-the-2nd-mini-album-make-it-hot-hot-island-ver/29653/category/148/display/1/"
+            }
+          ]
+        }
+      ],
+      "rights": {
+        "name": "℗ 2026 SM Entertainment",
+        "source": "https://music.apple.com/us/album/6807374684"
+      },
+      "typeSource": "https://music.apple.com/us/album/6807374684",
+      "editionNote": "完整母版已核；该成员实际参与曲位独立展示，不误列为整张个人发行。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/2a/bc/9f2abc5c-0d15-1e96-cb5b-11ddc4522a44/888735956966.png/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/6807374684",
+        "w": 100,
+        "h": 100,
+        "title": "Make it hot - The 2nd Mini Album"
+      },
+      "catalogCount": 6,
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=6807374684",
+      "identitySource": "https://en.smtownandstore.com/product/video-call-event-minho-the-2nd-mini-album-make-it-hot-hot-island-ver/29653/category/148/display/1/",
+      "creditSource": "https://en.smtownandstore.com/product/video-call-event-minho-the-2nd-mini-album-make-it-hot-hot-island-ver/29653/category/148/display/1/",
+      "fullEditionLink": {
+        "artist": "member-shinee-minho",
+        "routeId": "e309420f308fca7afcbc9",
+        "title": "Make it hot - The 2nd Mini Album",
+        "source": "https://music.apple.com/us/album/6807374684",
+        "catalogCount": 6
+      },
+      "routeId": "e450bc63a45f5acfa1781"
+    },
+    {
+      "title": "CMYK",
+      "date": "2024-12-06",
+      "type": "single",
+      "credit": "dress feat. BELLE of KISS OF LIFE",
+      "source": "https://music.bugs.co.kr/album/4111273",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.bugs.co.kr/album/4111273",
+      "typeSource": "https://music.bugs.co.kr/album/4111273",
+      "full": true,
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Twilight (Feat. 벨 of KISS OF LIFE, BIG Naughty (서동현))",
+          "credit": "dress, BELLE of KISS OF LIFE, BIG Naughty",
+          "url": "https://music.bugs.co.kr/track/6275013",
+          "genre": "R&B",
+          "genreSource": "https://music.bugs.co.kr/album/4111273",
+          "verifiedContributors": [
+            {
+              "id": "member-kiss-of-life-belle",
+              "name": "BELLE",
+              "role": "客串演唱",
+              "source": "https://music.bugs.co.kr/track/6275013",
+              "identitySource": "https://kissoflife.jp/biography/belle.html"
+            }
+          ],
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4111273",
+            "note": "Bugs实际标记标题曲；第二首不推测。"
+          },
+          "routeId": "t833ab9be479cb334a5b6"
+        },
+        {
+          "disc": 1,
+          "number": 2,
+          "title": "Everything bout you (Feat. 벨 of KISS OF LIFE, 로꼬)",
+          "credit": "dress, BELLE of KISS OF LIFE, Loco",
+          "url": "https://music.bugs.co.kr/track/6274860",
+          "genre": "R&B",
+          "genreSource": "https://music.bugs.co.kr/album/4111273",
+          "verifiedContributors": [
+            {
+              "id": "member-kiss-of-life-belle",
+              "name": "BELLE",
+              "role": "客串演唱",
+              "source": "https://music.bugs.co.kr/track/6274860",
+              "identitySource": "https://kissoflife.jp/biography/belle.html"
+            }
+          ],
+          "routeId": "t7ddef6d12dc890fac060"
+        }
+      ],
+      "identitySource": "https://kissoflife.jp/biography/belle.html",
+      "editionNote": "Bugs原版两曲；BELLE 官方日站列明两首均客串演唱。此为合作发行的全部参与曲位，不冒称BELLE个人主发行。",
+      "routeId": "e1be84bb6866c5b0ea59c"
     }
   ],
   "routeHistory": []

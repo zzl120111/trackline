@@ -21,7 +21,12 @@
           "url": "https://music.bugs.co.kr/album/4156472",
           "genre": "New Synthwave",
           "genreSource": "https://prtimes.jp/main/html/rd/p/000000007.000192898.html",
-          "routeId": "t3c23bfb35b6066675f1f"
+          "routeId": "t3c23bfb35b6066675f1f",
+          "trackRole": {
+            "code": "pre-release",
+            "source": "https://prtimes.com/main/html/rd/p/000000007.000192898.html",
+            "note": "A2O Entertainment Japan确认该独立发行在10月13日先于同名专辑发布。"
+          }
         }
       ],
       "editionNote": "Apple Music与韩国Bugs发行署名为A2O、A2O SOUL；本档关联实际演唱组合，不将A2O误为独立艺人。",
@@ -51,7 +56,15 @@
           "durationMs": 248000,
           "genre": "New Synthwave",
           "genreSource": "https://prtimes.jp/main/html/rd/p/000000007.000192898.html",
-          "routeId": "t99b17728984b2a78a2e0"
+          "routeId": "t99b17728984b2a78a2e0",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://prtimes.com/main/html/rd/p/000000007.000192898.html",
+            "note": "A2O Entertainment Japan正式公告确认该曲先行发行，并与Dancing in the Dark组成专辑双主打。",
+            "additionalCodes": [
+              "pre-release"
+            ]
+          }
         },
         {
           "title": "Dancing in the Dark",
@@ -62,7 +75,12 @@
           "durationMs": 168000,
           "genre": "K-Pop",
           "genreSource": "https://music.apple.com/us/album/dancing-in-the-dark/6830057356?i=6830057487&uo=4",
-          "routeId": "te4ac35209042b0d699df"
+          "routeId": "te4ac35209042b0d699df",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://prtimes.com/main/html/rd/p/000000007.000192898.html",
+            "note": "A2O Entertainment Japan正式公告明确本曲与SUPERSTAR为双主打。"
+          }
         },
         {
           "title": "While We’re Young",
@@ -101,6 +119,34 @@
       "editionNote": "Apple Music与韩国Bugs发行署名为A2O、A2O SOUL；本档关联实际演唱组合，不将A2O误为独立艺人。",
       "routeId": "eb7fe6da31c5aff751a29",
       "cover": {
+        "provider": "A2O Entertainment Japan",
+        "url": "https://prcdn.freetls.fastly.net/release_image/192898/7/192898-7-a48c67bdc5e37ba46940c13fc24c25ac-3900x3900.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+        "source": "https://prtimes.com/main/html/rd/p/000000007.000192898.html",
+        "title": "SUPERSTAR",
+        "editionSource": "https://music.apple.com/us/album/superstar-ep/6830057356",
+        "variantLabel": "数字版浅色字标",
+        "w": 1350,
+        "h": 1350,
+        "credit": "A2O Entertainment",
+        "license": "版权保留，仅官方发布原图来源展示",
+        "note": "A2O Entertainment Japan正式发布的数字封面，两种视觉已实际解码并目视验证为不同；并非实体包装宣传拼图，不将受限图永久复制入公开仓。"
+      },
+      "coverVariants": [
+        {
+          "provider": "A2O Entertainment Japan",
+          "url": "https://prcdn.freetls.fastly.net/release_image/192898/7/192898-7-babffd6c68799ec054cc4ec3ad715c34-3900x3900.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+          "source": "https://prtimes.com/main/html/rd/p/000000007.000192898.html",
+          "title": "SUPERSTAR",
+          "editionSource": "https://music.apple.com/us/album/superstar-ep/6830057356",
+          "variantLabel": "数字版深色星轨",
+          "w": 1350,
+          "h": 1350,
+          "credit": "A2O Entertainment",
+          "license": "版权保留，仅官方发布原图来源展示",
+          "note": "A2O Entertainment Japan正式发布的数字封面，两种视觉已实际解码并目视验证为不同；并非实体包装宣传拼图，不将受限图永久复制入公开仓。"
+        }
+      ],
+      "previousCover": {
         "provider": "Apple Music",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/18/ab/3b18ab34-7d32-d62c-a1d5-c15352e3d6ab/888272192056_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/superstar-ep/6830057356?uo=4",

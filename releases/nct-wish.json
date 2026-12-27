@@ -150,7 +150,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.bugs.co.kr/album/4103052",
-          "routeId": "t8ea5a1c33a6ef11dc00f"
+          "routeId": "t8ea5a1c33a6ef11dc00f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.bugs.co.kr/album/4103052",
+            "note": "已核来源正式曲名明确标注该语言发行版本，未判断逐句语言。"
+          }
         },
         {
           "title": "Tears Are Falling (Japanese Ver.)",
@@ -158,7 +166,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.bugs.co.kr/album/4103052",
-          "routeId": "tf01eb1d2ac4bf397a222"
+          "routeId": "tf01eb1d2ac4bf397a222",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.bugs.co.kr/album/4103052",
+            "note": "已核来源正式曲名明确标注该语言发行版本，未判断逐句语言。"
+          }
         }
       ],
       "routeId": "e698f415c2df22347026c",
@@ -179,16 +195,42 @@
           "credit": "NCT WISH",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/album/4103285",
-          "routeId": "tc4f0fd7548cdd713b8b2"
+          "url": "https://music.apple.com/us/album/songbird-korean-version/1751623231?i=1751623232&uo=4",
+          "routeId": "tc4f0fd7548cdd713b8b2",
+          "trackSourceEvidence": "https://music.apple.com/us/album/songbird-single/1751623231?uo=4",
+          "sourceLinkNote": "同一艺人、发行日期、完整母版曲数及全部原始碟序曲序、曲名与署名一致；采用已核实同版另一发行平台直达曲目。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4103285"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.bugs.co.kr/album/4103285",
+            "note": "已核来源正式曲名明确标注该语言发行版本，未判断逐句语言。"
+          }
         },
         {
           "title": "Tears Are Falling (Korean Ver.)",
           "credit": "NCT WISH",
           "disc": 1,
           "number": 2,
-          "url": "https://music.bugs.co.kr/album/4103285",
-          "routeId": "tb72c4190e1d43a305ab6"
+          "url": "https://music.apple.com/us/album/tears-are-falling-korean-version/1751623231?i=1751623233&uo=4",
+          "routeId": "tb72c4190e1d43a305ab6",
+          "trackSourceEvidence": "https://music.apple.com/us/album/songbird-single/1751623231?uo=4",
+          "sourceLinkNote": "同一艺人、发行日期、完整母版曲数及全部原始碟序曲序、曲名与署名一致；采用已核实同版另一发行平台直达曲目。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4103285"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.bugs.co.kr/album/4103285",
+            "note": "已核来源正式曲名明确标注该语言发行版本，未判断逐句语言。"
+          }
         }
       ],
       "routeId": "ea9f1843f3501e2adb948",
@@ -210,7 +252,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.melon.com/album/detail.htm?albumId=11588016",
-          "routeId": "tff2c00f36967389a103f"
+          "routeId": "tff2c00f36967389a103f",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=11588016",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "3분까진 필요 없어 (3 Minutes)",
@@ -218,7 +265,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.melon.com/album/detail.htm?albumId=11588016",
-          "routeId": "tc5eb62c008368da74188"
+          "routeId": "tc5eb62c008368da74188",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=11588016",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "Dunk Shot",
@@ -234,7 +286,12 @@
           "disc": 1,
           "number": 4,
           "url": "https://www.melon.com/album/detail.htm?albumId=11588016",
-          "routeId": "ta030a160d6c91835e720"
+          "routeId": "ta030a160d6c91835e720",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=11588016",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "Supercute",
@@ -242,7 +299,12 @@
           "disc": 1,
           "number": 5,
           "url": "https://www.melon.com/album/detail.htm?albumId=11588016",
-          "routeId": "t48a604f40ff634d01ee8"
+          "routeId": "t48a604f40ff634d01ee8",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=11588016",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "Skate",
@@ -250,7 +312,12 @@
           "disc": 1,
           "number": 6,
           "url": "https://www.melon.com/album/detail.htm?albumId=11588016",
-          "routeId": "t33758d0aa44044556855"
+          "routeId": "t33758d0aa44044556855",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=11588016",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "Hands Up (Korean Ver.)",
@@ -258,7 +325,20 @@
           "disc": 1,
           "number": 7,
           "url": "https://www.melon.com/album/detail.htm?albumId=11588016",
-          "routeId": "t17cbca42818954970a11"
+          "routeId": "t17cbca42818954970a11",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://www.melon.com/album/detail.htm?albumId=11588016",
+            "note": "已核来源正式曲名明确标注该语言发行版本，未判断逐句语言。"
+          },
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=11588016",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         }
       ],
       "routeId": "e5e9b8e4566b8ee604cb5",
@@ -492,8 +572,13 @@
           "credit": "NCT WISH",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/album/4113509",
-          "routeId": "t82eb03973e3c5f9b0bf9"
+          "url": "https://open.spotify.com/track/1Oq3Rz9yl5uNXftGrHQYS5",
+          "routeId": "t82eb03973e3c5f9b0bf9",
+          "trackSourceEvidence": "https://open.spotify.com/album/7zbTQIpm8CySFIOJmNLAzL",
+          "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4113509"
+          ]
         }
       ],
       "editionNote": "SUPER JUNIOR 2005《Miracle》重唱。",
@@ -738,7 +823,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.apple.com/us/album/would-you-marry-me-pt-3-original-soundtrack-single/1845985216",
-          "routeId": "t6035366b03bedcb59d0d"
+          "routeId": "t6035366b03bedcb59d0d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/would-you-marry-me-pt-3-original-soundtrack-single/1845985216",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/would-you-marry-me-pt-3-original-soundtrack-single/1845985216",
+            "note": "已核来源版次曲位正式曲名注明伴奏版。"
+          }
         }
       ],
       "routeId": "eedb48f7ae2eea2c4e295",
@@ -821,7 +917,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.apple.com/us/album/princess-catch-teenieping-princeping-song-single-original/1859547369",
-          "routeId": "t7ff34741a70d721c8702"
+          "routeId": "t7ff34741a70d721c8702",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/princess-catch-teenieping-princeping-song-single-original/1859547369",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/princess-catch-teenieping-princeping-song-single-original/1859547369",
+            "note": "已核来源版次曲位正式曲名注明伴奏版。"
+          }
         }
       ],
       "routeId": "ece092753058b6d790376",
@@ -869,6 +976,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/wishing-star-instrumental/1866465789?i=1866465793&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/wishing-star-instrumental/1866465789?i=1866465793&uo=4",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
           }
         }
       ],
@@ -1212,7 +1324,7 @@
           "credit": "NCT WISH",
           "disc": 1,
           "number": 1,
-          "url": "https://www.melon.com/album/detail.htm?albumId=14582521",
+          "url": "https://open.spotify.com/track/3kcGkOmFXtaFjVdz7ge1WL",
           "routeId": "t081b082edee46bf9b19a",
           "lyricsReference": {
             "provider": "Bugs",
@@ -1222,6 +1334,16 @@
             "status": "source-only",
             "translationStatus": "未确认公开展示许可",
             "checkedAt": "2026-12-25"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/7DwTwunZVxnPGmpUAxcxEN",
+          "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=14582521"
+          ],
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14582521",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
           }
         },
         {
@@ -1229,45 +1351,95 @@
           "credit": "NCT WISH",
           "disc": 1,
           "number": 2,
-          "url": "https://www.melon.com/album/detail.htm?albumId=14582521",
-          "routeId": "t25d8a9bfa73cadf7b1b5"
+          "url": "https://open.spotify.com/track/12TfashvsPexRokAa6WZe3",
+          "routeId": "t25d8a9bfa73cadf7b1b5",
+          "trackSourceEvidence": "https://open.spotify.com/album/7DwTwunZVxnPGmpUAxcxEN",
+          "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=14582521"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14582521",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "UPGRADE",
           "credit": "NCT WISH",
           "disc": 1,
           "number": 3,
-          "url": "https://www.melon.com/album/detail.htm?albumId=14582521",
-          "routeId": "te4d73350caead65031df"
+          "url": "https://open.spotify.com/track/37QXt3MsoMRH272Fbc5dtY",
+          "routeId": "te4d73350caead65031df",
+          "trackSourceEvidence": "https://open.spotify.com/album/7DwTwunZVxnPGmpUAxcxEN",
+          "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=14582521"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14582521",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "Super Major",
           "credit": "NCT WISH",
           "disc": 1,
           "number": 4,
-          "url": "https://www.melon.com/album/detail.htm?albumId=14582521",
-          "routeId": "tb4ae8c5581d9bd03f655"
+          "url": "https://open.spotify.com/track/5M4cb6adS4OQxEgnMwWdcO",
+          "routeId": "tb4ae8c5581d9bd03f655",
+          "trackSourceEvidence": "https://open.spotify.com/album/7DwTwunZVxnPGmpUAxcxEN",
+          "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=14582521"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14582521",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "Hubble Time",
           "credit": "NCT WISH",
           "disc": 1,
           "number": 5,
-          "url": "https://www.melon.com/album/detail.htm?albumId=14582521",
-          "routeId": "t6e54966b159b28e8bcd1"
+          "url": "https://open.spotify.com/track/2oV7pRU8uGZ81PX8UmHHs7",
+          "routeId": "t6e54966b159b28e8bcd1",
+          "trackSourceEvidence": "https://open.spotify.com/album/7DwTwunZVxnPGmpUAxcxEN",
+          "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=14582521"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14582521",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "Like A Dream",
           "credit": "NCT WISH",
           "disc": 1,
           "number": 6,
-          "url": "https://www.melon.com/album/detail.htm?albumId=14582521",
+          "url": "https://open.spotify.com/track/2stoW2PdPNKzwhhIMScx8Z",
           "routeId": "tf2f3a60f77c0690ad497",
           "originalArtist": "Carpenters",
           "originalTitle": "(They Long to Be) Close to You",
           "version": "sampling",
           "versionNote": "厂牌发行介绍明确使用Carpenters 1970年录音作品元素；并非整曲翻唱。",
-          "versionSource": "https://music.bugs.co.kr/album/4155735"
+          "versionSource": "https://music.bugs.co.kr/album/4155735",
+          "trackSourceEvidence": "https://open.spotify.com/album/7DwTwunZVxnPGmpUAxcxEN",
+          "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
+          "alternateSources": [
+            "https://www.melon.com/album/detail.htm?albumId=14582521"
+          ],
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14582521",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         }
       ],
       "routeId": "e8683e55a9947a43c57af",
@@ -1410,6 +1582,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/make-you-shine-instrumental/1773335568?i=1773336020&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/make-you-shine-instrumental/1773335568?i=1773336020&uo=4",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
           }
         }
       ],

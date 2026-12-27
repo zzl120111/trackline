@@ -27,11 +27,16 @@
             "source": "https://open.spotify.com/album/5z4MaCqXmNI3cTGUP8dAkm",
             "sameEditionVerified": false,
             "note": "对应曲位与署名已比对；保留Bugs。"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20406800",
+            "note": "Bugs 曲位明确标记타이틀곡。"
           }
         }
       ],
       "identitySource": "https://music.bugs.co.kr/album/20406800",
-      "editionNote": "SBS/Dreamus正式选秀节目音源逐曲名单确认本人参与录音。仅列本人参加曲位；母版总曲数保留。为原歌曲翻唱或改编/混编。",
+      "editionNote": "SBS/Dreamus正式选秀节目音源逐曲名单确认本人参与录音。仅列本人参加曲位；母版总曲数保留。为原歌曲翻唱或改编/混编。；Bugs 同一发行完整母版的精确曲位、总数及署名已核，参与页保留原有个人/团体曲位。",
       "routeId": "e093e468081734ad0acbd",
       "alternateFullEditionEvidence": {
         "artist": "source-edition-cf359369f0f376",
@@ -41,6 +46,13 @@
         "catalogCount": 4,
         "sameEditionVerified": false,
         "note": "另一平台完整四轨；#3 HER、署名임경문、이동현完全对应，Bugs本轮503，不能冒原版。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20406800",
+        "routeId": "e102500ca18bfd67b3afd",
+        "title": "LOUD 2라운드 팀미션",
+        "source": "https://music.bugs.co.kr/album/20406800",
+        "catalogCount": 4
       }
     },
     {
@@ -71,7 +83,7 @@
         }
       ],
       "identitySource": "https://music.bugs.co.kr/album/20411014",
-      "editionNote": "SBS/Dreamus正式选秀节目音源逐曲名单确认本人参与录音。仅列本人参加曲位；母版总曲数保留。Bugs显示异常日期2021-02-25；同一3曲版权母版Amazon官方数字发行信息明确2021-07-25，采用后者。为原歌曲翻唱或改编/混编。",
+      "editionNote": "SBS/Dreamus正式选秀节目音源逐曲名单确认本人参与录音。仅列本人参加曲位；母版总曲数保留。Bugs显示异常日期2021-02-25；同一3曲版权母版Amazon官方数字发行信息明确2021-07-25，采用后者。为原歌曲翻唱或改编/混编。；同平台发行编号及完整母版曲序已核，参与目录仍保留实际本人曲位。",
       "additionalSource": "https://music.bugs.co.kr/album/20411014",
       "routeId": "efd03b47b87facbdaae02",
       "alternateFullEditionEvidence": {
@@ -82,6 +94,13 @@
         "catalogCount": 3,
         "sameEditionVerified": false,
         "note": "Spotify 3曲曲位及实际参与名单对应，发行日期2021-07-25，与旧Amazon及Maniadb记录同日；原Bugs页面本轮503且旧Bugs日期有误，Spotify独立版本不计作Bugs同一发行。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-7781d3a357e038",
+        "routeId": "ef283ba92f1de5ae9613f",
+        "title": "LOUD 4ROUND PSY'S PICK Pt. 2",
+        "source": "https://music.amazon.co.uk/albums/B0CCDRWLXQ",
+        "catalogCount": 3
       }
     },
     {
@@ -228,7 +247,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.melon.com/album/detail.htm?albumId=14446851",
-          "routeId": "t938ef6b6b8e772dbc6d3"
+          "routeId": "t938ef6b6b8e772dbc6d3",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14446851",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.melon.com/album/detail.htm?albumId=14446851",
+            "note": "已核来源版次曲位正式曲名注明伴奏版。"
+          }
         }
       ],
       "rights": {

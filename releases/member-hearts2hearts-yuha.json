@@ -72,7 +72,18 @@
           "number": 2,
           "url": "https://open.spotify.com/track/08nKtMKwmzxjkXAPyyu6SG",
           "routeId": "t334592b5c210c4335af4",
-          "participationSource": "https://open.spotify.com/album/22zTuvEyfwSfaJjTddc9ur"
+          "participationSource": "https://open.spotify.com/album/22zTuvEyfwSfaJjTddc9ur",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/08nKtMKwmzxjkXAPyyu6SG",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/08nKtMKwmzxjkXAPyyu6SG",
+            "note": "已核来源版次曲位正式曲名注明伴奏版。"
+          }
         }
       ],
       "dateEvidence": "原发行来源：https://music.bugs.co.kr/album/4150746；Spotify本次READY完整有序曲目未提供独立发行日期。",
@@ -89,6 +100,15 @@
         "title": "Teenieping: Legend of the Whale Heartstone Special, Pt. 1 (Original Soundtrack)",
         "source": "https://open.spotify.com/album/22zTuvEyfwSfaJjTddc9ur",
         "catalogCount": 2
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b297628a85bfdaa99943bf0a",
+        "source": "https://open.spotify.com/album/22zTuvEyfwSfaJjTddc9ur",
+        "w": 640,
+        "h": 640,
+        "title": "Teenieping: Legend of the Whale Heartstone Special, Pt. 1 (Original Soundtrack)",
+        "note": "准确发行源官方页面原封面URL，实际原图解码，非截图、非插值放大；使用浏览器临时缓存。"
       }
     }
   ],

@@ -21,7 +21,12 @@
           "trackSourceEvidence": "https://open.spotify.com/album/5k34rAvlw3WV7Kh6dAZnxG",
           "sourceLinkNote": "同艺人及发行题名（原来源与Spotify语言可能不同）、原年份搜录、Spotify READY完整有序6首，对应盘/曲位/题名（含可识别原名或译名）核对；Spotify未独立返回精确日，保留原发行、署名及日期，不宣称同一版ID。",
           "spotifyTrackTitle": "Shhh",
-          "spotifyTrackCredit": "KISS OF LIFE"
+          "spotifyTrackCredit": "KISS OF LIFE",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=11268405",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "안녕,네버랜드",
@@ -33,7 +38,12 @@
           "trackSourceEvidence": "https://open.spotify.com/album/5k34rAvlw3WV7Kh6dAZnxG",
           "sourceLinkNote": "同艺人及发行题名（原来源与Spotify语言可能不同）、原年份搜录、Spotify READY完整有序6首，对应盘/曲位/题名（含可识别原名或译名）核对；Spotify未独立返回精确日，保留原发行、署名及日期，不宣称同一版ID。",
           "spotifyTrackTitle": "Bye My Neverland",
-          "spotifyTrackCredit": "KISS OF LIFE"
+          "spotifyTrackCredit": "KISS OF LIFE",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=11268405",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "Sugarcoat (NATTY Solo)",
@@ -431,6 +441,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/maestro-of-my-heart-instrumental/1769583325?i=1769583335&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/maestro-of-my-heart-instrumental/1769583325?i=1769583335&uo=4",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
           }
         }
       ],

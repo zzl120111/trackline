@@ -318,7 +318,12 @@
           "url": "https://www.melon.com/album/detail.htm?albumId=15210783",
           "genre": "硬摇滚舞曲",
           "genreSource": "https://www.apnews.kr/news/articleView.html?idxno=3053695",
-          "routeId": "te720b35a0653694e43b4"
+          "routeId": "te720b35a0653694e43b4",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=15210783",
+            "note": "该原版完整曲目名称、顺序、曲数逐项与官方/平台明确主打标记核对一致；非主打曲仅标该发行收录，不推断其他宣发角色。"
+          }
         },
         {
           "title": "Can’t Stop Now (Sung by 현준, 린) (Inst.)",
@@ -328,7 +333,18 @@
           "url": "https://www.melon.com/album/detail.htm?albumId=15210783",
           "genre": "硬摇滚舞曲（伴奏）",
           "genreSource": "https://www.apnews.kr/news/articleView.html?idxno=3053695",
-          "routeId": "t7eb32614ebc3d94c63e4"
+          "routeId": "t7eb32614ebc3d94c63e4",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.melon.com/album/detail.htm?albumId=15210783",
+            "note": "已核实原来源曲位正式曲名明确标伴奏版；未由曲序推测定位。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.melon.com/album/detail.htm?albumId=15210783",
+            "note": "已核来源版次曲位正式曲名注明伴奏版。"
+          }
         }
       ],
       "routeId": "eba2286c73093b9040541"

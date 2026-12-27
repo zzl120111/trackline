@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-28",
+  "batch": "04:10 SGT 第一轮清欠／第五代",
+  "sourceCommit": "62ce066125eb9fca53313c63f6ecbf6fdadf3cb4",
+  "scope": {
+    "profiles": 521,
+    "roots": 85,
+    "members": 436
+  },
+  "before": {
+    "audioProfiles": 308,
+    "views": 1538,
+    "positions": 3716,
+    "roles": 252,
+    "language": 401,
+    "exact": 1064,
+    "mother": 451,
+    "noAudioProfiles": 213,
+    "gaps": 23
+  },
+  "after": {
+    "audioProfiles": 311,
+    "views": 1560,
+    "positions": 3740,
+    "roles": 597,
+    "language": 476,
+    "exact": 1066,
+    "mother": 483,
+    "noAudioProfiles": 210,
+    "gaps": 11
+  },
+  "photoScope": {
+    "before": {
+      "scope": 521,
+      "buckets": [
+        377,
+        71,
+        57,
+        16,
+        0
+      ],
+      "atLeast2": 73,
+      "atLeast5": 16
+    },
+    "after": {
+      "scope": 521,
+      "buckets": [
+        377,
+        71,
+        56,
+        17,
+        0
+      ],
+      "atLeast2": 73,
+      "atLeast5": 17
+    }
+  },
+  "changes": {
+    "memberNew": 22,
+    "memberNewTracks": 24,
+    "newMemberCatalog": 2,
+    "motherNew": 24,
+    "motherNewTracks": 466,
+    "fullEditionLink": 41,
+    "editionNote": 41,
+    "alternateFullEditionEvidence": 1,
+    "direct": 287,
+    "trackLanguage": 74,
+    "trackRole": 342,
+    "cover": 9,
+    "previousCover": 7,
+    "coverVariants": 1,
+    "genres": 4,
+    "facts": 50,
+    "priorFandomClarified": 3,
+    "photos": 16
+  },
+  "newIndependentIdentities": 0,
+  "remainingExactGaps": [
+    {
+      "profile": "member-clc-yeeun",
+      "artist": "Yeeun",
+      "edition": "GOOD GIRL Episode 3",
+      "source": "https://music.bugs.co.kr/album/20332490",
+      "count": 3,
+      "positions": 2
+    },
+    {
+      "profile": "member-clc-yeeun",
+      "artist": "Yeeun",
+      "edition": "oceanfromtheblue",
+      "source": "https://music.bugs.co.kr/album/4081700",
+      "count": 12,
+      "positions": 1
+    },
+    {
+      "profile": "member-kickflip-donghyeon",
+      "artist": "DONGHYEON",
+      "edition": "LOUD Live Round. Part1",
+      "source": "https://music.bugs.co.kr/album/20416441",
+      "count": 4,
+      "positions": 1
+    },
+    {
+      "profile": "member-kickflip-kyehoon",
+      "artist": "Kyehoon",
+      "edition": "LOUD Live Round. Part1",
+      "source": "https://music.bugs.co.kr/album/20416441",
+      "count": 4,
+      "positions": 1
+    },
+    {
+      "profile": "member-lngshot-louis",
+      "artist": "LOUIS",
+      "edition": "오싹한 연애 OST",
+      "source": "https://music.bugs.co.kr/album/4153880",
+      "count": 61,
+      "positions": 1
+    },
+    {
+      "profile": "member-lngshot-ohyul",
+      "artist": "OHYUL",
+      "edition": "결혼의 완성 Original Sound Track Final",
+      "source": "https://music.bugs.co.kr/album/20832120",
+      "count": 15,
+      "positions": 1
+    },
+    {
+      "profile": "member-nowz-jinhyuk",
+      "artist": "JINHYUK (NOWZ)",
+      "edition": "WHU IS ME : Complex",
+      "source": "https://www.qobuz.com/us-en/album/whu-is-me-complex-hui/u11nau5pvz6sc",
+      "count": 4,
+      "positions": 1
+    },
+    {
+      "profile": "member-one-pact-yedam",
+      "artist": "YE DAM",
+      "edition": "LOUD 4라운드 PSY'S PICK Part.2",
+      "source": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+      "count": 3,
+      "positions": 1
+    },
+    {
+      "profile": "member-pow-dongyeon",
+      "artist": "DONGYEON",
+      "edition": "LOUD 4라운드 PSY'S PICK Part.2",
+      "source": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+      "count": 3,
+      "positions": 1
+    },
+    {
+      "profile": "member-riize-sohee",
+      "artist": "SOHEE",
+      "edition": "CALL BACK - The 1st Album",
+      "source": "https://music.bugs.co.kr/album/4109315",
+      "count": 10,
+      "positions": 1
+    },
+    {
+      "profile": "member-unchild-haeun",
+      "artist": "HAEUN",
+      "edition": "<불후의 명곡 – 전설을 노래하다> - 신동 특집",
+      "source": "https://music.bugs.co.kr/album/20313702?wl_ref=list_tr_11_mab",
+      "count": 6,
+      "positions": 1
+    }
+  ],
+  "additionalPriorCleanup": {
+    "resolvedSameEditionLinks": 29,
+    "remaining": [
+      {
+        "catalog": "member-diva-jeenie",
+        "routeId": "e39e1d3ca346a14a2bcd2",
+        "source": "https://music.bugs.co.kr/album/8010901",
+        "reason": "date/count conflict 2005-08-29/13 vs 2005-09-01/13"
+      },
+      {
+        "catalog": "unb",
+        "source": "https://music.apple.com/us/album/sugar-man-2-pt-17-single/1383667477?uo=4",
+        "reason": "Apple美国/韩国仅UNB的第1首；第2首曲ID链接无正文；保留现有同日Spotify完整母版（非Apple同版）"
+      },
+      {
+        "catalog": "member-2ne1-dara",
+        "source": "https://music.apple.com/us/album/sandara/204526145",
+        "reason": "美国、菲律宾Apple同ID只返回1、2、6三首，历史节目目录trackCount=6，现母版不全；同录音另一5首版不并为此版"
+      }
+    ]
+  },
+  "globalGallery": {
+    "localPhotos": 918,
+    "localPhotoFiles": 3055,
+    "verifiedUniquePhotoFiles": 3055,
+    "photoProfilesZero": 1086,
+    "photoProfilesOne": 340,
+    "photoProfilesTwoToFour": 334,
+    "photoProfilesFiveToFifteen": 232,
+    "photoProfilesOverFifteen": 10,
+    "photoProfilesAtLeastTwo": 576,
+    "photoProfilesAtLeastFive": 242,
+    "photoProfilesTotal": 2002
+  },
+  "limitations": [
+    "版次曲数/同版母版证据1549/1560，并不等于全生涯数据或全部字段准确率；有210份档案尚未取得独立个人音频证据，不将团体曲目当个人。",
+    "第五代图库至少5真图17/521，尚远低于85%；全库242/2002≥5，1086零，576≥2，继续按范围查。",
+    "真实照片来自Wikimedia Commons许可原图；20/20图像下载完成，3图为团体语境、1图另有台上表演者不纳入。16张真图覆盖11档，10原零档，个人不拿合照代替。5张封面请求超时、1非方图排除；Bugs429、Qobuz403停止、不绕过。",
+    "269根直达修复，另18母版既有曲目直达；62 Spotify READY完整有序元数据经核查，46 Apple超时/不匹配留旧。",
+    "A2O SOUL SUPERSTAR浅色及深色星轨两张实际解码1350×1350原发布图；Apple主图同视觉早期来源保留，不算新变体。版权保留原图仅合规显示，不永久复制进Git。",
+    "六条独立路线互不重复，同版来源共享核实依据；未核歌曲定位保持不显示。",
+    "两个既有成员新增个人作品目录，未新增独立身份；成员人物页档案合并采用已有成员档案容器，保留原事实和链接。"
+  ],
+  "photoReview": {
+    "refs": 3341,
+    "owners": 972,
+    "decodeUniquePaths": 3129,
+    "unavailableLocalRefs": 0,
+    "shaMismatches": 0,
+    "strictWithinGalleryDuplicates": 0,
+    "perceptualOrSourceCandidates": 214,
+    "crossOwnerExactSharedPhotos": 14,
+    "releaseCoverVariantCount": 27,
+    "sameCoverReferencesWithinVariantList": 0
+  }
+}
