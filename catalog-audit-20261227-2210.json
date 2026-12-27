@@ -1,0 +1,755 @@
+{
+  "baseline": "1d4a75d10ce58b39bc8116ac7ebfdba5c839ef39",
+  "at": "2026-12-27T22:23:00+08:00",
+  "fixedScope": {
+    "profiles": 695,
+    "alphaIncludingGroupMembers": 350,
+    "fourthGeneration": 416,
+    "roots": 100,
+    "members": 595,
+    "before": {
+      "profileWithAudio": 560,
+      "profileNoAudio": 135,
+      "editions": 5045,
+      "positions": 15290,
+      "exact": 4060,
+      "sourceLinked": 898,
+      "gaps": 87
+    },
+    "after": {
+      "profileWithAudio": 560,
+      "profileNoAudio": 135,
+      "editions": 5085,
+      "positions": 15368,
+      "exact": 4071,
+      "sourceLinked": 942,
+      "gaps": 72
+    },
+    "denominatorNote": "固定档案视图范围，可能包含同一发行的多个成员/别名档案入口；母版链接为已核参与视图，不代表全部生涯目录。固定范围新增38个参与/艺人视图及补充2个单曲；另有NCT母企划9个直接关联成员视图、24曲位单列。"
+  },
+  "scopePhotos": {
+    "photoProfilesZero": 448,
+    "photoProfilesOne": 94,
+    "photoProfilesTwoToFour": 62,
+    "photoProfilesFiveToFifteen": 88,
+    "photoProfilesOverFifteen": 3,
+    "photoProfilesAtLeastTwo": 153,
+    "photoProfilesAtLeastFive": 91,
+    "photoProfilesTotal": 695
+  },
+  "globalPhotos": {
+    "photoProfilesZero": 1223,
+    "photoProfilesOne": 317,
+    "photoProfilesTwoToFour": 244,
+    "photoProfilesFiveToFifteen": 208,
+    "photoProfilesOverFifteen": 10,
+    "photoProfilesAtLeastTwo": 462,
+    "photoProfilesAtLeastFive": 218,
+    "photoProfilesTotal": 2002
+  },
+  "newProfiles": 0,
+  "expansionPause": {
+    "from": "2026-12-27T22:10:00+08:00",
+    "until": "2026-12-29T22:10:00+08:00",
+    "alreadyVerifiedPendingMayComplete": true,
+    "newIndependentlyVerifiedPendingMerged": 0
+  },
+  "updatedProfileFields": 34,
+  "updatedProfiles": 17,
+  "staticProfileCorrections": 6,
+  "newPhotoFiles": 7,
+  "photoProfiles": {
+    "member-kep1er-bahiyyih": 2,
+    "member-momoland-jooe": 1,
+    "member-oh-my-girl-jine": 4
+  },
+  "exactCoverGaps": 46,
+  "sharedMotherCover": 1,
+  "newEditionViews": 49,
+  "newTrackPositions": 102,
+  "newSourceMothers": 14,
+  "newSourceMotherPositions": 203,
+  "existingMotherLinks": 15,
+  "directTrackUrlCorrections": 94,
+  "newVerifiedTrackRoles": 102,
+  "newVerifiedTrackLanguages": 49,
+  "newVerifiedGenreMappings": 8,
+  "globalRoles": 343,
+  "globalLanguages": 144,
+  "coverVariantPending": [
+    {
+      "file": "releases/treasure.json",
+      "releaseId": "e14c589959745c3c90f20",
+      "source": "https://ygex.jp/treasure/discography/detail.php?id=1017973",
+      "verifiedVariants": [
+        "BLUE Ver.",
+        "ORANGE Ver.",
+        "GREEN Ver."
+      ],
+      "reason": "官方页确认韩语CD三版；图源 img.imageimg.net 首次访问403，停止该图源；没有将产品图候选冒充可显示高清封面。"
+    }
+  ],
+  "coverConflicts": [
+    {
+      "file": "releases/mc-the-max.json",
+      "releaseId": "ef115434c3e1c80579809",
+      "source": "https://open.spotify.com/album/2wXZXILiwOyw9fHs2GQXrZ",
+      "title": "Moonchild Is Invincible (Live)",
+      "reason": "标题/年份/音频曲数不一致或图源未能核验",
+      "observed": "M.C the Max · Album · 2008 · 15 songs",
+      "metadata": "Listen to Moonchild Is Invincible (Live) - Album by M.C the Max | Spotify",
+      "error": null
+    }
+  ],
+  "remainingEditionGaps": [
+    {
+      "id": "artist-nayeon",
+      "catalog": "nayeon",
+      "title": "투유 프로젝트 - 슈가맨 Pt.11",
+      "routeId": "e416e32fb68198863075a",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20015264"
+    },
+    {
+      "id": "artist-mc-mong",
+      "catalog": "mc-mong",
+      "title": "조영수 All Star 2.5",
+      "routeId": "e29ead608b57fbadbe623",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/218115"
+    },
+    {
+      "id": "member-twice-nayeon",
+      "catalog": "nayeon",
+      "title": "투유 프로젝트 - 슈가맨 Pt.11",
+      "routeId": "e416e32fb68198863075a",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20015264"
+    },
+    {
+      "id": "member-spica-narae",
+      "catalog": "member-spica-narae",
+      "title": "오늘의 탐정 (KBS2 수목드라마) OST",
+      "routeId": "ed679422f6c910fde7c0a",
+      "count": 8,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20204289"
+    },
+    {
+      "id": "member-spica-narae",
+      "catalog": "member-spica-narae",
+      "title": "쌍방과실",
+      "routeId": "e432717baf85e9c9c611f",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/395502"
+    },
+    {
+      "id": "member-melomance-jeong-dong-hwan",
+      "catalog": "member-melomance-jeong-dong-hwan",
+      "title": "Twenty Plenty",
+      "routeId": "eb31923de39a06ed63600",
+      "count": 20,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4100175"
+    },
+    {
+      "id": "member-turbo-mikey",
+      "catalog": "member-turbo-mikey",
+      "title": "New Story Part.4",
+      "routeId": "ef01fc244fa6ccf1b3aa8",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/334380"
+    },
+    {
+      "id": "member-dreamnote-miso",
+      "catalog": "member-dreamnote-miso",
+      "title": "썸에어 OST",
+      "routeId": "e65bc8adc82ce4dddf520",
+      "count": 6,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20424054"
+    },
+    {
+      "id": "member-dreamnote-miso",
+      "catalog": "member-dreamnote-miso",
+      "title": "오! 영심이 OST",
+      "routeId": "e0cd6ba7153a7fff62725",
+      "count": 22,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20573184"
+    },
+    {
+      "id": "member-dreamnote-miso",
+      "catalog": "member-dreamnote-miso",
+      "title": "사장돌 마트 OST",
+      "routeId": "ead21a3858383b7bfdb32",
+      "count": 25,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20597581"
+    },
+    {
+      "id": "member-nflying-dong-sung",
+      "catalog": "member-nflying-dong-sung",
+      "title": "HONEYST FIRST SINGLE ALBUM [Like You]",
+      "routeId": "e6d310847a578787b1ef9",
+      "count": 3,
+      "positions": 3,
+      "source": "https://open.spotify.com/album/2yVnLgcp6VU7Tu7hH724am"
+    },
+    {
+      "id": "member-nflying-dong-sung",
+      "catalog": "member-nflying-dong-sung",
+      "title": "HONEYST 2nd Single Album 'Someone to Love'",
+      "routeId": "eeb6198a0e166902ed8d7",
+      "count": 3,
+      "positions": 3,
+      "source": "https://open.spotify.com/album/0v2YgmdTy0Fh76lMsFWTs8"
+    },
+    {
+      "id": "member-mamamoo-solar",
+      "catalog": "member-mamamoo-solar",
+      "title": "Solar Gamsung Pt.8",
+      "routeId": "ea69b8c3edfe286978f6a",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.apple.com/us/album/1775575059"
+    },
+    {
+      "id": "member-mamamoo-moonbyul",
+      "catalog": "member-mamamoo-moonbyul",
+      "title": "Greetings (안부)",
+      "routeId": "e25091803656322fbf8c2",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20327689"
+    },
+    {
+      "id": "member-mblaq-lee-joon",
+      "catalog": "member-mblaq-lee-joon",
+      "title": "기억하나요",
+      "routeId": "e01c713dd5ded5d395739",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/320787"
+    },
+    {
+      "id": "member-mblaq-mir",
+      "catalog": "member-mblaq-mir",
+      "title": "An Jin Kyoung 1st Mini Album",
+      "routeId": "e9e19e7a7ad4f370c2e35",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/217519"
+    },
+    {
+      "id": "member-mblaq-mir",
+      "catalog": "member-mblaq-mir",
+      "title": "Watch",
+      "routeId": "e9bdc83cceed936e28f71",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/264789"
+    },
+    {
+      "id": "member-mblaq-mir",
+      "catalog": "member-mblaq-mir",
+      "title": "그대이길 바래요",
+      "routeId": "eb13eec2d7a1a11559544",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/299073"
+    },
+    {
+      "id": "member-mblaq-mir",
+      "catalog": "member-mblaq-mir",
+      "title": "Avancer",
+      "routeId": "eb1b990b3ed4ddcbe288a",
+      "count": 11,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/308287"
+    },
+    {
+      "id": "member-mblaq-mir",
+      "catalog": "member-mblaq-mir",
+      "title": "기억하나요",
+      "routeId": "e2038301917fefdf0d97e",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/320787"
+    },
+    {
+      "id": "member-mblaq-mir",
+      "catalog": "member-mblaq-mir",
+      "title": "K-POP 최강 서바이벌 Part.1",
+      "routeId": "e4a8d9db65f67ebc0b1f8",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/324275"
+    },
+    {
+      "id": "member-mblaq-mir",
+      "catalog": "member-mblaq-mir",
+      "title": "IRIS Ⅱ OST Pt.5",
+      "routeId": "e4877ff97476ca7c403cf",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/362125"
+    },
+    {
+      "id": "member-mblaq-mir",
+      "catalog": "member-mblaq-mir",
+      "title": "너 이리와",
+      "routeId": "e196e6db2c9da0a75080d",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/435400"
+    },
+    {
+      "id": "member-mblaq-mir",
+      "catalog": "member-mblaq-mir",
+      "title": "내 품에 친구들 (MBC 어린이드라마) OST",
+      "routeId": "eeaf1dac22a87209e8823",
+      "count": 55,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/531398"
+    },
+    {
+      "id": "member-monsta-x-shownu",
+      "catalog": "member-monsta-x-shownu",
+      "title": "보스를 지켜라 (SBS 수목드라마) Part.6",
+      "routeId": "e9a83b8975e71494afdea",
+      "count": 5,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/297389"
+    },
+    {
+      "id": "member-oh-my-girl-mimi",
+      "catalog": "member-oh-my-girl-mimi",
+      "title": "〈두 번째 세계〉 FINAL",
+      "routeId": "e9592d75458808b44993d",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4081351"
+    },
+    {
+      "id": "member-oh-my-girl-yooa",
+      "catalog": "member-oh-my-girl-yooa",
+      "title": "인기가요 뮤직크러쉬 Part.2",
+      "routeId": "ec32ac93f2ba091de05ea",
+      "count": 1,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20068657"
+    },
+    {
+      "id": "member-momoland-jooe",
+      "catalog": "member-momoland-jooe",
+      "title": "위대한 유혹자 (MBC 월화드라마) OST - Part.1",
+      "routeId": "e4e4b21da7af2079c4e76",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20154752"
+    },
+    {
+      "id": "member-momoland-ahin",
+      "catalog": "member-momoland-ahin",
+      "title": "위대한 유혹자 (MBC 월화드라마) OST - Part.1",
+      "routeId": "e0192f9b7e5d7963c4d85",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20154752"
+    },
+    {
+      "id": "member-momoland-nancy",
+      "catalog": "member-momoland-nancy",
+      "title": "위대한 유혹자 (MBC 월화드라마) OST - Part.1",
+      "routeId": "eb423c21981760ab611c6",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20154752"
+    },
+    {
+      "id": "member-momoland-nancy",
+      "catalog": "member-momoland-nancy",
+      "title": "인기가요 뮤직크러쉬 Part.2",
+      "routeId": "e6c5106cd4d14ac57de4a",
+      "count": 1,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20068657"
+    },
+    {
+      "id": "member-momoland-taeha",
+      "catalog": "member-momoland-taeha",
+      "title": "6.25 정전 75주년 노근리 사건 추모앨범",
+      "routeId": "eefcc37830eec3d53c9fc",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20735350"
+    },
+    {
+      "id": "member-momoland-taeha",
+      "catalog": "member-momoland-taeha",
+      "title": "위대한 유혹자 (MBC 월화드라마) OST - Part.1",
+      "routeId": "e277824b7c162bc920585",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20154752"
+    },
+    {
+      "id": "member-one-pact-yedam",
+      "catalog": "member-one-pact-yedam",
+      "title": "LOUD 4라운드 PSY'S PICK Part.2",
+      "routeId": "e09be78c03b79ee3daad1",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04"
+    },
+    {
+      "id": "member-mont-roda",
+      "catalog": "member-mont-roda",
+      "title": "PEAK TIME - 2Round <Union match> Part.1",
+      "routeId": "edbc1cdefb5a984552be3",
+      "count": 4,
+      "positions": 1,
+      "source": "https://www.melon.com/album/detail.htm?albumId=11199557"
+    },
+    {
+      "id": "member-lngshot-ohyul",
+      "catalog": "member-lngshot-ohyul",
+      "title": "결혼의 완성 Original Sound Track Final",
+      "routeId": "e24a2ea398e54aa6dd822",
+      "count": 15,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20832120"
+    },
+    {
+      "id": "member-nowz-jinhyuk",
+      "catalog": "member-nowz-jinhyuk",
+      "title": "WHU IS ME : Complex",
+      "routeId": "e8f704cc4a9f5e7aa6310",
+      "count": 4,
+      "positions": 1,
+      "source": "https://www.qobuz.com/us-en/album/whu-is-me-complex-hui/u11nau5pvz6sc"
+    },
+    {
+      "id": "artist-csr",
+      "catalog": "csr",
+      "title": "도티와 영원의 탑 OST",
+      "routeId": "e04a61453c700a7fe3722",
+      "count": 8,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20612427"
+    },
+    {
+      "id": "artist-bae173",
+      "catalog": "bae173",
+      "title": "PEAK TIME - 1 Round <Rival match> Part.1",
+      "routeId": "e06fb20472f72f9798395",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4084030"
+    },
+    {
+      "id": "artist-bae173",
+      "catalog": "bae173",
+      "title": "PEAK TIME - <FINAL ROUND>",
+      "routeId": "ef60ee9552a02dea6f756",
+      "count": 7,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4085669"
+    },
+    {
+      "id": "artist-unb",
+      "catalog": "unb",
+      "title": "Sugar Man 2, Pt. 17 - Single",
+      "routeId": "eb98f3a4792292777b0e6",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.apple.com/us/album/sugar-man-2-pt-17-single/1383667477?uo=4"
+    },
+    {
+      "id": "member-billlie-suhyeon",
+      "catalog": "member-billlie-suhyeon",
+      "title": "The Explorer X : Lotty-Friends (Original Soundtrack)",
+      "routeId": "e1a14c6c0fc69c93763e3",
+      "count": 4,
+      "positions": 2,
+      "source": "https://music.amazon.in/albums/B0GDDLBR4M"
+    },
+    {
+      "id": "member-ateez-jongho",
+      "catalog": "member-ateez-jongho",
+      "title": "더 리슨: 우리가 머문 계절",
+      "routeId": "e99dc70da1863e0ca4c18",
+      "count": 16,
+      "positions": 2,
+      "source": "https://www.melon.com/album/detail.htm?albumId=15182315"
+    },
+    {
+      "id": "member-cix-seunghun",
+      "catalog": "member-cix-seunghun",
+      "title": "CRONICLE",
+      "routeId": "e42c96ea1f08aca9e4ac8",
+      "count": 15,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4077003"
+    },
+    {
+      "id": "member-cix-seunghun",
+      "catalog": "member-cix-seunghun",
+      "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 3",
+      "routeId": "ebcb0d750fb2c2606f04f",
+      "count": 6,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20627071"
+    },
+    {
+      "id": "member-cix-seunghun",
+      "catalog": "member-cix-seunghun",
+      "title": "빌드업 : 보컬 보이그룹 서바이벌 SEMI FINAL",
+      "routeId": "ec9c256bd55e679111446",
+      "count": 8,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20631451"
+    },
+    {
+      "id": "member-rocket-punch-yunkyoung",
+      "catalog": "member-rocket-punch-yunkyoung",
+      "title": "SODA",
+      "routeId": "ecacd0d6626fcdfbc4497",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20580963"
+    },
+    {
+      "id": "member-rocket-punch-sohee",
+      "catalog": "member-rocket-punch-sohee",
+      "title": "SODA",
+      "routeId": "e388dd512a41981c6cdc2",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20580963"
+    },
+    {
+      "id": "member-rocket-punch-dahyun",
+      "catalog": "member-rocket-punch-dahyun",
+      "title": "SODA",
+      "routeId": "ecc4e9e008530688e914c",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20580963"
+    },
+    {
+      "id": "member-justb-geonu",
+      "catalog": "member-justb-geonu",
+      "title": "학교 2021 OST",
+      "routeId": "e3a690906baea25a38a9b",
+      "count": 17,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4070375"
+    },
+    {
+      "id": "member-justb-bain",
+      "catalog": "member-justb-bain",
+      "title": "학교 2021 OST",
+      "routeId": "e681d92d010988c32fa0c",
+      "count": 17,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4070375"
+    },
+    {
+      "id": "member-vanner-sungkook",
+      "catalog": "member-vanner-sungkook",
+      "title": "PEAK TIME - 2Round <Union match> Part.1",
+      "routeId": "e0c7529d6a51a49376aca",
+      "count": 4,
+      "positions": 1,
+      "source": "https://www.melon.com/album/detail.htm?albumId=11199557"
+    },
+    {
+      "id": "member-younite-kyungmun",
+      "catalog": "member-younite-kyungmun",
+      "title": "LOUD 2라운드 팀미션",
+      "routeId": "e36dc8120334a00a5a877",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20406800"
+    },
+    {
+      "id": "member-younite-kyungmun",
+      "catalog": "member-younite-kyungmun",
+      "title": "LOUD 4라운드 PSY'S PICK Part.1",
+      "routeId": "e1ba85619c48cf166d8f8",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20409504"
+    },
+    {
+      "id": "member-younite-kyungmun",
+      "catalog": "member-younite-kyungmun",
+      "title": "LOUD 5라운드 JYPSY'S CASTING Part.2",
+      "routeId": "ef3556d02762ed1ac1a97",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20413755"
+    },
+    {
+      "id": "member-h1key-riina",
+      "catalog": "member-h1key-riina",
+      "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 1",
+      "routeId": "e9731cda4b2ab4d8fb1bc",
+      "count": 3,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20577503"
+    },
+    {
+      "id": "member-h1key-riina",
+      "catalog": "member-h1key-riina",
+      "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 2",
+      "routeId": "e2536fd4188331f582ee8",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20579140"
+    },
+    {
+      "id": "member-cherry-bullet-bora",
+      "catalog": "member-cherry-bullet-bora",
+      "title": "순정복서 OST",
+      "routeId": "ef4d59a4769643458ecdf",
+      "count": 23,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4091524"
+    },
+    {
+      "id": "member-cherry-bullet-bora",
+      "catalog": "member-cherry-bullet-bora",
+      "title": "혼례대첩 OST",
+      "routeId": "e32396822f222edb9f4d8",
+      "count": 9,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4094259"
+    },
+    {
+      "id": "member-cherry-bullet-bora",
+      "catalog": "member-cherry-bullet-bora",
+      "title": "브랜딩 인 성수동 OST",
+      "routeId": "ee7bc45ea947cb449c613",
+      "count": 50,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20631217"
+    },
+    {
+      "id": "member-cherry-bullet-bora",
+      "catalog": "member-cherry-bullet-bora",
+      "title": "사랑의 안단테 OST",
+      "routeId": "e4b6fd54884e3c79d15e0",
+      "count": 10,
+      "positions": 2,
+      "source": "https://music.bugs.co.kr/album/20665064"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 3, 4",
+      "routeId": "ef2127cab32aa16ccb911",
+      "count": 8,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20251213"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 7",
+      "routeId": "e4daf83936f661cdb3851",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20255961"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 9",
+      "routeId": "e5fb40b5d75522980131a",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20258796"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "슈퍼밴드 Episode 11",
+      "routeId": "e2c50d5d729ce857f3d5d",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20261700"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "SPECIAL SINGLE “US”",
+      "routeId": "eb9bbdf931cc49c258b01",
+      "count": 2,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20285944"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "WHEN I LOVE♥",
+      "routeId": "ef9bdaac04d5bc554bcba",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20732623"
+    },
+    {
+      "id": "member-lucy-yechan",
+      "catalog": "member-lucy-yechan",
+      "title": "Antiguo Trunk",
+      "routeId": "e111ef111778b56cc861d",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20772820"
+    },
+    {
+      "id": "member-lucy-wonsang",
+      "catalog": "member-lucy-wonsang",
+      "title": "슈퍼밴드 Episode 6",
+      "routeId": "e0a79d4e04ee68aabf91b",
+      "count": 5,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20254242"
+    },
+    {
+      "id": "member-lucy-wonsang",
+      "catalog": "member-lucy-wonsang",
+      "title": "슈퍼밴드 Episode 11",
+      "routeId": "ef21dfffeb7bc89cbee88",
+      "count": 4,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/20261700"
+    },
+    {
+      "id": "member-unb-daewon",
+      "catalog": "member-unb-daewon",
+      "title": "동네앨범 충주",
+      "routeId": "e5695eb3ffbde8d136d94",
+      "count": 6,
+      "positions": 1,
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81242711"
+    },
+    {
+      "id": "member-lunarsolar-jian",
+      "catalog": "member-lunarsolar-jian",
+      "title": "불후의 명곡 - 힘내라 대한민국 명사 특집 2탄 (박세리 편)",
+      "routeId": "ea4bc1e43ee96502ecc3c",
+      "count": 6,
+      "positions": 1,
+      "source": "https://music.bugs.co.kr/album/4012820"
+    }
+  ],
+  "notes": "不新增独立身份；源母版是完整曲目/曲序资料而非歌曲文件；实体目录不冒充播放链接，既有成员参与证据保持独立。源身份/日期冲突不并入。源图库429后停止，严格≥5张比例不达标。官方语言/曲风/曲位证据均针对录音与版次；不推定未知。全部旧稳定路由保留。"
+}

@@ -26,7 +26,7 @@ window.TracklineReleaseTypes=Object.freeze({'ep':'EP','album':'专辑','single-a
 // tags describe the verified recording; neither artist origin nor title guesses
 // supply a language, and an instrumental is not assigned its vocal counterpart.
 (()=>{
- const labels=Object.freeze({ko:'韩语',en:'英语',ja:'日语',zh:'中文',cmn:'普通话',yue:'粤语',es:'西班牙语',fr:'法语',th:'泰语',vi:'越南语',id:'印度尼西亚语',ms:'马来语',pt:'葡萄牙语',de:'德语',it:'意大利语',ru:'俄语',hi:'印地语',fil:'菲律宾语',tl:'他加禄语',ar:'阿拉伯语',nl:'荷兰语',sv:'瑞典语',tr:'土耳其语',uk:'乌克兰语',ta:'泰米尔语',km:'高棉语',la:'拉丁语'});
+ const labels=Object.freeze({ko:'韩语',en:'英语',ja:'日语',zh:'中文',cmn:'普通话',yue:'粤语',es:'西班牙语',fr:'法语',th:'泰语',vi:'越南语',id:'印度尼西亚语',ms:'马来语',pt:'葡萄牙语',de:'德语',it:'意大利语',ru:'俄语',hi:'印地语',fil:'菲律宾语',tl:'他加禄语',ar:'阿拉伯语',nl:'荷兰语',sv:'瑞典语',tr:'土耳其语',uk:'乌克兰语',ta:'泰米尔语',te:'泰卢固语',km:'高棉语',la:'拉丁语'});
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
  const own=(x,k)=>Object.prototype.hasOwnProperty.call(x,k);
  const source=s=>{try{const u=new URL(s);return typeof s==='string'&&u.protocol==='https:'&&!u.username&&!u.password}catch{return false}};
