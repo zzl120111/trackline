@@ -15,6 +15,8 @@ window.TracklineReleaseTypes=Object.freeze({'ep':'EP','album':'专辑','single-a
  }
  function render(track,detail=false){
   const r=normalize(track),known=!!r.source;
+  // An unverified role stays unknown in data but is not a public badge.
+  if(!known)return '';
   const badges=r.codes.map(code=>'<span class="badge track-role" data-track-role="'+esc(code)+'" title="'+(known?'已记录定位出处':'本发行中定位尚待核实')+'">'+esc(labels[code])+'</span>').join(' ');
   if(!detail)return ' '+badges;
   return '<p class="track-role-detail"><strong>发行内定位：</strong>'+badges+(known?' · <a href="'+esc(r.source)+'" target="_blank" rel="noopener noreferrer">定位出处</a>':' · 尚无已核实的定位来源，不按曲序推断')+(r.additionalSource?' · <a href="'+esc(r.additionalSource)+'" target="_blank" rel="noopener noreferrer">补充定位出处</a>':'')+(r.note?' · '+esc(r.note):'')+'</p>';
