@@ -256,7 +256,21 @@ if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
     const own=row?.[3], ownCover=version?.track?.cover??(track==null?version?.release?.cover:null)??own?.cover;
     const parentCover=version?.release?.cover??album?.[3]?.cover;
     const cover=ownCover??(track!=null&&parentCover?{...parentCover,inherited:true}:null);
-    return view(own||cover?{...own,...(cover?{cover}:{})}:null,'名称、版本与封面');
+    const main=view(own||cover?{...own,...(cover?{cover}:{})}:null,'名称、版本与封面');
+    const variants=version?.release?.coverVariants;
+    if(!Array.isArray(variants)||!variants.length)return main;
+    const known=new Set([cover?.localSha256,cover?.localPath,cover?.url].filter(Boolean));
+    const panels=[];
+    for(const art of variants){
+     if(!art||typeof art!=='object'||!art.variantLabel)continue;
+     const ids=[art.localSha256,art.localPath,art.url].filter(Boolean);
+     if(!ids.length||ids.some(id=>known.has(id)))continue;
+     const html=view({cover:{...art,inherited:track!=null}},'封面版本 · '+art.variantLabel);
+     if(!html)continue;
+     ids.forEach(id=>known.add(id));
+     panels.push(html);
+    }
+    return main+(panels.length?'<div class="release-cover-variants" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem">'+panels.join('')+'</div>':'');
    }
  };
 })();
