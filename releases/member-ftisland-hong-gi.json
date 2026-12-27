@@ -2099,7 +2099,12 @@
           "disc": 1,
           "number": 1,
           "trackId": 1576408469,
-          "routeId": "t8208fc5c0762d88eed4d"
+          "routeId": "t8208fc5c0762d88eed4d",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.apple.com/jp/song/1576408469",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Found me",
@@ -2287,7 +2292,18 @@
           "number": 7,
           "url": "https://open.spotify.com/track/4FR9hlJd5HJ8mcM8OD7rEl",
           "routeId": "taa0f65e3fd6b3af8a925",
-          "participationSource": "https://open.spotify.com/album/3L0QLNfq85c7Othlioreji"
+          "participationSource": "https://open.spotify.com/album/3L0QLNfq85c7Othlioreji",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4FR9hlJd5HJ8mcM8OD7rEl",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4FR9hlJd5HJ8mcM8OD7rEl",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
@@ -2298,6 +2314,15 @@
         "title": "Bride of the Century OST",
         "catalogCount": 17,
         "source": "https://open.spotify.com/album/3L0QLNfq85c7Othlioreji"
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b732c1f14e9002754988dea2",
+        "title": "Bride of the Century OST",
+        "source": "https://open.spotify.com/album/3L0QLNfq85c7Othlioreji",
+        "w": 300,
+        "h": 300,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
       }
     },
     {
@@ -2332,6 +2357,15 @@
         "title": "Switch:Change the World (Original Soundtrack)",
         "catalogCount": 21,
         "source": "https://open.spotify.com/album/7zJVuSLi57rXHCjE1u7LtW"
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dc5af4c472f2087a0d1a7a04",
+        "title": "Switch:Change the World (Original Soundtrack)",
+        "source": "https://open.spotify.com/album/7zJVuSLi57rXHCjE1u7LtW",
+        "w": 300,
+        "h": 300,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
       }
     }
   ],

@@ -1250,7 +1250,12 @@
           "url": "https://music.apple.com/us/song/1533434750",
           "disc": 1,
           "number": 1,
-          "routeId": "t2b8afc26afcf28743be2"
+          "routeId": "t2b8afc26afcf28743be2",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1533434750",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Criminal (SUMIN Remix)",
@@ -1258,7 +1263,12 @@
           "url": "https://music.apple.com/us/song/1533434753",
           "disc": 1,
           "number": 2,
-          "routeId": "t2b4e18497713595cff49"
+          "routeId": "t2b4e18497713595cff49",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1533434753",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "rights": {
@@ -1805,7 +1815,15 @@
           "url": "https://music.apple.com/us/song/1838675547",
           "disc": 1,
           "number": 3,
-          "routeId": "tbdf4fcd39282e1d75d56"
+          "routeId": "tbdf4fcd39282e1d75d56",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/song/1838675547",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "rights": {

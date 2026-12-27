@@ -17,7 +17,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1445",
-          "routeId": "t8e63f7e2471c87c59e8f"
+          "routeId": "t8e63f7e2471c87c59e8f",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1445",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "Love is only you",
@@ -25,7 +30,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1445",
-          "routeId": "t7a4f33a6be0a1829d1a2"
+          "routeId": "t7a4f33a6be0a1829d1a2",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1445",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "Temptation",
@@ -33,7 +43,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1445",
-          "routeId": "tcdb8daa11c395e0d4493"
+          "routeId": "tcdb8daa11c395e0d4493",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1445",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "ELVIS",
@@ -248,7 +263,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1557",
-          "routeId": "te122c1ea906b6a91aa35"
+          "routeId": "te122c1ea906b6a91aa35",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1557",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=1557",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "routeId": "e5337f64d93dbf1290603",
@@ -311,7 +337,18 @@
           "disc": 1,
           "number": 6,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=5092",
-          "routeId": "t89fad270ea97e52d1d2d"
+          "routeId": "t89fad270ea97e52d1d2d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=5092",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=5092",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Joa Yo! (Inst.)",
@@ -319,7 +356,18 @@
           "disc": 1,
           "number": 7,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=5092",
-          "routeId": "te8f557960001299bb950"
+          "routeId": "te8f557960001299bb950",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=5092",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=5092",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "routeId": "ec25f1310298dc5b4c3af",
@@ -351,7 +399,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9070/",
-          "routeId": "t5f3f800d62dbd150b265"
+          "routeId": "t5f3f800d62dbd150b265",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9070/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "ショートヘア (Japanese ver.)",
@@ -359,7 +415,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9070/",
-          "routeId": "tcd037d0d60aadd05a167"
+          "routeId": "tcd037d0d60aadd05a167",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9070/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "GET OUT (Original ver.)",
@@ -391,7 +455,18 @@
           "disc": 1,
           "number": 6,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9070/",
-          "routeId": "tcfc3c7b239880652fb63"
+          "routeId": "tcfc3c7b239880652fb63",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9070/",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9070/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "routeId": "e4ac55bde34528f429a77",
@@ -503,7 +578,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9087/",
-          "routeId": "tcc1e51c29a3662373fe5"
+          "routeId": "tcc1e51c29a3662373fe5",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9087/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Just the two of us (Japanese ver.)",
@@ -511,7 +594,15 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9087/",
-          "routeId": "t27c52994f87c76aa18d9"
+          "routeId": "t27c52994f87c76aa18d9",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9087/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Like a Cat (Karaoke ver.)",
@@ -727,7 +818,15 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
-          "routeId": "tbcdf345bfd8bf466cafc"
+          "routeId": "tbcdf345bfd8bf466cafc",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "チョアヨ!",
@@ -743,7 +842,15 @@
           "disc": 1,
           "number": 5,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
-          "routeId": "t5be967e8961cc5f780cc"
+          "routeId": "t5be967e8961cc5f780cc",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "ショートヘア (Japanese ver.)",
@@ -751,7 +858,15 @@
           "disc": 1,
           "number": 6,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
-          "routeId": "tcc5e7787b35b4c891a55"
+          "routeId": "tcc5e7787b35b4c891a55",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Lemon Slush",
@@ -775,7 +890,15 @@
           "disc": 1,
           "number": 9,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
-          "routeId": "tfa5920d27c47e610fa38"
+          "routeId": "tfa5920d27c47e610fa38",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Stay with me",
@@ -791,7 +914,15 @@
           "disc": 1,
           "number": 11,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
-          "routeId": "t6313add4eac5bc954600"
+          "routeId": "t6313add4eac5bc954600",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-1056/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "routeId": "e1ca63235983e8e6278c0",
@@ -1155,7 +1286,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
-          "routeId": "t3e3006f2c7104814c044"
+          "routeId": "t3e3006f2c7104814c044",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "10 Seconds (Japanese ver.)",
@@ -1163,7 +1302,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
-          "routeId": "ta5573df9596b7a89fedd"
+          "routeId": "ta5573df9596b7a89fedd",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Really Really (Japanese ver.)",
@@ -1171,7 +1318,15 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
-          "routeId": "t8a31acc05070f840d202"
+          "routeId": "t8a31acc05070f840d202",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Good Luck (Karaoke ver.)",
@@ -1187,7 +1342,18 @@
           "disc": 1,
           "number": 5,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
-          "routeId": "t6e35ba7f6d88dd57abf5"
+          "routeId": "t6e35ba7f6d88dd57abf5",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Really Really (Instrumental)",
@@ -1195,7 +1361,18 @@
           "disc": 1,
           "number": 6,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
-          "routeId": "tcca6a89facf1e93994ac"
+          "routeId": "tcca6a89facf1e93994ac",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9186/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "routeId": "ee6c039bf2cf3c595ab6d",
@@ -1259,7 +1436,15 @@
           "disc": 1,
           "number": 5,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9219/",
-          "routeId": "t50c2541e9bc724ba17cf"
+          "routeId": "t50c2541e9bc724ba17cf",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9219/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "愛をちょうだい feat. TAKANORI NISHIKAWA (T.M.Revolution)",
@@ -1275,7 +1460,15 @@
           "disc": 1,
           "number": 7,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9219/",
-          "routeId": "te9e78d13bd6179475a04"
+          "routeId": "te9e78d13bd6179475a04",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9219/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Love Gave Me You",
@@ -1291,7 +1484,15 @@
           "disc": 1,
           "number": 9,
           "url": "https://www.universal-music.co.jp/aoa/products/uicv-9219/",
-          "routeId": "tf9fbaac1f67f9d28c7d2"
+          "routeId": "tf9fbaac1f67f9d28c7d2",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/aoa/products/uicv-9219/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Still falls the rain",
@@ -1443,7 +1644,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
-          "routeId": "ta3ac4d13d7fb77b4d8ab"
+          "routeId": "ta3ac4d13d7fb77b4d8ab",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "Super Duper",
@@ -1451,7 +1657,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
-          "routeId": "tb71852e2d39c1bcefb2e"
+          "routeId": "tb71852e2d39c1bcefb2e",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "HEAT",
@@ -1459,7 +1670,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
-          "routeId": "t12ca560528ed24938aaa"
+          "routeId": "t12ca560528ed24938aaa",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "Ladi Dadi",
@@ -1467,7 +1683,12 @@
           "disc": 1,
           "number": 4,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
-          "routeId": "t69d54fa0b1676330c7aa"
+          "routeId": "t69d54fa0b1676330c7aa",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "파르페",
@@ -1475,7 +1696,12 @@
           "disc": 1,
           "number": 5,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
-          "routeId": "t8b29034a3dfcc428d10d"
+          "routeId": "t8b29034a3dfcc428d10d",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "뚜뚜뚜",
@@ -1483,13 +1709,52 @@
           "disc": 1,
           "number": 6,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
-          "routeId": "tb4107759669a41a91610"
+          "routeId": "tb4107759669a41a91610",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         }
       ],
       "routeId": "e7065bb902952809d6f10",
       "catalogCount": 6,
       "catalogCountSource": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
-      "catalogCountNote": "原始官方/Apple曲序逐列表比对（伴奏名称及英文异体保留原版）"
+      "catalogCountNote": "原始官方/Apple曲序逐列表比对（伴奏名称及英文异体保留原版）",
+      "cover": {
+        "provider": "FNC Entertainment official",
+        "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
+        "url": "https://www.fncent.com/files/2018/05/28/ae40b3ac2cdfd5577dbd1aed74f7c3a2181513.jpg",
+        "title": "[BINGLE BANGLE] READY Ver.",
+        "w": 1400,
+        "h": 1400,
+        "note": "FNC官方发行详情，精确对应UID的封面图，实际原图解码；仅显示来源引用。",
+        "variant": "READY Ver."
+      },
+      "coverVariants": [
+        {
+          "provider": "FNC Entertainment official",
+          "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=32481",
+          "url": "https://www.fncent.com/files/2018/05/28/ae40b3ac2cdfd5577dbd1aed74f7c3a2181513.jpg",
+          "title": "[BINGLE BANGLE] READY Ver.",
+          "w": 1400,
+          "h": 1400,
+          "note": "FNC官方发行详情，精确对应UID的封面图，实际原图解码；仅显示来源引用。",
+          "variant": "READY Ver.",
+          "variantLabel": "READY Ver."
+        },
+        {
+          "provider": "FNC Entertainment official",
+          "source": "https://www.fncent.com/?m=bbs&bid=album&mod=view&r=AOA&uid=32480&ma_lang=1&ma_cate=",
+          "url": "https://www.fncent.com/files/2018/05/28/7a3ae531a6b2f44fe5741e1b23d032d5181301.jpg",
+          "title": "[BINGLE BANGLE] PLAY Ver.",
+          "w": 1400,
+          "h": 1400,
+          "note": "FNC官方同日同一EP PLAY Ver. 发行页及六曲清单对应；独立实体封面，原图已解码。",
+          "variant": "PLAY Ver.",
+          "variantLabel": "PLAY Ver."
+        }
+      ]
     },
     {
       "title": "퀸덤 <커버곡 경연> Part.1",
@@ -1615,7 +1880,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
-          "routeId": "t710638347e8741181bc4"
+          "routeId": "t710638347e8741181bc4",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "Sorry",
@@ -1623,7 +1893,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
-          "routeId": "t74ef0747d17f25044c06"
+          "routeId": "t74ef0747d17f25044c06",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "주문을 외워봐 (Magic Spell)",
@@ -1631,7 +1906,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
-          "routeId": "td45864a93bcc72e815a0"
+          "routeId": "td45864a93bcc72e815a0",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "Ninety Nine",
@@ -1639,7 +1919,12 @@
           "disc": 1,
           "number": 4,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
-          "routeId": "t206d7e956eb8ad82963d"
+          "routeId": "t206d7e956eb8ad82963d",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         },
         {
           "title": "My Way",
@@ -1647,13 +1932,27 @@
           "disc": 1,
           "number": 5,
           "url": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
-          "routeId": "tb20538ced0b61578f3eb"
+          "routeId": "tb20538ced0b61578f3eb",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
+            "note": "FNC官方发行页逐曲清单、曲名与曲位全部一致；官方明确首曲主打，其他曲位只标本发行收录。"
+          }
         }
       ],
       "routeId": "e25afac0dd5fdab04eca2",
       "catalogCount": 5,
       "catalogCountSource": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
-      "catalogCountNote": "原始官方/Apple曲序逐列表比对（伴奏名称及英文异体保留原版）"
+      "catalogCountNote": "原始官方/Apple曲序逐列表比对（伴奏名称及英文异体保留原版）",
+      "cover": {
+        "provider": "FNC Entertainment official",
+        "source": "https://www.fncent.com/?bid=album&m=bbs&ma_lang=1&mod=view&r=AOA&uid=42376",
+        "url": "https://fncent.com/files/2019/11/26/95481661daee333cba42a598a90cea45180021.jpg",
+        "title": "NEW MOON",
+        "w": 3000,
+        "h": 3000,
+        "note": "FNC官方发行详情，精确对应UID的封面图，实际原图解码；仅显示来源引用。"
+      }
     },
     {
       "title": "SBS MTV 매시업 K-Pop Remix 제1탄",

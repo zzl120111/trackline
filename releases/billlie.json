@@ -1093,7 +1093,12 @@
           "disc": 1,
           "number": 8,
           "routeId": "te5d1d3fb86ba55e15fcb",
-          "trackSourceEvidence": "https://music.apple.com/us/album/zap-ultraviolet-remix/1895807762?i=6764497070&uo=4"
+          "trackSourceEvidence": "https://music.apple.com/us/album/zap-ultraviolet-remix/1895807762?i=6764497070&uo=4",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/zap-ultraviolet-remix/1895807762?i=6764497070&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "WORK (anonymous remix)",
@@ -1102,7 +1107,12 @@
           "disc": 1,
           "number": 9,
           "routeId": "t269ea8dd1628b428405f",
-          "trackSourceEvidence": "https://music.apple.com/us/album/work-anonymous-remix/1895807762?i=6764497071&uo=4"
+          "trackSourceEvidence": "https://music.apple.com/us/album/work-anonymous-remix/1895807762?i=6764497071&uo=4",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/work-anonymous-remix/1895807762?i=6764497071&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "SOUPASTA (unconscious remix)",
@@ -1111,7 +1121,12 @@
           "disc": 1,
           "number": 10,
           "routeId": "tc6e344cde876b5a60ec9",
-          "trackSourceEvidence": "https://music.apple.com/us/album/soupasta-unconscious-remix/1895807762?i=6764497072&uo=4"
+          "trackSourceEvidence": "https://music.apple.com/us/album/soupasta-unconscious-remix/1895807762?i=6764497072&uo=4",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/soupasta-unconscious-remix/1895807762?i=6764497072&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "DOMINO ~ butterfly effect",
@@ -1129,7 +1144,12 @@
           "disc": 1,
           "number": 12,
           "routeId": "t53f0ac07924faac8cab4",
-          "trackSourceEvidence": "https://music.apple.com/us/album/cloud-palace-collective-soul-remix/1895807762?i=6764497074&uo=4"
+          "trackSourceEvidence": "https://music.apple.com/us/album/cloud-palace-collective-soul-remix/1895807762?i=6764497074&uo=4",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/cloud-palace-collective-soul-remix/1895807762?i=6764497074&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "rights": {
@@ -1161,26 +1181,32 @@
         {
           "title": "cloud palace",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/cloud-palace/1871359631",
+          "url": "https://music.apple.com/us/album/cloud-palace/1871359631?i=1871359632&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t2a0e98fae40be9b5414f"
+          "routeId": "t2a0e98fae40be9b5414f",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/cloud-palace/1871359631"
         },
         {
           "title": "cloud palace (Before moonset mix)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/cloud-palace-before-moonset-mix/1871359631",
+          "url": "https://music.apple.com/us/album/cloud-palace-before-moonset-mix/1871359631?i=1871359633&uo=4",
           "disc": 1,
           "number": 2,
-          "routeId": "tf5b2c6313738a72dbd5b"
+          "routeId": "tf5b2c6313738a72dbd5b",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/cloud-palace-before-moonset-mix/1871359631"
         },
         {
           "title": "cloud palace (Before moonrise mix)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/cloud-palace-before-moonrise-mix/1871359631",
+          "url": "https://music.apple.com/us/album/cloud-palace-before-moonrise-mix/1871359631?i=1871359635&uo=4",
           "disc": 1,
           "number": 3,
-          "routeId": "t37de0831f70bc11e0df4"
+          "routeId": "t37de0831f70bc11e0df4",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/cloud-palace-before-moonrise-mix/1871359631"
         }
       ],
       "rights": {
@@ -1212,34 +1238,64 @@
         {
           "title": "GingaMingaYo (The Strange World) - Japanese Ver. -",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/gingamingayo-the-strange-world-japanese-ver/1684192624",
+          "url": "https://music.apple.com/us/album/gingamingayo-the-strange-world-japanese-ver/1684192624?i=1684192625&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "tf064b09ddb882a93217b"
+          "routeId": "tf064b09ddb882a93217b",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/gingamingayo-the-strange-world-japanese-ver/1684192624"
         },
         {
           "title": "Everybody's Got a $ECRET - Japanese Ver. -",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/everybodys-got-a-%24ecret-japanese-ver/1684192624",
+          "url": "https://music.apple.com/us/album/everybodys-got-a-%24ecret-japanese-ver/1684192624?i=1684192626&uo=4",
           "disc": 1,
           "number": 2,
-          "routeId": "t24041141fb2900700b9b"
+          "routeId": "t24041141fb2900700b9b",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/everybodys-got-a-%24ecret-japanese-ver/1684192624"
         },
         {
           "title": "GingaMingaYo (The Strange World) - Japanese Ver.- (Instrumental)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/gingamingayo-the-strange-world-japanese-ver-instrumental/1684192624",
+          "url": "https://music.apple.com/us/album/gingamingayo-the-strange-world-japanese-ver-instrumental/1684192624?i=1684192627&uo=4",
           "disc": 1,
           "number": 3,
-          "routeId": "t58816798673447ddf65f"
+          "routeId": "t58816798673447ddf65f",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/gingamingayo-the-strange-world-japanese-ver-instrumental/1684192624",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/gingamingayo-the-strange-world-japanese-ver-instrumental/1684192624",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/gingamingayo-the-strange-world-japanese-ver-instrumental/1684192624",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Everybody's Got a $ECRET - Japanese Ver.- (Instrumental)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/everybodys-got-a-%24ecret-japanese-ver-instrumental/1684192624",
+          "url": "https://music.apple.com/us/album/everybodys-got-a-%24ecret-japanese-ver-instrumental/1684192624?i=1684192628&uo=4",
           "disc": 1,
           "number": 4,
-          "routeId": "t30e9c2eccea3453a49b3"
+          "routeId": "t30e9c2eccea3453a49b3",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/everybodys-got-a-%24ecret-japanese-ver-instrumental/1684192624",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/everybodys-got-a-%24ecret-japanese-ver-instrumental/1684192624",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/everybodys-got-a-%24ecret-japanese-ver-instrumental/1684192624",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "rights": {
@@ -1271,50 +1327,62 @@
         {
           "title": "enchanted night ~ white night",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/enchanted-night-white-night/1787519876",
+          "url": "https://music.apple.com/us/album/enchanted-night-white-night/1787519876?i=1787519880&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t163c32da05b1fcec61d0"
+          "routeId": "t163c32da05b1fcec61d0",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/enchanted-night-white-night/1787519876"
         },
         {
           "title": "lionheart (the real me)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/lionheart-the-real-me/1787519876",
+          "url": "https://music.apple.com/us/album/lionheart-the-real-me/1787519876?i=1787519883&uo=4",
           "disc": 1,
           "number": 2,
-          "routeId": "td9d6a3105fd817aae741"
+          "routeId": "td9d6a3105fd817aae741",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/lionheart-the-real-me/1787519876"
         },
         {
           "title": "EUNOIA",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/eunoia/1787519876",
+          "url": "https://music.apple.com/us/album/eunoia/1787519876?i=1787519884&uo=4",
           "disc": 1,
           "number": 3,
-          "routeId": "t1afdb2908481c924ffd6"
+          "routeId": "t1afdb2908481c924ffd6",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/eunoia/1787519876"
         },
         {
           "title": "various and precious (moment of inertia)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/various-and-precious-moment-of-inertia/1787519876",
+          "url": "https://music.apple.com/us/album/various-and-precious-moment-of-inertia/1787519876?i=1787519885&uo=4",
           "disc": 1,
           "number": 4,
-          "routeId": "td84e022967f088097133"
+          "routeId": "td84e022967f088097133",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/various-and-precious-moment-of-inertia/1787519876"
         },
         {
           "title": "extra-ordinary",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/extra-ordinary/1787519876",
+          "url": "https://music.apple.com/us/album/extra-ordinary/1787519876?i=1787519887&uo=4",
           "disc": 1,
           "number": 5,
-          "routeId": "t879d99e96854f13c85f7"
+          "routeId": "t879d99e96854f13c85f7",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/extra-ordinary/1787519876"
         },
         {
           "title": "nevertheless",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/nevertheless/1787519876",
+          "url": "https://music.apple.com/us/album/nevertheless/1787519876?i=1787519888&uo=4",
           "disc": 1,
           "number": 6,
-          "routeId": "t9e0a85333dd7c1222f78"
+          "routeId": "t9e0a85333dd7c1222f78",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/nevertheless/1787519876"
         }
       ],
       "rights": {
@@ -1346,10 +1414,20 @@
         {
           "title": "The Savior (Japanese Version)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/the-savior-japanese-version/1814582746",
+          "url": "https://music.apple.com/us/album/the-savior-japanese-version/1814582746?i=1814583139&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t148d7428169183cf786e"
+          "routeId": "t148d7428169183cf786e",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/the-savior-japanese-version/1814582746",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/the-savior-japanese-version/1814582746",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "rights": {
@@ -1381,18 +1459,33 @@
         {
           "title": "The Savior",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/the-savior/1798410657",
+          "url": "https://music.apple.com/us/album/the-savior/1798410657?i=1798410661&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "tc09aa0f71d1e4b7edab9"
+          "routeId": "tc09aa0f71d1e4b7edab9",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/the-savior/1798410657"
         },
         {
           "title": "The Savior (Instrumental)",
           "credit": "Billlie",
-          "url": "https://music.apple.com/us/album/the-savior-instrumental/1798410657",
+          "url": "https://music.apple.com/us/album/the-savior-instrumental/1798410657?i=1798410664&uo=4",
           "disc": 1,
           "number": 2,
-          "routeId": "t497ecf7506a4d43bd294"
+          "routeId": "t497ecf7506a4d43bd294",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/the-savior-instrumental/1798410657",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-savior-instrumental/1798410657",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/the-savior-instrumental/1798410657",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "rights": {

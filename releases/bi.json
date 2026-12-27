@@ -193,7 +193,16 @@
           "durationMs": 208066,
           "routeId": "t58f011a6f9439a26b75d"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/45/74/89/45748934-bc8a-ba0b-3673-70d938b7e2d1/iKONCERT-LIVECD_COVER.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/2016-ikon-ikoncert-showtime-tour-in-seoul-live/1316396036?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "2016 iKON iKONCERT SHOWTIME TOUR IN SEOUL LIVE",
+        "note": "已核完整母版同来源、曲数、参与曲位，复用真实同版封面。"
+      }
     },
     {
       "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN (Live)",
@@ -314,7 +323,12 @@
           "number": 7,
           "url": "https://open.spotify.com/track/0i7Wwj7hDXh5lGqG96for7",
           "durationMs": 194146,
-          "routeId": "t83305fb030d1f6fc2ba4"
+          "routeId": "t83305fb030d1f6fc2ba4",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/0i7Wwj7hDXh5lGqG96for7",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "ANTHEM - iKON JAPAN DOME TOUR 2017",
@@ -367,7 +381,12 @@
           "number": 7,
           "url": "https://open.spotify.com/track/78vNmlJM145oFE1LszFFBx",
           "durationMs": 208133,
-          "routeId": "t5083d49819d248dd5e0d"
+          "routeId": "t5083d49819d248dd5e0d",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/78vNmlJM145oFE1LszFFBx",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "cover": {
@@ -455,7 +474,12 @@
           "number": 6,
           "url": "https://open.spotify.com/track/5AtruTAEy1FHeJFL0rvq7O",
           "durationMs": 193200,
-          "routeId": "tf24a69f77312bbf4d567"
+          "routeId": "tf24a69f77312bbf4d567",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/5AtruTAEy1FHeJFL0rvq7O",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "ANTHEM - B.I&BOBBY iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS",
@@ -1604,40 +1628,50 @@
           "credit": "B.I",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020",
-          "routeId": "t01ba06260b23b7eeadb8"
+          "url": "https://music.apple.com/us/album/loved/1711549020?i=1711549022&uo=4",
+          "routeId": "t01ba06260b23b7eeadb8",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1541987880,6820428726,1808057841,1832034060,1843467024,6788713890,6822765669,6844913548,1711549020,993065892&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020"
         },
         {
           "title": "4 Letters (feat. James Reid)",
           "credit": "B.I / James Reid",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020",
-          "routeId": "t9b4eb6342b4a28e5f5a4"
+          "url": "https://music.apple.com/us/album/4-letters-feat-james-reid/1711549020?i=1711549023&uo=4",
+          "routeId": "t9b4eb6342b4a28e5f5a4",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1541987880,6820428726,1808057841,1832034060,1843467024,6788713890,6822765669,6844913548,1711549020,993065892&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020"
         },
         {
           "title": "Alone (feat. Tytan)",
           "credit": "B.I / Tytan",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020",
-          "routeId": "tfb657e86cbfb1c6291c6"
+          "url": "https://music.apple.com/us/album/alone-feat-tytan/1711549020?i=1711549025&uo=4",
+          "routeId": "tfb657e86cbfb1c6291c6",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1541987880,6820428726,1808057841,1832034060,1843467024,6788713890,6822765669,6844913548,1711549020,993065892&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020"
         },
         {
           "title": "S.O.S",
           "credit": "B.I",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020",
-          "routeId": "td6b8e22bd01c52627a2f"
+          "url": "https://music.apple.com/us/album/s-o-s/1711549020?i=1711549026&uo=4",
+          "routeId": "td6b8e22bd01c52627a2f",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1541987880,6820428726,1808057841,1832034060,1843467024,6788713890,6822765669,6844913548,1711549020,993065892&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020"
         },
         {
           "title": "All shook up (feat. Agnez Mo)",
           "credit": "B.I / Agnez Mo",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020",
-          "routeId": "t8072975833276a0b7e73"
+          "url": "https://music.apple.com/us/album/all-shook-up-feat-agnez-mo/1711549020?i=1711549027&uo=4",
+          "routeId": "t8072975833276a0b7e73",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1541987880,6820428726,1808057841,1832034060,1843467024,6788713890,6822765669,6844913548,1711549020,993065892&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020"
         }
       ],
       "routeId": "e261ffae46d2164b8a96a",
@@ -2022,7 +2056,18 @@
           "url": "https://open.spotify.com/track/4pnSUKmlLBSiZntf2pSjf9",
           "durationMs": 152598,
           "version": "instrumental",
-          "routeId": "t51364a1d6a7dec455b0f"
+          "routeId": "t51364a1d6a7dec455b0f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4pnSUKmlLBSiZntf2pSjf9",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4pnSUKmlLBSiZntf2pSjf9",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "cover": {

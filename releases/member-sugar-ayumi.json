@@ -202,11 +202,142 @@
           "number": 2,
           "credit": "ICONIQ",
           "url": "https://www.kinokuniya.co.jp/f/dsg-10-4988064466139",
-          "routeId": "t7198ccf976f3188efa7b"
+          "routeId": "t7198ccf976f3188efa7b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.kinokuniya.co.jp/f/dsg-10-4988064466139",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.kinokuniya.co.jp/f/dsg-10-4988064466139",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Physical CD RZCD-46613, two tracks confirmed by BicCamera and Kinokuniya.",
       "routeId": "ea48132f9aa3f00fdd374"
+    },
+    {
+      "title": "Vivid",
+      "date": "2011-08-17",
+      "credit": "AILI",
+      "type": "album",
+      "typeSource": "https://music.apple.com/us/album/454676278",
+      "source": "https://music.apple.com/us/album/454676278",
+      "catalogCount": 11,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=454676278&entity=song&country=us",
+      "full": false,
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 1,
+          "title": "Miss You (feat. ICONIQ)",
+          "credit": "AILI×DJ KAORI ft.ICONIQ",
+          "url": "https://music.apple.com/us/song/454676279",
+          "durationMs": 281333,
+          "trackSource": "https://itunes.apple.com/lookup?id=454676278&entity=song&country=us",
+          "routeId": "t07fbc4bb24168acf79b2"
+        }
+      ],
+      "editionNote": "Apple Music同一版完整曲位核实；此成员只收明确演唱或参与曲位，其他作品仅参阅母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-454676278",
+        "routeId": "e186804bbf862910950db",
+        "title": "Vivid",
+        "source": "https://music.apple.com/us/album/454676278",
+        "catalogCount": 11
+      },
+      "routeId": "efa6161189ee42cbbfa06"
+    },
+    {
+      "title": "m-flo inside -WORKS BEST IV-",
+      "date": "2010-09-08",
+      "credit": "m-flo",
+      "type": "compilation",
+      "typeSource": "https://music.apple.com/us/album/1246199462",
+      "source": "https://music.apple.com/us/album/1246199462",
+      "catalogCount": 35,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1246199462&entity=song&country=us",
+      "full": false,
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 3,
+          "title": "I.D feat. VERBAL",
+          "credit": "ICONIQ",
+          "url": "https://music.apple.com/us/song/1246200352",
+          "durationMs": 249827,
+          "trackSource": "https://itunes.apple.com/lookup?id=1246199462&entity=song&country=us",
+          "routeId": "t4935fbedc3d3f70fd3c1"
+        }
+      ],
+      "editionNote": "Apple Music同一版完整曲位核实；此成员只收明确演唱或参与曲位，其他作品仅参阅母版。",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1246199462",
+        "routeId": "e8816a54e80f45fcf450f",
+        "title": "m-flo inside -WORKS BEST IV-",
+        "source": "https://music.apple.com/us/album/1246199462",
+        "catalogCount": 35
+      },
+      "routeId": "e4507d38bc804e1b4fb6a"
+    },
+    {
+      "title": "Cutie Honey",
+      "date": "2006-07-13",
+      "credit": "아유미",
+      "type": "single",
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=40901532",
+      "typeSource": "https://www.maniadb.com/album/144925",
+      "catalogCount": 1,
+      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=40901532",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Cutie Honey",
+          "credit": "아유미",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=40901536",
+          "genre": "欧陆舞曲／电子舞曲融入Trot旋律",
+          "genreSource": "https://www.genie.co.kr/detail/albumInfo?axnm=40901532",
+          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=40901532",
+          "routeId": "t8c4a71588a377ddd7d3a"
+        }
+      ],
+      "editionNote": "Genie官方一首数字单曲，发行说明确认Sugar成员同一身份，韩语重新演绎版本；ManiaDB亦记载相同日期及曲数。",
+      "identitySource": "https://www.melon.com/artist/detail.htm?artistId=192775",
+      "routeId": "ead1f0e6bc255b7698767"
+    },
+    {
+      "title": "잘못된 만남",
+      "date": "2006-11-07",
+      "credit": "아유미",
+      "type": "single",
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=43362353",
+      "typeSource": "https://www.starnewskorea.com/music/2006/11/06/2006110618483370053",
+      "catalogCount": 1,
+      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=40901532",
+      "full": true,
+      "tracks": [
+        {
+          "title": "잘못된 만남",
+          "credit": "아유미",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=43362395",
+          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=43362353",
+          "genre": "舞曲",
+          "genreSource": "https://www.genie.co.kr/detail/songInfo?xgnm=43362395",
+          "version": "翻唱",
+          "originalArtist": "김건모",
+          "originalVersionSource": "https://www.starnewskorea.com/music/2006/11/06/2006110618483370053",
+          "routeId": "t4fcf96731c1e362099b8"
+        }
+      ],
+      "editionNote": "Genie官方艺人相关单曲栏明确2006-11-07一曲；独立曲页与实取发行页核实身份、日期和同一发行ID。经纪公司发稿确认翻唱。",
+      "routeId": "eab9320ef5bbb114ad11e"
     }
   ],
   "routeHistory": []

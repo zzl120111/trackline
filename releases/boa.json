@@ -152,21 +152,51 @@
           "credit": "보아 (BoA)",
           "disc": 1,
           "number": 3,
-          "routeId": "tebf367a91766c7d28734"
+          "routeId": "tebf367a91766c7d28734",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/8001239",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/8001239",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Dreams Come True (inst.)",
           "credit": "보아 (BoA)",
           "disc": 1,
           "number": 4,
-          "routeId": "t66ab07509e3a3e611dd6"
+          "routeId": "t66ab07509e3a3e611dd6",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/8001239",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/8001239",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "ID; Peace B（English ver.）",
           "credit": "보아 (BoA)",
           "disc": 1,
           "number": 5,
-          "routeId": "t0e59a03715b0cc41fad2"
+          "routeId": "t0e59a03715b0cc41fad2",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.bugs.co.kr/album/8001239",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "routeId": "eea8e78f0f53cf9f84731",
@@ -281,7 +311,15 @@
           "credit": "보아 (BoA)",
           "disc": 1,
           "number": 13,
-          "routeId": "t29b6f343a0ef2dd14e74"
+          "routeId": "t29b6f343a0ef2dd14e74",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.bugs.co.kr/album/34064",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "routeId": "e1e8a4a97ce5f10eacaff",
@@ -312,7 +350,15 @@
           "credit": "보아 (BoA)",
           "disc": 1,
           "number": 1,
-          "routeId": "t0f868f9d08b4a64decfb"
+          "routeId": "t0f868f9d08b4a64decfb",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.bugs.co.kr/album/8001237",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Realize (Stay With Me)",
@@ -326,14 +372,33 @@
           "credit": "보아 (BoA)",
           "disc": 1,
           "number": 3,
-          "routeId": "tc14a26b308cfd711c14e"
+          "routeId": "tc14a26b308cfd711c14e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.bugs.co.kr/album/8001237",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Valenti (inst.)",
           "credit": "보아 (BoA)",
           "disc": 1,
           "number": 4,
-          "routeId": "te068240be69813678b17"
+          "routeId": "te068240be69813678b17",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/8001237",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/8001237",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "routeId": "e49216f6589f57e91e2d2",
@@ -1047,7 +1112,12 @@
           "url": "https://music.apple.com/us/album/eat-you-up-dj-escape-johnny-vicious-remix/705339004?i=705339101&uo=4",
           "disc": 1,
           "number": 12,
-          "routeId": "tb8991667bc888f4f5f33"
+          "routeId": "tb8991667bc888f4f5f33",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/eat-you-up-dj-escape-johnny-vicious-remix/705339004?i=705339101&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "rights": {
@@ -1144,6 +1214,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/only-one-instrumental/854900899?i=854900915&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/only-one-instrumental/854900899?i=854900915&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -1158,6 +1233,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/the-shadow-instrumental/854900899?i=854900916&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-shadow-instrumental/854900899?i=854900916&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -1339,6 +1419,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/spring-rain-instrumental/1230756625?i=1230756776&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/spring-rain-instrumental/1230756625?i=1230756776&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -1675,6 +1760,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/no-matter-what-instrumental/1124893808?i=1124895618&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/no-matter-what-instrumental/1124893808?i=1124895618&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -2554,6 +2644,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/nega-dola-instrumental/1341618697?i=1341618699&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/nega-dola-instrumental/1341618697?i=1341618699&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -2785,6 +2880,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/action-gwangju-design-biennale-collaboration-song-instrumental/854910747?i=854910771&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/action-gwangju-design-biennale-collaboration-song-instrumental/854910747?i=854910771&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -3092,6 +3192,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/amazing-kiss-instrumental/200750540?i=200750563&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/amazing-kiss-instrumental/200750540?i=200750563&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -3106,6 +3211,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/someday-somewhere-instrumental/200750540?i=200750569&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/someday-somewhere-instrumental/200750540?i=200750569&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -3963,6 +4073,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/rock-with-you-instrumental/200761151?i=200761453&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/rock-with-you-instrumental/200761151?i=200761453&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -3977,6 +4092,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/double-instrumental/200761151?i=200761455&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/double-instrumental/200761151?i=200761455&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -4042,6 +4162,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/double-instrumental/200760480?i=200760692&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/double-instrumental/200760480?i=200760692&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -4056,6 +4181,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/midnight-parade-instrumental/200760480?i=200760762&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/midnight-parade-instrumental/200760480?i=200760762&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -4070,6 +4200,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/milky-way-kimino-uta-instrumental/200760480?i=200760813&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/milky-way-kimino-uta-instrumental/200760480?i=200760813&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -4143,6 +4278,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/listen-to-my-heart-instrumental/200752773?i=200752850&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/listen-to-my-heart-instrumental/200752773?i=200752850&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -4157,6 +4297,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/snow-white-instrumental/200752773?i=200752871&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/snow-white-instrumental/200752773?i=200752871&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -4317,6 +4462,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/kiseki-instrumental/200754819?i=200754939&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/kiseki-instrumental/200754819?i=200754939&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -4331,6 +4481,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/flower-instrumental/200754819?i=200754977&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/flower-instrumental/200754819?i=200754977&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -4802,6 +4957,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/shine-we-are-instrumental/200759760?i=200759842&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/shine-we-are-instrumental/200759760?i=200759842&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -4816,6 +4976,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/earthsong-instrumental/200759760?i=200759860&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/earthsong-instrumental/200759760?i=200759860&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -4876,7 +5041,12 @@
           "url": "https://music.apple.com/us/album/listen-to-my-heart-ken-haradas-tb-bassin-remix/200753487?i=200753529&uo=4",
           "disc": 1,
           "number": 3,
-          "routeId": "t7b034f244db55e44fc56"
+          "routeId": "t7b034f244db55e44fc56",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/listen-to-my-heart-ken-haradas-tb-bassin-remix/200753487?i=200753529&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Every Heart - Minna No Kimochi (Instrumental)",
@@ -4890,6 +5060,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/every-heart-minna-no-kimochi-instrumental/200753487?i=200753532&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/every-heart-minna-no-kimochi-instrumental/200753487?i=200753532&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -4964,6 +5139,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/kimochiha-tsutawaru-instrumental/200751878?i=200751963&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/kimochiha-tsutawaru-instrumental/200751878?i=200751963&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -4978,6 +5158,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/next-step-instrumental/200751878?i=200751976&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/next-step-instrumental/200751878?i=200751976&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -5279,7 +5464,12 @@
           "url": "https://music.apple.com/us/album/milky-way-club-remix/1061506994?i=1061507344&uo=4",
           "disc": 1,
           "number": 5,
-          "routeId": "tfe5c5f117a8ffec5274b"
+          "routeId": "tfe5c5f117a8ffec5274b",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/milky-way-club-remix/1061506994?i=1061507344&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Flower",
@@ -5403,6 +5593,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/i-believe-inst/1536874621?i=1536874623&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/i-believe-inst/1536874621?i=1536874623&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -5519,6 +5714,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/make-a-secret-instrumental/200773091?i=200773230&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/make-a-secret-instrumental/200773091?i=200773230&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -5533,6 +5733,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/long-time-no-see-instrumental/200773091?i=200773986&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/long-time-no-see-instrumental/200773091?i=200773986&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -5669,6 +5874,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/jewel-song-instrumental/200758866?i=200759019&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/jewel-song-instrumental/200758866?i=200759019&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -5683,6 +5893,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/beside-you-bokuwo-yobu-koe-instrumental/200758866?i=200759033&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/beside-you-bokuwo-yobu-koe-instrumental/200758866?i=200759033&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -5749,6 +5964,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/merry-chri-instrumental/1061507060?i=1061507064&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/merry-chri-instrumental/1061507060?i=1061507064&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -5763,6 +5983,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/mega-step-instrumental/1061507060?i=1061507065&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/mega-step-instrumental/1061507060?i=1061507065&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -5887,6 +6112,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/hohaba-instrumental/6825726060?i=6825726068&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/hohaba-instrumental/6825726060?i=6825726068&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -5965,7 +6195,12 @@
           "url": "https://music.apple.com/us/album/listen-to-my-heart-akiras-un-momento-remix/200617710?i=200617770&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "tbb1b63b2c53e43c3907e"
+          "routeId": "tbb1b63b2c53e43c3907e",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/listen-to-my-heart-akiras-un-momento-remix/200617710?i=200617770&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Amazing Kiss (Thunderpuss Japanese Club Mix)",
@@ -5989,7 +6224,12 @@
           "url": "https://music.apple.com/us/album/power-masters-of-funk-remix/200617710?i=200621636&uo=4",
           "disc": 1,
           "number": 4,
-          "routeId": "tfda7c09916d75cdd43df"
+          "routeId": "tfda7c09916d75cdd43df",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/power-masters-of-funk-remix/200617710?i=200621636&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "ID; Peace B (Shinichi Osawa Remix)",
@@ -5997,7 +6237,12 @@
           "url": "https://music.apple.com/us/album/id-peace-b-shinichi-osawa-remix/200617710?i=200622046&uo=4",
           "disc": 1,
           "number": 5,
-          "routeId": "t7d6595e842176a78b53a"
+          "routeId": "t7d6595e842176a78b53a",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/id-peace-b-shinichi-osawa-remix/200617710?i=200622046&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Share Your Heart (With Me) [Dub's Lovers Rock Remix]",
@@ -6005,7 +6250,12 @@
           "url": "https://music.apple.com/us/album/share-your-heart-with-me-dubs-lovers-rock-remix/200617710?i=200622623&uo=4",
           "disc": 1,
           "number": 6,
-          "routeId": "t9ade8c5af005b11d7b93"
+          "routeId": "t9ade8c5af005b11d7b93",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/share-your-heart-with-me-dubs-lovers-rock-remix/200617710?i=200622623&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Don't Start Now (Two Main Guys Mix)",
@@ -6021,7 +6271,12 @@
           "url": "https://music.apple.com/us/album/kimochiha-tsutawaru-l12-remix-feat-rude-boy-face/200617710?i=200623195&uo=4",
           "disc": 1,
           "number": 8,
-          "routeId": "t860234a18a9c6482a859"
+          "routeId": "t860234a18a9c6482a859",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/kimochiha-tsutawaru-l12-remix-feat-rude-boy-face/200617710?i=200623195&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Amazing Kiss (Tiny Voice) [Production Remix]",
@@ -6029,7 +6284,12 @@
           "url": "https://music.apple.com/us/album/amazing-kiss-tiny-voice-production-remix/200617710?i=200623738&uo=4",
           "disc": 1,
           "number": 9,
-          "routeId": "t7a64931a7185bba66fbe"
+          "routeId": "t7a64931a7185bba66fbe",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/amazing-kiss-tiny-voice-production-remix/200617710?i=200623738&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Listen to My Heart (Hex Hector Main Japanese Club Mix)",
@@ -6088,7 +6348,12 @@
           "url": "https://music.apple.com/us/album/bump-bump-feat-verbal-m-flo-kozm-r-remix/341533761?i=341533768&uo=4",
           "disc": 1,
           "number": 3,
-          "routeId": "t3a84d7be21df1356ccc4"
+          "routeId": "t3a84d7be21df1356ccc4",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/bump-bump-feat-verbal-m-flo-kozm-r-remix/341533761?i=341533768&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Mamoritai - White Wishes (Inst) [Inst]",
@@ -6102,6 +6367,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/mamoritai-white-wishes-inst-inst/341533761?i=341533778&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/mamoritai-white-wishes-inst-inst/341533761?i=341533778&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -6116,6 +6386,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/the-end-soshite-and-inst-inst/341533761?i=341533779&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-end-soshite-and-inst-inst/341533761?i=341533779&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -6181,6 +6456,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/everlasting-instrumental/1071039058?i=1071039062&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/everlasting-instrumental/1071039058?i=1071039062&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -6195,6 +6475,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/people-say-instrumental/1071039058?i=1071039063&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/people-say-instrumental/1071039058?i=1071039063&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -6246,7 +6531,12 @@
           "url": "https://music.apple.com/us/album/milky-way-club-remix/1061838351?i=1061838354&uo=4",
           "disc": 1,
           "number": 3,
-          "routeId": "ta057722323fef49f53c9"
+          "routeId": "ta057722323fef49f53c9",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/milky-way-club-remix/1061838351?i=1061838354&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Double (Instrumental)",
@@ -6260,6 +6550,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/double-instrumental/1061838351?i=1061838355&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/double-instrumental/1061838351?i=1061838355&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -6274,6 +6569,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/always-instrumental/1061838351?i=1061838356&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/always-instrumental/1061838351?i=1061838356&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -7167,6 +7467,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/quincy-instrumental/200762042?i=200762098&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/quincy-instrumental/200762042?i=200762098&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -7181,6 +7486,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/konoyonoshirushi-instrumental/200762042?i=200762179&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/konoyonoshirushi-instrumental/200762042?i=200762179&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -7467,7 +7777,12 @@
           "url": "https://music.apple.com/us/album/be-the-one-k-muto-groovediggerz-remix/200761790?i=200761805&uo=4",
           "disc": 1,
           "number": 2,
-          "routeId": "tc5b405e18114fba66e3b"
+          "routeId": "tc5b405e18114fba66e3b",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/be-the-one-k-muto-groovediggerz-remix/200761790?i=200761805&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Be the One (Instrumental)",
@@ -7481,6 +7796,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/be-the-one-instrumental/200761790?i=200761818&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/be-the-one-instrumental/200761790?i=200761818&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -7637,6 +7957,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/bump-bump-feat-verbal-m-flo-instrumental/335756143?i=335756247&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/bump-bump-feat-verbal-m-flo-instrumental/335756143?i=335756247&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -7651,6 +7976,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/izm-feat-verbal-m-flo-instrumental/335756143?i=335756326&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/izm-feat-verbal-m-flo-instrumental/335756143?i=335756326&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -7759,6 +8089,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/eien-instrumental/304215720?i=304215766&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/eien-instrumental/304215720?i=304215766&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -7773,6 +8108,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/universe-feat-crystal-kay-verbal-m-flo-instrumental/304215720?i=304215767&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/universe-feat-crystal-kay-verbal-m-flo-instrumental/304215720?i=304215767&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -8439,6 +8779,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/tonight-instrumental/1748721832?i=1748721840&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/tonight-instrumental/1748721832?i=1748721840&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -8504,6 +8849,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/dont-start-now-instrumental/200754030?i=200754127&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/dont-start-now-instrumental/200754030?i=200754127&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         }
       ],
@@ -9068,6 +9418,15 @@
         ],
         "status": "官方图源已确认，实际加载待核",
         "directImageDecode": false
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e4b7453582e355145ed7444d",
+        "title": "Crazier - The 11th Album",
+        "source": "https://open.spotify.com/album/7oHYGWTIBkoJLcg0ybZcbj",
+        "w": 300,
+        "h": 300,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
       }
     },
     {
@@ -9156,6 +9515,15 @@
         ],
         "status": "官方图源已确认，实际加载待核",
         "directImageDecode": false
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f422ff6b7d82ac38f7821d46",
+        "title": "Forgive Me - The 3rd Mini Album",
+        "source": "https://open.spotify.com/album/0vufEpmNpfB9NUPLkbIBN7",
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。 同精确官方专辑页OG大封面实际解码；分辨率不计作独立版本。"
       }
     },
     {
@@ -9298,6 +9666,15 @@
         ],
         "status": "官方图源已确认，实际加载待核",
         "directImageDecode": false
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273beb813f48fd0a37fe0969024",
+        "title": "BETTER - The 10th Album",
+        "source": "https://open.spotify.com/album/3YXfuI3E6OxcrtXnjAgNkM",
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。 同精确官方专辑页OG大封面实际解码；分辨率不计作独立版本。"
       }
     },
     {
@@ -9395,6 +9772,15 @@
         ],
         "status": "官方图源已确认，实际加载待核",
         "directImageDecode": false
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a2cb6750dcb2dd2d6aa7877e",
+        "title": "Starry Night - The 2nd Mini Album",
+        "source": "https://open.spotify.com/album/0CUa2QjWUmQ65ayWwHoa4W",
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。 同精确官方专辑页OG大封面实际解码；分辨率不计作独立版本。"
       }
     },
     {
@@ -9511,6 +9897,15 @@
         ],
         "status": "官方图源已确认，实际加载待核",
         "directImageDecode": false
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b9283570dfc45e043afe104f",
+        "title": "ONE SHOT, TWO SHOT - The 1st Mini Album",
+        "source": "https://open.spotify.com/album/04gRvDvXy6ctlFxI3G7Wd5",
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。 同精确官方专辑页OG大封面实际解码；分辨率不计作独立版本。"
       }
     },
     {
@@ -9659,6 +10054,15 @@
         ],
         "status": "官方图源已确认，实际加载待核",
         "directImageDecode": false
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273882f81a68f4643a00331c6da",
+        "title": "MADE IN TWENTY(20)",
+        "source": "https://open.spotify.com/album/0F9dZ8Cdm6Rr5tXkAZvW45",
+        "w": 633,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。 同精确官方专辑页OG大封面实际解码；分辨率不计作独立版本。"
       }
     }
   ],

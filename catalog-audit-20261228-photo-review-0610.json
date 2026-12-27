@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-28",
+  "batch": "06:10 SGT",
+  "base": "71db4a244199884146ebf1c278b9ad5445717bb2",
+  "reviewedCandidates": [
+    {
+      "a": {
+        "owner": "artist-infinite",
+        "kind": "photo",
+        "index": 0,
+        "path": "assets/artist-photos/artist-infinite-mcst-2015-09-17-1.jpg",
+        "source": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=14532",
+        "url": "https://www.mcst.go.kr/servlets/eduport/front/upload/UplDownloadFile?pFileName=%5B0917%5D%EC%B2%A8%EB%B6%80-%ED%96%89%EC%82%AC+%EC%82%AC%EC%A7%84.zip&pRealName=20150917161254054128114613_TCS_SCHMNG201509170455257721.zip&pPath=0302000000&pFlag=#%28%EB%A6%AC%EB%8D%94%EC%8A%A4%ED%8F%AC%EB%9F%BC1%29%EB%8B%A8%EC%B2%B4%20%EA%B8%B0%EB%85%90%EC%82%AC%EC%A7%84%28%EC%9C%A4%ED%83%9C%EC%9A%A9%20%EC%8B%A4%EC%9E%A5%2C%20%EC%95%88%EA%B4%91%ED%95%9C%20%ED%9A%8C%EC%9E%A5%29.JPG",
+        "alt": "INFINITE 2015年韩流产业论坛宣传大使委任活动，与主办方合照（历史现场，五名成员出席）",
+        "declaredSha": "5702e96754df120fcf417e3527d031495eed13128e95408f3c06b0a6306b2591"
+      },
+      "b": {
+        "owner": "artist-infinite",
+        "kind": "photos",
+        "index": 1,
+        "path": "assets/artist-photos/artist-infinite-mcst-2015-09-17-2.jpg",
+        "source": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=14532",
+        "url": "https://www.mcst.go.kr/servlets/eduport/front/upload/UplDownloadFile?pFileName=%5B0917%5D%EC%B2%A8%EB%B6%80-%ED%96%89%EC%82%AC+%EC%82%AC%EC%A7%84.zip&pRealName=20150917161254054128114613_TCS_SCHMNG201509170455257721.zip&pPath=0302000000&pFlag=#%28%EB%A6%AC%EB%8D%94%EC%8A%A4%ED%8F%AC%EB%9F%BC2%29%EC%9C%84%EC%B4%89%EC%9E%A5%20%EC%88%98%EC%97%AC%28%EC%95%88%EA%B4%91%ED%95%9C%20%ED%9A%8C%EC%9E%A5%29.JPG",
+        "alt": "INFINITE 2015年韩流产业论坛宣传大使委任仪式现场（历史现场，非全体阵容照）",
+        "declaredSha": "a6cdd789fafc0dbccc259da281aa8a822b12d1cc7bdb43fe6077912c1729eacb"
+      },
+      "reason": "same_source_page_candidate",
+      "hamming": 28,
+      "normalizedRgbMae": 42.53,
+      "decision": "保留：同一活动两张独立画面，第一张合照、第二张委任仪式；原图内容、构图与SHA均不同，均为团体历史现场非个人照。"
+    }
+  ],
+  "previousReviewFiles": [
+    "catalog-audit-20261228-photo-review-0010.json",
+    "catalog-audit-20261228-photo-review-0110.json",
+    "catalog-audit-20261228-photo-review-0210.json",
+    "catalog-audit-20261228-photo-review-0310.json",
+    "catalog-audit-20261228-photo-review-0410.json",
+    "catalog-audit-20261228-photo-review-0510.json"
+  ],
+  "removedReferences": [],
+  "fullRecheckAfterMerge": {
+    "refs": 3344,
+    "owners": 973,
+    "decodeUniquePaths": 3132,
+    "unavailableLocalRefs": 0,
+    "shaMismatches": [],
+    "strictWithinGalleryDuplicates": [],
+    "releaseCoverVariantCount": 29,
+    "sameCoverReferencesWithinVariantList": [],
+    "perceptualOrSourceCandidates": 215,
+    "crossOwnerExactSharedPhotos": 14
+  },
+  "pendingCandidates": [],
+  "note": "此前214候选同SHA保留，不重复人工；新同来源候选一组实际目视不同场景；零硬重复、零SHA错误。"
+}

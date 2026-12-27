@@ -16,7 +16,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/5UTuFZf83vL7LUILvvBJ3w",
-          "routeId": "t2c530b702f31a20592f2"
+          "routeId": "t2c530b702f31a20592f2",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/5UTuFZf83vL7LUILvvBJ3w",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Pirate King",
@@ -649,7 +654,12 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/0pyo3OT9Sq5YyY5TyRhIey",
-          "routeId": "td10e1dd464208a2a357d"
+          "routeId": "td10e1dd464208a2a357d",
+          "trackRole": {
+            "code": "outro",
+            "source": "https://open.spotify.com/track/0pyo3OT9Sq5YyY5TyRhIey",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "cover": {
@@ -1109,7 +1119,15 @@
           "disc": 1,
           "number": 6,
           "routeId": "t9006ed2a4919767972b8",
-          "trackSourceEvidence": "https://music.apple.com/us/album/take-me-home-english-ver/1881859429?i=1881859435&uo=4"
+          "trackSourceEvidence": "https://music.apple.com/us/album/take-me-home-english-ver/1881859429?i=1881859435&uo=4",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/take-me-home-english-ver/1881859429?i=1881859435&uo=4",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "I'm The One (HEAT-TOPPING Ver.)",
@@ -1536,50 +1554,62 @@
         {
           "title": "Eternal Sunshine",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/eternal-sunshine/1881859973",
+          "url": "https://music.apple.com/us/album/eternal-sunshine/1881859973?i=1881859974&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "tfcf758de2cd6c0a16e88"
+          "routeId": "tfcf758de2cd6c0a16e88",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/eternal-sunshine/1881859973"
         },
         {
           "title": "Feeling Like I Do",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/feeling-like-i-do/1881859973",
+          "url": "https://music.apple.com/us/album/feeling-like-i-do/1881859973?i=1881859975&uo=4",
           "disc": 1,
           "number": 2,
-          "routeId": "t3fa9735d91bab9ed848e"
+          "routeId": "t3fa9735d91bab9ed848e",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/feeling-like-i-do/1881859973"
         },
         {
           "title": "Deja Vu",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/deja-vu/1881859973",
+          "url": "https://music.apple.com/us/album/deja-vu/1881859973?i=1881859976&uo=4",
           "disc": 1,
           "number": 3,
-          "routeId": "tea3e858935b060b06fae"
+          "routeId": "tea3e858935b060b06fae",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/deja-vu/1881859973"
         },
         {
           "title": "ROCKY",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/rocky/1881859973",
+          "url": "https://music.apple.com/us/album/rocky/1881859973?i=1881859977&uo=4",
           "disc": 1,
           "number": 4,
-          "routeId": "te26a8f68823a0ee3542b"
+          "routeId": "te26a8f68823a0ee3542b",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/rocky/1881859973"
         },
         {
           "title": "All About You",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/all-about-you/1881859973",
+          "url": "https://music.apple.com/us/album/all-about-you/1881859973?i=1881859978&uo=4",
           "disc": 1,
           "number": 5,
-          "routeId": "te82aa3138e8fd634ebe7"
+          "routeId": "te82aa3138e8fd634ebe7",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/all-about-you/1881859973"
         },
         {
           "title": "밤하늘 (Not Too Late)",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/%EB%B0%A4%ED%95%98%EB%8A%98-not-too-late/1881859973",
+          "url": "https://music.apple.com/us/album/%EB%B0%A4%ED%95%98%EB%8A%98-not-too-late/1881859973?i=1881859979&uo=4",
           "disc": 1,
           "number": 6,
-          "routeId": "t8c80da4dfd926f887970"
+          "routeId": "t8c80da4dfd926f887970",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/%EB%B0%A4%ED%95%98%EB%8A%98-not-too-late/1881859973"
         }
       ],
       "rights": {
@@ -1701,7 +1731,12 @@
           "disc": 1,
           "number": 10,
           "url": "https://open.spotify.com/track/50E6fZjrXlueE5CGwYQh3m",
-          "routeId": "t255c09d3204e22ec3b0a"
+          "routeId": "t255c09d3204e22ec3b0a",
+          "trackRole": {
+            "code": "outro",
+            "source": "https://open.spotify.com/track/50E6fZjrXlueE5CGwYQh3m",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "cover": {
@@ -2031,7 +2066,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/3ZhAF9z8AtWZiwcOgZ51qE",
-          "routeId": "t596f08f9ba776aea50ce"
+          "routeId": "t596f08f9ba776aea50ce",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://open.spotify.com/track/3ZhAF9z8AtWZiwcOgZ51qE",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Paradigm",
@@ -2087,7 +2127,12 @@
           "disc": 1,
           "number": 6,
           "url": "https://open.spotify.com/track/5EcgDGGUvz3yu2mrULWLUn",
-          "routeId": "t77f07ae1ba7dd0b461cc"
+          "routeId": "t77f07ae1ba7dd0b461cc",
+          "trackRole": {
+            "code": "outro",
+            "source": "https://open.spotify.com/track/5EcgDGGUvz3yu2mrULWLUn",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "cover": {
@@ -2179,7 +2224,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/57RBkK05Zi0dF00Sn2oCM9",
-          "routeId": "t662f97313a2e981951b8"
+          "routeId": "t662f97313a2e981951b8",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/57RBkK05Zi0dF00Sn2oCM9",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Take Me Home - IDIOTAPE Remix",
@@ -2200,7 +2250,12 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/7H9O0vNSv2cAfKa2OQtwji",
-          "routeId": "t3854ef17ce0034e68ea3"
+          "routeId": "t3854ef17ce0034e68ea3",
+          "trackRole": {
+            "code": "outro",
+            "source": "https://open.spotify.com/track/7H9O0vNSv2cAfKa2OQtwji",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "cover": {
@@ -2785,8 +2840,10 @@
           "credit": "BE:FIRST / ATEEZ",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/1754976005",
-          "routeId": "td2878e2b92d431f8cd8f"
+          "url": "https://music.apple.com/us/album/hush-hush-instrumental/1754976005?i=1754976006&uo=4",
+          "routeId": "td2878e2b92d431f8cd8f",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/1754976005"
         }
       ],
       "routeId": "e41fd6a671e2dd981e30b",
@@ -2816,7 +2873,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/0C9ENtNMLeT7tvTDo4Jsti",
-          "routeId": "t0f2c55f14c940f9ddd22"
+          "routeId": "t0f2c55f14c940f9ddd22",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/0C9ENtNMLeT7tvTDo4Jsti",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "cover": {
@@ -4039,10 +4101,12 @@
         {
           "title": "Adrenaline (NO1 Ver.)",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/adrenaline-no1-ver/1873859589",
+          "url": "https://music.apple.com/us/album/adrenaline-no1-ver/1873859589?i=1873859590&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t4533a645e6727db2f40e"
+          "routeId": "t4533a645e6727db2f40e",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/adrenaline-no1-ver/1873859589"
         }
       ],
       "rights": {
@@ -4124,10 +4188,12 @@
         {
           "title": "Adrenaline (Speed Down Ver.)",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/adrenaline-speed-down-ver/1873859853",
+          "url": "https://music.apple.com/us/album/adrenaline-speed-down-ver/1873859853?i=1873859855&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t268e0cc75ce3f0051f9f"
+          "routeId": "t268e0cc75ce3f0051f9f",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/adrenaline-speed-down-ver/1873859853"
         }
       ],
       "rights": {
@@ -4162,10 +4228,12 @@
         {
           "title": "Adrenaline (Speed Up Ver.)",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/adrenaline-speed-up-ver/1873859733",
+          "url": "https://music.apple.com/us/album/adrenaline-speed-up-ver/1873859733?i=1873859734&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t8a040edfcacc92fbeb35"
+          "routeId": "t8a040edfcacc92fbeb35",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1784206343,1838544743,1803346954,1838817558,6789336332,1838817489,1838817309,1881859973,1754976005,1873859589,1873859853,1873859733&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/adrenaline-speed-up-ver/1873859733"
         }
       ],
       "rights": {
@@ -4270,10 +4338,12 @@
         {
           "title": "BAD (LEEZ Ver.)",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/bad-leez-ver/6781509816",
+          "url": "https://music.apple.com/us/album/bad-leez-ver/6781509816?i=6781509817&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t15b018ed2cc46dd9d2b7"
+          "routeId": "t15b018ed2cc46dd9d2b7",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/bad-leez-ver/6781509816"
         }
       ],
       "rights": {
@@ -4403,10 +4473,12 @@
         {
           "title": "BAD (Speed Down Ver.)",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/bad-speed-down-ver/6781509799",
+          "url": "https://music.apple.com/us/album/bad-speed-down-ver/6781509799?i=6781509801&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t03fa9905477da803d5a9"
+          "routeId": "t03fa9905477da803d5a9",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/bad-speed-down-ver/6781509799"
         }
       ],
       "rights": {
@@ -4441,10 +4513,12 @@
         {
           "title": "BAD (Speed Up Ver.)",
           "credit": "ATEEZ",
-          "url": "https://music.apple.com/us/album/bad-speed-up-ver/6781509048",
+          "url": "https://music.apple.com/us/album/bad-speed-up-ver/6781509048?i=6781509051&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t178fc0cb339080889c30"
+          "routeId": "t178fc0cb339080889c30",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=6781509816,6781509799,6781509048,1871359631,1684192624,1787519876,1814582746,1798410657,815524902,1780370472,1703698456,1631776646&country=us&entity=song",
+          "previousTrackSource": "https://music.apple.com/us/album/bad-speed-up-ver/6781509048"
         }
       ],
       "rights": {

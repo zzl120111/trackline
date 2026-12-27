@@ -221,7 +221,12 @@
           "routeId": "tc0986801bdb9d62ca020",
           "alternateSources": [
             "https://open.spotify.com/album/2aiM53N5DGm5VXnfjswpI7"
-          ]
+          ],
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/1yY7gFCJe1ueqosbFgWbFS",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Replay",
@@ -367,7 +372,12 @@
           "disc": 1,
           "number": 14,
           "url": "https://music.bugs.co.kr/album/166321",
-          "routeId": "ta367f0d14d1957ca46e5"
+          "routeId": "ta367f0d14d1957ca46e5",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.bugs.co.kr/album/166321",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "The SHINee World (Doo-Bop)",
@@ -1043,7 +1053,15 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/japan-debut-premium-replay--everything-.html",
-          "routeId": "t1a2bf4d53b05fba6e3ed"
+          "routeId": "t1a2bf4d53b05fba6e3ed",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://shinee.jp/discography/japan-debut-premium-replay--everything-.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Hello [Korean ver.]",
@@ -1051,7 +1069,15 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/japan-debut-premium-replay--everything-.html",
-          "routeId": "t794c906f60e92870a8e3"
+          "routeId": "t794c906f60e92870a8e3",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://shinee.jp/discography/japan-debut-premium-replay--everything-.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 4/4. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -1099,7 +1125,15 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/type-a-juliette.html",
-          "routeId": "tb9572fa159116e773981"
+          "routeId": "tb9572fa159116e773981",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://shinee.jp/discography/type-a-juliette.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Kiss Kiss Kiss [Instrumental]",
@@ -1107,7 +1141,18 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/type-a-juliette.html",
-          "routeId": "t919b681d4f51f544c3bd"
+          "routeId": "t919b681d4f51f544c3bd",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/type-a-juliette.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/type-a-juliette.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 4/4. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -1195,7 +1240,15 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/type-a-lucifer.html",
-          "routeId": "t9b0a404d9044c8682e6f"
+          "routeId": "t9b0a404d9044c8682e6f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://shinee.jp/discography/type-a-lucifer.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Love Like Oxygen [Korean ver.]",
@@ -1203,7 +1256,15 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/type-a-lucifer.html",
-          "routeId": "t57c719f706cbeaa9c2aa"
+          "routeId": "t57c719f706cbeaa9c2aa",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://shinee.jp/discography/type-a-lucifer.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 4/4. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -1972,7 +2033,15 @@
           "number": 1,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/-sherlock.html",
-          "routeId": "t2e8c3895b23b154f4b0f"
+          "routeId": "t2e8c3895b23b154f4b0f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/-sherlock.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Keeping love again",
@@ -2116,7 +2185,18 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/-dazzling-girl.html",
-          "routeId": "t8910469eaa4d028c9313"
+          "routeId": "t8910469eaa4d028c9313",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/-dazzling-girl.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/-dazzling-girl.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Run With Me [Instrumental]",
@@ -2124,7 +2204,18 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/-dazzling-girl.html",
-          "routeId": "te149f1b9883f93870f7f"
+          "routeId": "te149f1b9883f93870f7f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/-dazzling-girl.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/-dazzling-girl.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 4/4. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -2212,7 +2303,18 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/1000.html",
-          "routeId": "t1176888012b879fd1650"
+          "routeId": "t1176888012b879fd1650",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/1000.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/1000.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "君がいる世界 [Instrumental]",
@@ -2220,7 +2322,18 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/1000.html",
-          "routeId": "t604e69ad0ac5cd8d4cff"
+          "routeId": "t604e69ad0ac5cd8d4cff",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/1000.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/1000.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 4/4. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -2417,7 +2530,18 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/-fire.html",
-          "routeId": "tee24f5fa61163591549f"
+          "routeId": "tee24f5fa61163591549f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/-fire.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/-fire.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "MOON RIVER WALTZ [Instrumental]",
@@ -2425,7 +2549,18 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/-fire.html",
-          "routeId": "td660319f39ca5526f388"
+          "routeId": "td660319f39ca5526f388",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/-fire.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/-fire.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 4/4. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -2994,7 +3129,15 @@
           "number": 2,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/boys-meet-u-2.html",
-          "routeId": "t4d34900410dff154e701"
+          "routeId": "t4d34900410dff154e701",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/boys-meet-u-2.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Sunny Day Hero",
@@ -3042,7 +3185,15 @@
           "number": 2,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
-          "routeId": "t5dc99e7001162dcd481d"
+          "routeId": "t5dc99e7001162dcd481d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Sunny Day Hero",
@@ -3058,7 +3209,18 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
-          "routeId": "t4b4dd03c014d45d6ef10"
+          "routeId": "t4b4dd03c014d45d6ef10",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Dream Girl [Japanese ver.] [Instrumental]",
@@ -3066,7 +3228,18 @@
           "number": 5,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
-          "routeId": "tebd3bbb0ad613f4a6836"
+          "routeId": "tebd3bbb0ad613f4a6836",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Sunny Day Hero [Instrumental]",
@@ -3074,7 +3247,18 @@
           "number": 6,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
-          "routeId": "tcae3ef1e6873f3958758"
+          "routeId": "tcae3ef1e6873f3958758",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/cd-onlyboys-meet-u.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 6/6. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -3320,7 +3504,15 @@
           "number": 2,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/a3-2-1.html",
-          "routeId": "t3f340b4ceb54baa9a96a"
+          "routeId": "t3f340b4ceb54baa9a96a",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/a3-2-1.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Colors of the season",
@@ -3368,7 +3560,15 @@
           "number": 2,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/3-2-1.html",
-          "routeId": "t0adebef546bf7f957a1d"
+          "routeId": "t0adebef546bf7f957a1d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/3-2-1.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Colors of the season",
@@ -3384,7 +3584,18 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/3-2-1.html",
-          "routeId": "t11b0607a362b014c21bb"
+          "routeId": "t11b0607a362b014c21bb",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/3-2-1.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/3-2-1.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Everybody [Japanese ver.] [Instrumental]",
@@ -3392,7 +3603,18 @@
           "number": 5,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/3-2-1.html",
-          "routeId": "tb529c80c718d80d317a5"
+          "routeId": "tb529c80c718d80d317a5",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/3-2-1.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/3-2-1.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Colors of the season [Instrumental]",
@@ -3400,7 +3622,18 @@
           "number": 6,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/3-2-1.html",
-          "routeId": "t98be5f64dfe9b78c4cda"
+          "routeId": "t98be5f64dfe9b78c4cda",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/3-2-1.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/3-2-1.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 6/6. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -3793,7 +4026,18 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/lucky-star.html",
-          "routeId": "t252c34eba9118df4129c"
+          "routeId": "t252c34eba9118df4129c",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/lucky-star.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/lucky-star.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Bounce [Instrumental]",
@@ -3801,7 +4045,18 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/lucky-star.html",
-          "routeId": "td77d778740ddf0c6117e"
+          "routeId": "td77d778740ddf0c6117e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/lucky-star.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/lucky-star.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 4/4. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -4310,7 +4565,18 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/your-number.html",
-          "routeId": "t8b1a8e7273580f352840"
+          "routeId": "t8b1a8e7273580f352840",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/your-number.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/your-number.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 3/3. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -4695,7 +4961,15 @@
           "number": 5,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/ddd.html",
-          "routeId": "t597a77c2ae94c1c9e9c9"
+          "routeId": "t597a77c2ae94c1c9e9c9",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/ddd.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Your Number",
@@ -5247,7 +5521,18 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/post.html",
-          "routeId": "tdd59b00767c6f4ac957b"
+          "routeId": "tdd59b00767c6f4ac957b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/post.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/post.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Nothing To Lose [Instrumental]",
@@ -5255,7 +5540,18 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/post.html",
-          "routeId": "tbfd3530075b89c25e2dc"
+          "routeId": "tbfd3530075b89c25e2dc",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://shinee.jp/discography/post.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://shinee.jp/discography/post.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 4/4. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -5447,7 +5743,18 @@
           "disc": 1,
           "number": 6,
           "url": "https://music.bugs.co.kr/album/20066544",
-          "routeId": "tcefa7a8238ff8d1a6d50"
+          "routeId": "tcefa7a8238ff8d1a6d50",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "별빛 바램 (Wish Upon a Star) (Inst.)",
@@ -5455,7 +5762,18 @@
           "disc": 1,
           "number": 7,
           "url": "https://music.bugs.co.kr/album/20066544",
-          "routeId": "t0183dca18388d22fb66b"
+          "routeId": "t0183dca18388d22fb66b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "한마디 (Beautiful Life) (Inst.)",
@@ -5463,7 +5781,18 @@
           "disc": 1,
           "number": 8,
           "url": "https://music.bugs.co.kr/album/20066544",
-          "routeId": "t5c91ad448feef6e05c41"
+          "routeId": "t5c91ad448feef6e05c41",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Rescue (Inst.)",
@@ -5471,7 +5800,18 @@
           "disc": 1,
           "number": 9,
           "url": "https://music.bugs.co.kr/album/20066544",
-          "routeId": "t443896698f1f4b2f279c"
+          "routeId": "t443896698f1f4b2f279c",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "If You Love Her (Inst.)",
@@ -5479,7 +5819,18 @@
           "disc": 1,
           "number": 10,
           "url": "https://music.bugs.co.kr/album/20066544",
-          "routeId": "tcd7a062b431f2e7ec92a"
+          "routeId": "tcd7a062b431f2e7ec92a",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20066544",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Prism",
@@ -5672,7 +6023,15 @@
           "number": 8,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/five.html",
-          "routeId": "t9c593116f1cbd03efce8"
+          "routeId": "t9c593116f1cbd03efce8",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/five.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Nothing To Lose",
@@ -5997,7 +6356,15 @@
           "number": 5,
           "credit": "SHINee",
           "url": "https://shinee.jp/thebest/",
-          "routeId": "t28574f5e34763c2e2e13"
+          "routeId": "t28574f5e34763c2e2e13",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/thebest/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Melody [FROM NOW ON ver.]",
@@ -6623,7 +6990,15 @@
           "number": 2,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/sunny-side.html",
-          "routeId": "t29cb178bad2d1be1d0aa"
+          "routeId": "t29cb178bad2d1be1d0aa",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/sunny-side.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "I Want You (Japanese Ver.)",
@@ -6631,7 +7006,15 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/sunny-side.html",
-          "routeId": "td1c6776066a46e668e90"
+          "routeId": "td1c6776066a46e668e90",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/sunny-side.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Official Japanese audio CD exact 3/3. Bundled video extras excluded; identical audio variants not duplicated.",
@@ -6992,7 +7375,12 @@
           "number": 1,
           "url": "https://music.apple.com/us/album/dont-call-me-fox-stevenson-remix/1559858331?i=1559858332&uo=4",
           "trackId": 1559858332,
-          "routeId": "tcbf1fecbfd91edf1eb71"
+          "routeId": "tcbf1fecbfd91edf1eb71",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/dont-call-me-fox-stevenson-remix/1559858331?i=1559858332&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Don't Call Me (ESAI Remix)",
@@ -7001,7 +7389,12 @@
           "number": 2,
           "url": "https://music.apple.com/us/album/dont-call-me-esai-remix/1559858331?i=1559858333&uo=4",
           "trackId": 1559858333,
-          "routeId": "t81734c446a1536a9fc87"
+          "routeId": "t81734c446a1536a9fc87",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/dont-call-me-esai-remix/1559858331?i=1559858333&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "routeId": "ea17466ae3c630b6282fb",
@@ -7245,7 +7638,15 @@
           "number": 3,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/superstar.html",
-          "routeId": "t13dcd5fc87304e3e172e"
+          "routeId": "t13dcd5fc87304e3e172e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://shinee.jp/discography/superstar.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Atlantis (Korean Version)",
@@ -7253,7 +7654,15 @@
           "number": 4,
           "credit": "SHINee",
           "url": "https://shinee.jp/discography/superstar.html",
-          "routeId": "t2f9245861a841c1101ca"
+          "routeId": "t2f9245861a841c1101ca",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://shinee.jp/discography/superstar.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "SEASONS",

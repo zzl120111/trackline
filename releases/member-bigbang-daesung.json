@@ -487,7 +487,15 @@
           "url": "https://music.apple.com/us/song/602665426",
           "disc": 1,
           "number": 11,
-          "routeId": "te1ed8c3109f94d351eb1"
+          "routeId": "te1ed8c3109f94d351eb1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/song/602665426",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Konya Wa Boogie Back Nice Vocal (feat. VERBAL)",
@@ -1289,7 +1297,12 @@
           "url": "https://music.apple.com/us/song/926683044",
           "disc": 1,
           "number": 5,
-          "routeId": "ta39c5101e9597ef6073d"
+          "routeId": "ta39c5101e9597ef6073d",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/926683044",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Look At Me, Gwisun (Inst)",
@@ -2897,7 +2910,15 @@
           "number": 3,
           "trackId": 580508486,
           "trackSourceEvidence": "https://itunes.apple.com/lookup?id=580508466&entity=song&country=jp",
-          "routeId": "t99077f2d63a43075df82"
+          "routeId": "t99077f2d63a43075df82",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/580508486",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "仅收录发行母版中明确个人或合作署名的音频曲位，非完整个人发行；以 Apple Music 对应版次及 iTunes lookup 的逐曲署名、曲序、ID 核实。",
@@ -3032,6 +3053,132 @@
         "title": "Good Day 2025 (Telepathy + By the Moonlight Window) - Single",
         "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
       }
+    },
+    {
+      "title": "2014 BIGBANG +α IN SEOUL (Live)",
+      "type": "live",
+      "date": "2014-03-28",
+      "credit": "BIGBANG",
+      "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Wings (DaeSung Solo) [Live]",
+          "credit": "BIGBANG",
+          "url": "https://music.apple.com/us/song/1318644079",
+          "disc": 1,
+          "number": 6,
+          "routeId": "tbcb5df566f774fd6a99a"
+        }
+      ],
+      "typeSource": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+      "editionNote": "既存完整母版对应题名明确个人演唱或合作；保留原始署名、曲序、完整母版分母和具体曲URL，不把全团曲目计入个人。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/44/7f/76447f29-c3ee-6957-4e83-a0b01e1f2871/LIVE_CD.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+        "w": 100,
+        "h": 100,
+        "title": "2014 BIGBANG +α IN SEOUL (Live)"
+      },
+      "catalogCount": 16,
+      "catalogCountSource": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793?uo=4",
+      "fullEditionLink": {
+        "artist": "bigbang",
+        "routeId": "ee54f1bbcf9a73131f144",
+        "title": "2014 BIGBANG +α IN SEOUL (Live)",
+        "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+        "catalogCount": 16
+      },
+      "routeId": "e789903c3c1ca25b8039a"
+    },
+    {
+      "title": "ALIVE",
+      "date": "2012-03-28",
+      "type": "album",
+      "credit": "BIGBANG",
+      "source": "https://music.apple.com/jp/album/alive/510287735",
+      "typeSource": "https://music.apple.com/jp/album/alive/510287735",
+      "full": false,
+      "tracks": [
+        {
+          "title": "WINGS (D-LITE SOLO)",
+          "credit": "BIGBANG",
+          "url": "https://music.apple.com/jp/song/510287761",
+          "disc": 1,
+          "number": 9,
+          "trackId": 510287761,
+          "routeId": "t4215633c3f48b78b456e"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2012 AVEX ENTERTAINMENT INC.",
+        "source": "https://music.apple.com/jp/album/alive/510287735"
+      },
+      "editionNote": "既存完整母版对应题名明确个人演唱或合作；保留原始署名、曲序、完整母版分母和具体曲URL，不把全团曲目计入个人。",
+      "catalogCount": 9,
+      "catalogCountSource": "https://music.apple.com/jp/album/alive/510287735?uo=4",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/80/6a/a4806a9f-897c-7e0e-a700-4a66a257a147/AVCY-58043.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/alive/510287735",
+        "w": 600,
+        "h": 600,
+        "title": "ALIVE",
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "fullEditionLink": {
+        "artist": "bigbang",
+        "routeId": "e88dccf64ae45c37ef3bc",
+        "title": "ALIVE",
+        "source": "https://music.apple.com/jp/album/alive/510287735",
+        "catalogCount": 9
+      },
+      "routeId": "e683544ab2e0468c3d720"
+    },
+    {
+      "title": "ALIVE -MONSTER EDITION-",
+      "date": "2012-06-20",
+      "type": "album",
+      "credit": "BIGBANG",
+      "source": "https://music.apple.com/jp/album/alive-monster-edition/531263263",
+      "typeSource": "https://music.apple.com/jp/album/alive-monster-edition/531263263",
+      "full": false,
+      "tracks": [
+        {
+          "title": "WINGS (D-LITE SOLO)",
+          "credit": "BIGBANG",
+          "url": "https://music.apple.com/jp/song/531263709",
+          "disc": 1,
+          "number": 10,
+          "trackId": 531263709,
+          "routeId": "t995a25373117cbb7fd07"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2012 AVEX ENTERTAINMENT INC.",
+        "source": "https://music.apple.com/jp/album/alive-monster-edition/531263263"
+      },
+      "editionNote": "既存完整母版对应题名明确个人演唱或合作；保留原始署名、曲序、完整母版分母和具体曲URL，不把全团曲目计入个人。",
+      "catalogCount": 11,
+      "catalogCountSource": "https://music.apple.com/jp/album/alive-monster-edition/531263263?uo=4",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/03/d2/a003d24c-464a-d58f-38bd-4e899166d1f5/AVCY-58065.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/alive-monster-edition/531263263",
+        "w": 600,
+        "h": 600,
+        "title": "ALIVE -MONSTER EDITION-",
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "fullEditionLink": {
+        "artist": "bigbang",
+        "routeId": "e352c7cc36649e5277a9d",
+        "title": "ALIVE -MONSTER EDITION-",
+        "source": "https://music.apple.com/jp/album/alive-monster-edition/531263263",
+        "catalogCount": 11
+      },
+      "routeId": "ec0dd5d1b1535cfd9441a"
     }
   ],
   "routeHistory": []

@@ -47,7 +47,18 @@
           "url": "https://music.apple.com/us/album/the-1st-album-seventh-heaven-16-ep/1839109753",
           "genre": "抒情伴奏",
           "genreSource": "https://www.genie.co.kr/magazine/subMain?ctid=1&mgz_seq=15573",
-          "routeId": "t16ee3215c40e2d21d82a"
+          "routeId": "t16ee3215c40e2d21d82a",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-1st-album-seventh-heaven-16-ep/1839109753",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/the-1st-album-seventh-heaven-16-ep/1839109753",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "SUBLIME官方档案，Apple 4首、Genie发行报道明确4个曲位。",
@@ -91,7 +102,18 @@
           "url": "https://www.qobuz.com/us-en/album/climax-pt-3-original-soundtrack-nana/phvu9xmfy1lf3",
           "genre": "抒情伴奏",
           "genreSource": "https://music.bugs.co.kr/album/4144375",
-          "routeId": "t287a6cee0f6467bc1dca"
+          "routeId": "t287a6cee0f6467bc1dca",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.qobuz.com/us-en/album/climax-pt-3-original-soundtrack-nana/phvu9xmfy1lf3",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.qobuz.com/us-en/album/climax-pt-3-original-soundtrack-nana/phvu9xmfy1lf3",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Qobuz两轨，Bugs原发行介绍确认本人演唱角色主题曲。",
@@ -274,6 +296,39 @@
         "title": "So well (FOR FANS) - Single",
         "note": "同一Apple发行ID、名称、署名及全部曲位完成核实；原图实际解码，Apple平台来源展示，后续优先更清晰Spotify同版。"
       }
+    },
+    {
+      "title": "Afterschool 5th Maxi - EP",
+      "date": "2012-06-20",
+      "credit": "Afterschool",
+      "type": "ep",
+      "typeSource": "https://music.apple.com/us/album/538722010",
+      "source": "https://music.apple.com/us/album/538722010",
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.apple.com/us/album/538722010",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Eyeline",
+          "credit": "Afterschool",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.apple.com/us/song/538722022",
+          "durationMs": 196441,
+          "trackSource": "https://music.apple.com/us/album/538722010",
+          "routeId": "t1ff809fb916122cc93ac"
+        }
+      ],
+      "editionNote": "Pledis发行方明确此曲为Nana独唱Eyeline或Jung Ah、Raina的Timeless二人合唱；原平台母版署名及曲序保留。",
+      "routeId": "e2c8a96e0ce3184df15a3",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-538722010",
+        "routeId": "ed561851df0d6eecf2331",
+        "title": "Afterschool 5th Maxi - EP",
+        "source": "https://music.apple.com/us/album/538722010",
+        "catalogCount": 5
+      },
+      "identitySource": "https://music.bugs.co.kr/album/332960"
     }
   ],
   "routeHistory": []

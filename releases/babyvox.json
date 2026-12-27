@@ -272,7 +272,12 @@
           "disc": 1,
           "number": 8,
           "url": "https://open.spotify.com/track/0V13sfUrUYEcQZuqOzkTbV?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=aab2a9fa-da43-4f48-87b9-23ea2f600aa6",
-          "routeId": "t46084e7261ac4f3af1d7"
+          "routeId": "t46084e7261ac4f3af1d7",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/0V13sfUrUYEcQZuqOzkTbV?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=aab2a9fa-da43-4f48-87b9-23ea2f600aa6",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "routeId": "e273fb5fa697077b0f3a5",
@@ -859,7 +864,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc05186.html",
-          "routeId": "tc2f17ae17e47f6117756"
+          "routeId": "tc2f17ae17e47f6117756",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://www.quick-china.com/music/detail/mc05186.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "呀呀呀",
@@ -939,7 +949,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc05186.html",
-          "routeId": "t001768ee4d1c3eeb46bd"
+          "routeId": "t001768ee4d1c3eeb46bd",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://www.quick-china.com/music/detail/mc05186.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "editionNote": "11 tracks unlike original digital 8. Chinese release names catalogue.；具体月日未确认，实体曲序独立记录。",
@@ -1449,7 +1464,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc09997.html",
-          "routeId": "t2bf8cf2e895b2f2395b4"
+          "routeId": "t2bf8cf2e895b2f2395b4",
+          "trackRole": {
+            "code": "interlude",
+            "source": "https://www.quick-china.com/music/detail/mc09997.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "剪头发的日子",
@@ -1513,7 +1533,18 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc09997.html",
-          "routeId": "tb36542d21b6e19ff879d"
+          "routeId": "tb36542d21b6e19ff879d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.quick-china.com/music/detail/mc09997.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.quick-china.com/music/detail/mc09997.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Retailer catalog says 2003, approval 文音进字(2004)184号 suggests 2004; retain uncertain release date (catalog year only).；具体月日未确认，实体曲序独立记录。",
@@ -1540,7 +1571,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.cdjapan.co.jp/product/JKCA-1001",
-          "routeId": "tb004d6fb562d0d4b428f"
+          "routeId": "tb004d6fb562d0d4b428f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/JKCA-1001",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Go (06 210(KG-K)(MUNE) Featuring K-ONE Remix)",
@@ -1548,7 +1587,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.cdjapan.co.jp/product/JKCA-1001",
-          "routeId": "tdcc5ad0282e7e4b100be"
+          "routeId": "tdcc5ad0282e7e4b100be",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://www.cdjapan.co.jp/product/JKCA-1001",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Go (DUCK ROCK Remix)",
@@ -1556,7 +1600,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.cdjapan.co.jp/product/JKCA-1001",
-          "routeId": "tceadf0f66b6a4e123b45"
+          "routeId": "tceadf0f66b6a4e123b45",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://www.cdjapan.co.jp/product/JKCA-1001",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "to.Angel",
@@ -1796,7 +1845,12 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/6wHc5ck9Anl1cFPjckaUYW?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=069bbe06-4def-45f5-8fed-f7cb06f23629",
-          "routeId": "t7f4f493af46634436200"
+          "routeId": "t7f4f493af46634436200",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/6wHc5ck9Anl1cFPjckaUYW?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=069bbe06-4def-45f5-8fed-f7cb06f23629",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Play Remix (English Ver.)",
@@ -1812,6 +1866,11 @@
             ],
             "source": "https://open.spotify.com/track/47hIGutZPSMtQxqZ4IRaSQ",
             "note": "Spotify精确录音ID、题名、署名已核对；正式名称明确语言版本，不排除录音内使用其他语言。"
+          },
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/47hIGutZPSMtQxqZ4IRaSQ?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=069bbe06-4def-45f5-8fed-f7cb06f23629",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -1828,6 +1887,11 @@
             ],
             "source": "https://open.spotify.com/track/28j3JYFgzD6fF2IN3pIlmZ",
             "note": "Spotify精确录音ID、题名、署名已核对；正式名称明确语言版本，不排除录音内使用其他语言。"
+          },
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/28j3JYFgzD6fF2IN3pIlmZ?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=069bbe06-4def-45f5-8fed-f7cb06f23629",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
           }
         },
         {
@@ -1836,7 +1900,12 @@
           "disc": 1,
           "number": 7,
           "url": "https://open.spotify.com/track/33SRafUKi5ddiqxkSSN1Hl?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=069bbe06-4def-45f5-8fed-f7cb06f23629",
-          "routeId": "tebeb98c72185f71a3f77"
+          "routeId": "tebeb98c72185f71a3f77",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/33SRafUKi5ddiqxkSSN1Hl?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=069bbe06-4def-45f5-8fed-f7cb06f23629",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "The First And Last",
@@ -1989,7 +2058,15 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc22017.html",
-          "routeId": "ta4882f351df33c8d8d04"
+          "routeId": "ta4882f351df33c8d8d04",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Xcstasy (Korean Ver.)",
@@ -1997,7 +2074,15 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc22017.html",
-          "routeId": "t0edf2c31e02032ec2764"
+          "routeId": "t0edf2c31e02032ec2764",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Xcstasy (Remix Ver.)",
@@ -2005,7 +2090,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc22017.html",
-          "routeId": "tf760824dde027a4433a1"
+          "routeId": "tf760824dde027a4433a1",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Play Remix (English Ver.)",
@@ -2013,7 +2103,20 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc22017.html",
-          "routeId": "t10125b005590ae522b8b"
+          "routeId": "t10125b005590ae522b8b",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Play Remix (Korean Ver.)",
@@ -2021,7 +2124,20 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc22017.html",
-          "routeId": "t219ba2a1e80182b7d848"
+          "routeId": "t219ba2a1e80182b7d848",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Play Remix (Extended Ver.)",
@@ -2029,7 +2145,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc22017.html",
-          "routeId": "t358a16ba2ae94399c13b"
+          "routeId": "t358a16ba2ae94399c13b",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "The First＆Last",
@@ -2061,7 +2182,15 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc22017.html",
-          "routeId": "t7415b3df99134b3d2d0d"
+          "routeId": "t7415b3df99134b3d2d0d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "GO (Japanese Ver.)",
@@ -2069,7 +2198,15 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc22017.html",
-          "routeId": "t0ebd7c99d00c71d0af17"
+          "routeId": "t0ebd7c99d00c71d0af17",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "Father＆I (Korean Ver.)",
@@ -2077,7 +2214,15 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://www.quick-china.com/music/detail/mc22017.html",
-          "routeId": "t0a9e4b3f423a55f32c29"
+          "routeId": "t0a9e4b3f423a55f32c29",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://www.quick-china.com/music/detail/mc22017.html",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "13 audio tracks, DVD documentary chapters not music. Title and year per physical catalog retailer, original 2004 Ride West.；具体月日未确认，实体曲序独立记录。",
@@ -2112,7 +2257,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
-          "routeId": "t32d0887d20223ed8ebc2"
+          "routeId": "t32d0887d20223ed8ebc2",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Xcstasy (Remix)",
@@ -2120,7 +2270,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
-          "routeId": "t489cfad4cf6c791997ff"
+          "routeId": "t489cfad4cf6c791997ff",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Play (Remix)",
@@ -2128,7 +2283,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
-          "routeId": "t883429e09514bcdb002e"
+          "routeId": "t883429e09514bcdb002e",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "우연 (Deep Club Remix)",
@@ -2136,7 +2296,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
-          "routeId": "t5cc80d5b3b49fc9bab5c"
+          "routeId": "t5cc80d5b3b49fc9bab5c",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "우연 (Latin Remix)",
@@ -2144,7 +2309,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
-          "routeId": "td5f8dfa8aa114c6b3c16"
+          "routeId": "td5f8dfa8aa114c6b3c16",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "나 어떡해 (Club Remix)",
@@ -2152,7 +2322,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
-          "routeId": "t86ddbbccb155018ac7d6"
+          "routeId": "t86ddbbccb155018ac7d6",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "나 어떡해 (Ballad Remix)",
@@ -2160,7 +2335,12 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
-          "routeId": "t654c56d0ee8e3fe0c60c"
+          "routeId": "t654c56d0ee8e3fe0c60c",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "I'm Still Loving You",
@@ -2176,7 +2356,15 @@
           "disc": 1,
           "credit": "Baby V.O.X",
           "url": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
-          "routeId": "tff786851bc3bae799624"
+          "routeId": "tff786851bc3bae799624",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://musicbrainz.org/release/dec4eb01-c5bf-4693-8ee7-4c6f2f3d1edd",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "슬픈 별에서",

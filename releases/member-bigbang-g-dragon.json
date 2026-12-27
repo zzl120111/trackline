@@ -554,7 +554,12 @@
           "url": "https://music.apple.com/us/song/1837828892",
           "disc": 2,
           "number": 2,
-          "routeId": "tc65a0951ebe77fc323e9"
+          "routeId": "tc65a0951ebe77fc323e9",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1837828892",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "A Boy (CHOICE 37 Remix)",
@@ -562,7 +567,12 @@
           "url": "https://music.apple.com/us/song/1837828893",
           "disc": 2,
           "number": 3,
-          "routeId": "td4dbf1b36cc4305d4838"
+          "routeId": "td4dbf1b36cc4305d4838",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1837828893",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Breathe (hitchhiker Remix)",
@@ -570,7 +580,12 @@
           "url": "https://music.apple.com/us/song/1837828894",
           "disc": 2,
           "number": 4,
-          "routeId": "ta2681a3a2f550759f8fb"
+          "routeId": "ta2681a3a2f550759f8fb",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1837828894",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Heartbreaker (CHOICE 37 Remix)",
@@ -578,7 +593,12 @@
           "url": "https://music.apple.com/us/song/1837829075",
           "disc": 2,
           "number": 5,
-          "routeId": "t1613084528ec2f099a69"
+          "routeId": "t1613084528ec2f099a69",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1837829075",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "rights": {
@@ -614,7 +634,12 @@
           "url": "https://music.apple.com/us/song/1342128212",
           "disc": 1,
           "number": 1,
-          "routeId": "t47f3c0dc95577f140242"
+          "routeId": "t47f3c0dc95577f140242",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.apple.com/us/song/1342128212",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "High High",
@@ -1661,7 +1686,15 @@
           "url": "https://music.apple.com/jp/song/740327419",
           "disc": 1,
           "number": 4,
-          "routeId": "t1349c8dd877dee1eaf6e"
+          "routeId": "t1349c8dd877dee1eaf6e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/740327419",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "WHO YOU? (JPN ver.)",
@@ -1669,7 +1702,15 @@
           "url": "https://music.apple.com/jp/song/740327420",
           "disc": 1,
           "number": 5,
-          "routeId": "t3afb0d68fb97295467bf"
+          "routeId": "t3afb0d68fb97295467bf",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/740327420",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "SHAKE THE WORLD",
@@ -1693,7 +1734,15 @@
           "url": "https://music.apple.com/jp/song/740327423",
           "disc": 1,
           "number": 8,
-          "routeId": "tdcf58c1c9a0ce503b212"
+          "routeId": "tdcf58c1c9a0ce503b212",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/740327423",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "NILIRIA (G-DRAGON ver.)",
@@ -1749,7 +1798,15 @@
           "url": "https://music.apple.com/jp/song/740327431",
           "disc": 1,
           "number": 15,
-          "routeId": "tadfb03f6e3d05424a034"
+          "routeId": "tadfb03f6e3d05424a034",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/740327431",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "BLACK [feat. JENNIE KIM OF YG NEW ARTIST]",
@@ -2023,7 +2080,16 @@
           "durationMs": 252280,
           "routeId": "te49dc52c7da537e7b174"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/44/7f/76447f29-c3ee-6957-4e83-a0b01e1f2871/LIVE_CD.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+        "w": 100,
+        "h": 100,
+        "title": "2014 BIGBANG +α IN SEOUL (Live)",
+        "note": "已核完整母版同来源、曲数、参与曲位，复用真实同版封面。"
+      }
     },
     {
       "title": "KWON JI YONG",
@@ -2514,7 +2580,12 @@
           "url": "https://music.apple.com/us/song/1846172252",
           "disc": 1,
           "number": 1,
-          "routeId": "t9cf0ae50a3fa9d8d83a5"
+          "routeId": "t9cf0ae50a3fa9d8d83a5",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1846172252",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "rights": {
@@ -2826,7 +2897,15 @@
           "number": 5,
           "trackId": 580508543,
           "trackSourceEvidence": "https://itunes.apple.com/lookup?id=580508466&entity=song&country=jp",
-          "routeId": "t56bdc3eef65dd0c6f991"
+          "routeId": "t56bdc3eef65dd0c6f991",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/580508543",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "仅收录发行母版中明确个人或合作署名的音频曲位，非完整个人发行；以 Apple Music 对应版次及 iTunes lookup 的逐曲署名、曲序、ID 核实。",
@@ -3021,6 +3100,44 @@
         "catalogCount": 10,
         "source": "https://open.spotify.com/album/5V8n6fqyAPxvFTibPhQVcp"
       }
+    },
+    {
+      "title": "2014 BIGBANG +α IN SEOUL (Live)",
+      "type": "live",
+      "date": "2014-03-28",
+      "credit": "BIGBANG",
+      "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Crooked (G-Dragon Solo) [Live]",
+          "credit": "BIGBANG",
+          "url": "https://music.apple.com/us/song/1318644082",
+          "disc": 1,
+          "number": 9,
+          "routeId": "t0510a615cd9a298d6117"
+        }
+      ],
+      "typeSource": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+      "editionNote": "既存完整母版对应题名明确个人演唱或合作；保留原始署名、曲序、完整母版分母和具体曲URL，不把全团曲目计入个人。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/44/7f/76447f29-c3ee-6957-4e83-a0b01e1f2871/LIVE_CD.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+        "w": 100,
+        "h": 100,
+        "title": "2014 BIGBANG +α IN SEOUL (Live)"
+      },
+      "catalogCount": 16,
+      "catalogCountSource": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793?uo=4",
+      "fullEditionLink": {
+        "artist": "bigbang",
+        "routeId": "ee54f1bbcf9a73131f144",
+        "title": "2014 BIGBANG +α IN SEOUL (Live)",
+        "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+        "catalogCount": 16
+      },
+      "routeId": "ec1ecaf75b9754a41ede4"
     }
   ],
   "routeHistory": []

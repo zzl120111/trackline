@@ -742,7 +742,12 @@
           "url": "https://music.apple.com/us/song/1345881140",
           "disc": 1,
           "number": 1,
-          "routeId": "t9a5635fc860d2df4536b"
+          "routeId": "t9a5635fc860d2df4536b",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1345881140",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "rights": {
@@ -1148,7 +1153,15 @@
           "url": "https://music.apple.com/jp/song/902232619",
           "disc": 1,
           "number": 2,
-          "routeId": "t7d0eedc0b6c9d6495504"
+          "routeId": "t7d0eedc0b6c9d6495504",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/902232619",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "1AM (JPN Ver.)",
@@ -1156,7 +1169,15 @@
           "url": "https://music.apple.com/jp/song/902232623",
           "disc": 1,
           "number": 3,
-          "routeId": "tb2e88a2f8c8527af8b2e"
+          "routeId": "tb2e88a2f8c8527af8b2e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/902232623",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "STAY WITH ME FEAT.G-DRAGON (from BIGBANG)",
@@ -1180,7 +1201,15 @@
           "url": "https://music.apple.com/jp/song/902232626",
           "disc": 1,
           "number": 6,
-          "routeId": "t239b71b2f7e4570a22ec"
+          "routeId": "t239b71b2f7e4570a22ec",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/902232626",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "THIS AIN'T IT",
@@ -2569,6 +2598,44 @@
         "catalogCount": 21,
         "source": "https://music.apple.com/us/album/1837828872"
       }
+    },
+    {
+      "title": "2014 BIGBANG +α IN SEOUL (Live)",
+      "type": "live",
+      "date": "2014-03-28",
+      "credit": "BIGBANG",
+      "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Ringa Linga (TaeYang Solo) [Live]",
+          "credit": "BIGBANG",
+          "url": "https://music.apple.com/us/song/1318644081",
+          "disc": 1,
+          "number": 8,
+          "routeId": "t81acccbd68ceca2d51c4"
+        }
+      ],
+      "typeSource": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+      "editionNote": "既存完整母版对应题名明确个人演唱或合作；保留原始署名、曲序、完整母版分母和具体曲URL，不把全团曲目计入个人。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/44/7f/76447f29-c3ee-6957-4e83-a0b01e1f2871/LIVE_CD.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+        "w": 100,
+        "h": 100,
+        "title": "2014 BIGBANG +α IN SEOUL (Live)"
+      },
+      "catalogCount": 16,
+      "catalogCountSource": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793?uo=4",
+      "fullEditionLink": {
+        "artist": "bigbang",
+        "routeId": "ee54f1bbcf9a73131f144",
+        "title": "2014 BIGBANG +α IN SEOUL (Live)",
+        "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+        "catalogCount": 16
+      },
+      "routeId": "ee1691a2a8015ca1610b4"
     }
   ],
   "routeHistory": []

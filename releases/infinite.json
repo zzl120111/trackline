@@ -848,7 +848,12 @@
           "disc": 1,
           "number": 1,
           "trackId": 1699131737,
-          "routeId": "t2704fb2b35eee2e04652"
+          "routeId": "t2704fb2b35eee2e04652",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.apple.com/jp/song/1699131737",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "New Emotions",
@@ -1582,7 +1587,12 @@
           "disc": 1,
           "number": 13,
           "trackId": 1556606942,
-          "routeId": "t5cce1f41700cce68ea5e"
+          "routeId": "t5cce1f41700cce68ea5e",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/jp/song/1556606942",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "rights": {
@@ -2255,7 +2265,12 @@
           "disc": 1,
           "number": 2,
           "trackId": 1556654964,
-          "routeId": "t7383906605b587f391c8"
+          "routeId": "t7383906605b587f391c8",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/jp/song/1556654964",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "rights": {
@@ -3632,7 +3647,12 @@
           "disc": 1,
           "number": 9,
           "trackId": 1440880780,
-          "routeId": "t764acd0d337909b2cef5"
+          "routeId": "t764acd0d337909b2cef5",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/jp/song/1440880780",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Be Mine (Ava1anche Remix)",
@@ -3641,7 +3661,12 @@
           "disc": 1,
           "number": 10,
           "trackId": 1440880849,
-          "routeId": "t87b4d0725d51dd91ceb8"
+          "routeId": "t87b4d0725d51dd91ceb8",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/jp/song/1440880849",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "True Love (Japanese Ver.)",
@@ -4117,7 +4142,18 @@
           "disc": 1,
           "number": 4,
           "url": "https://www.oricon.co.jp/prof/519396/products/939150/1/",
-          "routeId": "t41ea069eab021bc5134c"
+          "routeId": "t41ea069eab021bc5134c",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.oricon.co.jp/prof/519396/products/939150/1/",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.oricon.co.jp/prof/519396/products/939150/1/",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         }
       ],
       "editionNote": "Oricon明确盘号4曲；2011-11首支日本单曲。",
@@ -4179,7 +4215,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.cdjapan.co.jp/product/XQLB-1002",
-          "routeId": "t58035416432cb876a69c"
+          "routeId": "t58035416432cb876a69c",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/XQLB-1002",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "TO-RA-WA (Japanese Ver.)",
@@ -4187,7 +4231,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://www.cdjapan.co.jp/product/XQLB-1002",
-          "routeId": "ta2b5411520c9d8f8b859"
+          "routeId": "ta2b5411520c9d8f8b859",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/XQLB-1002",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          }
         },
         {
           "title": "She’s Back (Korean Remix Ver.)",
@@ -4195,7 +4247,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://www.cdjapan.co.jp/product/XQLB-1002",
-          "routeId": "t64a1a21f7e72320d7efd"
+          "routeId": "t64a1a21f7e72320d7efd",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://www.cdjapan.co.jp/product/XQLB-1002",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         }
       ],
       "editionNote": "发行具体盘号CDJapan与Oricon标题/日期一致；非2010-08-04韩国版。",

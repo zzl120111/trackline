@@ -225,7 +225,12 @@
           "number": 1,
           "url": "https://music.apple.com/us/album/intro/1696336247?i=1696336259&uo=4",
           "routeId": "tdec0d3468d467e75b4b2",
-          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1696336247&country=us&entity=song"
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1696336247&country=us&entity=song",
+          "trackRole": {
+            "code": "intro",
+            "source": "https://music.apple.com/us/album/intro/1696336247?i=1696336259&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          }
         },
         {
           "title": "Never Let You Go",
