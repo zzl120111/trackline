@@ -195,7 +195,15 @@
           "genre": "R&B/Soul",
           "genreScope": "platform-category",
           "genreSource": "https://music.apple.com/us/song/1742930760",
-          "routeId": "t19585d6e34423888c059"
+          "routeId": "t19585d6e34423888c059",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/5x4KAIWQgKuNraMFwZb0pB",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "disc": 1,
@@ -206,7 +214,18 @@
           "genre": "R&B/Soul",
           "genreScope": "platform-category",
           "genreSource": "https://music.apple.com/us/song/1742930761",
-          "routeId": "ted8484f89c9ab00cc618"
+          "routeId": "ted8484f89c9ab00cc618",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3p5uAYpl4NsARl9Pp2rXhE",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3p5uAYpl4NsARl9Pp2rXhE",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Spotify同一发行ID全曲位与Apple同名同曲序同长度核对（Apple负责发行日期）。",

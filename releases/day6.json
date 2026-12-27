@@ -1737,7 +1737,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.apple.com/us/album/chocolate-instrumental/1590346166",
-          "routeId": "t90258b4f1748f0b9bf0e"
+          "routeId": "t90258b4f1748f0b9bf0e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/chocolate-instrumental/1590346166",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/chocolate-instrumental/1590346166",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
@@ -2475,6 +2486,14 @@
             "status": "source-only",
             "translationStatus": "未确认公开展示许可",
             "checkedAt": "2026-12-25"
+          },
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/zombie-english-ver/1689326240",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
           }
         }
       ],
@@ -2633,6 +2652,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1548634235",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1548634235",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -2960,6 +2984,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1738411594",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1738411594",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -3104,6 +3133,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1807932851",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1807932851",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],

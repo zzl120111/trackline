@@ -31,6 +31,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1746669145",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1746669145",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -469,6 +474,12 @@
         "h": 100,
         "title": "Fancy Some More?",
         "note": "实际HTTP原版封面解码；浏览器缓存。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1843595790",
+        "routeId": "e2a2fa7dae7b8424d76c9",
+        "source": "https://music.apple.com/us/album/1843595790",
+        "catalogCount": 31
       }
     },
     {
@@ -803,7 +814,12 @@
           "number": 1,
           "url": "https://open.spotify.com/track/27v8QdBidbC5idqWHqPBBj",
           "credit": "underscores, Yves",
-          "routeId": "te730533542970228ad33"
+          "routeId": "te730533542970228ad33",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/27v8QdBidbC5idqWHqPBBj",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "cover": {

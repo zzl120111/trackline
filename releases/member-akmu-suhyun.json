@@ -61,7 +61,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/202DdAlW1yjIUgtcBg2D7X",
-          "routeId": "t2b20adb27575929680a4"
+          "routeId": "t2b20adb27575929680a4",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/202DdAlW1yjIUgtcBg2D7X",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/202DdAlW1yjIUgtcBg2D7X",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "e927dd21c78f18ff1524f",
@@ -101,7 +112,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/5PIzfN4YQAvlypeM2HgxbJ",
-          "routeId": "t9f90f59eddac9bda7a71"
+          "routeId": "t9f90f59eddac9bda7a71",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/5PIzfN4YQAvlypeM2HgxbJ",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/5PIzfN4YQAvlypeM2HgxbJ",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "eca3d1e4b2bb282051260",
@@ -144,7 +166,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/3wu0OPkZ1xh0EMVvmTCqrO",
-          "routeId": "t311cbcebddc4bd05b8f6"
+          "routeId": "t311cbcebddc4bd05b8f6",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3wu0OPkZ1xh0EMVvmTCqrO",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3wu0OPkZ1xh0EMVvmTCqrO",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "rights": {
@@ -340,7 +373,15 @@
           "title": "Blue Lagoon (Korean Ver.)",
           "credit": "LEE SUHYUN",
           "url": "https://open.spotify.com/track/1N0SRNLYwNQwblq7sxPBoh",
-          "routeId": "ta1f2e9fa5c13cad4d9ef"
+          "routeId": "ta1f2e9fa5c13cad4d9ef",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/1N0SRNLYwNQwblq7sxPBoh",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "disc": 1,
@@ -348,7 +389,15 @@
           "title": "Blue Lagoon (Japanese Ver.)",
           "credit": "LEE SUHYUN",
           "url": "https://open.spotify.com/track/5qDoF8jjGAyTenWwBwoZny",
-          "routeId": "tbfe16af65620e3cbf60f"
+          "routeId": "tbfe16af65620e3cbf60f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/5qDoF8jjGAyTenWwBwoZny",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "disc": 1,
@@ -356,7 +405,18 @@
           "title": "Blue Lagoon (Inst.)",
           "credit": "LEE SUHYUN",
           "url": "https://open.spotify.com/track/5XTN1AxtGayApv7e8z92wa",
-          "routeId": "ta1ba47770ddd09145844"
+          "routeId": "ta1ba47770ddd09145844",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/5XTN1AxtGayApv7e8z92wa",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/5XTN1AxtGayApv7e8z92wa",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/4153573",
@@ -597,6 +657,154 @@
         "h": 640,
         "title": "Sound of Music pt.2 : LIFE",
         "note": "Spotify原始封面，实际解码640×640；合法来源展示引用，非本地图库。"
+      }
+    },
+    {
+      "title": "I'm Different",
+      "date": "2014-11-11",
+      "type": "single",
+      "credit": "HI SUHYUN feat. BOBBY",
+      "source": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj",
+      "typeSource": "https://music.bugs.co.kr/album/462609",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj",
+      "tracks": [
+        {
+          "title": "I'm Different",
+          "credit": "HI SUHYUN (LEEHI, LEE SUHYUN) feat. BOBBY",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/2LzGykthJBl5wGQxHGHSHH",
+          "routeId": "t416432be103a56ad9b84",
+          "participationSource": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj"
+        }
+      ],
+      "dateSource": "https://music.bugs.co.kr/album/462609",
+      "participationSource": "https://music.bugs.co.kr/album/462609",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "routeId": "e7e8c0e84f4ecf79935b6",
+      "fullEditionLink": {
+        "artist": "leehi",
+        "routeId": "e453bd2ed34e8bac1f273",
+        "title": "I'm Different",
+        "source": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj",
+        "catalogCount": 1
+      }
+    },
+    {
+      "title": "LEE HI JAPAN DEBUT ALBUM (2CD+DVD / AVCY-58620–1/B)",
+      "date": "2018-03-21",
+      "type": "album",
+      "credit": "LEEHI",
+      "source": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+      "typeSource": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+      "catalogCount": 28,
+      "catalogCountSource": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+      "full": false,
+      "tracks": [
+        {
+          "title": "I'M DIFFERENT feat. BOBBY (from iKON)",
+          "credit": "HI SUHYUN (LEEHI, LEE SUHYUN) feat. BOBBY",
+          "disc": 1,
+          "number": 15,
+          "url": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+          "routeId": "t375501ca159470677d64",
+          "participationSource": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644"
+        }
+      ],
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "physicalOnly": true,
+      "rights": {
+        "name": "YGEX / avex",
+        "source": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644"
+      },
+      "routeId": "e335dce0f9918d9c49a58",
+      "fullEditionLink": {
+        "artist": "leehi",
+        "routeId": "e599ad08910860848cd53",
+        "title": "LEE HI JAPAN DEBUT ALBUM (2CD+DVD / AVCY-58620–1/B)",
+        "source": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+        "catalogCount": 28
+      }
+    },
+    {
+      "title": "LEE HI JAPAN DEBUT ALBUM (CD only / AVCY-58622)",
+      "date": "2018-03-21",
+      "type": "album",
+      "credit": "LEEHI",
+      "source": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+      "typeSource": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+      "catalogCount": 17,
+      "catalogCountSource": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+      "full": false,
+      "tracks": [
+        {
+          "title": "I'M DIFFERENT feat. BOBBY (from iKON)",
+          "credit": "HI SUHYUN (LEEHI, LEE SUHYUN) feat. BOBBY",
+          "disc": 1,
+          "number": 15,
+          "url": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+          "routeId": "tda29967ece30ff2b2db5",
+          "participationSource": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889"
+        }
+      ],
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "physicalOnly": true,
+      "rights": {
+        "name": "YGEX / avex",
+        "source": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644"
+      },
+      "routeId": "e49f1d11772f7eea32740",
+      "fullEditionLink": {
+        "artist": "leehi",
+        "routeId": "e41890dd30a41b8f8098f",
+        "title": "LEE HI JAPAN DEBUT ALBUM (CD only / AVCY-58622)",
+        "source": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+        "catalogCount": 17
+      }
+    },
+    {
+      "title": "Made in Christmas (feat. LEE SUHYUN)",
+      "type": "single",
+      "date": "2018-12-21",
+      "credit": "JANNABI",
+      "source": "https://music.apple.com/us/album/made-in-christmas-feat-lee-suhyun-single/1447614721?uo=4",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Made in Christmas (feat. LEE SUHYUN)",
+          "credit": "JANNABI & LEE SUHYUN",
+          "url": "https://music.apple.com/us/album/made-in-christmas-feat-lee-suhyun/1447614721?i=1447614791&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "t4893affad4b8aef0cd63",
+          "participationSource": "https://music.apple.com/us/album/made-in-christmas-feat-lee-suhyun-single/1447614721?uo=4"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2018 페포니 뮤직(PEPONI MUSIC),under license to Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/made-in-christmas-feat-lee-suhyun-single/1447614721?uo=4"
+      },
+      "typeSource": "https://music.apple.com/us/album/made-in-christmas-feat-lee-suhyun-single/1447614721?uo=4",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "routeId": "e149496006313fb4b71a3",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/2d/d7/c02dd724-8102-fda4-73d3-4599cc62d901/cover-_DS.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/made-in-christmas-feat-lee-suhyun-single/1447614721?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "Made in Christmas (feat. LEE SUHYUN)"
+      },
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/made-in-christmas-feat-lee-suhyun-single/1447614721?uo=4",
+      "fullEditionLink": {
+        "artist": "jannabi",
+        "routeId": "e88b7ec150104a9c10cfc",
+        "title": "Made in Christmas (feat. LEE SUHYUN)",
+        "source": "https://music.apple.com/us/album/made-in-christmas-feat-lee-suhyun-single/1447614721?uo=4",
+        "catalogCount": 1
       }
     }
   ],

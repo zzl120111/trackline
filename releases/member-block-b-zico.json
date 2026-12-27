@@ -327,7 +327,12 @@
           "url": "https://music.apple.com/us/album/turtle-ship-feat-g2-b-free-okasian-zico-remix-version/1715093010?i=1715093011&uo=4",
           "genrePlatform": "Hip-Hop/Rap",
           "genrePlatformSource": "https://music.apple.com/us/album/turtle-ship-feat-g2-b-free-okasian-zico-remix-version/1715093010?i=1715093011&uo=4",
-          "routeId": "t05520d61a1e5709b16b5"
+          "routeId": "t05520d61a1e5709b16b5",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/turtle-ship-feat-g2-b-free-okasian-zico-remix-version/1715093010?i=1715093011&uo=4",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -1024,7 +1029,12 @@
           "url": "https://music.apple.com/us/album/smoke-remix/1714588882?i=1714588883&uo=4",
           "genrePlatform": "Hip-Hop/Rap",
           "genrePlatformSource": "https://music.apple.com/us/album/smoke-remix/1714588882?i=1714588883&uo=4",
-          "routeId": "tf48a9b1e734d86633798"
+          "routeId": "tf48a9b1e734d86633798",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/smoke-remix/1714588882?i=1714588883&uo=4",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -1906,6 +1916,39 @@
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/3K3C9JjwCGQAzj3Bu7BUaI",
       "editionNote": "Spotify公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。"
+    },
+    {
+      "title": "무한도전 위대한 유산",
+      "date": "2016-12-31",
+      "credit": "무한도전",
+      "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872",
+      "type": "compilation",
+      "typeSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872",
+      "full": false,
+      "catalogCount": 6,
+      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "sourceMotherEdition": true,
+      "routeId": "e025c32cfe6a0d1f1e732",
+      "tracks": [
+        {
+          "title": "지칠 때면 (Feat. 김종완 of Nell)",
+          "credit": "정준하 & 지코 (ZICO)",
+          "disc": 1,
+          "number": 6,
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=86856148",
+          "routeId": "tb6633978034920088787",
+          "participationSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "fullEditionLink": {
+        "artist": "source-edition-14af6ecaae6a25",
+        "routeId": "ec011de107b36f2a056d9",
+        "title": "무한도전 위대한 유산",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872",
+        "catalogCount": 6
+      }
     }
   ],
   "routeHistory": []

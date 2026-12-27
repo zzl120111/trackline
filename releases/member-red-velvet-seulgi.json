@@ -83,6 +83,11 @@
             "codes": [],
             "source": "https://music.apple.com/jp/song/1437001483",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/song/1437001483",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -137,6 +142,11 @@
             "codes": [],
             "source": "https://music.apple.com/jp/song/1452484911",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/song/1452484911",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -328,7 +338,12 @@
           "disc": 1,
           "number": 1,
           "trackId": 1676875459,
-          "routeId": "t64fcd6c6af1ab4d73481"
+          "routeId": "t64fcd6c6af1ab4d73481",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/jp/song/1676875459",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         },
         {
           "title": "28 Reasons (LOOZBONE Remix)",
@@ -337,7 +352,12 @@
           "disc": 1,
           "number": 2,
           "trackId": 1676875460,
-          "routeId": "t203f04ca04c6e9cae5a6"
+          "routeId": "t203f04ca04c6e9cae5a6",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/jp/song/1676875460",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         },
         {
           "title": "Los Angeles (Moksi Remix)",
@@ -346,7 +366,12 @@
           "disc": 1,
           "number": 3,
           "trackId": 1676875461,
-          "routeId": "tc89653560f9cdd8c7a2d"
+          "routeId": "tc89653560f9cdd8c7a2d",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/jp/song/1676875461",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -439,6 +464,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1727275255",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1727275255",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -493,6 +523,11 @@
             "codes": [],
             "source": "https://music.apple.com/jp/song/1728414850",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/song/1728414850",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -541,7 +576,18 @@
           "disc": 1,
           "number": 2,
           "trackId": 1738891750,
-          "routeId": "t200c0801230ae7e02498"
+          "routeId": "t200c0801230ae7e02498",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/song/1738891750",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/song/1738891750",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "rights": {
@@ -743,7 +789,16 @@
         "source": "https://open.spotify.com/album/1zQRrxf71E8Fi5CnfYEWrp",
         "catalogCount": 13
       },
-      "routeId": "e2535081fa80c7da77f90"
+      "routeId": "e2535081fa80c7da77f90",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b48bac4619af5e8f78ff7b6c",
+        "source": "https://open.spotify.com/album/1zQRrxf71E8Fi5CnfYEWrp",
+        "title": "PAGE 2",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。"
+      }
     },
     {
       "title": "아이돌 드라마 공작단 (Original Soundtrack), Pt. 2 - Single",
@@ -938,6 +993,15 @@
         "title": "ZZZ",
         "source": "https://open.spotify.com/album/1h68ClpWp0bS59PAZuLk4X",
         "catalogCount": 7
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273dfcc586ec3e22036e005a0c1",
+        "source": "https://open.spotify.com/album/1h68ClpWp0bS59PAZuLk4X",
+        "title": "ZZZ",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。"
       }
     },
     {

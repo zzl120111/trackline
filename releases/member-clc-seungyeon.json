@@ -64,7 +64,16 @@
           "url": "https://music.apple.com/us/album/another-level-feat-seung-hee-%EC%8A%B9%EC%97%B0-%EC%98%88%EC%9D%80/1557165726?i=1557165728",
           "routeId": "t51f9eff6baab307857d7"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/a1/fc/c7a1fcf9-5a44-94aa-ccfa-76a0206707bb/dj.taaqowvt.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/be-my-boyfriend-original-television-soundtrack-single/1557165726?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "Be My BoyFriend (Original Television Soundtrack) - Single",
+        "note": "同一平台原发行ID、正式发行日期和来源曲数吻合；复用已记录并有尺寸的母版封面，不将不同版次混为一版。本轮不重复下载已核原图。"
+      }
     },
     {
       "title": "오늘부터 계약연애 OST",
@@ -91,7 +100,18 @@
           "disc": 1,
           "credit": "CLC Seunghee / Seungyeon / Yeeun",
           "url": "https://music.bugs.co.kr/album/20383126",
-          "routeId": "t025b0d738cf73f607fa3"
+          "routeId": "t025b0d738cf73f607fa3",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20383126",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20383126",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Bugs明确曲目总数、曲序与录音版本。",

@@ -25,7 +25,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/3L5hhdbKSlzvmxp7ar6PsI",
-          "routeId": "tb5170daf335e15e81897"
+          "routeId": "tb5170daf335e15e81897",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://open.spotify.com/track/3L5hhdbKSlzvmxp7ar6PsI",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "rights": {
@@ -68,7 +76,15 @@
           "number": 2,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/my-first-and-last-chinese-version/1203116647",
-          "routeId": "t9c52657265cc87d5f7db"
+          "routeId": "t9c52657265cc87d5f7db",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/my-first-and-last-chinese-version/1203116647",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Dunk Shot",
@@ -92,7 +108,15 @@
           "number": 5,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/chewing-gum-chinese-version/1203116647",
-          "routeId": "tfa0a9383e83d006405a7"
+          "routeId": "tfa0a9383e83d006405a7",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/chewing-gum-chinese-version/1203116647",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -126,8 +150,9 @@
           "disc": 1,
           "number": 1,
           "credit": "NCT DREAM",
-          "url": "https://music.apple.com/us/album/trigger-the-fever-the-official-song-of-the-fifa-u/1214821960",
-          "routeId": "t4a85fe868485e4a16d00"
+          "url": "https://music.apple.com/us/album/trigger-the-fever-the-official-song-of-the-fifa-u/1214821960?i=1214822186&uo=4",
+          "routeId": "t4a85fe868485e4a16d00",
+          "trackSourceEvidence": "https://music.apple.com/us/album/trigger-the-fever-the-official-song-of-the-fifa-u/1214821960?i=1214822186&uo=4"
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -220,7 +245,18 @@
           "title": "We Young (Instrumental) [Bonus Track]",
           "url": "https://music.apple.com/us/album/we-young-instrumental-bonus-track/1271389303?i=1271389444&uo=4",
           "credit": "NCT DREAM",
-          "routeId": "tf96cd045508fa3802d0b"
+          "routeId": "tf96cd045508fa3802d0b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/we-young-instrumental-bonus-track/1271389303?i=1271389444&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/we-young-instrumental-bonus-track/1271389303?i=1271389444&uo=4",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "disc": 1,
@@ -228,7 +264,18 @@
           "title": "Trigger the Fever (Instrumental) [Bonus Track]",
           "url": "https://music.apple.com/us/album/trigger-the-fever-instrumental-bonus-track/1271389303?i=1271389445&uo=4",
           "credit": "NCT DREAM",
-          "routeId": "t5632a7b4390f7a473a8d"
+          "routeId": "t5632a7b4390f7a473a8d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/trigger-the-fever-instrumental-bonus-track/1271389303?i=1271389445&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/trigger-the-fever-instrumental-bonus-track/1271389303?i=1271389445&uo=4",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "rights": {
@@ -295,7 +342,15 @@
           "title": "We Young (Chinese Version)",
           "credit": "NCT DREAM",
           "url": "https://music.bugs.co.kr/album/20113902",
-          "routeId": "t83f62006d4afcb075d72"
+          "routeId": "t83f62006d4afcb075d72",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.bugs.co.kr/album/20113902",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "disc": 1,
@@ -340,7 +395,18 @@
           "number": 2,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/joy-instrumental/1325471941",
-          "routeId": "t84545224d569bdc79e71"
+          "routeId": "t84545224d569bdc79e71",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/joy-instrumental/1325471941",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/joy-instrumental/1325471941",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -415,7 +481,15 @@
           "disc": 1,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/we-go-up-chinese-version/1434798289",
-          "routeId": "t0859a18ffa6d89d53bd1"
+          "routeId": "t0859a18ffa6d89d53bd1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/album/we-go-up-chinese-version/1434798289",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "editionNote": "Apple对应发行详情正式明示6首音频，逐曲号核对；不计宣传视频。",
@@ -458,7 +532,18 @@
           "number": 2,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/candle-light-instrumental/1447607666",
-          "routeId": "t5e7ca26555935b15d1b2"
+          "routeId": "t5e7ca26555935b15d1b2",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/candle-light-instrumental/1447607666",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/candle-light-instrumental/1447607666",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -501,7 +586,18 @@
           "number": 2,
           "credit": "NCT DREAM & HRVY",
           "url": "https://music.apple.com/us/album/dont-need-your-love-instrumental/1466603411",
-          "routeId": "t275d9c9cbb1d0440771f"
+          "routeId": "t275d9c9cbb1d0440771f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/dont-need-your-love-instrumental/1466603411",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/dont-need-your-love-instrumental/1466603411",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -941,7 +1037,12 @@
           "number": 1,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/ridin-will-not-fear-remix/1518741121",
-          "routeId": "t647b39f5d87adc82be43"
+          "routeId": "t647b39f5d87adc82be43",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/ridin-will-not-fear-remix/1518741121",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         },
         {
           "title": "Ridin' (IMLAY Remix)",
@@ -949,7 +1050,12 @@
           "number": 2,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/ridin-imlay-remix/1518741121",
-          "routeId": "tfe2af7d37fc45f96c383"
+          "routeId": "tfe2af7d37fc45f96c383",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/ridin-imlay-remix/1518741121",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         },
         {
           "title": "BOOM (Minit Remix) [Bonus Track]",
@@ -957,7 +1063,12 @@
           "number": 3,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/boom-minit-remix-bonus-track/1518741121",
-          "routeId": "t552fc1d272b30f5f457c"
+          "routeId": "t552fc1d272b30f5f457c",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/boom-minit-remix-bonus-track/1518741121",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -1100,7 +1211,12 @@
           "number": 1,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/hot-sauce-hitchhiker-remix/1570766604",
-          "routeId": "t8dcb4d2bfe63632e50e9"
+          "routeId": "t8dcb4d2bfe63632e50e9",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/hot-sauce-hitchhiker-remix/1570766604",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         },
         {
           "title": "Hot Sauce (MINIMONSTER Remix)",
@@ -1108,7 +1224,12 @@
           "number": 2,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/hot-sauce-minimonster-remix/1570766604",
-          "routeId": "tbf600ff41c22c268dda4"
+          "routeId": "tbf600ff41c22c268dda4",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/hot-sauce-minimonster-remix/1570766604",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -1738,7 +1859,12 @@
           "number": 1,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/iscream-vol-16-glitch-mode-jinbo-remix/1629600817",
-          "routeId": "t05e192d016c8c1d5034f"
+          "routeId": "t05e192d016c8c1d5034f",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/iscream-vol-16-glitch-mode-jinbo-remix/1629600817",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -1857,7 +1983,15 @@
           "number": 2,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/glitch-mode-japanese-ver/1667740714",
-          "routeId": "t6f25b24c4e85ea56772d"
+          "routeId": "t6f25b24c4e85ea56772d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/glitch-mode-japanese-ver/1667740714",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -1893,7 +2027,15 @@
           "number": 1,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/beatbox-english-version/1677090483",
-          "routeId": "td4e14aa72f6c41d6c81c"
+          "routeId": "td4e14aa72f6c41d6c81c",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://music.apple.com/us/album/beatbox-english-version/1677090483",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -2209,7 +2351,12 @@
           "number": 1,
           "credit": "NCT DREAM & JVKE",
           "url": "https://music.apple.com/us/album/broken-melodies-jvke-remix/1766840515",
-          "routeId": "t4dddbb4207434d25b9fd"
+          "routeId": "t4dddbb4207434d25b9fd",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/broken-melodies-jvke-remix/1766840515",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         },
         {
           "title": "Broken Melodies",
@@ -2330,7 +2477,12 @@
           "number": 1,
           "credit": "NCT DREAM",
           "url": "https://music.apple.com/us/album/smoothie-arkins-remix/1767345714",
-          "routeId": "t359f3928c182fd7df94c"
+          "routeId": "t359f3928c182fd7df94c",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/smoothie-arkins-remix/1767345714",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         },
         {
           "title": "Smoothie",
@@ -2653,7 +2805,12 @@
           "title": "Smoothie (Departs Remix)",
           "url": "https://music.apple.com/us/album/smoothie-departs-remix/1783820873?i=1783820882&uo=4",
           "credit": "NCT DREAM",
-          "routeId": "tf7cdd750d3d665aa338e"
+          "routeId": "tf7cdd750d3d665aa338e",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/smoothie-departs-remix/1783820873?i=1783820882&uo=4",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {

@@ -80,6 +80,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1668045025",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1668045025",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -167,6 +172,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1717367255",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1717367255",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -220,6 +230,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6765604167",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6765604167",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -257,7 +272,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/6766616196",
-          "routeId": "t0757162303fb8e5b802f"
+          "routeId": "t0757162303fb8e5b802f",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6766616196",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
@@ -435,6 +455,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1752587663",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1752587663",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -488,6 +513,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1771725639",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1771725639",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -671,7 +701,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1820839525",
-          "routeId": "tb5b3df79c2efb8dfac5e"
+          "routeId": "tb5b3df79c2efb8dfac5e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://music.apple.com/us/song/1820839525",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
@@ -713,7 +751,18 @@
           "disc": 1,
           "number": 2,
           "trackId": 1832209603,
-          "routeId": "tdc8f76e48ffedbd01569"
+          "routeId": "tdc8f76e48ffedbd01569",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1832209603",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1832209603",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "rights": {
@@ -836,6 +885,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1852387639",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1852387639",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -878,7 +932,18 @@
           "disc": 1,
           "number": 2,
           "trackId": 1857621417,
-          "routeId": "t15bddd2050c7c17a0ea8"
+          "routeId": "t15bddd2050c7c17a0ea8",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1857621417",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1857621417",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "rights": {

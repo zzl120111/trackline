@@ -62,7 +62,12 @@
           "number": 1,
           "credit": "WJSN Chocome",
           "url": "https://music.apple.com/us/album/super-yuppers/1602465151?i=1602465152&uo=4",
-          "routeId": "t39ade8dbdc9ed03cb24b"
+          "routeId": "t39ade8dbdc9ed03cb24b",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4069766?wl_ref=list_tr_07_tr",
+            "note": "Bugs 发行说明明确标注第一曲主打，与Apple 2022-01-05 两曲版同序对应。"
+          }
         },
         {
           "title": "Sweetie",
@@ -70,7 +75,12 @@
           "number": 2,
           "credit": "WJSN Chocome",
           "url": "https://music.apple.com/us/album/sweetie/1602465151?i=1602465153&uo=4",
-          "routeId": "t3c2996ebe60e762d7227"
+          "routeId": "t3c2996ebe60e762d7227",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4069766?wl_ref=list_tr_07_tr",
+            "note": "Bugs 两曲发行说明第一曲明确主打，第二曲列为非主打收录。"
+          }
         }
       ],
       "editionNote": "独立分队数字版完整",

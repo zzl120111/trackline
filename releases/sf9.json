@@ -397,7 +397,15 @@
           "routeId": "t5b4b8c7e74fc7c757cd5",
           "alternateSources": [
             "https://open.spotify.com/album/5lEPfM4zKzg6V55MwLZa6y"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://open.spotify.com/track/4xUU95R90ofGQoFfOuec5m",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "routeId": "e08c7ae53aaed8edbaca8",
@@ -2971,6 +2979,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/love-me-again-instrumental/1698683358?i=1698683376&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/love-me-again-instrumental/1698683358?i=1698683376&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -3023,6 +3036,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/so-beautiful-inst/6809646120?i=6809646122&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/so-beautiful-inst/6809646120?i=6809646122&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -3120,6 +3138,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/question-mark-instrumental/6817229444?i=6817229448&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/question-mark-instrumental/6817229444?i=6817229448&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -3163,7 +3186,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/1FRYARf9Rr5f8n95lzzSW2",
-          "routeId": "tca944f4ae19fe97b9fef"
+          "routeId": "tca944f4ae19fe97b9fef",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/1FRYARf9Rr5f8n95lzzSW2",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "PHOTOGRAPH - Japanese ver.",
@@ -3171,7 +3202,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/4B0o9I1bMFONqTljTIQ2Fv",
-          "routeId": "tb67a4dfa8c358aa7403d"
+          "routeId": "tb67a4dfa8c358aa7403d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/4B0o9I1bMFONqTljTIQ2Fv",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "routeId": "eefbb0b997d480fce4923"
@@ -3339,7 +3378,16 @@
           }
         }
       ],
-      "routeId": "e34118243804d8691518f"
+      "routeId": "e34118243804d8691518f",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738c0ad49678426d1470d5bd50",
+        "source": "https://open.spotify.com/album/7eXGYUFA2mBzuvV3Wzk0K9",
+        "title": "Sensational Feeling Nine",
+        "w": 640,
+        "h": 632,
+        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。"
+      }
     },
     {
       "title": "RPM (日本语版)",
@@ -3365,7 +3413,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/5J6Lkhropp9sfiI9JvEVTj",
-          "routeId": "t0f79bc4de90f7552d5fd"
+          "routeId": "t0f79bc4de90f7552d5fd",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/5J6Lkhropp9sfiI9JvEVTj",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Round And Round - Japanese ver.",
@@ -3373,7 +3429,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/5fi0PMe8YsptUp07YIpxzz",
-          "routeId": "t9f681d4b73b852225aa4"
+          "routeId": "t9f681d4b73b852225aa4",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/5fi0PMe8YsptUp07YIpxzz",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Echo - Japanese ver.",
@@ -3381,7 +3445,15 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/0GyLbWnY1RVi8UdED3mHN8",
-          "routeId": "t008e5260646f6816f18a"
+          "routeId": "t008e5260646f6816f18a",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0GyLbWnY1RVi8UdED3mHN8",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "routeId": "e1330420b6da4858ef3cb"
@@ -3600,7 +3672,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/0F4FSiPptOW5JdB7D9Nkvu",
-          "routeId": "t9cf63112e43641ad5ab5"
+          "routeId": "t9cf63112e43641ad5ab5",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0F4FSiPptOW5JdB7D9Nkvu",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "One Love - Japanese ver.",
@@ -3608,7 +3688,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/6PTlyBDqtDHlVoW2WRrXXa",
-          "routeId": "t6f23f85b52db7d70a9ec"
+          "routeId": "t6f23f85b52db7d70a9ec",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/6PTlyBDqtDHlVoW2WRrXXa",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Am I The Only One - Japanese ver.",
@@ -3616,7 +3704,15 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/1K01wpReOgRY3NuinJaizF",
-          "routeId": "t9106a8a8bb0445ad4238"
+          "routeId": "t9106a8a8bb0445ad4238",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/1K01wpReOgRY3NuinJaizF",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "routeId": "e7642e1c0d45861c4d2e8"
@@ -3645,7 +3741,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/2xyYcrh0n5r8Rp8h6lhQwP",
-          "routeId": "t45e23b5a9bcefdce0873"
+          "routeId": "t45e23b5a9bcefdce0873",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/2xyYcrh0n5r8Rp8h6lhQwP",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "routeId": "e37fe32c2ffea9cc59ad4"
@@ -3674,7 +3778,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/1gh6zJfiCQOSzJDYB4YvLA",
-          "routeId": "t4594f4c915021b48d444"
+          "routeId": "t4594f4c915021b48d444",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/1gh6zJfiCQOSzJDYB4YvLA",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Still My Lady - Japanese ver.",
@@ -3682,7 +3794,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/7iAhsicjaqGcRyU9IjxhsY",
-          "routeId": "t7731432dc66594bd3c16"
+          "routeId": "t7731432dc66594bd3c16",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/7iAhsicjaqGcRyU9IjxhsY",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Jungle Game - Japanese ver.",
@@ -3690,7 +3810,15 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/7ctaVLaWHcX0uz4MteGJvk",
-          "routeId": "t936820323f41f0d10f91"
+          "routeId": "t936820323f41f0d10f91",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/7ctaVLaWHcX0uz4MteGJvk",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "routeId": "efceee6af93b9755c2cd9"

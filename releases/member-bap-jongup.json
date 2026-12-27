@@ -121,6 +121,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/headache-inst/6816931507?i=6816931512&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/headache-inst/6816931507?i=6816931512&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -170,6 +175,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/venus-feat-viini-inst/1552333042?i=1552333047&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/venus-feat-viini-inst/1552333042?i=1552333047&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -350,7 +360,18 @@
           "url": "https://music.apple.com/us/album/day-dream-instrumental-feat-sleepy/1590790214?i=1590790216&uo=4",
           "disc": 1,
           "number": 2,
-          "routeId": "ta2185fdf8368028822d0"
+          "routeId": "ta2185fdf8368028822d0",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/day-dream-instrumental-feat-sleepy/1590790214?i=1590790216&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/day-dream-instrumental-feat-sleepy/1590790214?i=1590790216&uo=4",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "rights": {
@@ -551,6 +572,49 @@
         "title": "PETER"
       },
       "routeId": "efcbfb0cb7bf611130995"
+    },
+    {
+      "title": "FLY DAY",
+      "date": "2017-11-13",
+      "type": "single",
+      "source": "https://music.bugs.co.kr/album/20129591",
+      "typeSource": "https://music.bugs.co.kr/album/20129591",
+      "credit": "백지영 , 선미 , 다비치 , 주은 , 정채연 , 진세연 , 은혁 (EUNHYUK) , 엔알지(NRG) , 문빈(ASTRO) , MJ (엠제이) , 오운 , 재용 , 희천 , 유희도 CONNECT 아티스트 , 건민 CONNECT 아티스트 , 문종업 , 영재 , The One (더원) , 김조한",
+      "full": true,
+      "tracks": [
+        {
+          "title": "FLY DAY",
+          "disc": 1,
+          "number": 1,
+          "credit": "백지영 & 선미 & 다비치 & 주은 & 정채연 & 진세연 & 은혁 (EUNHYUK) & 엔알지(NRG) & 문빈(ASTRO) & MJ (엠제이) & 오운 & 재용 & 희천 & 유희도 & 건민 & 문종업 & 영재 & The One (더원) & 김조한",
+          "url": "https://music.bugs.co.kr/track/30843529",
+          "routeId": "t057d70e432f3d36869cc",
+          "participationSource": "https://music.bugs.co.kr/album/20129591"
+        }
+      ],
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "rights": {
+        "name": "한국연예제작자협회",
+        "source": "https://music.bugs.co.kr/album/20129591"
+      },
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/201295/20129591.jpg",
+        "source": "https://music.bugs.co.kr/album/20129591",
+        "w": 1200,
+        "h": 1200,
+        "title": "FLY DAY"
+      },
+      "routeId": "e3cb8886d9756dabba4d3",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20129591",
+      "fullEditionLink": {
+        "artist": "nrg",
+        "routeId": "e006916e9b1dc7b64cfa4",
+        "title": "FLY DAY",
+        "source": "https://music.bugs.co.kr/album/20129591",
+        "catalogCount": 1
+      }
     }
   ],
   "routeHistory": []

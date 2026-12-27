@@ -134,6 +134,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/moya-instrumental/1080565023?i=1080565026&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/moya-instrumental/1080565023?i=1080565026&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         },
         {
@@ -148,6 +153,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/without-you-instrumental/1080565023?i=1080565027&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/without-you-instrumental/1080565023?i=1080565027&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -902,6 +912,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/still-falls-the-rain-instrumental/1444886794?i=1444887082&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/still-falls-the-rain-instrumental/1444886794?i=1444887082&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         },
         {
@@ -916,6 +931,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/girls-heart-instrumental/1444886794?i=1444887083&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/girls-heart-instrumental/1444886794?i=1444887083&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         },
         {
@@ -1485,7 +1505,7 @@
           "credit": "AOA",
           "disc": 1,
           "number": 2,
-          "url": "https://music.bugs.co.kr/album/20276715",
+          "url": "https://music.bugs.co.kr/track/31699581",
           "routeId": "t609886b2887d2c1e92ba"
         }
       ],
@@ -1501,6 +1521,12 @@
         "w": 1200,
         "h": 1200,
         "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配1/1；原封面已解码，仅来源引用。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20276715",
+        "routeId": "ee148572e9296af021ae0",
+        "source": "https://music.bugs.co.kr/album/20276715",
+        "catalogCount": 3
       }
     },
     {
@@ -1517,7 +1543,7 @@
           "credit": "AOA",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/album/20284513",
+          "url": "https://music.bugs.co.kr/track/31732564",
           "routeId": "t8f22f74d0af3a4321e05",
           "alternateTrackEvidence": {
             "url": "https://open.spotify.com/track/0taFrzgJsxsIuoByaedUK1",
@@ -1566,6 +1592,12 @@
             "alternateTrackUrl": "https://open.spotify.com/track/0taFrzgJsxsIuoByaedUK1"
           }
         ]
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20284513",
+        "routeId": "e855f6070dad803ef0678",
+        "source": "https://music.bugs.co.kr/album/20284513",
+        "catalogCount": 6
       }
     },
     {
@@ -1637,7 +1669,12 @@
           "number": 4,
           "disc": 1,
           "url": "https://music.bugs.co.kr/track/4625886",
-          "routeId": "ta1194581594b9f372d6f"
+          "routeId": "ta1194581594b9f372d6f",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.bugs.co.kr/track/4625886",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         },
         {
           "title": "심쿵해 (Eastlight X KRE!N Remix)",
@@ -1645,7 +1682,12 @@
           "number": 6,
           "disc": 1,
           "url": "https://music.bugs.co.kr/track/4625888",
-          "routeId": "tc680351643b1d1eea964"
+          "routeId": "tc680351643b1d1eea964",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.bugs.co.kr/track/4625888",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "typeSource": "https://music.bugs.co.kr/album/539651",
@@ -1661,6 +1703,12 @@
         "w": 1200,
         "h": 1200,
         "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配2/2；原封面已解码，仅来源引用。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-539651",
+        "routeId": "e3f391a6875cd819c0633",
+        "source": "https://music.bugs.co.kr/album/539651",
+        "catalogCount": 7
       }
     }
   ],

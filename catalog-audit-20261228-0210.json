@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-28",
+  "batch": "02:10 SGT",
+  "sourceCommit": "1c0da2fdc30849881e763a0c92350021ee719f64",
+  "scope": {
+    "profiles": 607,
+    "roots": 80,
+    "members": 527
+  },
+  "before": {
+    "views": 6372,
+    "positions": 19790,
+    "exact": 5175,
+    "mother": 1103,
+    "gaps": 94
+  },
+  "after": {
+    "views": 6478,
+    "positions": 19952,
+    "exact": 5217,
+    "mother": 1185,
+    "gaps": 76
+  },
+  "photoScope": {
+    "before": [
+      253,
+      110,
+      138,
+      104,
+      2
+    ],
+    "after": [
+      248,
+      114,
+      139,
+      104,
+      2
+    ],
+    "atLeast2": 245,
+    "atLeast5": 106
+  },
+  "changes": {
+    "rootViews": 14,
+    "rootPositions": 47,
+    "memberViews": 92,
+    "memberPositions": 115,
+    "sourceMothers": 16,
+    "sourceMotherPositions": 138,
+    "sameSourceLinks": 18,
+    "alternateLinks": 1,
+    "directTrackRepairs": 69,
+    "facts": 26,
+    "photos": 6,
+    "newPortraitProfiles": 5,
+    "freshCovers": 12,
+    "sourceCoverReuse": 8,
+    "roles": 2052,
+    "languages": 857,
+    "genreMappings": 64
+  },
+  "newIndependentIdentities": 0,
+  "photoReview": {
+    "newPairsReviewed": 167,
+    "totalCurrentCandidatesReviewed": 214,
+    "pending": 0,
+    "strictWithinGalleryDuplicates": 0,
+    "allDecodedLocalPaths": 3104,
+    "photoReferences": 3316
+  },
+  "limitations": [
+    "现有版次来源曲数与母版核验率98.83%，非完整生涯或全字段准确率。",
+    "原版缺口76；Bugs/Wikimedia 429后停止，部分Spotify/Apple超时；不虚构。",
+    "成员个人图库5张目标106/607，未达85%。",
+    "成员生日（527人）526有日期；PLAVE YEJUN虚拟角色不编造出生年龄。",
+    "新母版曲位、参与曲位与根版次不重复统计为实体。"
+  ]
+}

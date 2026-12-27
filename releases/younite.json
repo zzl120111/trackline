@@ -455,6 +455,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/armageddon-instrumental/1777029503?i=1777029733&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/armageddon-instrumental/1777029503?i=1777029733&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -643,7 +648,12 @@
           "number": 2,
           "credit": "YOUNITE",
           "url": "https://music.apple.com/us/album/poco-loco-baile-funk-remix/1830130143?i=1830130147&uo=4",
-          "routeId": "t70520401edc5c6a6e6d0"
+          "routeId": "t70520401edc5c6a6e6d0",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/poco-loco-baile-funk-remix/1830130143?i=1830130147&uo=4",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "editionNote": "Apple Music US 官方数字发行页与曲目数量、位置一致。其他地区／实体版及合作作品另行核查。",

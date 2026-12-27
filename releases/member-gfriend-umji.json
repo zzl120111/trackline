@@ -25,7 +25,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.bugs.co.kr/album/20057804",
-          "routeId": "tc98c03fd0234ff0692b8"
+          "routeId": "tc98c03fd0234ff0692b8",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20057804",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20057804",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "e29397960f6e84ee57549",
@@ -72,6 +83,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1637926255",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1637926255",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -120,7 +136,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.bugs.co.kr/album/20314578",
-          "routeId": "tffb48a82d2e351ffe654"
+          "routeId": "tffb48a82d2e351ffe654",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20314578",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20314578",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "e7007d1cc7420d4b887c0",
@@ -218,6 +245,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1742503528",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1742503528",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -289,6 +321,40 @@
         "title": "The 1st Album 'A Montage of ( )'",
         "catalogCount": 9,
         "source": "https://music.apple.com/us/album/1824106651"
+      }
+    },
+    {
+      "title": "Meow the secret boy (Original Television Soundtrack) Special",
+      "date": "2020-05-13",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/4ACCjU7zaJME7qZHF1dvdr",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/4ACCjU7zaJME7qZHF1dvdr",
+      "full": false,
+      "catalogCount": 35,
+      "catalogCountSource": "https://open.spotify.com/album/4ACCjU7zaJME7qZHF1dvdr",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "sourceMotherEdition": true,
+      "routeId": "ece2d0c39cc5c9c340f86",
+      "tracks": [
+        {
+          "title": "Meow the Secret boy",
+          "credit": "UMJI",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/1LTpJQ8UJ1EOJ8W0QcFXo0",
+          "routeId": "t4925fe59d39ba9a438b8",
+          "participationSource": "https://open.spotify.com/album/4ACCjU7zaJME7qZHF1dvdr"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "fullEditionLink": {
+        "artist": "source-edition-3ef224ed359256",
+        "routeId": "e4c765b548f89b1abe5a9",
+        "title": "Meow the secret boy (Original Television Soundtrack) Special",
+        "source": "https://open.spotify.com/album/4ACCjU7zaJME7qZHF1dvdr",
+        "catalogCount": 35
       }
     }
   ],

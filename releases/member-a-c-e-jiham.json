@@ -25,13 +25,64 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.bugs.co.kr/album/20398509",
-          "routeId": "t67676890c27a9d79514b"
+          "routeId": "t67676890c27a9d79514b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20398509",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20398509",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "ea332f719dfb3d93d04d5",
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/68imGVGkY5Mpsmt7xHQB8d",
       "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+    },
+    {
+      "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 2",
+      "date": "2024-02-24",
+      "type": "compilation",
+      "source": "https://music.bugs.co.kr/album/20625658",
+      "credit": "빛새온, 제이창 & 김민서, 배인 & 박제업, 최수환 & 이지함, 선율",
+      "full": false,
+      "catalogCount": 8,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20625658",
+      "sourceMotherEdition": true,
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "tracks": [
+        {
+          "title": "하루의 끝",
+          "credit": "이지함, 선율",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.bugs.co.kr/track/33105315",
+          "routeId": "t0f52218979ab73558cf8",
+          "participationSource": "https://music.bugs.co.kr/album/20625658"
+        },
+        {
+          "title": "하루의 끝 (Inst.)",
+          "credit": "이지함, 선율",
+          "disc": 1,
+          "number": 8,
+          "url": "https://music.bugs.co.kr/track/33105319",
+          "routeId": "t87f019574890f192cbe5",
+          "participationSource": "https://music.bugs.co.kr/album/20625658"
+        }
+      ],
+      "routeId": "e0e8f56fb2789181554d0",
+      "fullEditionLink": {
+        "artist": "source-edition-3fa99c6cc111c2",
+        "routeId": "e099e1aec91aa247fc89e",
+        "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 2",
+        "source": "https://music.bugs.co.kr/album/20625658",
+        "catalogCount": 8
+      }
     }
   ],
   "routeHistory": [

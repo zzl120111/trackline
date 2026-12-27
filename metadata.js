@@ -33,7 +33,7 @@
    const government=govTainan||govKogl||govHualien||govDaejeon||govTaoyuan||govThird||verifiedRoundPhotos;
    const img=local||web(p.url,'upload.wikimedia.org'),liz=(government?web(p.licenseUrl):null)||(tainan?web(p.licenseUrl,'www.tainan.gov.tw'):null)||(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=local?p.localW:p.w,ph=local?p.localH:p.h;
    if(!img||!liz||!(government||press||web(p.page,'commons.wikimedia.org'))||!Number.isInteger(pw)||!Number.isInteger(ph)||pw<=0||ph<=0)return '';
-   return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"><figcaption>'+e(p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local?p.localNote:'未裁切')+'</figcaption></figure>';
+   return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"><figcaption>'+e(!p.date||String(p.date).toLowerCase()==='unknown'?'日期待核':p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local?p.localNote:'未裁切')+'</figcaption></figure>';
   }
   // Dates, not ingestion order, determine gallery order; unknown dates are last.
   const dateKey=p=>{const v=String(p?.date??'').trim();return /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(v)?v+(v.length===4?'-99-99':v.length===7?'-99':''):'9999-99-99'};

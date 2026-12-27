@@ -236,10 +236,61 @@
           "url": "https://music.bugs.co.kr/album/20562014",
           "genre": "流行摇滚",
           "genreSource": "https://music.bugs.co.kr/album/20562014",
-          "routeId": "tb4797a8e0c2b2147b81c"
+          "routeId": "tb4797a8e0c2b2147b81c",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20562014",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20562014",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "e40708bf41a67df28d911"
+    },
+    {
+      "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 4",
+      "date": "2024-03-09",
+      "type": "compilation",
+      "source": "https://music.bugs.co.kr/album/20628289",
+      "credit": "우무티, LU, 제이창 & 임준혁, 여원, 이광석",
+      "full": false,
+      "catalogCount": 4,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20628289",
+      "sourceMotherEdition": true,
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "tracks": [
+        {
+          "title": "보통의 하루",
+          "credit": "임준혁, 여원, 이광석",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.bugs.co.kr/track/33116623",
+          "routeId": "t51113420a50d83a404ba",
+          "participationSource": "https://music.bugs.co.kr/album/20628289"
+        },
+        {
+          "title": "보통의 하루 (Inst.)",
+          "credit": "임준혁, 여원, 이광석",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.bugs.co.kr/track/33116625",
+          "routeId": "t76343df12137d87f0508",
+          "participationSource": "https://music.bugs.co.kr/album/20628289"
+        }
+      ],
+      "routeId": "e1328f5675269d3bc8cc6",
+      "fullEditionLink": {
+        "artist": "source-edition-83ac133ceedc73",
+        "routeId": "e93df76a531a7154ff4fe",
+        "title": "빌드업 : 보컬 보이그룹 서바이벌 Part 4",
+        "source": "https://music.bugs.co.kr/album/20628289",
+        "catalogCount": 4
+      }
     }
   ],
   "routeHistory": []

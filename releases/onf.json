@@ -169,7 +169,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/4YCwqSejCuc8nUGpyFIelT",
-          "routeId": "t82cd1921d267b2c9c601"
+          "routeId": "t82cd1921d267b2c9c601",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4YCwqSejCuc8nUGpyFIelT",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4YCwqSejCuc8nUGpyFIelT",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "ecceb58698ac76821268b",
@@ -271,7 +282,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/6ZKuslofmcGCei52ikwRmm",
-          "routeId": "tbf47df166ddbdf438a92"
+          "routeId": "tbf47df166ddbdf438a92",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/6ZKuslofmcGCei52ikwRmm",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "24時間 - Japanese Ver.",
@@ -279,7 +298,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/28flQFUgMsEFUHZAM7Gj0G",
-          "routeId": "t44f8b6503d4add87c0c3"
+          "routeId": "t44f8b6503d4add87c0c3",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/28flQFUgMsEFUHZAM7Gj0G",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "What is a love?",
@@ -434,6 +461,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1690146299",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1690146299",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -744,6 +776,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/not-a-sad-song-instrumental/1536910858?i=1536910861&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/not-a-sad-song-instrumental/1536910858?i=1536910861&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -991,7 +1028,15 @@
           "disc": 1,
           "number": 13,
           "url": "https://open.spotify.com/track/0QMVHa4CW6QI3PKtxYlZ8x",
-          "routeId": "tc9c03825590a9ce55c7a"
+          "routeId": "tc9c03825590a9ce55c7a",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/0QMVHa4CW6QI3PKtxYlZ8x",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "routeId": "ecfa3b70de5dc7d4803a9",
@@ -1360,7 +1405,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/14L4Z4rk39ykGTJbzQ9t0J",
-          "routeId": "ta57a92b7773585709ca0"
+          "routeId": "ta57a92b7773585709ca0",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/14L4Z4rk39ykGTJbzQ9t0J",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "routeId": "e5446cf56ee47fe0cd4bc",
@@ -1470,112 +1523,280 @@
           "credit": "ONF",
           "disc": 1,
           "number": 1,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "t80a0c863cd2a70e39450"
+          "url": "https://music.bugs.co.kr/track/6255299",
+          "routeId": "t80a0c863cd2a70e39450",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255299",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "My Song (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 2,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "tba4ed493a93e874b5329"
+          "url": "https://music.bugs.co.kr/track/6255300",
+          "routeId": "tba4ed493a93e874b5329",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255300",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "Your Song (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 3,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "tde30828d02f5c0960def"
+          "url": "https://music.bugs.co.kr/track/6255301",
+          "routeId": "tde30828d02f5c0960def",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255301",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "여름 시 (Summer Poem) (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 4,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "t2bb6c1a74deeceea8c60"
+          "url": "https://music.bugs.co.kr/track/6255302",
+          "routeId": "t2bb6c1a74deeceea8c60",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255302",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "여름의 끝 (Summer End) (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 5,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "t8b0db11beddc21d29a6e"
+          "url": "https://music.bugs.co.kr/track/6255303",
+          "routeId": "t8b0db11beddc21d29a6e",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255303",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "바람이 분다 (Love Effect) (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 6,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "t1ce99b8124e8f1c27685"
+          "url": "https://music.bugs.co.kr/track/6255304",
+          "routeId": "t1ce99b8124e8f1c27685",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255304",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "Complete (널 만난 순간) (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 7,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "t14e7cfbc0e4b35a692ac"
+          "url": "https://music.bugs.co.kr/track/6255305",
+          "routeId": "t14e7cfbc0e4b35a692ac",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255305",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "춤춰 (Ugly Dance) (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 8,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "ta4e886aad71767ecdf7a"
+          "url": "https://music.bugs.co.kr/track/6255306",
+          "routeId": "ta4e886aad71767ecdf7a",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255306",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "별일 아냐 (Yayaya) (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 9,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "t1b0b8765435957393508"
+          "url": "https://music.bugs.co.kr/track/6255307",
+          "routeId": "t1b0b8765435957393508",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255307",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "Fly Me To The Moon (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 10,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "te3ab209a2590d0de8deb"
+          "url": "https://music.bugs.co.kr/track/6255308",
+          "routeId": "te3ab209a2590d0de8deb",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255308",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "Moscow Moscow (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 11,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "t35203cfe8a56d876b721"
+          "url": "https://music.bugs.co.kr/track/6255309",
+          "routeId": "t35203cfe8a56d876b721",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255309",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "Why (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 12,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "t69b6058a8a6218913cf9"
+          "url": "https://music.bugs.co.kr/track/6255310",
+          "routeId": "t69b6058a8a6218913cf9",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255310",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "신세계 (New World) (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 13,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "taaa1a7d20dfb281c8a11"
+          "url": "https://music.bugs.co.kr/track/6255311",
+          "routeId": "taaa1a7d20dfb281c8a11",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255311",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "The 사랑하게 될 거야 (Inst.)",
           "credit": "ONF",
           "disc": 1,
           "number": 14,
-          "url": "https://music.bugs.co.kr/album/4105053",
-          "routeId": "t7170e6640e56d163f660"
+          "url": "https://music.bugs.co.kr/track/6255312",
+          "routeId": "t7170e6640e56d163f660",
+          "trackSourceEvidence": "https://music.bugs.co.kr/track/6255312",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4105053",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "Bye My Monster (Inst.)",
@@ -1583,7 +1804,18 @@
           "disc": 1,
           "number": 15,
           "url": "https://music.bugs.co.kr/track/6255313",
-          "routeId": "t601c0e74a7ae4a058518"
+          "routeId": "t601c0e74a7ae4a058518",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/6255313",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/6255313",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Bugs韩国数字版完整15曲；发行说明指出实体CD、LP另有专属额外曲目，未混同数字母版。",
@@ -1620,7 +1852,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/4QMyewQMvsjzM1FgqzekMH",
-          "routeId": "t9a25b107f1df6142d05e"
+          "routeId": "t9a25b107f1df6142d05e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4QMyewQMvsjzM1FgqzekMH",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4QMyewQMvsjzM1FgqzekMH",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "ee809c487150d1e8fa01a",
@@ -1738,7 +1981,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/1KaqzfPFF3VC742pdT2uvn",
-          "routeId": "t45d266f48c90d568c579"
+          "routeId": "t45d266f48c90d568c579",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1KaqzfPFF3VC742pdT2uvn",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1KaqzfPFF3VC742pdT2uvn",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "e09345faa829dec653474",

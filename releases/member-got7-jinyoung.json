@@ -69,7 +69,18 @@
           "number": 11,
           "url": "https://open.spotify.com/track/0QAXfDrwgpTRdCWRoLiFRZ",
           "durationMs": 150600,
-          "routeId": "tc60dd820dc9e7e817618"
+          "routeId": "tc60dd820dc9e7e817618",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0QAXfDrwgpTRdCWRoLiFRZ",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0QAXfDrwgpTRdCWRoLiFRZ",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "cover": {
@@ -129,7 +140,18 @@
           "disc": 1,
           "credit": "JJ Project (JAY B & Jinyoung)",
           "url": "https://music.apple.com/us/song/1697952474",
-          "routeId": "t7df96b2998fa09167600"
+          "routeId": "t7df96b2998fa09167600",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1697952474",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1697952474",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "分队/成员已证相关曲位，不是个人独唱。",
@@ -611,7 +633,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/6jA1s4Rwn3BnUghQz81qgC",
-          "routeId": "t655c3839998314192bc1"
+          "routeId": "t655c3839998314192bc1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/6jA1s4Rwn3BnUghQz81qgC",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/1586928890",
@@ -656,7 +686,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/3GSs2AyDzsScsxcZTslmk2",
-          "routeId": "t837c9d4af10cead8e77e"
+          "routeId": "t837c9d4af10cead8e77e",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3GSs2AyDzsScsxcZTslmk2",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3GSs2AyDzsScsxcZTslmk2",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/song/1631299632",

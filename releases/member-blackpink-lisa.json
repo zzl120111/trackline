@@ -265,6 +265,11 @@
             "codes": [],
             "source": "https://music.apple.com/jp/song/1753803385",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/song/1753803385",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -479,6 +484,11 @@
             "codes": [],
             "source": "https://music.apple.com/jp/song/1772746489",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/song/1772746489",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -517,7 +527,12 @@
           "disc": 1,
           "number": 1,
           "trackId": 1782017502,
-          "routeId": "tc47443273710f1989333"
+          "routeId": "tc47443273710f1989333",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/jp/song/1782017502",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -593,7 +608,12 @@
           "disc": 1,
           "number": 1,
           "trackId": 1799777821,
-          "routeId": "t0bae21abdc9a9671d75d"
+          "routeId": "t0bae21abdc9a9671d75d",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/jp/song/1799777821",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         },
         {
           "title": "Born Again (feat. Doja Cat & RAYE) [Purple Disco Machine Extended Mix]",

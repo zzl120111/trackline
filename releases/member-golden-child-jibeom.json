@@ -205,6 +205,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/come-with-me-instrumental/1528940213?i=1528940215&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/come-with-me-instrumental/1528940213?i=1528940215&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -256,6 +261,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/love-your-everything-instrumental/1610667357?i=1610667359&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/love-your-everything-instrumental/1610667357?i=1610667359&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -275,6 +285,45 @@
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/moonshine-original-television-soundtrack-pt-9-single/1610667357?uo=4"
+    },
+    {
+      "title": "JTBC SuperBand Episode 6",
+      "date": "2019-05-18",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/3MRQ9Vzuq1elFQiwkaT0hc",
+      "type": "compilation",
+      "typeSource": "https://music.bugs.co.kr/album/20254242",
+      "full": false,
+      "catalogCount": 5,
+      "catalogCountSource": "https://open.spotify.com/album/3MRQ9Vzuq1elFQiwkaT0hc",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "sourceMotherEdition": true,
+      "tracks": [
+        {
+          "title": "Love Me Through The Night",
+          "credit": "김지범, 조곤, 신현빈",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/1uG5jHdYOR5z7xuCfM0hj5",
+          "routeId": "t0770ad0b5bb7428bc4c5",
+          "participationSource": "https://open.spotify.com/album/3MRQ9Vzuq1elFQiwkaT0hc"
+        }
+      ],
+      "dateEvidence": "原发行来源：https://music.bugs.co.kr/album/20254242；Spotify本次READY完整有序曲目未提供独立发行日期。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/20254242"
+      ],
+      "routeId": "e07dedf096f6c5fcdb0c9",
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "typeVerification": "沿用对应来源版次标签；Spotify本次未独立返回发行分类。",
+      "dateSource": "https://music.bugs.co.kr/album/20254242",
+      "fullEditionLink": {
+        "artist": "source-edition-7316e33de1379d",
+        "routeId": "e766d6ceecc50f407495c",
+        "title": "JTBC SuperBand Episode 6",
+        "source": "https://open.spotify.com/album/3MRQ9Vzuq1elFQiwkaT0hc",
+        "catalogCount": 5
+      }
     }
   ],
   "routeHistory": []

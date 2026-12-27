@@ -192,7 +192,18 @@
           "disc": 1,
           "credit": "이창섭, ELKIE (엘키) feat. 허타",
           "url": "https://music.bugs.co.kr/album/20043545",
-          "routeId": "tb72a4b15ba764fe7e641"
+          "routeId": "tb72a4b15ba764fe7e641",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20043545",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20043545",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Bugs 2曲；李昌燮与Elkie共同演唱。",
@@ -338,6 +349,45 @@
         "w": 600,
         "h": 600,
         "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码。原版日期/署名沿既有版次，未另查。仅展示源图链接。"
+      }
+    },
+    {
+      "title": "ONE / UNITED CUBE",
+      "date": "2018-06-17",
+      "type": "ep",
+      "source": "https://open.spotify.com/album/3OTb2OdIb20jHUhttAQPul",
+      "catalogCountSource": "https://linkco.re/nZU3mz7M?lang=en",
+      "catalogCount": 4,
+      "full": false,
+      "tracks": [
+        {
+          "title": "Follow your dreams",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gnVn0AcwWxD1kv18u7Tkz",
+          "credit": "JO KWON, SEO EUNKWANG, LEE CHANGSUB, LIM HYUNSIK, YOOK SUNGJAE, OH SEUNGHEE, CHOI YUJIN, CHANG SEUNGYOEN, SORN, ELKIE, KWON EUNBIN, JINHO, HUI, HONGSEOK, SHINWON, YEOONE, YANAN, KINO, YOO SEONHO, MIYEON, MINNIE, SOOJIN, YUQI, SHUHUA",
+          "routeId": "t5e9fd7541f0f153f3f40",
+          "participationSource": "https://open.spotify.com/album/3OTb2OdIb20jHUhttAQPul"
+        }
+      ],
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "additionalSource": "https://linkco.re/nZU3mz7M?lang=en",
+      "routeId": "eb9609a83163ae5ecc9d1",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e7e762a1f46ae45feb62ac66",
+        "source": "https://open.spotify.com/album/3OTb2OdIb20jHUhttAQPul",
+        "w": 640,
+        "h": 640,
+        "title": "ONE",
+        "note": "同一Spotify发行ID及全部有序录音ID精确一致；名称/当地日期存在展示差异，保留既有显示；原图实际解码。"
+      },
+      "fullEditionLink": {
+        "artist": "pentagon",
+        "routeId": "edce33ee58eab6ed4817a",
+        "title": "ONE / UNITED CUBE",
+        "source": "https://open.spotify.com/album/3OTb2OdIb20jHUhttAQPul",
+        "catalogCount": 4
       }
     }
   ],

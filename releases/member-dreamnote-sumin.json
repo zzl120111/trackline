@@ -18,7 +18,15 @@
           "number": 1,
           "url": "https://open.spotify.com/track/67Y3oRd6p1MowCNvU09DHU",
           "routeId": "t0e02b1d1f15fd739e2c3",
-          "participationSource": "https://open.spotify.com/album/1NwMdb4zGWONNMMbnjSqmy"
+          "participationSource": "https://open.spotify.com/album/1NwMdb4zGWONNMMbnjSqmy",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/67Y3oRd6p1MowCNvU09DHU",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "TAYO OPENING with DreamNote",
@@ -36,7 +44,18 @@
           "number": 3,
           "url": "https://open.spotify.com/track/3UFV5vPUpPb6iP7uz3vMa8",
           "routeId": "t8efbe2f3c8908febbcff",
-          "participationSource": "https://open.spotify.com/album/1NwMdb4zGWONNMMbnjSqmy"
+          "participationSource": "https://open.spotify.com/album/1NwMdb4zGWONNMMbnjSqmy",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3UFV5vPUpPb6iP7uz3vMa8",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3UFV5vPUpPb6iP7uz3vMa8",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/20252373",

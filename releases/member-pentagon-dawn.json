@@ -269,6 +269,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/dear-my-light-instrumental/1681264205?i=1681264207&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/dear-my-light-instrumental/1681264205?i=1681264207&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -419,6 +424,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/vanilla-sky-instrumental/1715438901?i=1715438903&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/vanilla-sky-instrumental/1715438901?i=1715438903&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -463,7 +473,18 @@
           "disc": 1,
           "credit": "Park Bom",
           "url": "https://music.apple.com/us/album/i-instrumental-feat-dawn/1717370093?i=1717370105&uo=4",
-          "routeId": "tb974665e118fda5c8ce4"
+          "routeId": "tb974665e118fda5c8ce4",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/i-instrumental-feat-dawn/1717370093?i=1717370105&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/i-instrumental-feat-dawn/1717370093?i=1717370105&uo=4",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple确切发行ID与原始曲位；全部音频版次。",
@@ -515,6 +536,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/even-if-we-disappear-instrumental/6785337587?i=6785337913&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/even-if-we-disappear-instrumental/6785337587?i=6785337913&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -598,7 +624,16 @@
         "source": "https://open.spotify.com/album/35taXjwOGmbL92CzJBjqek",
         "catalogCount": 8
       },
-      "routeId": "eab2c9db58bc9cab08ef4"
+      "routeId": "eab2c9db58bc9cab08ef4",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ebb129621aee385f412fe74b",
+        "source": "https://open.spotify.com/album/35taXjwOGmbL92CzJBjqek",
+        "title": "Love Sick",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。"
+      }
     }
   ],
   "routeHistory": []

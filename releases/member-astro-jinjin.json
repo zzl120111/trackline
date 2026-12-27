@@ -156,6 +156,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/wave-in-my-heart-instrumental/1712062489?i=1712062492&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/wave-in-my-heart-instrumental/1712062489?i=1712062492&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -522,6 +527,40 @@
         "h": 100,
         "title": "Beat that Drum - Single",
         "note": "已核指定发行原版封面实际解码；浏览器展示缓存"
+      }
+    },
+    {
+      "title": "FM201.8",
+      "date": "2018-12-13",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/0YiwmOgWlyhKtkfiitnm2n",
+      "type": "compilation",
+      "typeSource": "https://open.spotify.com/album/0YiwmOgWlyhKtkfiitnm2n",
+      "full": false,
+      "catalogCount": 12,
+      "catalogCountSource": "https://open.spotify.com/album/0YiwmOgWlyhKtkfiitnm2n",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "sourceMotherEdition": true,
+      "routeId": "e41bf17359bd62a50d6a4",
+      "tracks": [
+        {
+          "title": "Like a King (Feat. SUPERBEE, myunDo) (Prod. Dok2)",
+          "credit": "JINJIN (ASTRO), SUPERBEE, myunDo",
+          "disc": 1,
+          "number": 8,
+          "url": "https://open.spotify.com/track/1P2XFmkY0q11QTJXgZ6wZ1",
+          "routeId": "t3332f806c5a52296d14a",
+          "participationSource": "https://open.spotify.com/album/0YiwmOgWlyhKtkfiitnm2n"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "fullEditionLink": {
+        "artist": "source-edition-a9c04a6c22faed",
+        "routeId": "e28c3f85807756dd29960",
+        "title": "FM201.8",
+        "source": "https://open.spotify.com/album/0YiwmOgWlyhKtkfiitnm2n",
+        "catalogCount": 12
       }
     }
   ],

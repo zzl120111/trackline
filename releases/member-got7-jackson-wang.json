@@ -102,7 +102,18 @@
           "number": 2,
           "url": "https://open.spotify.com/track/7A59K8ls5gFFplLDQRAs6R",
           "durationMs": 213897,
-          "routeId": "tfba59a5cb1a5441a68c1"
+          "routeId": "tfba59a5cb1a5441a68c1",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/7A59K8ls5gFFplLDQRAs6R",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/7A59K8ls5gFFplLDQRAs6R",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "cover": {
@@ -314,7 +325,12 @@
           "url": "https://music.apple.com/us/album/papillon-postlude-from-the-rookies-boytoy-remix/1471518214?i=1471518215&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t5b75059ec6b8210eab29"
+          "routeId": "t5b75059ec6b8210eab29",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/papillon-postlude-from-the-rookies-boytoy-remix/1471518214?i=1471518215&uo=4",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -521,7 +537,12 @@
           "url": "https://music.apple.com/us/album/100-ways-mk-remix/1724850865?i=1724850875&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "teb739e21f52ebdd7897a"
+          "routeId": "teb739e21f52ebdd7897a",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/100-ways-mk-remix/1724850865?i=1724850875&uo=4",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -640,6 +661,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/alone-instrumental/1551265585?i=1551265587&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/alone-instrumental/1551265585?i=1551265587&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -1265,7 +1291,12 @@
           "url": "https://music.apple.com/us/album/gbad-number-i-remix/1807584832?i=1807584834&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "teb9813c17b6953e45618"
+          "routeId": "teb9813c17b6953e45618",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/gbad-number-i-remix/1807584832?i=1807584834&uo=4",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -1300,7 +1331,12 @@
           "url": "https://music.apple.com/us/album/gbad-jasontheween-remix/1808956109?i=1808956123&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t3eda6fe484ac066d755b"
+          "routeId": "t3eda6fe484ac066d755b",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/gbad-jasontheween-remix/1808956109?i=1808956123&uo=4",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -1335,7 +1371,12 @@
           "url": "https://music.apple.com/us/album/gbad-remix-feat-bia-milli-youha/1810324509?i=1810324883&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t8c870c40c46baa19cafa"
+          "routeId": "t8c870c40c46baa19cafa",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/gbad-remix-feat-bia-milli-youha/1810324509?i=1810324883&uo=4",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -1575,6 +1616,90 @@
       "routeId": "e1a0c2cc5526e161825d9",
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/thank-you-single/6810476243?uo=4"
+    },
+    {
+      "title": "9801",
+      "type": "ep",
+      "date": "2019-03-11",
+      "credit": "WOOSEOK X KUANLIN",
+      "source": "https://open.spotify.com/album/6D0HymgEztCw2Lk1jXoqbX",
+      "typeSource": "https://open.spotify.com/album/6D0HymgEztCw2Lk1jXoqbX",
+      "full": false,
+      "catalogCount": 5,
+      "catalogCountSource": "https://open.spotify.com/album/6D0HymgEztCw2Lk1jXoqbX",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "sourceMotherEdition": true,
+      "tracks": [
+        {
+          "title": "Hypey (feat. Jackson Wang)",
+          "credit": "LAI KUANLIN, Jackson Wang",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/6An0n5gdTN7MB9RVBNKRFa",
+          "routeId": "tc8d918336a237e7ab800",
+          "participationSource": "https://open.spotify.com/album/6D0HymgEztCw2Lk1jXoqbX"
+        }
+      ],
+      "routeId": "eb52796af2b6633ae75c4",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27372d9e75163cf1ee3d25aa6a7",
+        "source": "https://open.spotify.com/album/6D0HymgEztCw2Lk1jXoqbX",
+        "w": 640,
+        "h": 640,
+        "title": "9801",
+        "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-529c923667b8dd",
+        "routeId": "e0207a56c82d25d91c069",
+        "title": "9801",
+        "source": "https://open.spotify.com/album/6D0HymgEztCw2Lk1jXoqbX",
+        "catalogCount": 5
+      }
+    },
+    {
+      "title": "Feeling Lucky",
+      "type": "single",
+      "date": "2024-04-26",
+      "credit": "BIBI & Jackson Wang",
+      "source": "https://music.apple.com/us/album/feeling-lucky-single/1742639777?uo=4",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Feeling Lucky",
+          "credit": "BIBI & Jackson Wang",
+          "url": "https://music.apple.com/us/album/feeling-lucky/1742639777?i=1742639970&uo=4",
+          "disc": 1,
+          "number": 1,
+          "routeId": "t0e24268423ac83bfcf21",
+          "participationSource": "https://music.apple.com/us/album/feeling-lucky-single/1742639777?uo=4"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2024 88rising Records LLC",
+        "source": "https://music.apple.com/us/album/feeling-lucky-single/1742639777?uo=4"
+      },
+      "typeSource": "https://music.apple.com/us/album/feeling-lucky-single/1742639777?uo=4",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/02/15/020215a9-d1be-2459-c156-02327a8805d6/198391853647.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/feeling-lucky-single/1742639777?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "Feeling Lucky"
+      },
+      "routeId": "e591315dd09e3b443ac52",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/feeling-lucky-single/1742639777?uo=4",
+      "fullEditionLink": {
+        "artist": "bibi",
+        "routeId": "e56e839cc5be33079ff7e",
+        "title": "Feeling Lucky",
+        "source": "https://music.apple.com/us/album/feeling-lucky-single/1742639777?uo=4",
+        "catalogCount": 1
+      }
     }
   ],
   "routeHistory": []

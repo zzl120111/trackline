@@ -33,7 +33,18 @@
           "disc": 1,
           "number": 3,
           "url": "https://music.bugs.co.kr/album/360385",
-          "routeId": "t7b5e845f519990c52614"
+          "routeId": "t7b5e845f519990c52614",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/360385",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/360385",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "Tears fallin' (Guitar ver.) (Inst.)",
@@ -41,13 +52,344 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.bugs.co.kr/album/360385",
-          "routeId": "t22c43efb038492d4f3b8"
+          "routeId": "t22c43efb038492d4f3b8",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/360385",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/360385",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "e0fa749a598c97e88f6c2",
       "catalogCount": 4,
       "catalogCountSource": "https://music.bugs.co.kr/album/360385",
       "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+    },
+    {
+      "title": "BLOODY - Single",
+      "date": "2023-11-23",
+      "type": "single",
+      "credit": "KIM BOA",
+      "source": "https://music.apple.com/us/album/bloody-single/1717565147?uo=4",
+      "typeSource": "https://music.apple.com/us/album/bloody-single/1717565147?uo=4",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/bloody-single/1717565147?uo=4",
+      "editionNote": "Apple Music确切发行ID及曲数、曲序一致；Spotify艺人目录或原发行身份交叉识别。非全生涯。",
+      "routeId": "e9258388b8d2ce0accc99",
+      "tracks": [
+        {
+          "title": "Not Alright",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/not-alright/1717565147?i=1717565150&uo=4",
+          "trackId": 1717565150,
+          "participationSource": "https://music.apple.com/us/album/bloody-single/1717565147?uo=4",
+          "routeId": "t6c5aef69711b5f511901"
+        },
+        {
+          "title": "BLOODY (feat. Microdot)",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/bloody-feat-microdot/1717565147?i=1717565155&uo=4",
+          "trackId": 1717565155,
+          "participationSource": "https://music.apple.com/us/album/bloody-single/1717565147?uo=4",
+          "routeId": "tfe1a7e454bf0085003a1"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2023 KIMBOA",
+        "source": "https://music.apple.com/us/album/bloody-single/1717565147?uo=4"
+      },
+      "identitySource": "https://open.spotify.com/artist/6NJTdlLzuPZJg22hL0ku1p"
+    },
+    {
+      "title": "Trick - Single",
+      "date": "2024-08-11",
+      "type": "single",
+      "credit": "KIM BOA",
+      "source": "https://music.apple.com/us/album/trick-single/1761319407?uo=4",
+      "typeSource": "https://music.apple.com/us/album/trick-single/1761319407?uo=4",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/trick-single/1761319407?uo=4",
+      "editionNote": "Apple Music确切发行ID及曲数、曲序一致；Spotify艺人目录或原发行身份交叉识别。非全生涯。",
+      "routeId": "e760da237c54c62c50617",
+      "tracks": [
+        {
+          "title": "Trick",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/trick/1761319407?i=1761319410&uo=4",
+          "trackId": 1761319410,
+          "participationSource": "https://music.apple.com/us/album/trick-single/1761319407?uo=4",
+          "routeId": "t55162b9e6cc4c6f54b8e"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2024 KIMBOA",
+        "source": "https://music.apple.com/us/album/trick-single/1761319407?uo=4"
+      },
+      "identitySource": "https://open.spotify.com/artist/6NJTdlLzuPZJg22hL0ku1p"
+    },
+    {
+      "title": "러브포텐 - 순정의 시대 (Original Television Soundtrack), Pt. 2 - 가슴이 말해도 - Single",
+      "date": "2013-11-28",
+      "type": "ost",
+      "credit": "KIM BOA",
+      "source": "https://music.apple.com/us/album/%EB%9F%AC%EB%B8%8C%ED%8F%AC%ED%85%90-%EC%88%9C%EC%A0%95%EC%9D%98-%EC%8B%9C%EB%8C%80-original-television-soundtrack-pt-2-%EA%B0%80%EC%8A%B4%EC%9D%B4/768468962?uo=4",
+      "typeSource": "https://music.apple.com/us/album/%EB%9F%AC%EB%B8%8C%ED%8F%AC%ED%85%90-%EC%88%9C%EC%A0%95%EC%9D%98-%EC%8B%9C%EB%8C%80-original-television-soundtrack-pt-2-%EA%B0%80%EC%8A%B4%EC%9D%B4/768468962?uo=4",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/%EB%9F%AC%EB%B8%8C%ED%8F%AC%ED%85%90-%EC%88%9C%EC%A0%95%EC%9D%98-%EC%8B%9C%EB%8C%80-original-television-soundtrack-pt-2-%EA%B0%80%EC%8A%B4%EC%9D%B4/768468962?uo=4",
+      "editionNote": "Apple Music确切发行ID及曲数、曲序一致；Spotify艺人目录或原发行身份交叉识别。非全生涯。",
+      "routeId": "e00a920c6baf4f75a899d",
+      "tracks": [
+        {
+          "title": "In My Heart",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/in-my-heart/768468962?i=768468965&uo=4",
+          "trackId": 768468965,
+          "participationSource": "https://music.apple.com/us/album/%EB%9F%AC%EB%B8%8C%ED%8F%AC%ED%85%90-%EC%88%9C%EC%A0%95%EC%9D%98-%EC%8B%9C%EB%8C%80-original-television-soundtrack-pt-2-%EA%B0%80%EC%8A%B4%EC%9D%B4/768468962?uo=4",
+          "routeId": "tdf4439c9466756c9ebd5"
+        },
+        {
+          "title": "In My Heart (Instrumental)",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/in-my-heart-instrumental/768468962?i=768468966&uo=4",
+          "trackId": 768468966,
+          "participationSource": "https://music.apple.com/us/album/%EB%9F%AC%EB%B8%8C%ED%8F%AC%ED%85%90-%EC%88%9C%EC%A0%95%EC%9D%98-%EC%8B%9C%EB%8C%80-original-television-soundtrack-pt-2-%EA%B0%80%EC%8A%B4%EC%9D%B4/768468962?uo=4",
+          "routeId": "t0bcbddb183e2d87449ec"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2013 (주)마틴카일",
+        "source": "https://music.apple.com/us/album/%EB%9F%AC%EB%B8%8C%ED%8F%AC%ED%85%90-%EC%88%9C%EC%A0%95%EC%9D%98-%EC%8B%9C%EB%8C%80-original-television-soundtrack-pt-2-%EA%B0%80%EC%8A%B4%EC%9D%B4/768468962?uo=4"
+      },
+      "identitySource": "https://open.spotify.com/artist/6NJTdlLzuPZJg22hL0ku1p"
+    },
+    {
+      "title": "FAKE LOVE - Single",
+      "date": "2025-10-31",
+      "type": "single",
+      "credit": "KIM BOA",
+      "source": "https://music.apple.com/us/album/fake-love-single/1849346705?uo=4",
+      "typeSource": "https://music.apple.com/us/album/fake-love-single/1849346705?uo=4",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/fake-love-single/1849346705?uo=4",
+      "editionNote": "Apple Music确切发行ID及曲数、曲序一致；Spotify艺人目录或原发行身份交叉识别。非全生涯。",
+      "routeId": "ecc7f20ddb2863a7c53cf",
+      "tracks": [
+        {
+          "title": "FAKE LOVE",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/fake-love/1849346705?i=1849346706&uo=4",
+          "trackId": 1849346706,
+          "participationSource": "https://music.apple.com/us/album/fake-love-single/1849346705?uo=4",
+          "routeId": "t30773e5dad53b229dd5b"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2025 KIMBOA",
+        "source": "https://music.apple.com/us/album/fake-love-single/1849346705?uo=4"
+      },
+      "identitySource": "https://open.spotify.com/artist/6NJTdlLzuPZJg22hL0ku1p"
+    },
+    {
+      "title": "BLOSSOM - Single",
+      "date": "2024-05-18",
+      "type": "single",
+      "credit": "KIM BOA",
+      "source": "https://music.apple.com/us/album/blossom-single/1746229937?uo=4",
+      "typeSource": "https://music.apple.com/us/album/blossom-single/1746229937?uo=4",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/blossom-single/1746229937?uo=4",
+      "editionNote": "Apple Music确切发行ID及曲数、曲序一致；Spotify艺人目录或原发行身份交叉识别。非全生涯。",
+      "routeId": "e5a495a55e5196a8ea347",
+      "tracks": [
+        {
+          "title": "BLOSSOM",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/blossom/1746229937?i=1746230153&uo=4",
+          "trackId": 1746230153,
+          "participationSource": "https://music.apple.com/us/album/blossom-single/1746229937?uo=4",
+          "routeId": "t7ab387a05bcee6f36f82"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2024 KIMBOA",
+        "source": "https://music.apple.com/us/album/blossom-single/1746229937?uo=4"
+      },
+      "identitySource": "https://open.spotify.com/artist/6NJTdlLzuPZJg22hL0ku1p"
+    },
+    {
+      "title": "Work Later Drink Now, Pt. 4 (Original Soundtrack) - Single",
+      "date": "2021-11-12",
+      "type": "ost",
+      "credit": "KIM BOA",
+      "source": "https://music.apple.com/us/album/work-later-drink-now-pt-4-original-soundtrack-single/1594541701?uo=4",
+      "typeSource": "https://music.apple.com/us/album/work-later-drink-now-pt-4-original-soundtrack-single/1594541701?uo=4",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/work-later-drink-now-pt-4-original-soundtrack-single/1594541701?uo=4",
+      "editionNote": "Apple Music确切发行ID及曲数、曲序一致；Spotify艺人目录或原发行身份交叉识别。非全生涯。",
+      "routeId": "ed7ea1e3ef4df1031e7f5",
+      "tracks": [
+        {
+          "title": "Drink",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/drink/1594541701?i=1594541703&uo=4",
+          "trackId": 1594541703,
+          "participationSource": "https://music.apple.com/us/album/work-later-drink-now-pt-4-original-soundtrack-single/1594541701?uo=4",
+          "routeId": "t4397d1006aee58f97cd6"
+        },
+        {
+          "title": "Drink (Instrumental)",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/drink-instrumental/1594541701?i=1594541826&uo=4",
+          "trackId": 1594541826,
+          "participationSource": "https://music.apple.com/us/album/work-later-drink-now-pt-4-original-soundtrack-single/1594541701?uo=4",
+          "routeId": "t654c14b1fe3e92584a7a"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2021 STONE MUSIC, BON FACTORY",
+        "source": "https://music.apple.com/us/album/work-later-drink-now-pt-4-original-soundtrack-single/1594541701?uo=4"
+      },
+      "identitySource": "https://open.spotify.com/artist/6NJTdlLzuPZJg22hL0ku1p"
+    },
+    {
+      "title": "Love Around Me - Single",
+      "date": "2024-03-02",
+      "type": "single",
+      "credit": "KIM BOA",
+      "source": "https://music.apple.com/us/album/love-around-me-single/1732647148?uo=4",
+      "typeSource": "https://music.apple.com/us/album/love-around-me-single/1732647148?uo=4",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/love-around-me-single/1732647148?uo=4",
+      "editionNote": "Apple Music确切发行ID及曲数、曲序一致；Spotify艺人目录或原发行身份交叉识别。非全生涯。",
+      "routeId": "e4e03d346795da536d304",
+      "tracks": [
+        {
+          "title": "Love Around Me",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/love-around-me/1732647148?i=1732647152&uo=4",
+          "trackId": 1732647152,
+          "participationSource": "https://music.apple.com/us/album/love-around-me-single/1732647148?uo=4",
+          "routeId": "t6891b92f79cdfe42da51"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2024 KIMBOA",
+        "source": "https://music.apple.com/us/album/love-around-me-single/1732647148?uo=4"
+      },
+      "identitySource": "https://open.spotify.com/artist/6NJTdlLzuPZJg22hL0ku1p"
+    },
+    {
+      "title": "Write & Draw - Single",
+      "date": "2023-07-07",
+      "type": "single",
+      "credit": "KIM BOA",
+      "source": "https://music.apple.com/us/album/write-draw-single/1695049389?uo=4",
+      "typeSource": "https://music.apple.com/us/album/write-draw-single/1695049389?uo=4",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/write-draw-single/1695049389?uo=4",
+      "editionNote": "Apple Music确切发行ID及曲数、曲序一致；Spotify艺人目录或原发行身份交叉识别。非全生涯。",
+      "routeId": "ebdb7c398e0203b223dc7",
+      "tracks": [
+        {
+          "title": "Write & Draw",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/write-draw/1695049389?i=1695049390&uo=4",
+          "trackId": 1695049390,
+          "participationSource": "https://music.apple.com/us/album/write-draw-single/1695049389?uo=4",
+          "routeId": "t7b96836e646ea3a32ee1"
+        },
+        {
+          "title": "Write & Draw (Instrumental)",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/write-draw-instrumental/1695049389?i=1695049391&uo=4",
+          "trackId": 1695049391,
+          "participationSource": "https://music.apple.com/us/album/write-draw-single/1695049389?uo=4",
+          "routeId": "tee328904acb03ff9a38c"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2023 RBW Inc. under licence to Genie Music Corporation",
+        "source": "https://music.apple.com/us/album/write-draw-single/1695049389?uo=4"
+      },
+      "identitySource": "https://open.spotify.com/artist/6NJTdlLzuPZJg22hL0ku1p"
+    },
+    {
+      "title": "Becoming Witch, Pt. 1 - Single",
+      "date": "2022-06-25",
+      "type": "single",
+      "credit": "KIM BOA",
+      "source": "https://music.apple.com/us/album/becoming-witch-pt-1-single/1747284054?uo=4",
+      "typeSource": "https://music.apple.com/us/album/becoming-witch-pt-1-single/1747284054?uo=4",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/becoming-witch-pt-1-single/1747284054?uo=4",
+      "editionNote": "Apple Music确切发行ID及曲数、曲序一致；Spotify艺人目录或原发行身份交叉识别。非全生涯。",
+      "routeId": "e394d09b28920674049ff",
+      "tracks": [
+        {
+          "title": "Shut Up",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/shut-up/1747284054?i=1747284055&uo=4",
+          "trackId": 1747284055,
+          "participationSource": "https://music.apple.com/us/album/becoming-witch-pt-1-single/1747284054?uo=4",
+          "routeId": "t8bf95da0dc694b87e1fa"
+        },
+        {
+          "title": "Shut Up (Instrumental)",
+          "credit": "KIM BOA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/shut-up-instrumental/1747284054?i=1747284056&uo=4",
+          "trackId": 1747284056,
+          "participationSource": "https://music.apple.com/us/album/becoming-witch-pt-1-single/1747284054?uo=4",
+          "routeId": "tdcab701b2fa03e339f7a"
+        }
+      ],
+      "rights": {
+        "name": "℗ 2022 BEAT SOMEONE",
+        "source": "https://music.apple.com/us/album/becoming-witch-pt-1-single/1747284054?uo=4"
+      },
+      "identitySource": "https://open.spotify.com/artist/6NJTdlLzuPZJg22hL0ku1p"
     }
   ],
   "routeHistory": []

@@ -791,7 +791,15 @@
           "routeId": "t96ba598767e6305002b4",
           "alternateSources": [
             "https://open.spotify.com/album/19KDwNLVvpVuUP2Nx6f1V3"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://open.spotify.com/track/0NnNLXW9HOoEyuBVw5yRC3",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "additionalSource": "https://fncent.com/nflying/",
@@ -832,7 +840,18 @@
           "number": 2,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/%EC%98%88%EC%81%98%EB%8B%A4-%EC%98%88%EB%BB%90-instrumental/1702993070",
-          "routeId": "t7d18533824d5a2213bc1"
+          "routeId": "t7d18533824d5a2213bc1",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/%EC%98%88%EC%81%98%EB%8B%A4-%EC%98%88%EB%BB%90-instrumental/1702993070",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/%EC%98%88%EC%81%98%EB%8B%A4-%EC%98%88%EB%BB%90-instrumental/1702993070",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -1028,7 +1047,18 @@
           "number": 2,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/let-me-show-you-instrumental/1697268707",
-          "routeId": "ta7326c6d691d1a44b0dd"
+          "routeId": "ta7326c6d691d1a44b0dd",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/let-me-show-you-instrumental/1697268707",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/let-me-show-you-instrumental/1697268707",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -1078,7 +1108,18 @@
           "routeId": "t930732b8bb8ec5443d99",
           "alternateSources": [
             "https://open.spotify.com/album/4o0UiyNaTW4GpauaP16DwV"
-          ]
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6r4HeUGuWqAXU4C9D7cqEx",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6r4HeUGuWqAXU4C9D7cqEx",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "additionalSource": "https://fncent.com/nflying/",
@@ -1358,7 +1399,15 @@
           "routeId": "tbc7def4a4b7e9b71321b",
           "alternateSources": [
             "https://open.spotify.com/album/1GA2xcH4AezOIXAK3zKnAg"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/4rPpziQ4Es24fNAQkLTezP",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Songbird",
@@ -1608,7 +1657,18 @@
           "number": 3,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/dont-cry-instrumental/1649550070",
-          "routeId": "t5d0058e309938775a60a"
+          "routeId": "t5d0058e309938775a60a",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/dont-cry-instrumental/1649550070",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/dont-cry-instrumental/1649550070",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "칵테일 사랑 (Instrumental)",
@@ -1616,7 +1676,18 @@
           "number": 4,
           "credit": "GFRIEND",
           "url": "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91-instrumental/1649550070",
-          "routeId": "t69d82cec9574bc282c45"
+          "routeId": "t69d82cec9574bc282c45",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91-instrumental/1649550070",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91-instrumental/1649550070",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "同一发行ID完整母版索引；本艺人实际参与曲位：1、3。其余曲位原署名与原有路由均保留，不计为本艺人独立录音。",
@@ -2333,7 +2404,18 @@
           "number": 2,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/from-you-instrumental/1861044738",
-          "routeId": "t7493fbe63eefc5d9d325"
+          "routeId": "t7493fbe63eefc5d9d325",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/from-you-instrumental/1861044738",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/from-you-instrumental/1861044738",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -2376,7 +2458,18 @@
           "number": 2,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/ill-find-you-instrumental/1547926464",
-          "routeId": "t7fe01b754d42c559f161"
+          "routeId": "t7fe01b754d42c559f161",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/ill-find-you-instrumental/1547926464",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/ill-find-you-instrumental/1547926464",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -2572,7 +2665,15 @@
           "number": 2,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/chance-japanese-version/1581069103",
-          "routeId": "t77e791bb553d8ab73f74"
+          "routeId": "t77e791bb553d8ab73f74",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/chance-japanese-version/1581069103",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Chance (Instrumental)",
@@ -2580,7 +2681,18 @@
           "number": 3,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/chance-instrumental/1581069103",
-          "routeId": "t13e293b38260ab0af8b6"
+          "routeId": "t13e293b38260ab0af8b6",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/chance-instrumental/1581069103",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/chance-instrumental/1581069103",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -2755,7 +2867,18 @@
           "number": 2,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/crazy-for-you-ditto-original-soundtrack-instrumental/1648226609",
-          "routeId": "t1a5476c336e78d69b787"
+          "routeId": "t1a5476c336e78d69b787",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/crazy-for-you-ditto-original-soundtrack-instrumental/1648226609",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/crazy-for-you-ditto-original-soundtrack-instrumental/1648226609",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -2873,7 +2996,18 @@
           "number": 2,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/wonderful-night-instrumental/1860110927",
-          "routeId": "t427f7f26d5e1a53556cb"
+          "routeId": "t427f7f26d5e1a53556cb",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/wonderful-night-instrumental/1860110927",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/wonderful-night-instrumental/1860110927",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -2960,7 +3094,18 @@
           "number": 2,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/lover-instrumental/1694452441",
-          "routeId": "tc4e2ed6503df96fb5970"
+          "routeId": "tc4e2ed6503df96fb5970",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/lover-instrumental/1694452441",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/lover-instrumental/1694452441",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -3004,7 +3149,18 @@
           "number": 2,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/star-instrumental/1739770372",
-          "routeId": "t9a4c3dc99a909735ca70"
+          "routeId": "t9a4c3dc99a909735ca70",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/star-instrumental/1739770372",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/star-instrumental/1739770372",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -3076,15 +3232,24 @@
           "number": 1,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/songbird-korean-version/6809738908",
-          "routeId": "t1dcfb9d2e8f054cfce98"
+          "routeId": "t1dcfb9d2e8f054cfce98",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/songbird-korean-version/6809738908",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Everlasting",
           "disc": 1,
           "number": 2,
           "credit": "N.Flying",
-          "url": "https://music.apple.com/us/album/everlasting/6809738908",
-          "routeId": "t4368a5ef425be4e61ed9"
+          "url": "https://music.apple.com/us/album/everlasting/6809738908?i=6809738910&uo=4",
+          "routeId": "t4368a5ef425be4e61ed9",
+          "trackSourceEvidence": "https://music.apple.com/us/album/everlasting/6809738908?i=6809738910&uo=4"
         },
         {
           "title": "Rise Again",
@@ -3164,7 +3329,15 @@
           "number": 12,
           "credit": "N.Flying",
           "url": "https://music.apple.com/us/album/stand-by-me-korean-version/6809738908",
-          "routeId": "t3d3ef50756700b7ef485"
+          "routeId": "t3d3ef50756700b7ef485",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/stand-by-me-korean-version/6809738908",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",

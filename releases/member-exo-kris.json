@@ -240,7 +240,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1326374931",
-          "routeId": "t2c20f3d6b0f27fd2e069"
+          "routeId": "t2c20f3d6b0f27fd2e069",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1326374931",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -276,7 +281,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/1326368937",
-          "routeId": "t7eb42a31f5961a90650c"
+          "routeId": "t7eb42a31f5961a90650c",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/1326368937",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "rights": {
@@ -474,7 +484,15 @@
           "number": 11,
           "url": "https://open.spotify.com/track/1dd75F19ROV7No3LDsGY0R",
           "routeId": "t5af71e1924dfafcb8c2f",
-          "trackSource": "https://open.spotify.com/album/6w5zZMxmvsqAED65Lx42lS"
+          "trackSource": "https://open.spotify.com/album/6w5zZMxmvsqAED65Lx42lS",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/1dd75F19ROV7No3LDsGY0R",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Deserve (feat. Travis Scott)",
@@ -501,7 +519,15 @@
           "number": 14,
           "url": "https://open.spotify.com/track/3HDv44gdKIVyrfmVdvTe2V",
           "routeId": "t5c720bb31c0d9463ed2e",
-          "trackSource": "https://open.spotify.com/album/6w5zZMxmvsqAED65Lx42lS"
+          "trackSource": "https://open.spotify.com/album/6w5zZMxmvsqAED65Lx42lS",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://open.spotify.com/track/3HDv44gdKIVyrfmVdvTe2V",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "editionNote": "Spotify原版嵌入公开元数据完整显示1-14位，包含重复名Tough Pill第4/13位；美国Apple同名版仅13首且缺第10位Like That，区别保留，不强行合并。",

@@ -64,7 +64,18 @@
           "title": "Greetings - Instrumental",
           "credit": "TAEIL, JIWOO",
           "url": "https://open.spotify.com/track/1mYxXyjdWRz7W4pBO9X4hn",
-          "routeId": "t9ec8ba44530b1c7c2f74"
+          "routeId": "t9ec8ba44530b1c7c2f74",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1mYxXyjdWRz7W4pBO9X4hn",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1mYxXyjdWRz7W4pBO9X4hn",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "正式重制《안부》，出处 https://music.bugs.co.kr/album/20451577。",
@@ -172,6 +183,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/home-sweet-home-instrumental/1874144593?i=1874144598&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/home-sweet-home-instrumental/1874144593?i=1874144598&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -277,6 +293,40 @@
         "title": "'Where to Now? : Nowhere'",
         "catalogCount": 10,
         "source": "https://music.apple.com/jp/album/where-to-now-nowhere/6797413944"
+      }
+    },
+    {
+      "title": "GOOD GIRL FINAL",
+      "date": "2020-07-03",
+      "credit": "Various Artists",
+      "source": "https://music.bugs.co.kr/album/20335451",
+      "type": "compilation",
+      "typeSource": "https://music.bugs.co.kr/album/20335451",
+      "full": false,
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20335451",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "sourceMotherEdition": true,
+      "routeId": "e218554dcc028a428cbaa",
+      "tracks": [
+        {
+          "title": "Wet",
+          "credit": "전지우",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.bugs.co.kr/track/31959820",
+          "routeId": "ta9d189e6c1c32989efc4",
+          "participationSource": "https://music.bugs.co.kr/album/20335451"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "creditEvidenceLine": "L85: 아티스트  | Various Artists",
+      "fullEditionLink": {
+        "artist": "source-edition-2b6844bff6ec3a",
+        "routeId": "efebf3b73836b23b48645",
+        "title": "GOOD GIRL FINAL",
+        "source": "https://music.bugs.co.kr/album/20335451",
+        "catalogCount": 6
       }
     }
   ],

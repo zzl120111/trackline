@@ -114,7 +114,12 @@
           "url": "https://open.spotify.com/track/65pbvsULy9sfrcP9cYocA0",
           "disc": 1,
           "number": 2,
-          "routeId": "t345e1522925d606499e0"
+          "routeId": "t345e1522925d606499e0",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20043120",
+            "note": "本曲既有来源证据已明确认定主打：发行方对相同发行原曲位的明确说明：主打被发行方定为舞曲。"
+          }
         },
         {
           "title": "Growing Pains",
@@ -781,6 +786,12 @@
             "alternateTrackUrl": "https://open.spotify.com/track/4hXbAFIP5SRWM2Csfd9rbt"
           }
         ]
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20215258",
+        "routeId": "ea7eb3e588fc07972bc52",
+        "source": "https://music.bugs.co.kr/album/20215258",
+        "catalogCount": 12
       }
     },
     {
@@ -1217,7 +1228,18 @@
           "url": "https://open.spotify.com/track/0zCYYPbtm9r7uvbUu26CX1",
           "disc": 1,
           "number": 2,
-          "routeId": "t86c72e90631365681d4b"
+          "routeId": "t86c72e90631365681d4b",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0zCYYPbtm9r7uvbUu26CX1",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0zCYYPbtm9r7uvbUu26CX1",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "cover": {
@@ -1700,7 +1722,18 @@
           "url": "https://open.spotify.com/track/0qBbwJGRLBA4LLqbChQyao",
           "disc": 1,
           "number": 2,
-          "routeId": "te8596d8b0f5344a8e1ab"
+          "routeId": "te8596d8b0f5344a8e1ab",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0qBbwJGRLBA4LLqbChQyao",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0qBbwJGRLBA4LLqbChQyao",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "cover": {

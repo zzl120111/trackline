@@ -26,7 +26,18 @@
           "title": "얼마나 더 (inst.)",
           "credit": "박나래",
           "url": "https://music.bugs.co.kr/track/3858303",
-          "routeId": "tbd5606cd17bc5886b128"
+          "routeId": "tbd5606cd17bc5886b128",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/3858303",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/3858303",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Bugs发行ID、类型字段及原曲位核实；完整该音频发行版 原始类型：OST",
@@ -65,7 +76,18 @@
           "title": "겨울 탓 (Winter Again) (Inst.)",
           "credit": "Park Narae, GIRYEON",
           "url": "https://music.bugs.co.kr/track/31360254",
-          "routeId": "t29cd64bc7227919add59"
+          "routeId": "t29cd64bc7227919add59",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/track/31360254",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/31360254",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "Bugs发行ID、类型字段及原曲位核实；完整该音频发行版 原始类型：싱글",
@@ -148,6 +170,39 @@
         "source": "https://music.bugs.co.kr/album/395502",
         "catalogCount": 2,
         "title": "쌍방과실"
+      }
+    },
+    {
+      "title": "Love - 슈퍼스타 K Top10",
+      "date": "2009-12-18",
+      "credit": "Various Artists",
+      "source": "https://music.bugs.co.kr/album/211424",
+      "type": "compilation",
+      "typeSource": "https://music.bugs.co.kr/album/211424",
+      "full": false,
+      "catalogCount": 11,
+      "catalogCountSource": "https://music.bugs.co.kr/album/211424",
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "sourceMotherEdition": true,
+      "routeId": "e0c44bee39e581859cfbd",
+      "tracks": [
+        {
+          "title": "늦은 후회",
+          "credit": "박나래",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.bugs.co.kr/track/1873491",
+          "routeId": "t5f18ae00e5aa234118bb",
+          "participationSource": "https://music.bugs.co.kr/album/211424"
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "fullEditionLink": {
+        "artist": "source-edition-ae606d05564eca",
+        "routeId": "e6af4ad4b96c21a4dd28e",
+        "title": "Love - 슈퍼스타 K Top10",
+        "source": "https://music.bugs.co.kr/album/211424",
+        "catalogCount": 11
       }
     }
   ],

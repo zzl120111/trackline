@@ -267,7 +267,15 @@
           "disc": 1,
           "number": 8,
           "url": "https://open.spotify.com/track/3k8snFlP3dgFGhoND9uffz",
-          "routeId": "t3de02ca62bf212e46a0e"
+          "routeId": "t3de02ca62bf212e46a0e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://open.spotify.com/track/3k8snFlP3dgFGhoND9uffz",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "routeId": "e25f69a859386b2816053",
@@ -370,7 +378,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/15C5I2T5TQJh11PyNjoqgY",
-          "routeId": "t88cbb20e2f33de8502ce"
+          "routeId": "t88cbb20e2f33de8502ce",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/15C5I2T5TQJh11PyNjoqgY",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/15C5I2T5TQJh11PyNjoqgY",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "e01ceb42062c8a9014c25",
@@ -856,7 +875,18 @@
           "disc": 1,
           "number": 10,
           "url": "https://open.spotify.com/track/2pnAgKHKfP41On7XahyQgx",
-          "routeId": "tbf88e595ef5e5378a614"
+          "routeId": "tbf88e595ef5e5378a614",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2pnAgKHKfP41On7XahyQgx",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2pnAgKHKfP41On7XahyQgx",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "ead09f65c27a4fe87a9fa",
@@ -1108,6 +1138,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/the-fifth-season-ssfwl-instrumental/1733577334?i=1733577346&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/the-fifth-season-ssfwl-instrumental/1733577334?i=1733577346&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -1297,7 +1332,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/3UAlS1kAKEMrPrm71SdwP9",
-          "routeId": "t06a6365f77e6744dc7ea"
+          "routeId": "t06a6365f77e6744dc7ea",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3UAlS1kAKEMrPrm71SdwP9",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3UAlS1kAKEMrPrm71SdwP9",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "e37cbc71e89dfe0f8d9f9",
@@ -1568,6 +1614,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/supadupa-instrumental/1528113711?i=1528113714&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/supadupa-instrumental/1528113711?i=1528113714&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         },
         {
@@ -1582,6 +1633,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/bara-bam-instrumental/1528113711?i=1528113716&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/bara-bam-instrumental/1528113711?i=1528113716&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -1662,7 +1718,15 @@
           "number": 2,
           "credit": "OH MY GIRL & Keanu Silva",
           "url": "https://music.apple.com/us/album/rocket-ride-korean-version/1525727518",
-          "routeId": "tecf6fd6b0f6f2f8aa8bf"
+          "routeId": "tecf6fd6b0f6f2f8aa8bf",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.apple.com/us/album/rocket-ride-korean-version/1525727518",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -1830,6 +1894,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/nonstop-japanese-version-instrumental/1538736357?i=1538736365&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/nonstop-japanese-version-instrumental/1538736357?i=1538736365&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -1873,7 +1942,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/7fulJZTuq90wYveDA74asP",
-          "routeId": "taa00b1a1823d6f331b85"
+          "routeId": "taa00b1a1823d6f331b85",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/7fulJZTuq90wYveDA74asP",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/7fulJZTuq90wYveDA74asP",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "e7fac70c4fdcff9ff4b64",
@@ -1911,7 +1991,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/album/dun-dun-dance/1738879720?i=1738879851&uo=4",
-          "routeId": "td14599ebbe1f5e32a9eb"
+          "routeId": "td14599ebbe1f5e32a9eb",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/artist/detail.htm?artistId=857994",
+            "note": "本曲既有来源证据已明确认定主打：平台艺人介绍具体称该主打为dance-pop。"
+          }
         },
         {
           "title": "Dear you",
@@ -2224,6 +2309,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/real-love-instrumental/1738879835?i=1738879845&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/real-love-instrumental/1738879835?i=1738879845&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -2841,7 +2931,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/0hUDTjECEDZuknjMPfRgxL",
-          "routeId": "t311353d11f9eb4baef3f"
+          "routeId": "t311353d11f9eb4baef3f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0hUDTjECEDZuknjMPfRgxL",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0hUDTjECEDZuknjMPfRgxL",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "ebb49805b9d85116da349",
@@ -2885,7 +2986,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/6c68vhypCvz6n1YJTk0L6v",
-          "routeId": "t6eeeb0ad82a6e783e172"
+          "routeId": "t6eeeb0ad82a6e783e172",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6c68vhypCvz6n1YJTk0L6v",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6c68vhypCvz6n1YJTk0L6v",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "ecec1cc3bd3ee5e42be2a",

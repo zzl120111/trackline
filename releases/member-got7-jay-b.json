@@ -75,7 +75,18 @@
           "number": 10,
           "url": "https://open.spotify.com/track/6w2ttoIapUBv52GACHgqrg",
           "durationMs": 260866,
-          "routeId": "t91fada07475c6117809f"
+          "routeId": "t91fada07475c6117809f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6w2ttoIapUBv52GACHgqrg",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6w2ttoIapUBv52GACHgqrg",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "cover": {
@@ -135,7 +146,18 @@
           "disc": 1,
           "credit": "JJ Project (JAY B & Jinyoung)",
           "url": "https://music.apple.com/us/song/1697952474",
-          "routeId": "tf374b06866b39afb3261"
+          "routeId": "tf374b06866b39afb3261",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1697952474",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1697952474",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "分队/成员已证相关曲位，不是个人独唱。",
@@ -393,7 +415,18 @@
           "number": 2,
           "url": "https://open.spotify.com/track/7A59K8ls5gFFplLDQRAs6R",
           "durationMs": 213897,
-          "routeId": "t682dab0f7b571283f07c"
+          "routeId": "t682dab0f7b571283f07c",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/7A59K8ls5gFFplLDQRAs6R",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/7A59K8ls5gFFplLDQRAs6R",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "cover": {
@@ -619,6 +652,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/be-with-you-inst/1749451137?i=1749451139&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/be-with-you-inst/1749451137?i=1749451139&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -778,7 +816,18 @@
           "disc": 1,
           "credit": "Jus2 (JAY B & YUGYEOM)",
           "url": "https://music.apple.com/us/song/1658054715",
-          "routeId": "t8f73fa4f5f98ff046de0"
+          "routeId": "t8f73fa4f5f98ff046de0",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1658054715",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1658054715",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "分队/成员已证相关曲位，不是个人独唱。",
@@ -809,7 +858,15 @@
           "disc": 1,
           "credit": "Jus2 (JAY B & YUGYEOM)",
           "url": "https://music.apple.com/us/song/1538126609",
-          "routeId": "t5c9ca4011a629ff6968c"
+          "routeId": "t5c9ca4011a629ff6968c",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/song/1538126609",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Drunk on You (Japanese Version)",
@@ -817,7 +874,15 @@
           "disc": 1,
           "credit": "Jus2 (JAY B & YUGYEOM)",
           "url": "https://music.apple.com/us/song/1538126610",
-          "routeId": "t063ce13996d1ff80844e"
+          "routeId": "t063ce13996d1ff80844e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/song/1538126610",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Touch (Japanese Version)",
@@ -825,7 +890,15 @@
           "disc": 1,
           "credit": "Jus2 (JAY B & YUGYEOM)",
           "url": "https://music.apple.com/us/song/1538126612",
-          "routeId": "t6627f2f2f3e709099d56"
+          "routeId": "t6627f2f2f3e709099d56",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/song/1538126612",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Senses (Japanese Version)",
@@ -833,7 +906,15 @@
           "disc": 1,
           "credit": "Jus2 (JAY B & YUGYEOM)",
           "url": "https://music.apple.com/us/song/1538126613",
-          "routeId": "t2b1560dac1bf474123c8"
+          "routeId": "t2b1560dac1bf474123c8",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/song/1538126613",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Love Talk (Japanese Version)",
@@ -841,7 +922,15 @@
           "disc": 1,
           "credit": "Jus2 (JAY B & YUGYEOM)",
           "url": "https://music.apple.com/us/song/1538126614",
-          "routeId": "tc78422bea606c1efe88a"
+          "routeId": "tc78422bea606c1efe88a",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/song/1538126614",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Long Black (Japanese Version)",
@@ -849,7 +938,15 @@
           "disc": 1,
           "credit": "Jus2 (JAY B & YUGYEOM)",
           "url": "https://music.apple.com/us/song/1538126615",
-          "routeId": "t159109d76bc603b0efbf"
+          "routeId": "t159109d76bc603b0efbf",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/song/1538126615",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "Toiki",
@@ -1626,6 +1723,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/dive-into-you-instrumental/1616454469?i=1616454477&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/dive-into-you-instrumental/1616454469?i=1616454477&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -1675,6 +1777,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/rocking-chair-inst/6784138954?i=6784138957&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/rocking-chair-inst/6784138954?i=6784138957&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -1724,6 +1831,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/closer-instrumental/1644650752?i=1644650754&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/closer-instrumental/1644650752?i=1644650754&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -1773,6 +1885,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/closer-inst/6816911986?i=6816912085&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/closer-inst/6816911986?i=6816912085&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -2337,6 +2454,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/velvet-trigger-instrumental/1855812802?i=1855812807&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/velvet-trigger-instrumental/1855812802?i=1855812807&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -2603,7 +2725,18 @@
           "number": 2,
           "disc": 1,
           "url": "https://open.spotify.com/track/3QpFgY9mEA22dmQClsLncH",
-          "routeId": "t8325b4588a2f70639296"
+          "routeId": "t8325b4588a2f70639296",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3QpFgY9mEA22dmQClsLncH",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3QpFgY9mEA22dmQClsLncH",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "editionNote": "JAY B以个人艺名Def.发行；本人身份同一，未新建档案。",
@@ -2616,6 +2749,59 @@
         "h": 640,
         "title": "#2",
         "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+      }
+    },
+    {
+      "title": "Listen-Up EP.3",
+      "source": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM",
+      "date": "2022-08-13",
+      "credit": "Various Artists",
+      "type": "ep",
+      "dateEvidence": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM",
+      "positionEvidence": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM",
+      "typeSource": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM",
+      "catalogCount": 10,
+      "catalogCountSource": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM",
+      "sourceMotherEdition": true,
+      "full": false,
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "alternateEvidenceOnly": true,
+      "routeId": "e0933ee31d6db1f32686d",
+      "tracks": [
+        {
+          "title": "Lone Wolf (3:00 am)",
+          "credit": "Skinny Brown, Kim Seungmin, JAY B, BIG Naughty",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/74wfff3JO5sKYSPW9LMFbE",
+          "routeId": "t7f8d609e1d243e70cc61",
+          "participationSource": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM"
+        },
+        {
+          "title": "Lone Wolf (3:00 am) - Instrumental",
+          "credit": "Skinny Brown, Kim Seungmin, JAY B, BIG Naughty",
+          "disc": 1,
+          "number": 7,
+          "url": "https://open.spotify.com/track/5aIQp7EKALHTZkuz24p8Jq",
+          "routeId": "t6eda561733d4ab357c3c",
+          "participationSource": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM"
+        }
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e0e6a3c62dd69cbd04b3cd77",
+        "source": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM",
+        "title": "Listen to Listen-Up EP.3 - Compilation by Various Artists | Spotify",
+        "w": 640,
+        "h": 640,
+        "note": "发行官方页面原封面URL，实际下载解码核实尺寸；不以截图或上采样替代，页面显示来源引用。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-7ccd84ad0e9851",
+        "routeId": "e84077fa70b042354b563",
+        "title": "Listen-Up EP.3",
+        "source": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM",
+        "catalogCount": 10
       }
     }
   ],

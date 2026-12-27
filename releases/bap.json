@@ -822,6 +822,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/where-are-you-instrumental/1888275997?i=1888276009&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/where-are-you-instrumental/1888275997?i=1888276009&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -879,6 +884,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/%EC%96%B4%EB%94%94%EB%8B%88-%EB%AD%90%ED%95%98%EB%8B%88-instrumental/1695490127?i=1695490130&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/%EC%96%B4%EB%94%94%EB%8B%88-%EB%AD%90%ED%95%98%EB%8B%88-instrumental/1695490127?i=1695490130&uo=4",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
           }
         }
       ],
@@ -930,7 +940,18 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/5G3QeS7yUqua8gvCksf028",
-          "routeId": "t1d357e4bd48165fd70df"
+          "routeId": "t1d357e4bd48165fd70df",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/5G3QeS7yUqua8gvCksf028",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/5G3QeS7yUqua8gvCksf028",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "eeb2a7a53da08d2bc3fdc",
@@ -1266,7 +1287,15 @@
           "disc": 1,
           "number": 11,
           "url": "https://open.spotify.com/track/7JggBRuOxOaZ0yE8y9kdF5",
-          "routeId": "taa14f8146b57a529eba8"
+          "routeId": "taa14f8146b57a529eba8",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/7JggBRuOxOaZ0yE8y9kdF5",
+            "note": "对应来源的正式曲名明确标注此语言版本；不因艺人或平台地区推断。"
+          }
         },
         {
           "title": "SKYDIVE - Instrumental",
@@ -1274,7 +1303,18 @@
           "disc": 1,
           "number": 12,
           "url": "https://open.spotify.com/track/7iN3Znf10zj7XdFJDSq46Q",
-          "routeId": "t6afee17c75c1f39459c0"
+          "routeId": "t6afee17c75c1f39459c0",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/7iN3Znf10zj7XdFJDSq46Q",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/7iN3Znf10zj7XdFJDSq46Q",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         },
         {
           "title": "FERMATA - Instrumental",
@@ -1282,7 +1322,18 @@
           "disc": 1,
           "number": 13,
           "url": "https://open.spotify.com/track/0YqnsNNJQKZOXvdW1ZIVTf",
-          "routeId": "tcafed528c73059459b4f"
+          "routeId": "tcafed528c73059459b4f",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0YqnsNNJQKZOXvdW1ZIVTf",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0YqnsNNJQKZOXvdW1ZIVTf",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          }
         }
       ],
       "routeId": "ea51cec3cb57e55730c88",

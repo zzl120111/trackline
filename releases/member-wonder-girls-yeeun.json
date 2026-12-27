@@ -505,7 +505,12 @@
           "number": 2,
           "url": "https://open.spotify.com/track/625Oo21FSzq571ewMdXMoF",
           "credit": "HA:TFELT",
-          "routeId": "t3cc27882f36cf1321f04"
+          "routeId": "t3cc27882f36cf1321f04",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/625Oo21FSzq571ewMdXMoF",
+            "note": "已有精确平台发行曲位的正式标题明确标注混音版；不推断主打或普通收录。"
+          }
         }
       ],
       "editionNote": "Spotify此发行完整曲位已核；不代表整个生涯完整。",
@@ -755,6 +760,68 @@
         "h": 600,
         "title": "Cross Country (Original Television Soundtrack), Pt. 1 - Single",
         "note": "同一Apple发行ID、名称、署名及全部曲位完成核实；原图实际解码，Apple平台来源展示，后续优先更清晰Spotify同版。"
+      }
+    },
+    {
+      "title": "Wonder World [Korea 12-song Edition]",
+      "date": "2011-11-07",
+      "type": "album",
+      "source": "https://music.bugs.co.kr/album/312047",
+      "typeSource": "https://music.bugs.co.kr/album/312047",
+      "credit": "Wonder Girls",
+      "full": false,
+      "catalogCount": 12,
+      "catalogCountSource": "https://music.bugs.co.kr/album/312047",
+      "tracks": [
+        {
+          "title": "두고두고 (Do Go Do Go)",
+          "disc": 1,
+          "number": 8,
+          "credit": "SUNYE & HA:TFELT",
+          "url": "https://music.bugs.co.kr/album/312047",
+          "routeId": "tf8458692094d00202edc",
+          "participationSource": "https://music.bugs.co.kr/album/312047"
+        }
+      ],
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "routeId": "ee9049c71ddc7a828f73d",
+      "fullEditionLink": {
+        "artist": "wonder-girls",
+        "routeId": "e8adb43f80c4daa649324",
+        "title": "Wonder World [Korea 12-song Edition]",
+        "source": "https://music.bugs.co.kr/album/312047",
+        "catalogCount": 12
+      }
+    },
+    {
+      "title": "Wonder World [Taiwan Deluxe Edition]",
+      "date": "2011-12-30",
+      "type": "album",
+      "source": "https://www.ccr.com.tw/goods/223133",
+      "typeSource": "https://www.hitoradio.com/newweb/12989album",
+      "credit": "Wonder Girls",
+      "full": false,
+      "catalogCount": 13,
+      "catalogCountSource": "https://www.ccr.com.tw/goods/223133",
+      "tracks": [
+        {
+          "title": "두고두고 (Do Go Do Go)",
+          "disc": 1,
+          "number": 8,
+          "credit": "SUNYE & HA:TFELT",
+          "url": "https://www.ccr.com.tw/goods/223133",
+          "routeId": "t47b3c3603a5bfd8dc47b",
+          "participationSource": "https://www.ccr.com.tw/goods/223133"
+        }
+      ],
+      "editionNote": "已核母版中此成员明确具名参与的曲位；保留原发行曲数，非个人全生涯或独立独唱。",
+      "routeId": "e95e70a858911142512d9",
+      "fullEditionLink": {
+        "artist": "wonder-girls",
+        "routeId": "e60a39cbc9ebfef50a0e5",
+        "title": "Wonder World [Taiwan Deluxe Edition]",
+        "source": "https://www.ccr.com.tw/goods/223133",
+        "catalogCount": 13
       }
     }
   ],
