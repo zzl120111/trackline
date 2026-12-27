@@ -435,7 +435,18 @@
           "disc": 1,
           "number": 7,
           "url": "https://open.spotify.com/track/4cryLSXTUB6iu5pUEvJdpF",
-          "routeId": "t28b183694f75ab50fc41"
+          "routeId": "t28b183694f75ab50fc41",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4cryLSXTUB6iu5pUEvJdpF",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4cryLSXTUB6iu5pUEvJdpF",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/not-cute-anymore-holiday-remixes/1860814250",
@@ -594,7 +605,15 @@
           "number": 1,
           "url": "https://open.spotify.com/track/5WQXbjIEvVoLazCwTaaKE7",
           "routeId": "tfaf2e1b598e614cc1f7a",
-          "trackSource": "https://open.spotify.com/album/5zWqyu7P02AZnAtvKKYWlR"
+          "trackSource": "https://open.spotify.com/album/5zWqyu7P02AZnAtvKKYWlR",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/5WQXbjIEvVoLazCwTaaKE7",
+            "note": "对应Spotify录音标题明确标为韩语版；不据此断言无其他语言。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/i-got-your-back-korean-ver-single/6798516738",

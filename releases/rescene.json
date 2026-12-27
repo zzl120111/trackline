@@ -52,7 +52,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.bugs.co.kr/album/4099500",
-          "routeId": "t84f5c1b98a2a6bd302a6"
+          "routeId": "t84f5c1b98a2a6bd302a6",
+          "trackRole": {
+            "code": "pre-release",
+            "source": "https://music.bugs.co.kr/album/4099500",
+            "note": "首张单曲发行介绍及先于专辑的YoYo正式发行。"
+          }
         },
         {
           "title": "UhUh",
@@ -60,7 +65,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.bugs.co.kr/album/4099500",
-          "routeId": "tc4c48eb5e23fbdae0918"
+          "routeId": "tc4c48eb5e23fbdae0918",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4099500",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         }
       ],
       "routeId": "ecc4de7aaa29c780de332",
@@ -102,7 +112,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/08jf0dvaWgVYJVpqG4OwTS",
-          "routeId": "tac6c481015954de4c527"
+          "routeId": "tac6c481015954de4c527",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/08jf0dvaWgVYJVpqG4OwTS",
+            "note": "正式发行的录音版本明确标注语言或纯音乐；仅限该具体录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/08jf0dvaWgVYJVpqG4OwTS",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          }
         }
       ],
       "routeId": "e851464ec2fca7263e751",
@@ -134,7 +155,15 @@
           "number": 1,
           "url": "https://open.spotify.com/track/6fJJO72ssk4vPYfd3HgNUm",
           "routeId": "t479732af0f83428c2db4",
-          "trackSource": "https://open.spotify.com/album/3WBQEcnXgPO4umufifObm2"
+          "trackSource": "https://open.spotify.com/album/3WBQEcnXgPO4umufifObm2",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/6fJJO72ssk4vPYfd3HgNUm",
+            "note": "正式发行的录音版本明确标注语言或纯音乐；仅限该具体录音。"
+          }
         }
       ],
       "routeId": "e07cd9424428fdd0ce653",
@@ -169,7 +198,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/4kFNp7cXigoEUUxohP22Gs",
-          "routeId": "t543f748d5088b58f947f"
+          "routeId": "t543f748d5088b58f947f",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4106349",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "LOVE ATTACK",
@@ -177,7 +211,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/6uosenLUNFZtOIih5T0qfV",
-          "routeId": "tcafccba0d7fc2a89fbe8"
+          "routeId": "tcafccba0d7fc2a89fbe8",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://music.bugs.co.kr/album/4106349",
+            "note": "Bugs发行介绍明确双主打。"
+          }
         },
         {
           "title": "New World",
@@ -185,7 +224,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/4yM69KDQjKP8TjqgUR2euW",
-          "routeId": "t45f27f7c390537ae5f97"
+          "routeId": "t45f27f7c390537ae5f97",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4106349",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "Pinball",
@@ -193,7 +237,12 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/7FzDMnwPhj6qdTT2PRaSYi",
-          "routeId": "t4228e90fe99860d19f0d"
+          "routeId": "t4228e90fe99860d19f0d",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://music.bugs.co.kr/album/4106349",
+            "note": "Bugs发行介绍明确第二主打。"
+          }
         }
       ],
       "routeId": "ecd2b68f97183da82e4fa",
@@ -228,7 +277,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.bugs.co.kr/album/36489413",
-          "routeId": "t0a9628c247cf18857857"
+          "routeId": "t0a9628c247cf18857857",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.bugs.co.kr/album/36489413",
+            "note": "正式发行的录音版本明确标注语言或纯音乐；仅限该具体录音。"
+          }
         }
       ],
       "routeId": "e2b2f10060a8025b3b210",
@@ -260,7 +317,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/4pRPXVs8tgAAQweKOd9yxR",
-          "routeId": "t3f2decc25e809ec28cb0"
+          "routeId": "t3f2decc25e809ec28cb0",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4114115",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "Glow Up",
@@ -268,7 +330,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/12tWYSmupB8x0B4HyalBAm",
-          "routeId": "t1c2be6ad7bfd2b7be7a6"
+          "routeId": "t1c2be6ad7bfd2b7be7a6",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4114115",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "Going on",
@@ -276,7 +343,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/17XVgfBdtiRhX2I7WEKknN",
-          "routeId": "te7b6699cf2b23d98b386"
+          "routeId": "te7b6699cf2b23d98b386",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4114115",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "In my lotion",
@@ -284,7 +356,12 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/0I4qJamLijYkfEzsxNmmYb",
-          "routeId": "t12b3cb1f0a46115c6205"
+          "routeId": "t12b3cb1f0a46115c6205",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4114115",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "Cotton Candy",
@@ -292,7 +369,12 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/2LlpTxjUTIG4mPdMtgLeYl",
-          "routeId": "t98a77e5b246766f094e0"
+          "routeId": "t98a77e5b246766f094e0",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4114115",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         }
       ],
       "routeId": "e12c2ccacd7748eb78b8f",
@@ -328,7 +410,15 @@
           "number": 1,
           "url": "https://open.spotify.com/track/2oLz5wJhDoJvcH0z4mOJ6X",
           "routeId": "t8263052064f4f580456e",
-          "trackSource": "https://open.spotify.com/album/7iQ3glj9z6klkWt7Bosw23"
+          "trackSource": "https://open.spotify.com/album/7iQ3glj9z6klkWt7Bosw23",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/2oLz5wJhDoJvcH0z4mOJ6X",
+            "note": "正式发行的录音版本明确标注语言或纯音乐；仅限该具体录音。"
+          }
         }
       ],
       "routeId": "e84f923466a25373c24c1",
@@ -371,7 +461,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/4RpyMmV5aKe8klLzPYAeae",
-          "routeId": "tc519af2a2015b2d2cb92"
+          "routeId": "tc519af2a2015b2d2cb92",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4RpyMmV5aKe8klLzPYAeae",
+            "note": "正式发行的录音版本明确标注语言或纯音乐；仅限该具体录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4RpyMmV5aKe8klLzPYAeae",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          }
         }
       ],
       "routeId": "ef4c87b21c373c2bc2aa5",
@@ -406,7 +507,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.bugs.co.kr/album/4122375",
-          "routeId": "t894274c58ad06aad14e6"
+          "routeId": "t894274c58ad06aad14e6",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4122375",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "Mood",
@@ -414,7 +520,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.bugs.co.kr/album/4122375",
-          "routeId": "tfec8ff19c612272fe384"
+          "routeId": "tfec8ff19c612272fe384",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4122375",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         }
       ],
       "routeId": "e39aed2680b003241de0a",
@@ -499,7 +610,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/0jvKTYofajgpj3BRk2q7gZ",
-          "routeId": "tad7db93b3983c7a13c3b"
+          "routeId": "tad7db93b3983c7a13c3b",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0jvKTYofajgpj3BRk2q7gZ",
+            "note": "正式发行的录音版本明确标注语言或纯音乐；仅限该具体录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0jvKTYofajgpj3BRk2q7gZ",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          }
         }
       ],
       "routeId": "ecc4f7e33d9a6bae4848a",
@@ -566,7 +688,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/album/heart-drop/1852644693?i=1852644694&uo=4",
-          "routeId": "t0df29e7609163653f5a7"
+          "routeId": "t0df29e7609163653f5a7",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://music.bugs.co.kr/album/4132702",
+            "note": "发行平台标明双主打；该曲亦曾单独先行。",
+            "additionalCodes": [
+              "pre-release"
+            ]
+          }
         },
         {
           "title": "Bloom",
@@ -574,7 +704,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.apple.com/us/album/bloom/1852644693?i=1852644695&uo=4",
-          "routeId": "td139cc89292a40ace1b8"
+          "routeId": "td139cc89292a40ace1b8",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://music.bugs.co.kr/album/4132702",
+            "note": "发行平台标明双主打。"
+          }
         },
         {
           "title": "Love Echo",
@@ -582,7 +717,12 @@
           "disc": 1,
           "number": 3,
           "url": "https://music.apple.com/us/album/love-echo/1852644693?i=1852644698&uo=4",
-          "routeId": "t849fd1c8b82ac9664aa0"
+          "routeId": "t849fd1c8b82ac9664aa0",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4132702",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "Hello XO",
@@ -590,7 +730,12 @@
           "disc": 1,
           "number": 4,
           "url": "https://music.apple.com/us/album/hello-xo/1852644693?i=1852644700&uo=4",
-          "routeId": "t7094ffa0962fb2027149"
+          "routeId": "t7094ffa0962fb2027149",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4132702",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "MVP",
@@ -598,7 +743,12 @@
           "disc": 1,
           "number": 5,
           "url": "https://music.apple.com/us/album/mvp/1852644693?i=1852644704&uo=4",
-          "routeId": "tc506a4967cbaeada8c01"
+          "routeId": "tc506a4967cbaeada8c01",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/4132702",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         }
       ],
       "routeId": "e93bedcea6c9c0caa15bf",
@@ -672,7 +822,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/1JAnz4xL5lSf8XGckFAkRd",
-          "routeId": "t32cf588fc41b88970035"
+          "routeId": "t32cf588fc41b88970035",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1JAnz4xL5lSf8XGckFAkRd",
+            "note": "正式发行的录音版本明确标注语言或纯音乐；仅限该具体录音。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1JAnz4xL5lSf8XGckFAkRd",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          }
         }
       ],
       "routeId": "ea139d6294ef4ef664559",
@@ -871,7 +1032,12 @@
           "trackSource": "https://open.spotify.com/album/0OttvVI4SPZ9DbvEmlDceI",
           "alternateSource": "https://music.bugs.co.kr/album/4157521",
           "previousTrackSource": "https://music.bugs.co.kr/album/4157521",
-          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。"
+          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=15082293",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "With",
@@ -883,7 +1049,12 @@
           "trackSource": "https://open.spotify.com/album/0OttvVI4SPZ9DbvEmlDceI",
           "alternateSource": "https://music.bugs.co.kr/album/4157521",
           "previousTrackSource": "https://music.bugs.co.kr/album/4157521",
-          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。"
+          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=15082293",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "백화요란 (Inside Out)",
@@ -898,7 +1069,12 @@
             "Inside Out"
           ],
           "previousTrackSource": "https://music.bugs.co.kr/album/4157521",
-          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。"
+          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=15082293",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "MEME",
@@ -910,7 +1086,12 @@
           "trackSource": "https://open.spotify.com/album/0OttvVI4SPZ9DbvEmlDceI",
           "alternateSource": "https://music.bugs.co.kr/album/4157521",
           "previousTrackSource": "https://music.bugs.co.kr/album/4157521",
-          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。"
+          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=15082293",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         },
         {
           "title": "Dragon",
@@ -922,7 +1103,12 @@
           "trackSource": "https://open.spotify.com/album/0OttvVI4SPZ9DbvEmlDceI",
           "alternateSource": "https://music.bugs.co.kr/album/4157521",
           "previousTrackSource": "https://music.bugs.co.kr/album/4157521",
-          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。"
+          "sourceLinkNote": "Spotify对应曲位与原标题／版本及署名已核，原平台发行来源保留；不宣称平台ID相同。",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://www.melon.com/album/detail.htm?albumId=15082293",
+            "note": "官方或发行平台同版逐曲目录明确标注主打及全版曲目；定位对应本发行。"
+          }
         }
       ],
       "routeId": "ebab6db190de09a4babed",
@@ -949,7 +1135,15 @@
           "url": "https://open.spotify.com/track/5F4jHplEDoigl1aGuBQMCb",
           "note": "韩语本地化版本，原唱 Hailee Steinfeld",
           "routeId": "t1117cf42b203fe0fb51c",
-          "trackSource": "https://open.spotify.com/album/7epFU2M4r6gD6x0UhmJJMn"
+          "trackSource": "https://open.spotify.com/album/7epFU2M4r6gD6x0UhmJJMn",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/5F4jHplEDoigl1aGuBQMCb",
+            "note": "正式发行的录音版本明确标注语言或纯音乐；仅限该具体录音。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/magic-from-hexed-korean-single-version-single/6836555473",
@@ -991,7 +1185,13 @@
           "url": "https://music.apple.com/us/album/counting-star-instrumental/1752835268?i=1752835270&uo=4",
           "disc": 1,
           "number": 2,
-          "routeId": "t416ddc83198cfa847623"
+          "routeId": "t416ddc83198cfa847623",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/counting-star-instrumental/1752835268?i=1752835270&uo=4",
+            "note": "正式发行的录音版本明确标注语言或纯音乐；仅限该具体录音。"
+          }
         }
       ],
       "rights": {

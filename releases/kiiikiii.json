@@ -98,7 +98,10 @@
         "h": 200
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/uncut-gem-ep/1800872866"
+      "catalogCountSource": "https://music.apple.com/us/album/uncut-gem-ep/1800872866",
+      "alternateSources": [
+        "https://open.spotify.com/album/08goLajOh9geJzsBalNa2n"
+      ]
     },
     {
       "title": "I DO ME",
@@ -177,7 +180,10 @@
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/dancing-alone-single/1830522219"
+      "catalogCountSource": "https://music.apple.com/us/album/dancing-alone-single/1830522219",
+      "alternateSources": [
+        "https://open.spotify.com/album/70Dv2gOXbeIyHnwT30Hak5"
+      ]
     },
     {
       "title": "DANCING ALONE (PARKMOONCHI Mix).zip",
@@ -368,7 +374,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/6pbL4d2mh56rhfjNHyuexL",
-          "routeId": "td5b8037c0b5539d81e1d"
+          "routeId": "td5b8037c0b5539d81e1d",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6pbL4d2mh56rhfjNHyuexL",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6pbL4d2mh56rhfjNHyuexL",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/artist/kiiikiii/1795471746",
@@ -459,7 +476,8 @@
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/whykiiikiii-ep/6796609538?uo=4",
       "alternateSources": [
-        "https://music.apple.com/us/album/whykiiikiii-ep/6796609538?uo=4"
+        "https://music.apple.com/us/album/whykiiikiii-ep/6796609538?uo=4",
+        "https://open.spotify.com/album/6RrIZArw9cEz8gbpiylYFz"
       ]
     },
     {

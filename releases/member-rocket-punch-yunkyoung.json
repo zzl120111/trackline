@@ -21,7 +21,13 @@
           "routeId": "t7d48b2851305f1ebe5f1",
           "alternateSources": [
             "https://open.spotify.com/track/1sLDBQnDav9i7EUUJ34UB5"
-          ]
+          ],
+          "alternateTrackEvidence": {
+            "url": "https://open.spotify.com/track/1sLDBQnDav9i7EUUJ34UB5",
+            "source": "https://open.spotify.com/album/6dfICkdCaBwjG97kwMzztS",
+            "sameEditionVerified": false,
+            "note": "同曲名及成员明确署名，完整Spotify版对应第1曲，保留Bugs来源。"
+          }
         }
       ],
       "additionalSource": "https://open.spotify.com/album/6dfICkdCaBwjG97kwMzztS",
@@ -34,6 +40,15 @@
         "source": "https://open.spotify.com/album/6dfICkdCaBwjG97kwMzztS",
         "catalogCount": 2,
         "note": "Spotify 同名同日、曲数及参与曲位一致；另一平台对应版，不认作 Bugs 同一来源ID。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "rocket-punch",
+        "routeId": "e51dcf036ca7496ff2bd8",
+        "title": "SODA",
+        "source": "https://open.spotify.com/album/6dfICkdCaBwjG97kwMzztS",
+        "catalogCount": 2,
+        "sameEditionVerified": false,
+        "note": "Spotify同名同日、2曲及成员参与第1曲明确，另一平台对应版，不冒同一Bugs来源ID。"
       }
     }
   ],

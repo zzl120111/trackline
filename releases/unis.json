@@ -403,7 +403,15 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/1ua1N3INeCcEuhRJVeHZVk",
-          "routeId": "t6313ea4a2f8293ced598"
+          "routeId": "t6313ea4a2f8293ced598",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/1ua1N3INeCcEuhRJVeHZVk",
+            "note": "对应Spotify录音标题明确标为日语版；不据此断言无其他语言。"
+          }
         },
         {
           "title": "BBYBBY",
@@ -419,7 +427,15 @@
           "disc": 1,
           "number": 3,
           "url": "https://open.spotify.com/track/51iNw6xoGfJUiAJM4IDiZv",
-          "routeId": "te05790072296f16c0864"
+          "routeId": "te05790072296f16c0864",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/51iNw6xoGfJUiAJM4IDiZv",
+            "note": "对应Spotify录音标题明确标为日语版；不据此断言无其他语言。"
+          }
         },
         {
           "title": "mwah...(JP Ver.)",
@@ -427,7 +443,15 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/1azxxNYZwvgb2UNPJhELjb",
-          "routeId": "t1efa2e7b32e661b42264"
+          "routeId": "t1efa2e7b32e661b42264",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/1azxxNYZwvgb2UNPJhELjb",
+            "note": "对应Spotify录音标题明确标为日语版；不据此断言无其他语言。"
+          }
         },
         {
           "title": "SWICY - Japanese ver.",
@@ -435,7 +459,15 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/188watOBFHHP0aQbkrayIY",
-          "routeId": "tba590d9ec40c179392dd"
+          "routeId": "tba590d9ec40c179392dd",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/188watOBFHHP0aQbkrayIY",
+            "note": "对应Spotify录音标题明确标为日语版；不据此断言无其他语言。"
+          }
         }
       ],
       "routeId": "eadaa34ca0cc917c2a1fd",
@@ -509,7 +541,18 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/1SuLGjYe0PGRqbEOkfJ5sb",
-          "routeId": "t63242126b8ba45c92495"
+          "routeId": "t63242126b8ba45c92495",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1SuLGjYe0PGRqbEOkfJ5sb",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1SuLGjYe0PGRqbEOkfJ5sb",
+            "note": "Spotify录音正式名称明确为伴奏版。"
+          }
         }
       ],
       "routeId": "eec19d085f3bc8f6b84e1",
