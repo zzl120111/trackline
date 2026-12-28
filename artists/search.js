@@ -21,11 +21,11 @@ window.TracklineArtistSearch=(()=>{
  'artist-nmixx':['엔믹스']
  };
  const multiHan=/^\p{Script=Han}$/u;
- const fandomField=/^(?:官方粉丝名|粉丝名|粉丝称呼|粉丝名中文释义|中文(?:区)?粉丝(?:名|称呼)|(?:日本|韩国|全球)官方粉丝会)$/u;
+ const fandomField=/^(?:历史官方粉丝名|官方粉丝名|粉丝名|粉丝称呼|粉丝名中文释义|中文(?:区)?粉丝(?:名|称呼)|(?:日本|韩国|全球)官方粉丝会)$/u;
  const nickField=/^(?:花名|艺人花名|团体花名|中文(?:区)?(?:单字)?花名|别称)$/u;
  function related(meta,id){
   const r=(meta?.[id]?.fields??[]).flatMap(([k,value,source])=>{
-   const label=fandomField.test(k)?(k==='粉丝名中文释义'?'粉丝名中文释义':'粉丝名'):nickField.test(k)?'花名':/^(?:官方中文名|中文名|其他写法|艺名|原名|本名)$/.test(k)?k:'';
+   const label=fandomField.test(k)?(k==='粉丝名中文释义'||k==='历史官方粉丝名'?k:'粉丝名'):nickField.test(k)?'花名':/^(?:官方中文名|中文名|其他写法|艺名|原名|本名)$/.test(k)?k:'';
    if(!label||typeof value!=='string'||!/^https:\/\//.test(source??''))return [];
    const alternatives=[];
    const outer=value.replace(/[（(]([^）)]+)[）)]/g,(_,inner)=>{
