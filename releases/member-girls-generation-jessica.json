@@ -86,15 +86,34 @@
       "editionNote": "Apple Music 美国公开目录此发行的音频曲位；实体或地区版及独立参与仍需源核。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/50/7c/dc/507cdc34-c1b7-4070-09da-f8a3a177ecba/asset.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/50/7c/dc/507cdc34-c1b7-4070-09da-f8a3a177ecba/asset.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/854911261",
         "title": "Sweet Delight (Remixes) - EP",
-        "w": 100,
-        "h": 100
+        "w": 600,
+        "h": 600,
+        "sha256": "1891ef52667b338188abaa924a484adee1a9201eb4d6b2dfd88b2c225b744818",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1891ef52667b338188abaa924a484adee1a9201eb4d6b2dfd88b2c225b744818",
+          "verdict": "clear",
+          "reason": "卡通描边与彩色层叠标题边缘清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e5c2c2c529dbcc14d8e1f",
       "catalogCount": 6,
-      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=854911261"
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=854911261",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/50/7c/dc/507cdc34-c1b7-4070-09da-f8a3a177ecba/asset.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/854911261",
+          "title": "Sweet Delight (Remixes) - EP",
+          "w": 100,
+          "h": 100
+        }
+      ]
     },
     {
       "title": "Sweet Delight - EP",

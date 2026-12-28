@@ -76,14 +76,33 @@
       "routeId": "e4063268a40f10b713988",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/d0/e5/78d0e5e6-a31d-be60-fba2-7e6405bc5d30/888272125580_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/d0/e5/78d0e5e6-a31d-be60-fba2-7e6405bc5d30/888272125580_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/agassy-ep/1714914511",
-        "w": 100,
-        "h": 100,
-        "title": "AGASSY"
+        "w": 600,
+        "h": 600,
+        "title": "AGASSY",
+        "sha256": "c5c87109e628745dfef9affa752021a5b34664ebc75a682842d4606e42b40d95",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c5c87109e628745dfef9affa752021a5b34664ebc75a682842d4606e42b40d95",
+          "verdict": "clear",
+          "reason": "书法色块边缘、细长花茎及叶脉分界清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/agassy-ep/1714914511"
+      "catalogCountSource": "https://music.apple.com/us/album/agassy-ep/1714914511",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/d0/e5/78d0e5e6-a31d-be60-fba2-7e6405bc5d30/888272125580_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/agassy-ep/1714914511",
+          "w": 100,
+          "h": 100,
+          "title": "AGASSY"
+        }
+      ]
     },
     {
       "title": "RIZZ",

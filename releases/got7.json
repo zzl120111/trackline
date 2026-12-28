@@ -184,7 +184,15 @@
         "w": 640,
         "h": 640,
         "title": "GOT♡",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。",
+        "sha256": "0c900a552da3646c80c46020a56cfa08d080ceb3741e583d6137f11166f34e88",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0c900a552da3646c80c46020a56cfa08d080ceb3741e583d6137f11166f34e88",
+          "verdict": "unclear",
+          "reason": "人物面容与手部边缘明显偏软，不能凭封面尺寸算高清",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2014 JYP Entertainment",
@@ -514,14 +522,33 @@
       "routeId": "ef44033fc04bf5dbb9993",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/69/31/c8693142-ed51-0667-12fb-987ccb4d60eb/799975600123_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/69/31/c8693142-ed51-0667-12fb-987ccb4d60eb/799975600123_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/identify/1697849331?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Identify"
+        "w": 600,
+        "h": 600,
+        "title": "Identify",
+        "sha256": "e59de6d25cba94ef95ec9c6d5865a6feb23ea36f3a02f67ec5ca296ec3731947",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e59de6d25cba94ef95ec9c6d5865a6feb23ea36f3a02f67ec5ca296ec3731947",
+          "verdict": "clear",
+          "reason": "三维标志边界、星形高光及隧道结构线清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 11,
-      "catalogCountSource": "https://music.apple.com/us/album/identify/1697849331?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/identify/1697849331?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/69/31/c8693142-ed51-0667-12fb-987ccb4d60eb/799975600123_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/identify/1697849331?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Identify"
+        }
+      ]
     },
     {
       "title": "LOVE TRAIN - Single",
@@ -551,12 +578,31 @@
       "catalogCountSource": "https://music.apple.com/us/album/love-train-single/1536312228?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/50/da/68/50da68fa-b703-27ce-3104-aab42d9d98fd/jacket_ESXX01155B00Z_550.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/50/da/68/50da68fa-b703-27ce-3104-aab42d9d98fd/jacket_ESXX01155B00Z_550.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/love-train-single/1536312228?uo=4",
-        "w": 100,
-        "h": 99,
-        "title": "LOVE TRAIN - Single"
-      }
+        "w": 600,
+        "h": 595,
+        "title": "LOVE TRAIN - Single",
+        "sha256": "d2a8d29c4c00890d4bc48f015ba37857b58880900ef9fc22d0078188b36ea432",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d2a8d29c4c00890d4bc48f015ba37857b58880900ef9fc22d0078188b36ea432",
+          "verdict": "clear",
+          "reason": "复杂背景拼贴图案、人物发丝和衣物按钮清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/50/da/68/50da68fa-b703-27ce-3104-aab42d9d98fd/jacket_ESXX01155B00Z_550.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/love-train-single/1536312228?uo=4",
+          "w": 100,
+          "h": 99,
+          "title": "LOVE TRAIN - Single"
+        }
+      ]
     },
     {
       "title": "LOVE TRAIN",

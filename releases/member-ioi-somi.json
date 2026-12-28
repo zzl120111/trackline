@@ -128,14 +128,33 @@
       "routeId": "ea1fcdb2672c0b358f3ab",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/07/f8/7b/07f87bb7-a2e1-9c86-f2ff-635bde0d4675/21UM1IM27903.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/07/f8/7b/07f87bb7-a2e1-9c86-f2ff-635bde0d4675/21UM1IM27903.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1591947942",
-        "w": 100,
-        "h": 100,
-        "title": "XOXO"
+        "w": 600,
+        "h": 600,
+        "title": "XOXO",
+        "sha256": "1d5760374cb59161887b0611649afecde1850bb72484730bfcf01ea8fc9dfb80",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1d5760374cb59161887b0611649afecde1850bb72484730bfcf01ea8fc9dfb80",
+          "verdict": "clear",
+          "reason": "喷墨小点、纸面纹理及黑色粗笔标题边缘清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 8,
-      "catalogCountSource": "https://music.apple.com/us/album/xoxo/1591947942?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/xoxo/1591947942?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/07/f8/7b/07f87bb7-a2e1-9c86-f2ff-635bde0d4675/21UM1IM27903.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1591947942",
+          "w": 100,
+          "h": 100,
+          "title": "XOXO"
+        }
+      ]
     },
     {
       "title": "GAME PLAN",

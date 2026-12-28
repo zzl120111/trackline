@@ -262,15 +262,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/28/2b/85/282b85c4-d18c-0721-a554-ac1b53e32e7e/191515369604_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/28/2b/85/282b85c4-d18c-0721-a554-ac1b53e32e7e/191515369604_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/love-comes-single/1229446316",
-        "w": 100,
-        "h": 100,
-        "title": "Love Comes"
+        "w": 600,
+        "h": 600,
+        "title": "Love Comes",
+        "sha256": "386779d6ebcb851a25b62ad690c02e8c229b097deed088885774e15b2754ab72",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "386779d6ebcb851a25b62ad690c02e8c229b097deed088885774e15b2754ab72",
+          "verdict": "clear",
+          "reason": "手写字形笔刷纹理与各乐器图标边界清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e4daf1853ffe2244e739d",
       "catalogCount": 3,
-      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1229446316"
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1229446316",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/28/2b/85/282b85c4-d18c-0721-a554-ac1b53e32e7e/191515369604_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/love-comes-single/1229446316",
+          "w": 100,
+          "h": 100,
+          "title": "Love Comes"
+        }
+      ]
     },
     {
       "title": "Yellow Flower",

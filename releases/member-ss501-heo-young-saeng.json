@@ -67,13 +67,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/75/31/f0/mzi.irekagaa.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/75/31/f0/mzi.irekagaa.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/let-it-go-ep/438649368?uo=4",
-        "w": 73,
-        "h": 100,
+        "w": 435,
+        "h": 600,
         "title": "Let It Go - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "c94eebc308be3787cb01c6731f8069f22a05c11b59e2558cff96fd8d220370df",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c94eebc308be3787cb01c6731f8069f22a05c11b59e2558cff96fd8d220370df",
+          "verdict": "clear",
+          "reason": "原图半调印刷点阵与太阳镜图形层次清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/75/31/f0/mzi.irekagaa.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/let-it-go-ep/438649368?uo=4",
+          "w": 73,
+          "h": 100,
+          "title": "Let It Go - EP",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "Protect the Boss (Original Soundtrack) Part.7 - Single",

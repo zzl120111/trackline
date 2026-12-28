@@ -161,7 +161,15 @@
         "source": "https://open.spotify.com/album/1CFkIOJvK6sZgVYb0Wcwzo",
         "w": 569,
         "h": 640,
-        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。"
+        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。",
+        "sha256": "ba127b95ca6ca66a227f9600211d689c7f0b914d81daedb03bfd18f266255434",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ba127b95ca6ca66a227f9600211d689c7f0b914d81daedb03bfd18f266255434",
+          "verdict": "unknown",
+          "reason": "低光道路和人物剪影为艺术表达，无法证实人物或路面锐度",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {
@@ -513,7 +521,15 @@
         "w": 640,
         "h": 357,
         "title": "KANGTA 1st Concert Pinetree",
-        "note": "同一精确Spotify发行ID、日期/曲数/曲位核对；官方较大矩形封面实解码（短边不足500px），先保留已核大图引用，仍待查更高清同版原图。非本地图，不计严格高清率。"
+        "note": "同一精确Spotify发行ID、日期/曲数/曲位核对；官方较大矩形封面实解码（短边不足500px），先保留已核大图引用，仍待查更高清同版原图。非本地图，不计严格高清率。",
+        "sha256": "ccaa5b237f46eed38ef17c492cf06d6c7d6002f9f6ea4b12b313b969a0ac2cef",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ccaa5b237f46eed38ef17c492cf06d6c7d6002f9f6ea4b12b313b969a0ac2cef",
+          "verdict": "clear",
+          "reason": "黑白舞台照片衣料花纹、金属饰物及黑色标题边缘清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {

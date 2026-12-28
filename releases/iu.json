@@ -79,14 +79,33 @@
       "routeId": "ef0b1f5cd8b81bbd39cff",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/b1/16/24b116d4-c17a-f290-94a6-e69b5ad76d86/cover_cover_Cover-.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/b1/16/24b116d4-c17a-f290-94a6-e69b5ad76d86/cover_cover_Cover-.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/lost-and-found-ep/1561311534?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Lost and Found"
+        "w": 600,
+        "h": 600,
+        "title": "Lost and Found",
+        "sha256": "80dac160032e2f4b32ff1ba3623438fb07dfbf35548a89763a8f951586adcc4c",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "80dac160032e2f4b32ff1ba3623438fb07dfbf35548a89763a8f951586adcc4c",
+          "verdict": "clear",
+          "reason": "树木密集枝杈小线条及白色印刷文字清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/lost-and-found-ep/1561311534?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/lost-and-found-ep/1561311534?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/b1/16/24b116d4-c17a-f290-94a6-e69b5ad76d86/cover_cover_Cover-.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/lost-and-found-ep/1561311534?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Lost and Found"
+        }
+      ]
     },
     {
       "title": "Growing up",
@@ -256,14 +275,33 @@
       "routeId": "e74385d40272dbc77dd08",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/16/25/3b162583-e45c-ac9e-15db-44332860a2d9/mzi.mgxmjkaw.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/16/25/3b162583-e45c-ac9e-15db-44332860a2d9/mzi.mgxmjkaw.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/growing-up/343278916?uo=4",
-        "w": 100,
-        "h": 89,
-        "title": "Growing up"
+        "w": 600,
+        "h": 533,
+        "title": "Growing up",
+        "sha256": "0259e171f35b8ee6e8f9276ded82c7eb78d64710a0528a3241d287779de97260",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0259e171f35b8ee6e8f9276ded82c7eb78d64710a0528a3241d287779de97260",
+          "verdict": "clear",
+          "reason": "电话弹簧线圈、衬衣小印花与吊带边线清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 16,
-      "catalogCountSource": "https://music.apple.com/us/album/growing-up/343278916?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/growing-up/343278916?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/16/25/3b162583-e45c-ac9e-15db-44332860a2d9/mzi.mgxmjkaw.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/growing-up/343278916?uo=4",
+          "w": 100,
+          "h": 89,
+          "title": "Growing up"
+        }
+      ]
     },
     {
       "title": "Strike Love / 2009 외인구단 (Original Soundtrack)",
@@ -2497,9 +2535,17 @@
           "credit": "Hyungdon & Daejun feat. IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/choice-feat-iu/1157227020",
+          "url": "https://music.apple.com/us/album/choice-feat-iu/1157227020?i=1157227025&uo=4",
           "providerCredit": "Hyungdon & Daejun",
-          "routeId": "t40ceffb354f4ec2f0cb2"
+          "routeId": "t40ceffb354f4ec2f0cb2",
+          "previousTrackUrl": "https://music.apple.com/us/album/choice-feat-iu/1157227020",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1157227020&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Choice (feat. IU)",
+            "sourceCredit": "Hyungdon & Daejun",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/choice-feat-iu-single/1157227020",
@@ -2841,9 +2887,17 @@
           "credit": "ZICO feat. IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/soulmate-feat-iu/1417068270",
+          "url": "https://music.apple.com/us/album/soulmate-feat-iu/1417068270?i=1417069365&uo=4",
           "providerCredit": "ZICO",
-          "routeId": "tae151092e2f391ab9d8d"
+          "routeId": "tae151092e2f391ab9d8d",
+          "previousTrackUrl": "https://music.apple.com/us/album/soulmate-feat-iu/1417068270",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1417068270&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "SoulMate (feat. IU)",
+            "sourceCredit": "ZICO",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/soulmate-feat-iu-single/1417068270",
@@ -2912,9 +2966,17 @@
           "credit": "Kim Dong Ryul feat. IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/fairy-tale-feat-iu/1445990936",
+          "url": "https://music.apple.com/us/album/fairy-tale-feat-iu/1445990936?i=1445990938&uo=4",
           "providerCredit": "Kim Dong Ryul",
-          "routeId": "t432dc7647462a0930178"
+          "routeId": "t432dc7647462a0930178",
+          "previousTrackUrl": "https://music.apple.com/us/album/fairy-tale-feat-iu/1445990936",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1445990936&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Fairy Tale (feat. IU)",
+            "sourceCredit": "Kim Dong Ryul",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/fairy-tale-feat-iu-single/1445990936",
@@ -3370,15 +3432,34 @@
       "routeId": "efb05cbc102a88c64a13b",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024ed058b71650a6ca2c04adff",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734ed058b71650a6ca2c04adff",
         "source": "https://open.spotify.com/album/01dPJcwyht77brL4JQiR8R",
         "title": "IU 5th Album 'LILAC'",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "sha256": "023b82be74a026e753214a9b63bef6f009531d4939938b352774ccf6ff4a7fcd",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "023b82be74a026e753214a9b63bef6f009531d4939938b352774ccf6ff4a7fcd",
+          "verdict": "clear",
+          "reason": "人像眼部、发丝及花瓣边缘原尺寸清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 10,
-      "catalogCountSource": "https://open.spotify.com/album/01dPJcwyht77brL4JQiR8R"
+      "catalogCountSource": "https://open.spotify.com/album/01dPJcwyht77brL4JQiR8R",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024ed058b71650a6ca2c04adff",
+          "source": "https://open.spotify.com/album/01dPJcwyht77brL4JQiR8R",
+          "title": "IU 5th Album 'LILAC'",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "strawberry moon",
@@ -3532,9 +3613,17 @@
           "credit": "Jay Park feat. IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/ganadara-feat-iu/1613272549",
+          "url": "https://music.apple.com/us/album/ganadara-feat-iu/1613272549?i=1613272550&uo=4",
           "providerCredit": "Jay Park",
-          "routeId": "tac15a36aa3ab5b642b88"
+          "routeId": "tac15a36aa3ab5b642b88",
+          "previousTrackUrl": "https://music.apple.com/us/album/ganadara-feat-iu/1613272549",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1613272549&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "GANADARA (feat. IU)",
+            "sourceCredit": "Jay Park",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/ganadara-feat-iu-single/1613272549",
@@ -3699,15 +3788,34 @@
       "routeId": "ec079e113ab2d0839a0ec",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025048ed32fafe7b9a50d0e410",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735048ed32fafe7b9a50d0e410",
         "source": "https://open.spotify.com/album/08CvAj58nVMpq1Nw7T6maj",
         "title": "The Winning",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "sha256": "658da26e6eb87ed913d550d44d9c592836079eaaa846dd1463dbcef052fca889",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "658da26e6eb87ed913d550d44d9c592836079eaaa846dd1463dbcef052fca889",
+          "verdict": "clear",
+          "reason": "原艺术颗粒之下发丝、眉眼及白色手写字体细节清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://open.spotify.com/album/08CvAj58nVMpq1Nw7T6maj"
+      "catalogCountSource": "https://open.spotify.com/album/08CvAj58nVMpq1Nw7T6maj",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025048ed32fafe7b9a50d0e410",
+          "source": "https://open.spotify.com/album/08CvAj58nVMpq1Nw7T6maj",
+          "title": "The Winning",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Someday (From \"SHOW MUSICAL Dream High\") [feat. IU]",
@@ -3724,9 +3832,17 @@
           "credit": "SHOW MUSICAL DREAM HIGH DANCE FAMILY feat. IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/someday-from-show-musical-dream-high-feat-iu/1777367068",
+          "url": "https://music.apple.com/us/album/someday-from-show-musical-dream-high-feat-iu/1777367068?i=1777367070&uo=4",
           "providerCredit": "SHOW MUSICAL DREAM HIGH DANCE FAMILY",
-          "routeId": "t0d8eaf85c5382f071179"
+          "routeId": "t0d8eaf85c5382f071179",
+          "previousTrackUrl": "https://music.apple.com/us/album/someday-from-show-musical-dream-high-feat-iu/1777367068",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1777367068&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Someday (From \"SHOW MUSICAL Dream High\") [feat. IU]",
+            "sourceCredit": "SHOW MUSICAL DREAM HIGH DANCE FAMILY",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/someday-from-show-musical-dream-high-feat-iu-single/1777367068",
@@ -3982,6 +4098,413 @@
         "w": 100,
         "h": 100,
         "title": "seesaw (feat. IU)"
+      }
+    },
+    {
+      "title": "Good Day (Japanese Version)（日本初回A/B CD2曲版）",
+      "date": "2012-03-21",
+      "type": "single-album",
+      "typeSource": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+      "source": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+      "catalogCountSource": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+      "credit": "IU",
+      "full": true,
+      "catalogCount": 2,
+      "rights": {
+        "name": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/iu/products/toct-40391/"
+      },
+      "editionNote": "日本出道单曲的初回A/B版共用2曲CD，另有各自DVD，与现有含伴奏的数字4曲版不同。",
+      "intro": "日本出道单曲的初回A/B版共用2曲CD，另有各自DVD，与现有含伴奏的数字4曲版不同。",
+      "introSource": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+      "alternateSources": [
+        "https://www.universal-music.co.jp/iu/products/toct-40392/"
+      ],
+      "tracks": [
+        {
+          "title": "Good Day (Japanese Version)",
+          "credit": "IU",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+          "trackSourceEvidence": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+            "note": "官方曲名明确日语版。"
+          },
+          "routeId": "t2b7e3380426c24d00a0b"
+        },
+        {
+          "title": "Rain Drop (Japanese Version)",
+          "credit": "IU",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+          "trackSourceEvidence": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/iu/products/toct-40391/",
+            "note": "官方曲名明确日语版。"
+          },
+          "routeId": "t7cdd27f934f6e17c7be6"
+        }
+      ],
+      "routeId": "e9088d23fbf3bc5b3378a",
+      "cover": {
+        "provider": "CDJapan",
+        "source": "https://www.cdjapan.co.jp/product/TOCT-40391",
+        "url": "https://st.cdjapan.co.jp/pictures/l/16/39/TOCT-40391.jpg",
+        "sha256": "edf3e49c6dc7588bd15f88f63f3a362350261fafbe4dc73f4a658317d103abe0",
+        "w": 500,
+        "h": 672,
+        "title": "Good Day (Japanese Version)（日本初回A/B CD2曲版）",
+        "variantLabel": "初回限定A TOCT-40391",
+        "method": "与已核原始发行证据相同商品编号 TOCT-40391 的商品公开封面原图；已实际解码及原尺寸目视，保留该来源直接引用；无永久复制。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "蕾丝花纹、手部指甲与发丝细节清楚",
+          "sha256": "edf3e49c6dc7588bd15f88f63f3a362350261fafbe4dc73f4a658317d103abe0",
+          "checkedAt": "2026-12-28T21:33:49+08:00"
+        }
+      },
+      "coverVariants": [
+        {
+          "provider": "CDJapan",
+          "source": "https://www.cdjapan.co.jp/product/TOCT-40392",
+          "url": "https://st.cdjapan.co.jp/pictures/l/16/40/TOCT-40392.jpg",
+          "sha256": "2f6e998dd6c62f713ce216bdd83fb779ccbc5be6c9bf02abcc37091117f135b2",
+          "w": 500,
+          "h": 444,
+          "title": "Good Day (Japanese Version)（日本初回A/B CD2曲版）",
+          "variantLabel": "初回限定B TOCT-40392",
+          "method": "与已核原始发行证据相同商品编号 TOCT-40392 的商品公开封面原图；已实际解码及原尺寸目视，保留该来源直接引用；无永久复制。",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "clear",
+            "reason": "人像虹膜、眉睫及细发丝可辨",
+            "sha256": "2f6e998dd6c62f713ce216bdd83fb779ccbc5be6c9bf02abcc37091117f135b2",
+            "checkedAt": "2026-12-28T21:33:49+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "title": "You & I (Japanese Version)（日本初回B CD2曲版）",
+      "date": "2012-07-18",
+      "type": "single-album",
+      "typeSource": "https://www.universal-music.co.jp/iu/products/toct-40413/",
+      "source": "https://www.universal-music.co.jp/iu/products/toct-40413/",
+      "catalogCountSource": "https://www.universal-music.co.jp/iu/products/toct-40413/",
+      "credit": "IU",
+      "full": true,
+      "catalogCount": 2,
+      "rights": {
+        "name": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/iu/products/toct-40413/"
+      },
+      "editionNote": "日本第二张单曲初回B版仅含两曲，现有数字三曲版另有混音。",
+      "intro": "日本第二张单曲初回B版仅含两曲，现有数字三曲版另有混音。",
+      "introSource": "https://www.universal-music.co.jp/iu/products/toct-40413/",
+      "alternateSources": [],
+      "tracks": [
+        {
+          "title": "You & I (Japanese Version)",
+          "credit": "IU",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.universal-music.co.jp/iu/products/toct-40413/",
+          "trackSourceEvidence": "https://www.universal-music.co.jp/iu/products/toct-40413/",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/iu/products/toct-40413/",
+            "note": "官方曲名明确日语版。"
+          },
+          "routeId": "t65291e168312c520eb7e"
+        },
+        {
+          "title": "少年時代",
+          "credit": "IU",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.universal-music.co.jp/iu/products/toct-40413/",
+          "trackSourceEvidence": "https://www.universal-music.co.jp/iu/products/toct-40413/",
+          "routeId": "t45bd50371f66acb29f6b"
+        }
+      ],
+      "routeId": "ef6f0f58ec5668ea33a04"
+    },
+    {
+      "title": "You & I (Japanese Version)（日本通常CD伴奏版）",
+      "date": "2012-07-18",
+      "type": "single-album",
+      "typeSource": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+      "source": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+      "catalogCountSource": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+      "credit": "IU",
+      "full": true,
+      "catalogCount": 3,
+      "rights": {
+        "name": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/iu/products/toct-40414/"
+      },
+      "editionNote": "日本第二张单曲通常版第三曲为伴奏，与现有数字三曲版混音不同。",
+      "intro": "日本第二张单曲通常版第三曲为伴奏，与现有数字三曲版混音不同。",
+      "introSource": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+      "alternateSources": [],
+      "tracks": [
+        {
+          "title": "You & I (Japanese Version)",
+          "credit": "IU",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+          "trackSourceEvidence": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+            "note": "官方曲名明确日语版。"
+          },
+          "routeId": "te4883572a637c206dbde"
+        },
+        {
+          "title": "少年時代",
+          "credit": "IU",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+          "trackSourceEvidence": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+          "routeId": "tc213d7c4acd0ee180e63"
+        },
+        {
+          "title": "You & I (Instrumental)",
+          "credit": "IU",
+          "disc": 1,
+          "number": 3,
+          "url": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+          "trackSourceEvidence": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.universal-music.co.jp/iu/products/toct-40414/",
+            "note": "发行方明确伴奏或附赠曲。"
+          },
+          "routeId": "tce83bcdcfac9c3e2d1a2"
+        }
+      ],
+      "routeId": "e04ae353430b96d4331d4",
+      "cover": {
+        "provider": "CDJapan",
+        "source": "https://www.cdjapan.co.jp/product/TOCT-40414",
+        "url": "https://st.cdjapan.co.jp/pictures/l/16/30/TOCT-40414.jpg",
+        "sha256": "6762c2db7fa2e2c3c019d7c913402d32c548058e32f2717a208a1d0940056be5",
+        "w": 500,
+        "h": 494,
+        "title": "You & I (Japanese Version)（日本通常CD伴奏版）",
+        "variantLabel": "通常盘 TOCT-40414",
+        "method": "与已核原始发行证据相同商品编号 TOCT-40414 的商品公开封面原图；已实际解码及原尺寸目视，保留该来源直接引用；无永久复制。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unknown",
+          "reason": "白色过曝柔焦为原艺术效果，眼部及发丝细节偏软，无法证实清晰",
+          "sha256": "6762c2db7fa2e2c3c019d7c913402d32c548058e32f2717a208a1d0940056be5",
+          "checkedAt": "2026-12-28T21:33:49+08:00"
+        }
+      }
+    },
+    {
+      "title": "Monday Afternoon（日本初回A/B CD2曲版）",
+      "date": "2013-09-11",
+      "type": "single-album",
+      "typeSource": "https://www.universal-music.co.jp/iu/products/toct-40430/",
+      "source": "https://www.universal-music.co.jp/iu/products/toct-40430/",
+      "catalogCountSource": "https://www.universal-music.co.jp/iu/products/toct-40430/",
+      "credit": "IU",
+      "full": true,
+      "catalogCount": 2,
+      "rights": {
+        "name": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/iu/products/toct-40430/"
+      },
+      "editionNote": "日本第三张单曲，初回A/B共用两曲CD，与现有数字版四曲（另两首伴奏）不同。",
+      "intro": "日本第三张单曲，初回A/B共用两曲CD，与现有数字版四曲（另两首伴奏）不同。",
+      "introSource": "https://www.universal-music.co.jp/iu/products/toct-40430/",
+      "alternateSources": [
+        "https://www.universal-music.co.jp/iu/products/toct-40431/",
+        "https://www.universal-music.co.jp/iu/news/2013-07-31/"
+      ],
+      "tracks": [
+        {
+          "title": "Monday Afternoon",
+          "credit": "IU",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.universal-music.co.jp/iu/products/toct-40430/",
+          "trackSourceEvidence": "https://www.universal-music.co.jp/iu/products/toct-40430/",
+          "routeId": "td0f9cf18e6c3fbd23d87"
+        },
+        {
+          "title": "Follow The Moon",
+          "credit": "IU",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.universal-music.co.jp/iu/products/toct-40430/",
+          "trackSourceEvidence": "https://www.universal-music.co.jp/iu/products/toct-40430/",
+          "routeId": "tcd360f2049552b6391fe"
+        }
+      ],
+      "routeId": "e3ac7b0416e740903d323",
+      "cover": {
+        "provider": "CDJapan",
+        "source": "https://www.cdjapan.co.jp/product/TOCT-40430",
+        "url": "https://st.cdjapan.co.jp/pictures/l/16/30/TOCT-40430.jpg",
+        "sha256": "fa0decd4d3a252fc1d727b0d55ba6b55f0af1de6ad320a06c0b1658985a52c21",
+        "w": 397,
+        "h": 533,
+        "title": "Monday Afternoon（日本初回A/B CD2曲版）",
+        "variantLabel": "初回限定A TOCT-40430",
+        "method": "与已核原始发行证据相同商品编号 TOCT-40430 的商品公开封面原图；已实际解码及原尺寸目视，保留该来源直接引用；无永久复制。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "毛衣针织纹、双眼与发丝原尺寸可辨，保留较小原图不放大",
+          "sha256": "fa0decd4d3a252fc1d727b0d55ba6b55f0af1de6ad320a06c0b1658985a52c21",
+          "checkedAt": "2026-12-28T21:33:49+08:00"
+        }
+      },
+      "coverVariants": [
+        {
+          "provider": "CDJapan",
+          "source": "https://www.cdjapan.co.jp/product/TOCT-40431",
+          "url": "https://st.cdjapan.co.jp/pictures/l/16/31/TOCT-40431.jpg",
+          "sha256": "6d39b6ef06ff2b5abfaa9ce69c58e87b889b4512e7880c0c4a5d2d9efca626f1",
+          "w": 343,
+          "h": 339,
+          "title": "Monday Afternoon（日本初回A/B CD2曲版）",
+          "variantLabel": "初回限定B TOCT-40431",
+          "method": "与已核原始发行证据相同商品编号 TOCT-40431 的商品公开封面原图；已实际解码及原尺寸目视，保留该来源直接引用；无永久复制。",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "clear",
+            "reason": "眼部、细发丝与印刷标签小字可辨，原图较小不放大",
+            "sha256": "6d39b6ef06ff2b5abfaa9ce69c58e87b889b4512e7880c0c4a5d2d9efca626f1",
+            "checkedAt": "2026-12-28T21:33:49+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Can You Hear Me?（日本初回CD6曲版 TOCT-29128）",
+      "date": "2013-03-20",
+      "type": "ep",
+      "typeSource": "https://www.cdjapan.co.jp/product/TOCT-29128",
+      "source": "https://www.cdjapan.co.jp/product/TOCT-29128",
+      "catalogCountSource": "https://www.cdjapan.co.jp/product/TOCT-29128",
+      "credit": "IU",
+      "full": true,
+      "catalogCount": 6,
+      "rights": {
+        "name": "Universal Music Japan",
+        "source": "https://www.cdjapan.co.jp/product/TOCT-29128"
+      },
+      "editionNote": "IU首张日本原创迷你专辑初回实体第六曲为音乐剧巴黎圣母院曲目翻唱附赠，与五曲普通版区分。",
+      "intro": "IU首张日本原创迷你专辑初回实体第六曲为音乐剧巴黎圣母院曲目翻唱附赠，与五曲普通版区分。",
+      "introSource": "https://prtimes.jp/main/html/rd/p/000000838.000000664.html",
+      "alternateSources": [
+        "https://prtimes.jp/main/html/rd/p/000000838.000000664.html",
+        "https://www.vot.com.tw/newweb/13881album"
+      ],
+      "tracks": [
+        {
+          "title": "Beautiful Dancer",
+          "credit": "IU",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "trackSourceEvidence": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "routeId": "tcf0b807e7ba7d749da23"
+        },
+        {
+          "title": "Truth",
+          "credit": "IU",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "trackSourceEvidence": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "routeId": "tf848b6fb63a8b8dfdb87"
+        },
+        {
+          "title": "Fairytale",
+          "credit": "IU",
+          "disc": 1,
+          "number": 3,
+          "url": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "trackSourceEvidence": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "routeId": "t74316a73edf6ed06599e"
+        },
+        {
+          "title": "Voice-Mail",
+          "credit": "IU",
+          "disc": 1,
+          "number": 4,
+          "url": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "trackSourceEvidence": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "routeId": "t3b68064a03c0ac39faad"
+        },
+        {
+          "title": "New World",
+          "credit": "IU",
+          "disc": 1,
+          "number": 5,
+          "url": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "trackSourceEvidence": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "routeId": "tc1348c72758017a02953"
+        },
+        {
+          "title": "The Age Of The Cathedrals",
+          "credit": "IU",
+          "disc": 1,
+          "number": 6,
+          "url": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "trackSourceEvidence": "https://www.cdjapan.co.jp/product/TOCT-29128",
+          "trackRole": {
+            "code": "bonus",
+            "source": "https://prtimes.jp/main/html/rd/p/000000838.000000664.html",
+            "note": "发行方明确伴奏或附赠曲。"
+          },
+          "routeId": "t382d49717bf739c4f9ad"
+        }
+      ],
+      "routeId": "e871b7e44d00cc6d0b474",
+      "cover": {
+        "provider": "CDJapan",
+        "source": "https://www.cdjapan.co.jp/product/TOCT-29128",
+        "url": "https://st.cdjapan.co.jp/pictures/l/00/15/TOCT-29128.jpg",
+        "sha256": "cb7890ea7aa0ad33dbe62dbffc4728c03193feb070fe831cd2b24f32bd87b8da",
+        "w": 500,
+        "h": 672,
+        "title": "Can You Hear Me?（日本初回CD6曲版 TOCT-29128）",
+        "variantLabel": "初回限定版 CD+DVD TOCT-29128",
+        "method": "与已核原始发行证据相同商品编号 TOCT-29128 的商品公开封面原图；已实际解码及原尺寸目视，保留该来源直接引用；无永久复制。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "白色针织面料细纹、发丝和窄字体轮廓清楚",
+          "sha256": "cb7890ea7aa0ad33dbe62dbffc4728c03193feb070fe831cd2b24f32bd87b8da",
+          "checkedAt": "2026-12-28T21:33:49+08:00"
+        }
       }
     }
   ],

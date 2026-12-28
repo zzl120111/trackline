@@ -106,15 +106,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/d8/b5/7fd8b508-3d03-60e8-db8b-4e6ffa3f35d6/8800287299171_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/d8/b5/7fd8b508-3d03-60e8-db8b-4e6ffa3f35d6/8800287299171_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/love-your-enemy-part-3-original-soundtrack-from-love/1782309652",
-        "w": 100,
-        "h": 100,
-        "title": "Love Your Enemy Part 3 (Original Soundtrack) [From Love Your Enemy]"
+        "w": 600,
+        "h": 600,
+        "title": "Love Your Enemy Part 3 (Original Soundtrack) [From Love Your Enemy]",
+        "sha256": "1c3e9905d1d52ce145ef97138b6ada5dbdb437b535f085f600810755a9eea39c",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1c3e9905d1d52ce145ef97138b6ada5dbdb437b535f085f600810755a9eea39c",
+          "verdict": "clear",
+          "reason": "人物眼部、发丝及灰色针织织物清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e1c90c970f48cd4582269",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/love-your-enemy-part-3-original-soundtrack-from-love/1782309652"
+      "catalogCountSource": "https://music.apple.com/us/album/love-your-enemy-part-3-original-soundtrack-from-love/1782309652",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/d8/b5/7fd8b508-3d03-60e8-db8b-4e6ffa3f35d6/8800287299171_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/love-your-enemy-part-3-original-soundtrack-from-love/1782309652",
+          "w": 100,
+          "h": 100,
+          "title": "Love Your Enemy Part 3 (Original Soundtrack) [From Love Your Enemy]"
+        }
+      ]
     },
     {
       "title": "AIR",

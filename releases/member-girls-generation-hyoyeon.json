@@ -133,15 +133,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/b9/5e/20b95e5f-5835-2ef6-04cb-7c0dc5e2d0a2/station-cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/b9/5e/20b95e5f-5835-2ef6-04cb-7c0dc5e2d0a2/station-cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/mystery-single/1181709758",
-        "w": 100,
-        "h": 100,
-        "title": "Mystery"
+        "w": 600,
+        "h": 600,
+        "title": "Mystery",
+        "sha256": "61f31374f3f3e1f7dbdadff2b8d0b58cca1e5c6600f4421fd39d92be7314f898",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "61f31374f3f3e1f7dbdadff2b8d0b58cca1e5c6600f4421fd39d92be7314f898",
+          "verdict": "clear",
+          "reason": "人像发丝、眼妆、帽上文字及外套质地清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e1788f0104dc82c768aef",
       "catalogCount": 2,
-      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1181709758"
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1181709758",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/b9/5e/20b95e5f-5835-2ef6-04cb-7c0dc5e2d0a2/station-cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/mystery-single/1181709758",
+          "w": 100,
+          "h": 100,
+          "title": "Mystery"
+        }
+      ]
     },
     {
       "title": "Wannabe (feat. San E)",

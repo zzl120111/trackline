@@ -129,10 +129,18 @@
         {
           "title": "COOL LOVE (Prod. dress)",
           "credit": "HONGBIN & HYUNGWON",
-          "url": "https://music.apple.com/us/album/cool-love-single/1472461200",
+          "url": "https://music.apple.com/us/album/cool-love/1472461200?i=1472461201&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "t0aaa3c5d9ae51a95eb2f"
+          "routeId": "t0aaa3c5d9ae51a95eb2f",
+          "previousTrackUrl": "https://music.apple.com/us/album/cool-love-single/1472461200",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1472461200&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Cool Love",
+            "sourceCredit": "HONGBIN & HyungWon",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。Apple单曲标题Cool Love，原视图项目发行标题保留。"
+          }
         }
       ],
       "rights": {
@@ -140,7 +148,24 @@
         "source": "https://music.apple.com/us/album/cool-love-single/1472461200"
       },
       "additionalSource": "https://music.bugs.co.kr/album/20265035",
-      "routeId": "e0e4f1f8d099685f29bfc"
+      "routeId": "e0e4f1f8d099685f29bfc",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/27/38/0e/27380ed0-b998-451b-dcf4-828e7ea46520/X_Cool_Love_0710.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/cool-love-single/1472461200",
+        "title": "THE LOVE OF SUMMER : THE PERFORMANCE",
+        "w": 600,
+        "h": 600,
+        "sha256": "d5ff685ad9110e6325428fa494dc6e2a4d615bdb4867b197bad86b4cca1bf9b1",
+        "method": "Apple官方固定发行ID日期2019-07-10、总曲数1、完整曲序一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d5ff685ad9110e6325428fa494dc6e2a4d615bdb4867b197bad86b4cca1bf9b1",
+          "verdict": "clear",
+          "reason": "中心英文字母、标签及彩色卡通图案线条清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

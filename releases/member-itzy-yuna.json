@@ -113,15 +113,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/35/f5/1735f57e-d24c-4e4e-8740-c600d2a47119/8809928958415_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/35/f5/1735f57e-d24c-4e4e-8740-c600d2a47119/8809928958415_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/ice-cream-ep/1880407965",
-        "w": 100,
-        "h": 100,
-        "title": "Ice Cream"
+        "w": 600,
+        "h": 600,
+        "title": "Ice Cream",
+        "sha256": "75e4aedf35bae1654f63600519e5ce9ed36e670f57d6243450d17159eb667bf5",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "75e4aedf35bae1654f63600519e5ce9ed36e670f57d6243450d17159eb667bf5",
+          "verdict": "clear",
+          "reason": "紫色针织衣物细密线圈、发丝及轮廓清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e8d0bb43df6c3a3762932",
       "catalogCount": 4,
-      "catalogCountSource": "https://music.apple.com/us/album/ice-cream-ep/1880407965"
+      "catalogCountSource": "https://music.apple.com/us/album/ice-cream-ep/1880407965",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/35/f5/1735f57e-d24c-4e4e-8740-c600d2a47119/8809928958415_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/ice-cream-ep/1880407965",
+          "w": 100,
+          "h": 100,
+          "title": "Ice Cream"
+        }
+      ]
     },
     {
       "title": "Ice Cream (Remixes)",

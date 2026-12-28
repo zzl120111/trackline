@@ -29,13 +29,32 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ea/a9/56/eaa956cc-d76f-80e6-1580-209680c9b877/196922311918_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ea/a9/56/eaa956cc-d76f-80e6-1580-209680c9b877/196922311918_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/i-doll-single/1660755247?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "I ≠ DOLL"
+        "w": 600,
+        "h": 600,
+        "title": "I ≠ DOLL",
+        "sha256": "70ffdb65a1c06983cbf7689226392f9e7d14a1cd77cf01948e567d43cb995fad",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "70ffdb65a1c06983cbf7689226392f9e7d14a1cd77cf01948e567d43cb995fad",
+          "verdict": "clear",
+          "reason": "手绘面部睫毛、细线条及深色填充边界清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
-      "routeId": "e3907bee9a43f5d2ffbe5"
+      "routeId": "e3907bee9a43f5d2ffbe5",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ea/a9/56/eaa956cc-d76f-80e6-1580-209680c9b877/196922311918_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/i-doll-single/1660755247?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "I ≠ DOLL"
+        }
+      ]
     },
     {
       "title": "love you twice",

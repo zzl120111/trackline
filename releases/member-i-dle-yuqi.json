@@ -39,15 +39,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/05/7c/e5057c62-6efb-a981-20cc-106295b10fac/21UMGIM36818.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/05/7c/e5057c62-6efb-a981-20cc-106295b10fac/21UMGIM36818.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/a-page-single/1565486005",
-        "w": 100,
-        "h": 100,
-        "title": "A Page"
+        "w": 600,
+        "h": 600,
+        "title": "A Page",
+        "sha256": "776a59d30528be571b662f00d4da3a88c053676e01005e6ab655eb5b5ed6a15c",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "776a59d30528be571b662f00d4da3a88c053676e01005e6ab655eb5b5ed6a15c",
+          "verdict": "clear",
+          "reason": "插画黑色剪影边线及花枝图案结构清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e95f2cbe9b92496f2aef5",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/a-page-single/1565486005"
+      "catalogCountSource": "https://music.apple.com/us/album/a-page-single/1565486005",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/05/7c/e5057c62-6efb-a981-20cc-106295b10fac/21UMGIM36818.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/a-page-single/1565486005",
+          "w": 100,
+          "h": 100,
+          "title": "A Page"
+        }
+      ]
     },
     {
       "title": "Love to Hate You, Pt. 1 (Original Soundtrack from the Netflix Series)",

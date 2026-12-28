@@ -66,14 +66,33 @@
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/02/43/4d02434b-f6d4-7c18-32b5-00b8eed19d5b/8809658314277_Cover.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
-        "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/02/43/4d02434b-f6d4-7c18-32b5-00b8eed19d5b/8809658314277_Cover.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
         "source": "https://music.apple.com/us/album/cart-single/1690308925",
-        "title": "Cart"
+        "title": "Cart",
+        "sha256": "4285711f9d947fc980997f4d96cad73acb8299e6f771a2d3b2171b743cddb20e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4285711f9d947fc980997f4d96cad73acb8299e6f771a2d3b2171b743cddb20e",
+          "verdict": "clear",
+          "reason": "金属购物车网条、纸面黑条及纹路清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
-      "routeId": "ed29b9b73a1a2d1886ae0"
+      "routeId": "ed29b9b73a1a2d1886ae0",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/02/43/4d02434b-f6d4-7c18-32b5-00b8eed19d5b/8809658314277_Cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100,
+          "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
+          "source": "https://music.apple.com/us/album/cart-single/1690308925",
+          "title": "Cart"
+        }
+      ]
     },
     {
       "title": "도도솔솔라라솔 (Original Television Soundtrack), Pt. 4",

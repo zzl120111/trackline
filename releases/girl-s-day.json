@@ -340,7 +340,15 @@
         "title": "TWINKLE TWINKLE DRAMA OST Part.3",
         "w": 640,
         "h": 640,
-        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。"
+        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。",
+        "sha256": "c802f35a3192ebcad61cac84467fbc3d0b4b9409423979197cf25748836fd1fa",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c802f35a3192ebcad61cac84467fbc3d0b4b9409423979197cf25748836fd1fa",
+          "verdict": "clear",
+          "reason": "衣服蕾丝细纹、人物发丝及印刷字形可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {
@@ -1950,13 +1958,21 @@
           "number": 1,
           "title": "큐피트",
           "credit": "Girl's Day",
-          "url": "https://www.melon.com/album/detail.htm?albumId=1303451",
+          "url": "https://www.melon.com/song/detail.htm?songId=3437048",
           "trackRole": {
             "code": "title",
             "source": "https://www.melon.com/album/detail.htm?albumId=1303451",
             "note": "发行来源明确的主打或曲目版本标注。"
           },
-          "routeId": "t06afa7caa2e40dfec8ff"
+          "routeId": "t06afa7caa2e40dfec8ff",
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=1303451",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=1303451",
+            "sourceTrackTitle": "큐피트",
+            "sourceCredit": "걸스데이",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
+          }
         },
         {
           "disc": 1,
@@ -1976,6 +1992,472 @@
         "catalogCount": 8
       },
       "routeId": "e9f2eae936360534c2868"
+    },
+    {
+      "title": "Darling (JPN ver.)（日本初回限定CD TSGD-5002）",
+      "date": "2015-09-30",
+      "type": "single-album",
+      "typeSource": "https://tower.jp/item/4003041",
+      "source": "https://tower.jp/item/4003041",
+      "catalogCountSource": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+      "credit": "Girl’s Day",
+      "full": true,
+      "catalogCount": 4,
+      "rights": {
+        "name": "KISS Entertainment",
+        "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1"
+      },
+      "editionNote": "日本正式出道单曲，初回CD含三首日语曲及一首伴奏，附DVD不计音频。",
+      "intro": "日本正式出道单曲，初回CD含三首日语曲及一首伴奏，附DVD不计音频。",
+      "introSource": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+      "alternateSources": [
+        "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1"
+      ],
+      "tracks": [
+        {
+          "title": "Darling (JPN ver.)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tower.jp/item/4003041",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确日语版。"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "发行商正式文档确认表题曲。"
+          },
+          "routeId": "t5ef8d6fcefe0c5d9d2b8"
+        },
+        {
+          "title": "Twinkle Twinkle (JPN ver.)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tower.jp/item/4003041",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确日语版。"
+          },
+          "routeId": "t4a5c1de3422f07b80543"
+        },
+        {
+          "title": "Ring My Bell (JPN ver.)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tower.jp/item/4003041",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确日语版。"
+          },
+          "routeId": "ted15fed46d2f3d742eb9"
+        },
+        {
+          "title": "Darling (Instrumental)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 4,
+          "url": "https://tower.jp/item/4003041",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "tdaf8efaaeac63a24ba92"
+        }
+      ],
+      "routeId": "ebff9933f24bc6281435a"
+    },
+    {
+      "title": "Darling (JPN ver.)（日本通常Type-A CD TSGD-5003）",
+      "date": "2015-09-30",
+      "type": "single-album",
+      "typeSource": "https://tower.jp/item/4003042",
+      "source": "https://tower.jp/item/4003042",
+      "catalogCountSource": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+      "credit": "Girl’s Day",
+      "full": true,
+      "catalogCount": 4,
+      "rights": {
+        "name": "KISS Entertainment",
+        "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1"
+      },
+      "editionNote": "Type-A通常盘含Twinkle Twinkle日语版与两首伴奏。",
+      "intro": "Type-A通常盘含Twinkle Twinkle日语版与两首伴奏。",
+      "introSource": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+      "alternateSources": [
+        "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1"
+      ],
+      "tracks": [
+        {
+          "title": "Darling (JPN ver.)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tower.jp/item/4003042",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确日语版。"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "发行商正式文档确认表题曲。"
+          },
+          "routeId": "t9fa3497b25147f4fbb99"
+        },
+        {
+          "title": "Twinkle Twinkle (JPN ver.)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tower.jp/item/4003042",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确日语版。"
+          },
+          "routeId": "t3732ece345e606f11eb9"
+        },
+        {
+          "title": "Darling (Instrumental)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tower.jp/item/4003042",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "td33f68e064dc588d03b8"
+        },
+        {
+          "title": "Twinkle Twinkle (Instrumental)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 4,
+          "url": "https://tower.jp/item/4003042",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "t3f59cd555dfc6aa10cbf"
+        }
+      ],
+      "routeId": "e4f50f144e343b5ca94d1"
+    },
+    {
+      "title": "Darling (JPN ver.)（日本通常Type-B CD TSGD-5004）",
+      "date": "2015-09-30",
+      "type": "single-album",
+      "typeSource": "https://tower.jp/item/4003043",
+      "source": "https://tower.jp/item/4003043",
+      "catalogCountSource": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+      "credit": "Girl’s Day",
+      "full": true,
+      "catalogCount": 4,
+      "rights": {
+        "name": "KISS Entertainment",
+        "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1"
+      },
+      "editionNote": "Type-B通常盘含Ring My Bell日语版与两首伴奏。",
+      "intro": "Type-B通常盘含Ring My Bell日语版与两首伴奏。",
+      "introSource": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+      "alternateSources": [
+        "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1"
+      ],
+      "tracks": [
+        {
+          "title": "Darling (JPN ver.)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tower.jp/item/4003043",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确日语版。"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "发行商正式文档确认表题曲。"
+          },
+          "routeId": "t37e3ac4d1841c578da43"
+        },
+        {
+          "title": "Ring My Bell (JPN ver.)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tower.jp/item/4003043",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确日语版。"
+          },
+          "routeId": "t46798426f1f49d0d56e3"
+        },
+        {
+          "title": "Darling (Instrumental)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tower.jp/item/4003043",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "t005e354a6fa7f19d71a9"
+        },
+        {
+          "title": "Ring My Bell (Instrumental)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 4,
+          "url": "https://tower.jp/item/4003043",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "t93ac63e0991e32632c97"
+        }
+      ],
+      "routeId": "e6d021ef2db35322ca417"
+    },
+    {
+      "title": "Darling (JPN ver.)（日本成员封面CD TSGD-5005–5008）",
+      "date": "2015-09-30",
+      "type": "single-album",
+      "typeSource": "https://www.netoff.co.jp/detail/0012784343/",
+      "source": "https://www.netoff.co.jp/detail/0012784343/",
+      "catalogCountSource": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+      "credit": "Girl’s Day",
+      "full": true,
+      "catalogCount": 1,
+      "rights": {
+        "name": "KISS Entertainment",
+        "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1"
+      },
+      "editionNote": "四种成员包装均为同一首Darling日语录音，只建一版音轨，封面变体另列。",
+      "intro": "四种成员包装均为同一首Darling日语录音，只建一版音轨，封面变体另列。",
+      "introSource": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+      "alternateSources": [
+        "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1"
+      ],
+      "tracks": [
+        {
+          "title": "Darling (JPN ver.)",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.netoff.co.jp/detail/0012784343/",
+          "trackSourceEvidence": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "官方曲名明确日语版。"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://prtimes.jp/a/?c=9426&f=d9426-20150812-6153.pdf&r=49#page=1",
+            "note": "发行商正式文档确认表题曲。"
+          },
+          "routeId": "tb04b92f6917235fdbf58"
+        }
+      ],
+      "routeId": "e49563b24e701254554fd"
+    },
+    {
+      "title": "Girl’s Day Best Album (JAPAN LIMITED ver.)（CD TSGD-5001）",
+      "date": "2014-11-26",
+      "type": "compilation",
+      "typeSource": "https://tower.jp/item/3756967",
+      "source": "https://tower.jp/item/3756967",
+      "catalogCountSource": "https://ranran-entame.com/eventrepo/33076.html",
+      "credit": "Girl’s Day",
+      "full": true,
+      "catalogCount": 10,
+      "rights": {
+        "name": "KISS Entertainment",
+        "source": "https://ranran-entame.com/eventrepo/33076.html"
+      },
+      "editionNote": "日本限定精选辑，KISS Entertainment发行，Tower Records 渋谷企划；十首CD，另附PV DVD不计音频。",
+      "intro": "日本限定精选辑，KISS Entertainment发行，Tower Records 渋谷企划；十首CD，另附PV DVD不计音频。",
+      "introSource": "https://ranran-entame.com/eventrepo/33076.html",
+      "alternateSources": [
+        "https://ranran-entame.com/eventrepo/33076.html"
+      ],
+      "tracks": [
+        {
+          "title": "Twinkle Twinkle",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "te9734b8937a357f54dc1"
+        },
+        {
+          "title": "Hug Me Once",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "t2e341200d009ff0ba2cf"
+        },
+        {
+          "title": "Don’t Forget Me",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "tdcaed30844d662b52ca4"
+        },
+        {
+          "title": "Expectation",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 4,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "t576397edbcf058c418b7"
+        },
+        {
+          "title": "Don’t Trust Her",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 5,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "t146deba259599e2e2091"
+        },
+        {
+          "title": "Female President",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 6,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "t3a7bfe058544545b4a18"
+        },
+        {
+          "title": "Something",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 7,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "te6d0866a00e7ded54a65"
+        },
+        {
+          "title": "Darling",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 8,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "t2efdae175f4a14c197c7"
+        },
+        {
+          "title": "Show You",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 9,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "t0a18eece1ab3af3762a2"
+        },
+        {
+          "title": "I Miss You",
+          "credit": "Girl’s Day",
+          "disc": 1,
+          "number": 10,
+          "url": "https://tower.jp/item/3756967",
+          "trackSourceEvidence": "https://ranran-entame.com/eventrepo/33076.html",
+          "routeId": "t2bc58ebeb193414e860b"
+        }
+      ],
+      "routeId": "e25356a71624a070ab1fd"
     }
   ],
   "routeHistory": [

@@ -108,14 +108,33 @@
       "routeId": "eced3ca2ea172d296a528",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/cc/a3/07cca3fa-f61e-6a11-b990-65ba165717ae/cover_KM0018102_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/cc/a3/07cca3fa-f61e-6a11-b990-65ba165717ae/cover_KM0018102_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1705197632",
-        "w": 100,
-        "h": 100,
-        "title": "Door"
+        "w": 600,
+        "h": 600,
+        "title": "Door",
+        "sha256": "92b691f813c32aa9205fab3fc3097bbdd8f1feb54cb6191d90ce5312f1f8b1d8",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "92b691f813c32aa9205fab3fc3097bbdd8f1feb54cb6191d90ce5312f1f8b1d8",
+          "verdict": "clear",
+          "reason": "磨砂玻璃水滴颗粒锐利、中央几何描边清楚，后方人像柔焦为设计",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 11,
-      "catalogCountSource": "https://music.apple.com/us/album/1705197632"
+      "catalogCountSource": "https://music.apple.com/us/album/1705197632",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/cc/a3/07cca3fa-f61e-6a11-b990-65ba165717ae/cover_KM0018102_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1705197632",
+          "w": 100,
+          "h": 100,
+          "title": "Door"
+        }
+      ]
     },
     {
       "title": "I'm",

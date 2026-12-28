@@ -27,15 +27,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/05/d1/31/05d13117-514e-f035-7daa-3d27fa08d8e3/888915426807_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/05/d1/31/05d13117-514e-f035-7daa-3d27fa08d8e3/888915426807_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/generation-2-single/1264348382?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Generation 2"
+        "w": 600,
+        "h": 600,
+        "title": "Generation 2",
+        "sha256": "3fc757c39a267ef5f893bd9e6bcca0abe9be6acad9122147df7c07c81c22a706",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3fc757c39a267ef5f893bd9e6bcca0abe9be6acad9122147df7c07c81c22a706",
+          "verdict": "clear",
+          "reason": "黄色2及白色细笔画、线条与蓝色轮廓边界清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e4ea1a663fd97362a92df",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/generation-2-single/1264348382?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/generation-2-single/1264348382?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/05/d1/31/05d13117-514e-f035-7daa-3d27fa08d8e3/888915426807_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/generation-2-single/1264348382?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Generation 2"
+        }
+      ]
     },
     {
       "title": "Papillon",
@@ -123,7 +142,15 @@
         "w": 640,
         "h": 640,
         "title": "The Package (Original Television Soundtrack), Pt. 4",
-        "note": "沿用同一Spotify原始Artwork标识、先前精确原版ID及已有题名/封面证据；本轮高分辨率原图实际解码，仅展示源图链接。"
+        "note": "沿用同一Spotify原始Artwork标识、先前精确原版ID及已有题名/封面证据；本轮高分辨率原图实际解码，仅展示源图链接。",
+        "sha256": "49abddc6b733d6396645aa62ee8460540ff1cc5a4e66643e06c7103cfb5bbebe",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "49abddc6b733d6396645aa62ee8460540ff1cc5a4e66643e06c7103cfb5bbebe",
+          "verdict": "clear",
+          "reason": "树叶、帽子织纹、车把和衣物边缘清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {

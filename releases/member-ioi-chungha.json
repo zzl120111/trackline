@@ -60,14 +60,33 @@
       "routeId": "efe32c6176eba941b3043",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/39/19/dc/3919dc06-5e59-82e4-43fa-3a15e12e674a/8809534469367_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/39/19/dc/3919dc06-5e59-82e4-43fa-3a15e12e674a/8809534469367_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1569280264",
-        "w": 100,
-        "h": 100,
-        "title": "Offset"
+        "w": 600,
+        "h": 600,
+        "title": "Offset",
+        "sha256": "3ad09219827467264ef729af94e11836d313678978f658fa45afe0782e08098b",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3ad09219827467264ef729af94e11836d313678978f658fa45afe0782e08098b",
+          "verdict": "clear",
+          "reason": "睫毛、虹膜边缘及颜料涂刷纹理清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/1569280264"
+      "catalogCountSource": "https://music.apple.com/us/album/1569280264",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/39/19/dc/3919dc06-5e59-82e4-43fa-3a15e12e674a/8809534469367_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1569280264",
+          "w": 100,
+          "h": 100,
+          "title": "Offset"
+        }
+      ]
     },
     {
       "title": "Algorithm",

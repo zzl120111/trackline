@@ -302,14 +302,39 @@
         {
           "title": "Umbrella (JP Ver.)",
           "credit": "DK",
-          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=85475400",
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=107378486",
           "disc": 1,
           "number": 1,
-          "routeId": "t09a52138036fae1c2d41"
+          "routeId": "t09a52138036fae1c2d41",
+          "previousTrackUrl": "https://www.genie.co.kr/detail/albumInfo?axnm=85475400",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85475400",
+            "sourceTrackTitle": "Umbrella (JP Ver.)",
+            "sourceCredit": "김동혁 (DK)",
+            "note": "genie官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
+          }
         }
       ],
       "editionNote": "1/1 个曲位；Genie一曲日本版。",
-      "routeId": "e9c23e960a9b79e177dd2"
+      "routeId": "e9c23e960a9b79e177dd2",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/085/475/400/85475400_1722470267054_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85475400",
+        "title": "Umbrella (Japanese Version)",
+        "w": 600,
+        "h": 600,
+        "sha256": "5233003cabfb0e372d2fd982a2bcf71df5cba4ebe03e950d77aed558ba9bbb2a",
+        "method": "Genie固定发行ID原页面发行日期、完整曲序与数量一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5233003cabfb0e372d2fd982a2bcf71df5cba4ebe03e950d77aed558ba9bbb2a",
+          "verdict": "unknown",
+          "reason": "水彩笔触和柔焦背景属于画面设计，不能验证真实清晰",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

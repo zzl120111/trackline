@@ -55,11 +55,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4a/b8/c4/4ab8c442-78f7-1b2e-58f1-e58d2e80cd1d/21UMGIM55554.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4a/b8/c4/4ab8c442-78f7-1b2e-58f1-e58d2e80cd1d/21UMGIM55554.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/windy-ep/1574124144",
-        "w": 100,
-        "h": 100,
-        "title": "Windy"
+        "w": 600,
+        "h": 600,
+        "title": "Windy",
+        "sha256": "9512f80642b2893fb817550481dcd1bae042645e6747a47a32f44e86bf8369ba",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9512f80642b2893fb817550481dcd1bae042645e6747a47a32f44e86bf8369ba",
+          "verdict": "clear",
+          "reason": "棕榈树细叶、卡通描边及面包表面颗粒清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2021 CUBE ENTERTAINMENT INC.",
@@ -67,7 +76,17 @@
       },
       "routeId": "ee7b716a404768998adeb",
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/windy-ep/1574124144"
+      "catalogCountSource": "https://music.apple.com/us/album/windy-ep/1574124144",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4a/b8/c4/4ab8c442-78f7-1b2e-58f1-e58d2e80cd1d/21UMGIM55554.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/windy-ep/1574124144",
+          "w": 100,
+          "h": 100,
+          "title": "Windy"
+        }
+      ]
     },
     {
       "title": "Jelly",
@@ -522,7 +541,7 @@
         {
           "title": "I'm gonna TOESA (Japanese ver.)",
           "credit": "SOYEON (Narr. Akira Kawashima)",
-          "url": "https://www.youtube.com/watch?v=PKK0LO8K0s0",
+          "url": "https://music.apple.com/jp/album/%E4%BC%9A%E7%A4%BE-%E8%BE%9E%E3%82%81%E3%81%BE%E3%81%99-japanese-ver/6842962218?i=6842962220&uo=4",
           "disc": 1,
           "number": 1,
           "routeId": "t00430468ee77d5b66522",
@@ -533,6 +552,14 @@
             ],
             "source": "https://www.youtube.com/watch?v=PKK0LO8K0s0",
             "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          },
+          "previousTrackUrl": "https://www.youtube.com/watch?v=PKK0LO8K0s0",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=6842962218&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "会社、辞めます。 (Japanese ver.)",
+            "sourceCredit": "SOYEON",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。原旁白署名保留，JP公开曲目主艺人栏仅SOYEON。"
           }
         }
       ],

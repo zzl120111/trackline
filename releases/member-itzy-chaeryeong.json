@@ -107,14 +107,33 @@
       "routeId": "ee209ed3d3cbad777dcd0",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/07/15/97071572-f9fc-1f84-45ba-b4eb89c36d03/cover_KM0020778_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/07/15/97071572-f9fc-1f84-45ba-b4eb89c36d03/cover_KM0020778_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/who-is-she-original-soundtrack-pt-1-single/1785166196",
-        "w": 100,
-        "h": 100,
-        "title": "Who Is She Original Soundtrack Pt.1"
+        "w": 600,
+        "h": 600,
+        "title": "Who Is She Original Soundtrack Pt.1",
+        "sha256": "b682d256b8ea46d6f26ff37a2ef9b833c4c70cc33000b3a8e60337cd27fb2d64",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b682d256b8ea46d6f26ff37a2ef9b833c4c70cc33000b3a8e60337cd27fb2d64",
+          "verdict": "clear",
+          "reason": "人像发丝、眼部及衣领边缘可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/who-is-she-original-soundtrack-pt-1-single/1785166196"
+      "catalogCountSource": "https://music.apple.com/us/album/who-is-she-original-soundtrack-pt-1-single/1785166196",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/07/15/97071572-f9fc-1f84-45ba-b4eb89c36d03/cover_KM0020778_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/who-is-she-original-soundtrack-pt-1-single/1785166196",
+          "w": 100,
+          "h": 100,
+          "title": "Who Is She Original Soundtrack Pt.1"
+        }
+      ]
     },
     {
       "title": "No tail to tell, Pt. 4 (Original Soundtrack)",

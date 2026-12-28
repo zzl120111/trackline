@@ -300,7 +300,15 @@
         "w": 640,
         "h": 640,
         "title": "I'LL LIKE YOU",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "27004660ee34b427e148280b909de71d12c9ff2882bc454be4216d02f9cfe04c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "27004660ee34b427e148280b909de71d12c9ff2882bc454be4216d02f9cfe04c",
+          "verdict": "clear",
+          "reason": "花园树叶、建筑窗格、衣服纹理及滑板车细节清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2024 BELIFT LAB",
@@ -1018,14 +1026,33 @@
       "routeId": "e79906cee4ccb133c489d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/dd/38/7add3855-6b63-424b-4617-7fdd80b30afe/25UM1IM06749.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/dd/38/7add3855-6b63-424b-4617-7fdd80b30afe/25UM1IM06749.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/toki-yo-tomare-ep/1833184647?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Toki Yo Tomare"
+        "w": 600,
+        "h": 600,
+        "title": "Toki Yo Tomare",
+        "sha256": "e10515d5386f7e169b3aff22ac6a56b25257b31de291a92f4fa60fe63ede0fe6",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e10515d5386f7e169b3aff22ac6a56b25257b31de291a92f4fa60fe63ede0fe6",
+          "verdict": "clear",
+          "reason": "手绘书本与房屋线条、铅笔纹理及小字号清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 4,
-      "catalogCountSource": "https://music.apple.com/us/album/toki-yo-tomare-ep/1833184647?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/toki-yo-tomare-ep/1833184647?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/dd/38/7add3855-6b63-424b-4617-7fdd80b30afe/25UM1IM06749.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/toki-yo-tomare-ep/1833184647?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Toki Yo Tomare"
+        }
+      ]
     },
     {
       "title": "Sunday Morning",
@@ -1053,14 +1080,33 @@
       "routeId": "e7c97378e5da10455a456",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/3b/4d/6f3b4db5-0e18-09cc-a37c-2e1dc035d32e/25UM2IM03879.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/3b/4d/6f3b4db5-0e18-09cc-a37c-2e1dc035d32e/25UM2IM03879.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/sunday-morning-single/1861749531?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Sunday Morning"
+        "w": 600,
+        "h": 600,
+        "title": "Sunday Morning",
+        "sha256": "7f92b7000b22e40016e3106b541dad667371c08f059cef7d179d346bcbfa9dd5",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7f92b7000b22e40016e3106b541dad667371c08f059cef7d179d346bcbfa9dd5",
+          "verdict": "clear",
+          "reason": "桌布蕾丝纹、人物发丝及木桌棱角清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/sunday-morning-single/1861749531?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/sunday-morning-single/1861749531?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/3b/4d/6f3b4db5-0e18-09cc-a37c-2e1dc035d32e/25UM2IM03879.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/sunday-morning-single/1861749531?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Sunday Morning"
+        }
+      ]
     },
     {
       "title": "Baby It’s Both (Tick-Tack English Ver.) [feat. Ava Max]",

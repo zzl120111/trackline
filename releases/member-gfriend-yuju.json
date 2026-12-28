@@ -41,7 +41,24 @@
         }
       ],
       "editionNote": "Melon发行方实际曲目表；不是个人生涯全量。",
-      "routeId": "e6ae3ffe866d7a1952933"
+      "routeId": "e6ae3ffe866d7a1952933",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/023/12/287/2312287_500.jpg",
+        "source": "https://www.melon.com/album/detail.htm?albumId=2312287",
+        "title": "Girl Who Sees Smell OST Pt.2",
+        "w": 500,
+        "h": 500,
+        "sha256": "6a7e78838b007d05123ea3b3bfcd081cafc14ea42ce983d239a646a2f2462c37",
+        "method": "Melon固定发行ID原页面发行日期、完整曲序与数量一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6a7e78838b007d05123ea3b3bfcd081cafc14ea42ce983d239a646a2f2462c37",
+          "verdict": "clear",
+          "reason": "花瓣、枝条轮廓及小号印刷文字原尺寸可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     },
     {
       "title": "우연히 봄 Special Edition",
@@ -58,12 +75,20 @@
           "credit": "Loco & YUJU",
           "disc": 1,
           "number": 1,
-          "url": "https://www.melon.com/album/detail.htm?albumId=2319553",
+          "url": "https://www.melon.com/song/detail.htm?songId=5704804",
           "routeId": "t9698f545f332a5b3e237",
           "trackRole": {
             "code": "title",
             "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
             "note": "Melon本发行该精确曲位明确标示타이틀 곡。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=2319553",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
+            "sourceTrackTitle": "우연히 봄 (Acoustic Ver.)",
+            "sourceCredit": "로꼬 & 유주 (YUJU)",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -71,15 +96,23 @@
           "credit": "Loco & YUJU",
           "disc": 1,
           "number": 2,
-          "url": "https://www.melon.com/album/detail.htm?albumId=2319553",
-          "routeId": "t23a3609d43fe013cb9e3"
+          "url": "https://www.melon.com/song/detail.htm?songId=5704805",
+          "routeId": "t23a3609d43fe013cb9e3",
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=2319553",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
+            "sourceTrackTitle": "우연히 봄",
+            "sourceCredit": "로꼬 & 유주 (YUJU)",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
+          }
         },
         {
           "title": "우연히 봄 (Acoustic Ver. Inst.)",
           "credit": "Loco & YUJU",
           "disc": 1,
           "number": 3,
-          "url": "https://www.melon.com/album/detail.htm?albumId=2319553",
+          "url": "https://www.melon.com/song/detail.htm?songId=5704806",
           "routeId": "t335efe8949de06da10a2",
           "trackLanguage": {
             "kind": "instrumental",
@@ -91,6 +124,14 @@
             "code": "instrumental",
             "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
             "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=2319553",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
+            "sourceTrackTitle": "우연히 봄 (Acoustic Ver.) (Inst.)",
+            "sourceCredit": "로꼬 & 유주 (YUJU)",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -98,7 +139,7 @@
           "credit": "Loco & YUJU",
           "disc": 1,
           "number": 4,
-          "url": "https://www.melon.com/album/detail.htm?albumId=2319553",
+          "url": "https://www.melon.com/song/detail.htm?songId=5704807",
           "routeId": "tec4b46cf29826a21696b",
           "trackRole": {
             "code": "instrumental",
@@ -110,6 +151,14 @@
             "codes": [],
             "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
             "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=2319553",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
+            "sourceTrackTitle": "우연히 봄 (Inst.)",
+            "sourceCredit": "로꼬 & 유주 (YUJU)",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         }
       ],
@@ -161,13 +210,32 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "e9a99c33c3a467a9903fa",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/99/ea/0d/99ea0d00-0fe9-daaf-7ba3-b65d6c4cca82/COVER-_DS.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/99/ea/0d/99ea0d00-0fe9-daaf-7ba3-b65d6c4cca82/COVER-_DS.jpg/600x600bb.jpg",
         "provider": "Apple Music",
         "source": "https://music.apple.com/us/album/cherish-single/1092360184",
-        "w": 100,
-        "h": 100,
-        "title": "Cherish"
-      }
+        "w": 600,
+        "h": 600,
+        "title": "Cherish",
+        "sha256": "30e1945564d5d17f23b98c26349b9bc268583aa9cfa5ca7697861a9c67622e3e",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "30e1945564d5d17f23b98c26349b9bc268583aa9cfa5ca7697861a9c67622e3e",
+          "verdict": "clear",
+          "reason": "衣服织纹、发丝、手绘韩文和竖向木板线清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/99/ea/0d/99ea0d00-0fe9-daaf-7ba3-b65d6c4cca82/COVER-_DS.jpg/100x100bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/cherish-single/1092360184",
+          "w": 100,
+          "h": 100,
+          "title": "Cherish"
+        }
+      ]
     },
     {
       "title": "Heart Signal",
@@ -432,15 +500,23 @@
           "credit": "YUJU",
           "disc": 1,
           "number": 1,
-          "url": "https://www.melon.com/album/detail.htm?albumId=10464494",
-          "routeId": "t253a9d0d012b597a9532"
+          "url": "https://www.melon.com/song/detail.htm?songId=32800394",
+          "routeId": "t253a9d0d012b597a9532",
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=10464494",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=10464494",
+            "sourceTrackTitle": "First Day",
+            "sourceCredit": "유주 (YUJU)",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
+          }
         },
         {
           "title": "First Day (Inst.)",
           "credit": "YUJU",
           "disc": 1,
           "number": 2,
-          "url": "https://www.melon.com/album/detail.htm?albumId=10464494",
+          "url": "https://www.melon.com/song/detail.htm?songId=32800395",
           "routeId": "t4afe6fbe8a8bc1f94051",
           "trackRole": {
             "code": "instrumental",
@@ -452,11 +528,36 @@
             "codes": [],
             "source": "https://www.melon.com/album/detail.htm?albumId=10464494",
             "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=10464494",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=10464494",
+            "sourceTrackTitle": "First Day (Inst.)",
+            "sourceCredit": "유주 (YUJU)",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         }
       ],
       "editionNote": "Melon发行方实际曲目表；不是个人生涯全量。",
-      "routeId": "e98505f22d522545d903f"
+      "routeId": "e98505f22d522545d903f",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/104/64/494/10464494_20200721180658_500.jpg?a44c0a3698704ff37de9dbaaef63cdeb",
+        "source": "https://www.melon.com/album/detail.htm?albumId=10464494",
+        "title": "우리, 사랑했을까 OST Part.3",
+        "w": 500,
+        "h": 500,
+        "sha256": "03d20f46812343e9716878ea8578ffeeaffe41a0586ab3e3c998130676c56d5c",
+        "method": "Melon固定发行ID原页面发行日期、完整曲序与数量一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "03d20f46812343e9716878ea8578ffeeaffe41a0586ab3e3c998130676c56d5c",
+          "verdict": "clear",
+          "reason": "原尺寸雨丝、衣物条纹及人物轮廓清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     },
     {
       "title": "앨리스 OST Part.1",
@@ -473,15 +574,23 @@
           "credit": "YUJU feat. ISHXRK",
           "disc": 1,
           "number": 1,
-          "url": "https://www.melon.com/album/detail.htm?albumId=10482246",
-          "routeId": "tbe1ca817144e2fb7857e"
+          "url": "https://www.melon.com/song/detail.htm?songId=32887104",
+          "routeId": "tbe1ca817144e2fb7857e",
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=10482246",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=10482246",
+            "sourceTrackTitle": "Secret (Feat. ISHXRK)",
+            "sourceCredit": "유주 (YUJU)",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
+          }
         },
         {
           "title": "Secret (Inst.)",
           "credit": "YUJU feat. ISHXRK",
           "disc": 1,
           "number": 2,
-          "url": "https://www.melon.com/album/detail.htm?albumId=10482246",
+          "url": "https://www.melon.com/song/detail.htm?songId=32887105",
           "routeId": "ta44572fc2af393f41958",
           "trackRole": {
             "code": "instrumental",
@@ -493,6 +602,14 @@
             "codes": [],
             "source": "https://www.melon.com/album/detail.htm?albumId=10482246",
             "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=10482246",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=10482246",
+            "sourceTrackTitle": "Secret (Feat. ISHXRK) (Inst.)",
+            "sourceCredit": "유주 (YUJU)",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         }
       ],
@@ -973,7 +1090,15 @@
         "w": 640,
         "h": 640,
         "title": "[REC.]",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "c9225ff1d5c18b12d965c432e74029a91b9ee9e51c9594b4396181189f2bb7d1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c9225ff1d5c18b12d965c432e74029a91b9ee9e51c9594b4396181189f2bb7d1",
+          "verdict": "clear",
+          "reason": "眼妆、虹膜、发丝与皮肤細节清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/6ofVW04Q32gN1Hxk50S9Fi",
@@ -2156,7 +2281,24 @@
           "routeId": "t316a4b6644e9246e2451"
         }
       ],
-      "routeId": "ed3a75086a9ca8290d83a"
+      "routeId": "ed3a75086a9ca8290d83a",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/e8/93/a2e89323-2735-224b-b03e-e49e1ec3c76c/887928028381.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/this-isnt-the-end-with-yuju-single/1799899143?uo=4",
+        "title": "This Isn't The End (with YUJU) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "0bc82f38b5d711b1d6d181265034cc2805518ea2aee9894f877f5e4512282fc8",
+        "method": "Apple官方固定发行ID日期2025-03-05、总曲数2、完整曲序一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0bc82f38b5d711b1d6d181265034cc2805518ea2aee9894f877f5e4512282fc8",
+          "verdict": "unknown",
+          "reason": "复古柔焦摄影及花朵前景造成主体运动模糊，不能确认实际高清",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     },
     {
       "title": "유별나! 문셰프 (Original Television Soundtrack), Pt. 1 - Single",
@@ -2268,7 +2410,24 @@
           "routeId": "t10c920a7742cb3bc7aa2"
         }
       ],
-      "routeId": "e9bd0dcc10bcdb4a8edf9"
+      "routeId": "e9bd0dcc10bcdb4a8edf9",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/37/8d/09378d2b-bf29-2296-8fa9-bec8923b4fdd/888735925931.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/the-last-exam-monthly-project-2018-november-yoon-jong/1500389593?uo=4",
+        "title": "The Last Exam (Monthly Project 2018 November Yoon Jong Shin) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "17c1bec36adbd7d0786910f6d73df76c1a30d3197f3df10db3af1d0f1be14e66",
+        "method": "Apple官方固定发行ID日期2018-11-09、总曲数1、完整曲序一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "17c1bec36adbd7d0786910f6d73df76c1a30d3197f3df10db3af1d0f1be14e66",
+          "verdict": "clear",
+          "reason": "屋面瓦片、窗框和树叶结构清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

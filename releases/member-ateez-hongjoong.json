@@ -31,7 +31,15 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "Taste of Korea"
+        "title": "Taste of Korea",
+        "sha256": "b23712ffc2b7a7121293ce0fded99c5f55f2dfa75da957622d38402a98f41e12",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b23712ffc2b7a7121293ce0fded99c5f55f2dfa75da957622d38402a98f41e12",
+          "verdict": "clear",
+          "reason": "蓝白字体规则几何边界、细字及反向重复笔画清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "eca2af7f2ac2b88173165"
     },
@@ -217,12 +225,37 @@
           "number": 1,
           "title": "Almost",
           "credit": "Bradley Simpson, HONGJOONG",
-          "url": "https://music.apple.com/us/album/almost-single/1825397964",
-          "routeId": "tc56b725eda90cf6f8edc"
+          "url": "https://music.apple.com/us/album/almost/1825397964?i=1825397974&uo=4",
+          "routeId": "tc56b725eda90cf6f8edc",
+          "previousTrackUrl": "https://music.apple.com/us/album/almost-single/1825397964",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1825397964&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Almost",
+            "sourceCredit": "Bradley Simpson & HONGJOONG",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。"
+          }
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
-      "routeId": "e873f1570813f0e5c3bcc"
+      "routeId": "e873f1570813f0e5c3bcc",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/d5/88/dad588bf-dd48-e37c-af59-ef385cc20325/196873387987.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/almost-single/1825397964",
+        "title": "Almost",
+        "w": 600,
+        "h": 600,
+        "sha256": "e60f273aa4ecded45b6906c4347b1b5cd008ae6e1ed7a03bc2567a3c0b59f2f2",
+        "method": "Apple官方固定发行ID日期2025-07-25、总曲数1、完整曲序一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e60f273aa4ecded45b6906c4347b1b5cd008ae6e1ed7a03bc2567a3c0b59f2f2",
+          "verdict": "unknown",
+          "reason": "舞台照片有明显刻意运动模糊，不能证实清晰",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     },
     {
       "title": "KPOPPED (Apple TV+ Original Series Soundtrack)",
@@ -364,8 +397,16 @@
           "number": 1,
           "title": "ENOuGH",
           "credit": "HONGJOONG, Bazzi",
-          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=88078272",
-          "routeId": "tf3e36d599ddb8699392e"
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=116603201",
+          "routeId": "tf3e36d599ddb8699392e",
+          "previousTrackUrl": "https://www.genie.co.kr/detail/albumInfo?axnm=88078272",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88078272",
+            "sourceTrackTitle": "ENOuGH",
+            "sourceCredit": "홍중 (ATEEZ) & Bazzi",
+            "note": "genie官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
+          }
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",

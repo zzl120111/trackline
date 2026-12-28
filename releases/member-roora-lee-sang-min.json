@@ -99,7 +99,7 @@
           "disc": 1,
           "number": 12,
           "credit": "터보",
-          "url": "https://www.melon.com/album/detail.htm?albumId=2657769",
+          "url": "https://www.melon.com/song/detail.htm?songId=7985338",
           "routeId": "t36be5e7e0a588f9a9c4c",
           "verifiedContributors": [
             {
@@ -109,7 +109,15 @@
               "source": "https://music.bugs.co.kr/album/543391",
               "identitySource": "https://music.bugs.co.kr/album/543391"
             }
-          ]
+          ],
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=2657769",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=2657769",
+            "sourceTrackTitle": "가요 톱 10 (Feat. 이하늘, 지누, 이상민)",
+            "sourceCredit": "터보",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
+          }
         }
       ]
     }

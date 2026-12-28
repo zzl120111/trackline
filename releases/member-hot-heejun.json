@@ -121,7 +121,15 @@
         "source": "https://open.spotify.com/album/4cx5ePY1Q2I1eMPn9qObX0",
         "w": 560,
         "h": 640,
-        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。"
+        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。",
+        "sha256": "6d7cd92ccadc1baf4da40ffe4f58937be0773ba1bca95d746c8099e20442284d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6d7cd92ccadc1baf4da40ffe4f58937be0773ba1bca95d746c8099e20442284d",
+          "verdict": "unknown",
+          "reason": "暗色书法背景和小字号均呈低对比度柔化，无法证实高清",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {

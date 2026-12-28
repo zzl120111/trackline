@@ -27,15 +27,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/18/6a/fd186ac1-686f-5e71-d872-e3f206a80e79/8809550016767_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/18/6a/fd186ac1-686f-5e71-d872-e3f206a80e79/8809550016767_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1646167756",
-        "w": 100,
-        "h": 100,
-        "title": "Eating Alone"
+        "w": 600,
+        "h": 600,
+        "title": "Eating Alone",
+        "sha256": "16cdf6ad6e8f081afc4f7202bace07b83e8b6d5314e4489449d873498c14402a",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "16cdf6ad6e8f081afc4f7202bace07b83e8b6d5314e4489449d873498c14402a",
+          "verdict": "clear",
+          "reason": "红色书法笔刷纹理及背景谱线原尺寸可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e7afab72e66b120d81064",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/1646167756"
+      "catalogCountSource": "https://music.apple.com/us/album/1646167756",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/18/6a/fd186ac1-686f-5e71-d872-e3f206a80e79/8809550016767_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1646167756",
+          "w": 100,
+          "h": 100,
+          "title": "Eating Alone"
+        }
+      ]
     },
     {
       "title": "Piece of BTOB, Vol. 4",
@@ -81,15 +100,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4e/68/1a/4e681a63-5506-55c2-1bfd-1a1ba05a5cda/cover-_DS.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4e/68/1a/4e681a63-5506-55c2-1bfd-1a1ba05a5cda/cover-_DS.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1262984768",
-        "w": 100,
-        "h": 100,
-        "title": "Piece of BTOB, Vol. 4"
+        "w": 600,
+        "h": 600,
+        "title": "Piece of BTOB, Vol. 4",
+        "sha256": "4e15ebca7510cfc063b3675bb7dc970917a3440ff70ba9861155f222272ead73",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4e15ebca7510cfc063b3675bb7dc970917a3440ff70ba9861155f222272ead73",
+          "verdict": "clear",
+          "reason": "画布纹理、海浪绘制笔触及英文字母轮廓清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e79923055cde429a9015a",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/1262984768"
+      "catalogCountSource": "https://music.apple.com/us/album/1262984768",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4e/68/1a/4e681a63-5506-55c2-1bfd-1a1ba05a5cda/cover-_DS.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1262984768",
+          "w": 100,
+          "h": 100,
+          "title": "Piece of BTOB, Vol. 4"
+        }
+      ]
     },
     {
       "title": "This Is Us",
@@ -693,7 +731,14 @@
         "sha256": "6f151a20b736c2fd8d601d175185ff34f77b78cfb972eb8c662661a6cc8e7700",
         "title": "Sing For You- 7th Challenge - Eating Alone",
         "variantLabel": "Spotify 正式数字版",
-        "note": "平台发行ID已存在；正式发行名称、发行日期 2017-03-19、总曲数 1 一致；实解码 640×640。只使用平台封面链接。"
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2017-03-19、总曲数 1 一致；实解码 640×640。只使用平台封面链接。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6f151a20b736c2fd8d601d175185ff34f77b78cfb972eb8c662661a6cc8e7700",
+          "verdict": "clear",
+          "reason": "书法边缘、白色背景谱线细节清楚；同57画面不是新视觉版本",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {

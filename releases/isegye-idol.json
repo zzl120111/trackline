@@ -594,13 +594,33 @@
       "routeId": "e7c1c127aa4906bccecca",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/f5/76/02f576f5-b10f-3a3d-4e5c-715affeb4f17/888272183238.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/f5/76/02f576f5-b10f-3a3d-4e5c-715affeb4f17/888272183238.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/smile-for-you-single/6778717963?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Smile For You - Single",
-        "note": "已核指定发行原版封面实际解码；浏览器展示缓存"
-      }
+        "w": 600,
+        "h": 600,
+        "title": "Smile For You",
+        "note": "已核指定发行原版封面实际解码；浏览器展示缓存",
+        "sha256": "ca19699df85a856cd98c73fbcdbb142357f6330c8f3776fe8751dff950a2af0d",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ca19699df85a856cd98c73fbcdbb142357f6330c8f3776fe8751dff950a2af0d",
+          "verdict": "clear",
+          "reason": "立体奶油式字形的轮廓与高光结构可辨，背景柔焦属设计",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/f5/76/02f576f5-b10f-3a3d-4e5c-715affeb4f17/888272183238.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/smile-for-you-single/6778717963?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Smile For You - Single",
+          "note": "已核指定发行原版封面实际解码；浏览器展示缓存"
+        }
+      ]
     },
     {
       "title": "Across Dimensions",

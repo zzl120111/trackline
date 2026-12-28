@@ -31,13 +31,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/18/98/19189856-b08f-4024-42d7-07c2b12c1e4d/cover-I.M_DS.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/18/98/19189856-b08f-4024-42d7-07c2b12c1e4d/cover-I.M_DS.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/madeleine-feat-j-han-single/1167289012?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Madeleine (feat. J.Han) - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "c634378955ddd552379897fa11844226b2334efc720af6c1234cebb5ee501876",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c634378955ddd552379897fa11844226b2334efc720af6c1234cebb5ee501876",
+          "verdict": "clear",
+          "reason": "花瓣拼贴边线、纸面颗粒和草叶细线清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/18/98/19189856-b08f-4024-42d7-07c2b12c1e4d/cover-I.M_DS.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/madeleine-feat-j-han-single/1167289012?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Madeleine (feat. J.Han) - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "Horizon - Single",
@@ -411,16 +431,32 @@
           "number": 2,
           "title": "Blame",
           "credit": "I.M",
-          "url": "https://music.apple.com/us/album/overdrive-ep/1691511438",
-          "routeId": "t1f27444448e06e9a0a5e"
+          "url": "https://music.apple.com/us/album/blame/1691511438?i=1691511441&uo=4",
+          "routeId": "t1f27444448e06e9a0a5e",
+          "previousTrackUrl": "https://music.apple.com/us/album/overdrive-ep/1691511438",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1691511438&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Blame",
+            "sourceCredit": "I.M",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。"
+          }
         },
         {
           "disc": 1,
           "number": 3,
           "title": "Dumb",
           "credit": "I.M",
-          "url": "https://music.apple.com/us/album/overdrive-ep/1691511438",
-          "routeId": "t221afa170dfbc7185bca"
+          "url": "https://music.apple.com/us/album/dumb/1691511438?i=1691511442&uo=4",
+          "routeId": "t221afa170dfbc7185bca",
+          "previousTrackUrl": "https://music.apple.com/us/album/overdrive-ep/1691511438",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1691511438&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Dumb",
+            "sourceCredit": "I.M",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。"
+          }
         },
         {
           "disc": 1,
@@ -435,16 +471,32 @@
           "number": 5,
           "title": "More",
           "credit": "I.M",
-          "url": "https://music.apple.com/us/album/overdrive-ep/1691511438",
-          "routeId": "t993724990d758b3d656b"
+          "url": "https://music.apple.com/us/album/more/1691511438?i=1691511452&uo=4",
+          "routeId": "t993724990d758b3d656b",
+          "previousTrackUrl": "https://music.apple.com/us/album/overdrive-ep/1691511438",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1691511438&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "More",
+            "sourceCredit": "I.M",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。"
+          }
         },
         {
           "disc": 1,
           "number": 6,
           "title": "Not Sorry",
           "credit": "I.M",
-          "url": "https://music.apple.com/us/album/overdrive-ep/1691511438",
-          "routeId": "t0bba641de6b01cf5a77e"
+          "url": "https://music.apple.com/us/album/not-sorry/1691511438?i=1691511467&uo=4",
+          "routeId": "t0bba641de6b01cf5a77e",
+          "previousTrackUrl": "https://music.apple.com/us/album/overdrive-ep/1691511438",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1691511438&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Not Sorry",
+            "sourceCredit": "I.M",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。"
+          }
         }
       ],
       "editionNote": "Apple公开发行页明确6首音频，Bugs发行说明同样确认6且顺序一致。iTunes lookup返回7个总媒体项目但只有6首song；不把MV/非音频项目当歌曲。",

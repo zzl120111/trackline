@@ -302,7 +302,24 @@
         }
       ],
       "editionNote": "正式来源曲位已核；成员视图不代表完整生涯。",
-      "routeId": "e518e71e6d43bc4fe3464"
+      "routeId": "e518e71e6d43bc4fe3464",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/852/413/87852413_1783318298399_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=87852413",
+        "title": "BLUE MOON",
+        "w": 600,
+        "h": 600,
+        "sha256": "033ac49e43d5bf18f9c5faeccb519cf7b6a7e7f05e38bd79c13db109a2f8b44b",
+        "method": "Genie固定发行ID原页面发行日期、完整曲序与数量一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "033ac49e43d5bf18f9c5faeccb519cf7b6a7e7f05e38bd79c13db109a2f8b44b",
+          "verdict": "unknown",
+          "reason": "艺术性发光月球与噪点导致月面细节软化，不能确认高清",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     },
     {
       "title": "I STILL WAITING",
@@ -319,15 +336,23 @@
           "credit": "CHOI SUNG YUN",
           "number": 1,
           "disc": 1,
-          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=88131094",
-          "routeId": "t4261b368f1533847b8c9"
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=116772068",
+          "routeId": "t4261b368f1533847b8c9",
+          "previousTrackUrl": "https://www.genie.co.kr/detail/albumInfo?axnm=88131094",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88131094",
+            "sourceTrackTitle": "I STILL WAITING",
+            "sourceCredit": "최성윤(Y)",
+            "note": "genie官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
+          }
         },
         {
           "title": "I STILL WAITING (Inst.)",
           "credit": "CHOI SUNG YUN",
           "number": 2,
           "disc": 1,
-          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=88131094",
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=116772069",
           "routeId": "tc09384206f0f8232ca1a",
           "trackRole": {
             "code": "instrumental",
@@ -339,11 +364,36 @@
             "codes": [],
             "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88131094",
             "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          },
+          "previousTrackUrl": "https://www.genie.co.kr/detail/albumInfo?axnm=88131094",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88131094",
+            "sourceTrackTitle": "I STILL WAITING (INST.)",
+            "sourceCredit": "최성윤(Y)",
+            "note": "genie官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         }
       ],
       "editionNote": "正式来源曲位已核；成员视图不代表完整生涯。",
-      "routeId": "ef6111d2b5fba41af58d4"
+      "routeId": "ef6111d2b5fba41af58d4",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/131/094/88131094_1788857503161_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88131094",
+        "title": "I STILL WAITING",
+        "w": 600,
+        "h": 600,
+        "sha256": "ab9277002052b858ecd3f500b7983840235d21abca12c0d32c47099a21023367",
+        "method": "Genie固定发行ID原页面发行日期、完整曲序与数量一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ab9277002052b858ecd3f500b7983840235d21abca12c0d32c47099a21023367",
+          "verdict": "unknown",
+          "reason": "人像和背景存在有意运动模糊与颗粒效果，未能验证清晰",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     },
     {
       "title": "하절기 OST",
@@ -360,12 +410,20 @@
           "credit": "CHOI SUNG YUN",
           "number": 1,
           "disc": 1,
-          "url": "https://www.melon.com/album/detail.htm?albumId=14614465",
+          "url": "https://www.melon.com/song/detail.htm?songId=603297333",
           "routeId": "t922eecb48002f12d39b4",
           "trackRole": {
             "code": "title",
             "source": "https://www.melon.com/album/detail.htm?albumId=14614465",
             "note": "Melon本发行该精确曲位明确标示타이틀 곡。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=14614465",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=14614465",
+            "sourceTrackTitle": "Summer",
+            "sourceCredit": "최성윤(Y)",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         }
       ],

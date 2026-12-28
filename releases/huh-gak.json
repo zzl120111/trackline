@@ -47,14 +47,33 @@
       "routeId": "e14abcd939d4ec4fd0bff",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/a9/67/60a967e6-dc95-2e7d-426b-9f9d055f2700/823375413158_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/a9/67/60a967e6-dc95-2e7d-426b-9f9d055f2700/823375413158_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/always-single/6807679055?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Always"
+        "w": 600,
+        "h": 600,
+        "title": "Always",
+        "sha256": "dae2e19343f7c18a5fddec613dbd5b04b3170bacbc41d7afb12904f4cdcb96f5",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "dae2e19343f7c18a5fddec613dbd5b04b3170bacbc41d7afb12904f4cdcb96f5",
+          "verdict": "clear",
+          "reason": "人像眼部、皮肤细纹及发茬清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/always-single/6807679055?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/always-single/6807679055?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/a9/67/60a967e6-dc95-2e7d-426b-9f9d055f2700/823375413158_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/always-single/6807679055?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Always"
+        }
+      ]
     },
     {
       "title": "Huh Gak 1st Mini Album - EP",

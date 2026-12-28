@@ -353,13 +353,33 @@
       "routeId": "e0dae03eb7b6b2029aa89",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0248e029e672cbf044048222d9",
+        "url": "https://i.scdn.co/image/ab67616d0000b27348e029e672cbf044048222d9",
         "title": "나비잠 Sweet Dream - SM STATION",
         "source": "https://open.spotify.com/album/6RJfp9nz8JiPnX8v3BZeRi",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
-      }
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。",
+        "sha256": "cd64b0bf2ecbccd4e0c9bf9d22761dcb79a844120483f3e73abce637b4baf2a1",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cd64b0bf2ecbccd4e0c9bf9d22761dcb79a844120483f3e73abce637b4baf2a1",
+          "verdict": "clear",
+          "reason": "韩文字形清楚，衣料边缘、翻领及鞋带细结构可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0248e029e672cbf044048222d9",
+          "title": "나비잠 Sweet Dream - SM STATION",
+          "source": "https://open.spotify.com/album/6RJfp9nz8JiPnX8v3BZeRi",
+          "w": 300,
+          "h": 300,
+          "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        }
+      ]
     },
     {
       "title": "Charm of Life - SM STATION",

@@ -1372,7 +1372,14 @@
           "url": "https://music.bugs.co.kr/album/4077499",
           "genre": "R&B/Soul（发行分类）",
           "genreSource": "https://music.bugs.co.kr/album/4077499",
-          "routeId": "t235f1e686f4c802f4532"
+          "routeId": "t235f1e686f4c802f4532",
+          "candidateTrackUrl": "https://music.bugs.co.kr/track/6167649?wl_ref=list_tr_08_ab",
+          "candidateTrackEvidence": {
+            "url": "https://music.bugs.co.kr/track/6167649?wl_ref=list_tr_08_ab",
+            "source": "https://music.bugs.co.kr/album/4077499?wl_ref=list_tr_11_ar",
+            "status": "album-linked-target-unreachable",
+            "note": "Bugs官方发行#8原曲信息链接目标，点击目标页受限。保持原曲URL，不记为已实测直达。"
+          }
         }
       ],
       "routeId": "e620dda14eb832916835a",
@@ -1388,6 +1395,13 @@
           "https://itunes.apple.com/lookup?id=1770473365&country=us&entity=song&limit=200"
         ],
         "note": "Apple US实际10/10完整曲序与厂牌给实体发行商的数字发行说明、10曲对应；#8 ING feat.Gaeko & PENOMECO明确2022 Remaster；原Bugs曲目中文/韩文原名及参与署名保留，Bugs原同ID曲序未能全量独立核实，不计严格原版完整率。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4077499",
+        "routeId": "e0dc1c35f5ca82b26adf3",
+        "title": "Avenue",
+        "source": "https://music.bugs.co.kr/album/4077499",
+        "catalogCount": 10
       }
     },
     {

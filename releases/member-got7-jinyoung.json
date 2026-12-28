@@ -33,7 +33,15 @@
         "w": 640,
         "h": 640,
         "title": "B-Class Life (From \"Dream High 2, Pt. 6 (Original Television Soundtrack)\")",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "016e4a6e1c9a1133b9595042efe488bd607dcaf873a3289d69706d2cf9aaee80",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "016e4a6e1c9a1133b9595042efe488bd607dcaf873a3289d69706d2cf9aaee80",
+          "verdict": "unclear",
+          "reason": "旧剧照人员脸部及服装细节明显有像素化低清痕迹",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/3DLK2qx2IVsc2iwMAnzb5M",
@@ -608,15 +616,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/07/bb/5e/07bb5e94-fc64-9b21-d3e6-0467129ebfb5/ANTCD-A0000005409.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/07/bb/5e/07bb5e94-fc64-9b21-d3e6-0467129ebfb5/ANTCD-A0000005409.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/dive-japanese-version-single/1586928890?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "DIVE (Japanese Version)"
+        "w": 600,
+        "h": 600,
+        "title": "DIVE (Japanese Version)",
+        "sha256": "722c4925b3c243f12c1136648e887ca953843302274f7f0b89501879389439ad",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "722c4925b3c243f12c1136648e887ca953843302274f7f0b89501879389439ad",
+          "verdict": "clear",
+          "reason": "字形、淡水纹理与光泽气泡边界清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "eb9f97a9ead30c16677eb",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/dive-japanese-version-single/1586928890?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/dive-japanese-version-single/1586928890?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/07/bb/5e/07bb5e94-fc64-9b21-d3e6-0467129ebfb5/ANTCD-A0000005409.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dive-japanese-version-single/1586928890?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "DIVE (Japanese Version)"
+        }
+      ]
     },
     {
       "title": "DIVE (Japanese ver.)",
@@ -899,6 +926,47 @@
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/1TnfxlOrAmE8d2ThZxYNnm",
       "editionNote": "该指定发行的音频曲数与原版曲序一致；非全生涯。"
+    },
+    {
+      "title": "MBC뮤직 <MM Choice> Part.2",
+      "date": "2012-07-18",
+      "type": "single",
+      "credit": "로빈, JJ Project, Kim SeHwang, LIP2SHOT",
+      "source": "https://music.bugs.co.kr/album/335466",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.bugs.co.kr/album/335466",
+      "full": false,
+      "intro": "MBC音乐节目企划第二辑，由数位音乐人共同重新演绎刘承俊1990年代作品《나나나》。收入演唱版及两种伴奏版。",
+      "introSource": "https://music.bugs.co.kr/album/335466",
+      "tracks": [
+        {
+          "title": "나나나",
+          "disc": 1,
+          "number": 1,
+          "credit": "로빈, JJ Project, Kim SeHwang, LIP2SHOT",
+          "url": "https://music.bugs.co.kr/track/2709576",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/335466"
+          },
+          "isCover": true,
+          "coverOriginalArtist": "유승준",
+          "coverOriginalTitle": "나나나",
+          "coverSource": "https://music.bugs.co.kr/album/335466",
+          "routeId": "tdb9aa285564544b6a9c2"
+        }
+      ],
+      "routeId": "eb676c24d5a955ec1d6ea",
+      "identitySource": "https://music.bugs.co.kr/artist/80126485",
+      "additionalSource": "https://music.bugs.co.kr/album/335466",
+      "editionNote": "JJ Project与其他音乐人的节目合作翻唱，个人／分队仅显示明确本人演唱曲位，完整母版另列；不计伴奏为个人演唱。",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-335466",
+        "routeId": "eadfb040e582ebc5aab17",
+        "title": "MBC뮤직 <MM Choice> Part.2",
+        "source": "https://music.bugs.co.kr/album/335466",
+        "catalogCount": 3
+      }
     }
   ],
   "routeHistory": []

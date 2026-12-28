@@ -329,13 +329,33 @@
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1846496791",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/28/f6/f028f6e4-a341-ee54-68d7-062dcc964c7d/cover_KM0023511_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/28/f6/f028f6e4-a341-ee54-68d7-062dcc964c7d/cover_KM0023511_1.jpg/600x600bb.jpg",
         "title": "The King's Face, Pt. 2 (Original Soundtrack)",
         "source": "https://music.apple.com/us/album/1846496791",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "sha256": "923eb77686822568c5dc8a4b7413599df68652ec1d5ac89a9127a86bf3d799bd",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "923eb77686822568c5dc8a4b7413599df68652ec1d5ac89a9127a86bf3d799bd",
+          "verdict": "clear",
+          "reason": "撕纸锯齿边界和白色印刷字形可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/28/f6/f028f6e4-a341-ee54-68d7-062dcc964c7d/cover_KM0023511_1.jpg/100x100bb.jpg",
+          "title": "The King's Face, Pt. 2 (Original Soundtrack)",
+          "source": "https://music.apple.com/us/album/1846496791",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "I Am a Woman Too",

@@ -296,7 +296,11 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/691016523",
-          "routeId": "tc99a6747067cdefc1c2a"
+          "routeId": "tc99a6747067cdefc1c2a",
+          "alternateSources": [
+            "https://open.spotify.com/track/1EC8QewniFjTg6a2eYB60a"
+          ],
+          "alternateSourceEvidence": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz"
         },
         {
           "title": "Crazy of You (Instrumental)",
@@ -315,7 +319,11 @@
             "code": "instrumental",
             "source": "https://music.apple.com/us/song/691016524",
             "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
-          }
+          },
+          "alternateSources": [
+            "https://open.spotify.com/track/571d1eiSfYTaZptLg2ITKg"
+          ],
+          "alternateSourceEvidence": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz"
         }
       ],
       "routeId": "e3a8232f7c07dda9d8414",
@@ -3805,13 +3813,99 @@
       "catalogCountSource": "https://music.apple.com/us/album/my-santa-single/6838234593?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e0/60/08e060a6-1d73-decf-3170-170c6eb08700/191953598727.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e0/60/08e060a6-1d73-decf-3170-170c6eb08700/191953598727.jpg/600x600bb.jpg",
         "title": "My Santa - Single",
         "source": "https://music.apple.com/us/album/6838234593",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名、曲数并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名、曲数并实际解码；仅来源引用。",
+        "sha256": "a423ffe07e4c3bd6c4ad85ddbdc0d5e97de993ee0a1fae18bb5b3a0a06ba3dc3",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a423ffe07e4c3bd6c4ad85ddbdc0d5e97de993ee0a1fae18bb5b3a0a06ba3dc3",
+          "verdict": "clear",
+          "reason": "红色服装褶皱、砖墙和发丝细节清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e0/60/08e060a6-1d73-decf-3170-170c6eb08700/191953598727.jpg/100x100bb.jpg",
+          "title": "My Santa - Single",
+          "source": "https://music.apple.com/us/album/6838234593",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名、曲数并实际解码；仅来源引用。"
+        }
+      ]
+    },
+    {
+      "title": "Master’s Sun OST Part.3（Spotify当前8曲版参与）",
+      "date": "2013-08-21",
+      "credit": "HYOLYN & Oh Joon Sung",
+      "source": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz",
+      "type": "ost",
+      "typeSource": "https://music.bugs.co.kr/album/384454",
+      "dateSource": "https://music.bugs.co.kr/album/384454",
+      "full": false,
+      "catalogCount": 8,
+      "catalogCountSource": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz",
+      "positionEvidence": "Spotify album READY total_items=8, all 8 displayed in order; Bugs official same day and same exact public 8 positions. Historical ninth track not counted.",
+      "editionNote": "仅显示HYOLYN本人演唱及伴奏2曲，完整Spotify8曲见母版；原Apple9曲目录另存。",
+      "intro": "孝琳演唱SBS《主君的太阳》原声带第3部主题歌，个人参与仅为演唱及伴奏两首。",
+      "introSource": "https://music.bugs.co.kr/album/384454",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/384454",
+        "https://music.apple.com/us/album/691016457"
+      ],
+      "tracks": [
+        {
+          "title": "Crazy of you",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/1EC8QewniFjTg6a2eYB60a",
+          "trackSourceEvidence": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/384454",
+            "note": "Bugs正式标题曲。"
+          },
+          "intro": "孝琳演唱该剧第3部OST片尾主题，钢琴与管弦伴奏为主要音乐表现。",
+          "introSource": "https://music.bugs.co.kr/album/384454",
+          "routeId": "t82a0b840ee555678aeb6"
+        },
+        {
+          "title": "Crazy of you (inst)",
+          "credit": "HYOLYN",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/571d1eiSfYTaZptLg2ITKg",
+          "trackSourceEvidence": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "tc3f0d8d748d58017d46f"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-31381eeb87bc52",
+        "routeId": "e910fbdd87d0151b8fb0c",
+        "title": "Master`s sun OST Part.3",
+        "source": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz",
+        "catalogCount": 8
+      },
+      "routeId": "e1316f4bf88b0dc6fa2d6"
     }
   ],
   "routeHistory": [

@@ -1068,7 +1068,15 @@
         "title": "주인공",
         "w": 640,
         "h": 640,
-        "note": "独立Spotify官方原版：同发行日期及曲数、逐曲位名称别名/罗马字或相同曲名核对，保留既有第三方版次来源；高清封面原图实解码，浏览器展示引用（非本地图）。"
+        "note": "独立Spotify官方原版：同发行日期及曲数、逐曲位名称别名/罗马字或相同曲名核对，保留既有第三方版次来源；高清封面原图实解码，浏览器展示引用（非本地图）。",
+        "sha256": "17f054bdb2ba04f9f7cb171859c27b1fc5ef879255ce0f1fe2d5efe2aa0514fc",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "17f054bdb2ba04f9f7cb171859c27b1fc5ef879255ce0f1fe2d5efe2aa0514fc",
+          "verdict": "clear",
+          "reason": "红色服装条纹、腰带纹理及上方小字号可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {
@@ -1332,8 +1340,16 @@
           "credit": "거북이",
           "disc": 1,
           "number": 3,
-          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=51866393",
-          "routeId": "t1ec06247a1497a5b30cb"
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=51866487",
+          "routeId": "t1ec06247a1497a5b30cb",
+          "previousTrackUrl": "https://www.genie.co.kr/detail/albumInfo?axnm=51866393",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=51866393",
+            "sourceTrackTitle": "거침없이 라랄라 (Opening) (Acoustic)",
+            "sourceCredit": "거북이",
+            "note": "genie官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
+          }
         },
         {
           "title": "거침없이 라랄라 (Opening) (Inst.)",

@@ -119,7 +119,15 @@
         "w": 640,
         "h": 640,
         "title": "Traveling You",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "d12c32d2f77b82ca0a6ec92ea464bbabfcc886419a675c2e9f13fb2d50053256",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d12c32d2f77b82ca0a6ec92ea464bbabfcc886419a675c2e9f13fb2d50053256",
+          "verdict": "unclear",
+          "reason": "历史人像画面发丝、面部及衣物边缘偏软，细节不足",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/1574481478"
@@ -501,12 +509,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 1,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530233",
           "routeId": "tf9bd8468212415894109",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "UN Story",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -514,12 +530,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 2,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530234",
           "routeId": "t99d231ae663d9340d764",
           "trackRole": {
             "code": "title",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "Honeymoon",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -527,12 +551,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 3,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530235",
           "routeId": "t30b256b477a0e1c55ab4",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "사랑할 걸 그랬나봐",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -540,12 +572,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 4,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530236",
           "routeId": "t8cd0d3de0b1edb380ff9",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "연인들의 바다",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -553,12 +593,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 5,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530237",
           "routeId": "t541b085993d9f254efaa",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "Remember",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -566,12 +614,20 @@
           "credit": "Kim Jeong-hoon",
           "disc": 1,
           "number": 6,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530238",
           "routeId": "t14d3e505997cd545db7f",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "알아요",
+            "sourceCredit": "김정훈",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -579,12 +635,20 @@
           "credit": "Choi Jung-won",
           "disc": 1,
           "number": 7,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530239",
           "routeId": "tf3da1e5f00dcf4763ef7",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "Romantic Boy / Cosmic Girl",
+            "sourceCredit": "최정원",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -592,12 +656,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 8,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530240",
           "routeId": "tac16bfe3ce7c76a9ad2c",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "Love Of My Life",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -605,12 +677,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 9,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530241",
           "routeId": "tb7fa478504afbc95952e",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "늘",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -618,12 +698,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 10,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530242",
           "routeId": "t91a4e2d735de406a8504",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "Butti",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -631,12 +719,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 11,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530243",
           "routeId": "t68e5311252bb5c5c293e",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "Paradise",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -644,12 +740,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 12,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530244",
           "routeId": "tb0e82d52daadeb83a288",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "아주 가끔",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         },
         {
@@ -657,12 +761,20 @@
           "credit": "UN",
           "disc": 1,
           "number": 13,
-          "url": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "url": "https://www.melon.com/song/detail.htm?songId=530245",
           "routeId": "t943d3ad446aa588494bd",
           "trackRole": {
             "code": "b-side",
             "source": "https://www.melon.com/album/detail.htm?albumId=34995",
             "note": "Melon原发行完整有序曲目及题名逐曲核实；原页面明确以Title图标标注主打，其余为非主打收录。"
+          },
+          "previousTrackUrl": "https://www.melon.com/album/detail.htm?albumId=34995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://www.melon.com/album/detail.htm?albumId=34995",
+            "sourceTrackTitle": "Honeymoon (Inst.)",
+            "sourceCredit": "유엔",
+            "note": "melon官方发行页实际HTTP200，同原发行ID、日期、完整目录曲数、曲序、原题名及艺名/原署名相符，实际曲目资料ID来自对应曲信息控件。非播放测试。原客席/双语署名及URL历史保留。"
           }
         }
       ],

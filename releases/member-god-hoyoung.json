@@ -619,8 +619,19 @@
           "credit": "Son Ho Young",
           "disc": 1,
           "number": 7,
-          "url": "https://music.bugs.co.kr/album/165304",
-          "routeId": "t29a772f1e5dcaa61c4ca"
+          "url": "https://music.bugs.co.kr/track/1610149",
+          "routeId": "t29a772f1e5dcaa61c4ca",
+          "previousTrackUrl": "https://music.bugs.co.kr/album/165304",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.bugs.co.kr/album/165304",
+            "sourceTrackTitle": "눈코입 (feat. 옥주현)",
+            "sourceCredit": "Son Ho Young",
+            "note": "库内已核同一发行ID、日期、曲数、版名、碟号曲位、题名及署名完全一致的实际录音页面复用，非重新搜索；保留已有URL历史。",
+            "referenceCatalog": "releases/member-finkl-joohyun.json",
+            "referenceEditionRouteId": "e40b63338e4510bae705e",
+            "referenceTrackRouteId": "tff102a31147b1eacaa8f"
+          }
         },
         {
           "title": "사랑을 할 땐",
@@ -999,7 +1010,15 @@
         "title": "May, I",
         "w": 640,
         "h": 640,
-        "note": "同一官方封面资源较大原版，已检验实际图像细节；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
+        "note": "同一官方封面资源较大原版，已检验实际图像细节；图片真实解码及同版来源核验，仅来源引用，非本地存档。",
+        "sha256": "0e0ab35aa79cd49bb1df37b86961a4f9fba3a0fbefff2702dc4e18e0e9ad5fa7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0e0ab35aa79cd49bb1df37b86961a4f9fba3a0fbefff2702dc4e18e0e9ad5fa7",
+          "verdict": "clear",
+          "reason": "人像眼部、发丝、耳廓及衣领边缘清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "editionNote": "；同日期、同顺序的Spotify／Apple不同文本或语种标签合并引用，不重复计算同版。",
       "catalogCount": 6,

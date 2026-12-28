@@ -117,15 +117,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/37/27/aa372799-3bea-451d-a2da-9ead7a338dd7/888272095722_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/37/27/aa372799-3bea-451d-a2da-9ead7a338dd7/888272095722_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/good-person-2022-original-soundtrack-single/1612781449?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Good Person (2022) [Original Soundtrack]"
+        "w": 600,
+        "h": 600,
+        "title": "Good Person (2022) [Original Soundtrack]",
+        "sha256": "7d9cecb7ec3ce3895032fbf94308d72e4b81aa9743b624b31bce1b13ed4ffeee",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7d9cecb7ec3ce3895032fbf94308d72e4b81aa9743b624b31bce1b13ed4ffeee",
+          "verdict": "clear",
+          "reason": "眼睛轮廓、衣物织纹和围裙金属扣可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e2b02b7962ce3fdd42a1b",
       "catalogCount": 2,
-      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1612781449"
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1612781449",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/37/27/aa372799-3bea-451d-a2da-9ead7a338dd7/888272095722_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/good-person-2022-original-soundtrack-single/1612781449?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Good Person (2022) [Original Soundtrack]"
+        }
+      ]
     },
     {
       "title": "Beatbox - The 2nd Album Repackage",

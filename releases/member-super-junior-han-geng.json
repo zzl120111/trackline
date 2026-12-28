@@ -394,13 +394,33 @@
       "routeId": "ee5a23821e3f2f019acda",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aca1d6f85b25a9293ca39e89",
+        "url": "https://i.scdn.co/image/ab67616d0000b273aca1d6f85b25a9293ca39e89",
         "title": "I'm Sorry",
         "source": "https://open.spotify.com/album/4OnR83RZcOVZYtGHSAgGwA",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
-      }
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。",
+        "sha256": "ba7b935f7ba37a81c1ab908f842ac0f5219a66a40bc1b25592684c37b291f94a",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ba7b935f7ba37a81c1ab908f842ac0f5219a66a40bc1b25592684c37b291f94a",
+          "verdict": "clear",
+          "reason": "毛绒手工材料纤维、花心细纹及座椅金属结构可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aca1d6f85b25a9293ca39e89",
+          "title": "I'm Sorry",
+          "source": "https://open.spotify.com/album/4OnR83RZcOVZYtGHSAgGwA",
+          "w": 300,
+          "h": 300,
+          "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        }
+      ]
     }
   ],
   "routeHistory": []

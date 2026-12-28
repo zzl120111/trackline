@@ -171,13 +171,32 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "e97a7cc1f42472e81a359",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/49/cc/51/49cc512e-6e69-3a3b-33c7-f7df6ca19c17/8809764915641.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/49/cc/51/49cc512e-6e69-3a3b-33c7-f7df6ca19c17/8809764915641.jpg/600x600bb.jpg",
         "provider": "Apple Music",
         "source": "https://music.apple.com/us/album/%EB%8F%84%EB%8F%84%EC%86%94%EC%86%94%EB%9D%BC%EB%9D%BC%EC%86%94-original-television-soundtrack-pt-2-single/1535154385",
-        "w": 100,
-        "h": 100,
-        "title": "도도솔솔라라솔 (Original Television Soundtrack), Pt. 2"
-      }
+        "w": 600,
+        "h": 600,
+        "title": "도도솔솔라라솔 (Original Television Soundtrack), Pt. 2",
+        "sha256": "3a0c42ca959d8e859a8770559e76a79c63e0687701318f4e0c67d0cb2617c7f9",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3a0c42ca959d8e859a8770559e76a79c63e0687701318f4e0c67d0cb2617c7f9",
+          "verdict": "clear",
+          "reason": "人像眼部、发丝、衣服和玻璃轮廓原尺寸可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/49/cc/51/49cc512e-6e69-3a3b-33c7-f7df6ca19c17/8809764915641.jpg/100x100bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/%EB%8F%84%EB%8F%84%EC%86%94%EC%86%94%EB%9D%BC%EB%9D%BC%EC%86%94-original-television-soundtrack-pt-2-single/1535154385",
+          "w": 100,
+          "h": 100,
+          "title": "도도솔솔라라솔 (Original Television Soundtrack), Pt. 2"
+        }
+      ]
     },
     {
       "title": "回:Walpurgis Night",
@@ -496,9 +515,17 @@
           "disc": 1,
           "number": 6,
           "credit": "SINB",
-          "url": "https://music.apple.com/us/album/hipnotic-sinb-solo/1824106651",
+          "url": "https://music.apple.com/us/album/hipnotic-sinb-solo/1824106651?i=1824106662&uo=4",
           "editionNote": "平台存于团体发行，曲目标题明确标注个人演唱。",
-          "routeId": "t17472c361078c5ffddd4"
+          "routeId": "t17472c361078c5ffddd4",
+          "previousTrackUrl": "https://music.apple.com/us/album/hipnotic-sinb-solo/1824106651",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1824106651&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Hipnotic (SINB Solo)",
+            "sourceCredit": "VIVIZ",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。同一发行原题名明确solo成员，主署名VIVIZ保留于证据。"
+          }
         }
       ],
       "editionNote": "本人为VIVIZ该版的确切独唱署名；保留团体发行与原位置，不算三个成员的各自完整个人专辑。",

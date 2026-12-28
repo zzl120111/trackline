@@ -99,15 +99,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "eaeabfc1eb31a79fe0a66",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/7b/c9/6b7bc972-0a07-6fec-6748-9b7366f17b7c/cover_-.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/7b/c9/6b7bc972-0a07-6fec-6748-9b7366f17b7c/cover_-.jpg/600x600bb.jpg",
         "provider": "Apple Music",
         "source": "https://music.apple.com/us/album/fame-ep/1526435043",
-        "w": 100,
-        "h": 100,
-        "title": "Fame"
+        "w": 600,
+        "h": 600,
+        "title": "Fame",
+        "sha256": "6be75a1a8239b864947caab4bdfd072dbaa1eeafc0d8a4ee37d92e6d0d06dbb9",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6be75a1a8239b864947caab4bdfd072dbaa1eeafc0d8a4ee37d92e6d0d06dbb9",
+          "verdict": "clear",
+          "reason": "暗影边缘的发梢及白色衬线字形清楚，暗部为原设计",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "intro": "韩胜宇的首张个人迷你专辑，六首作品记录团体出道后四年来的经历与内心思考，并由本人参与歌词创作；在音乐中展现独立歌手的表达方向。",
-      "introSource": "https://www.melon.com/album/detail.htm?albumId=10474233"
+      "introSource": "https://www.melon.com/album/detail.htm?albumId=10474233",
+      "previousCovers": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/7b/c9/6b7bc972-0a07-6fec-6748-9b7366f17b7c/cover_-.jpg/100x100bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/fame-ep/1526435043",
+          "w": 100,
+          "h": 100,
+          "title": "Fame"
+        }
+      ]
     },
     {
       "title": "Fade",

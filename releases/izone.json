@@ -190,7 +190,15 @@
         "w": 640,
         "h": 640,
         "title": "HEART*IZ",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "18f549dc01530f33dd4e725ff20df5c8d68ecb5f6b30b46f621030a534f2ff39",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "18f549dc01530f33dd4e725ff20df5c8d68ecb5f6b30b46f621030a534f2ff39",
+          "verdict": "clear",
+          "reason": "人像发丝、花纹服装及背景描线叶片可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2019 STONE MUSIC, OFF THE RECORD Entertainment",
@@ -1911,63 +1919,119 @@
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "t4972a0f51613d3060adb"
+          "url": "https://music.apple.com/jp/album/beware/1533391521?i=1533391523&uo=4",
+          "routeId": "t4972a0f51613d3060adb",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "Beware",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         },
         {
           "title": "Vampire",
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "t42f380d13099f7c7fbaf"
+          "url": "https://music.apple.com/jp/album/vampire/1533391521?i=1533391524&uo=4",
+          "routeId": "t42f380d13099f7c7fbaf",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "Vampire",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         },
         {
           "title": "好きと言わせたい",
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "t2600b40d05445f83704f"
+          "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D%E3%81%A8%E8%A8%80%E3%82%8F%E3%81%9B%E3%81%9F%E3%81%84/1533391521?i=1533391525&uo=4",
+          "routeId": "t2600b40d05445f83704f",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "好きと言わせたい",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         },
         {
           "title": "Waiting",
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "t189825ba4d372b183fe9"
+          "url": "https://music.apple.com/jp/album/waiting/1533391521?i=1533391526&uo=4",
+          "routeId": "t189825ba4d372b183fe9",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "Waiting",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         },
         {
           "title": "Buenos Aires",
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "t34dd06062b23369ef0c4"
+          "url": "https://music.apple.com/jp/album/buenos-aires/1533391521?i=1533391527&uo=4",
+          "routeId": "t34dd06062b23369ef0c4",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "Buenos Aires",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         },
         {
           "title": "好きになっちゃうだろう？ (IZ*ONE Ver.)",
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "tf816e2b9bd0472aaf43e"
+          "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A1%E3%82%83%E3%81%86%E3%81%A0%E3%82%8D%E3%81%86-iz-one-ver/1533391521?i=1533391528&uo=4",
+          "routeId": "tf816e2b9bd0472aaf43e",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "好きになっちゃうだろう? (IZ*ONE Ver.)",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         },
         {
           "title": "Yummy Summer",
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "t0ff1414ff0295ce25c89"
+          "url": "https://music.apple.com/jp/album/yummy-summer/1533391521?i=1533391529&uo=4",
+          "routeId": "t0ff1414ff0295ce25c89",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "Yummy Summer",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         },
         {
           "title": "La Vie en Rose (Japanese Ver.)",
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 8,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "url": "https://music.apple.com/jp/album/la-vie-en-rose-japanese-ver/1533391521?i=1533391532&uo=4",
           "routeId": "t30c759289482630b3a7f",
           "trackLanguage": {
             "kind": "vocal",
@@ -1976,6 +2040,14 @@
             ],
             "source": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
             "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "La Vie en Rose (Japanese Ver.)",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
           }
         },
         {
@@ -1983,7 +2055,7 @@
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 9,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "url": "https://music.apple.com/jp/album/violeta-japanese-ver/1533391521?i=1533391533&uo=4",
           "routeId": "td7ee57a58c0882517be0",
           "trackLanguage": {
             "kind": "vocal",
@@ -1992,6 +2064,14 @@
             ],
             "source": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
             "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "Violeta (Japanese Ver.)",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
           }
         },
         {
@@ -1999,7 +2079,7 @@
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 10,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "url": "https://music.apple.com/jp/album/fiesta-japanese-ver/1533391521?i=1533391534&uo=4",
           "routeId": "t8296e6e6e8baac3a534b",
           "trackLanguage": {
             "kind": "vocal",
@@ -2008,6 +2088,14 @@
             ],
             "source": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
             "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "FIESTA (Japanese Ver.)",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
           }
         },
         {
@@ -2015,24 +2103,48 @@
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 11,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "t277c8223d647ce5029e4"
+          "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%82%92%E8%A6%8B%E3%81%A6%E3%81%84%E3%82%8B%E9%96%93-japanese-ver-iz-one-ver/1533391521?i=1533391535&uo=4",
+          "routeId": "t277c8223d647ce5029e4",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "夢を見ている間 (Japanese Ver. / IZ*ONE Ver.)",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         },
         {
           "title": "どうすればいい？",
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 12,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "t3949bffc51a9476ae54a"
+          "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%99%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84/1533391521?i=1533391746&uo=4",
+          "routeId": "t3949bffc51a9476ae54a",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "どうすればいい?",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         },
         {
           "title": "Shy boy",
           "credit": "IZ*ONE",
           "disc": 1,
           "number": 13,
-          "url": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
-          "routeId": "t10c6db222e49b1f445f3"
+          "url": "https://music.apple.com/jp/album/shy-boy/1533391521?i=1533391747&uo=4",
+          "routeId": "t10c6db222e49b1f445f3",
+          "previousTrackUrl": "https://music.apple.com/us/album/twelve-special-edition/1533391521",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1533391521&country=jp&entity=song&limit=200",
+            "sourceTrackTitle": "Shy boy",
+            "sourceCredit": "IZ*ONE",
+            "note": "Apple日本区公开Lookup实际HTTP200，同ID、日期、完整音频数、曲位、原艺人署名匹配；原日本语题名及罗马音对应，避免跨版本；美区目录仅返回专辑元数据，日本区链接并非验证所有地区可播放。"
+          }
         }
       ],
       "additionalSource": "https://music.amazon.com/albums/B08L5PM17Y",

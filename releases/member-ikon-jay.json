@@ -151,14 +151,33 @@
       "editionNote": "5/5 个曲位；Apple现版曲位1/2/3为PARADISE/자석/BLUE MOON，与Bugs原始韩版1/2/3不同，分开呈现，不当成原版更正。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/bb/0c/afbb0cc1-d65c-06ad-33dc-a2c1edbd9a72/26UM1IM45147.rgb.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
-        "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/bb/0c/afbb0cc1-d65c-06ad-33dc-a2c1edbd9a72/26UM1IM45147.rgb.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
         "source": "https://music.apple.com/us/album/blue-moon-ep/6833105116",
-        "title": "BLUE MOON [Apple edition]"
+        "title": "BLUE MOON [Apple edition]",
+        "sha256": "4f0133037fc096eb0d53f5214d906462d43c0e79dfeb506fde0817eb6180d127",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4f0133037fc096eb0d53f5214d906462d43c0e79dfeb506fde0817eb6180d127",
+          "verdict": "clear",
+          "reason": "花叶枝条、椅子钢线与英文字形清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
-      "routeId": "e6a3eb14055155f1bc434"
+      "routeId": "e6a3eb14055155f1bc434",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/bb/0c/afbb0cc1-d65c-06ad-33dc-a2c1edbd9a72/26UM1IM45147.rgb.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100,
+          "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
+          "source": "https://music.apple.com/us/album/blue-moon-ep/6833105116",
+          "title": "BLUE MOON [Apple edition]"
+        }
+      ]
     },
     {
       "title": "BLUE MOON [Korea original]",

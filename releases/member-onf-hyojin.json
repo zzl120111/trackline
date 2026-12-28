@@ -288,13 +288,32 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "e3b37935e8920d81e544d",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/a1/39/d1a13966-66d3-ff4f-fca8-ba5bfc3d7bcf/cover_KM0020798_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/a1/39/d1a13966-66d3-ff4f-fca8-ba5bfc3d7bcf/cover_KM0020798_1.jpg/600x600bb.jpg",
         "provider": "Apple Music",
         "source": "https://music.apple.com/us/album/love-things-single/1787369593",
-        "w": 100,
-        "h": 100,
-        "title": "Love Things"
-      }
+        "w": 600,
+        "h": 600,
+        "title": "Love Things",
+        "sha256": "ad8b01d462f49ecf7a67671f76c7984c84bc0ad7e582f5720c9ddae670d8e8ed",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ad8b01d462f49ecf7a67671f76c7984c84bc0ad7e582f5720c9ddae670d8e8ed",
+          "verdict": "clear",
+          "reason": "印刷纸张颗粒、小字笔画和人物耳钉清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/a1/39/d1a13966-66d3-ff4f-fca8-ba5bfc3d7bcf/cover_KM0020798_1.jpg/100x100bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/love-things-single/1787369593",
+          "w": 100,
+          "h": 100,
+          "title": "Love Things"
+        }
+      ]
     },
     {
       "title": "HELLO! WM_V",

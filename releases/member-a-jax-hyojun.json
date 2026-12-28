@@ -80,7 +80,24 @@
             "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
           }
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/082/687/694/82687694_1652507992599_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=82687694",
+        "title": "Broke Rookie Star OST Part.1",
+        "w": 600,
+        "h": 600,
+        "sha256": "ac1790f03168766542b0823e9a2857843a0c9fcd668657ed5fee3d39949e8bc6",
+        "method": "Genie固定发行ID原页面发行日期、完整曲序与数量一致；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ac1790f03168766542b0823e9a2857843a0c9fcd668657ed5fee3d39949e8bc6",
+          "verdict": "clear",
+          "reason": "发丝、领带、皮衣棱线及背景海平面清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      }
     },
     {
       "title": "Broke Rookie Star OST Part.3",
@@ -183,7 +200,14 @@
         "w": 640,
         "h": 640,
         "sha256": "d31942669743e43cd2cc2cd3068f35c564becbea5d50f2e17c247d80edb3a3d4",
-        "note": "Spotify原始同版图片实际下载并解码；发行名、日期、艺人、曲序及同一曲目ID完全一致。仅合规展示引用。"
+        "note": "Spotify原始同版图片实际下载并解码；发行名、日期、艺人、曲序及同一曲目ID完全一致。仅合规展示引用。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d31942669743e43cd2cc2cd3068f35c564becbea5d50f2e17c247d80edb3a3d4",
+          "verdict": "clear",
+          "reason": "海浪泡沫、岸线和大字边界可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {

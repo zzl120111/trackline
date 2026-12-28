@@ -1192,15 +1192,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，14 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f5/a7/9d/f5a79d4e-c61f-9078-a29e-9cf79116eedb/edit_GD-LIve-_2.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f5/a7/9d/f5a79d4e-c61f-9078-a29e-9cf79116eedb/edit_GD-LIve-_2.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1344740343",
-        "w": 100,
-        "h": 100,
-        "title": "2013 G-DRAGON WORLD TOUR 'ONE OF A KIND in SEOUL' (Live)"
+        "w": 600,
+        "h": 600,
+        "title": "2013 G-DRAGON WORLD TOUR 'ONE OF A KIND in SEOUL' (Live)",
+        "sha256": "4474bbb3e6cca6bb151f12d6c8b0e86727b06846ddca38ebbfb462415e4d0a75",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4474bbb3e6cca6bb151f12d6c8b0e86727b06846ddca38ebbfb462415e4d0a75",
+          "verdict": "clear",
+          "reason": "几何折线与细密直线边界清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e4947c3ffff8d605f97ce",
       "catalogCount": 14,
-      "catalogCountSource": "https://music.apple.com/us/album/1344740343"
+      "catalogCountSource": "https://music.apple.com/us/album/1344740343",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f5/a7/9d/f5a79d4e-c61f-9078-a29e-9cf79116eedb/edit_GD-LIve-_2.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1344740343",
+          "w": 100,
+          "h": 100,
+          "title": "2013 G-DRAGON WORLD TOUR 'ONE OF A KIND in SEOUL' (Live)"
+        }
+      ]
     },
     {
       "title": "COUP D’ETAT（JENNIE 韩国版）",

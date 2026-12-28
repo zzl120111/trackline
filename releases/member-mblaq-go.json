@@ -31,13 +31,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/89/ab/33/89ab331c-6573-6a0b-67bd-7fe47dd9bfd4/asset.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/89/ab/33/89ab331c-6573-6a0b-67bd-7fe47dd9bfd4/asset.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/the-blaq-tour-pt-1-wild/1004282422?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "THE BLAQ%' TOUR, Pt. 1 - Wild",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "10e791e77946eecd9d490fa0ca032b3e90e68592c4f694ae4b71be56d4f57d84",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "10e791e77946eecd9d490fa0ca032b3e90e68592c4f694ae4b71be56d4f57d84",
+          "verdict": "clear",
+          "reason": "眼部、发丝及白色手写标题边缘清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/89/ab/33/89ab331c-6573-6a0b-67bd-7fe47dd9bfd4/asset.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/the-blaq-tour-pt-1-wild/1004282422?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "THE BLAQ%' TOUR, Pt. 1 - Wild",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "Play That Song - Single",

@@ -151,7 +151,15 @@
         "w": 640,
         "h": 640,
         "title": "Evolution",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "ee6f94f4ffab7d921ea9e0f1649b46c290745bd61fc3699f182d169d8566fa44",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ee6f94f4ffab7d921ea9e0f1649b46c290745bd61fc3699f182d169d8566fa44",
+          "verdict": "clear",
+          "reason": "金色金属质感标志、字形笔画和细边框清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2011 Woollim Entertainment,under license to Kakao M Corp.",
@@ -355,12 +363,20 @@
       "routeId": "e0b1bea3642d3677ee658",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bf27d7fbb0df8d738b5cbd4b",
+        "url": "https://i.scdn.co/image/ab67616d0000b273bf27d7fbb0df8d738b5cbd4b",
         "source": "https://open.spotify.com/album/6jMmMQGdqpi0XA4eiNfx1D",
         "title": "INFINITIZE",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "sha256": "083fb906db069abbabb8a542723e51f173671ba8d64fdf7d16e11559afd09499",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "083fb906db069abbabb8a542723e51f173671ba8d64fdf7d16e11559afd09499",
+          "verdict": "clear",
+          "reason": "金色刷痕图案细碎边缘与标题字形清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2012 울림엔터테인먼트(Woolim Ent.),under license to Kakao M Corp.",
@@ -370,7 +386,18 @@
         "https://music.apple.com/jp/album/infinitize/1476348497"
       ],
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/jp/album/infinitize/1476348497"
+      "catalogCountSource": "https://music.apple.com/jp/album/infinitize/1476348497",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bf27d7fbb0df8d738b5cbd4b",
+          "source": "https://open.spotify.com/album/6jMmMQGdqpi0XA4eiNfx1D",
+          "title": "INFINITIZE",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "New Challenge",

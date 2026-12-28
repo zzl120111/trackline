@@ -35,7 +35,14 @@
         "w": 640,
         "h": 640,
         "sha256": "2ae843159960947d81b6b341c565f86e75b79e093200c23e1e1a58fa73dcb86b",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2ae843159960947d81b6b341c565f86e75b79e093200c23e1e1a58fa73dcb86b",
+          "verdict": "clear",
+          "reason": "衣料缝线、发丝及外套造型边缘可辨",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/144RxaQVaODcFHzuD4DDFu",
       "previousCovers": [
@@ -1319,48 +1326,96 @@
           "credit": "JAY B, Jay Park",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
-          "routeId": "t4f3d59f1c4baaf3d9f10"
+          "url": "https://music.apple.com/us/album/b-t-w-feat-jay-park/1582171017?i=1582171022&uo=4",
+          "routeId": "t4f3d59f1c4baaf3d9f10",
+          "previousTrackUrl": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1582171017&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "B.T.W (feat. Jay Park)",
+            "sourceCredit": "JAY B",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         },
         {
           "title": "AM PM (feat. Whee In) [Prod. Gray]",
           "credit": "JAY B, Whee In",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
-          "routeId": "t23ddae3fe480fb345648"
+          "url": "https://music.apple.com/us/album/am-pm-feat-whee-in/1582171017?i=1582171478&uo=4",
+          "routeId": "t23ddae3fe480fb345648",
+          "previousTrackUrl": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1582171017&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "AM PM (feat. Whee In)",
+            "sourceCredit": "JAY B",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         },
         {
           "title": "FAME (feat. JUNNY) [Prod. GroovyRoom]",
           "credit": "JAY B, JUNNY",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
-          "routeId": "ta493b218edd26189a385"
+          "url": "https://music.apple.com/us/album/fame-feat-junny/1582171017?i=1582171482&uo=4",
+          "routeId": "ta493b218edd26189a385",
+          "previousTrackUrl": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1582171017&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "FAME (feat. JUNNY)",
+            "sourceCredit": "JAY B",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         },
         {
           "title": "In To You (feat. g1nger) [Prod. WOOGIE]",
           "credit": "JAY B, g1nger",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
-          "routeId": "tddbc8736301e32ffdb51"
+          "url": "https://music.apple.com/us/album/in-to-you-feat-g1nger/1582171017?i=1582171485&uo=4",
+          "routeId": "tddbc8736301e32ffdb51",
+          "previousTrackUrl": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1582171017&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "In To You (feat. g1nger)",
+            "sourceCredit": "JAY B",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         },
         {
           "title": "Switch It Up (feat. sokodomo) [Prod. Cha Cha Malone]",
           "credit": "JAY B, sokodomo",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
-          "routeId": "ted1150bed4993eef6886"
+          "url": "https://music.apple.com/us/album/switch-it-up-feat-sokodomo/1582171017?i=1582171488&uo=4",
+          "routeId": "ted1150bed4993eef6886",
+          "previousTrackUrl": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1582171017&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Switch It Up (feat. sokodomo)",
+            "sourceCredit": "JAY B",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。平台主署名与原曲标题客席相符；保留原feat及制作信息。"
+          }
         },
         {
           "title": "Count On Me (Prod. GroovyRoom)",
           "credit": "JAY B",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
-          "routeId": "t416cab01f3693b24031c"
+          "url": "https://music.apple.com/us/album/count-on-me/1582171017?i=1582171493&uo=4",
+          "routeId": "t416cab01f3693b24031c",
+          "previousTrackUrl": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1582171017&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Count On Me",
+            "sourceCredit": "JAY B",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。"
+          }
         }
       ],
       "typeSource": "https://music.amazon.com/albums/B09D78QKKC",
@@ -2192,8 +2247,16 @@
           "credit": "Def.",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/abandoned-love-ep/6784142995",
-          "routeId": "ta5445102b9f01eecc837"
+          "url": "https://music.apple.com/us/album/right/6784142995?i=6784143330&uo=4",
+          "routeId": "ta5445102b9f01eecc837",
+          "previousTrackUrl": "https://music.apple.com/us/album/abandoned-love-ep/6784142995",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=6784142995&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "right",
+            "sourceCredit": "Def",
+            "note": "Apple实际HTTP200同源发行ID、发行日期、音频曲数、原录音曲位、题名、署名对应，旧URL保留。原双语题名保留。"
+          }
         },
         {
           "title": "you say",
@@ -2894,6 +2957,47 @@
         "title": "Listen-Up EP.3",
         "source": "https://open.spotify.com/album/24BsgXZHvPDe8RjAle5OvM",
         "catalogCount": 10
+      }
+    },
+    {
+      "title": "MBC뮤직 <MM Choice> Part.2",
+      "date": "2012-07-18",
+      "type": "single",
+      "credit": "로빈, JJ Project, Kim SeHwang, LIP2SHOT",
+      "source": "https://music.bugs.co.kr/album/335466",
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.bugs.co.kr/album/335466",
+      "full": false,
+      "intro": "MBC音乐节目企划第二辑，由数位音乐人共同重新演绎刘承俊1990年代作品《나나나》。收入演唱版及两种伴奏版。",
+      "introSource": "https://music.bugs.co.kr/album/335466",
+      "tracks": [
+        {
+          "title": "나나나",
+          "disc": 1,
+          "number": 1,
+          "credit": "로빈, JJ Project, Kim SeHwang, LIP2SHOT",
+          "url": "https://music.bugs.co.kr/track/2709576",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/335466"
+          },
+          "isCover": true,
+          "coverOriginalArtist": "유승준",
+          "coverOriginalTitle": "나나나",
+          "coverSource": "https://music.bugs.co.kr/album/335466",
+          "routeId": "tb88dde5ddb46c6cce939"
+        }
+      ],
+      "routeId": "eceaffbfa750d990b4a71",
+      "identitySource": "https://music.bugs.co.kr/artist/80126485",
+      "additionalSource": "https://music.bugs.co.kr/album/335466",
+      "editionNote": "JJ Project与其他音乐人的节目合作翻唱，个人／分队仅显示明确本人演唱曲位，完整母版另列；不计伴奏为个人演唱。",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-335466",
+        "routeId": "eadfb040e582ebc5aab17",
+        "title": "MBC뮤직 <MM Choice> Part.2",
+        "source": "https://music.bugs.co.kr/album/335466",
+        "catalogCount": 3
       }
     }
   ],

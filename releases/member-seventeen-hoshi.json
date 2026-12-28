@@ -133,16 +133,35 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/81/12/97811201-9a60-fe6c-b07b-fa4b575a7e7e/198704717666_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/81/12/97811201-9a60-fe6c-b07b-fa4b575a7e7e/198704717666_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/take-a-shot-single/1838607859?uo=4",
         "title": "TAKE A SHOT",
-        "w": 100,
-        "h": 100,
-        "method": "Apple Music精确发行ID，实测解码原始封面，非截图，浏览器临时缓存。"
+        "w": 600,
+        "h": 600,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "sha256": "e34662fbeee7869b4202648997122920efd852aca2f17ed61cb29734490863cb",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e34662fbeee7869b4202648997122920efd852aca2f17ed61cb29734490863cb",
+          "verdict": "clear",
+          "reason": "金属纹路、牙齿边界及链条高光细节清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       },
       "routeId": "e04ac0481153978b433d8",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/take-a-shot-single/1838607859?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/take-a-shot-single/1838607859?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/81/12/97811201-9a60-fe6c-b07b-fa4b575a7e7e/198704717666_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/take-a-shot-single/1838607859?uo=4",
+          "title": "TAKE A SHOT",
+          "w": 100,
+          "h": 100,
+          "method": "Apple Music精确发行ID，实测解码原始封面，非截图，浏览器临时缓存。"
+        }
+      ]
     },
     {
       "title": "Fallen Superstar",

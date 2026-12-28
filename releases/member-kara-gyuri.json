@@ -145,13 +145,33 @@
       "routeId": "e75951f5b9213731db06b",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/59/3f/4f/mzi.imsoofjs.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/59/3f/4f/mzi.imsoofjs.jpg/600x600bb.jpg",
         "title": "애정 만만세 (Original TV Series Soundtrack), Pt. 1 - Single",
         "source": "https://music.apple.com/us/album/%EC%95%A0%EC%A0%95-%EB%A7%8C%EB%A7%8C%EC%84%B8-original-tv-series-soundtrack-pt-1-single/453471454?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "sha256": "ce258fd0e21a4923c1d8bff1ed08a72ceb4cf04ac94c1362b120a18ae527a8bf",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视复核。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ce258fd0e21a4923c1d8bff1ed08a72ceb4cf04ac94c1362b120a18ae527a8bf",
+          "verdict": "clear",
+          "reason": "草帽编织纹、眼镜框及印刷文字清楚",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/59/3f/4f/mzi.imsoofjs.jpg/100x100bb.jpg",
+          "title": "애정 만만세 (Original TV Series Soundtrack), Pt. 1 - Single",
+          "source": "https://music.apple.com/us/album/%EC%95%A0%EC%A0%95-%EB%A7%8C%EB%A7%8C%EC%84%B8-original-tv-series-soundtrack-pt-1-single/453471454?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "City Hunter OST Special",
@@ -197,12 +217,27 @@
           "number": 1,
           "title": "영혼보다 사랑해",
           "credit": "Park Gyuri",
-          "url": "https://music.bugs.co.kr/album/331684",
-          "routeId": "t2d916d2f4411b6eba92d"
+          "url": "https://music.bugs.co.kr/track/2677508",
+          "routeId": "t2d916d2f4411b6eba92d",
+          "previousTrackUrl": "https://music.bugs.co.kr/album/331684",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.bugs.co.kr/album/331684",
+            "sourceTrackTitle": "영혼보다 사랑해",
+            "sourceCredit": "박규리(카라)",
+            "note": "Bugs官方同一OST发行2012-06-08两曲，#1原主打及演唱署名匹配，公开轨目索引直达明确。"
+          }
         }
       ],
       "editionNote": "第2首Praha，不计本人。",
-      "routeId": "ef4af09213f928fcb72c3"
+      "routeId": "ef4af09213f928fcb72c3",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-331684",
+        "routeId": "eb86801c81880e4309da8",
+        "title": "맛있는 인생 (SBS 주말드라마) OST Part.2",
+        "source": "https://music.bugs.co.kr/album/331684",
+        "catalogCount": 2
+      }
     },
     {
       "title": "KARA Collection [Japan CD]",
