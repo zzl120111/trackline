@@ -190,7 +190,12 @@
           "url": "https://open.spotify.com/track/07dT7SCgoq9ntHReX3bbqQ",
           "disc": 1,
           "number": 1,
-          "routeId": "t1f34dc301834d87c265d"
+          "routeId": "t1f34dc301834d87c265d",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://open.spotify.com/track/07dT7SCgoq9ntHReX3bbqQ",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。 同平台同发行ID、日期、总曲数、录音ID及曲位一致，复用该版已核定位。"
+          }
         }
       ],
       "note": "实际合作署名，非本人参与的其他曲目不归入本人。",
@@ -512,7 +517,16 @@
           "participationSource": "https://open.spotify.com/album/2CMhOK08vzM7xTl3nEnghs",
           "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273dcf2ea6a2e3a7aaf53041534",
+        "source": "https://open.spotify.com/album/2CMhOK08vzM7xTl3nEnghs",
+        "w": 640,
+        "h": 640,
+        "title": "Our Blues (Original Television Soundtrack)",
+        "method": "实时Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。"
+      }
     },
     {
       "title": "WYA",
@@ -602,7 +616,12 @@
           "number": 1,
           "routeId": "tcad8643990c073f07dc6",
           "participationSource": "https://music.apple.com/us/album/wya-remix-feat-ph-1-lexie-liu-%C3%B8zi-masiwei-single/1702440422?uo=4",
-          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
+          "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/album/wya-remix-feat-ph-1-lexie-liu-%C3%B8zi-masiwei/1702440422?i=1702440423&uo=4",
+            "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。 同平台同发行ID、日期、总曲数、录音ID及曲位一致，复用该版已核定位。"
+          }
         }
       ]
     },
