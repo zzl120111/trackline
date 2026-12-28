@@ -649,7 +649,15 @@
         "w": 640,
         "h": 640,
         "title": "Recollection",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "e75a01c1b8af10821cbc834d996a00cbeffa75e0570faf825e58a71142f11e95",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e75a01c1b8af10821cbc834d996a00cbeffa75e0570faf825e58a71142f11e95",
+          "verdict": "clear",
+          "reason": "乐器轮廓、衬衣折线和明暗层次可辨",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/recollection/1486550879"
@@ -758,6 +766,40 @@
           "routeId": "tcbc572384689cfa35fd8"
         }
       ]
+    },
+    {
+      "title": "Fantasy Timing OST",
+      "date": "2019-10-29",
+      "type": "ost",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/4U7ZLoLl9qpkl63Wuf0x3T",
+      "typeSource": "https://open.spotify.com/album/4U7ZLoLl9qpkl63Wuf0x3T",
+      "catalogCount": 9,
+      "catalogCountSource": "https://open.spotify.com/album/4U7ZLoLl9qpkl63Wuf0x3T",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Across Time",
+          "credit": "Brian",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/5QE4X5ZiPoOdCDE1ucoepM",
+          "participationSource": "https://wiki.d-addicts.com/Brian_Joo",
+          "routeId": "td5605750349968f13504"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-74d4af8660a3f0",
+        "routeId": "ef7b811c1f3488308c77e",
+        "title": "Fantasy Timing OST",
+        "source": "https://open.spotify.com/album/4U7ZLoLl9qpkl63Wuf0x3T",
+        "catalogCount": 9
+      },
+      "editionNote": "母版曲数及对应个人署名已核实；本页仅列实际参与曲位，不将全部母版或团体曲目归入个人。",
+      "alternateSources": [
+        "https://wiki.d-addicts.com/Brian_Joo"
+      ],
+      "routeId": "e7629b75516e3783a86d8"
     }
   ],
   "routeHistory": []

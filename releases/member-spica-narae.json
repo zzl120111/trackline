@@ -99,7 +99,7 @@
       "type": "ost",
       "source": "https://music.bugs.co.kr/album/20204289",
       "catalogCountSource": "https://music.bugs.co.kr/album/20204289",
-      "catalogCount": 8,
+      "catalogCount": 19,
       "full": false,
       "credit": "Various Artists",
       "tracks": [
@@ -112,7 +112,7 @@
           "routeId": "t24fa0e243d7dc3754bc9"
         }
       ],
-      "editionNote": "Bugs发行ID、类型字段及原曲位核实；仅收录该成员明确署名的参与曲位；完整母版共8曲位。 原始类型：OST",
+      "editionNote": "Bugs原专辑同一ID公开索引明确19首完整原序及演唱署名，成员仅收录明示参与的第1曲。旧8曲声明修正为19；Genie另一目录仍作为独立来源。",
       "routeId": "ed679422f6c910fde7c0a",
       "alternateFullEditionLinks": [
         {
@@ -126,7 +126,17 @@
           "sourceRelation": "related-provider-count-discrepancy",
           "note": "Genie公开官方同名同日期发行完整19首音源目录（前8含人声/伴奏，其后11项配乐）。原Bugs源20204289同日索引至少有#11，说明原声明8不足以代表整版，但直接页503且完整Bugs数量未显示。保留原Bugs曲序及发行，不确认两平台完整等价，Genie单独作为相关完整目录。"
         }
-      ]
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20204289",
+        "routeId": "e3c4cad03df7d2b03ad31",
+        "title": "오늘의 탐정 (KBS2 수목드라마) OST",
+        "source": "https://music.bugs.co.kr/album/20204289",
+        "catalogCount": 19,
+        "participationPositions": [
+          1
+        ]
+      }
     },
     {
       "title": "Take Care",

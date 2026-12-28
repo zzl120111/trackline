@@ -4847,12 +4847,21 @@
       ],
       "cover": {
         "title": "Drip",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02761f1b46b99f5b8407b4fb20",
+        "url": "https://i.scdn.co/image/ab67616d0000b273761f1b46b99f5b8407b4fb20",
         "source": "https://open.spotify.com/album/5RAg0Dd2xkkZ3LEZzPNxYT",
         "provider": "Spotify",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F5RAg0Dd2xkkZ3LEZzPNxYT"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F5RAg0Dd2xkkZ3LEZzPNxYT",
+        "sha256": "400a9ed614088506000711b86c64d898c0578dbdfbef0c67e952d7ded21433f6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "400a9ed614088506000711b86c64d898c0578dbdfbef0c67e952d7ded21433f6",
+          "verdict": "clear",
+          "reason": "颗粒状外发光边界和哥特文字轮廓清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "同一Spotify原图资产ID的640px原封面；与旧300px源图缩放像素比对一致，实际原生像素目视核对清楚；保留平台原发行来源。"
       },
       "routeId": "e6b9c53ade0f6d552e821",
       "rights": {

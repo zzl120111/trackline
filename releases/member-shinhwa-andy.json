@@ -148,7 +148,15 @@
         "w": 640,
         "h": 640,
         "title": "Andy The First Propose",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "fb64ea6897d551ae84679ced402f6439f521e16eed9fd1113f8e7ac1302c28d1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fb64ea6897d551ae84679ced402f6439f521e16eed9fd1113f8e7ac1302c28d1",
+          "verdict": "clear",
+          "reason": "文字、眼镜及轮廓线清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "catalogCount": 13,
       "catalogCountSource": "https://open.spotify.com/album/5Oal1heq2NuaGrRsqPCTBQ",
@@ -1045,7 +1053,15 @@
         "w": 1200,
         "h": 1200,
         "title": "Shinhwa 2001 1st Live Concert [First Mythology]",
-        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。"
+        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。",
+        "sha256": "4cc4c30da0b8f37272451b57482cfcbb5b15f3dfc844ad7e98cea97d0aa69ebc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原图标题字体边缘模糊、照片细节呈明显低清放大；当前只补原版缺图。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "4cc4c30da0b8f37272451b57482cfcbb5b15f3dfc844ad7e98cea97d0aa69ebc",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -1065,7 +1081,15 @@
         "w": 640,
         "h": 640,
         "title": "Winter Story 2004~05",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "ab2be8ea89a992c11556ef6de02e5deaffd56dfe94af49f4ed7d3b62d449d669",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ab2be8ea89a992c11556ef6de02e5deaffd56dfe94af49f4ed7d3b62d449d669",
+          "verdict": "unclear",
+          "reason": "人物脸部像素粗糙且细部丢失",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "catalogCount": 14,
       "catalogCountSource": "https://open.spotify.com/embed/album/3sV0Y025nDwMje8sElDv9E",

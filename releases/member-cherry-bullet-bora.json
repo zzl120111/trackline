@@ -474,7 +474,15 @@
         "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 2",
         "w": 640,
         "h": 640,
-        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。；相同精确来源、发行日期、题名、曲数及参与曲位，复用真实同版封面。"
+        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。；相同精确来源、发行日期、题名、曲数及参与曲位，复用真实同版封面。",
+        "sha256": "b7fe0a099ce27458a68f0fe97af352c3914c80f05a18ff91ba8a3b3a7f50f9e0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原始640px图片文字边缘及图案细节目视清晰。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "b7fe0a099ce27458a68f0fe97af352c3914c80f05a18ff91ba8a3b3a7f50f9e0",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -512,12 +520,21 @@
       ],
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a42a744240a547d66765b93a",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a42a744240a547d66765b93a",
         "title": "QUEENDOM PUZZLE SEMI FINAL",
         "source": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。",
+        "sha256": "203a98eee3d7ac6860510280a34570afe5cfcfe943d56c9538d70751b78a57fc",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "203a98eee3d7ac6860510280a34570afe5cfcfe943d56c9538d70751b78a57fc",
+          "verdict": "clear",
+          "reason": "蓝色图案准确轮廓及层叠边缘清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "同一Spotify原图资产ID的640px原封面；与旧300px源图缩放像素比对一致，实际原生像素目视核对清楚；保留平台原发行来源。"
       }
     },
     {

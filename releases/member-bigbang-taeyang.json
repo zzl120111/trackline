@@ -2300,11 +2300,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/5c/6e/4d5c6e20-4618-1f9a-a4ac-a2b4ca7a2aba/8800374615389_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/5c/6e/4d5c6e20-4618-1f9a-a4ac-a2b4ca7a2aba/8800374615389_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/6768878794",
-        "w": 100,
-        "h": 100,
-        "title": "QUINTESSENCE"
+        "w": 600,
+        "h": 600,
+        "title": "QUINTESSENCE",
+        "sha256": "f80b9747e1fcdd5463551093ffee4f63f4c911cbd30f2098cd759a54f26d7b68",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f80b9747e1fcdd5463551093ffee4f63f4c911cbd30f2098cd759a54f26d7b68",
+          "verdict": "clear",
+          "reason": "金属羽毛与浮雕纹理锐利",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       },
       "routeId": "e09569680d970e2386cc8",
       "catalogCount": 10,

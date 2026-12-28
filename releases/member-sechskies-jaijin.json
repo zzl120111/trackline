@@ -128,7 +128,15 @@
         "w": 640,
         "h": 640,
         "title": "S.Wing",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "a2d6d63142378203cdc5edf4ec676bc9c8311fafa78b85cf3bc9b00d43743996",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a2d6d63142378203cdc5edf4ec676bc9c8311fafa78b85cf3bc9b00d43743996",
+          "verdict": "unclear",
+          "reason": "脸部和手部原像素严重颗粒化",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "catalogCount": 12,
       "catalogCountSource": "https://open.spotify.com/album/0kwYzB48q8GcQzVq4mNRLg",
@@ -176,7 +184,15 @@
         "w": 640,
         "h": 640,
         "title": "Hoony 03",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。"
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。",
+        "sha256": "f847b4cce0692722b973ac2c764b3eba2d73f72860c039ca5903687766b9d381",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f847b4cce0692722b973ac2c764b3eba2d73f72860c039ca5903687766b9d381",
+          "verdict": "unclear",
+          "reason": "人物五官及小字印刷细节软化",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       }
     }
   ],

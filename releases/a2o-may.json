@@ -383,12 +383,20 @@
       "routeId": "e6b98cce39abf46a62d51",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/2c/65/782c656f-8a2f-0bfd-7692-fb99585258a8/199538577341.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/2c/65/782c656f-8a2f-0bfd-7692-fb99585258a8/199538577341.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1843467024",
         "title": "PAPARAZZI ARRIVE",
-        "w": 100,
-        "h": 100,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "w": 600,
+        "h": 600,
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。",
+        "sha256": "86bd2f68f160cb7e48397637d412a04ca4323261479c6815260d7912db46067a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "86bd2f68f160cb7e48397637d412a04ca4323261479c6815260d7912db46067a",
+          "verdict": "clear",
+          "reason": "人物及车轮纹路、字形清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "catalogCount": 14,
       "catalogCountSource": "https://open.spotify.com/album/54XcHEnJ2BKMOzkeRrRubu",

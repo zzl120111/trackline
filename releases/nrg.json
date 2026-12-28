@@ -986,7 +986,15 @@
         "w": 640,
         "h": 640,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。",
-        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。"
+        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。",
+        "sha256": "fd847cf8302d76c1dd12a51c1d6565411a40a5008cefb7f033326a3985c77f50",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fd847cf8302d76c1dd12a51c1d6565411a40a5008cefb7f033326a3985c77f50",
+          "verdict": "unclear",
+          "reason": "人物五官及服饰细节软糊",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "catalogCount": 14,
       "catalogCountSource": "https://open.spotify.com/album/3OFYmQWUYO6jFlHkVx1YuR",
@@ -1667,7 +1675,15 @@
         "w": 640,
         "h": 640,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。",
-        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。"
+        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。",
+        "sha256": "fb599ef2d44e9e8c5b0a14ee8a7f1f658ccb8d7644ea287cc8e3a74406baa0dd",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fb599ef2d44e9e8c5b0a14ee8a7f1f658ccb8d7644ea287cc8e3a74406baa0dd",
+          "verdict": "unclear",
+          "reason": "人物脸部大面积失焦",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/1567536482"

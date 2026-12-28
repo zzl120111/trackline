@@ -795,11 +795,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/de/f9/d4/def9d47b-2daa-04e9-9fae-568469455870/80883970.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/de/f9/d4/def9d47b-2daa-04e9-9fae-568469455870/80883970.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/muggles-mansion/1344733186",
-        "w": 100,
-        "h": 100,
-        "title": "MUGGLES' MANSION"
+        "w": 600,
+        "h": 600,
+        "title": "MUGGLES' MANSION",
+        "sha256": "676ab614cb673f8be3f3cfb567b52ec9cb9e4631deaee4f55db42b769c6af7da",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "676ab614cb673f8be3f3cfb567b52ec9cb9e4631deaee4f55db42b769c6af7da",
+          "verdict": "clear",
+          "reason": "文字、秤盘及棋盘纹样细节清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       },
       "routeId": "eb257ed8c7603052968e3",
       "catalogCount": 15,
@@ -1202,11 +1211,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/81/60/76/816076d1-53f4-8668-ad7d-a4a2e524a066/cover_-.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/81/60/76/816076d1-53f4-8668-ad7d-a4a2e524a066/cover_-.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/people/1505292559",
-        "w": 100,
-        "h": 100,
-        "title": "People"
+        "w": 600,
+        "h": 600,
+        "title": "People",
+        "sha256": "865696decd5a66dc86c247c305d2f30e051a52984bcbe080e248c03a2f71ae7b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "865696decd5a66dc86c247c305d2f30e051a52984bcbe080e248c03a2f71ae7b",
+          "verdict": "clear",
+          "reason": "服饰褶皱和花朵花瓣纹理清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       },
       "routeId": "e31f1edc6c3eaf65b2492",
       "catalogCount": 16,

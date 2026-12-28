@@ -43,6 +43,15 @@ def image_id(c):
  if u:return h+path # URL query transformations are not recording/edition identifiers.
  return 'sha:'+str(c.get('sha256') or c.get('localSha256') or c.get('localPath'))
 
+def concrete_role_text(value):
+ # Actual role may be a sourced performing function or age/team leadership, not merely roster membership.
+ # Do not require a fixed official position title where the performer has documented actual responsibilities.
+ plain=re.sub(r'<[^>]*>','',str(value or ''))
+ plain=plain.split('既有资料：',1)[0]
+ # Remove clauses that only state fixed official title uncertainty, keeping earlier documented activity.
+ plain=re.sub(r'（(?:固定|官方固定|具体官方|未公布|未公开|目前未|具体固定|固定主副)[^）]*(?:未公布|未公开|未核|不设|未见|未确认)[^）]*）','',plain)
+ plain=re.sub(r'(?:[；;，、]|^)(?:具体)?(?:官方)?(?:固定)?(?:主唱|主舞|主副|领唱|定位|职称|担当|团内担当)[^。；;]*?(?:未公布|未公开|未核实|待核|未确认)(?:[。；;]|$)','；',plain)
+ return bool(re.search(r'队长|leader|忙内|最年幼|最年少|最年轻|年龄最小|年长|年龄最大|长女|声乐|演唱|歌唱|歌手|唱|说唱|rap|舞|表演|舞台|视觉|门面|中心|作词|作曲|创作|制作|编曲|键盘|吉他|贝斯|鼓|乐器|d[.]?j|和声|低音|钢琴|小提琴|萨克斯|全能担当|嘻哈队|vocal|概念表现|负责沟通|沟通协调',plain,re.I))
 def exact(r):
  return r.get('full') is True and isinstance(r.get('catalogCount'),int) and r['catalogCount']>0 and len(r.get('tracks',[]))==r['catalogCount'] and https(r.get('catalogCountSource'))
 
@@ -198,6 +207,9 @@ def build(root,cover_valid,photo_counts,scope):
     for key,pat in [('birthday',r'生日|出生日期'),('nationality',r'国籍(?:\s*[/／]\s*地区)?'),('memberPosition',r'团内定位|团内担当')]:
      f=re.search(r'<dt>\s*(?:'+pat+r')\s*</dt>\s*<dd>(.*?)</dd>',s,re.S)
      if key=='birthday' and ages.get(i,{}).get('birth') and https(ages[i].get('source')) or f and '<a ' in f[1] and not re.search('待核|未知|未公开|未确认|无明确|不明确',re.sub('<[^>]*>','',f[1])):c[key]+=1
+     if key=='memberPosition':
+      evidence=([f[1]] if f else [])+re.findall(r'<dt>\s*(?:发行时期担当佐证|表演方向（非固定担当）|团内职责（补充）)\s*</dt>\s*<dd>(.*?)</dd>',s,re.S)
+      if any(re.search(r'<a\b[^>]*href=[\"\']https://',z) and concrete_role_text(z) for z in evidence):c['memberPositionConcrete']+=1
    f=re.search(r'<h2>\s*(?:个人简介|艺人简介|团体简介|简介)\s*</h2>(.*?)</section>',s,re.S)
    fields=contexts.get(i,{}).get('fields',[])+md.get('artists',{}).get(i,{}).get('fields',[]);field_ok=lambda v:isinstance(v,list) and len(v)>=3 and https(v[2]) and isinstance(v[1],str) and not re.fullmatch(r'待核|未公开|无明确|未知',v[1])
    # Existing member biography records are actually rendered in the profile definition list.
@@ -225,6 +237,10 @@ def build(root,cover_valid,photo_counts,scope):
 
     for name,rx in [('rootFandom',r'粉丝名|粉丝昵称'),('rootLightstick',r'应援棒名称|应援棒名字|应援棒寓意'),('rootEmblem',r'团标|团徽|官方标志')]:
      valid_fields=[v for v in fields if field_ok(v) and re.search(rx,v[0])]
+     if name=='rootFandom':
+      inherited=[v for v in valid_fields if re.search(r'所属团体|母团|继承|沿用|非另设|非独立',v[0]+' '+v[1])]
+      c['rootFandomInherited']+=bool(inherited)
+      valid_fields=[v for v in valid_fields if v not in inherited]
      if name=='rootLightstick':valid_fields=[v for v in valid_fields if not re.fullmatch(r'.*(?:OFFICIAL LIGHT STICK|官方应援棒)(?:\s*VER[.\s]*\d+)?',v[1],re.I)]
      if static_field(rx) or valid_fields or name=='rootEmblem' and any(v.get('verified') is True and https(v.get('source')) for v in pi.get('logos',[])):c[name]+=1
     if any(v.get('verifiedProduct') is True and https(v.get('source')) for v in pi.get('lightsticks',[])):c['rootLightstickProduct']+=1

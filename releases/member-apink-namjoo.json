@@ -479,12 +479,21 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e7dad92fdf811daf39f88d9b",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e7dad92fdf811daf39f88d9b",
         "title": "투유 프로젝트 - 슈가맨 Pt.1",
         "source": "https://open.spotify.com/album/6KzekXIgSpDKbFPlNPNDC7",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。",
+        "sha256": "58dd0bafe348d1a072838be1f7db4dba5a8f98b5547446e9160a203c511f64fb",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "58dd0bafe348d1a072838be1f7db4dba5a8f98b5547446e9160a203c511f64fb",
+          "verdict": "clear",
+          "reason": "领带纹理及字形、花纹清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "同一Spotify原图资产ID的640px原封面；与旧300px源图缩放像素比对一致，实际原生像素目视核对清楚；保留平台原发行来源。"
       }
     }
   ],

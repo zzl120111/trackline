@@ -752,7 +752,15 @@
         "w": 640,
         "h": 640,
         "title": "I'M LOVIN' AMY",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。",
+        "sha256": "7d9773ccf92e622088a9e52685e3cf13a3e14eae655a29256e3c5cff3dca5b0e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7d9773ccf92e622088a9e52685e3cf13a3e14eae655a29256e3c5cff3dca5b0e",
+          "verdict": "clear",
+          "reason": "紫色曲线图形及细线可辨",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       }
     },
     {
@@ -1607,12 +1615,21 @@
       "editionNote": "该指定发行的实际音频曲数及曲序已与来源核对；非全生涯。",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0250913065a2bed14c91b962fe",
+        "url": "https://i.scdn.co/image/ab67616d0000b27350913065a2bed14c91b962fe",
         "title": "You are my destiny, Pt.6 (Original Sound Track)",
         "source": "https://open.spotify.com/album/41TmN2VPAMxVg67G6CMsTX",
-        "w": 300,
-        "h": 300,
-        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。"
+        "w": 640,
+        "h": 640,
+        "note": "精确发行ID对应题名的 oEmbed 封面实际解码；仅来源引用。",
+        "sha256": "210cf94c49936aaffef68b0b821c28618314e3c20de4685675366c5efeb5eefc",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "210cf94c49936aaffef68b0b821c28618314e3c20de4685675366c5efeb5eefc",
+          "verdict": "clear",
+          "reason": "眼镜框、眼眸和发丝可辨",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "同一Spotify原图资产ID的640px原封面；与旧300px源图缩放像素比对一致，实际原生像素目视核对清楚；保留平台原发行来源。"
       }
     },
     {
@@ -1964,12 +1981,21 @@
       ],
       "cover": {
         "title": "A Way Station (Original Motion Picture Soundtrack) \"In Memory\"",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f0bfea3a30c9a3a973d86282",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f0bfea3a30c9a3a973d86282",
         "source": "https://open.spotify.com/album/7ueZKzSYmLrPD2bbKQ2zCU",
-        "w": 300,
-        "h": 300,
+        "w": 640,
+        "h": 640,
         "provider": "Spotify",
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F7ueZKzSYmLrPD2bbKQ2zCU"
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F7ueZKzSYmLrPD2bbKQ2zCU",
+        "sha256": "ff3fa8d0d0b28bc34758c64744f5433da3bf2a16d1ccdcae7508757bccee5905",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ff3fa8d0d0b28bc34758c64744f5433da3bf2a16d1ccdcae7508757bccee5905",
+          "verdict": "clear",
+          "reason": "人物面部与标题细线清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "同一Spotify原图资产ID的640px原封面；与旧300px源图缩放像素比对一致，实际原生像素目视核对清楚；保留平台原发行来源。"
       },
       "catalogCount": 23,
       "catalogCountSource": "https://music.apple.com/us/album/a-way-station-original-soundtrack-in-memory/1551764772?uo=4"
@@ -2769,12 +2795,20 @@
       "routeId": "e239f0099c5b5392f7971",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c68a17e0e7ba78673c817d68",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c68a17e0e7ba78673c817d68",
         "source": "https://open.spotify.com/album/5CmapMi0pvg04Eg06EcExa",
         "title": "ABU CALLING YOU(Asia & Pacific Broadcasting Union 주제가)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "同一Spotify原图资产ID的640px原封面；与旧300px源图缩放像素比对一致，实际原生像素目视核对清楚；保留平台原发行来源。",
+        "sha256": "5f3030b498d2d50ae478502750b55a92bd1dcadf9355fa9221afc494d42f45a7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5f3030b498d2d50ae478502750b55a92bd1dcadf9355fa9221afc494d42f45a7",
+          "verdict": "clear",
+          "reason": "字形、小幅建筑纹理和蓝色广播标志可辨",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/abu-calling-you-single/1865208647"

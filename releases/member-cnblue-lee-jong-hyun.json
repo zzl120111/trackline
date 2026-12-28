@@ -567,12 +567,21 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/2a/90/bc2a9026-5df6-fd87-d348-9808479e978c/4589907332149_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/2a/90/bc2a9026-5df6-fd87-d348-9808479e978c/4589907332149_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/live-2018-solo-concert-metropolis/1528479254?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Live-2018 Solo Concert -Metropolis-",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "aee51cab2fc65b25a4d63bcab04d1c35c4999cc68b47f45504576189f1cc3530",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "aee51cab2fc65b25a4d63bcab04d1c35c4999cc68b47f45504576189f1cc3530",
+          "verdict": "clear",
+          "reason": "衣服细纹及标题字形清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       }
     },
     {

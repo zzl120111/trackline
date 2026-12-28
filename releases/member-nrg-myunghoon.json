@@ -71,7 +71,15 @@
         "title": "必Up",
         "w": 640,
         "h": 640,
-        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。"
+        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。",
+        "sha256": "d086ae11e07e5725899f7c3fd0e963637608ee87d3ded4226cf3e663127e1d8f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d086ae11e07e5725899f7c3fd0e963637608ee87d3ded4226cf3e663127e1d8f",
+          "verdict": "unclear",
+          "reason": "人物和饰物细节明显粗糙软糊",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/%E5%BF%85up/1541594107"
@@ -100,6 +108,40 @@
         "source": "https://open.spotify.com/album/3AowJFo5aHbPVsaISwfbLf",
         "catalogCount": 17
       }
+    },
+    {
+      "title": "이달의 행사왕",
+      "date": "2016-10-13",
+      "type": "ost",
+      "credit": "【31† 박준형 [god] 】, 【32† 이지혜 】, 【33† 장수원 】, 【34† 혜린 】",
+      "source": "https://music.bugs.co.kr/album/20060759",
+      "typeSource": "https://music.bugs.co.kr/album/20060759",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20060759",
+      "full": false,
+      "tracks": [
+        {
+          "title": "나발불어",
+          "credit": "천명훈",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.bugs.co.kr/track/30417578",
+          "participationSource": "https://music.bugs.co.kr/track/30417578",
+          "routeId": "t1a5d90957a85363cad33"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-8f37e81e3c66e5",
+        "routeId": "e2238d31fdcd5a1c8602e",
+        "title": "이달의 행사왕",
+        "source": "https://music.bugs.co.kr/album/20060759",
+        "catalogCount": 2
+      },
+      "editionNote": "母版曲数及对应个人署名已核实；本页仅列实际参与曲位，不将全部母版或团体曲目归入个人。",
+      "alternateSources": [
+        "https://music.bugs.co.kr/track/30417578"
+      ],
+      "routeId": "e3c3001605a405903828e"
     }
   ],
   "routeHistory": []

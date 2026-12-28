@@ -604,11 +604,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/09/aa/ae09aa63-fc99-fd3d-cdc0-821dea78f9a1/cover_KM0024438_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/09/aa/ae09aa63-fc99-fd3d-cdc0-821dea78f9a1/cover_KM0024438_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1889117489",
-        "w": 100,
-        "h": 100,
-        "title": "TOP SPOT - ANOTHER DIMENSION"
+        "w": 600,
+        "h": 600,
+        "title": "TOP SPOT - ANOTHER DIMENSION",
+        "sha256": "ece9272c4985a62d7313efca67567416a4c8163fd20fcaac9c2964acfdc12e2d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ece9272c4985a62d7313efca67567416a4c8163fd20fcaac9c2964acfdc12e2d",
+          "verdict": "clear",
+          "reason": "山脊岩纹和几何文字边缘清晰",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       },
       "routeId": "e60e174d88412c9ff3d31",
       "catalogCount": 11,

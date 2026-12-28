@@ -550,19 +550,19 @@
       ],
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02903d2a67b68319065904e5f5",
+        "url": "https://i.scdn.co/image/ab67616d0000b273903d2a67b68319065904e5f5",
         "source": "https://open.spotify.com/album/4MHZnwMTrnhgoSJKe1KSqP",
         "title": "Dirty Dancing (Dem Jointz Remix)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify官方oEmbed原始缩略图URL，已解码；未证更大图时保留，引用。",
-        "sha256": "dffcb4d0116512bdf77d8776ec8a74cef24a7a6c9c231ac42baf0d0349f7f3bf",
+        "w": 640,
+        "h": 640,
+        "method": "同一Spotify原图资产ID的640px原封面；与旧300px源图缩放像素比对一致，实际原生像素目视核对清楚；保留平台原发行来源。",
+        "sha256": "24bcf3142400510db6c87e2788a0040509f8fd9f7ba638929ebc2f6c92a635a3",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unknown",
-          "reason": "仅核官方300px oEmbed缩略图；原版大图未证，不计真实清晰。",
-          "sha256": "dffcb4d0116512bdf77d8776ec8a74cef24a7a6c9c231ac42baf0d0349f7f3bf",
-          "checkedAt": "2026-12-29"
+          "sha256": "24bcf3142400510db6c87e2788a0040509f8fd9f7ba638929ebc2f6c92a635a3",
+          "verdict": "clear",
+          "reason": "发丝、皮肤纹理和标题字形清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
         }
       }
     }

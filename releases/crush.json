@@ -211,11 +211,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b2/da/b1/b2dab1a3-501a-68d3-cddd-7a9c0da82d66/191953055794.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b2/da/b1/b2dab1a3-501a-68d3-cddd-7a9c0da82d66/191953055794.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/from-midnight-to-sunrise/1488587815",
-        "w": 100,
-        "h": 100,
-        "title": "From Midnight To Sunrise"
+        "w": 600,
+        "h": 600,
+        "title": "From Midnight To Sunrise",
+        "sha256": "1630303cb24fea8c254c80361bd34a2b49e5ae9208c9bfeabe69307ec0f2ac7c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1630303cb24fea8c254c80361bd34a2b49e5ae9208c9bfeabe69307ec0f2ac7c",
+          "verdict": "clear",
+          "reason": "窗框、网格及细字体锐利",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       },
       "routeId": "ee2782383842aec53c6d3",
       "catalogCount": 12,

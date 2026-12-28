@@ -526,11 +526,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/b4/73/b7b473e8-99be-2061-f001-76bb840f65da/191953415697.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/b4/73/b7b473e8-99be-2061-f001-76bb840f65da/191953415697.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/sound-doctrine/1792424974",
-        "w": 100,
-        "h": 100,
-        "title": "Sound Doctrine"
+        "w": 600,
+        "h": 600,
+        "title": "Sound Doctrine",
+        "sha256": "906f2bc14121d561f4b117a6472bb4c93835791838d4bf00cfe52e82413eaf10",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "906f2bc14121d561f4b117a6472bb4c93835791838d4bf00cfe52e82413eaf10",
+          "verdict": "clear",
+          "reason": "照片边沿、纸纹和装饰图案细节清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       },
       "routeId": "e6d55aa8a9c7f8331ee4b",
       "catalogCount": 9,

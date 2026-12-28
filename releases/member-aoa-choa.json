@@ -253,7 +253,15 @@
         "w": 640,
         "h": 640,
         "title": "Mask Singer 26th (Live Version)",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。"
+        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。",
+        "sha256": "7803f95a8c9f479e9ad44cecb481b7b0f4b9e9bbbb7284a68c2c31c249f42cd6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原始640px图片文字边缘及图案细节目视清晰。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "7803f95a8c9f479e9ad44cecb481b7b0f4b9e9bbbb7284a68c2c31c249f42cd6",
+          "checkedAt": "2026-12-29"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-7c66d06026b19a",

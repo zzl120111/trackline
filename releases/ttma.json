@@ -263,7 +263,15 @@
         "w": 640,
         "h": 640,
         "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。",
-        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。"
+        "note": "同一官方Spotify精确发行ID，由当前官方页面og:image明确列出同一原始封面资产标识的大图；原图实际解码并与已核旧尺寸比例一致。前轮旧图已解码，不反复读取旧cdn。仅浏览器展示引用、非本地图。",
+        "sha256": "7919b1d4a0f8cb5bd0850e1e2a087d582f36552956996d7cc4d58759bfeba4fc",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7919b1d4a0f8cb5bd0850e1e2a087d582f36552956996d7cc4d58759bfeba4fc",
+          "verdict": "unclear",
+          "reason": "人物五官边缘颗粒且头发细节弱",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/1567367735"

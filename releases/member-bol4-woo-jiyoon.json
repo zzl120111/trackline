@@ -286,12 +286,21 @@
       "routeId": "e3cd7ddc3e655ce340c7d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/73/24/ec7324d6-66c8-9e15-636b-aa3d3cf402eb/5021732980052.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/73/24/ec7324d6-66c8-9e15-636b-aa3d3cf402eb/5021732980052.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/starring/1838910695?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Starring",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "bff6fcabb7ec69bf54c3c45db515dd644a3dc5b25dcf34ffd511b2a1ef38b78a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bff6fcabb7ec69bf54c3c45db515dd644a3dc5b25dcf34ffd511b2a1ef38b78a",
+          "verdict": "clear",
+          "reason": "水彩纸张纤维及色彩纹理可辨",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       }
     },
     {

@@ -168,7 +168,15 @@
         "w": 640,
         "h": 640,
         "title": "WELCOME BACK",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。",
+        "sha256": "10a6d3bb177bfcb485f84dc401952c5699ac86398eb740dfec804e4a58ffc816",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "10a6d3bb177bfcb485f84dc401952c5699ac86398eb740dfec804e4a58ffc816",
+          "verdict": "clear",
+          "reason": "反白标志、细边框和直线边界清楚；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {
@@ -507,7 +515,15 @@
         "w": 640,
         "h": 640,
         "title": "Return",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。",
+        "sha256": "f5658a9dea70c9d80480ad18de7b57794904152156ab27ede8ca80e0e848fb50",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "白色线条和红色底纹细节清楚。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "f5658a9dea70c9d80480ad18de7b57794904152156ab27ede8ca80e0e848fb50",
+          "checkedAt": "2026-12-28"
+        }
       }
     },
     {

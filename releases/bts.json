@@ -2364,7 +2364,14 @@
         "sha256": "8a26ce4baa9e8f5f29b32449d17ce4c549a70b032b4bc303ec42db07192532e2",
         "title": "Youth",
         "variantLabel": "Spotify 正式数字版",
-        "note": "平台发行ID已存在；正式发行名称、发行日期 2016-09-07、总曲数 13 一致；实解码 640×466。只使用平台封面链接。"
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2016-09-07、总曲数 13 一致；实解码 640×466。只使用平台封面链接。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8a26ce4baa9e8f5f29b32449d17ce4c549a70b032b4bc303ec42db07192532e2",
+          "verdict": "clear",
+          "reason": "铁轨构架细线与印刷纹理可辨",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        }
       },
       "previousCovers": [
         {
@@ -5001,11 +5008,20 @@
       "routeId": "e51bb2f9e2c2ed7797178",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/a4/81/89a481e5-2784-70d6-8404-3642871ca493/20UMGIM44782.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/a4/81/89a481e5-2784-70d6-8404-3642871ca493/20UMGIM44782.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/map-of-the-soul-7-the-journey/1517969553?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "MAP OF THE SOUL : 7 ~ THE JOURNEY ~"
+        "w": 600,
+        "h": 600,
+        "title": "MAP OF THE SOUL : 7 ~ THE JOURNEY ~",
+        "sha256": "8e23a3c9d11c8b9094c0a7533732e1e82e45a75ab1258f36295031af42182695",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8e23a3c9d11c8b9094c0a7533732e1e82e45a75ab1258f36295031af42182695",
+          "verdict": "clear",
+          "reason": "花形轮廓与细线色块清楚",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       },
       "catalogCount": 13,
       "catalogCountSource": "https://music.apple.com/us/album/map-of-the-soul-7-the-journey/1517969553?uo=4"
@@ -9080,11 +9096,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/f9/04/bf/f904bf4c-fc5f-db18-68cf-b453e3934979/PCCA_04489.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/f9/04/bf/f904bf4c-fc5f-db18-68cf-b453e3934979/PCCA_04489.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/the-best-of-%E9%98%B2%E5%BC%BE%E5%B0%91%E5%B9%B4%E5%9B%A3-japan-edition/1184773863",
-        "w": 100,
-        "h": 99,
-        "title": "THE BEST OF 防弾少年団 (JAPAN EDITION)"
+        "w": 600,
+        "h": 595,
+        "title": "THE BEST OF 防弾少年団 (JAPAN EDITION)",
+        "sha256": "cca7dde53381a4d847ac807357f9eea5d4989326cff66de5dfd29b03f2b39ee6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cca7dde53381a4d847ac807357f9eea5d4989326cff66de5dfd29b03f2b39ee6",
+          "verdict": "clear",
+          "reason": "人像发丝面部及服装纹理清晰",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "保留已核的精确Apple发行原图资产路径和固定图像标识；原100px图像替换为平台600px原图响应，非AI放大；未发现已有Spotify备选，实际原生像素目视清晰。"
       },
       "routeId": "e7a1c23ed307a8b81a52e",
       "catalogCount": 14,
