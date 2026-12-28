@@ -1,0 +1,3220 @@
+{
+  "counts": {
+    "references-updated": 288,
+    "U": 159,
+    "C": 70,
+    "M": 43,
+    "X": 16,
+    "vector-original": 3,
+    "new-personal-photo": 1
+  },
+  "fixedScopeCount": 520,
+  "originalReviewed": 288,
+  "parentCommit": "098aca75d694ddd8795d84f57d8a2d63d7275e34",
+  "outcomes": [
+    {
+      "index": 0,
+      "sha256": "15b56fbaacda3bee25e84b9651702bfa913cba2732942b979225c2df29ec3fde",
+      "path": "assets/artist-photos/member-100percent-jonghwan-2012-11-03-15b56fbaac.jpg",
+      "refs": [
+        "member-100percent-jonghwan"
+      ],
+      "result": "U",
+      "reason": "面部眼睫轮廓微糊且背景有其他人物背影",
+      "appliedRefs": 1
+    },
+    {
+      "index": 1,
+      "sha256": "61ba7be401b32279971fbb6ed06f82e40b39ff52f16afb62965445dac3a68bfa",
+      "path": "assets/artist-photos/member-100percent-minwoo-2012-10-28-61ba7be401.jpg",
+      "refs": [
+        "member-100percent-minwoo"
+      ],
+      "result": "C",
+      "reason": "主脸睫毛、瞳孔反光及发丝原像素有细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 2,
+      "sha256": "1c2d94d46ab6dea69b140d939f0f04916a74507969d1b418cd4b64bf6c90a7aa",
+      "path": "assets/artist-photos/member-aoa-dohwa-tl27-66571215-1c2d94d4.webp",
+      "refs": [
+        "member-aoa-dohwa"
+      ],
+      "result": "U",
+      "reason": "五官边缘过度平滑，眼睫原像素失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 3,
+      "sha256": "c214db67cf85384c66495027003b456fd16ded9bcda1ec2b6ba0c55660fc531f",
+      "path": "assets/artist-photos/member-aoa-jimin-tl27-51528788-c214db67.webp",
+      "refs": [
+        "member-aoa-jimin"
+      ],
+      "result": "M",
+      "reason": "舞台多人身体及脸部明显可见，不能计单人",
+      "appliedRefs": 1
+    },
+    {
+      "index": 4,
+      "sha256": "66089a5b5b46596fc8fc6243f73847b1e396f98d5538f8e28362981f4ac1da76",
+      "path": "assets/artist-photos/member-aoa-seolhyun-tl27-121275627-66089a5b.webp",
+      "refs": [
+        "member-aoa-seolhyun"
+      ],
+      "result": "U",
+      "reason": "眼部和皮肤原像素过度平滑，发丝边缘软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 5,
+      "sha256": "b7fa694abf1d9310ce4640b01751a659fc0f67cfc6cdd0e4e3241e1af75e1dfb",
+      "path": "assets/artist-photos/member-aoa-seolhyun-tl27-204465984-b7fa694a.webp",
+      "refs": [
+        "member-aoa-seolhyun"
+      ],
+      "result": "C",
+      "reason": "眼睛睫毛、皮肤纹理及发丝细节仍可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 6,
+      "sha256": "76991c300ee5a3bef91c73cbd9519c5a2974c07db17325556dba06dda99d4d8b",
+      "path": "assets/artist-photos/member-aoa-seolhyun-tl27-65352295-76991c30.webp",
+      "refs": [
+        "member-aoa-seolhyun"
+      ],
+      "result": "C",
+      "reason": "两眼反光、独立眉发丝和轮廓可分",
+      "appliedRefs": 1
+    },
+    {
+      "index": 7,
+      "sha256": "e8cac62a3908f2f2dc763e49d0f8c10eb70e524a4aee15c31cf4e3e8b44fcde3",
+      "path": "assets/artist-photos/member-aoa-seolhyun-tl28-71069105-e8cac62a.webp",
+      "refs": [
+        "member-aoa-seolhyun"
+      ],
+      "result": "U",
+      "reason": "下半脸及发丝缺少明显原像素细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 8,
+      "sha256": "c024443c3a38834bf3984b71bf018eece71222522924a09eff89bada54bf8705",
+      "path": "assets/artist-photos/member-april-chaekyung-tl28-68461414-c024443c.webp",
+      "refs": [
+        "member-april-chaekyung"
+      ],
+      "result": "M",
+      "reason": "同团成员身体及另一个人脸明显可见",
+      "appliedRefs": 1
+    },
+    {
+      "index": 9,
+      "sha256": "0410c868870bfa6815121d2a0f22a2916c1b145fdaaf0297fb1a59bd6ab916a4",
+      "path": "assets/artist-photos/member-april-naeun-tl28-55229513-0410c868.webp",
+      "refs": [
+        "member-april-naeun"
+      ],
+      "result": "U",
+      "reason": "眼睛嘴边软焦且分辨细节欠缺",
+      "appliedRefs": 1
+    },
+    {
+      "index": 10,
+      "sha256": "93a15f35a7bb80744a62a2ed727069b8397d2275a6b2c3bd24220e261edebd38",
+      "path": "assets/artist-photos/member-april-naeun-tl28-55229518-93a15f35.webp",
+      "refs": [
+        "member-april-naeun"
+      ],
+      "result": "C",
+      "reason": "原像素睫毛及发丝细节可分",
+      "appliedRefs": 1
+    },
+    {
+      "index": 11,
+      "sha256": "ea53c5070d6a4e7ef2d359e8ca1206a0a553eeef2796610509b317130e7fa0b3",
+      "path": "assets/artist-photos/member-april-naeun-tl28-58540314-ea53c507.webp",
+      "refs": [
+        "member-april-naeun"
+      ],
+      "result": "C",
+      "reason": "眼睫、虹膜反光和细发清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 12,
+      "sha256": "aa7ea7049560fb0275c2b8e9b9444dab8e728206525c3ffd68d36f81ea691940",
+      "path": "assets/artist-photos/member-april-naeun-tl28-68461405-aa7ea704.webp",
+      "refs": [
+        "member-april-naeun"
+      ],
+      "result": "C",
+      "reason": "唇纹、手指边缘及发丝细节可分",
+      "appliedRefs": 1
+    },
+    {
+      "index": 13,
+      "sha256": "04aa952662cf97a1ea161848fdb8c90de16a523706a1c040d4c4c0e0603667c9",
+      "path": "assets/artist-photos/member-april-naeun-tl28-68461440-04aa9526.webp",
+      "refs": [
+        "member-april-naeun"
+      ],
+      "result": "U",
+      "reason": "嘴唇及脸部软焦，发丝细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 14,
+      "sha256": "900a370d210302fa5b7f7655d166e6fa738790b847a1beee4bb589f35125cb1b",
+      "path": "assets/artist-photos/member-april-naeun-tl28-74776403-900a370d.webp",
+      "refs": [
+        "member-april-naeun"
+      ],
+      "result": "U",
+      "reason": "舞台光过曝偏色令眼脸原像素细节丢失",
+      "appliedRefs": 1
+    },
+    {
+      "index": 15,
+      "sha256": "029ba712d69a2f393a01449ef966a82c433bcf93e6ba803af3eadb52c661dde8",
+      "path": "assets/artist-photos/member-astro-cha-eunwoo-tl27-126951086-029ba712.webp",
+      "refs": [
+        "member-astro-cha-eunwoo"
+      ],
+      "result": "U",
+      "reason": "眼睛与嘴线条全局软化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 16,
+      "sha256": "2420dcba591b03ebc5b2559c4ec4db0836280189b5e2992212de2077e983f17a",
+      "path": "assets/artist-photos/member-astro-cha-eunwoo-tl27-182653537-2420dcba.webp",
+      "refs": [
+        "member-astro-cha-eunwoo"
+      ],
+      "result": "U",
+      "reason": "视频式平滑及压缩，眼睫不清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 17,
+      "sha256": "875d07be4e8916ab2d3a459111ff3d1f81df5d5070c4142c1c7433f67250eabb",
+      "path": "assets/artist-photos/member-astro-cha-eunwoo-tl27-182653542-875d07be.webp",
+      "refs": [
+        "member-astro-cha-eunwoo"
+      ],
+      "result": "U",
+      "reason": "面部模糊压缩、毛发细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 18,
+      "sha256": "569f7eac5fb8e424e18d60ad0797e44113cf61cf094b7a2323294e050ebe518b",
+      "path": "assets/artist-photos/member-astro-cha-eunwoo-tl27-91555503-569f7eac.webp",
+      "refs": [
+        "member-astro-cha-eunwoo"
+      ],
+      "result": "U",
+      "reason": "光滑过度且牙齿皮肤边缘模糊",
+      "appliedRefs": 1
+    },
+    {
+      "index": 19,
+      "sha256": "4d906d9817f117f930a672bdebae6106776fecabc2510fb2b1a15d3dd4b24311",
+      "path": "assets/artist-photos/member-bestie-dahye-tl27-38689750-4d906d98.webp",
+      "refs": [
+        "member-bestie-dahye"
+      ],
+      "result": "C",
+      "reason": "眼睫、头发细丝和瞳孔清晰可见",
+      "appliedRefs": 1
+    },
+    {
+      "index": 20,
+      "sha256": "71d80189f48eea247298536337e4875fc84519f46a03232bd1f84c1ccec6da96",
+      "path": "assets/artist-photos/member-bestie-haeryung-tl27-37420235-71d80189.webp",
+      "refs": [
+        "member-bestie-haeryung"
+      ],
+      "result": "U",
+      "reason": "人脸占画面小，主体有效像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 21,
+      "sha256": "ff182e715c277fe37cfba5a521a4b89af7c56728b094c1381c85a82a4432a4e3",
+      "path": "assets/artist-photos/member-bestie-haeryung-tl27-38689582-ff182e71.webp",
+      "refs": [
+        "member-bestie-haeryung"
+      ],
+      "result": "U",
+      "reason": "舞台照眼唇软焦细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 22,
+      "sha256": "d8fed469b674cef33287afc510fe4f7d8c757dd686e68289c6a4411d81713adf",
+      "path": "assets/artist-photos/member-bestie-haeryung-tl27-38689823-d8fed469.webp",
+      "refs": [
+        "member-bestie-haeryung"
+      ],
+      "result": "C",
+      "reason": "眼睫及发丝纹理可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 23,
+      "sha256": "13c2eefe6e3cc6a4e814bb8b677b597d6f65a65b08bdf6a8aa4267a51c2e8c17",
+      "path": "assets/artist-photos/member-bestie-hyeyeon-tl27-185373905-13c2eefe.webp",
+      "refs": [
+        "member-bestie-hyeyeon"
+      ],
+      "result": "U",
+      "reason": "脸部原像素明显平滑，轮廓软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 24,
+      "sha256": "cbce0e61df0952016ba4afb46357f2880389d88fd8f1e5696d2c5693f318c4a2",
+      "path": "assets/artist-photos/member-bestie-hyeyeon-tl27-205101581-cbce0e61.webp",
+      "refs": [
+        "member-bestie-hyeyeon"
+      ],
+      "result": "U",
+      "reason": "粉色灯下眉眼软焦无细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 25,
+      "sha256": "4674992668579555062cb901eb6d28a4161c35e94fa4df7edbea33404e788c5f",
+      "path": "assets/artist-photos/member-bestie-hyeyeon-tl27-38569079-46749926.webp",
+      "refs": [
+        "member-bestie-hyeyeon"
+      ],
+      "result": "U",
+      "reason": "近麦克风细节有但脸部有效像素与眼睛不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 26,
+      "sha256": "b94dbab778ccee7f3f1ad1bd35d9ca8b8e34e86fe70c06007cac0f3972688d44",
+      "path": "assets/artist-photos/member-bestie-hyeyeon-tl27-38689373-b94dbab7.webp",
+      "refs": [
+        "member-bestie-hyeyeon"
+      ],
+      "result": "U",
+      "reason": "主脸有效像素小且眼睫细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 27,
+      "sha256": "766163326dd70e1d2976e9254930a49eb9a4644a1a125aef8aede877ac26f18e",
+      "path": "assets/artist-photos/member-bestie-hyeyeon-tl27-40474402-76616332.webp",
+      "refs": [
+        "member-bestie-hyeyeon"
+      ],
+      "result": "U",
+      "reason": "眼和发丝软化，皮肤大面积磨平",
+      "appliedRefs": 1
+    },
+    {
+      "index": 28,
+      "sha256": "8c32ad6aeea5d96f5d5c2c7a2b23f9c81802aa8498e40f4193486c813a4a3d82",
+      "path": "assets/artist-photos/member-bestie-hyeyeon.jpg",
+      "refs": [
+        "member-bestie-hyeyeon"
+      ],
+      "result": "M",
+      "reason": "明显多人身体与多位成员合照裁切",
+      "appliedRefs": 1
+    },
+    {
+      "index": 29,
+      "sha256": "aba8c1f7b74df263b604808ef0ce26ab9c7503d80b46350369f01c692fc952bb",
+      "path": "assets/artist-photos/member-blackpink-lisa-flickr-2026-11-14-55655543513.jpg",
+      "refs": [
+        "member-blackpink-lisa"
+      ],
+      "result": "M",
+      "reason": "舞台后方存在完整表演者面部或身体",
+      "appliedRefs": 1
+    },
+    {
+      "index": 30,
+      "sha256": "8d25261d2f1b63d95a40167860276b8016c580ea41dad2d164372442e08a799a",
+      "path": "assets/artist-photos/member-blackpink-lisa-flickr-2026-11-14-55655608544.jpg",
+      "refs": [
+        "member-blackpink-lisa"
+      ],
+      "result": "C",
+      "reason": "单一表演主体及独立发丝和服装纹理清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 31,
+      "sha256": "81f62ce1a40a1b11e2c0ac749607acf7db1c435271e2f21aa2ae22a985ebadfa",
+      "path": "assets/artist-photos/member-blackpink-lisa-flickr-2026-11-14-55656546972.jpg",
+      "refs": [
+        "member-blackpink-lisa"
+      ],
+      "result": "U",
+      "reason": "远景强红光导致人物面部细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 32,
+      "sha256": "7e7976eb1ff1b8473db8c933793aa751832d483e6e3e2a25dc5d5a853f393c3f",
+      "path": "assets/artist-photos/member-blackpink-rose-tl27-71017205-7e7976eb.webp",
+      "refs": [
+        "member-blackpink-rose"
+      ],
+      "result": "U",
+      "reason": "严重糊化和视频压缩",
+      "appliedRefs": 1
+    },
+    {
+      "index": 33,
+      "sha256": "a4573a80a4f84486ce83ecb8787cb143a99b963efd53200d1b23b56431fb564c",
+      "path": "assets/artist-photos/member-bts-j-hope-2022-05-31-0f8ee050.jpg",
+      "refs": [
+        "member-bts-j-hope"
+      ],
+      "result": "U",
+      "reason": "原图仅321×453，人脸有效像素太小",
+      "appliedRefs": 1
+    },
+    {
+      "index": 34,
+      "sha256": "d75dba70bbba37d2dc0c3eff4a132f5ee8685749d18a35c08dfe30db6d967d95",
+      "path": "assets/artist-photos/member-bts-j-hope-tl27-52245556-d75dba70.webp",
+      "refs": [
+        "member-bts-j-hope"
+      ],
+      "result": "U",
+      "reason": "人脸远且失焦、过曝",
+      "appliedRefs": 1
+    },
+    {
+      "index": 35,
+      "sha256": "3dd6b1d8c73a0336fb182a0325682861f6fb39b197dc142d5db6571c1a8b231f",
+      "path": "assets/artist-photos/member-bts-j-hope-tl27-76684831-3dd6b1d8.webp",
+      "refs": [
+        "member-bts-j-hope"
+      ],
+      "result": "U",
+      "reason": "人脸磨皮和平滑严重，细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 36,
+      "sha256": "180de4efdce377c40b726c1f6e9e687bfe0c2ba6bbd6da56156923d14c3d22bf",
+      "path": "assets/artist-photos/member-bts-j-hope-tl27-80798803-180de4ef.webp",
+      "refs": [
+        "member-bts-j-hope"
+      ],
+      "result": "U",
+      "reason": "眼和嘴部边界明显软焦，低有效人脸像素",
+      "appliedRefs": 1
+    },
+    {
+      "index": 37,
+      "sha256": "189bd1db8c0157920809666bbf1d4b51ef80c552e3fcdc95e391dcdeac309f64",
+      "path": "assets/artist-photos/member-bts-jimin-tl27-56306776-189bd1db.webp",
+      "refs": [
+        "member-bts-jimin"
+      ],
+      "result": "M",
+      "reason": "身后有其他团员明显头脸，属多人同场",
+      "appliedRefs": 1
+    },
+    {
+      "index": 38,
+      "sha256": "0f2cc898ab313b95e6b71a08a48ec3a34e6c60d35fc7b0ad08ab5f7b84785a43",
+      "path": "assets/artist-photos/member-bts-jimin-tl27-56307381-0f2cc898.webp",
+      "refs": [
+        "member-bts-jimin"
+      ],
+      "result": "C",
+      "reason": "唇纹及衣料边缘清楚，单一主角可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 39,
+      "sha256": "89e199851af796cbe9f41e16aee6edb84452f501ef1e24193bbf1937fcb7e8e2",
+      "path": "assets/artist-photos/member-bts-jimin-tl27-56310267-89e19985.webp",
+      "refs": [
+        "member-bts-jimin"
+      ],
+      "result": "C",
+      "reason": "嘴唇纹理、眼镜边缘及毛领丝线可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 40,
+      "sha256": "ec7fab174e7c3f7b10a1ed2090e29931e7b872f2ea39dc26c1c3fa7136acc290",
+      "path": "assets/artist-photos/member-bts-jimin-tl27-56815956-ec7fab17.webp",
+      "refs": [
+        "member-bts-jimin"
+      ],
+      "result": "U",
+      "reason": "眼睛与粉发失焦，原像素明显软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 41,
+      "sha256": "057df4c1580455190d3dba2ba7e0a5fff2d4a8b909248f7af15970491acf7895",
+      "path": "assets/artist-photos/member-bts-jimin-tl27-56816462-057df4c1.webp",
+      "refs": [
+        "member-bts-jimin"
+      ],
+      "result": "U",
+      "reason": "粉发及耳饰细节糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 42,
+      "sha256": "74000357c500effa8eee0f55ad866e7fce80e1e267690a4c41c488ed4cd355a2",
+      "path": "assets/artist-photos/member-bts-jimin-tl27-57455619-74000357.webp",
+      "refs": [
+        "member-bts-jimin"
+      ],
+      "result": "U",
+      "reason": "主脸过曝，眼周边缘粗且压缩",
+      "appliedRefs": 1
+    },
+    {
+      "index": 43,
+      "sha256": "7c272a3e3cb3876095391dcaf4d107569f93550228a3914c37d9192555e7700a",
+      "path": "assets/artist-photos/member-bts-jin-2018-01-25-57e9402f.jpg",
+      "refs": [
+        "member-bts-jin"
+      ],
+      "result": "C",
+      "reason": "眼睛反光、发丝和花瓣纹理明显",
+      "appliedRefs": 1
+    },
+    {
+      "index": 44,
+      "sha256": "79ff7ee18a759f858fc35f9a70e484852cb0b2391b772114ef69f3c126c42f03",
+      "path": "assets/artist-photos/member-bts-jin-tl27-150595555-79ff7ee1.webp",
+      "refs": [
+        "member-bts-jin"
+      ],
+      "result": "U",
+      "reason": "牙唇边缘明显柔化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 45,
+      "sha256": "2e0e29ebcf9b23b0851e2726772ed6413089a2eda0ba5e4ebc2e5a4632701592",
+      "path": "assets/artist-photos/member-bts-jin-tl27-162084794-2e0e29eb.webp",
+      "refs": [
+        "member-bts-jin"
+      ],
+      "result": "U",
+      "reason": "眉眼及发丝边缘软，缺乏独立细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 46,
+      "sha256": "3f99b21a7c658955abb742fe3d178e83158dded9fa8d3943a57a97e5ea22919b",
+      "path": "assets/artist-photos/member-bts-jin-tl27-163592389-3f99b21a.webp",
+      "refs": [
+        "member-bts-jin"
+      ],
+      "result": "U",
+      "reason": "人脸原像素软焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 47,
+      "sha256": "81801041026a1e1466c6bd4650a0c9a7272cca2140d9aa5fa1d803f5675154c3",
+      "path": "assets/artist-photos/member-bts-jin-tl27-68433735-81801041.webp",
+      "refs": [
+        "member-bts-jin"
+      ],
+      "result": "C",
+      "reason": "眼镜细边、鼻唇纹理清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 48,
+      "sha256": "e91b799bd85479ae682dbb4b2e3b2f3482eab978e4db94cb1b75fa2137f5d0ee",
+      "path": "assets/artist-photos/member-bts-rm-2022-05-31-bb1d31e8.jpg",
+      "refs": [
+        "member-bts-rm"
+      ],
+      "result": "U",
+      "reason": "原图仅297×471，面部有效像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 49,
+      "sha256": "94a54844d8b9b7dc42b71c81acdd8c1ee5e2d048b1ef062bb8d6ddf6ec5b74df",
+      "path": "assets/artist-photos/member-bts-rm-tl27-168938083-94a54844.webp",
+      "refs": [
+        "member-bts-rm"
+      ],
+      "result": "M",
+      "reason": "主角周边多位清晰其他人物，场景照不计单人图库",
+      "appliedRefs": 1
+    },
+    {
+      "index": 50,
+      "sha256": "07e911c8b243aa393303cef350b3e8fee06601d0bcab5a2bce8c1623badcd0d0",
+      "path": "assets/artist-photos/member-bts-rm-tl27-176808423-07e911c8.webp",
+      "refs": [
+        "member-bts-rm"
+      ],
+      "result": "U",
+      "reason": "眼镜和眉眼边界严重平滑",
+      "appliedRefs": 1
+    },
+    {
+      "index": 51,
+      "sha256": "9071e0c49c96797ecb9c55b638727dcedddcdb9122ae50b3da0dc349cd4fba29",
+      "path": "assets/artist-photos/member-bts-rm-tl27-69760314-9071e0c4.webp",
+      "refs": [
+        "member-bts-rm"
+      ],
+      "result": "U",
+      "reason": "眉眼发丝模糊",
+      "appliedRefs": 1
+    },
+    {
+      "index": 52,
+      "sha256": "5883988bc0ef61918b8aad3bfc6ed9479292a46c3892b42214f6741a3638ffc2",
+      "path": "assets/artist-photos/member-bts-rm-tl27-74961465-5883988b.webp",
+      "refs": [
+        "member-bts-rm"
+      ],
+      "result": "U",
+      "reason": "全脸显著失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 53,
+      "sha256": "8e3a8154d2525e438b1c35835184ca1315a2e2f676b72e8efe9ec3fca2e038b2",
+      "path": "assets/artist-photos/member-bts-suga-tl27-49796879-8e3a8154.webp",
+      "refs": [
+        "member-bts-suga"
+      ],
+      "result": "U",
+      "reason": "侧脸面积偏小且皮肤细节大面积缺失",
+      "appliedRefs": 1
+    },
+    {
+      "index": 54,
+      "sha256": "013758981dc2716e999a5a795cc569eb8039523e03469063fe78b2b7f32d8ef0",
+      "path": "assets/artist-photos/member-bts-suga-tl27-50547508-01375898.webp",
+      "refs": [
+        "member-bts-suga"
+      ],
+      "result": "M",
+      "reason": "主角旁其他成员脸部身体明显可见",
+      "appliedRefs": 1
+    },
+    {
+      "index": 55,
+      "sha256": "e1bcd8c04eeb8fc0f404b11df117d01d23c9d51f2c410bc60dfb7b68a2a7fe34",
+      "path": "assets/artist-photos/member-bts-suga-tl27-50561443-e1bcd8c0.webp",
+      "refs": [
+        "member-bts-suga"
+      ],
+      "result": "U",
+      "reason": "虽帽边部分清楚，面部有效细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 56,
+      "sha256": "96640a3c1b062bb42c92cf733cec364c911254f2a48459a2073602eb1bff3cad",
+      "path": "assets/artist-photos/member-bts-suga-tl27-66777867-96640a3c.webp",
+      "refs": [
+        "member-bts-suga"
+      ],
+      "result": "C",
+      "reason": "嘴唇纹理、服装边缘和发丝可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 57,
+      "sha256": "36b1b515b9ad149743315a504b9bc085097abfad8f3755fe623193484d1ebbff",
+      "path": "assets/artist-photos/member-bts-suga-tl27-74838029-36b1b515.webp",
+      "refs": [
+        "member-bts-suga"
+      ],
+      "result": "U",
+      "reason": "脸部黄光软焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 58,
+      "sha256": "065c2c6cb845c8ae8325be36922be4261501fa24106978fbe1f1798da84a067d",
+      "path": "assets/artist-photos/member-clc-eunbin-tl27-165557915-065c2c6c.webp",
+      "refs": [
+        "member-clc-eunbin"
+      ],
+      "result": "U",
+      "reason": "眼唇失焦及皮肤平滑",
+      "appliedRefs": 1
+    },
+    {
+      "index": 59,
+      "sha256": "fe27636c77d910a3b931e76e1aee4d3649a022104834f132c2f6287327e0263b",
+      "path": "assets/artist-photos/member-clc-eunbin-tl27-166832357-fe27636c.webp",
+      "refs": [
+        "member-clc-eunbin"
+      ],
+      "result": "U",
+      "reason": "主脸有磨皮，唇、眼边缘细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 60,
+      "sha256": "f7c64a0298e6b3427d367259e529224ce1f9c8f2e7502e71b649f1013ca7c167",
+      "path": "assets/artist-photos/member-clc-eunbin-tl27-55558538-f7c64a02.webp",
+      "refs": [
+        "member-clc-eunbin"
+      ],
+      "result": "U",
+      "reason": "眼睫及嘴部过度平滑，无法判真高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 61,
+      "sha256": "e2895d529c233cae098759cc65d7aeac6dcf65b13a0c3556b365ce2bf146a5d7",
+      "path": "assets/artist-photos/member-day6-jae-flickr-2017-10-29-32569046698.jpg",
+      "refs": [
+        "member-day6-jae"
+      ],
+      "result": "C",
+      "reason": "眼镜边缘发丝、手指和服装纤维可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 62,
+      "sha256": "8bb927759b35d12f3673d3e148d1df486140915e5a468b3c46ccda8b45059ac9",
+      "path": "assets/artist-photos/member-day6-jae-flickr-2017-10-29-32569049988.jpg",
+      "refs": [
+        "member-day6-jae"
+      ],
+      "result": "C",
+      "reason": "发丝和眼镜边缘以及麦纹清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 63,
+      "sha256": "f515598236470ff98c16a681e26b81b6d3f70ff999790574c0a1a381adee09f2",
+      "path": "assets/artist-photos/member-day6-jae-flickr-2017-10-29-32569050228.jpg",
+      "refs": [
+        "member-day6-jae"
+      ],
+      "result": "C",
+      "reason": "面部嘴角、手指和衣料细节清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 64,
+      "sha256": "e2c6c7b645f181fceaef7b4d7abb55e667be3cb5afe49dc431d3a7e359b11825",
+      "path": "assets/artist-photos/member-day6-jae-flickr-2017-10-29-32569050278.jpg",
+      "refs": [
+        "member-day6-jae"
+      ],
+      "result": "C",
+      "reason": "眼镜、发丝和颌部细节清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 65,
+      "sha256": "37190f5035f1f1c1898e07fd7ae214980b29f4a05fb8c6aa7713fc93d80891c2",
+      "path": "assets/artist-photos/member-day6-jae-flickr-2017-10-29-32569050398.jpg",
+      "refs": [
+        "member-day6-jae"
+      ],
+      "result": "U",
+      "reason": "脸部有效像素小且边缘不锐",
+      "appliedRefs": 1
+    },
+    {
+      "index": 66,
+      "sha256": "6d570c7efacda2223f0c63e4932e03bfeb612de7c4c67499fa205a1460f815e8",
+      "path": "assets/artist-photos/member-day6-sungjin-flickr-2017-10-29-32569047028.jpg",
+      "refs": [
+        "member-day6-sungjin"
+      ],
+      "result": "C",
+      "reason": "发丝、眼睫、麦克风纹理清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 67,
+      "sha256": "63b9892bb337b2f644b56772c6164caa74a26d9957a72e8cd2d919e700cd6bf3",
+      "path": "assets/artist-photos/member-dreamcatcher-dami-63b9892bb337b2.webp",
+      "refs": [
+        "member-dreamcatcher-dami"
+      ],
+      "result": "C",
+      "reason": "单一人物发丝及眼睫轮廓清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 68,
+      "sha256": "d226d592db6b5547e4ce52e81787a9302c0dfe9f1e0c8411439fe70689de07e1",
+      "path": "assets/artist-photos/member-dreamcatcher-dami-tl27-147541434-d226d592.webp",
+      "refs": [
+        "member-dreamcatcher-dami"
+      ],
+      "result": "U",
+      "reason": "舞台远景人脸显著糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 69,
+      "sha256": "1253ee437f5f0969e0d883dd07c3a01e791ccb3d3f023f8e63531fa1f6b2277b",
+      "path": "assets/artist-photos/member-dreamcatcher-dami-tl27-148121107-1253ee43.webp",
+      "refs": [
+        "member-dreamcatcher-dami"
+      ],
+      "result": "U",
+      "reason": "全图淡雾状，面颈纹理丢失",
+      "appliedRefs": 1
+    },
+    {
+      "index": 70,
+      "sha256": "dfa4198befe7876d363cd84f7581e9d7662f126c77cef42af96def8e96562a3c",
+      "path": "assets/artist-photos/member-dreamcatcher-dami-tl27-66137254-dfa4198b.webp",
+      "refs": [
+        "member-dreamcatcher-dami"
+      ],
+      "result": "C",
+      "reason": "眼睫发丝及背景虚实关系原像素清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 71,
+      "sha256": "7cf0c1a22abea019d24d5b9916fe058680ee41a5711ac965c9bf32d10c53bf7b",
+      "path": "assets/artist-photos/member-dreamcatcher-gahyeon-tl27-148121092-7cf0c1a2.webp",
+      "refs": [
+        "member-dreamcatcher-gahyeon"
+      ],
+      "result": "U",
+      "reason": "舞台低光偏色、人物脸部显著模糊",
+      "appliedRefs": 1
+    },
+    {
+      "index": 414,
+      "sha256": "c9fe3fe427ad0d2c70ea077b118c33da0107d4969a16d5d6815a31b401717120",
+      "path": "assets/artist-photos/member-vixx-ken-tl27-47957655-c9fe3fe4.webp",
+      "refs": [
+        "member-vixx-ken"
+      ],
+      "result": "U",
+      "reason": "主角脸部有效像素不足且身后有人物",
+      "appliedRefs": 1
+    },
+    {
+      "index": 415,
+      "sha256": "dd9208d41dd41169f880dd0e8ae418cf0a389b124ddbe534405b4785b16bac08",
+      "path": "assets/artist-photos/artist-kangdaniel-taoyuan-2024-12-31.jpg",
+      "refs": [
+        "member-wanna-one-kang-daniel"
+      ],
+      "result": "U",
+      "reason": "重新核验歧义SHA：远景下强光使人物面部白亮，眼睫发丝均失焦；服装条纹清楚但不能代替主体脸部高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 416,
+      "sha256": "527a52ec17b6968de5066644b4daa6fa1b5e0731951a56a30e628b233c2ecbdb",
+      "path": "assets/artist-photos/member-wjsn-cheng-xiao-527a52ec17b696.webp",
+      "refs": [
+        "member-wjsn-cheng-xiao"
+      ],
+      "result": "U",
+      "reason": "眉眼睫毛发丝整体软焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 417,
+      "sha256": "b937026a981f5c7bc0f61b7f44c90d6f3ecda56b8ecd5249ec66113b226a50b1",
+      "path": "assets/artist-photos/artist-10cm.jpg",
+      "refs": [
+        "artist-10cm"
+      ],
+      "result": "M",
+      "reason": "歌手与伴奏者同场，非严格独立人像",
+      "appliedRefs": 1
+    },
+    {
+      "index": 418,
+      "sha256": "b08505797ad454437726b0ab63819a7c81204f2ccadf22e7050f69fcff5a01d8",
+      "path": "assets/artist-photos/artist-2am-commons-2011-02-20-b0850579.jpg",
+      "refs": [
+        "artist-2am"
+      ],
+      "result": "M",
+      "reason": "2AM四人团仅两名成员，不能计全团图",
+      "appliedRefs": 1
+    },
+    {
+      "index": 419,
+      "sha256": "f5cec8bf4c9a60efcc83909d83fa3e87c7197bd361efc6330ab8cf3de2e8bef1",
+      "path": "assets/artist-photos/artist-2pm-flickr-2016-09-30-30057985115.jpg",
+      "refs": [
+        "artist-2pm"
+      ],
+      "result": "M",
+      "reason": "2PM成员非全阵容且其他嘉宾同框，不能计完整团体照",
+      "appliedRefs": 1
+    },
+    {
+      "index": 72,
+      "sha256": "654cb7aaae19e614534ccade571ae848bd710edca74da91360632d865f2effd2",
+      "path": "assets/artist-photos/member-dreamcatcher-handong-2018-01-27.jpg",
+      "refs": [
+        "member-dreamcatcher-handong"
+      ],
+      "result": "C",
+      "reason": "眼睫和独立头发丝清晰，背景虚化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 73,
+      "sha256": "0d2b4309853edf4d8cc7899eea224c2ebb75938551fbb34d94f30672dc139444",
+      "path": "assets/artist-photos/member-dreamcatcher-handong-tl27-147541428-0d2b4309.webp",
+      "refs": [
+        "member-dreamcatcher-handong"
+      ],
+      "result": "U",
+      "reason": "舞台坐姿远景失焦，手指和衣边均糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 74,
+      "sha256": "83e328308b8286e4d68630481a08b0e5c5cf1c56ff90f913349aed34bdce955a",
+      "path": "assets/artist-photos/member-dreamcatcher-jiu-2018-01-27.jpg",
+      "refs": [
+        "member-dreamcatcher-jiu"
+      ],
+      "result": "C",
+      "reason": "发丝眼睫和手指纹理保留，单一主角",
+      "appliedRefs": 1
+    },
+    {
+      "index": 75,
+      "sha256": "de56aeec4b5ff03566c535909925d3700addb94e9244ef1fe0ae63a9f8265b31",
+      "path": "assets/artist-photos/member-dreamcatcher-jiu-tl27-147541402-de56aeec.webp",
+      "refs": [
+        "member-dreamcatcher-jiu"
+      ],
+      "result": "U",
+      "reason": "舞台远景低有效像素、眼嘴边缘严重压缩",
+      "appliedRefs": 1
+    },
+    {
+      "index": 76,
+      "sha256": "26d61024a4715f1bbfd1ab80af627a3dbd437355c96908e9b562158b69c972ac",
+      "path": "assets/artist-photos/member-dreamcatcher-jiu-tl27-148121123-26d61024.webp",
+      "refs": [
+        "member-dreamcatcher-jiu"
+      ],
+      "result": "U",
+      "reason": "舞台暖光下主体面部严重糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 77,
+      "sha256": "64e3a72a98891e42e7f746299b4868c41820806baa5331c1ea6aba6275686b0b",
+      "path": "assets/artist-photos/member-dreamcatcher-jiu-tl27-66136272-64e3a72a.webp",
+      "refs": [
+        "member-dreamcatcher-jiu"
+      ],
+      "result": "C",
+      "reason": "眼睫虹膜和发丝原像素可分",
+      "appliedRefs": 1
+    },
+    {
+      "index": 78,
+      "sha256": "505f73fe251c2f01a22f6e18a5708273bf60edf9364feb8e618e73cc3fb2a643",
+      "path": "assets/artist-photos/member-dreamcatcher-jiu-tl28-66520173-505f73fe.webp",
+      "refs": [
+        "member-dreamcatcher-jiu"
+      ],
+      "result": "U",
+      "reason": "主体有效像素小，眼唇明显软焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 79,
+      "sha256": "537597efba5f41a9122aae96c3667fa3b0f15ca422ee220e65b20ee66d53bb73",
+      "path": "assets/artist-photos/member-dreamcatcher-siyeon-537597efba5f41.webp",
+      "refs": [
+        "member-dreamcatcher-siyeon"
+      ],
+      "result": "U",
+      "reason": "过曝脸部有效细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 80,
+      "sha256": "b20610c8c0629647a345f6d466e2940e658414266be94dd0f2f2a6e8ed10856f",
+      "path": "assets/artist-photos/member-dreamcatcher-siyeon-b20610c8c06296.webp",
+      "refs": [
+        "member-dreamcatcher-siyeon"
+      ],
+      "result": "C",
+      "reason": "单一主角眼睫及毛发、麦克风边缘可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 81,
+      "sha256": "c1232727f6563f3d80e6ca67866b488506cde4c998bf81963336d90ecdfc5916",
+      "path": "assets/artist-photos/member-dreamcatcher-siyeon-c1232727f6563f.webp",
+      "refs": [
+        "member-dreamcatcher-siyeon"
+      ],
+      "result": "U",
+      "reason": "脸部与发丝边缘细节软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 82,
+      "sha256": "a0b3a82357f9764e7f679ee6764affed82cd06fbcf5bd975349dff86e99d0fb8",
+      "path": "assets/artist-photos/member-dreamcatcher-siyeon-tl27-147541391-a0b3a823.webp",
+      "refs": [
+        "member-dreamcatcher-siyeon"
+      ],
+      "result": "U",
+      "reason": "人脸远、过曝且失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 83,
+      "sha256": "14b84121d7629350b61ebce837137c46b6976a2044695a8a4db49fa39aaef0b6",
+      "path": "assets/artist-photos/member-dreamcatcher-siyeon-tl27-66136611-14b84121.webp",
+      "refs": [
+        "member-dreamcatcher-siyeon"
+      ],
+      "result": "U",
+      "reason": "人脸边缘失焦，发丝细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 84,
+      "sha256": "a7bf1af2a2d5fa7d1239f901de4bbf329b4cf628e8f269b6f1883ecf0c69bc12",
+      "path": "assets/artist-photos/member-exid-hani-2015-04-12-60290b3f.jpg",
+      "refs": [
+        "member-exid-hani"
+      ],
+      "result": "U",
+      "reason": "原文件400×533主体有效像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 85,
+      "sha256": "dd178a250e31a44fdb42e30492d05310ad8f92dc21e6dbdabac3e4176a6b7b23",
+      "path": "assets/artist-photos/member-exid-hani-2016-07-02-507035e5.jpg",
+      "refs": [
+        "member-exid-hani"
+      ],
+      "result": "U",
+      "reason": "487×734人像眼唇原像素偏小且背景有他人",
+      "appliedRefs": 1
+    },
+    {
+      "index": 86,
+      "sha256": "794aeed3da683655d49179a3e75668bd7be0c9a2e8b4666d784bffd5e640daad",
+      "path": "assets/artist-photos/member-exid-hani-tl27-128408924-794aeed3.webp",
+      "refs": [
+        "member-exid-hani"
+      ],
+      "result": "C",
+      "reason": "唇纹、耳饰、皮肤毛孔及发丝清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 87,
+      "sha256": "9f864de21719802b6d805d9cb0ce1ec4ef45ef0cc5bfd05e5357fe1407724545",
+      "path": "assets/artist-photos/member-exid-hani-tl27-128408925-9f864de2.webp",
+      "refs": [
+        "member-exid-hani"
+      ],
+      "result": "C",
+      "reason": "毛发和衣服细纹、嘴唇细节清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 88,
+      "sha256": "99f23c9cf2e8bd9ebd3fc72cc33b2fa2048168de96eadf8496f345e1133eb5d8",
+      "path": "assets/artist-photos/member-exid-hani-tl27-128408929-99f23c9c.webp",
+      "refs": [
+        "member-exid-hani"
+      ],
+      "result": "X",
+      "reason": "裁样主要在衣物，主脸太远难以判定高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 89,
+      "sha256": "f6ae12eeab13de90ffa063d38e0bb41d9ab8f633e71b9dc021bee22c14cdbd15",
+      "path": "assets/artist-photos/member-exid-hyelin-tl27-50202780-f6ae12ee.webp",
+      "refs": [
+        "member-exid-hyelin"
+      ],
+      "result": "M",
+      "reason": "画面边有另一名同场成员身体及头部",
+      "appliedRefs": 1
+    },
+    {
+      "index": 90,
+      "sha256": "85f2f69eedceb9d5d3fb930b1b42d564663992303844d1b4fb3977ad06440d3e",
+      "path": "assets/artist-photos/member-exid-hyelin-tl27-50240350-85f2f69e.webp",
+      "refs": [
+        "member-exid-hyelin"
+      ],
+      "result": "U",
+      "reason": "人脸过曝平滑且有效像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 91,
+      "sha256": "6a597048591c4af09477dc2357056b36c6fa79f92b58644069f4eb7bdde78dca",
+      "path": "assets/artist-photos/member-exid-jeonghwa-tl27-128408786-6a597048.webp",
+      "refs": [
+        "member-exid-jeonghwa"
+      ],
+      "result": "C",
+      "reason": "发丝细节、唇线及衣料清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 92,
+      "sha256": "7eb776f6e84dc9700e0f77b605e8904f3a30c0ed8a157fd81d88dbcc823b3de8",
+      "path": "assets/artist-photos/member-exid-jeonghwa-tl27-79219149-7eb776f6.webp",
+      "refs": [
+        "member-exid-jeonghwa"
+      ],
+      "result": "C",
+      "reason": "发丝、手指与唇轮廓清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 93,
+      "sha256": "476a7370977943aa93875db7571401a1ca86e4e9e0cb751a5714f4d1c45258c0",
+      "path": "assets/artist-photos/member-exid-jeonghwa-tl27-79332049-476a7370.webp",
+      "refs": [
+        "member-exid-jeonghwa"
+      ],
+      "result": "X",
+      "reason": "原像素采样未包括主脸，整体清晰但不作高清认定",
+      "appliedRefs": 1
+    },
+    {
+      "index": 94,
+      "sha256": "0fe35af33ffd3365f22032daef98cc1adbcd2f8a7cc5584902922ca0f534fcff",
+      "path": "assets/artist-photos/member-exid-jeonghwa-tl27-79332053-0fe35af3.webp",
+      "refs": [
+        "member-exid-jeonghwa"
+      ],
+      "result": "X",
+      "reason": "原像素采样未包括眼部，主脸不能确认",
+      "appliedRefs": 1
+    },
+    {
+      "index": 95,
+      "sha256": "0d322705c8c747f03829e4371f0a91aab5d19aa0bc2f06d9f75a6a3eec8d7c58",
+      "path": "assets/artist-photos/member-exid-solji-2016-03-18.jpg",
+      "refs": [
+        "member-exid-solji"
+      ],
+      "result": "X",
+      "reason": "画面偏侧，原像素采样未取得面部，不计清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 96,
+      "sha256": "5ec37d06f2fbcfb945b9a09f6b3f7d0d16d4cc93224cdf5c84418d2c1a6d3ba8",
+      "path": "assets/artist-photos/member-exid-solji-tl27-174511985-5ec37d06.webp",
+      "refs": [
+        "member-exid-solji"
+      ],
+      "result": "U",
+      "reason": "眼部边缘和皮肤显著糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 97,
+      "sha256": "2f60ce0272ab2a444db51baae11742489aecc56f7245b3b6b2ce106fa3d45dc4",
+      "path": "assets/artist-photos/member-exid-solji-tl27-42854050-2f60ce02.webp",
+      "refs": [
+        "member-exid-solji"
+      ],
+      "result": "M",
+      "reason": "多人现场、同框其他人脸明显，非严格单人图库",
+      "appliedRefs": 1
+    },
+    {
+      "index": 98,
+      "sha256": "45d79ebac52c15c12fc94737ecda49840bd4358d15667a51b96c6446688db217",
+      "path": "assets/artist-photos/member-exid-solji-tl27-50213160-45d79eba.webp",
+      "refs": [
+        "member-exid-solji"
+      ],
+      "result": "U",
+      "reason": "主脸曝光过强，纹理丢失",
+      "appliedRefs": 1
+    },
+    {
+      "index": 99,
+      "sha256": "9bb608e76ff3849aa938405f10e044fc2f22b352684ce4c50e135172a814a34c",
+      "path": "assets/artist-photos/member-exid-solji-tl27-50213162-9bb608e7.webp",
+      "refs": [
+        "member-exid-solji"
+      ],
+      "result": "U",
+      "reason": "脸部过曝且失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 100,
+      "sha256": "052e2cf51e7aa2ab69cfba2a4ca7bd49205b5f447f9b8945a6a247439f5d0caf",
+      "path": "assets/artist-photos/member-exo-chanyeol-commons-052e2cf51e7a.jpg",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "C",
+      "reason": "面部皮肤纹理和汗水、耳部细节清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 101,
+      "sha256": "4bc329835eff77d6383ac1d1101b3e17a0974b2197ed4564df52605ba963f780",
+      "path": "assets/artist-photos/member-exo-chanyeol-commons-4bc329835eff.jpg",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "C",
+      "reason": "眼睫发丝及耳廓原像素锐利",
+      "appliedRefs": 1
+    },
+    {
+      "index": 102,
+      "sha256": "c3fe35405077a3207f8bd762e73fcdc6d8e64c138104fe696fd25ab990670f0d",
+      "path": "assets/artist-photos/member-exo-chanyeol-commons-c3fe35405077.jpg",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "C",
+      "reason": "主脸轮廓、瞳孔、眉眼、头发清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 103,
+      "sha256": "85cd3381c068e6017f51171f64e2e62646af35a4c7f9c61358a818d7be28fdd0",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-105295328-85cd3381.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "C",
+      "reason": "虹膜反光眼睫及皮肤真实细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 104,
+      "sha256": "c212c17d78dbec64abd5512c9dc8ff0532d232218399b1f2867b82dd4210b67e",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-105295329-c212c17d.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "C",
+      "reason": "额头毛孔眉眼睫毛原像素清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 105,
+      "sha256": "596067d751fc323c6f63acd0588c574a753e62af12fb11362dfb3f3fc9a91a02",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-48761842-596067d7.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "C",
+      "reason": "脸部眼唇纹理与发丝轮廓清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 106,
+      "sha256": "43198cd7d91e4bf4ef5aa3355998ac149bf40642bbbb1c0bba93691ac4e5feb7",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-53135262-43198cd7.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "U",
+      "reason": "原像素眼部及颈肌轮廓明显平滑失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 107,
+      "sha256": "92a7b1e4563f6fb7b50caf2d1896a21ca94e11380919a1082eeda718e43d965b",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-78856211-92a7b1e4.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "U",
+      "reason": "眉眼和银发糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 108,
+      "sha256": "10ff196392a9284c5f65f2c445e922927ca4b8685d2aa29b0eb67b1ac1b27154",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-89318051-10ff1963.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "C",
+      "reason": "双眼眼镜、独立头发丝和皮肤细纹可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 109,
+      "sha256": "686215efc606e5ca50e54926f15021b9e175563f9f90dd7572bf9043c51a6ec3",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-89318424-686215ef.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "U",
+      "reason": "眼睫及眼周皮肤显著软化，锐度不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 110,
+      "sha256": "d802dc7f44190f95b6ac8447775a12ff9c20c39a9fe2a2b9308955e262fe8f19",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-89318427-d802dc7f.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "U",
+      "reason": "与102同一构图表情，原像素五官更糊，不作独立清晰图",
+      "appliedRefs": 1
+    },
+    {
+      "index": 111,
+      "sha256": "419412bb65272a07de492c746913838c2cdf94220b98ae7c40fd5f771f076005",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-89318718-419412bb.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "U",
+      "reason": "高色温黄光过曝及皮肤磨平",
+      "appliedRefs": 1
+    },
+    {
+      "index": 112,
+      "sha256": "fadf9fa4d6963b49086b74bc3454beee2e901d2ef564fe6f054e41e64a8e30dc",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-89319084-fadf9fa4.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "U",
+      "reason": "原像素眉眼失焦、皮肤平滑",
+      "appliedRefs": 1
+    },
+    {
+      "index": 113,
+      "sha256": "d9581867f6ffeb1c47abec0d5a11e4abe2370bd9d01af844d18fde123aabc097",
+      "path": "assets/artist-photos/member-exo-chanyeol-tl27-89319086-d9581867.webp",
+      "refs": [
+        "member-exo-chanyeol"
+      ],
+      "result": "C",
+      "reason": "虹膜反光和眼睫眉毛清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 114,
+      "sha256": "5131f5b384dc3060f5f22cfee9a4ae00ba2e31069dce40aa3a707858ba597a5d",
+      "path": "assets/artist-photos/member-exo-chen-commons-5131f5b384dc.jpg",
+      "refs": [
+        "member-exo-chen"
+      ],
+      "result": "C",
+      "reason": "发丝、眉眼及口齿边界保留",
+      "appliedRefs": 1
+    },
+    {
+      "index": 115,
+      "sha256": "059ab772416a18d0b04dc47e3c962c058666c8a6557e77b6297337458acee9f8",
+      "path": "assets/artist-photos/member-exo-do-df71-1.jpg",
+      "refs": [
+        "member-exo-do"
+      ],
+      "result": "X",
+      "reason": "原像素裁样未覆盖脸部，不作高清确认",
+      "appliedRefs": 1
+    },
+    {
+      "index": 116,
+      "sha256": "bc6186f9bc0dbafb3efc5f6dd93385922df3f790f9dd5c40939f4d14d4f98baa",
+      "path": "assets/artist-photos/member-exo-do-df71-10.jpg",
+      "refs": [
+        "member-exo-do"
+      ],
+      "result": "C",
+      "reason": "面部汗纹、耳廓和麦克风细节清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 117,
+      "sha256": "cb9ab51a9e31c9c9ab3aec0626ffc02998f7c1f84a7e22bfcfbaf0b666dcab50",
+      "path": "assets/artist-photos/member-exo-do-df71-11.jpg",
+      "refs": [
+        "member-exo-do"
+      ],
+      "result": "M",
+      "reason": "舞蹈动作中其他成员肢体明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 118,
+      "sha256": "db217e6cb844436217a94f22877b257d6667370c9a6eb29905d57939ddde5c9d",
+      "path": "assets/artist-photos/member-exo-do-df71-7.jpg",
+      "refs": [
+        "member-exo-do"
+      ],
+      "result": "U",
+      "reason": "315×442原始图，人脸有效像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 119,
+      "sha256": "9ff113043da79e1a2d685f4d867c9a632ad649bbccd4f9d11800c7816dba87e6",
+      "path": "assets/artist-photos/member-exo-do-df71-9.jpg",
+      "refs": [
+        "member-exo-do"
+      ],
+      "result": "U",
+      "reason": "舞台雾状遮罩令主角脸部细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 120,
+      "sha256": "dc814f9b6bf2e291b5854538163d4008f4b304cec2aaf711b2cd4e4164e93f1f",
+      "path": "assets/artist-photos/member-exo-kai-tl27-130026292-dc814f9b.webp",
+      "refs": [
+        "member-exo-kai"
+      ],
+      "result": "U",
+      "reason": "明显视频软化、耳麦和下颌边界模糊",
+      "appliedRefs": 1
+    },
+    {
+      "index": 121,
+      "sha256": "661eb0439ff085a48a57a0b4553155d9602ee99579739e2b39cdfd7e0da2f648",
+      "path": "assets/artist-photos/member-exo-kai-tl27-130027118-661eb043.webp",
+      "refs": [
+        "member-exo-kai"
+      ],
+      "result": "U",
+      "reason": "脸部及耳麦边界模糊，视频帧有效细节少",
+      "appliedRefs": 1
+    },
+    {
+      "index": 122,
+      "sha256": "b34cc30e3e047d446a1d121a370469b7a228510b49afe70a94d8184bff18fbda",
+      "path": "assets/artist-photos/member-exo-lay-tl27-34806237-b34cc30e.webp",
+      "refs": [
+        "member-exo-lay"
+      ],
+      "result": "X",
+      "reason": "主角脸部采样缺失，不能确认真正高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 123,
+      "sha256": "7747b90310001d5af85882d7403d9af13d7f1ceeeccb1f01b6c143e1aeba90a3",
+      "path": "assets/artist-photos/member-exo-lay-tl27-37923418-7747b903.webp",
+      "refs": [
+        "member-exo-lay"
+      ],
+      "result": "U",
+      "reason": "嘴唇和下颌边缘偏软，人物有效像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 124,
+      "sha256": "a73b0709b013124e66eb2538e4ba1e4a02880df7a567b3c478221a68e2a4de62",
+      "path": "assets/artist-photos/member-exo-lay-tl27-38155942-a73b0709.webp",
+      "refs": [
+        "member-exo-lay"
+      ],
+      "result": "U",
+      "reason": "主脸眼睫和发丝细节不够清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 125,
+      "sha256": "6cf85dc5df78b8bc7bd27bdfc90013bfd8f3def3d4ec6799f2d62aafba7fd453",
+      "path": "assets/artist-photos/member-exo-lay-tl27-38708293-6cf85dc5.webp",
+      "refs": [
+        "member-exo-lay"
+      ],
+      "result": "U",
+      "reason": "舞台照主脸强光偏亮，局部细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 126,
+      "sha256": "acd4aa8188b354c7344e435ac6d87b81b7004a0e35a63ec754af422213e7179f",
+      "path": "assets/artist-photos/member-exo-lay-tl27-74332994-acd4aa81.webp",
+      "refs": [
+        "member-exo-lay"
+      ],
+      "result": "U",
+      "reason": "脸部全局软焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 127,
+      "sha256": "a0fb81881e7b288f2ba656dc9a43d160d2b0214bfe9b2e3cc574a0581a2384a6",
+      "path": "assets/artist-photos/member-exo-luhan-tl27-38581802-a0fb8188.webp",
+      "refs": [
+        "member-exo-luhan"
+      ],
+      "result": "U",
+      "reason": "暗部脸部边缘软，面部有效像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 128,
+      "sha256": "c804b67396fb4c8d5461f1f9743d6457e11eefbe7d43755e81b24482a49ca6cc",
+      "path": "assets/artist-photos/member-exo-luhan-tl27-38581806-c804b673.webp",
+      "refs": [
+        "member-exo-luhan"
+      ],
+      "result": "C",
+      "reason": "眼睫、发丝和汗纹清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 129,
+      "sha256": "ba53c51a4cf0d18acfbc70c56ec642c23981811456bbad82e9c36d56c3d6466d",
+      "path": "assets/artist-photos/member-exo-luhan-tl27-38581807-ba53c51a.webp",
+      "refs": [
+        "member-exo-luhan"
+      ],
+      "result": "X",
+      "reason": "原像素裁样缺失眼脸区域",
+      "appliedRefs": 1
+    },
+    {
+      "index": 130,
+      "sha256": "428c4cf8a3ef7fe54798f27496adcac800a1fec880c2c9182837ab3033461e48",
+      "path": "assets/artist-photos/member-exo-luhan-tl27-38710143-428c4cf8.webp",
+      "refs": [
+        "member-exo-luhan"
+      ],
+      "result": "U",
+      "reason": "高色温灯光加上压缩令细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 131,
+      "sha256": "82f426fe522bccaaffca9ff5d7ba597cfe1a90c27b2e21f04de37e742c661584",
+      "path": "assets/artist-photos/member-exo-luhan-tl27-38710484-82f426fe.webp",
+      "refs": [
+        "member-exo-luhan"
+      ],
+      "result": "U",
+      "reason": "眼脸原像素发糊",
+      "appliedRefs": 1
+    },
+    {
+      "index": 132,
+      "sha256": "6c7705f733140c5f4627bad02ea2010a85f77037989134d4f5bd9535d23be82a",
+      "path": "assets/artist-photos/member-exo-luhan-tl27-38710486-6c7705f7.webp",
+      "refs": [
+        "member-exo-luhan"
+      ],
+      "result": "U",
+      "reason": "远景脸部有效像素不足，衣服纹理不能代替",
+      "appliedRefs": 1
+    },
+    {
+      "index": 133,
+      "sha256": "b875c96d316ffbcef061a4a9a87038acf7943570de0856dd6aa73a04aa097b18",
+      "path": "assets/artist-photos/member-fiestar-hyemi-tl27-41261780-b875c96d.webp",
+      "refs": [
+        "member-fiestar-hyemi"
+      ],
+      "result": "C",
+      "reason": "眼睫发丝及皮肤纹理明显",
+      "appliedRefs": 1
+    },
+    {
+      "index": 134,
+      "sha256": "07c20c69829de9c463adb5067a99d164544b10ded2b26c2d58153686c8f4ada5",
+      "path": "assets/artist-photos/member-fiestar-jei-tl27-41261814-07c20c69.webp",
+      "refs": [
+        "member-fiestar-jei"
+      ],
+      "result": "C",
+      "reason": "眉睫发丝及牙齿轮廓真实细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 135,
+      "sha256": "9cc33e321675e4331940ef80b994ffd72abc831b0d4bb6ba6681dbda949724e2",
+      "path": "assets/artist-photos/member-fiestar-jei-tl28-64862864-9cc33e32.webp",
+      "refs": [
+        "member-fiestar-jei"
+      ],
+      "result": "X",
+      "reason": "裁样缺少主脸，不判定高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 136,
+      "sha256": "f54e7f3ddfdeb05bc023042b3e81b9be73d41a10980641dced9c6a7bca9e2897",
+      "path": "assets/artist-photos/member-fiestar-linzy-tl28-64862886-f54e7f3d.webp",
+      "refs": [
+        "member-fiestar-linzy"
+      ],
+      "result": "X",
+      "reason": "裁样缺少主脸，不判定高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 137,
+      "sha256": "2712935e0e444aca1b53b58378a3f2d3613087730edd410d937083b21344bc50",
+      "path": "assets/artist-photos/member-fiestar-linzy-tl28-64862894-2712935e.webp",
+      "refs": [
+        "member-fiestar-linzy"
+      ],
+      "result": "M",
+      "reason": "画面两侧还有表演成员肢体，非严格独照",
+      "appliedRefs": 1
+    },
+    {
+      "index": 138,
+      "sha256": "a01e118610ccd6f9df383bb2316df4679f439bb625d17f6288077a1937a15638",
+      "path": "assets/artist-photos/member-fiestar-linzy-tl28-64863748-a01e1186.webp",
+      "refs": [
+        "member-fiestar-linzy"
+      ],
+      "result": "U",
+      "reason": "主脸有效像素偏少且眼嘴边界软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 139,
+      "sha256": "3fe6f92b690e160f95e2c9860e1a17500f26514b29acfc21dfa9b339a40ec900",
+      "path": "assets/artist-photos/member-fiestar-linzy-tl28-64867298-3fe6f92b.webp",
+      "refs": [
+        "member-fiestar-linzy"
+      ],
+      "result": "M",
+      "reason": "同台其他成员身体可辨，非严格独照",
+      "appliedRefs": 1
+    },
+    {
+      "index": 140,
+      "sha256": "e40474fc506be9f9739cdf4de070f1d2eaf9cb2356edf7b299776f3757eab6a9",
+      "path": "assets/artist-photos/member-fromis-9-chaeyoung-tl27-64941657-e40474fc.webp",
+      "refs": [
+        "member-fromis-9-chaeyoung"
+      ],
+      "result": "M",
+      "reason": "同框后方另有多名团员明显身体脸部",
+      "appliedRefs": 1
+    },
+    {
+      "index": 141,
+      "sha256": "8d47b3d8053101d4d44ce4dd99c8d20f50b5afc2a490e271067dfb6f470932a0",
+      "path": "assets/artist-photos/member-fromis-9-gyuri-tl27-155522112-8d47b3d8.webp",
+      "refs": [
+        "member-fromis-9-gyuri"
+      ],
+      "result": "U",
+      "reason": "唇部皮肤软化，缺少清晰细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 142,
+      "sha256": "08d280bf13b49c015a3a287bdaac55aba75840fbb21cd11d724f557ada014308",
+      "path": "assets/artist-photos/member-fromis-9-jiheon-flickr-2026-03-03-55127154715.jpg",
+      "refs": [
+        "member-fromis-9-jiheon"
+      ],
+      "result": "M",
+      "reason": "其他成员身体及头发明显同框，非严格独照",
+      "appliedRefs": 1
+    },
+    {
+      "index": 143,
+      "sha256": "3dc30c1e2f8667caef27bff9d84f601a93791816eda775924a6340eb72325de2",
+      "path": "assets/artist-photos/member-fromis-9-jiheon-sublimitas-2025-12-19-55126946208.jpg",
+      "refs": [
+        "member-fromis-9-jiheon"
+      ],
+      "result": "M",
+      "reason": "其他成员身体及手明显同框，非严格独照",
+      "appliedRefs": 1
+    },
+    {
+      "index": 144,
+      "sha256": "b392e4dc9d0aac2ef3cbd09f53268c1327bd52898fe995a3ffe8ab28557225db",
+      "path": "assets/artist-photos/member-fromis-9-jiheon-sublimitas-2025-12-19-55127008144.jpg",
+      "refs": [
+        "member-fromis-9-jiheon"
+      ],
+      "result": "M",
+      "reason": "同台成员手臂及身体明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 145,
+      "sha256": "28cba3ecbdc9abc7864167784df89317031dd4705611fb72fe773283c8c5d670",
+      "path": "assets/artist-photos/member-fromis-9-jiheon-sublimitas-2025-12-19-55127008219.jpg",
+      "refs": [
+        "member-fromis-9-jiheon"
+      ],
+      "result": "M",
+      "reason": "同台成员手臂及身体明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 146,
+      "sha256": "1b55722b0ba205ea21b9b18b9d4814d122f17eecd44b4bd19ab233ab8326aacd",
+      "path": "assets/artist-photos/member-fromis-9-jiheon-tl27-66730939-1b55722b.webp",
+      "refs": [
+        "member-fromis-9-jiheon"
+      ],
+      "result": "C",
+      "reason": "头发细丝眼睫及皮肤纹理可分，主角唯一",
+      "appliedRefs": 1
+    },
+    {
+      "index": 147,
+      "sha256": "41fccde493a08a4bef5d8709e9b213c497656cbffa1852dec7ddb3f3c8a5a095",
+      "path": "assets/artist-photos/member-fromis-9-jisun-tl27-71090233-41fccde4.webp",
+      "refs": [
+        "member-fromis-9-jisun"
+      ],
+      "result": "U",
+      "reason": "脸部噪声高且受舞台灯影响，唇与皮肤细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 148,
+      "sha256": "17a76cbc878ead059a2110c195315582ec7d5fbd5cf3d014f1d84523db604446",
+      "path": "assets/artist-photos/member-gfriend-sowon-17a76cbc878ead.webp",
+      "refs": [
+        "member-gfriend-sowon"
+      ],
+      "result": "U",
+      "reason": "暗色舞台像素细节和主脸轮廓明显软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 149,
+      "sha256": "b1c92f55cf00f56fa9ebce710cac4eeb9c0685bf252df7f5c7ec2b359fe5c81e",
+      "path": "assets/artist-photos/member-gfriend-sowon-b1c92f55cf00f5.webp",
+      "refs": [
+        "member-gfriend-sowon"
+      ],
+      "result": "M",
+      "reason": "画面两侧同团成员身体及发丝可见",
+      "appliedRefs": 1
+    },
+    {
+      "index": 150,
+      "sha256": "eac74778618c78dd83179beca853a3277b3c56de3f4481d03052320b27d7bb6e",
+      "path": "assets/artist-photos/member-gfriend-sowon-eac74778618c78.webp",
+      "refs": [
+        "member-gfriend-sowon"
+      ],
+      "result": "U",
+      "reason": "人脸有效像素小、暗光下边缘软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 151,
+      "sha256": "41630016c0b03a1ae628a9647df47c6eb545e13f0b3155917872d24a6a499af3",
+      "path": "assets/artist-photos/member-gfriend-sowon-tl27-110420092-41630016.webp",
+      "refs": [
+        "member-gfriend-sowon"
+      ],
+      "result": "X",
+      "reason": "偏斜姿态使原像素采样没有面部",
+      "appliedRefs": 1
+    },
+    {
+      "index": 152,
+      "sha256": "8d7e8284727b6e31a2ea9312904ec38d0833fab6d5ce6f19793afe8240476c33",
+      "path": "assets/artist-photos/member-gfriend-sowon-tl27-155967571-8d7e8284.webp",
+      "refs": [
+        "member-gfriend-sowon"
+      ],
+      "result": "U",
+      "reason": "过曝、彩灯及压缩造成主脸细节丢失",
+      "appliedRefs": 1
+    },
+    {
+      "index": 153,
+      "sha256": "228dea8ef4578f5dc29bebb59510d78dc0854dd922624d5c742b6f292b7d7b2a",
+      "path": "assets/artist-photos/member-gfriend-sowon-tl27-74922717-228dea8e.webp",
+      "refs": [
+        "member-gfriend-sowon"
+      ],
+      "result": "U",
+      "reason": "头发及眼睫边缘严重模糊",
+      "appliedRefs": 1
+    },
+    {
+      "index": 154,
+      "sha256": "2a4a312898c9ba5d4d984df97360615dcf601b8120166f85d6a4ce1a4c2cb415",
+      "path": "assets/artist-photos/member-got7-jackson-wang-tl27-76644933-2a4a3128.webp",
+      "refs": [
+        "member-got7-jackson-wang"
+      ],
+      "result": "C",
+      "reason": "眉眼瞳孔和发丝原像素清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 155,
+      "sha256": "3350a69145300267eee27c3995dea950268733b13c617a39a368f0600589d3e2",
+      "path": "assets/artist-photos/member-got7-jackson-wang-tl27-76645252-3350a691.webp",
+      "refs": [
+        "member-got7-jackson-wang"
+      ],
+      "result": "U",
+      "reason": "眉眼及皮肤严重软化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 156,
+      "sha256": "056bc3b9909d975abc8f55f3c606f5dc50a9f61e9e7dbe9afbd67b4320a9a774",
+      "path": "assets/artist-photos/member-got7-jackson-wang-tl27-76645409-056bc3b9.webp",
+      "refs": [
+        "member-got7-jackson-wang"
+      ],
+      "result": "U",
+      "reason": "眼部轮廓和眉毛原像素失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 157,
+      "sha256": "00fc5b7bf1baa8c7976e0b24b905a0a2bfc906dce0a1d0fae32ea57369d43199",
+      "path": "assets/artist-photos/member-got7-jackson-wang-tl27-76702099-00fc5b7b.webp",
+      "refs": [
+        "member-got7-jackson-wang"
+      ],
+      "result": "C",
+      "reason": "眉部独立汗毛、眼睫及瞳孔细节清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 158,
+      "sha256": "1dea792d941396fc40cabaeda059d28432da6b8fb53e2f39adb639c2f0afb6e2",
+      "path": "assets/artist-photos/member-got7-jackson-wang-tl27-76821658-1dea792d.webp",
+      "refs": [
+        "member-got7-jackson-wang"
+      ],
+      "result": "C",
+      "reason": "发丝和主脸细节保留，单一主体",
+      "appliedRefs": 1
+    },
+    {
+      "index": 159,
+      "sha256": "b974dd82a8e97c1d70c56c10a38c554e3b320136b310bc801e4d62d162624f39",
+      "path": "assets/artist-photos/member-got7-jackson-wang.jpg",
+      "refs": [
+        "member-got7-jackson-wang"
+      ],
+      "result": "C",
+      "reason": "黑白人像眉眼、头发与皮肤明暗细节可分",
+      "appliedRefs": 1
+    },
+    {
+      "index": 160,
+      "sha256": "f283b37f723a3cdceb58cf8ae7ebdb15b96686762b4722bde3bed97d8446a3a3",
+      "path": "assets/artist-photos/member-got7-jay-b-tl27-107168579-f283b37f.webp",
+      "refs": [
+        "member-got7-jay-b"
+      ],
+      "result": "C",
+      "reason": "原像素眉毛和眼睫、独立头发丝可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 161,
+      "sha256": "f9fb59cf5b7824b8dc1a338fcdf56da66eed91aa0ac4ecc42693267556d1a7af",
+      "path": "assets/artist-photos/member-got7-jay-b-tl27-126472139-f9fb59cf.webp",
+      "refs": [
+        "member-got7-jay-b"
+      ],
+      "result": "U",
+      "reason": "眼睛眉毛全局失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 162,
+      "sha256": "53fe3241dc2cc85ac6b4ec96bac32fbaaaf85657c57476d6e2dcea27328a752c",
+      "path": "assets/artist-photos/member-got7-jay-b-tl27-126472142-53fe3241.webp",
+      "refs": [
+        "member-got7-jay-b"
+      ],
+      "result": "U",
+      "reason": "彩灯下眼眉边界偏软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 163,
+      "sha256": "865814fb7516fc5f8f12144732bedabec9d04a9316f37617c38213e0daa321cb",
+      "path": "assets/artist-photos/member-got7-jay-b-tl27-158099896-865814fb.webp",
+      "refs": [
+        "member-got7-jay-b"
+      ],
+      "result": "U",
+      "reason": "主脸牙齿嘴部边缘及皮肤软化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 164,
+      "sha256": "96af2e78e6f7dde0cad6823893433c46f29eadb9aced846cf708a222ca6a716e",
+      "path": "assets/artist-photos/member-got7-jinyoung-tl27-159641598-96af2e78.webp",
+      "refs": [
+        "member-got7-jinyoung"
+      ],
+      "result": "U",
+      "reason": "主脸受压缩，眼睫缺细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 165,
+      "sha256": "3cefb3df4e01fa8a7ca1b6f6cf35a38054c091b913fef395c9e08545da4d32a4",
+      "path": "assets/artist-photos/member-got7-jinyoung-tl27-64025918-3cefb3df.webp",
+      "refs": [
+        "member-got7-jinyoung"
+      ],
+      "result": "C",
+      "reason": "眼瞳反光、发丝及服装纹理可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 166,
+      "sha256": "7c5f008d492461111e70c57be1c26812e4915f1c7584bc4f8b64aa832c66bac5",
+      "path": "assets/artist-photos/member-got7-jinyoung-tl27-64026029-7c5f008d.webp",
+      "refs": [
+        "member-got7-jinyoung"
+      ],
+      "result": "C",
+      "reason": "发丝眉眼及皮肤纹理清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 167,
+      "sha256": "4d59a55907026e15b11a3ecc172e5657c9ce549029f59615a713a72973728cfa",
+      "path": "assets/artist-photos/member-got7-jinyoung-tl27-64026133-4d59a559.webp",
+      "refs": [
+        "member-got7-jinyoung"
+      ],
+      "result": "C",
+      "reason": "眼睫、虹膜、眉毛及皮肤细纹清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 168,
+      "sha256": "ec45e05b25c6801f6eb0181987bdf14f2b10b82cb2ebb9beb25ebfed41c14eeb",
+      "path": "assets/artist-photos/member-got7-jinyoung-tl27-75783993-ec45e05b.webp",
+      "refs": [
+        "member-got7-jinyoung"
+      ],
+      "result": "C",
+      "reason": "眼瞳反光、发丝和针织纹理细节保留",
+      "appliedRefs": 1
+    },
+    {
+      "index": 169,
+      "sha256": "aecd7dcc8d8d4128fdd9032ee0467d426391e262cea60873e571a2f057c25590",
+      "path": "assets/artist-photos/member-got7-mark-tuan-tl27-132310354-aecd7dcc.webp",
+      "refs": [
+        "member-got7-mark-tuan"
+      ],
+      "result": "U",
+      "reason": "舞台远景有效人脸像素不足，压缩明显",
+      "appliedRefs": 1
+    },
+    {
+      "index": 170,
+      "sha256": "dde2547fef2ea4ff4cc37abad40814cf981e1d97b71c657c678667afde460dc3",
+      "path": "assets/artist-photos/member-got7-mark-tuan-tl27-146127071-dde2547f.webp",
+      "refs": [
+        "member-got7-mark-tuan"
+      ],
+      "result": "U",
+      "reason": "对象面部有效像素小，耳颈轮廓偏糊",
+      "appliedRefs": 1
+    },
+    {
+      "index": 171,
+      "sha256": "2ab966c6a2de19062fa9a15a2a8d2277b3ed3bdbc3b8e733fa3cf6b3f5a4f001",
+      "path": "assets/artist-photos/member-got7-mark-tuan-tl27-76523207-2ab966c6.webp",
+      "refs": [
+        "member-got7-mark-tuan"
+      ],
+      "result": "C",
+      "reason": "眼睫发丝和舞台服装细节清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 172,
+      "sha256": "ff6dd8c74e66abea6a04585098c40d385177d7ee0fa6c86209798954bf070965",
+      "path": "assets/artist-photos/member-got7-mark-tuan-tl27-76546741-ff6dd8c7.webp",
+      "refs": [
+        "member-got7-mark-tuan"
+      ],
+      "result": "U",
+      "reason": "大面积遮挡且眼部失焦、白发过曝",
+      "appliedRefs": 1
+    },
+    {
+      "index": 173,
+      "sha256": "76da0115d89f5df8ea91a89be7ce5b8633ecdee32367a2f468b3dfa8d9ab3889",
+      "path": "assets/artist-photos/member-got7-mark-tuan-tl27-76547031-76da0115.webp",
+      "refs": [
+        "member-got7-mark-tuan"
+      ],
+      "result": "M",
+      "reason": "后方同台表演者完整身体明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 174,
+      "sha256": "03dd53c97e52e454cdfa5bc3236eae491f542844832fe954fd228b426ea02fbb",
+      "path": "assets/artist-photos/member-ioi-chungha-tl27-57471091-03dd53c9.webp",
+      "refs": [
+        "member-ioi-chungha"
+      ],
+      "result": "C",
+      "reason": "眉毛睫毛和虹膜反光细节清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 175,
+      "sha256": "16ce2b8bdccbc33d642a0afc16a6fdd2fead000ddba262c115902a53dabb3abc",
+      "path": "assets/artist-photos/member-ioi-chungha-tl27-81066534-16ce2b8b.webp",
+      "refs": [
+        "member-ioi-chungha"
+      ],
+      "result": "U",
+      "reason": "暗光下眼睫失焦，主脸细节弱",
+      "appliedRefs": 1
+    },
+    {
+      "index": 176,
+      "sha256": "7b83cfb7629790805cc554ece9d4ac16aeed7f04587178bff5929f12a465a02a",
+      "path": "assets/artist-photos/member-ioi-sejeong-tainan-sejeong-stage-2023-12-31-04.jpg",
+      "refs": [
+        "member-ioi-sejeong"
+      ],
+      "result": "U",
+      "reason": "远景原像素脸部很小",
+      "appliedRefs": 1
+    },
+    {
+      "index": 177,
+      "sha256": "665c082b80629e48ade76b2f6dac7802f60dc1fc54bd870473f00fce195d1529",
+      "path": "assets/artist-photos/member-ioi-sejeong-tl27-133131304-665c082b.webp",
+      "refs": [
+        "member-ioi-sejeong"
+      ],
+      "result": "C",
+      "reason": "皮肤真实纹理、瞳孔眼睫和唇纹清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 178,
+      "sha256": "11da14e7a91b6a39e14ae8115332547b404aec32237a1697b7a3852c0b60be6e",
+      "path": "assets/artist-photos/member-ioi-sejeong-tl27-166779438-11da14e7.webp",
+      "refs": [
+        "member-ioi-sejeong"
+      ],
+      "result": "U",
+      "reason": "眉眼与皮肤边缘软，整体有压缩",
+      "appliedRefs": 1
+    },
+    {
+      "index": 179,
+      "sha256": "c71d2e1ca690fe32b3331e7635dacdc7dee00944d78e386eb85e682a5b6ab7d6",
+      "path": "assets/artist-photos/member-ioi-sejeong-tl27-201310717-c71d2e1c.webp",
+      "refs": [
+        "member-ioi-sejeong"
+      ],
+      "result": "C",
+      "reason": "唇纹、发丝和麦克风金属网细节可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 180,
+      "sha256": "1ad4984b90cfcd08fa923a4bbce01ed8b86c289b3cdf54a0032acb438d8f8174",
+      "path": "assets/artist-photos/member-ioi-somi-tl27-135112843-1ad4984b.webp",
+      "refs": [
+        "member-ioi-somi"
+      ],
+      "result": "C",
+      "reason": "眼睫纹路、眉毛发丝原像素清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 181,
+      "sha256": "0ae01fc4562d644991419588c236e00fd95a575f9b3a7e94aeb34db95b8a4e2c",
+      "path": "assets/artist-photos/member-ioi-somi-tl27-152943145-0ae01fc4.webp",
+      "refs": [
+        "member-ioi-somi"
+      ],
+      "result": "U",
+      "reason": "眼脸明显失焦和压缩",
+      "appliedRefs": 1
+    },
+    {
+      "index": 182,
+      "sha256": "9e2815c1810a34da021ca76842b8d11c8be1c82d5655d17fc8c2c62cdb8d76ec",
+      "path": "assets/artist-photos/member-ioi-somi-tl27-80147448-9e2815c1.webp",
+      "refs": [
+        "member-ioi-somi"
+      ],
+      "result": "U",
+      "reason": "舞台帧主脸与首饰轮廓严重糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 183,
+      "sha256": "95bf731092ba7a91e455e2a2156059902f3c7c466b253ab23c174d4cac464e7c",
+      "path": "assets/artist-photos/member-ioi-somi-tl27-97874457-95bf7310.webp",
+      "refs": [
+        "member-ioi-somi"
+      ],
+      "result": "U",
+      "reason": "脸和唇边界软化，原像素细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 184,
+      "sha256": "253c82a214d8e2fdfac1b67628bee33c5dad5a9f74d2798a4ce26d0a88c52bbc",
+      "path": "assets/artist-photos/member-loona-choerry-2110-440e38fa64.webp",
+      "refs": [
+        "member-loona-choerry"
+      ],
+      "result": "U",
+      "reason": "舞台蓝光及视频式糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 185,
+      "sha256": "6239672abd18a5935789fc8d364cedacc317b51883d0565e41c33a90fbedcb6d",
+      "path": "assets/artist-photos/member-loona-choerry-2110-cda22fcf1f.webp",
+      "refs": [
+        "member-loona-choerry"
+      ],
+      "result": "U",
+      "reason": "脸部有效像素小且蓝光下边缘失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 186,
+      "sha256": "a9862c6f4530ac681e86dec57c22ef82724609668464b4d910b0bb6c638c9080",
+      "path": "assets/artist-photos/member-loona-choerry-tl27-178172630-a9862c6f.webp",
+      "refs": [
+        "member-loona-choerry"
+      ],
+      "result": "U",
+      "reason": "视频式严重压缩、眼唇细节缺失",
+      "appliedRefs": 1
+    },
+    {
+      "index": 187,
+      "sha256": "b534d384bc43630f81a98be7a3e891bc7a16cc055e52131655079af74057d282",
+      "path": "assets/artist-photos/member-loona-choerry-tl27-198999414-b534d384.webp",
+      "refs": [
+        "member-loona-choerry"
+      ],
+      "result": "U",
+      "reason": "面部显著软焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 188,
+      "sha256": "d0f9bb6dd9807e686829ca8af7c15dca8436324a3872f87889ea7f39296c6d09",
+      "path": "assets/artist-photos/member-loona-jinsoul-2110-a5f12b8bc5.webp",
+      "refs": [
+        "member-loona-jinsoul"
+      ],
+      "result": "U",
+      "reason": "演出灯光下眼睫和毛发细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 189,
+      "sha256": "445c1ccbad5700ad439489b4a69552eddd0c58aa70069a50e1c21a59b76fb0f8",
+      "path": "assets/artist-photos/member-loona-jinsoul-2110-d93caf3ece.webp",
+      "refs": [
+        "member-loona-jinsoul"
+      ],
+      "result": "U",
+      "reason": "脸部眼睫和发丝细节偏软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 190,
+      "sha256": "f09fa84a33aec2a867b9fe3acc0719ef66e014d664eb6e94b243278c20c304ae",
+      "path": "assets/artist-photos/member-loona-jinsoul-tl27-198999408-f09fa84a.webp",
+      "refs": [
+        "member-loona-jinsoul"
+      ],
+      "result": "U",
+      "reason": "眉眼及面部轮廓显著模糊",
+      "appliedRefs": 1
+    },
+    {
+      "index": 191,
+      "sha256": "551fbd613a5873d2bb4a40ebcff213fb8e9f89325dc4ee56865a45e5b9609611",
+      "path": "assets/artist-photos/member-loona-kim-lip-tl27-112702637-551fbd61.webp",
+      "refs": [
+        "member-loona-kim-lip"
+      ],
+      "result": "U",
+      "reason": "大图尺寸但瞳孔发丝原像素明显柔化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 192,
+      "sha256": "b1a4a3e04a423e7da23a2262a22a3c139faa63ee6818842668e9c959ae368598",
+      "path": "assets/artist-photos/member-loona-kim-lip-tl27-147538619-b1a4a3e0.webp",
+      "refs": [
+        "member-loona-kim-lip"
+      ],
+      "result": "U",
+      "reason": "舞台远景边缘严重糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 193,
+      "sha256": "0bcfef6db2855883d1a9f394acf3d5ccaa7cfd96e462a8f1b39c874f2dc091be",
+      "path": "assets/artist-photos/member-loona-kim-lip-tl27-198999404-0bcfef6d.webp",
+      "refs": [
+        "member-loona-kim-lip"
+      ],
+      "result": "U",
+      "reason": "脸部强彩光及压缩，细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 194,
+      "sha256": "a0460edb24168b998fe113747cf22e27e32faadd0aed6f7d34cae20dc1f3c6dc",
+      "path": "assets/artist-photos/member-loona-kim-lip-tl27-198999436-a0460edb.webp",
+      "refs": [
+        "member-loona-kim-lip"
+      ],
+      "result": "U",
+      "reason": "脸部低光压缩，牙齿皮肤边缘不清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 195,
+      "sha256": "57e8cf734d5426a85fc7981b53be2df96ed4bf0e7b10cc2c8f0585784d475732",
+      "path": "assets/artist-photos/member-lovelyz-jiae-57e8cf734d5426.webp",
+      "refs": [
+        "member-lovelyz-jiae"
+      ],
+      "result": "U",
+      "reason": "人像在画面中偏小，原像素眼脸细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 196,
+      "sha256": "69f29e2e33581eea432d4625828ce17428d4bd181c617d35020d87f88d44ef61",
+      "path": "assets/artist-photos/member-lovelyz-jiae-tl27-37758593-69f29e2e.webp",
+      "refs": [
+        "member-lovelyz-jiae"
+      ],
+      "result": "U",
+      "reason": "面部过亮且失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 197,
+      "sha256": "31b7f90dd75c980d14265371fbcba836cab066e0320fac388a865de0cb1f448b",
+      "path": "assets/artist-photos/member-lovelyz-jiae-tl27-47792498-31b7f90d.webp",
+      "refs": [
+        "member-lovelyz-jiae"
+      ],
+      "result": "C",
+      "reason": "眼部虹膜反光和发丝、面部轮廓可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 198,
+      "sha256": "e1570dc3a1b7816f9cade1e8269477ee6c74cfc00bd75c2f4027c6eed535a053",
+      "path": "assets/artist-photos/member-lovelyz-jiae-tl27-50296766-e1570dc3.webp",
+      "refs": [
+        "member-lovelyz-jiae"
+      ],
+      "result": "U",
+      "reason": "高噪及舞台色偏、面部细节不明",
+      "appliedRefs": 1
+    },
+    {
+      "index": 199,
+      "sha256": "58db5e2b8166d508eb48d3f924ffa3f17d59c1f8300c268a2c1d87cc52c4b0ac",
+      "path": "assets/artist-photos/member-lovelyz-jisoo-tl27-131157909-58db5e2b.webp",
+      "refs": [
+        "member-lovelyz-jisoo"
+      ],
+      "result": "U",
+      "reason": "眼及口唇边缘过度平滑",
+      "appliedRefs": 1
+    },
+    {
+      "index": 200,
+      "sha256": "aacae2b21c40248192d06b928a13a3945b00cccbf3319b5de453519bbec4e238",
+      "path": "assets/artist-photos/member-lovelyz-kei-tl28-107330289-aacae2b2.webp",
+      "refs": [
+        "member-lovelyz-kei"
+      ],
+      "result": "C",
+      "reason": "瞳孔眼睫和唇部细节可辨，单一主体",
+      "appliedRefs": 1
+    },
+    {
+      "index": 201,
+      "sha256": "62fa871f77c6b7a018a25d6e92778d8c01c2ae029e147bcebfe2872e938bd9ab",
+      "path": "assets/artist-photos/member-lovelyz-kei-tl28-51796880-62fa871f.webp",
+      "refs": [
+        "member-lovelyz-kei"
+      ],
+      "result": "M",
+      "reason": "舞蹈同框其他成员清晰肢体",
+      "appliedRefs": 1
+    },
+    {
+      "index": 202,
+      "sha256": "2a8325be544df7b4e4b773f95ef83b2ce6beff0da78fb7f253f54440d637e108",
+      "path": "assets/artist-photos/member-lovelyz-kei-tl28-88922093-2a8325be.webp",
+      "refs": [
+        "member-lovelyz-kei"
+      ],
+      "result": "M",
+      "reason": "两侧同团成员明显身体和头发",
+      "appliedRefs": 1
+    },
+    {
+      "index": 203,
+      "sha256": "113c1d19765dc399b62af633c8c55802810931c655799cf0d49b73639b5a0a2e",
+      "path": "assets/artist-photos/member-lovelyz-mijoo-113c1d19765dc3.webp",
+      "refs": [
+        "member-lovelyz-mijoo"
+      ],
+      "result": "U",
+      "reason": "253×387原文件过小",
+      "appliedRefs": 1
+    },
+    {
+      "index": 204,
+      "sha256": "3688ac286ddca0e7a68d9df8895bbe582be0295981a0b989aca33505e22226cd",
+      "path": "assets/artist-photos/member-lovelyz-mijoo-3688ac286ddca0.webp",
+      "refs": [
+        "member-lovelyz-mijoo"
+      ],
+      "result": "M",
+      "reason": "同台其他成员身体明显出现",
+      "appliedRefs": 1
+    },
+    {
+      "index": 205,
+      "sha256": "3c09850b070c457535a4e6bc104a3369a6e0714141e4eba5718d96a5ad138559",
+      "path": "assets/artist-photos/member-lovelyz-mijoo-3c09850b070c45.webp",
+      "refs": [
+        "member-lovelyz-mijoo"
+      ],
+      "result": "U",
+      "reason": "脸部有效像素及边缘细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 206,
+      "sha256": "415d8202e361e09ce334935fb8b1173adabcd158a75530cef216355dd8731353",
+      "path": "assets/artist-photos/member-lovelyz-mijoo-415d8202e361e0.webp",
+      "refs": [
+        "member-lovelyz-mijoo"
+      ],
+      "result": "U",
+      "reason": "远景有效脸部像素小，眼睫难清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 207,
+      "sha256": "7edec52fba724b1db59528014a159da320bac5c3f644ad0f702dd70d7f6f9403",
+      "path": "assets/artist-photos/member-lovelyz-mijoo-7edec52fba724b.webp",
+      "refs": [
+        "member-lovelyz-mijoo"
+      ],
+      "result": "U",
+      "reason": "580px宽版本，原像素有压缩且未达到高清要求",
+      "appliedRefs": 1
+    },
+    {
+      "index": 208,
+      "sha256": "897184560a95033040e28f935a765506a3c9e4f292fa991cb4e9763328f5003d",
+      "path": "assets/artist-photos/member-lovelyz-mijoo-897184560a9503.webp",
+      "refs": [
+        "member-lovelyz-mijoo"
+      ],
+      "result": "U",
+      "reason": "远景有效脸部像素小、眉睫细节不清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 209,
+      "sha256": "af4b2f8794d9c6fb198db475ef80fde7f0c98599c75ccc6d399e008382946b18",
+      "path": "assets/artist-photos/member-lovelyz-mijoo-af4b2f8794d9c6.webp",
+      "refs": [
+        "member-lovelyz-mijoo"
+      ],
+      "result": "U",
+      "reason": "主脸过曝，细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 210,
+      "sha256": "ae6718c594ca707e9dc4b02c3c796d8032b3bc160942cf7c6f734803fc3cad08",
+      "path": "assets/artist-photos/member-lovelyz-mijoo-tl27-50296666-ae6718c5.webp",
+      "refs": [
+        "member-lovelyz-mijoo"
+      ],
+      "result": "U",
+      "reason": "舞台紫光下脸部眉眼明显软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 211,
+      "sha256": "024ec2c25b19478973501487d36c11a1c9d3e6b8065c9e10541e8ca5df0982ad",
+      "path": "assets/artist-photos/member-lovelyz-sujeong-tl27-132201774-024ec2c2.webp",
+      "refs": [
+        "member-lovelyz-sujeong"
+      ],
+      "result": "U",
+      "reason": "视频式压缩，眼睫头发软化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 212,
+      "sha256": "39e54e7a1b70b18d3e744d5b99491c64a0d8d72b691b2990ce4d52d654d147a6",
+      "path": "assets/artist-photos/member-lovelyz-sujeong-tl27-132598268-39e54e7a.webp",
+      "refs": [
+        "member-lovelyz-sujeong"
+      ],
+      "result": "U",
+      "reason": "舞台光及手部遮挡，原像素显著软化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 213,
+      "sha256": "2550b169dbaffecbe3994762f12cc3c656cbe0ab65d74d2e7eb7936fd3a8b4ed",
+      "path": "assets/artist-photos/member-lovelyz-sujeong-tl27-68883389-2550b169.webp",
+      "refs": [
+        "member-lovelyz-sujeong"
+      ],
+      "result": "X",
+      "reason": "脸部可见但有同场旁人，无法确认严格独照入档",
+      "appliedRefs": 1
+    },
+    {
+      "index": 214,
+      "sha256": "ae81527bf2eb412f5bbfe5b746d1170275568aadb3fe6042cd09c430610cfae2",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-0410-ae81527b.jpg",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "X",
+      "reason": "裁样缺眼脸，不能确认真实高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 215,
+      "sha256": "1ce34f2b424152c8b9e0685ba349fd6c6134281fc935836f66bfd52b07dbadf1",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-1ce34f2b424152.webp",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "C",
+      "reason": "唇线、皮肤光泽与头发服装细节清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 216,
+      "sha256": "40ef720132c425fe73df437f24e5e012ce468656a362e92825d87c4ad9793449",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-40ef720132c425.webp",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "U",
+      "reason": "演出画面明显压缩、眼嘴面部失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 217,
+      "sha256": "ccecf83f2eb1c310b10ed015f735e443c56305f7bdd7caf6b559ca1c934fc5fc",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-ccecf83f2eb1c3.webp",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "M",
+      "reason": "后方另一成员头及身体明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 218,
+      "sha256": "d780f266745e58aab0bf8430483f46e1557fcf2756b9ced7879406f0922fc108",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-d780f266745e58.webp",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "M",
+      "reason": "背后另一表演者手臂及完整身体可见",
+      "appliedRefs": 1
+    },
+    {
+      "index": 219,
+      "sha256": "f020df8c41246c82e1b2aed8daae67675e6b1847a4e93a821022fbac06db1e47",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-flickr-2025-03-11-54382519457.jpg",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "C",
+      "reason": "眼睫、独立发丝和牙唇真实细节保留",
+      "appliedRefs": 1
+    },
+    {
+      "index": 220,
+      "sha256": "211a54d78761e2a1622c68b2bab0799de5665722165d6bec4d42745e006e6b60",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-flickr-2026-08-30-55536294929.jpg",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "X",
+      "reason": "原尺寸采样缺少眼部，无法确认人脸高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 221,
+      "sha256": "aa2d91be2f8f1a74c76689c6edd09ed43aecdc3e7b4087f222153a87ca55ef34",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-tl27-152195603-aa2d91be.webp",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "C",
+      "reason": "牙齿边界、唇和皮肤真实细节清楚",
+      "appliedRefs": 1
+    },
+    {
+      "index": 222,
+      "sha256": "d3573630fe69da59ef19c213cc567591140338c27db02c6d486dadf3a870ec35",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-tl27-203483505-d3573630.webp",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "U",
+      "reason": "面部皮肤细节明显平滑，眼部未见细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 223,
+      "sha256": "1e17ec7cbb20791056933ffdf45665246b28d1772e1d70203f14b3cd60a81ac6",
+      "path": "assets/artist-photos/member-mamamoo-hwasa-tl27-203483605-1e17ec7c.webp",
+      "refs": [
+        "member-mamamoo-hwasa"
+      ],
+      "result": "X",
+      "reason": "采样缺少眼脸，不能确定高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 224,
+      "sha256": "04cfcad7daef93d4043511d79d07f15f3197f4fff6bc691e3a92ad1e9f05e034",
+      "path": "assets/artist-photos/member-mamamoo-moonbyul-04cfcad7daef93.webp",
+      "refs": [
+        "member-mamamoo-moonbyul"
+      ],
+      "result": "U",
+      "reason": "金发过曝，眉眼细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 225,
+      "sha256": "59fb88c45650021c45dea8ea1b5f1ffe1dec585ba00c4ce18059da75045deca8",
+      "path": "assets/artist-photos/member-mamamoo-moonbyul-59fb88c4565002.webp",
+      "refs": [
+        "member-mamamoo-moonbyul"
+      ],
+      "result": "U",
+      "reason": "人脸较小、金发过曝且边缘软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 226,
+      "sha256": "abfa5ba03256f385ee73e72015f667e47147a7be341ffc73e312e2b66ef022d5",
+      "path": "assets/artist-photos/member-mamamoo-moonbyul-abfa5ba03256f3.webp",
+      "refs": [
+        "member-mamamoo-moonbyul"
+      ],
+      "result": "M",
+      "reason": "后方伴奏者头脸及身体清晰可见，属同场照",
+      "appliedRefs": 1
+    },
+    {
+      "index": 227,
+      "sha256": "faa3b4f11dd065833f639dbdb6b1a597765d499e25db1e23df10cfecbeea2a9b",
+      "path": "assets/artist-photos/member-mamamoo-moonbyul-faa3b4f11dd065.webp",
+      "refs": [
+        "member-mamamoo-moonbyul"
+      ],
+      "result": "M",
+      "reason": "伴奏者身体肢体明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 228,
+      "sha256": "3fb75f08af534d674af1184f0fb33d75c66bb5e5c65ad65aa85560dcfd1dd680",
+      "path": "assets/artist-photos/member-mamamoo-moonbyul-tl27-149530900-3fb75f08.webp",
+      "refs": [
+        "member-mamamoo-moonbyul"
+      ],
+      "result": "U",
+      "reason": "牙唇颈部边缘软化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 229,
+      "sha256": "0d7850097a8211df218ed1f2fe6fe3f732b93122534c264f44304ff03b4f5ae2",
+      "path": "assets/artist-photos/member-mamamoo-moonbyul-tl27-152193322-0d785009.webp",
+      "refs": [
+        "member-mamamoo-moonbyul"
+      ],
+      "result": "M",
+      "reason": "同台多位舞者完整身体同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 230,
+      "sha256": "65df8f8813c2ef5c521a57c7429513ae1e1c1754acd0afa7143ec4c8d6631300",
+      "path": "assets/artist-photos/member-mamamoo-solar-tl27-149466146-65df8f88.webp",
+      "refs": [
+        "member-mamamoo-solar"
+      ],
+      "result": "U",
+      "reason": "黄光下眼睛及脸边缘明显失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 231,
+      "sha256": "0dacb9724512f1750bb2cc940a99ca4b8d11826b32612008398284bcc1ac9933",
+      "path": "assets/artist-photos/member-mamamoo-solar-tl27-152044334-0dacb972.webp",
+      "refs": [
+        "member-mamamoo-solar"
+      ],
+      "result": "U",
+      "reason": "明显视频帧平滑、面部细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 232,
+      "sha256": "2d42517446d87c0abac520c912f2f1e0c0e0bd9a5893a1c183bb439e5c10948e",
+      "path": "assets/artist-photos/member-mamamoo-solar-tl27-152195270-2d425174.webp",
+      "refs": [
+        "member-mamamoo-solar"
+      ],
+      "result": "C",
+      "reason": "牙齿发丝及嘴唇轮廓清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 233,
+      "sha256": "7357d38a378fe6966072a031e3d18e310332f3416cc83f99c630d16449c1bc5c",
+      "path": "assets/artist-photos/member-mamamoo-solar-tl27-205225008-7357d38a.webp",
+      "refs": [
+        "member-mamamoo-solar"
+      ],
+      "result": "C",
+      "reason": "唇纹、手指、麦克风孔和皮肤细节清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 234,
+      "sha256": "8a3bb4bcd35f928e42404c80342d0417a51159d7faff8e42b3612b3c13d0e659",
+      "path": "assets/artist-photos/member-momoland-ahin-8a3bb4bcd35f92.webp",
+      "refs": [
+        "member-momoland-ahin"
+      ],
+      "result": "M",
+      "reason": "另一团员头发及身体明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 235,
+      "sha256": "0b5472bc30528149ff510009bd5e61aeeb66363df6f2607d03691eee06500cb8",
+      "path": "assets/artist-photos/member-momoland-jane-0b5472bc305281.webp",
+      "refs": [
+        "member-momoland-jane"
+      ],
+      "result": "U",
+      "reason": "533×800原图低有效像素，舞台偏色",
+      "appliedRefs": 1
+    },
+    {
+      "index": 236,
+      "sha256": "9d85ef7cdcc503a87769251adee22f5eebe5e815cb8abf321f7f4b8d5ef0817e",
+      "path": "assets/artist-photos/member-momoland-jane-9d85ef7cdcc503.webp",
+      "refs": [
+        "member-momoland-jane"
+      ],
+      "result": "M",
+      "reason": "另一团员身体和手臂明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 237,
+      "sha256": "a683c2d0bea41a75d224e1d1656a544ec9f8f7df80244d9c8a35b1ab17898fac",
+      "path": "assets/artist-photos/member-momoland-jane-a683c2d0bea41a.webp",
+      "refs": [
+        "member-momoland-jane"
+      ],
+      "result": "U",
+      "reason": "533×800原图脸部压缩及软焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 238,
+      "sha256": "b5dc12c4864918e2429fb4458ddf673b2f6a8013f78c592a2397272d62bb29c9",
+      "path": "assets/artist-photos/member-momoland-jane-b5dc12c4864918.webp",
+      "refs": [
+        "member-momoland-jane"
+      ],
+      "result": "M",
+      "reason": "同团成员脸部肢体明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 239,
+      "sha256": "c8ce400c73fc01be9842fd428a068c5b66165e1f0bd6f8f81c1389a66a778cc3",
+      "path": "assets/artist-photos/member-momoland-jooe-2019-02-16-d86e1c6d8e.jpg",
+      "refs": [
+        "member-momoland-jooe"
+      ],
+      "result": "M",
+      "reason": "另一表演者身体及头发明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 240,
+      "sha256": "5d3aa78bf7b3c148d0a0ebe82ced2efeccbdf04e79513133c3f04b2687146f0c",
+      "path": "assets/artist-photos/member-momoland-jooe-5d3aa78bf7b3c1.webp",
+      "refs": [
+        "member-momoland-jooe"
+      ],
+      "result": "M",
+      "reason": "两侧成员肢体身体明显出现",
+      "appliedRefs": 1
+    },
+    {
+      "index": 241,
+      "sha256": "a447bf54479c41f1498641f9f63f511c6def0a8abeb6addaa40b8d9467aceb8f",
+      "path": "assets/artist-photos/member-momoland-jooe-a447bf54479c41.webp",
+      "refs": [
+        "member-momoland-jooe"
+      ],
+      "result": "C",
+      "reason": "主脸眼唇轮廓、独立发丝清晰",
+      "appliedRefs": 1
+    },
+    {
+      "index": 242,
+      "sha256": "b77645309f4de84917f0d843e58a9bad17a2cbb36a8ff6063f14516ab5dd103a",
+      "path": "assets/artist-photos/member-momoland-jooe-b77645309f4de8.webp",
+      "refs": [
+        "member-momoland-jooe"
+      ],
+      "result": "M",
+      "reason": "两侧其他成员身体明显同框",
+      "appliedRefs": 1
+    },
+    {
+      "index": 243,
+      "sha256": "25347172af5daa9b724d2ddc9ca9df7d4d9b42a40953ef73dda1d74c423c0cae",
+      "path": "assets/artist-photos/member-momoland-nancy-tl27-114572068-25347172.webp",
+      "refs": [
+        "member-momoland-nancy"
+      ],
+      "result": "U",
+      "reason": "眼睫和面部细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 244,
+      "sha256": "250c502a9cf521af1b6e7253ea68fa248a983e708d3561ea9348de858ba42c74",
+      "path": "assets/artist-photos/member-momoland-nayun-0410-250c502a.jpg",
+      "refs": [
+        "member-momoland-nayun"
+      ],
+      "result": "U",
+      "reason": "眼脸整体糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 245,
+      "sha256": "11169d05c569b2d4e026655017af39fad4325b19742274b156e23cbe0549ac8a",
+      "path": "assets/artist-photos/member-momoland-nayun-11169d05c569b2.webp",
+      "refs": [
+        "member-momoland-nayun"
+      ],
+      "result": "C",
+      "reason": "面部皮肤、眼睛反光及发丝细节保留",
+      "appliedRefs": 1
+    },
+    {
+      "index": 246,
+      "sha256": "5280824c2af29926358337a7776769008689e653ca0e794423f640823b24669a",
+      "path": "assets/artist-photos/member-momoland-nayun-5280824c2af299.webp",
+      "refs": [
+        "member-momoland-nayun"
+      ],
+      "result": "C",
+      "reason": "瞳孔反光、牙唇及发丝可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 247,
+      "sha256": "be064e13c371000159ab2a8754a2ded76458fd58013f0c5455ff3822971c074b",
+      "path": "assets/artist-photos/member-momoland-nayun-tl28-89008054-be064e13.webp",
+      "refs": [
+        "member-momoland-nayun"
+      ],
+      "result": "U",
+      "reason": "眉睫唇边缘明显失焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 248,
+      "sha256": "34620189c0242bbb69d72382cbcfa6eaf30a3593d8780a6fbf4fdbb5dd06fc07",
+      "path": "assets/artist-photos/member-monsta-x-hyungwon-tl27-147810145-34620189.webp",
+      "refs": [
+        "member-monsta-x-hyungwon"
+      ],
+      "result": "U",
+      "reason": "像素虽大但画面明显雾化和平滑",
+      "appliedRefs": 1
+    },
+    {
+      "index": 249,
+      "sha256": "c4952793f5c3aac708c217a26d9e862166e72f8deb46180b4e8f7105570275b2",
+      "path": "assets/artist-photos/member-monsta-x-hyungwon-tl27-185759124-c4952793.webp",
+      "refs": [
+        "member-monsta-x-hyungwon"
+      ],
+      "result": "U",
+      "reason": "眼部与眉发丝原图细节软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 250,
+      "sha256": "7cc9e8e65e79f981becb21dd01b23f005bab4a752773e9c53b649a9b19aab606",
+      "path": "assets/artist-photos/member-monsta-x-im-tl27-148108475-7cc9e8e6.webp",
+      "refs": [
+        "member-monsta-x-im"
+      ],
+      "result": "C",
+      "reason": "眼边与皮肤纹理、虹膜反光可分",
+      "appliedRefs": 1
+    },
+    {
+      "index": 251,
+      "sha256": "370fcf772e7868f93ef74ed4c81a554b00085e3a5c1d02bbbc021fd55a93ccfe",
+      "path": "assets/artist-photos/member-monsta-x-joohoney-commons-2015-11-25-370fcf77.jpg",
+      "refs": [
+        "member-monsta-x-joohoney"
+      ],
+      "result": "U",
+      "reason": "暗色发丝、眉眼边缘低清晰度",
+      "appliedRefs": 1
+    },
+    {
+      "index": 420,
+      "sha256": "f77cd9567a82cebf195fedae0ed0f35628bed9e8e172a5c220b22c2bdb6559b1",
+      "path": "assets/artist-photos/artist-4minute.jpg",
+      "refs": [
+        "artist-4minute"
+      ],
+      "result": "U",
+      "reason": "598×449全团远景每个脸有效像素过少",
+      "appliedRefs": 1
+    },
+    {
+      "index": 421,
+      "sha256": "8c0754461ce68d7f48a5bb81aa6b094d107ef73a8e2977dd438d2b044932ccd4",
+      "path": "assets/artist-photos/artist-aoa-cream-8c0754461ce68d.webp",
+      "refs": [
+        "artist-aoa-cream"
+      ],
+      "result": "C",
+      "reason": "三位完整成员同框，头发及眼唇细节可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 422,
+      "sha256": "c138bd47c0093076462b16a6737b9733003cce44e2b7a6ffb4bcf5867d8c5777",
+      "path": "assets/artist-photos/artist-aoa-cream-c138bd47c00930.webp",
+      "refs": [
+        "artist-aoa-cream"
+      ],
+      "result": "U",
+      "reason": "面部过曝，边缘细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 423,
+      "sha256": "325c13bf69e5509caa6beb41cb162ec499f906f98dfe3a3c2189c31f56dfc578",
+      "path": "assets/artist-photos/artist-aoa-cream-commons-2016-03-12-325c13bf.jpg",
+      "refs": [
+        "artist-aoa-cream"
+      ],
+      "result": "U",
+      "reason": "全团人脸在原图远处，未呈现足够细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 424,
+      "sha256": "6cb0e0f59fd937d5321d71c00d5933d61972f1697ee3fdefc6dec7dd3d20f68e",
+      "path": "assets/artist-photos/artist-aoa-cream-commons-2016-03-12-6cb0e0f5.jpg",
+      "refs": [
+        "artist-aoa-cream"
+      ],
+      "result": "X",
+      "reason": "原像素采样集中服装，未能确认每位成员的脸部细节",
+      "appliedRefs": 1
+    },
+    {
+      "index": 425,
+      "sha256": "e500e41e8874b8a85678c8296e3f221609616d731b06576bd3c114fc6bbaaaef",
+      "path": "assets/artist-photos/artist-aoa-cream-e500e41e8874b8.webp",
+      "refs": [
+        "artist-aoa-cream"
+      ],
+      "result": "U",
+      "reason": "原尺寸低且成员脸部细节偏软",
+      "appliedRefs": 1
+    },
+    {
+      "index": 426,
+      "sha256": "e5c81d8c0a6fb536be5ba0158c46431ba86ff44ced80eab1c24331ee8f558514",
+      "path": "assets/artist-photos/artist-astro-2017-06-02.jpg",
+      "refs": [
+        "artist-astro"
+      ],
+      "result": "M",
+      "reason": "ASTRO原六人，仅三位成员同框，非完整团图",
+      "appliedRefs": 1
+    },
+    {
+      "index": 427,
+      "sha256": "e7c39f2c3505fc577ecab68cc116c08a8ac49364bb3b8bcd36601fe8e44ebdcb",
+      "path": "assets/artist-photos/artist-astro-2017-10-21.jpg",
+      "refs": [
+        "artist-astro"
+      ],
+      "result": "M",
+      "reason": "ASTRO仅部分成员身体及侧脸出现",
+      "appliedRefs": 1
+    },
+    {
+      "index": 428,
+      "sha256": "cd0ac0886fd47ffa0ca5af39669ff5f4310bad0ff059fb3002f38f9cf397f69f",
+      "path": "assets/artist-photos/artist-astro-flickr-2016-07-31-29311686115.jpg",
+      "refs": [
+        "artist-astro"
+      ],
+      "result": "U",
+      "reason": "整团人物极远，脸部有效像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 429,
+      "sha256": "231b9ba7bcd8e4e6128f672fc6ee0519463d96c0ed1fdfb75eab4679f7df4674",
+      "path": "assets/artist-photos/artist-astro-tainan-231b9ba7bc.jpg",
+      "refs": [
+        "artist-astro"
+      ],
+      "result": "U",
+      "reason": "舞台远景下主角脸部均少量像素",
+      "appliedRefs": 1
+    },
+    {
+      "index": 430,
+      "sha256": "b771b69d11da2121d8ba55f37133abeae0b6519069bb2b804c6509d438b4d361",
+      "path": "assets/artist-photos/artist-astro-tainan-astro-press-2019-12-28-01.jpg",
+      "refs": [
+        "artist-astro"
+      ],
+      "result": "U",
+      "reason": "705×470多人合照，单个脸部像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 431,
+      "sha256": "97a6df62f3fda6f0c6e3bf4f9f0e9a09bb428d3659953905343ef330ec76d424",
+      "path": "assets/artist-photos/artist-astro-tainan-astro-press-2019-12-28-02.jpg",
+      "refs": [
+        "artist-astro"
+      ],
+      "result": "M",
+      "reason": "2020 ASTRO活动照片仅五位成员出镜，非当时六名完整团体照",
+      "appliedRefs": 1
+    },
+    {
+      "index": 432,
+      "sha256": "53e0233b3cabd36fe8d1eef9827e2f58e17e9118fc6aae1fbf0b153d47073522",
+      "path": "assets/artist-photos/artist-astro-tainan-astro-press-2019-12-28-03.jpg",
+      "refs": [
+        "artist-astro"
+      ],
+      "result": "M",
+      "reason": "ASTRO活动仅五位实际成员，海报不能补全团体",
+      "appliedRefs": 1
+    },
+    {
+      "index": 433,
+      "sha256": "5c7bd6b111723cbb09ea65436dac814363f1c2883abba5245baff88f8686c930",
+      "path": "assets/artist-photos/artist-bestie-flickr-2014-03-06-12986911493.jpg",
+      "refs": [
+        "artist-bestie"
+      ],
+      "result": "U",
+      "reason": "1022×321横幅多人远景，脸部有效像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 434,
+      "sha256": "3c3c3a9774fd9a1dd6b8c099441e185fceacc1cf59a2823fcfb8c0bdc1976d5f",
+      "path": "assets/artist-photos/artist-bestie-tl28-204732588-3c3c3a97.webp",
+      "refs": [
+        "artist-bestie"
+      ],
+      "result": "U",
+      "reason": "背光脸边缘软，主体细节不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 435,
+      "sha256": "9e21d8f04cc8233cc7853e5d4260e48ea1dc8f3cef61d3a56ad6ea06f7768894",
+      "path": "assets/artist-photos/artist-bestie-tl28-37301213-9e21d8f0.webp",
+      "refs": [
+        "artist-bestie"
+      ],
+      "result": "C",
+      "reason": "完整四人团体合照，原裁样脸部发丝及衣物质地细节可辨",
+      "appliedRefs": 1
+    },
+    {
+      "index": 436,
+      "sha256": "cefe896ddc82c44a41b90fd0211fd4de369bbb482aba1ac90a8508223da542a9",
+      "path": "assets/artist-photos/artist-bestie-tl28-38689316-cefe896d.webp",
+      "refs": [
+        "artist-bestie"
+      ],
+      "result": "X",
+      "reason": "原像素采样未覆盖成员脸部，不能认定高清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 437,
+      "sha256": "bf9d3847b1a3428e62de9967b206221a00279b2ee69ab280c720489004cbbed2",
+      "path": "assets/artist-photos/artist-bestie-tl28-38689672-bf9d3847.webp",
+      "refs": [
+        "artist-bestie"
+      ],
+      "result": "U",
+      "reason": "舞台强光令成员脸部细节欠缺",
+      "appliedRefs": 1
+    },
+    {
+      "index": 438,
+      "sha256": "73a426ff98992a49ddfa92ca03d32f2a27b8bf12cf7f8aed437135c9a2baa398",
+      "path": "assets/artist-photos/artist-blackpink-73a426ff98992a.webp",
+      "refs": [
+        "artist-blackpink"
+      ],
+      "result": "U",
+      "reason": "800×478，舞台多人脸部低有效像素",
+      "appliedRefs": 1
+    },
+    {
+      "index": 439,
+      "sha256": "5100035cc4f801daf7759946b3d9d68b6536786f551cffdb28288cade0cd48dc",
+      "path": "assets/artist-photos/artist-blackpink-tl28-145992904-5100035c.webp",
+      "refs": [
+        "artist-blackpink"
+      ],
+      "result": "U",
+      "reason": "演唱会人物轮廓失焦，脸部细节差",
+      "appliedRefs": 1
+    },
+    {
+      "index": 440,
+      "sha256": "92340e1613a76aec6e574fd75e059b3ee8b0fd49a5d1c60d74a5e5c282f96e80",
+      "path": "assets/artist-photos/artist-blackpink-tl28-151652799-92340e16.webp",
+      "refs": [
+        "artist-blackpink"
+      ],
+      "result": "U",
+      "reason": "红毯现场明显视频压缩和软焦",
+      "appliedRefs": 1
+    },
+    {
+      "index": 441,
+      "sha256": "6fb61ea0363f986846c291c78e229adc7186eb56a5eaf368e87b21f0db745b67",
+      "path": "assets/artist-photos/artist-btob-tl27-125081053-6fb61ea0.webp",
+      "refs": [
+        "artist-btob"
+      ],
+      "result": "U",
+      "reason": "视频截图成员脸部糊化",
+      "appliedRefs": 1
+    },
+    {
+      "index": 442,
+      "sha256": "194560c1f2664dcfeefb65e0c6e3276f33921ea36fe1324b385477d8d28c8d8e",
+      "path": "assets/artist-photos/artist-bts-194560c1f2664d.webp",
+      "refs": [
+        "artist-bts"
+      ],
+      "result": "U",
+      "reason": "800×533多成员场景，有效脸部像素偏少",
+      "appliedRefs": 1
+    },
+    {
+      "index": 443,
+      "sha256": "254c79efcfaf5ac5208a14baab3e3276b8ef54600980ec37a119773dbffec19a",
+      "path": "assets/artist-photos/artist-bts-254c79efcfaf5a.webp",
+      "refs": [
+        "artist-bts"
+      ],
+      "result": "U",
+      "reason": "横幅脸部细节明显软且偏小",
+      "appliedRefs": 1
+    },
+    {
+      "index": 444,
+      "sha256": "7f51bf9a6c876940d75241472ce608c19ed9fbb195b8e3870ae6667f18c143ee",
+      "path": "assets/artist-photos/artist-bts-7f51bf9a6c8769.webp",
+      "refs": [
+        "artist-bts"
+      ],
+      "result": "U",
+      "reason": "舞台雾状与失焦，整体不清",
+      "appliedRefs": 1
+    },
+    {
+      "index": 445,
+      "sha256": "c2d4dd27e19bcb444e2fbd789919352fd3fff9f5e3c9f3f7c583f5bf5f1c9273",
+      "path": "assets/artist-photos/artist-bts-c2d4dd27e19bcb.webp",
+      "refs": [
+        "artist-bts"
+      ],
+      "result": "U",
+      "reason": "800×410，多人脸部像素不足",
+      "appliedRefs": 1
+    },
+    {
+      "index": 446,
+      "sha256": "f81484d213b8f44f9adbeac8b829d806266bdc5b6a83f1f75b529af334be29e5",
+      "path": "assets/artist-photos/artist-bts-f81484d213b8f4.webp",
+      "refs": [
+        "artist-bts"
+      ],
+      "result": "U",
+      "reason": "视频帧明暗不均且多人脸部细节偏少",
+      "appliedRefs": 1
+    },
+    {
+      "index": 447,
+      "sha256": "2be01d4c053b1699078a8e2d8b9fc5fa491d8113b63f06571d5a69cd59a9c154",
+      "path": "assets/artist-photos/artist-bts-wh-20220531-2be01d4c.jpg",
+      "refs": [
+        "artist-bts"
+      ],
+      "result": "M",
+      "reason": "政要与团员多人背面同框，非完整艺人正脸团图",
+      "appliedRefs": 1
+    },
+    {
+      "index": 448,
+      "sha256": "46653445dfab21efaba66836e2595acfae6c907161ea1186f26382bd419d54db",
+      "path": "assets/artist-photos/artist-bts-whitehouse-52245270496.jpg",
+      "refs": [
+        "artist-bts"
+      ],
+      "result": "M",
+      "reason": "多人新闻现场，非单一团体标准图库",
+      "appliedRefs": 1
+    },
+    {
+      "index": 449,
+      "sha256": "d83a50ee0b54a60ccf06fa2eff48887d29f4cddb5da79bc63fa10b279e3a719e",
+      "path": "assets/artist-photos/artist-bts-whitehouse-52245554579.jpg",
+      "refs": [
+        "artist-bts"
+      ],
+      "result": "M",
+      "reason": "其他人物居中，许多团员遮挡，属活动场景图",
+      "appliedRefs": 1
+    },
+    {
+      "id": "artist-btob",
+      "source": "https://commons.wikimedia.org/wiki/File:BtoB_logo.svg",
+      "path": "assets/group-logos/artist-btob-ac8f95c1e802.svg",
+      "sha256": "ac8f95c1e802bd9cbfa83a1396e1c94f0b59fc0e89f691cd642db06223170f1e",
+      "result": "Commons original archive vector only, official design attribution but original official master bytes unproven, no embedded raster or script"
+    },
+    {
+      "id": "artist-twice",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_TWICE.svg",
+      "path": "assets/group-logos/artist-twice-efe144285777.svg",
+      "sha256": "efe144285777f38736e96fced3d09cf65a285bb23058c4e0802909ef69cd860f",
+      "result": "Commons original archive vector only, official design attribution but original official master bytes unproven, no embedded raster or script"
+    },
+    {
+      "id": "artist-monsta-x",
+      "source": "https://commons.wikimedia.org/wiki/File:Monsta_X_logo.svg",
+      "path": "assets/group-logos/artist-monsta-x-ce0af1f7dd26.svg",
+      "sha256": "ce0af1f7dd267dabef5abb8d30b759ba1df57ffef70572e22e664fe6e235c4db",
+      "result": "Commons original archive vector only, official design attribution but original official master bytes unproven, no embedded raster or script"
+    },
+    {
+      "id": "member-alice-yukyung",
+      "source": "https://commons.wikimedia.org/wiki/File:170716_%EC%97%98%EB%A6%AC%EC%8A%A4_%EC%9C%A0%EA%B2%BD_%EA%B0%95%EB%82%A8_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_by_SinC_%281%29.jpg",
+      "path": "assets/artist-photos/member-alice-yukyung-commons-2017-07-16-72b32fe0.jpg",
+      "sha256": "72b32fe04c977954294125f76e3539ac9547503b08db98e5113d22fdea40eb0d",
+      "result": "clear CC BY 4.0 author reviewed original portrait"
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "id": "artist-exo",
+      "source": "https://commons.wikimedia.org/wiki/File:EXO_performing_in_Sydney_at_KCON_Australia_2017.png",
+      "sha256": "2313254d8c1141cb061e4f0a4bb349c0c0145dc3dc633accdb54f88e151cff5f",
+      "reason": "实际下载并目审，人物在舞台远端且部分位置缺少成员，画面主体有效面部像素太少，不导入高清团图。"
+    }
+  ]
+}

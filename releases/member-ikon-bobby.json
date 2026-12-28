@@ -456,10 +456,10 @@
       "full": false,
       "editionNote": "Spotify READY 18/18，只录实际个人或合作曲位，不作为完整团体专辑；",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "ed89f2df4904b4f121802",
+        "artist": "source-edition-f94eb1b8526359",
+        "routeId": "e91381be0b51d9629664f",
         "title": "2016 iKON iKONCERT SHOWTIME TOUR IN SEOUL LIVE",
-        "source": "https://music.apple.com/us/album/2016-ikon-ikoncert-showtime-tour-in-seoul-live/1316396036?uo=4",
+        "source": "https://open.spotify.com/album/4Cst21B3XpPcNqhaomRVG1",
         "catalogCount": 18
       },
       "routeId": "e5a8bd832dbf5919b99d5",
@@ -491,7 +491,20 @@
         "w": 640,
         "h": 640,
         "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。"
-      }
+      },
+      "alternateFullEditionLinks": [
+        {
+          "artist": "ikon",
+          "routeId": "ed89f2df4904b4f121802",
+          "title": "2016 iKON iKONCERT SHOWTIME TOUR IN SEOUL LIVE",
+          "source": "https://music.apple.com/us/album/2016-ikon-ikoncert-showtime-tour-in-seoul-live/1316396036?uo=4",
+          "catalogCount": 18,
+          "date": "2016-05-04",
+          "sameEditionVerified": false,
+          "sourceRelation": "alternate-provider",
+          "note": "Apple独立发行目录，精确有序18曲与Spotify数字目录同名相合，但Apple两碟10+8、Spotify未发实体盘号。保留独立源链接及既有曲位。"
+        }
+      ]
     },
     {
       "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN (Live)",
@@ -2911,6 +2924,669 @@
         "note": "同一来源完整母版；只列实际参与曲位。"
       },
       "routeId": "ecd00544007a9c08cf88f"
+    },
+    {
+      "title": "WELCOME BACK -COMPLETE EDITION-",
+      "type": "album",
+      "date": "2015-12-24",
+      "credit": "iKON",
+      "source": "https://music.apple.com/jp/album/welcome-back-complete-edition/1093704231",
+      "catalogCount": 36,
+      "catalogCountSource": "https://music.apple.com/jp/album/welcome-back-complete-edition/1093704231",
+      "typeSource": "https://music.apple.com/jp/album/welcome-back-complete-edition/1093704231",
+      "identitySource": "https://itunes.apple.com/lookup?id=1093704231&entity=song&country=jp",
+      "full": false,
+      "editionNote": "该发行母版及全部音频曲位已按来源核实；本个人参与视图仅列本人明确具名参与或独唱的曲位，不将团体全版归为个人独立发行。实际发行版本、原署名与曲序保留。",
+      "fullEditionLink": {
+        "artist": "ikon",
+        "routeId": "ea978dc6fb1642d2d744e",
+        "title": "WELCOME BACK -COMPLETE EDITION-",
+        "source": "https://music.apple.com/jp/album/welcome-back-complete-edition/1093704231",
+        "catalogCount": 36
+      },
+      "routeId": "e20e96f898c8b331a162d",
+      "tracks": [
+        {
+          "title": "ANTHEM REMIX (CHOICE37 Ver.) -JP Ver.- / B.I&BOBBY",
+          "credit": "iKON",
+          "url": "https://music.apple.com/jp/song/1093704408",
+          "disc": 1,
+          "number": 5,
+          "trackId": 1093704408,
+          "routeId": "t373b187349954b97fb7d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/1093704408",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
+          },
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际具名参与",
+              "source": "https://itunes.apple.com/lookup?id=1093704231&entity=song&country=jp",
+              "identitySource": "https://itunes.apple.com/lookup?id=1093704231&entity=song&country=jp"
+            }
+          ]
+        },
+        {
+          "title": "ANTHEM REMIX (CHOICE37 Ver.) / B.I&BOBBY",
+          "credit": "iKON",
+          "url": "https://music.apple.com/jp/song/1093704492",
+          "disc": 2,
+          "number": 5,
+          "trackId": 1093704492,
+          "routeId": "t81710b2ddc3acf2248d0",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际具名参与",
+              "source": "https://itunes.apple.com/lookup?id=1093704231&entity=song&country=jp",
+              "identitySource": "https://itunes.apple.com/lookup?id=1093704231&entity=song&country=jp"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/49/9d/a4/499da4f4-b5f4-09f6-83ff-24b6cf1c68b2/AVCY-58380.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/welcome-back-complete-edition/1093704231",
+        "w": 600,
+        "h": 600,
+        "title": "WELCOME BACK -COMPLETE EDITION-",
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "rights": {
+        "name": "℗ 2016 AVEX MUSIC CREATIVE INC.",
+        "source": "https://music.apple.com/jp/album/welcome-back-complete-edition/1093704231"
+      }
+    },
+    {
+      "title": "WELCOME BACK",
+      "type": "album",
+      "date": "2016-01-13",
+      "credit": "iKON",
+      "source": "https://music.apple.com/jp/album/welcome-back/1068882600",
+      "catalogCount": 25,
+      "catalogCountSource": "https://music.apple.com/jp/album/welcome-back/1068882600",
+      "typeSource": "https://music.apple.com/jp/album/welcome-back/1068882600",
+      "identitySource": "https://itunes.apple.com/lookup?id=1068882600&entity=song&country=jp",
+      "full": false,
+      "editionNote": "该发行母版及全部音频曲位已按来源核实；本个人参与视图仅列本人明确具名参与或独唱的曲位，不将团体全版归为个人独立发行。实际发行版本、原署名与曲序保留。",
+      "fullEditionLink": {
+        "artist": "ikon",
+        "routeId": "e9c12b6f31f384c051ec7",
+        "title": "WELCOME BACK",
+        "source": "https://music.apple.com/jp/album/welcome-back/1068882600",
+        "catalogCount": 25
+      },
+      "routeId": "e6a532eb0cc83c68f6051",
+      "tracks": [
+        {
+          "title": "ANTHEM / B.I&BOBBY (JP version)",
+          "credit": "iKON",
+          "url": "https://music.apple.com/jp/song/1068883678",
+          "disc": 1,
+          "number": 8,
+          "trackId": 1068883678,
+          "routeId": "t713fce93a872648128ce",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/1068883678",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
+          },
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际具名参与",
+              "source": "https://itunes.apple.com/lookup?id=1068882600&entity=song&country=jp",
+              "identitySource": "https://itunes.apple.com/lookup?id=1068882600&entity=song&country=jp"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/26/66/2c/26662ce0-8d9e-9f6f-0f04-087beae281d7/AVCY-58324.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/welcome-back/1068882600",
+        "w": 600,
+        "h": 600,
+        "title": "WELCOME BACK",
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "rights": {
+        "name": "℗ 2016 AVEX MUSIC CREATIVE INC.",
+        "source": "https://music.apple.com/jp/album/welcome-back/1068882600"
+      }
+    },
+    {
+      "title": "iKON JAPAN TOUR 2016 (Live)",
+      "type": "live",
+      "date": "2017-02-01",
+      "credit": "iKON",
+      "source": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
+      "catalogCount": 22,
+      "catalogCountSource": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
+      "typeSource": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
+      "identitySource": "https://itunes.apple.com/lookup?id=1196133092&entity=song&country=us",
+      "full": false,
+      "editionNote": "该发行母版及全部音频曲位已按来源核实；本个人参与视图仅列本人明确具名参与或独唱的曲位，不将团体全版归为个人独立发行。实际发行版本、原署名与曲序保留。",
+      "fullEditionLink": {
+        "artist": "ikon",
+        "routeId": "eec7ec2365839d0073e3a",
+        "title": "iKON JAPAN TOUR 2016 (Live)",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
+        "catalogCount": 22
+      },
+      "routeId": "ed896651ef47f795ab59f",
+      "tracks": [
+        {
+          "title": "HOLUP! (iKON JAPAN TOUR 2016) [Live]",
+          "disc": 1,
+          "number": 7,
+          "credit": "BOBBY (from iKON)",
+          "url": "https://music.apple.com/us/album/holup-ikon-japan-tour-2016-live/1196133092?i=1196133110&uo=4",
+          "routeId": "t5212234260c6e4ea8f82",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际独唱",
+              "source": "https://itunes.apple.com/lookup?id=1196133092&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1196133092&entity=song&country=us"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/10/ac/ba10ac1c-2ef7-55ec-572c-eb3770138472/ANTCD-21284.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "iKON JAPAN TOUR 2016 (Live)"
+      },
+      "rights": {
+        "name": "℗ 2017 AVEX MUSIC CREATIVE INC.",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4"
+      }
+    },
+    {
+      "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)",
+      "type": "live",
+      "date": "2018-03-07",
+      "credit": "iKON",
+      "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
+      "catalogCount": 19,
+      "catalogCountSource": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
+      "typeSource": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
+      "identitySource": "https://itunes.apple.com/lookup?id=1351252132&entity=song&country=us",
+      "full": false,
+      "editionNote": "该发行母版及全部音频曲位已按来源核实；本个人参与视图仅列本人明确具名参与或独唱的曲位，不将团体全版归为个人独立发行。实际发行版本、原署名与曲序保留。",
+      "fullEditionLink": {
+        "artist": "ikon",
+        "routeId": "e9ac19f6507e82ea83b46",
+        "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)",
+        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
+        "catalogCount": 19
+      },
+      "routeId": "ea121b7d620892d5f58ff",
+      "tracks": [
+        {
+          "title": "HOLUP! REMIX (iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS) [JP version] [Live]",
+          "disc": 1,
+          "number": 7,
+          "credit": "BOBBY (from iKON)",
+          "url": "https://music.apple.com/us/album/holup-remix-ikon-japan-dome-tour-2017-additional-shows/1351252132?i=1351252578&uo=4",
+          "routeId": "tff0ab458f01a537a25b4",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/holup-remix-ikon-japan-dome-tour-2017-additional-shows/1351252132?i=1351252578&uo=4",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
+          },
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际独唱",
+              "source": "https://itunes.apple.com/lookup?id=1351252132&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1351252132&entity=song&country=us"
+            }
+          ]
+        },
+        {
+          "title": "RUNAWAY (iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS) [JP version] [Live]",
+          "disc": 1,
+          "number": 9,
+          "credit": "BOBBY (from iKON)",
+          "url": "https://music.apple.com/us/album/runaway-ikon-japan-dome-tour-2017-additional-shows/1351252132?i=1351252580&uo=4",
+          "routeId": "t844f8db072c6f62efd7d",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/us/album/runaway-ikon-japan-dome-tour-2017-additional-shows/1351252132?i=1351252580&uo=4",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
+          },
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际独唱",
+              "source": "https://itunes.apple.com/lookup?id=1351252132&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1351252132&entity=song&country=us"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/38/ba/e2/38bae253-98e1-9686-48c3-9a81f7127373/AVBY-58612.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)"
+      },
+      "rights": {
+        "name": "℗ 2018 AVEX ENTERTAINMENT INC.",
+        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4"
+      }
+    },
+    {
+      "title": "「iKON JAPAN TOUR 2018」KYOCERA DOME OSAKA SET LIST",
+      "type": "compilation",
+      "date": "2018-12-25",
+      "credit": "iKON",
+      "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018-kyocera-dome-osaka-set-list/1448990878",
+      "catalogCount": 19,
+      "catalogCountSource": "https://music.apple.com/jp/album/ikon-japan-tour-2018-kyocera-dome-osaka-set-list/1448990878",
+      "typeSource": "https://music.apple.com/jp/album/ikon-japan-tour-2018-kyocera-dome-osaka-set-list/1448990878",
+      "identitySource": "https://itunes.apple.com/lookup?id=1448990878&entity=song&country=jp",
+      "full": false,
+      "editionNote": "该发行母版及全部音频曲位已按来源核实；本个人参与视图仅列本人明确具名参与或独唱的曲位，不将团体全版归为个人独立发行。实际发行版本、原署名与曲序保留。 本母版为演出曲目整理的原版录音集合，并非同一场现场录音。",
+      "fullEditionLink": {
+        "artist": "ikon",
+        "routeId": "e614e47f385f425f9fe9b",
+        "title": "「iKON JAPAN TOUR 2018」KYOCERA DOME OSAKA SET LIST",
+        "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018-kyocera-dome-osaka-set-list/1448990878",
+        "catalogCount": 19
+      },
+      "routeId": "e5db4629dbf94435d8293",
+      "tracks": [
+        {
+          "title": "HOLUP!",
+          "credit": "BOBBY (from iKON)",
+          "url": "https://music.apple.com/jp/song/1448990886",
+          "disc": 1,
+          "number": 8,
+          "trackId": 1448990886,
+          "routeId": "teb8a9c46d79c8da5b282",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际独唱",
+              "source": "https://itunes.apple.com/lookup?id=1448990878&entity=song&country=jp",
+              "identitySource": "https://itunes.apple.com/lookup?id=1448990878&entity=song&country=jp"
+            }
+          ]
+        },
+        {
+          "title": "ANTHEM REMIX (CHOICE37 Ver.) / B.I&BOBBY -JP Ver.-",
+          "credit": "iKON",
+          "url": "https://music.apple.com/jp/song/1448990887",
+          "disc": 1,
+          "number": 9,
+          "trackId": 1448990887,
+          "routeId": "t38561211586b31fae957",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/1448990887",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
+          },
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际具名参与",
+              "source": "https://itunes.apple.com/lookup?id=1448990878&entity=song&country=jp",
+              "identitySource": "https://itunes.apple.com/lookup?id=1448990878&entity=song&country=jp"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/28/a9/ec/28a9ec99-c7ae-ee3f-25f6-2f8b71810c54/ANTCD-30445.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018-kyocera-dome-osaka-set-list/1448990878",
+        "w": 600,
+        "h": 600,
+        "title": "「iKON JAPAN TOUR 2018」KYOCERA DOME OSAKA SET LIST",
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "rights": {
+        "name": "℗ 2018 AVEX ENTERTAINMENT INC.",
+        "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018-kyocera-dome-osaka-set-list/1448990878"
+      }
+    },
+    {
+      "title": "iKON JAPAN TOUR 2018",
+      "type": "live",
+      "date": "2019-03-20",
+      "credit": "iKON",
+      "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035",
+      "catalogCount": 19,
+      "catalogCountSource": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035",
+      "typeSource": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035",
+      "identitySource": "https://itunes.apple.com/lookup?id=1455717035&entity=song&country=jp",
+      "full": false,
+      "editionNote": "该发行母版及全部音频曲位已按来源核实；本个人参与视图仅列本人明确具名参与或独唱的曲位，不将团体全版归为个人独立发行。实际发行版本、原署名与曲序保留。",
+      "fullEditionLink": {
+        "artist": "ikon",
+        "routeId": "e6906414fc282ac40ab30",
+        "title": "iKON JAPAN TOUR 2018",
+        "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035",
+        "catalogCount": 19
+      },
+      "routeId": "e896b3d51a36b9454bc6d",
+      "tracks": [
+        {
+          "title": "HOLUP! -JP Ver.- (iKON JAPAN TOUR 2018)",
+          "credit": "BOBBY (from iKON)",
+          "url": "https://music.apple.com/jp/song/1455717043",
+          "disc": 1,
+          "number": 8,
+          "trackId": 1455717043,
+          "routeId": "tc7e4e398665f86612a58",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/1455717043",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
+          },
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际独唱",
+              "source": "https://itunes.apple.com/lookup?id=1455717035&entity=song&country=jp",
+              "identitySource": "https://itunes.apple.com/lookup?id=1455717035&entity=song&country=jp"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e9/ff/55/e9ff5514-3258-d83f-442d-3d38a324baa1/AVBY-58894.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035",
+        "w": 600,
+        "h": 600,
+        "title": "iKON JAPAN TOUR 2018",
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "rights": {
+        "name": "℗ 2019 AVEX ENTERTAINMENT INC.",
+        "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035"
+      }
+    },
+    {
+      "title": "iKON JAPAN TOUR 2019",
+      "type": "album",
+      "date": "2019-12-04",
+      "credit": "iKON",
+      "source": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",
+      "catalogCount": 27,
+      "catalogCountSource": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",
+      "typeSource": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",
+      "identitySource": "https://itunes.apple.com/lookup?id=1488716839&entity=song&country=us",
+      "full": false,
+      "editionNote": "该发行母版及全部音频曲位已按来源核实；本个人参与视图仅列本人明确具名参与或独唱的曲位，不将团体全版归为个人独立发行。实际发行版本、原署名与曲序保留。",
+      "fullEditionLink": {
+        "artist": "ikon",
+        "routeId": "e5024a34332dc2c2917d2",
+        "title": "iKON JAPAN TOUR 2019",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",
+        "catalogCount": 27
+      },
+      "routeId": "e561581a41ef329c3d289",
+      "tracks": [
+        {
+          "title": "Up (KR Ver.) / Bobby [iKON Japan Tour 2019 at Makuhari Messe 2019.9.8]",
+          "disc": 1,
+          "number": 8,
+          "credit": "iKON",
+          "url": "https://music.apple.com/us/album/up-kr-ver-bobby-ikon-japan-tour-2019-at-makuhari-messe-2019-9-8/1488716839?i=1488716849&uo=4",
+          "routeId": "tdb19ba77ac8d4debc3ef",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际独唱",
+              "source": "https://itunes.apple.com/lookup?id=1488716839&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1488716839&entity=song&country=us"
+            }
+          ]
+        },
+        {
+          "title": "Firework (KR Ver.) / Dk & Bobby [iKON Japan Tour 2019 at Makuhari Messe 2019.9.8]",
+          "disc": 1,
+          "number": 9,
+          "credit": "iKON",
+          "url": "https://music.apple.com/us/album/firework-kr-ver-dk-bobby-ikon-japan-tour-2019-at-makuhari/1488716839?i=1488716854&uo=4",
+          "routeId": "ta1637da7bf0a8024e4c0",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际具名参与",
+              "source": "https://itunes.apple.com/lookup?id=1488716839&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1488716839&entity=song&country=us"
+            }
+          ]
+        },
+        {
+          "title": "SUrF (KR Ver.) / Dk & Bobby [iKON Japan Tour 2019 at Makuhari Messe 2019.9.8]",
+          "disc": 1,
+          "number": 10,
+          "credit": "iKON",
+          "url": "https://music.apple.com/us/album/surf-kr-ver-dk-bobby-ikon-japan-tour-2019-at-makuhari/1488716839?i=1488716976&uo=4",
+          "routeId": "tc0a3ee101e55193a15f0",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际具名参与",
+              "source": "https://itunes.apple.com/lookup?id=1488716839&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1488716839&entity=song&country=us"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c3/99/68/c3996866-632a-8528-acd9-9c3f59080eb7/ANTCD-A0000000698.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "iKON JAPAN TOUR 2019"
+      },
+      "rights": {
+        "name": "℗ 2019 AVEX ENTERTAINMENT INC.",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4"
+      }
+    },
+    {
+      "title": "iKON YEAR END LIVE 2019 (Live)",
+      "type": "live",
+      "date": "2021-12-24",
+      "credit": "iKON",
+      "source": "https://music.apple.com/us/album/ikon-year-end-live-2019-live/1595525158?uo=4",
+      "catalogCount": 20,
+      "catalogCountSource": "https://music.apple.com/us/album/ikon-year-end-live-2019-live/1595525158?uo=4",
+      "typeSource": "https://music.apple.com/us/album/ikon-year-end-live-2019-live/1595525158?uo=4",
+      "identitySource": "https://itunes.apple.com/lookup?id=1595525158&entity=song&country=us",
+      "full": false,
+      "editionNote": "该发行母版及全部音频曲位已按来源核实；本个人参与视图仅列本人明确具名参与或独唱的曲位，不将团体全版归为个人独立发行。实际发行版本、原署名与曲序保留。",
+      "fullEditionLink": {
+        "artist": "ikon",
+        "routeId": "e9e8f86215f6d9d681062",
+        "title": "iKON YEAR END LIVE 2019 (Live)",
+        "source": "https://music.apple.com/us/album/ikon-year-end-live-2019-live/1595525158?uo=4",
+        "catalogCount": 20
+      },
+      "routeId": "ef0376e1db828320b7be6",
+      "tracks": [
+        {
+          "title": "IN LOVE (KR Ver.) / BOBBY (Live)",
+          "disc": 1,
+          "number": 8,
+          "credit": "iKON",
+          "url": "https://music.apple.com/us/album/in-love-kr-ver-bobby-live/1595525158?i=1595525256&uo=4",
+          "routeId": "t3f0821bfb3319e50da17",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际独唱",
+              "source": "https://itunes.apple.com/lookup?id=1595525158&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1595525158&entity=song&country=us"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2e/67/9a/2e679afc-c3fc-ec0f-8469-77d8b34956d6/ANTCD-A0000005819.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/ikon-year-end-live-2019-live/1595525158?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "iKON YEAR END LIVE 2019 (Live)",
+        "sha256": "d408e14a569572481d65c7c71a026f46176e0e277f33e69099029ce70701f877",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d408e14a569572481d65c7c71a026f46176e0e277f33e69099029ce70701f877",
+          "verdict": "clear",
+          "reason": "图案红绿直边、碎点与字体轮廓清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      },
+      "rights": {
+        "name": "℗ 2021 AVEX ENTERTAINMENT INC.",
+        "source": "https://music.apple.com/us/album/ikon-year-end-live-2019-live/1595525158?uo=4"
+      }
+    },
+    {
+      "title": "iKON JAPAN TOUR 2022 [FLASHBACK] (Live)",
+      "type": "live",
+      "date": "2022-10-26",
+      "credit": "iKON",
+      "source": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-live/1648503875?uo=4",
+      "catalogCount": 29,
+      "catalogCountSource": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-live/1648503875?uo=4",
+      "typeSource": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-live/1648503875?uo=4",
+      "identitySource": "https://itunes.apple.com/lookup?id=1648503875&entity=song&country=us",
+      "full": false,
+      "editionNote": "该发行母版及全部音频曲位已按来源核实；本个人参与视图仅列本人明确具名参与或独唱的曲位，不将团体全版归为个人独立发行。实际发行版本、原署名与曲序保留。",
+      "fullEditionLink": {
+        "artist": "ikon",
+        "routeId": "e8beb4d5c28b04cb3d9ff",
+        "title": "iKON JAPAN TOUR 2022 [FLASHBACK] (Live)",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-live/1648503875?uo=4",
+        "catalogCount": 29
+      },
+      "routeId": "e2196a212b3e162015e6f",
+      "tracks": [
+        {
+          "title": "HeartBROKEN PlaYBoY (Live)",
+          "disc": 1,
+          "number": 13,
+          "credit": "BOBBY (from iKON)",
+          "url": "https://music.apple.com/us/album/heartbroken-playboy-live/1648503875?i=1648504459&uo=4",
+          "routeId": "t66f934ea519290f540d9",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际独唱",
+              "source": "https://itunes.apple.com/lookup?id=1648503875&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1648503875&entity=song&country=us"
+            }
+          ]
+        },
+        {
+          "title": "DeViL (Live)",
+          "disc": 1,
+          "number": 14,
+          "credit": "BOBBY (from iKON)",
+          "url": "https://music.apple.com/us/album/devil-live/1648503875?i=1648504460&uo=4",
+          "routeId": "tbc6d5cc38de95766938f",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际独唱",
+              "source": "https://itunes.apple.com/lookup?id=1648503875&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1648503875&entity=song&country=us"
+            }
+          ]
+        },
+        {
+          "title": "GIP EUN BAM (Live)",
+          "disc": 1,
+          "number": 15,
+          "credit": "Bobby June",
+          "url": "https://music.apple.com/us/album/gip-eun-bam-live/1648503875?i=1648504461&uo=4",
+          "routeId": "te09c32f3202fbde7af84",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际具名参与",
+              "source": "https://itunes.apple.com/lookup?id=1648503875&entity=song&country=us",
+              "identitySource": "https://itunes.apple.com/lookup?id=1648503875&entity=song&country=us"
+            }
+          ]
+        }
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ae/91/cd/ae91cd0b-902a-d74e-0717-6482aa6b95e7/ANTCD-A0000008509.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-live/1648503875?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "iKON JAPAN TOUR 2022 [FLASHBACK] (Live)",
+        "sha256": "bc78e6b4d636674dafef25bd4397ea2ed95bf471d668b3aa503e1a4fb069944c",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bc78e6b4d636674dafef25bd4397ea2ed95bf471d668b3aa503e1a4fb069944c",
+          "verdict": "clear",
+          "reason": "剪影人物边界、舞台灯光及文字细边清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      },
+      "rights": {
+        "name": "℗ 2022 AVEX ENTERTAINMENT INC.",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-live/1648503875?uo=4"
+      }
     }
   ],
   "routeHistory": []
