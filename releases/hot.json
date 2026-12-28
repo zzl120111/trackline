@@ -433,7 +433,12 @@
           "version": "现场录音",
           "routeId": "t7896982e81c0a21c0052",
           "url": "https://music.bugs.co.kr/track/85567",
-          "directUrlSource": "https://music.bugs.co.kr/album/5287"
+          "directUrlSource": "https://music.bugs.co.kr/album/5287",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.bugs.co.kr/track/85567",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         },
         {
           "title": "3집 모음",
@@ -846,7 +851,18 @@
           "number": 1,
           "url": "https://open.spotify.com/track/4dSycqdWPI5zIGzjBcXwsO",
           "version": "伴奏",
-          "routeId": "t5326ef2c880e9dd8930b"
+          "routeId": "t5326ef2c880e9dd8930b",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4dSycqdWPI5zIGzjBcXwsO",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4dSycqdWPI5zIGzjBcXwsO",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         },
         {
           "title": "OP.T (Operation Takeover)",
@@ -911,7 +927,18 @@
           "number": 9,
           "url": "https://open.spotify.com/track/0lZLCe2XLHY1xILOhmnI3B",
           "version": "伴奏",
-          "routeId": "tb6a776823653da60d542"
+          "routeId": "tb6a776823653da60d542",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0lZLCe2XLHY1xILOhmnI3B",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0lZLCe2XLHY1xILOhmnI3B",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         },
         {
           "title": "THE BEST - Instrumental",
@@ -920,7 +947,18 @@
           "number": 10,
           "url": "https://open.spotify.com/track/3rOLTLddEdtQpvGkZhgENF",
           "version": "伴奏",
-          "routeId": "td8e9e287442bb07dd37b"
+          "routeId": "td8e9e287442bb07dd37b",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3rOLTLddEdtQpvGkZhgENF",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3rOLTLddEdtQpvGkZhgENF",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "spotifySource": "https://open.spotify.com/album/73PXsDhLv6RV01AyVN8Ymx",

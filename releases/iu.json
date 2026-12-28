@@ -62,6 +62,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/lost-child-instrumental/1561311534?i=1561311541&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/lost-child-instrumental/1561311534?i=1561311541&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -215,6 +220,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/boo-instrumental/343278916?i=343278985&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/boo-instrumental/343278916?i=343278985&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         },
         {
@@ -229,6 +239,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/pitiful-instrumental/343278916?i=343279014&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/pitiful-instrumental/343278916?i=343279014&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -304,7 +319,16 @@
         }
       ],
       "editionNote": "母版20曲；IU #7/11，#6同名是艺人예송，不误纳。",
-      "routeId": "e95c308c109abc298c2da"
+      "routeId": "e95c308c109abc298c2da",
+      "alternateFullEditionEvidence": {
+        "routeId": "ecfdfccf4dfed19476807",
+        "title": "선덕여왕 OST",
+        "source": "https://www.melon.com/album/music.htm?albumId=661851",
+        "catalogCount": 20,
+        "artist": "source-edition-15573c23bedb49",
+        "sameEditionVerified": false,
+        "note": "Melon官方2009-09-14完整20曲，#7/#11题名及IU署名与原Bugs参与位一致，不宣称跨平台同ID。"
+      }
     },
     {
       "title": "IU...IM",
@@ -366,6 +390,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/taking-a-train-instrumental/340375473?i=340375505&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/taking-a-train-instrumental/340375473?i=340375505&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         },
         {
@@ -380,6 +409,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/tear-drops-in-the-morning-instrumental/340375473?i=340375506&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/tear-drops-in-the-morning-instrumental/340375473?i=340375506&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -429,6 +463,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/first-love-instrumental/351521757?i=351521771&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/first-love-instrumental/351521757?i=351521771&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -461,15 +500,20 @@
         {
           "title": "Fifth Finger",
           "credit": "IU",
-          "url": "https://music.apple.com/us/album/fifth-finger/381663972?i=381663993&uo=4",
+          "url": "https://open.spotify.com/track/1JXHeigG8lkzqYWeqxetje",
           "disc": 1,
           "number": 1,
-          "routeId": "t304743919ecf4e771d70"
+          "routeId": "t304743919ecf4e771d70",
+          "trackSourceEvidence": "https://open.spotify.com/album/087Qz67n7iBagSgjWa3qvY",
+          "sourceLinkNote": "同艺人、确定版本两曲、完整有序Spotify READY目录及原Apple两曲位置和题名确认同录音版本，保留原来源发行日和ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/fifth-finger/381663972?i=381663993&uo=4"
+          ]
         },
         {
           "title": "Fifth Finger (Instrumental)",
           "credit": "IU",
-          "url": "https://music.apple.com/us/album/fifth-finger-instrumental/381663972?i=381664094&uo=4",
+          "url": "https://open.spotify.com/track/0odeJbfDBzeAcuLzbLmQEw",
           "disc": 1,
           "number": 2,
           "routeId": "tbac07b4751d62e51ab79",
@@ -478,6 +522,16 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/fifth-finger-instrumental/381663972?i=381664094&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/087Qz67n7iBagSgjWa3qvY",
+          "sourceLinkNote": "同艺人、确定版本两曲、完整有序Spotify READY目录及原Apple两曲位置和题名确认同录音版本，保留原来源发行日和ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/fifth-finger-instrumental/381663972?i=381664094&uo=4"
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/fifth-finger-instrumental/381663972?i=381664094&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -625,16 +679,37 @@
           "credit": "Sung Si Kyung & IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/its-you/1526426167",
-          "routeId": "t38c15ab40f53c93a0967"
+          "url": "https://music.apple.com/us/album/its-you/1526426167?i=1526426168&uo=4",
+          "routeId": "t38c15ab40f53c93a0967",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1526426167&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/its-you/1526426167"
+          ]
         },
         {
           "title": "It's You (Instrumental)",
           "credit": "Sung Si Kyung & IU",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/its-you-instrumental/1526426167",
-          "routeId": "t51a67f64cd3bfa36ad4a"
+          "url": "https://music.apple.com/us/album/its-you-instrumental/1526426167?i=1526426169&uo=4",
+          "routeId": "t51a67f64cd3bfa36ad4a",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1526426167&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/its-you-instrumental/1526426167"
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/its-you-instrumental/1526426167",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/its-you-instrumental/1526426167",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/its-you-single/1526426167",
@@ -721,6 +796,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/good-day-instrumental/409076726?i=409076759&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/good-day-instrumental/409076726?i=409076759&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -871,6 +951,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/hold-my-hand-instrumental/444687177?i=444687269&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/hold-my-hand-instrumental/444687177?i=444687269&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -920,6 +1005,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/ice-flower-feat-kim-se-hwang-instrumental/448569719?i=448569741&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/ice-flower-feat-kim-se-hwang-instrumental/448569719?i=448569741&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -1191,6 +1281,11 @@
             "codes": [],
             "source": "https://music.apple.com/jp/song/720524410",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/song/720524410",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         },
         {
@@ -1206,6 +1301,11 @@
             "codes": [],
             "source": "https://music.apple.com/jp/song/720524417",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/song/720524417",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -1577,32 +1677,74 @@
           "credit": "IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/jp/album/monday-afternoon/724922917",
-          "routeId": "t480241ae351278dc54c8"
+          "url": "https://music.apple.com/jp/album/monday-afternoon/724922917?i=724923580&uo=4",
+          "routeId": "t480241ae351278dc54c8",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=724922917&entity=song&country=jp",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/jp/album/monday-afternoon/724922917"
+          ]
         },
         {
           "title": "Follow The Moon",
           "credit": "IU",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/jp/album/follow-the-moon/724922917",
-          "routeId": "t4b1e4aedda0ec1ca983e"
+          "url": "https://music.apple.com/jp/album/follow-the-moon/724922917?i=724923600&uo=4",
+          "routeId": "t4b1e4aedda0ec1ca983e",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=724922917&entity=song&country=jp",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/jp/album/follow-the-moon/724922917"
+          ]
         },
         {
           "title": "Monday Afternoon (Instrumental)",
           "credit": "IU",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/jp/album/monday-afternoon-instrumental/724922917",
-          "routeId": "t3625bbf686eac01ed6f2"
+          "url": "https://music.apple.com/jp/album/monday-afternoon-instrumental/724922917?i=724923611&uo=4",
+          "routeId": "t3625bbf686eac01ed6f2",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=724922917&entity=song&country=jp",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/jp/album/monday-afternoon-instrumental/724922917"
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/monday-afternoon-instrumental/724922917",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/monday-afternoon-instrumental/724922917",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         },
         {
           "title": "Follow The Moon (Instrumental)",
           "credit": "IU",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/jp/album/follow-the-moon-instrumental/724922917",
-          "routeId": "t4f44a915a17e63c87d3b"
+          "url": "https://music.apple.com/jp/album/follow-the-moon-instrumental/724922917?i=724923619&uo=4",
+          "routeId": "t4f44a915a17e63c87d3b",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=724922917&entity=song&country=jp",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/jp/album/follow-the-moon-instrumental/724922917"
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/jp/album/follow-the-moon-instrumental/724922917",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/jp/album/follow-the-moon-instrumental/724922917",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/jp/album/monday-afternoon-ep/724922917",
@@ -1930,16 +2072,37 @@
           "credit": "HIGH4 & IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/not-spring-love-or-cherry-blossoms/858263201",
-          "routeId": "ta3369b511f1474ce7ffa"
+          "url": "https://music.apple.com/us/album/not-spring-love-or-cherry-blossoms/858263201?i=858263219&uo=4",
+          "routeId": "ta3369b511f1474ce7ffa",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=858263201&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/not-spring-love-or-cherry-blossoms/858263201"
+          ]
         },
         {
           "title": "Not Spring, Love or Cherry Blossoms (Instrumental)",
           "credit": "HIGH4 & IU",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/not-spring-love-or-cherry-blossoms-instrumental/858263201",
-          "routeId": "t23a7d485f7edc161d957"
+          "url": "https://music.apple.com/us/album/not-spring-love-or-cherry-blossoms-instrumental/858263201?i=858263220&uo=4",
+          "routeId": "t23a7d485f7edc161d957",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=858263201&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/not-spring-love-or-cherry-blossoms-instrumental/858263201"
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/not-spring-love-or-cherry-blossoms-instrumental/858263201",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/not-spring-love-or-cherry-blossoms-instrumental/858263201",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/not-spring-love-or-cherry-blossoms-single/858263201",
@@ -2070,16 +2233,37 @@
           "credit": "Ulala Session & IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/summer-love/894459021",
-          "routeId": "tec83d57edf4578405215"
+          "url": "https://music.apple.com/us/album/summer-love/894459021?i=894459025&uo=4",
+          "routeId": "tec83d57edf4578405215",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=894459021&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/summer-love/894459021"
+          ]
         },
         {
           "title": "Summer Love (Instrumental)",
           "credit": "Ulala Session & IU",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/summer-love-instrumental/894459021",
-          "routeId": "ta523e7ffcbb96d0b9a3a"
+          "url": "https://music.apple.com/us/album/summer-love-instrumental/894459021?i=894459026&uo=4",
+          "routeId": "ta523e7ffcbb96d0b9a3a",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=894459021&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/summer-love-instrumental/894459021"
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/summer-love-instrumental/894459021",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/summer-love-instrumental/894459021",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/summer-love-single/894459021",
@@ -2827,16 +3011,37 @@
           "credit": "Sung Si Kyung & IU",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/first-winter/1490826312",
-          "routeId": "t66d7e914818c8f3dd2df"
+          "url": "https://music.apple.com/us/album/first-winter/1490826312?i=1490826313&uo=4",
+          "routeId": "t66d7e914818c8f3dd2df",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1490826312&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/first-winter/1490826312"
+          ]
         },
         {
           "title": "First Winter (Instrumental)",
           "credit": "Sung Si Kyung & IU",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/first-winter-instrumental/1490826312",
-          "routeId": "t3b510a83a852c35cbece"
+          "url": "https://music.apple.com/us/album/first-winter-instrumental/1490826312?i=1490826314&uo=4",
+          "routeId": "t3b510a83a852c35cbece",
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1490826312&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/first-winter-instrumental/1490826312"
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/first-winter-instrumental/1490826312",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/first-winter-instrumental/1490826312",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "typeSource": "https://music.apple.com/us/album/first-winter-single/1490826312",
@@ -2883,6 +3088,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/give-you-my-heart-instrumental/1499290392?i=1499290394&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/give-you-my-heart-instrumental/1499290392?i=1499290394&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],

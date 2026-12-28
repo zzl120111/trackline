@@ -681,7 +681,18 @@
           "disc": 1,
           "number": 3,
           "trackId": 1725956336,
-          "routeId": "t5d39cb0834f3e58b4849"
+          "routeId": "t5d39cb0834f3e58b4849",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/dna-instrumental/1725956331?i=1725956336&uo=4",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/dna-instrumental/1725956331?i=1725956336&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         },
         {
           "title": "SMARTPHONE -INSTRUMENTAL-",
@@ -690,7 +701,18 @@
           "disc": 1,
           "number": 4,
           "trackId": 1725956337,
-          "routeId": "tceb662bd549529a0121b"
+          "routeId": "tceb662bd549529a0121b",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/smartphone-instrumental/1725956331?i=1725956337&uo=4",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/smartphone-instrumental/1725956331?i=1725956337&uo=4",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "rights": {
@@ -1084,6 +1106,93 @@
       "routeId": "ecf96c50da8f8168ab2ca",
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/being-a-good-girl-hurts-chinese-version-single/1831520040?uo=4"
+    },
+    {
+      "title": "BLOOM*IZ",
+      "date": "2020-02-17",
+      "type": "album",
+      "credit": "IZ*ONE",
+      "source": "https://open.spotify.com/album/5dm3PMCHxTSOdDFZ1hlfMm",
+      "typeSource": "https://music.apple.com/us/album/bloom-iz/1569281731",
+      "full": false,
+      "tracks": [
+        {
+          "title": "DREAMLIKE",
+          "credit": "IZ*ONE",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/6d3pjHp69A5RABSAJ7zqJH",
+          "routeId": "t5fbf665c6b174f8976f2",
+          "verifiedContributors": [
+            {
+              "id": "member-izone-yena",
+              "name": "CHOI YENA",
+              "role": "小分队合作演唱",
+              "source": "https://music.bugs.co.kr/album/20306622"
+            }
+          ]
+        },
+        {
+          "title": "SO CURIOUS",
+          "credit": "IZ*ONE",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/1UIBdhUqYWTPkclHSJ9Qeb",
+          "routeId": "td775ea3236848c375e8a",
+          "verifiedContributors": [
+            {
+              "id": "member-izone-yena",
+              "name": "CHOI YENA",
+              "role": "小分队合作演唱",
+              "source": "https://music.bugs.co.kr/album/20306622"
+            }
+          ]
+        },
+        {
+          "title": "SOMEDAY",
+          "credit": "IZ*ONE",
+          "disc": 1,
+          "number": 11,
+          "url": "https://open.spotify.com/track/3qhzRGLZajlHWlxzDyHK4B",
+          "routeId": "t31cb3e9fe2cf798e2ceb",
+          "verifiedContributors": [
+            {
+              "id": "member-izone-yena",
+              "name": "CHOI YENA",
+              "role": "小分队合作演唱",
+              "source": "https://music.bugs.co.kr/album/20306622"
+            }
+          ]
+        }
+      ],
+      "additionalSource": "https://music.apple.com/us/album/bloom-iz/1569281731",
+      "routeId": "e68342126fae6c70a233a",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735ecba6eed6a9e14a7e9534b2",
+        "source": "https://open.spotify.com/album/5dm3PMCHxTSOdDFZ1hlfMm",
+        "w": 640,
+        "h": 640,
+        "title": "BLOOM*IZ",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+      },
+      "rights": {
+        "name": "℗ 2020 STONE MUSIC, OFF THE RECORD Entertainment",
+        "source": "https://music.apple.com/us/album/bloom-iz/1569281731"
+      },
+      "catalogCount": 12,
+      "catalogCountSource": "https://open.spotify.com/album/5dm3PMCHxTSOdDFZ1hlfMm",
+      "alternateSources": [
+        "https://music.apple.com/us/album/bloom-iz/1569281731"
+      ],
+      "editionNote": "发行方专辑介绍明确列出录音版本逐曲小分队演唱成员；仅收实际参与的小分队曲位，不把全团曲目当作个人发行。",
+      "fullEditionLink": {
+        "artist": "izone",
+        "routeId": "ec890094c8ba301bd371f",
+        "title": "BLOOM*IZ",
+        "source": "https://open.spotify.com/album/5dm3PMCHxTSOdDFZ1hlfMm",
+        "catalogCount": 12
+      }
     }
   ],
   "routeHistory": []

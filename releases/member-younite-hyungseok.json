@@ -91,7 +91,18 @@
           "url": "https://open.spotify.com/track/2qHD1OAUOFa6Un4PEqA95L",
           "routeId": "tee836c96dc5451b5b17b",
           "participationSource": "https://open.spotify.com/album/7stjYO103TKSfCMbP4is5O",
-          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。"
+          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2qHD1OAUOFa6Un4PEqA95L",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2qHD1OAUOFa6Un4PEqA95L",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ]
     }

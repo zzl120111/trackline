@@ -250,13 +250,18 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/691016524",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/691016524",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
       "routeId": "e3a8232f7c07dda9d8414",
-      "catalogCount": 8,
-      "catalogCountSource": "https://open.spotify.com/album/00Gajw59e8BvExy9BJQUIz",
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "catalogCount": 9,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=691016457&entity=song&country=us",
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。 Apple美国区正式版目录注明9曲，公开查询实际8条且缺第4位；保留个人参与位，不冒称完整母版。",
       "cover": {
         "provider": "Apple Music",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/52/20/33/52203326-46af-9b79-c19b-73c05cff528d/KM0002226-_OST_Part.3-0821.jpg/600x600bb.jpg",
@@ -293,11 +298,29 @@
           "number": 10,
           "url": "https://open.spotify.com/track/1nUAgPjHltcChKX6kw1QtW",
           "durationMs": 270431,
-          "routeId": "td8cf9c7fe3b718c46aa1"
+          "routeId": "td8cf9c7fe3b718c46aa1",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1nUAgPjHltcChKX6kw1QtW",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1nUAgPjHltcChKX6kw1QtW",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "editionNote": "Spotify正式版次逐曲位、Bugs同版原声或节目录音分母互证；仅本人参与位。Bugs出处 https://music.bugs.co.kr/album/390581",
-      "routeId": "edd7b99e96c728d1edfd7"
+      "routeId": "edd7b99e96c728d1edfd7",
+      "fullEditionLink": {
+        "routeId": "ef5d13661e91b6d1feeb4",
+        "title": "Master's Sun OST",
+        "source": "https://open.spotify.com/album/1zQSvCqSkL5GFmThuxoyX4",
+        "catalogCount": 44,
+        "artist": "source-edition-c9d30e1da90a31"
+      }
     },
     {
       "title": "Love & Hate",
@@ -434,6 +457,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1859812240",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1859812240",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -471,7 +499,14 @@
         }
       ],
       "editionNote": "Spotify正式版次逐曲位、Bugs同版原声或节目录音分母互证；仅本人参与位。Bugs出处 https://music.bugs.co.kr/album/415888",
-      "routeId": "ef8317d0dd91c1d885aff"
+      "routeId": "ef8317d0dd91c1d885aff",
+      "fullEditionLink": {
+        "routeId": "e5bda909bb2da50c7e577",
+        "title": "My Love From the Star (Original Soundtrack)",
+        "source": "https://open.spotify.com/album/6MCgO2rVsRxXzVE38Ea0v4",
+        "catalogCount": 30,
+        "artist": "source-edition-dad03d08f9d892"
+      }
     },
     {
       "title": "MISS ME OR DISS ME",
@@ -485,11 +520,11 @@
       "identitySource": "https://open.spotify.com/track/6kwsi5SsN9zjeSDQvNTrnj",
       "full": false,
       "fullEditionLink": {
-        "artist": "mc-mong",
-        "routeId": "ea34b7e4c2ad9ae18480d",
-        "title": "Miss Me Or Diss Me",
-        "source": "https://music.apple.com/us/album/miss-me-or-diss-me/936541824",
-        "catalogCount": 13
+        "routeId": "eef239a62cd45b441c0c6",
+        "title": "MISS ME OR DISS ME",
+        "source": "https://open.spotify.com/album/4JCq967rN8Lz3m00yWLu1l",
+        "catalogCount": 13,
+        "artist": "source-edition-4833b3c44a19fa"
       },
       "editionNote": "Verified actual feature, identical track position and credit in existing mother catalog. Preserve fullEditionLink. Spotify READY 13 tracks. Artwork not verified.",
       "routeId": "e8be6f45ca7d8e0b29966",
@@ -615,6 +650,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/997205492",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/997205492",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -840,7 +880,14 @@
         }
       ],
       "editionNote": "Spotify正式版次逐曲位、Bugs同版原声或节目录音分母互证；仅本人参与位。Bugs出处 https://music.bugs.co.kr/album/20010800",
-      "routeId": "ecaa6963906b8a078d2b7"
+      "routeId": "ecaa6963906b8a078d2b7",
+      "fullEditionLink": {
+        "routeId": "e2584803c49b747a451f3",
+        "title": "Unpretty Rapstar 2 Compilation",
+        "source": "https://open.spotify.com/album/4bfEnk73NWppATDBOsyLKW",
+        "catalogCount": 17,
+        "artist": "source-edition-ae31eba130fb91"
+      }
     },
     {
       "title": "The Little Prince (Original Movie Soundtrack) - Turnaround - Single",
@@ -935,6 +982,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1134799376",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1134799376",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -972,7 +1024,14 @@
         }
       ],
       "editionNote": "Spotify正式版次逐曲位、Bugs同版原声或节目录音分母互证；仅本人参与位。Bugs出处 https://music.bugs.co.kr/album/20047808",
-      "routeId": "e51087a262b4ef2db70c4"
+      "routeId": "e51087a262b4ef2db70c4",
+      "fullEditionLink": {
+        "routeId": "e2e9c580e779171b877ae",
+        "title": "Uncontrollably Fond OST Volume 1",
+        "source": "https://open.spotify.com/album/0CMAbdUNdeHOqI9mMNgrhS",
+        "catalogCount": 19,
+        "artist": "source-edition-c8cf83bd30a220"
+      }
     },
     {
       "title": "And Then - Single",
@@ -1199,6 +1258,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1781139681",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1781139681",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -1236,7 +1300,14 @@
         }
       ],
       "editionNote": "Spotify正式版次逐曲位、Bugs同版原声或节目录音分母互证；仅本人参与位。Bugs出处 https://music.bugs.co.kr/album/621133",
-      "routeId": "e7591aa823401ca1944e5"
+      "routeId": "e7591aa823401ca1944e5",
+      "fullEditionLink": {
+        "routeId": "e745dc691bd3a73b333a7",
+        "title": "HWARANG (Music from the Original TV Series)",
+        "source": "https://open.spotify.com/album/0vNph2W8Yrv2p3bfzIMUEW",
+        "catalogCount": 41,
+        "artist": "source-edition-10dfd4b0c8e18f"
+      }
     },
     {
       "title": "Jekyll & Hyde (feat. Hyolyn of Sistar) - Single",
@@ -1395,6 +1466,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1857886474",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1857886474",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -1440,6 +1516,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1608493666",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1608493666",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -1485,6 +1566,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1334607670",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1334607670",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -1654,6 +1740,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1423063024",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1423063024",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -1732,6 +1823,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1448672488",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1448672488",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -1944,6 +2040,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1721098730",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1721098730",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -2032,6 +2133,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1541584404",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1541584404",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -2069,7 +2175,14 @@
         }
       ],
       "editionNote": "Spotify正式版次逐曲位、Bugs同版原声或节目录音分母互证；仅本人参与位。Bugs出处 https://music.bugs.co.kr/album/20362573",
-      "routeId": "e0256e38e344a526db837"
+      "routeId": "e0256e38e344a526db837",
+      "fullEditionLink": {
+        "routeId": "e540636404db5c5e12246",
+        "title": "My Dangerous Wife (Original Television Soundtrack)",
+        "source": "https://open.spotify.com/album/6T8lan4Wcy2dGatKs5D9MM",
+        "catalogCount": 22,
+        "artist": "source-edition-1ead8221ebeb5c"
+      }
     },
     {
       "title": "To Find a Reason (feat. Mad Clown & Kim Seungmin) - Single",
@@ -2267,6 +2380,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1604724872",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1604724872",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -2312,6 +2430,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1607243173",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1607243173",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -2357,6 +2480,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1610503137",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1610503137",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -2402,6 +2530,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1612398814",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1612398814",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -2649,6 +2782,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1649688745",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1649688745",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -2755,6 +2893,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1719221865",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1719221865",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -2800,6 +2943,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/1740280202",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1740280202",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],
@@ -3271,7 +3419,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://music.apple.com/us/song/6808607151",
-          "routeId": "t3e32ee9033990cd0084a"
+          "routeId": "t3e32ee9033990cd0084a",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.apple.com/us/song/6808607151",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "routeId": "ebfc20ac6a62d184e084b",
@@ -3316,6 +3469,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/song/6817241793",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/6817241793",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
           }
         }
       ],

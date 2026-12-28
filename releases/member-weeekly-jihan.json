@@ -28,7 +28,18 @@
           "credit": "한지효 & 박소은",
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=96315090",
           "routeId": "t46e648bef2dfaccac538",
-          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=82593133"
+          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=82593133",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.genie.co.kr/detail/songInfo?xgnm=96315090",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.genie.co.kr/detail/songInfo?xgnm=96315090",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "editionNote": "两人正式合唱指定版。",
@@ -183,6 +194,276 @@
         "w": 600,
         "h": 600,
         "title": "Dailee"
+      }
+    },
+    {
+      "title": "QUEENDOM PUZZLE TEAM BATTLE 1",
+      "date": "2023-05-18",
+      "type": "single",
+      "credit": "PICK on the top, PICK-CAT",
+      "source": "https://open.spotify.com/album/5tabztr6GB6sz1dLcZujAv",
+      "typeSource": "https://open.spotify.com/album/5tabztr6GB6sz1dLcZujAv",
+      "full": false,
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/5tabztr6GB6sz1dLcZujAv",
+      "editionNote": "节目发行实际演唱组合成员；仅保留对应曲位，完整发行分母及版本来源保留。非个人独立专辑。",
+      "tracks": [
+        {
+          "title": "Charismatic",
+          "credit": "PICK on the top",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0idLJk5hSakC3o2PaN5NGk",
+          "routeId": "t1125d6f091e90ebbf99d",
+          "verifiedContributors": [
+            {
+              "id": "member-weeekly-jihan",
+              "name": "JIHAN",
+              "role": "合作演唱",
+              "source": "https://music.bugs.co.kr/album/20566504"
+            }
+          ]
+        }
+      ],
+      "routeId": "ed0d1e30496d92f0b8afc",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733a9d3707e4e129f7d3278b02",
+        "source": "https://open.spotify.com/album/5tabztr6GB6sz1dLcZujAv",
+        "w": 640,
+        "h": 640,
+        "title": "QUEENDOM PUZZLE TEAM BATTLE 1",
+        "sha256": "6cef0738f56ce60767ae881c318695014ca6238f5ea199769f7a110cad40cf5a",
+        "note": "official album OG original art decoded, not persisted"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-77b5c04f2db132",
+        "routeId": "ed44343fc3385fc8da3de",
+        "title": "QUEENDOM PUZZLE TEAM BATTLE 1",
+        "source": "https://open.spotify.com/album/5tabztr6GB6sz1dLcZujAv",
+        "catalogCount": 2
+      }
+    },
+    {
+      "title": "QUEENDOM PUZZLE RISE UP",
+      "date": "2023-06-08",
+      "type": "compilation",
+      "credit": "QUEENDOM PUZZLE",
+      "source": "https://open.spotify.com/album/5ELU5e4oPW1YVP2bCczUsH",
+      "typeSource": "https://open.spotify.com/album/5ELU5e4oPW1YVP2bCczUsH",
+      "full": false,
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/5ELU5e4oPW1YVP2bCczUsH",
+      "editionNote": "节目发行实际演唱组合成员；仅保留对应曲位，完整发行分母及版本来源保留。非个人独立专辑。",
+      "tracks": [
+        {
+          "title": "RISE UP",
+          "credit": "QUEENDOM PUZZLE",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/32ZAKn8Qc0VGn4UmCxnR5z",
+          "routeId": "t40193eb8ad70fbca094d",
+          "verifiedContributors": [
+            {
+              "id": "member-weeekly-jihan",
+              "name": "JIHAN",
+              "role": "合作演唱",
+              "source": "https://music.bugs.co.kr/album/20570030"
+            }
+          ]
+        }
+      ],
+      "routeId": "e70cc6dd51f75b9abb0aa",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27348c67ac11965c1ba9879204c",
+        "source": "https://open.spotify.com/album/5ELU5e4oPW1YVP2bCczUsH",
+        "w": 640,
+        "h": 640,
+        "title": "QUEENDOM PUZZLE RISE UP",
+        "sha256": "76bb742c4b9fcefbfad069b1788d2491d3c563c840750bbc21324aa3e19e65e4",
+        "note": "official album OG original art decoded, not persisted"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-8484aee8464363",
+        "routeId": "e557b24adb64e9042a612",
+        "title": "QUEENDOM PUZZLE RISE UP",
+        "source": "https://open.spotify.com/album/5ELU5e4oPW1YVP2bCczUsH",
+        "catalogCount": 2
+      }
+    },
+    {
+      "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 1",
+      "type": "compilation",
+      "date": "2023-07-12",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/7u3IiEZQ21HaU5FeV68KMq",
+      "typeSource": "https://open.spotify.com/album/7u3IiEZQ21HaU5FeV68KMq",
+      "full": false,
+      "catalogCount": 3,
+      "catalogCountSource": "https://open.spotify.com/album/7u3IiEZQ21HaU5FeV68KMq",
+      "editionNote": "节目发行实际演唱组合成员；仅保留对应曲位，完整发行分母及版本来源保留。非个人独立专辑。",
+      "tracks": [
+        {
+          "title": "WANNABE",
+          "credit": "RIINA, SANGAH, WOOYEON, JIWON, Han Jihyo",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0ZtmW9inBUxyRvw1zBrSgB",
+          "routeId": "tc4beeb9e1995a56ca7ff",
+          "verifiedContributors": [
+            {
+              "id": "member-weeekly-jihan",
+              "name": "JIHAN",
+              "role": "合作演唱",
+              "source": "https://music.bugs.co.kr/album/20577503"
+            }
+          ]
+        }
+      ],
+      "routeId": "e6c06e892614614bc6d41",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273de06d20c54a27c436f246080",
+        "source": "https://open.spotify.com/album/7u3IiEZQ21HaU5FeV68KMq",
+        "w": 640,
+        "h": 640,
+        "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 1",
+        "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-e303246783811a",
+        "routeId": "ea9b713cca543ca560d34",
+        "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 1",
+        "source": "https://open.spotify.com/album/7u3IiEZQ21HaU5FeV68KMq",
+        "catalogCount": 3
+      }
+    },
+    {
+      "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 2",
+      "date": "2023-07-19",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+      "type": "ep",
+      "typeSource": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+      "full": false,
+      "catalogCount": 4,
+      "catalogCountSource": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+      "editionNote": "节目发行实际演唱组合成员；仅保留对应曲位，完整发行分母及版本来源保留。非个人独立专辑。",
+      "routeId": "e2b29c0747d7e7fb49b50",
+      "tracks": [
+        {
+          "title": "WEB",
+          "credit": "RIINA, BO RA (Cherry Bullet), YEOREUM, YUKI, 조아, JIWON, Han Jihyo",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/60pKOKPlIRHFY0R9M1rfin",
+          "routeId": "td8a56ba2d5cf0c3aab5a",
+          "verifiedContributors": [
+            {
+              "id": "member-weeekly-jihan",
+              "name": "JIHAN",
+              "role": "合作演唱",
+              "source": "https://music.bugs.co.kr/album/20579140"
+            }
+          ]
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "fullEditionLink": {
+        "artist": "source-edition-de5aa3f19be243",
+        "routeId": "ee4d1457215214ffb4b42",
+        "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 2",
+        "source": "https://open.spotify.com/album/0BRGfNDNYm4fddasoyzuk4",
+        "catalogCount": 4
+      }
+    },
+    {
+      "title": "QUEENDOM PUZZLE SEMI FINAL",
+      "date": "2023-08-09",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+      "type": "compilation",
+      "typeSource": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+      "full": false,
+      "catalogCount": 3,
+      "catalogCountSource": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+      "editionNote": "节目发行实际演唱组合成员；仅保留对应曲位，完整发行分母及版本来源保留。非个人独立专辑。",
+      "routeId": "efe6a7aa1cbdb74e9ea0b",
+      "tracks": [
+        {
+          "title": "I Do",
+          "credit": "NANA, BO RA (Cherry Bullet), YEONHEE, 조아, JURI, JIWOO, Han Jihyo",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/3yqec4alHOppm37vPX0rCc",
+          "routeId": "tc7181ca2d6693261eccc",
+          "verifiedContributors": [
+            {
+              "id": "member-weeekly-jihan",
+              "name": "JIHAN",
+              "role": "合作演唱",
+              "source": "https://music.bugs.co.kr/album/20584034"
+            }
+          ]
+        }
+      ],
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "fullEditionLink": {
+        "artist": "source-edition-c935cd0a45a9a5",
+        "routeId": "eff68e5a75a009d6a7a31",
+        "title": "QUEENDOM PUZZLE SEMI FINAL",
+        "source": "https://open.spotify.com/album/7qojp6QkewX6h5AaEwPtzq",
+        "catalogCount": 3
+      }
+    },
+    {
+      "title": "QUEENDOM PUZZLE FINAL",
+      "date": "2023-08-16",
+      "type": "compilation",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/6KmRDwjb4QzV5vMCO8YrPN",
+      "typeSource": "https://open.spotify.com/album/6KmRDwjb4QzV5vMCO8YrPN",
+      "full": false,
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/6KmRDwjb4QzV5vMCO8YrPN",
+      "editionNote": "节目发行实际演唱组合成员；仅保留对应曲位，完整发行分母及版本来源保留。非个人独立专辑。",
+      "tracks": [
+        {
+          "title": "Billionaire",
+          "credit": "NANA, SUYUN, YEONHEE, WOOYEON, YUKI, Han Jihyo, Kei",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/5vR9662Iz2dS69uvedwOzH",
+          "routeId": "t50b5586618f68c1abe23",
+          "verifiedContributors": [
+            {
+              "id": "member-weeekly-jihan",
+              "name": "JIHAN",
+              "role": "合作演唱",
+              "source": "https://music.bugs.co.kr/album/20585245"
+            }
+          ]
+        }
+      ],
+      "routeId": "ec0529a6873d56865afd7",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27333ff1a88493815e250ab74d2",
+        "source": "https://open.spotify.com/album/6KmRDwjb4QzV5vMCO8YrPN",
+        "w": 640,
+        "h": 640,
+        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
+        "title": "QUEENDOM PUZZLE FINAL"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-64d61063d0d83d",
+        "routeId": "e28bdaf3e9ed06befc816",
+        "title": "QUEENDOM PUZZLE FINAL",
+        "source": "https://open.spotify.com/album/6KmRDwjb4QzV5vMCO8YrPN",
+        "catalogCount": 2
       }
     }
   ],

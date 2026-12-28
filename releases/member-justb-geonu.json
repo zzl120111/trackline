@@ -26,7 +26,18 @@
           "title": "결국 너 (Inst.)",
           "credit": "GEONU, BAIN",
           "url": "https://music.bugs.co.kr/album/4069562",
-          "routeId": "te84c4c16a99162953cf1"
+          "routeId": "te84c4c16a99162953cf1",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/4069562",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/4069562",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "editionNote": "权利限制仅记录元数据。",
@@ -84,7 +95,18 @@
           "title": "BUMBUM (Feat. 차선우) (Inst.)",
           "credit": "GEONU, Cha Sunwoo",
           "url": "https://music.bugs.co.kr/album/20570686",
-          "routeId": "t2d75355233d6c49c7608"
+          "routeId": "t2d75355233d6c49c7608",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/20570686",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/20570686",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ],
       "editionNote": "来源指定版曲位核对；本页按真实艺人署名。",
@@ -169,9 +191,30 @@
           "trackSourceEvidence": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
           "routeId": "t11b45aa9d34acfd0ccc4",
           "participationSource": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
-          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。"
+          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3BmNqR97tUtZqbgh9tqY4q",
+            "note": "已核发行曲目名明确标注伴奏版本，不从同名演唱版推断。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3BmNqR97tUtZqbgh9tqY4q",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273906e5568598a311f7b852906",
+        "source": "https://open.spotify.com/album/1ulsTJHflRmJimWVLUbQkL",
+        "title": "The Villain of Romance (Original Television Soundtrack) Pt. 3",
+        "w": 640,
+        "h": 640,
+        "sha256": "43c9012dea668387760b10174a3b673589d3f3fcf99e5361ae16e70662bb804d",
+        "note": "Spotify原始同版图片实际下载并解码；发行名、日期、艺人、曲序及同一曲目ID完全一致。仅合规展示引用。"
+      }
     }
   ],
   "routeHistory": []

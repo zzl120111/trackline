@@ -2148,6 +2148,42 @@
     "t7c6905203039e555ff9c": {
       "from": null,
       "to": "g6e6f08ebfaf0f554d806"
+    },
+    "t3a6939100869c4dc0a96": {
+      "from": "g6c2533c6d71f14269",
+      "to": "gf4ba2e6b723b76f579"
+    },
+    "t4237d3b7b70a91b829bf": {
+      "from": "ga87097879490fa863",
+      "to": "gba29516b406ec9ff20"
+    },
+    "t81bd031e3a4e14e38cfe": {
+      "from": "g25e56ec14511237833",
+      "to": "g1981659e1875079389"
+    },
+    "tc60520ef883286fdbe4c": {
+      "from": "g13799c491d9a310712",
+      "to": "g3bb581c3b71abdb310"
+    },
+    "t8869585984fe049c02c5": {
+      "from": "gd1e1d81e64e3736b4",
+      "to": "gd3cbc04430e0bb9027"
+    },
+    "t21b9ccf76de499ddd7f6": {
+      "from": "g957bc50dc540f65ae",
+      "to": "g85f080daa6084f2069"
+    },
+    "tc496f38a113ee80048bc": {
+      "from": "ge9a0c874748826fef",
+      "to": "gd3cbc04430e0bb9027"
+    },
+    "t57430ecb804f26237ab8": {
+      "from": "g3ed1fd503ced1c8b6",
+      "to": "g89cc44ede163e1307a"
+    },
+    "t3fb67e164bec843dc69f": {
+      "from": "gf44807314c56d88d7",
+      "to": "g071ed96e7e3f99b3cd"
     }
   },
   "note": "原曲风登记表完整保留；具体曲风、声音特征与宽类记录分别追加，不将宽类假算细分曲风。",
@@ -4839,6 +4875,72 @@
       "source": "https://www.melon.com/album/detail.htm?albumId=10929038",
       "note": "Melon该OST明确平台摇滚／金属分类；不推断细分曲风。",
       "kind": "platform-category"
+    },
+    "gf4ba2e6b723b76f579": {
+      "primary": "乐队流行风格",
+      "secondary": [
+        "电吉他"
+      ],
+      "source": "https://www.starship-ent.com/board/newrelease/475",
+      "note": "官方说明具有反复电吉他与合唱的乐队音色，不推断更窄子风格。",
+      "kind": "specific-style"
+    },
+    "gba29516b406ec9ff20": {
+      "primary": "管弦乐风格",
+      "secondary": [
+        "弦乐",
+        "鼓组"
+      ],
+      "source": "https://www.starship-ent.com/board/newrelease/475",
+      "note": "官方明确管弦乐音色与戏剧性鼓组。",
+      "kind": "specific-style"
+    },
+    "g1981659e1875079389": {
+      "primary": "流行舞曲（Dance-pop）",
+      "secondary": [],
+      "source": "https://www.starship-ent.com/board/newrelease/466",
+      "note": "官方明确为流行舞曲。",
+      "kind": "specific"
+    },
+    "g3bb581c3b71abdb310": {
+      "primary": "拉丁电子与陷阱节奏",
+      "secondary": [
+        "EDM",
+        "Trap"
+      ],
+      "source": "https://www.starship-ent.com/board/newrelease/466",
+      "note": "官方描述拉丁风EDM合成器和Trap groove的结合，保留为编曲风格。",
+      "kind": "specific-style"
+    },
+    "gd3cbc04430e0bb9027": {
+      "primary": "电子流行舞曲（Electronic Dance Pop）",
+      "secondary": [],
+      "source": "https://starship-ent.com/board/newrelease/953",
+      "note": "官方明确为电子流行舞曲。",
+      "kind": "specific"
+    },
+    "g85f080daa6084f2069": {
+      "primary": "电子舞曲风格（EDM）",
+      "secondary": [],
+      "source": "https://starship-ent.com/board/newrelease/953",
+      "note": "官方逐曲说明后半段转入EDM音色。",
+      "kind": "specific-style"
+    },
+    "g89cc44ede163e1307a": {
+      "primary": "合成器流行风格",
+      "secondary": [],
+      "source": "https://starship-ent.com/board/newrelease/953",
+      "note": "官方说明该流行作品以有机合成器音色塑造梦幻氛围。",
+      "kind": "specific-style"
+    },
+    "g071ed96e7e3f99b3cd": {
+      "primary": "流行舞曲（Dance-pop）",
+      "secondary": [
+        "原声乐队音色"
+      ],
+      "source": "https://music.bugs.co.kr/album/20677182?wl_ref=list_tr_11_mab",
+      "note": "发行方介绍明确为带复古流行吉他和原声乐队音色的流行舞曲。",
+      "kind": "specific"
     }
   }
 }

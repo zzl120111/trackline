@@ -574,9 +574,101 @@
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
           },
           "participationSource": "https://music.apple.com/us/album/1824110457",
-          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。"
+          "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1824110462",
+            "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          }
         }
       ]
+    },
+    {
+      "title": "BLOOM*IZ",
+      "date": "2020-02-17",
+      "type": "album",
+      "credit": "IZ*ONE",
+      "source": "https://open.spotify.com/album/5dm3PMCHxTSOdDFZ1hlfMm",
+      "typeSource": "https://music.apple.com/us/album/bloom-iz/1569281731",
+      "full": false,
+      "tracks": [
+        {
+          "title": "AYAYAYA",
+          "credit": "IZ*ONE",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/4XKCLNyCTvtdkLu5O1mzTU",
+          "routeId": "t537cf38547ae3814c313",
+          "verifiedContributors": [
+            {
+              "id": "member-izone-chaeyeon",
+              "name": "LEE CHAEYEON",
+              "role": "小分队合作演唱",
+              "source": "https://music.bugs.co.kr/album/20306622"
+            }
+          ]
+        },
+        {
+          "title": "SO CURIOUS",
+          "credit": "IZ*ONE",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/1UIBdhUqYWTPkclHSJ9Qeb",
+          "routeId": "tb9c6a8910af06ac23160",
+          "verifiedContributors": [
+            {
+              "id": "member-izone-chaeyeon",
+              "name": "LEE CHAEYEON",
+              "role": "小分队合作演唱",
+              "source": "https://music.bugs.co.kr/album/20306622"
+            }
+          ]
+        },
+        {
+          "title": "DAYDREAM",
+          "credit": "IZ*ONE",
+          "disc": 1,
+          "number": 9,
+          "url": "https://open.spotify.com/track/19vNcjcAM9KC7ykx9V6eBy",
+          "routeId": "t0350d94318916adeebbb",
+          "verifiedContributors": [
+            {
+              "id": "member-izone-chaeyeon",
+              "name": "LEE CHAEYEON",
+              "role": "小分队合作演唱",
+              "source": "https://music.bugs.co.kr/album/20306622"
+            }
+          ]
+        }
+      ],
+      "additionalSource": "https://music.apple.com/us/album/bloom-iz/1569281731",
+      "routeId": "e4abfce76dd3499eb52ea",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735ecba6eed6a9e14a7e9534b2",
+        "source": "https://open.spotify.com/album/5dm3PMCHxTSOdDFZ1hlfMm",
+        "w": 640,
+        "h": 640,
+        "title": "BLOOM*IZ",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+      },
+      "rights": {
+        "name": "℗ 2020 STONE MUSIC, OFF THE RECORD Entertainment",
+        "source": "https://music.apple.com/us/album/bloom-iz/1569281731"
+      },
+      "catalogCount": 12,
+      "catalogCountSource": "https://open.spotify.com/album/5dm3PMCHxTSOdDFZ1hlfMm",
+      "alternateSources": [
+        "https://music.apple.com/us/album/bloom-iz/1569281731"
+      ],
+      "editionNote": "发行方专辑介绍明确列出录音版本逐曲小分队演唱成员；仅收实际参与的小分队曲位，不把全团曲目当作个人发行。",
+      "fullEditionLink": {
+        "artist": "izone",
+        "routeId": "ec890094c8ba301bd371f",
+        "title": "BLOOM*IZ",
+        "source": "https://open.spotify.com/album/5dm3PMCHxTSOdDFZ1hlfMm",
+        "catalogCount": 12
+      }
     }
   ],
   "routeHistory": []
