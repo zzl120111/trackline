@@ -13,3 +13,5 @@ assert.deepEqual(normalize({desktop:'snow',mobile:'fireworks',snow:false,firewor
 
 const fs=require('node:fs'),path=require('node:path'),css=fs.readFileSync(path.resolve(__dirname,'../personalization.css'),'utf8'),js=fs.readFileSync(path.resolve(__dirname,'../personalization.js'),'utf8');
 assert.match(css,/tl-click-snowfall[\s\S]*?var\(--flake-fall/);assert.match(css,/tl-click-firework-ray[\s\S]*?var\(--dx\)/);assert.match(js,/!move&&kind==='fireworks'/);assert.match(js,/pointerType==='touch'\?state.mobile:state.desktop/);assert.match(js,/rand\(1600,2400\)/);assert.match(js,/rand\(12,24\)/);assert.match(css,/tl-click-firework\{[^}]*pointer-events:none/);
+
+assert.equal(normalize({desktop:'native',trail:true,blur:true}).trail,false);assert.equal(normalize({desktop:'native',trail:true,blur:true}).blur,false);

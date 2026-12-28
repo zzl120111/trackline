@@ -14,7 +14,7 @@
  };
  const labels={native:'系统默认',tree:'圣诞树',disc:'黑胶唱片',star:'星光',heart:'爱心',orbit:'3D 星环',snow:'雪花',fireworks:'烟花',knot:'红金瑞结',lantern:'流光花灯'};
  const valid=(x,mobile)=>typeof x==='string'&&Object.prototype.hasOwnProperty.call(labels,x);
- function normalize(x){return {desktop:valid(x?.desktop,false)?x.desktop:'native',mobile:valid(x?.mobile,true)?x.mobile:'native',hideNative:valid(x?.desktop,false)&&x.desktop!=='native'&&x?.hideNative===true,motion:x?.motion!==false,trail:x?.trail===true,blur:x?.blur===true,snow:x?.snow!==false,fireworks:x?.fireworks!==false}}
+ function normalize(x){return {desktop:valid(x?.desktop,false)?x.desktop:'native',mobile:valid(x?.mobile,true)?x.mobile:'native',hideNative:valid(x?.desktop,false)&&x.desktop!=='native'&&x?.hideNative===true,motion:x?.motion!==false,trail:valid(x?.desktop,false)&&x.desktop!=='native'&&x?.trail===true,blur:valid(x?.desktop,false)&&x.desktop!=='native'&&x?.blur===true,snow:x?.snow!==false,fireworks:x?.fireworks!==false}}
  const svg=(name)=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">'+(icons[name]||icons.star)+'</svg>';
  const cssCursor=(name)=>'url("data:image/svg+xml,'+encodeURIComponent(svg(name))+'") 16 16';
  const localFestivalBurst=(kind,touch,random=Math.random)=>{
@@ -47,7 +47,7 @@
   for(const [value,label] of Object.entries(labels)){
    const button=document.createElement('button');button.type='button';button.className='tl-personal-choice';button.dataset.value=value;button.setAttribute('aria-pressed',String(state[mode]===value));
    button.innerHTML='<span class="tl-choice-art" aria-hidden="true">'+(icons[value]?svg(value):nativeIcon)+'</span><span class="tl-choice-name">'+label+'</span><span class="tl-choice-tick" aria-hidden="true">✓</span>';
-   button.addEventListener('click',()=>{state[mode]=value;if(mode==='desktop'&&value==='native')state.hideNative=false;apply();grid.querySelector('[data-value="'+value+'"]')?.focus({preventScroll:true});});grid.append(button);
+   button.addEventListener('click',()=>{state[mode]=value;if(mode==='desktop'&&value==='native'){state.hideNative=false;state.trail=false;state.blur=false;clear();}apply();grid.querySelector('[data-value="'+value+'"]')?.focus({preventScroll:true});});grid.append(button);
   }
  }
  tabs.forEach(t=>t.addEventListener('click',()=>{mode=t.dataset.tlMode;renderPicker();}));
@@ -58,7 +58,7 @@
   document.documentElement.dataset.tlHideNative=String(state.hideNative&&state.desktop!=='native');
   hide.checked=state.hideNative;hide.disabled=state.desktop==='native';customPointer.innerHTML=icons[state.desktop]?svg(state.desktop):'';customPointer.hidden=true;
   document.documentElement.style.setProperty('--tl-cursor',icons[state.desktop]?cssCursor(state.desktop):'auto');
-  motion.checked=state.motion;trail.checked=state.trail;blur.checked=state.blur;snow.checked=state.snow;fireworks.checked=state.fireworks;document.documentElement.dataset.tlFestivalSnow=String(state.snow);document.documentElement.dataset.tlFestivalFireworks=String(state.fireworks);renderPicker();
+  motion.checked=state.motion;trail.checked=state.desktop!=='native'&&state.trail;blur.checked=state.desktop!=='native'&&state.blur;trail.disabled=blur.disabled=state.desktop==='native';snow.checked=state.snow;fireworks.checked=state.fireworks;document.documentElement.dataset.tlFestivalSnow=String(state.snow);document.documentElement.dataset.tlFestivalFireworks=String(state.fireworks);renderPicker();
   const kind=coarse.matches?state.mobile:state.desktop;
   preview.innerHTML=icons[kind]?svg(kind):'✦';
   box.querySelector('.tl-personal-label').textContent='个性化';
@@ -70,8 +70,8 @@
  close.addEventListener('click',()=>{show(false);toggle.focus();});
  hide.addEventListener('change',()=>{state.hideNative=state.desktop!=='native'&&hide.checked;apply();});
  motion.addEventListener('change',()=>{state.motion=motion.checked;apply();});
- trail.addEventListener('change',()=>{state.trail=trail.checked;clear();apply();});
- blur.addEventListener('change',()=>{state.blur=blur.checked;clear();apply();});
+ trail.addEventListener('change',()=>{state.trail=state.desktop!=='native'&&trail.checked;clear();apply();});
+ blur.addEventListener('change',()=>{state.blur=state.desktop!=='native'&&blur.checked;clear();apply();});
  snow.addEventListener('change',()=>{state.snow=snow.checked;apply();});fireworks.addEventListener('change',()=>{state.fireworks=fireworks.checked;apply();});
  box.querySelector('.tl-personal-reset').addEventListener('click',()=>{state=normalize(null);apply();toggle.focus();});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(state.hideNative){state.hideNative=false;apply()}if(!panel.hidden){show(false);toggle.focus();}}});
@@ -94,7 +94,7 @@
   setTimeout(()=>{node.remove();sparks=sparks.filter(x=>x!==node)},lifetime+40);
  }
  document.addEventListener('pointerdown',e=>effect(e,e.pointerType==='touch'?state.mobile:state.desktop,false),{passive:true});
- document.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.buttons===0){if(state.hideNative&&icons[state.desktop]){customPointer.hidden=false;customPointer.style.left=e.clientX+'px';customPointer.style.top=e.clientY+'px';}else customPointer.hidden=true;const k=state.desktop==='native'&&(state.trail||state.blur)?'star':state.desktop;effect(e,k,true)}},{passive:true});
+ document.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.buttons===0){if(state.hideNative&&icons[state.desktop]){customPointer.hidden=false;customPointer.style.left=e.clientX+'px';customPointer.style.top=e.clientY+'px';}else customPointer.hidden=true;effect(e,state.desktop,true)}},{passive:true});
  document.addEventListener('pointerleave',()=>{customPointer.hidden=true});
  window.addEventListener('blur',()=>{customPointer.hidden=true});
  window.addEventListener('storage',e=>{if(e.key===KEY){state=read();apply(false)}});

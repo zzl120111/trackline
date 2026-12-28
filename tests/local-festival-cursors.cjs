@@ -56,6 +56,13 @@ test('native desktop/touch events honor chosen modes, hide, trail, blur, editabl
  h.emit('pointerdown',{...e,target:{closest:()=>true}});assert.equal(h.bodyChildren.length,count);
  h.emit('keydown',{key:'Escape'});assert.equal(attrs.tlHideNative,'false');
  n.desktop.trigger('click');choose('native');assert.equal(n['.tl-hide-toggle'].disabled,true);assert.equal(attrs.tlCursor,'native');assert.equal(attrs.tlHideNative,'false');
+ assert.equal(n['.tl-trail-toggle'].disabled,true);assert.equal(n['.tl-blur-toggle'].disabled,true);
+ assert.equal(n['.tl-trail-toggle'].checked,false);assert.equal(n['.tl-blur-toggle'].checked,false);
+ n['.tl-trail-toggle'].checked=true;n['.tl-trail-toggle'].trigger('change');assert.equal(writes.at(-1).trail,false);assert.equal(n['.tl-trail-toggle'].checked,false);
+ n['.tl-blur-toggle'].checked=true;n['.tl-blur-toggle'].trigger('change');assert.equal(writes.at(-1).blur,false);assert.equal(n['.tl-blur-toggle'].checked,false);
+ const priorNative=h.bodyChildren.length;h.emit('pointermove',{...e,pointerType:'mouse'});assert.equal(h.bodyChildren.length,priorNative);
+ choose('lantern');assert.equal(n['.tl-trail-toggle'].disabled,false);assert.equal(n['.tl-blur-toggle'].disabled,false);assert.equal(n['.tl-trail-toggle'].checked,false);
+
  // Timed cleanup eliminates transient nodes.
  for(const t of h.timers)t.f();assert.ok(h.bodyChildren.filter(n=>n.className.includes('tl-personal-spark')).every(n=>n.removed===true));
 });
