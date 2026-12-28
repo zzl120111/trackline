@@ -455,7 +455,7 @@
       "date": "2014-09-18",
       "type": "ost",
       "country": "US",
-      "source": "https://music.apple.com/us/album/my-lovely-girl-original-television-soundtrack-pt-1-single/1550951402?uo=4",
+      "source": "https://music.apple.com/us/album/1550951402",
       "catalogCountSource": "https://music.apple.com/us/album/my-lovely-girl-original-television-soundtrack-pt-1-single/1550951402?uo=4",
       "catalogCount": 2,
       "full": false,
@@ -472,11 +472,11 @@
       "editionNote": "Apple美国区精确数字发行曲目、原位及署名；只列本艺人经核实参与曲目，非全生涯完整证明。",
       "routeId": "eea789cc6380953878779",
       "fullEditionLink": {
-        "artist": "source-edition-apple-1550951402",
         "routeId": "e44dd02cd1cc97ee18ac7",
         "title": "My Lovely Girl (Original Television Soundtrack), Pt. 1 - Single",
+        "source": "https://music.apple.com/us/album/1550951402",
         "catalogCount": 2,
-        "source": "https://music.apple.com/us/album/1550951402"
+        "artist": "source-edition-apple-1550951402"
       },
       "cover": {
         "provider": "Apple Music",
@@ -486,6 +486,19 @@
         "h": 600,
         "title": "My Lovely Girl (Original Television Soundtrack), Pt. 1 - Single",
         "note": "同源UUID和文件名的官方600px原图，已逐图解码核验；来源引用。"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/my-lovely-girl-original-television-soundtrack-pt-1-single/1550951402?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1550951402",
+        "lookup": "https://itunes.apple.com/lookup?id=1550951402&entity=song&country=us",
+        "date": "2014-09-18",
+        "catalogCount": 2,
+        "priorSource": "https://music.apple.com/us/album/my-lovely-girl-original-television-soundtrack-pt-1-single/1550951402?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1550951402",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
@@ -1965,7 +1978,12 @@
             "https://music.apple.com/us/album/yes-i-am/1888604291"
           ],
           "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1888604291&entity=song&country=us",
-          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。"
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20104423?wl_ref=list_tr_11_mab",
+            "note": "发行方介绍及平台对应发行的完整曲名、曲数、曲序确认（艺人及译名一致）；只有明确主打/共同主打/间奏标其角色，收录仅指本版非主打。"
+          }
         },
         {
           "title": "Finally",
@@ -1978,7 +1996,12 @@
             "https://music.apple.com/us/album/finally/1888604291"
           ],
           "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1888604291&entity=song&country=us",
-          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。"
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/20104423?wl_ref=list_tr_11_mab",
+            "note": "发行方介绍及平台对应发行的完整曲名、曲数、曲序确认（艺人及译名一致）；只有明确主打/共同主打/间奏标其角色，收录仅指本版非主打。"
+          }
         },
         {
           "title": "Love & Hate (Solo Moon Byul)",
@@ -1991,7 +2014,12 @@
             "https://music.apple.com/us/album/love-hate-solo-moon-byul/1888604291"
           ],
           "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1888604291&entity=song&country=us",
-          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。"
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/20104423?wl_ref=list_tr_11_mab",
+            "note": "发行方介绍及平台对应发行的完整曲名、曲数、曲序确认（艺人及译名一致）；只有明确主打/共同主打/间奏标其角色，收录仅指本版非主打。"
+          }
         },
         {
           "title": "AZE GAG",
@@ -2004,7 +2032,12 @@
             "https://music.apple.com/us/album/aze-gag/1888604291"
           ],
           "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1888604291&entity=song&country=us",
-          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。"
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/20104423?wl_ref=list_tr_11_mab",
+            "note": "发行方介绍及平台对应发行的完整曲名、曲数、曲序确认（艺人及译名一致）；只有明确主打/共同主打/间奏标其角色，收录仅指本版非主打。"
+          }
         },
         {
           "title": "DA RA DA (feat. Whee In, Jeff Bernat & B.O.)",
@@ -2017,7 +2050,12 @@
             "https://music.apple.com/us/album/da-ra-da-feat-whee-in-jeff-bernat-b-o/1888604291"
           ],
           "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1888604291&entity=song&country=us",
-          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。"
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/20104423?wl_ref=list_tr_11_mab",
+            "note": "发行方介绍及平台对应发行的完整曲名、曲数、曲序确认（艺人及译名一致）；只有明确主打/共同主打/间奏标其角色，收录仅指本版非主打。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",
@@ -3595,7 +3633,7 @@
       "date": "2019-10-18",
       "type": "single",
       "country": "US",
-      "source": "https://music.apple.com/us/album/queendom-box-of-pandora-pt-1-single/1610987520?uo=4",
+      "source": "https://music.apple.com/us/album/queendom-box-of-pandora-pt-1-single/1610987520",
       "catalogCountSource": "https://music.apple.com/us/album/queendom-box-of-pandora-pt-1-single/1610987520?uo=4",
       "catalogCount": 2,
       "full": false,
@@ -3612,11 +3650,11 @@
       "editionNote": "Apple美国区精确数字发行曲目、原位及署名；只列本艺人经核实参与曲目，非全生涯完整证明。",
       "routeId": "eafc360eb63a121e0d08d",
       "fullEditionLink": {
-        "artist": "i-dle",
         "routeId": "e450510aee376d0ed1f3a",
         "title": "Queendom <Box of Pandora>, Pt. 1",
         "source": "https://music.apple.com/us/album/queendom-box-of-pandora-pt-1-single/1610987520",
-        "catalogCount": 2
+        "catalogCount": 2,
+        "artist": "i-dle"
       },
       "cover": {
         "provider": "Apple Music",
@@ -3625,6 +3663,19 @@
         "w": 600,
         "h": 600,
         "title": "Queendom <Box of Pandora>, Pt. 1"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/queendom-box-of-pandora-pt-1-single/1610987520?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1610987520",
+        "lookup": "https://itunes.apple.com/lookup?id=1610987520&entity=song&country=us",
+        "date": "2019-10-18",
+        "catalogCount": 2,
+        "priorSource": "https://music.apple.com/us/album/queendom-box-of-pandora-pt-1-single/1610987520?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/queendom-box-of-pandora-pt-1-single/1610987520",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
@@ -5623,7 +5674,31 @@
           "routeId": "tf0d100378ad5375e0e70"
         }
       ],
-      "routeId": "ee728c37a292362fdc662"
+      "routeId": "ee728c37a292362fdc662",
+      "cover": {
+        "provider": "Victor Entertainment Japan",
+        "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65565.html",
+        "url": "https://www.jvcmusic.co.jp/img/jackets/VICL-65565.jpg?_c=293c9f69aa1da27910d7cf9433b22d6a",
+        "title": "WAW -Japan Edition-（日本通常盘CD）",
+        "variantLabel": "通常盘 VICL-65565",
+        "w": 800,
+        "h": 800,
+        "sha256": "3e76615f8afc2dcda2b92728a50aae3f6690e9116661f615bad2ceffd7c759b8",
+        "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+      },
+      "coverVariants": [
+        {
+          "provider": "Victor Entertainment Japan",
+          "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VIZL-1942.html",
+          "url": "https://www.jvcmusic.co.jp/img/jackets/VIZL-1942.jpg?_c=aae783ad2be332cf9825cee4384928a8",
+          "title": "WAW -Japan Edition-（日本通常盘CD）",
+          "variantLabel": "限定盘（80页写真册） VIZL-1942",
+          "w": 800,
+          "h": 711,
+          "sha256": "7419502b7e43ecb4a138e461386fc9af2b5e3fdea18b34af6fbacc7f6642397f",
+          "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+        }
+      ]
     },
     {
       "title": "TRAVEL -Japan Edition-（日本通常盘CD）",
@@ -5736,7 +5811,42 @@
           "routeId": "tb50ca8b711a104fc983a"
         }
       ],
-      "routeId": "e73270fe3b4a098bcfa88"
+      "routeId": "e73270fe3b4a098bcfa88",
+      "cover": {
+        "provider": "Victor Entertainment Japan",
+        "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65427.html",
+        "url": "https://www.jvcmusic.co.jp/img/jackets/VICL-65427.jpg?_c=c800d28cb42a8a746a5fd00c528670c7",
+        "title": "TRAVEL -Japan Edition-（日本通常盘CD）",
+        "variantLabel": "通常盘 VICL-65427",
+        "w": 800,
+        "h": 800,
+        "sha256": "958f21f605ae1939dcfb56e90cecd63dd8097976ed88f5e9768dce53e46caacf",
+        "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+      },
+      "coverVariants": [
+        {
+          "provider": "Victor Entertainment Japan",
+          "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VIZL-1803.html",
+          "url": "https://www.jvcmusic.co.jp/img/jackets/VIZL-1803.jpg?_c=9d06be0fb38b0714a761707477982ad0",
+          "title": "TRAVEL -Japan Edition-（日本通常盘CD）",
+          "variantLabel": "初回限定盘A（CD+DVD） VIZL-1803",
+          "w": 800,
+          "h": 800,
+          "sha256": "1254ae4f03fb5a4260b28f311f64114013479f4afc93e2fa6b0e74147bb12512",
+          "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+        },
+        {
+          "provider": "Victor Entertainment Japan",
+          "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VIZL-1804.html",
+          "url": "https://www.jvcmusic.co.jp/img/jackets/VIZL-1804.jpg?_c=eeddb50e7dac7f36eea80e3068b46f02",
+          "title": "TRAVEL -Japan Edition-（日本通常盘CD）",
+          "variantLabel": "初回限定盘B（CD+册） VIZL-1804",
+          "w": 800,
+          "h": 705,
+          "sha256": "446ced703ecf41fcf2542d6ea88beffe946a53962b098116258a07ddc0f2d2fe",
+          "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+        }
+      ]
     },
     {
       "title": "reality in BLACK -Japanese Edition-（日本通常盘CD）",
@@ -5865,7 +5975,387 @@
           "routeId": "t63d507375fcdede984ef"
         }
       ],
-      "routeId": "eb172ab7cb078d5fe2835"
+      "routeId": "eb172ab7cb078d5fe2835",
+      "cover": {
+        "provider": "Victor Entertainment Japan",
+        "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65343.html",
+        "url": "https://www.jvcmusic.co.jp/img/jackets/VICL-65343.jpg?_c=init",
+        "title": "reality in BLACK -Japanese Edition-（日本通常盘CD）",
+        "variantLabel": "通常盘 VICL-65343",
+        "w": 800,
+        "h": 800,
+        "sha256": "87a32c84d2e103ea4ab71ca6649f1073ce11bdf3e798af821890a381dc80b8a9",
+        "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+      },
+      "coverVariants": [
+        {
+          "provider": "Victor Entertainment Japan",
+          "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VIZL-1745.html",
+          "url": "https://www.jvcmusic.co.jp/img/jackets/VIZL-1745.jpg?_c=init",
+          "title": "reality in BLACK -Japanese Edition-（日本通常盘CD）",
+          "variantLabel": "初回限定盘A（CD+DVD） VIZL-1745",
+          "w": 800,
+          "h": 800,
+          "sha256": "a53f8e32cbce9d77907894fd6045f3e1437eaf7bc75a6ddcdc6aab02dcc90a5f",
+          "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+        },
+        {
+          "provider": "Victor Entertainment Japan",
+          "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VIZL-1746.html",
+          "url": "https://www.jvcmusic.co.jp/img/jackets/VIZL-1746.jpg?_c=init",
+          "title": "reality in BLACK -Japanese Edition-（日本通常盘CD）",
+          "variantLabel": "初回限定盘B（CD+DVD+册） VIZL-1746",
+          "w": 800,
+          "h": 710,
+          "sha256": "f0348607f117b862b4a244710c82e849b0f6b250c3547b1853648c9e61a12a51",
+          "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+        }
+      ]
+    },
+    {
+      "title": "I SAY MAMAMOO: THE BEST -Japan Edition- [Japan physical 3CD]",
+      "date": "2022-03-23",
+      "type": "compilation",
+      "credit": "MAMAMOO",
+      "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+      "typeSource": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+      "catalogCount": 40,
+      "catalogCountSource": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Paint Me (Orchestra ver.)",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t1e656476d2ac3e46f211"
+        },
+        {
+          "title": "Starry Night (Orchestra ver.)",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t89f95660b8076fc0b796"
+        },
+        {
+          "title": "gogobebe (Rock ver.)",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 3,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t81a7c39c128c75fad4ab"
+        },
+        {
+          "title": "Egotistic (Blistering sun ver.)",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 4,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t28e1f382b14edd2ca5de"
+        },
+        {
+          "title": "You're the best 2021",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 5,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "tf2413f16efdf9a35bc06"
+        },
+        {
+          "title": "I Miss You 2021",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 6,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t2d9295048ba89a3ad740"
+        },
+        {
+          "title": "Happier than Ever",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 7,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t67f86f2b55ead2ccf852"
+        },
+        {
+          "title": "HeeHeeHaHeHo Part 2",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 8,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t4da93e9770d118cc6943"
+        },
+        {
+          "title": "Words Don't Come Easy 2021",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 9,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t44cba4a71449b858f0b2"
+        },
+        {
+          "title": "Piano Man 2021",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 10,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t6f64843d570d0ede9f6b"
+        },
+        {
+          "title": "AHH OOP 2021",
+          "credit": "MAMAMOO",
+          "disc": 1,
+          "number": 11,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "tcb2fe699709f234f5c84"
+        },
+        {
+          "title": "Decalcomanie 2021",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 1,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t4f29c23007b0fa19d0f1"
+        },
+        {
+          "title": "AYA (Traditional ver.)",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 2,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "ta3e9aa2a368bedf5f06f"
+        },
+        {
+          "title": "HIP (Remix ver.)",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 3,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "td3269a71c330f63eb2a3"
+        },
+        {
+          "title": "A little bit 2021",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 4,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t18241b065cd038d8a6f3"
+        },
+        {
+          "title": "Wind flower (Dramatic ver.)",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 5,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t35ccd09272dd553ec493"
+        },
+        {
+          "title": "Um Oh Ah Yeh 2021",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 6,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t20b8142d7021305f1e2f"
+        },
+        {
+          "title": "Don't Be Happy 2021",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 7,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "tede1c45892dddac2551c"
+        },
+        {
+          "title": "Peppermint Chocolate (MMM ver.)",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 8,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t4cfce450a46389adf9d9"
+        },
+        {
+          "title": "mumumumuch",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 9,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t981a097c1d6b7d1633cd"
+        },
+        {
+          "title": "Destiny (Extended ver.)",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 10,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t70bb913684d8d634c1ca"
+        },
+        {
+          "title": "Mr. Ambiguous 2021",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 11,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "tbbda40340728f34851c4"
+        },
+        {
+          "title": "Yes I am (Funk boost ver.)",
+          "credit": "MAMAMOO",
+          "disc": 2,
+          "number": 12,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "tc4096fa34293c4835b77"
+        },
+        {
+          "title": "Decalcomanie -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 1,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "te46c476e725c9399399a"
+        },
+        {
+          "title": "You Don't Know Me",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 2,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "ta8e01e5eb4ce736f99ba"
+        },
+        {
+          "title": "Wind flower -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 3,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t60a8b77726ad4c49d707"
+        },
+        {
+          "title": "Sleep Talk",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 4,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "td488c8d860e1f5c087cf"
+        },
+        {
+          "title": "Starry Night -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 5,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "tca9bb9cb239b37fd3018"
+        },
+        {
+          "title": "Egotistic -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 6,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t793444a097ae9cfe7478"
+        },
+        {
+          "title": "gogobebe -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 7,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t2d4e70339b59c645b1b0"
+        },
+        {
+          "title": "涙そうそう",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 8,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t6dd12d5b3696f49f9b45"
+        },
+        {
+          "title": "HIP -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 9,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "tf7edeb167dbbfc666d6e"
+        },
+        {
+          "title": "Shampoo",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 10,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t997688e7384e1fffbc23"
+        },
+        {
+          "title": "AYA -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 11,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "te29ddd38f8b10a54f9cf"
+        },
+        {
+          "title": "Dingga -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 12,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "te03331a16db04134da14"
+        },
+        {
+          "title": "Just Believe In Love",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 13,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "tb756b7b52b732b78a385"
+        },
+        {
+          "title": "Where Are We Now -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 14,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t725ada25fceeb72d4acc"
+        },
+        {
+          "title": "mumumumuch -Japanese ver.-",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 15,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t2573209492cfca05baa1"
+        },
+        {
+          "title": "Strange Day",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 16,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t3af0f00238a42bf0b6b7"
+        },
+        {
+          "title": "Smile",
+          "credit": "MAMAMOO",
+          "disc": 3,
+          "number": 17,
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+          "routeId": "t056dca7f25313f510ded"
+        }
+      ],
+      "routeId": "e2173ea570c6fdea8bf73",
+      "editionNote": "Victor最终发行目录确认3CD：11+12+17=40；VICL-65675～7通常版与VIZL-2047初回版音频共通，蓝光不计。原日本数字17轨版保留；初期预告第三盘未列最后收录曲Smile，最终厂牌目录为准。 初回限定版官网 https://www.jvcmusic.co.jp/-/Discography/A026257/VIZL-2047.html 两商品封面原图SHA相同，不重复计图。",
+      "cover": {
+        "source": "https://www.jvcmusic.co.jp/-/Discography/A026257/VICL-65675.html",
+        "url": "https://www.jvcmusic.co.jp/img/jackets/VICL-65675.jpg?_c=317c3a304d5e547183524c7dd9beb9ab",
+        "w": 800,
+        "h": 800,
+        "sha256": "6c32c71035c8f514637f010984b24106306ce27b7bd38659b86a91eb1c7cf911",
+        "provider": "Victor Entertainment Japan",
+        "note": "日本发行方相应商品详情的独立封面真实原图解码；仅网页引用，版权归原权利方。",
+        "title": "I SAY MAMAMOO: THE BEST -Japan Edition- [Japan physical 3CD]"
+      }
     }
   ],
   "routeHistory": []

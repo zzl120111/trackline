@@ -1103,7 +1103,7 @@
       "date": "2012-07-17",
       "type": "ost",
       "credit": "MBLAQ",
-      "source": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589",
+      "source": "https://music.apple.com/us/album/547136589",
       "typeSource": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589",
       "full": false,
       "tracks": [
@@ -1138,11 +1138,24 @@
         "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
       },
       "fullEditionLink": {
-        "artist": "source-edition-apple-547136589",
         "routeId": "e7b5c47d97073aba6e90e",
         "title": "GHOST (Original Television Soundtrack)",
         "source": "https://music.apple.com/us/album/547136589",
-        "catalogCount": 17
+        "catalogCount": 17,
+        "artist": "source-edition-apple-547136589"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "547136589",
+        "lookup": "https://itunes.apple.com/lookup?id=547136589&entity=song&country=us",
+        "date": "2012-07-17",
+        "catalogCount": 17,
+        "priorSource": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589",
+        "canonicalSource": "https://music.apple.com/us/album/547136589",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
@@ -1894,6 +1907,42 @@
         "catalogCount": 17
       },
       "routeId": "e9732fde34242d651a07e"
+    },
+    {
+      "title": "I Belong to You",
+      "date": "2011-05-31",
+      "type": "ost",
+      "credit": "MBLAQ",
+      "source": "https://open.spotify.com/album/71eI1kkmjF71GzJJKc85qB",
+      "typeSource": "https://open.spotify.com/album/71eI1kkmjF71GzJJKc85qB",
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/71eI1kkmjF71GzJJKc85qB",
+      "full": true,
+      "tracks": [
+        {
+          "title": "I Belong to You",
+          "credit": "MBLAQ",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/2lNtl0ls0uYaNzkWhvkR4F",
+          "spotify_source": "https://open.spotify.com/track/2lNtl0ls0uYaNzkWhvkR4F",
+          "routeId": "tdf6eeefd42849dabfaf3"
+        }
+      ],
+      "routeId": "e4ddf7c3e62751a8b83f1",
+      "dateSource": "https://world.kbs.co.kr/service/contents_view.htm?board_code=music_artist&board_seq=234303&id=&lang=e&menu_cate=artist&page=53",
+      "verified_spotify_album": "https://open.spotify.com/album/71eI1kkmjF71GzJJKc85qB",
+      "editionNote": "KBS艺人发行档案原OST分辑日期2011-05-31；Spotify READY 1/1。不同于2011-06-21完整版OST。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/71eI1kkmjF71GzJJKc85qB",
+        "title": "I Belong to You",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028dd63331ce7306ef05c93844",
+        "w": 300,
+        "h": 300,
+        "sha256": "b96bb372200b75a1fb3f8917ef2d3d4ee45bebf90dd3cff68c4fa4d719df4d25",
+        "note": "指定版次商品／Spotify公开元数据原封面，实测解码，仅引用展示。"
+      }
     }
   ],
   "routeHistory": [

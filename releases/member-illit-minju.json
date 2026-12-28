@@ -62,7 +62,7 @@
       "title": "Last Summer (Original Soundtrack)",
       "date": "2025-12-07",
       "type": "ost",
-      "source": "https://music.apple.com/us/album/last-summer-original-soundtrack/1858523819?uo=4",
+      "source": "https://music.apple.com/us/album/1858523819",
       "catalogCountSource": "https://music.apple.com/us/album/last-summer-original-soundtrack/1858523819?uo=4",
       "catalogCount": 28,
       "full": false,
@@ -93,11 +93,24 @@
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
       },
       "fullEditionLink": {
-        "artist": "source-edition-apple-1858523819",
         "routeId": "e46625e6f7834c35c7a7f",
         "title": "Last Summer (Original Soundtrack)",
         "source": "https://music.apple.com/us/album/1858523819",
-        "catalogCount": 28
+        "catalogCount": 28,
+        "artist": "source-edition-apple-1858523819"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/last-summer-original-soundtrack/1858523819?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1858523819",
+        "lookup": "https://itunes.apple.com/lookup?id=1858523819&entity=song&country=us",
+        "date": "2025-12-07",
+        "catalogCount": 28,
+        "priorSource": "https://music.apple.com/us/album/last-summer-original-soundtrack/1858523819?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1858523819",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     }
   ],

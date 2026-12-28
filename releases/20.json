@@ -341,18 +341,31 @@
       "routeId": "e625fe6d45ddcc50f75b8",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fb81a14e328198e0e3552c7c",
         "source": "https://open.spotify.com/album/1gQk8NC8mwIG40cx830fDE",
+        "url": "https://i.scdn.co/image/ab67616d0000b273fb81a14e328198e0e3552c7c",
         "title": "El Condor Pasa",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "7642f499c799951c7700fa4f93821c9aefb83156b9dd510df2c74225a0a20230",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2007 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/el-condor-pasa/1804621859?uo=4"
       },
       "catalogCount": 14,
-      "catalogCountSource": "https://music.apple.com/us/album/el-condor-pasa/1804621859?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/el-condor-pasa/1804621859?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/1gQk8NC8mwIG40cx830fDE",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fb81a14e328198e0e3552c7c",
+          "source": "https://open.spotify.com/album/1gQk8NC8mwIG40cx830fDE",
+          "title": "El Condor Pasa",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "Incompletion",
@@ -416,7 +429,18 @@
           "routeId": "t0c91a7ae20ed52309133",
           "alternateSources": [
             "https://open.spotify.com/album/4RiZNCbGgWla2OZipVAJ0w"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1WapVRcBp2UKUUw6wM788o",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1WapVRcBp2UKUUw6wM788o",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         },
         {
           "title": "녹슨 가슴 (Instrumental)",
@@ -427,25 +451,49 @@
           "routeId": "tf82fc265730aae4f8f62",
           "alternateSources": [
             "https://open.spotify.com/album/4RiZNCbGgWla2OZipVAJ0w"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0GR574JhRU48iAByX7Vom0",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0GR574JhRU48iAByX7Vom0",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/289790",
       "routeId": "e68e61463cce72a4f9785",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b5cb9669ef809fafc758c381",
         "source": "https://open.spotify.com/album/4RiZNCbGgWla2OZipVAJ0w",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b5cb9669ef809fafc758c381",
         "title": "Incompletion",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "24928c873e8275441559c1fcc6043d25b76fd673bff1f90ebf2586d0818ddc61",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2007 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/incompletion-ep/1804678738?uo=4"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/incompletion-ep/1804678738?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/incompletion-ep/1804678738?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/4RiZNCbGgWla2OZipVAJ0w",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b5cb9669ef809fafc758c381",
+          "source": "https://open.spotify.com/album/4RiZNCbGgWla2OZipVAJ0w",
+          "title": "Incompletion",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "Inside Story",
@@ -1125,7 +1173,7 @@
       "date": "2010-05-12",
       "type": "ost",
       "credit": "Rainbow, Monday Kiz & Gilme",
-      "source": "https://music.apple.com/us/album/1754650191",
+      "source": "https://music.apple.com/us/album/call-of-the-country-original-soundtrack-part-1-ep/1754650191",
       "identitySource": "https://music.apple.com/us/artist/507361998",
       "catalogCount": 6,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1754650191&country=us&entity=song&limit=200",
@@ -1137,11 +1185,11 @@
         "source": "https://music.apple.com/us/album/1754650191"
       },
       "fullEditionLink": {
-        "artist": "rainbow",
         "routeId": "ea383472772828224ac8c",
         "title": "Call of the Country (Original Soundtrack) Part.1",
         "source": "https://music.apple.com/us/album/call-of-the-country-original-soundtrack-part-1-ep/1754650191",
-        "catalogCount": 6
+        "catalogCount": 6,
+        "artist": "rainbow"
       },
       "participationEdition": true,
       "routeId": "efb89587ae878102ce3be",
@@ -1183,6 +1231,19 @@
         "h": 100,
         "title": "Call of the Country (Original Soundtrack) Part.1",
         "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/1754650191",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1754650191",
+        "lookup": "https://itunes.apple.com/lookup?id=1754650191&entity=song&country=us",
+        "date": "2010-05-12",
+        "catalogCount": 6,
+        "priorSource": "https://music.apple.com/us/album/1754650191",
+        "canonicalSource": "https://music.apple.com/us/album/call-of-the-country-original-soundtrack-part-1-ep/1754650191",
+        "positionMatches": 2,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
@@ -1320,14 +1381,27 @@
       "routeId": "e69f918803c2bc4651afd",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02313e40c18ece84a1a4635612",
         "source": "https://open.spotify.com/album/7orQchbU9A4tMIVPEQbDBq",
+        "url": "https://i.scdn.co/image/ab67616d0000b273313e40c18ece84a1a4635612",
         "title": "ru:t;",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "aeda1c26a3b3156ea15c8c56488ab697fc9c11d498e2c1975e290e48ca682df9",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 11,
-      "catalogCountSource": "https://open.spotify.com/album/7orQchbU9A4tMIVPEQbDBq"
+      "catalogCountSource": "https://open.spotify.com/album/7orQchbU9A4tMIVPEQbDBq",
+      "verified_spotify_album": "https://open.spotify.com/album/7orQchbU9A4tMIVPEQbDBq",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02313e40c18ece84a1a4635612",
+          "source": "https://open.spotify.com/album/7orQchbU9A4tMIVPEQbDBq",
+          "title": "ru:t;",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "Summer",
@@ -1475,7 +1549,18 @@
           "routeId": "t8977ab8035d44e316d5f",
           "alternateSources": [
             "https://open.spotify.com/album/60kBlHvCCgC8ysORtYJzLY"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0qLMjY5cU6ndwlJRfFcWO7",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0qLMjY5cU6ndwlJRfFcWO7",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         },
         {
           "title": "사랑해 그리고 기억해 (Instrumental)",
@@ -1486,25 +1571,49 @@
           "routeId": "t297339dbd237dc5b52b4",
           "alternateSources": [
             "https://open.spotify.com/album/60kBlHvCCgC8ysORtYJzLY"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3t4qp82EgDUlZbRzVIr8RL",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3t4qp82EgDUlZbRzVIr8RL",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/323305",
       "routeId": "e456ebc442ce61a16707d",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d381c0d6e5fd2f0d49b67b6c",
         "source": "https://open.spotify.com/album/60kBlHvCCgC8ysORtYJzLY",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d381c0d6e5fd2f0d49b67b6c",
         "title": "Nostalgia",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "d3162d1164a6af8a20a27c9707cc8399c2dca33766bc938f8746ddfaf8be4141",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2011 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/nostalgia-ep/1804592711?uo=4"
       },
       "catalogCount": 4,
-      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-ep/1804592711?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-ep/1804592711?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/60kBlHvCCgC8ysORtYJzLY",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d381c0d6e5fd2f0d49b67b6c",
+          "source": "https://open.spotify.com/album/60kBlHvCCgC8ysORtYJzLY",
+          "title": "Nostalgia",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "NOSTalgia Pt. 2",
@@ -1546,7 +1655,18 @@
           "routeId": "td39f79a514378fdd2ad6",
           "alternateSources": [
             "https://open.spotify.com/album/0qUGGLKHU0OHixkk1ZR1YX"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/5Twe1L01ouEm8DwjXHQK3n",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/5Twe1L01ouEm8DwjXHQK3n",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         },
         {
           "title": "이 밤이 지나면 (Instrumental)",
@@ -1557,25 +1677,49 @@
           "routeId": "t97f05962736c3c46205f",
           "alternateSources": [
             "https://open.spotify.com/album/0qUGGLKHU0OHixkk1ZR1YX"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/5JOfSoPRMZmiA9UNQLwfj3",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/5JOfSoPRMZmiA9UNQLwfj3",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/289790",
       "routeId": "e6d0854b99df1435eb07f",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e35689a64c7b5088c536f25a",
         "source": "https://open.spotify.com/album/0qUGGLKHU0OHixkk1ZR1YX",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e35689a64c7b5088c536f25a",
         "title": "NOSTalgia Pt. 2",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "049a7937b968677dacb15da5b15c3e1410d3d7212d86711b4892f7d1cc5457c8",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2011 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/nostalgia-pt-2-ep/1811662827?uo=4"
       },
       "catalogCount": 4,
-      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-pt-2-ep/1811662827?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-pt-2-ep/1811662827?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/0qUGGLKHU0OHixkk1ZR1YX",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e35689a64c7b5088c536f25a",
+          "source": "https://open.spotify.com/album/0qUGGLKHU0OHixkk1ZR1YX",
+          "title": "NOSTalgia Pt. 2",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "Soul train, Pt. 1",
@@ -1699,7 +1843,18 @@
           "routeId": "tdcdf413321e08135d03a",
           "alternateSources": [
             "https://open.spotify.com/album/1jD8vHw5k6FWJ8tEbSTr4j"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6mBRc2FSHWN8b99mKILKbw",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6mBRc2FSHWN8b99mKILKbw",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         },
         {
           "title": "슈루룹 (Instrumental)",
@@ -1710,25 +1865,49 @@
           "routeId": "t131620621c51fe8f8c78",
           "alternateSources": [
             "https://open.spotify.com/album/1jD8vHw5k6FWJ8tEbSTr4j"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3IpogBgY4o5QtTzzOo9OWx",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3IpogBgY4o5QtTzzOo9OWx",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/289790",
       "routeId": "ed3336cc8248d02ca973c",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021d1a07efa97a57e534717425",
         "source": "https://open.spotify.com/album/1jD8vHw5k6FWJ8tEbSTr4j",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731d1a07efa97a57e534717425",
         "title": "Memories Cantare",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "c73b80bdf06bf30ecbbddcf6e1abdd8f1db26df2e5ab6e3b61afdd6814fc0f01",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2011 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/memories-cantare/1804671850?uo=4"
       },
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/us/album/memories-cantare/1804671850?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/memories-cantare/1804671850?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/1jD8vHw5k6FWJ8tEbSTr4j",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021d1a07efa97a57e534717425",
+          "source": "https://open.spotify.com/album/1jD8vHw5k6FWJ8tEbSTr4j",
+          "title": "Memories Cantare",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "가슴앓이",
@@ -1759,21 +1938,45 @@
           "routeId": "t42e7d42afea780aac9ff",
           "alternateSources": [
             "https://open.spotify.com/album/1HxyNMbLsYpwJ5jdV9NtZl"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/0VbGpq8BQo72I0Kniobn2e",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/0VbGpq8BQo72I0Kniobn2e",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/289790",
       "routeId": "e2749ce2524f9671a1ebc",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02807a622cb7d1b7cf6438d1a8",
         "source": "https://open.spotify.com/album/1HxyNMbLsYpwJ5jdV9NtZl",
+        "url": "https://i.scdn.co/image/ab67616d0000b273807a622cb7d1b7cf6438d1a8",
         "title": "가슴앓이",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "ac2c943a02f90347f08dae2df2a3fe281abb96e29ae68f55257ba6ab836f5357",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://open.spotify.com/album/1HxyNMbLsYpwJ5jdV9NtZl"
+      "catalogCountSource": "https://open.spotify.com/album/1HxyNMbLsYpwJ5jdV9NtZl",
+      "verified_spotify_album": "https://open.spotify.com/album/1HxyNMbLsYpwJ5jdV9NtZl",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02807a622cb7d1b7cf6438d1a8",
+          "source": "https://open.spotify.com/album/1HxyNMbLsYpwJ5jdV9NtZl",
+          "title": "가슴앓이",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "Soul train, Pt. 2",
@@ -1896,25 +2099,49 @@
           "routeId": "td03db2ee56a541ac10fa",
           "alternateSources": [
             "https://open.spotify.com/album/6F1mMEYBwfEfuneNOX0j4M"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4M2nTMVDyC39iREyWW8Ixk",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4M2nTMVDyC39iREyWW8Ixk",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/323305",
       "routeId": "e67f667fa94fd9703e4ae",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02de266eeda062f55d15f9c6cb",
         "source": "https://open.spotify.com/album/6F1mMEYBwfEfuneNOX0j4M",
+        "url": "https://i.scdn.co/image/ab67616d0000b273de266eeda062f55d15f9c6cb",
         "title": "Nostalgia Pt. 3",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "c396c69527693fc39e6ece85856a542b8a21c1a23d296df78e4c22b546c5c771",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2011 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/nostalgia-pt-3-single/1811608006?uo=4"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-pt-3-single/1811608006?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-pt-3-single/1811608006?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/6F1mMEYBwfEfuneNOX0j4M",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02de266eeda062f55d15f9c6cb",
+          "source": "https://open.spotify.com/album/6F1mMEYBwfEfuneNOX0j4M",
+          "title": "Nostalgia Pt. 3",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "Nostalgia Pt. 3-2",
@@ -1945,25 +2172,49 @@
           "routeId": "t2f60b131d89d14edd65b",
           "alternateSources": [
             "https://open.spotify.com/album/2eVb5vWUzlVl8t5g3IkOIZ"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6IH48iO8NDio0Qylc8j4Ld",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6IH48iO8NDio0Qylc8j4Ld",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/323305",
       "routeId": "e01e303f9c7d9b02ec6f7",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ceedae8acdf91d736a44feb4",
         "source": "https://open.spotify.com/album/2eVb5vWUzlVl8t5g3IkOIZ",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ceedae8acdf91d736a44feb4",
         "title": "Nostalgia Pt. 3-2",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "452d51d5f5717e8b78055a88954fc5dc8b112548bc491117374f71c622c8d7e0",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2011 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/nostalgia-pt-3-2-single/1811608304?uo=4"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-pt-3-2-single/1811608304?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-pt-3-2-single/1811608304?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/2eVb5vWUzlVl8t5g3IkOIZ",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ceedae8acdf91d736a44feb4",
+          "source": "https://open.spotify.com/album/2eVb5vWUzlVl8t5g3IkOIZ",
+          "title": "Nostalgia Pt. 3-2",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "단선율",
@@ -2087,7 +2338,18 @@
           "routeId": "ta7fc52d8aea8382d68f8",
           "alternateSources": [
             "https://open.spotify.com/album/15muYvArW0VTkTnBiDeXxk"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3M51hcRT42z7uYtDuEIds1",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3M51hcRT42z7uYtDuEIds1",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         },
         {
           "title": "공기 (Instrumental)",
@@ -2098,25 +2360,49 @@
           "routeId": "t436c5d65295420f99b5c",
           "alternateSources": [
             "https://open.spotify.com/album/15muYvArW0VTkTnBiDeXxk"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/10chpzIRdMWzuAvM9YUW9F",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/10chpzIRdMWzuAvM9YUW9F",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/289790",
       "routeId": "e95f4c14eab816c5290e7",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ec2dfe9cf8c4249caaa414e2",
         "source": "https://open.spotify.com/album/15muYvArW0VTkTnBiDeXxk",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ec2dfe9cf8c4249caaa414e2",
         "title": "The Ballad",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "afa56724cf5fb727a2dce714d5ddf6822eef501aa5a6e9b3eb735edc7ee19908",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2011 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/the-ballad/1804684015?uo=4"
       },
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/us/album/the-ballad/1804684015?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/the-ballad/1804684015?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/15muYvArW0VTkTnBiDeXxk",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ec2dfe9cf8c4249caaa414e2",
+          "source": "https://open.spotify.com/album/15muYvArW0VTkTnBiDeXxk",
+          "title": "The Ballad",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "The Moon That Embraces the Sun, Pt. 4 (Original Television Soundtrack) [NONE]",
@@ -2321,7 +2607,18 @@
           "routeId": "t03e96cc16a97e138936b",
           "alternateSources": [
             "https://open.spotify.com/album/20Yp6tcXGeDzUtLbdXLT32"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/1MmpGxrt4A78xnuLSWk9GJ",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/1MmpGxrt4A78xnuLSWk9GJ",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/album/323305",
@@ -2329,18 +2626,31 @@
       "routeId": "e0fc1cd2d781d05ff7a47",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ff3bba90664c7ddda17802e3",
         "source": "https://open.spotify.com/album/20Yp6tcXGeDzUtLbdXLT32",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ff3bba90664c7ddda17802e3",
         "title": "Nostalgia (2012 Remake Version)",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "3c2415c7093907ff701d346409c7c1c1e6cc325626b55367c0b29198366299a0",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2012 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/nostalgia-2012-remake-version/1804592461?uo=4"
       },
       "catalogCount": 9,
-      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-2012-remake-version/1804592461?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/nostalgia-2012-remake-version/1804592461?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/20Yp6tcXGeDzUtLbdXLT32",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ff3bba90664c7ddda17802e3",
+          "source": "https://open.spotify.com/album/20Yp6tcXGeDzUtLbdXLT32",
+          "title": "Nostalgia (2012 Remake Version)",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "Healing Activity",
@@ -2433,18 +2743,31 @@
       "routeId": "e7c03a608cbf405ed1a44",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be3a3e4e5bffd03b01fe84e7",
         "source": "https://open.spotify.com/album/0A1kduD5RmQtl8E4O1vcbA",
+        "url": "https://i.scdn.co/image/ab67616d0000b273be3a3e4e5bffd03b01fe84e7",
         "title": "Healing Activity",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "aaeb0c36eb92b93ff0f9e63fd2107bd93f5f43f469ac9ac8e6f1aa9ad66d3d8b",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2012 Beyond Music,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/healing-activity/1811604556?uo=4"
       },
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/us/album/healing-activity/1811604556?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/healing-activity/1811604556?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/0A1kduD5RmQtl8E4O1vcbA",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be3a3e4e5bffd03b01fe84e7",
+          "source": "https://open.spotify.com/album/0A1kduD5RmQtl8E4O1vcbA",
+          "title": "Healing Activity",
+          "w": 300,
+          "h": 300
+        }
+      ]
     },
     {
       "title": "Full House Take 2 (Original Television Soundtrack, Pt. 2)",

@@ -298,7 +298,7 @@
       "type": "compilation",
       "date": "2022-12-26",
       "credit": "SMTOWN",
-      "source": "https://music.apple.com/us/album/2022-winter-smtown-smcu-palace/1660716275",
+      "source": "https://music.apple.com/us/album/1660716275",
       "full": false,
       "tracks": [
         {
@@ -327,11 +327,24 @@
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
       },
       "fullEditionLink": {
-        "artist": "source-edition-apple-1660716275",
         "routeId": "e527840ad98fbc948d01e",
         "title": "2022 Winter SMTOWN : SMCU PALACE",
         "source": "https://music.apple.com/us/album/1660716275",
-        "catalogCount": 10
+        "catalogCount": 10,
+        "artist": "source-edition-apple-1660716275"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/2022-winter-smtown-smcu-palace/1660716275",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1660716275",
+        "lookup": "https://itunes.apple.com/lookup?id=1660716275&entity=song&country=us",
+        "date": "2022-12-26",
+        "catalogCount": 10,
+        "priorSource": "https://music.apple.com/us/album/2022-winter-smtown-smcu-palace/1660716275",
+        "canonicalSource": "https://music.apple.com/us/album/1660716275",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
@@ -1304,6 +1317,55 @@
         "title": "Sweet Stranger and Me (Original Soundtrack)",
         "source": "https://open.spotify.com/album/4X63uyZ2wE6IbTSXxV2JSx",
         "catalogCount": 18
+      }
+    },
+    {
+      "title": "The Tale Of Nokdu (Original Television Soundtrack), Pt. 1",
+      "date": "2019-10-01",
+      "type": "ost",
+      "credit": "NCT U",
+      "source": "https://open.spotify.com/album/7lTV3zl1MT8axUtdHqRaWp",
+      "typeSource": "https://open.spotify.com/album/7lTV3zl1MT8axUtdHqRaWp",
+      "catalogCount": 2,
+      "catalogCountSource": "https://open.spotify.com/album/7lTV3zl1MT8axUtdHqRaWp",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Baby Only You (Sung by DOYOUNG, MARK)",
+          "credit": "NCT U",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0Q3t5qJw8No9ejxyQRPuk0",
+          "spotify_source": "https://open.spotify.com/track/0Q3t5qJw8No9ejxyQRPuk0",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/937272",
+            "note": "发行平台标注主打；主唱明确为DOYOUNG、MARK。"
+          },
+          "routeId": "tf56bea87504ee2d14e4e",
+          "verifiedContributors": [
+            {
+              "id": "member-nct-mark",
+              "name": "MARK",
+              "role": "合作演唱",
+              "source": "https://music.bugs.co.kr/album/937272",
+              "identitySource": "https://music.apple.com/us/album/the-tale-of-nokdu-original-television-soundtrack-pt/1481817691"
+            }
+          ]
+        }
+      ],
+      "routeId": "ee92e35b9dae8d47a12db",
+      "dateSource": "https://music.apple.com/us/album/the-tale-of-nokdu-original-television-soundtrack-pt/1481817691",
+      "verified_spotify_album": "https://open.spotify.com/album/7lTV3zl1MT8axUtdHqRaWp",
+      "editionNote": "NCT U正式OST，标题明确DOYOUNG和MARK演唱正曲；仅成员本人参与曲，排除伴奏，不计个人独立发行。",
+      "participation": true,
+      "participationSource": "https://music.bugs.co.kr/album/937272",
+      "fullEditionLink": {
+        "artist": "nct-u",
+        "routeId": "e1348f5d17d2fa5b55816",
+        "title": "The Tale Of Nokdu (Original Television Soundtrack), Pt. 1",
+        "source": "https://open.spotify.com/album/7lTV3zl1MT8axUtdHqRaWp",
+        "catalogCount": 2
       }
     }
   ],

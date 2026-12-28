@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-28",
+  "batch": "10:10 SGT",
+  "base": "3881073f074fc8e544b90016935146d215476b4a",
+  "reviewedCandidates": [],
+  "previousReviewFiles": [
+    "catalog-audit-20261228-photo-review-0010.json",
+    "catalog-audit-20261228-photo-review-0110.json",
+    "catalog-audit-20261228-photo-review-0210.json",
+    "catalog-audit-20261228-photo-review-0310.json",
+    "catalog-audit-20261228-photo-review-0410.json",
+    "catalog-audit-20261228-photo-review-0510.json",
+    "catalog-audit-20261228-photo-review-0610.json",
+    "catalog-audit-20261228-photo-review-0710.json",
+    "catalog-audit-20261228-photo-review-0810.json",
+    "catalog-audit-20261228-photo-review-0910.json"
+  ],
+  "newCandidateCount": 0,
+  "pendingCandidates": 0,
+  "removedReferences": 0,
+  "audit": {
+    "refs": 3400,
+    "owners": 983,
+    "decodeUniquePaths": 3188,
+    "unavailableLocalRefs": 0,
+    "shaMismatches": 0,
+    "strictWithinGalleryDuplicates": 0,
+    "perceptualOrSourceCandidates": 215,
+    "crossOwnerExactSharedPhotos": 14,
+    "releaseCoverVariantCount": 130,
+    "sameCoverReferencesWithinVariantList": 0
+  },
+  "note": "全图库按实际本地文件解码与SHA、相似度比对。旧候选不重复人工核验；同一艺人根/成员双身份可共用合法同人照片，团体场景不计个人。无硬重复、未删原图。"
+}

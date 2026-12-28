@@ -198,7 +198,18 @@
           "number": 8,
           "url": "https://open.spotify.com/track/3zoFBsL5XGl7kPdFw3KvFI",
           "version": "伴奏",
-          "routeId": "t2ad5ae608dcbe440bdaa"
+          "routeId": "t2ad5ae608dcbe440bdaa",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3zoFBsL5XGl7kPdFw3KvFI",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3zoFBsL5XGl7kPdFw3KvFI",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "spotifySource": "https://open.spotify.com/album/095gkfwT83mI2peXIA2fZ2",

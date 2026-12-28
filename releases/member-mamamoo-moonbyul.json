@@ -446,7 +446,16 @@
         "title": "Greetings (안부)"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81453612"
+      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81453612",
+      "alternateFullEditionEvidence": {
+        "artist": "source-edition-a57545796e8834",
+        "routeId": "ea0b9ffa50ba990f54db1",
+        "title": "Say hello",
+        "source": "https://open.spotify.com/album/3KL1ALTLwYaCcxzxNIRrWK",
+        "catalogCount": 2,
+        "sameEditionVerified": false,
+        "note": "Spotify完整目录、发布日期、曲数及参与对应位置已核，原平台发行ID不同，不冒充原版。"
+      }
     },
     {
       "title": "門OON : REPACKAGE",
@@ -838,7 +847,7 @@
       "type": "single",
       "date": "2022-01-04",
       "credit": "ITZY, SOYEON, Solar & Moon Byul",
-      "source": "https://music.apple.com/us/album/1603086713",
+      "source": "https://music.apple.com/us/album/street-dance-girls-fighter-sgf-special-single/1603086713",
       "full": false,
       "tracks": [
         {
@@ -871,6 +880,19 @@
         "source": "https://music.apple.com/us/album/street-dance-girls-fighter-sgf-special-single/1603086713",
         "catalogCount": 3,
         "artist": "itzy"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/1603086713",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1603086713",
+        "lookup": "https://itunes.apple.com/lookup?id=1603086713&entity=song&country=us",
+        "date": "2022-01-04",
+        "catalogCount": 3,
+        "priorSource": "https://music.apple.com/us/album/1603086713",
+        "canonicalSource": "https://music.apple.com/us/album/street-dance-girls-fighter-sgf-special-single/1603086713",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {

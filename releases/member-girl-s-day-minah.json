@@ -14,10 +14,10 @@
       "identitySource": "https://open.spotify.com/track/55oIh0FntQi7sULSGBomHw",
       "full": false,
       "fullEditionLink": {
-        "artist": "vixx",
-        "routeId": "e77c7efefab160b941247",
-        "title": "Hyde",
-        "source": "https://music.apple.com/us/album/hyde-ep/1527027907",
+        "artist": "source-edition-d1ad420e03a221",
+        "routeId": "e472f8f656396e5982bfa",
+        "title": "hyde",
+        "source": "https://open.spotify.com/album/5hdCjtGfmHewFl2tJ17QaD",
         "catalogCount": 6
       },
       "editionNote": "Only verified feature recording attributed to Girl's Day Minah directly in title, not VIXX group catalog. Spotify READY total 6; existing Apple mother edition has same count and exact feature position. Preserve original track position, credited feature. Same recording appears in two distinct editions; do not count as two distinct songs.",
@@ -55,10 +55,10 @@
       "identitySource": "https://open.spotify.com/track/0uHc1C6IDkM6PeBjxQbZ6Z",
       "full": false,
       "fullEditionLink": {
-        "artist": "vixx",
-        "routeId": "e68624e10bc6ca4e32699",
+        "artist": "source-edition-efc2f26d617674",
+        "routeId": "e85f8ce154a63ebf33c16",
         "title": "Jekyll",
-        "source": "https://music.apple.com/us/album/jekyll/1527027995",
+        "source": "https://open.spotify.com/album/4eKgAy7NzR8qGiJ1GNdirN",
         "catalogCount": 9
       },
       "editionNote": "Only verified feature recording attributed to Girl's Day Minah directly in title, not VIXX group catalog. Spotify READY total 9; existing Apple mother edition has same count and exact feature position. Preserve original track position, credited feature. Same recording appears in two distinct editions; do not count as two distinct songs.",
@@ -151,11 +151,11 @@
       "identitySource": "https://open.spotify.com/track/2wWmyBiHG6borXcaxR5ggM",
       "full": false,
       "fullEditionLink": {
-        "artist": "mc-mong",
-        "routeId": "ea34b7e4c2ad9ae18480d",
-        "title": "Miss Me Or Diss Me",
-        "source": "https://music.apple.com/us/album/miss-me-or-diss-me/936541824",
-        "catalogCount": 13
+        "routeId": "eef239a62cd45b441c0c6",
+        "title": "MISS ME OR DISS ME",
+        "source": "https://open.spotify.com/album/4JCq967rN8Lz3m00yWLu1l",
+        "catalogCount": 13,
+        "artist": "source-edition-4833b3c44a19fa"
       },
       "editionNote": "Verified actual feature, identical track position and credit in existing mother catalog. Preserve fullEditionLink. Spotify READY 13 tracks. Artwork not verified.",
       "routeId": "ef016c6761854e15b526b",
@@ -822,6 +822,58 @@
         "w": 100,
         "h": 100,
         "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+      }
+    },
+    {
+      "title": "My Absolute Boyfriend (Original Television Soundtrack)",
+      "date": "2019-07-18",
+      "credit": "Various Artists",
+      "source": "https://music.apple.com/us/album/1473410194",
+      "type": "ost",
+      "typeSource": "https://music.apple.com/us/album/1473410194",
+      "full": false,
+      "catalogCount": 12,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1473410194&country=us&entity=song&limit=200",
+      "editionNote": "来源完整发行《My Absolute Boyfriend (Original Television Soundtrack)》第7曲原署名与该成员既有个人发行一致；此处仅列实际署名曲位，不计个人独立发行。",
+      "routeId": "e748fce5e8c66c3ca3fa5",
+      "tracks": [
+        {
+          "title": "It Was Love",
+          "credit": "Minah & ILHOON",
+          "disc": 1,
+          "number": 7,
+          "url": "https://music.apple.com/us/song/1473410204",
+          "routeId": "t37958f6efe36607179ef",
+          "verifiedContributors": [
+            {
+              "id": "member-girl-s-day-minah",
+              "name": "Minah",
+              "role": "实际演唱或客串",
+              "source": "https://music.apple.com/us/song/1473410204",
+              "identitySource": "https://music.apple.com/us/album/1470367949"
+            }
+          ]
+        }
+      ],
+      "rights": "℗ 2019 ㈜엔라이크(enLike.co.Ltd),under license to Kakao M Corp.",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/df/ac/d6/dfacd65e-c577-dbc1-32ce-a66dd38cd2d8/cover-_OST.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1473410194",
+        "w": 600,
+        "h": 600,
+        "title": "My Absolute Boyfriend (Original Television Soundtrack)",
+        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
+        "sha256": "6631aabafb969db443047462fe58408a5e09b5030544855fdafaa50f60026b63"
+      },
+      "participation": true,
+      "participationSource": "https://music.apple.com/us/song/1473410204",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1473410194",
+        "routeId": "e79e831b4f33006b38044",
+        "title": "My Absolute Boyfriend (Original Television Soundtrack)",
+        "source": "https://music.apple.com/us/album/1473410194",
+        "catalogCount": 12
       }
     }
   ],

@@ -1019,7 +1019,18 @@
           "title": "Yell Out the Love - Instrumental",
           "credit": "M.C the Max",
           "url": "https://open.spotify.com/track/6HriV52kE12wxVl7b6fDSR",
-          "routeId": "te1e89c57d316a71841c7"
+          "routeId": "te1e89c57d316a71841c7",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6HriV52kE12wxVl7b6fDSR",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6HriV52kE12wxVl7b6fDSR",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         },
         {
           "disc": 1,
@@ -1027,7 +1038,18 @@
           "title": "Love Is Betrayed by Love - Fall Mix; Instrumental",
           "credit": "M.C the Max",
           "url": "https://open.spotify.com/track/6gWpwAIKTS9OsmO7hDiUmo",
-          "routeId": "te04b36af1dc2c85e6bcc"
+          "routeId": "te04b36af1dc2c85e6bcc",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/6gWpwAIKTS9OsmO7hDiUmo",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/6gWpwAIKTS9OsmO7hDiUmo",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "editionNote": "数字EP四曲并非韩版28曲实体全集；日期按Apple/Amazon。",
@@ -2024,7 +2046,7 @@
       "type": "single-album",
       "date": "2009-07-21",
       "credit": "M.C the MAX & Daylight",
-      "source": "https://music.apple.com/us/album/in-the-season-2009-summer-single/1655121554?uo=4",
+      "source": "https://music.apple.com/us/album/1655121554",
       "full": false,
       "tracks": [
         {
@@ -2055,11 +2077,24 @@
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/in-the-season-2009-summer-single/1655121554?uo=4",
       "fullEditionLink": {
-        "artist": "source-edition-apple-1655121554",
         "routeId": "ec9e741bda015ab87a35b",
         "title": "In The Season - 2009 Summer - Single",
         "source": "https://music.apple.com/us/album/1655121554",
-        "catalogCount": 2
+        "catalogCount": 2,
+        "artist": "source-edition-apple-1655121554"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/in-the-season-2009-summer-single/1655121554?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1655121554",
+        "lookup": "https://itunes.apple.com/lookup?id=1655121554&entity=song&country=us",
+        "date": "2009-07-21",
+        "catalogCount": 2,
+        "priorSource": "https://music.apple.com/us/album/in-the-season-2009-summer-single/1655121554?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1655121554",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
@@ -2147,7 +2182,7 @@
       "type": "ost",
       "date": "2012-02-06",
       "credit": "M.C the MAX & 딥 송",
-      "source": "https://music.apple.com/us/album/%ED%95%9C%EB%B0%98%EB%8F%84-original-soundtrack-pt-1-single/1680170142?uo=4",
+      "source": "https://music.apple.com/us/album/1680170142",
       "full": false,
       "tracks": [
         {
@@ -2178,11 +2213,24 @@
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/%ED%95%9C%EB%B0%98%EB%8F%84-original-soundtrack-pt-1-single/1680170142?uo=4",
       "fullEditionLink": {
-        "artist": "source-edition-apple-1680170142",
         "routeId": "e240fa140ba92820afdbe",
         "title": "한반도 (Original Soundtrack), Pt. 1 - Single",
         "source": "https://music.apple.com/us/album/1680170142",
-        "catalogCount": 2
+        "catalogCount": 2,
+        "artist": "source-edition-apple-1680170142"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/%ED%95%9C%EB%B0%98%EB%8F%84-original-soundtrack-pt-1-single/1680170142?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1680170142",
+        "lookup": "https://itunes.apple.com/lookup?id=1680170142&entity=song&country=us",
+        "date": "2012-02-06",
+        "catalogCount": 2,
+        "priorSource": "https://music.apple.com/us/album/%ED%95%9C%EB%B0%98%EB%8F%84-original-soundtrack-pt-1-single/1680170142?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1680170142",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
@@ -2986,112 +3034,168 @@
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "tc1f6c49c093e60dbeb4c"
+          "url": "https://music.apple.com/us/album/one-day-only/1448235893?i=1448235894&uo=4",
+          "routeId": "tc1f6c49c093e60dbeb4c",
+          "appleTrackId": "1448235894",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "After You’ve Gone",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "t3d471cac06664a5c8144"
+          "url": "https://music.apple.com/us/album/after-youve-gone/1448235893?i=1448235895&uo=4",
+          "routeId": "t3d471cac06664a5c8144",
+          "appleTrackId": "1448235895",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Time Will Tell",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "ta02df211cc4e20e1676f"
+          "url": "https://music.apple.com/us/album/time-will-tell/1448235893?i=1448235896&uo=4",
+          "routeId": "ta02df211cc4e20e1676f",
+          "appleTrackId": "1448235896",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Enough",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "t83c9d0c176a0ff1d065b"
+          "url": "https://music.apple.com/us/album/enough/1448235893?i=1448235897&uo=4",
+          "routeId": "t83c9d0c176a0ff1d065b",
+          "appleTrackId": "1448235897",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Past Tense",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "t8dc7ed8d3b4f3a6dbff7"
+          "url": "https://music.apple.com/us/album/past-tense/1448235893?i=1448235898&uo=4",
+          "routeId": "t8dc7ed8d3b4f3a6dbff7",
+          "appleTrackId": "1448235898",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Almost Blue",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "t111817994d273bcb69a6"
+          "url": "https://music.apple.com/us/album/almost-blue/1448235893?i=1448235899&uo=4",
+          "routeId": "t111817994d273bcb69a6",
+          "appleTrackId": "1448235899",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Go",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "te8e5af4c75a43a242d26"
+          "url": "https://music.apple.com/us/album/go/1448235893?i=1448235900&uo=4",
+          "routeId": "te8e5af4c75a43a242d26",
+          "appleTrackId": "1448235900",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Eh-O!",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 8,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "t2a9d62c9d0a892b94d9b"
+          "url": "https://music.apple.com/us/album/eh-o/1448235893?i=1448235901&uo=4",
+          "routeId": "t2a9d62c9d0a892b94d9b",
+          "appleTrackId": "1448235901",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Circular OP.1 (Crevasse)",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 9,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "ta9e5d8294eefaa3e7357"
+          "url": "https://music.apple.com/us/album/circular-op-1-crevasse/1448235893?i=1448235902&uo=4",
+          "routeId": "ta9e5d8294eefaa3e7357",
+          "appleTrackId": "1448235902",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Circular OP.2 (Restored)",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 10,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "te46496813a1c76c3f35c"
+          "url": "https://music.apple.com/us/album/circular-op-2-restored/1448235893?i=1448235903&uo=4",
+          "routeId": "te46496813a1c76c3f35c",
+          "appleTrackId": "1448235903",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "One Day Only (Instrumental)",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 11,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "t257f300c3f6359b10559"
+          "url": "https://music.apple.com/us/album/one-day-only-instrumental/1448235893?i=1448235904&uo=4",
+          "routeId": "t257f300c3f6359b10559",
+          "appleTrackId": "1448235904",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "After You’ve Gone (Instrumental)",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 12,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "td90dbe1bcfa740421784"
+          "url": "https://music.apple.com/us/album/after-youve-gone-instrumental/1448235893?i=1448235905&uo=4",
+          "routeId": "td90dbe1bcfa740421784",
+          "appleTrackId": "1448235905",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Enough (Instrumental)",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 13,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "tac1f26bcf19737b24f7f"
+          "url": "https://music.apple.com/us/album/enough-instrumental/1448235893?i=1448235906&uo=4",
+          "routeId": "tac1f26bcf19737b24f7f",
+          "appleTrackId": "1448235906",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         },
         {
           "title": "Almost Blue (Instrumental)",
           "credit": "M.C the MAX",
           "disc": 1,
           "number": 14,
-          "url": "https://music.apple.com/us/album/1448235893",
-          "routeId": "t502cc6130c8ab955a9e7"
+          "url": "https://music.apple.com/us/album/almost-blue-instrumental/1448235893?i=1448235907&uo=4",
+          "routeId": "t502cc6130c8ab955a9e7",
+          "appleTrackId": "1448235907",
+          "alternateSources": [
+            "https://music.apple.com/us/album/1448235893"
+          ]
         }
       ],
       "additionalSource": "https://music.amazon.com/albums/B07MHHDC8L",

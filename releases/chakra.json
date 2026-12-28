@@ -233,7 +233,18 @@
           "disc": 1,
           "number": 13,
           "url": "https://open.spotify.com/track/4CFJExm7mEC0pRJUI3tBq1",
-          "routeId": "t3f7d108e7290843293d7"
+          "routeId": "t3f7d108e7290843293d7",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4CFJExm7mEC0pRJUI3tBq1",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4CFJExm7mEC0pRJUI3tBq1",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "cover": {
@@ -815,6 +826,37 @@
         "title": "2013 hot Summer Cool Music - EP",
         "sha256": "870a94bea6b6dc40bfb1a0adf6a692dbd515038a47551abd6fb111251748b343",
         "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+      }
+    },
+    {
+      "title": "2013 핫 썸머 쿨 뮤직 (Hot Summer Cool Music)",
+      "type": "compilation",
+      "date": "2013-07-23",
+      "source": "https://music.bugs.co.kr/album/379768",
+      "typeSource": "https://music.bugs.co.kr/album/379768",
+      "credit": "Various Artists",
+      "full": false,
+      "catalogCount": 21,
+      "catalogCountSource": "https://music.bugs.co.kr/album/379768",
+      "dateSource": "https://music.bugs.co.kr/album/379768",
+      "tracks": [
+        {
+          "title": "Hey U",
+          "credit": "샤크라(Chakra)",
+          "disc": 1,
+          "number": 18,
+          "url": "https://music.bugs.co.kr/track/3131437",
+          "routeId": "tb96a7f122f59148f2eda"
+        }
+      ],
+      "routeId": "e7d758a46df862e441618",
+      "editionNote": "正式母版21轨，艺人仅参加明确署名的一曲；不把其余编入个人／团体作品。",
+      "participationSource": "https://music.bugs.co.kr/album/379768",
+      "fullEditionLink": {
+        "artist": "source-edition-76497a94bcf991",
+        "routeId": "ebc123c702eed035d7236",
+        "source": "https://music.bugs.co.kr/album/379768",
+        "catalogCount": 21
       }
     }
   ],

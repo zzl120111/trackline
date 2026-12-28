@@ -2441,7 +2441,7 @@
       "date": "2022-06-25",
       "type": "album",
       "credit": "Baby V.O.X / 金基泰",
-      "source": "https://music.bugs.co.kr/album/4077150?wl_ref=M_contents_01_04",
+      "source": "https://music.bugs.co.kr/album/4077150",
       "typeSource": "https://music.bugs.co.kr/album/4077150?wl_ref=M_contents_01_04",
       "full": false,
       "tracks": [
@@ -2468,6 +2468,28 @@
         "title": "유명가수전-배틀어게인 Part.9",
         "source": "https://music.bugs.co.kr/album/4077150",
         "catalogCount": 5
+      },
+      "previousEditionSource": "https://music.bugs.co.kr/album/4077150?wl_ref=M_contents_01_04",
+      "sourceAliasEvidence": {
+        "provider": "Bugs",
+        "albumId": "4077150",
+        "date": "2022-06-25",
+        "catalogCount": 5,
+        "priorSource": "https://music.bugs.co.kr/album/4077150?wl_ref=M_contents_01_04",
+        "canonicalSource": "https://music.bugs.co.kr/album/4077150",
+        "positionMatches": 1,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 4,
+            "trackId": "6166594",
+            "oldTitle": "Why",
+            "oldCredit": "Baby V.O.X / 김기태",
+            "motherCredit": "베이비 복스, 김기태",
+            "motherUrl": "https://music.bugs.co.kr/track/6166594"
+          }
+        ],
+        "note": "既存完整Bugs母版与参与视角同数字发行ID及发布日期/曲数；逐曲位相同Bugs曲ID和标题。仅去除查询参数差异，保留原来源、参与署名与路由。公开页面本轮未能重新打开，依据库中此前已核的精确平台ID与曲位，不冒称新抓取。"
       }
     },
     {
@@ -2884,7 +2906,7 @@
       "title": "그때, 그 겨울 발라드",
       "date": "2016-01-15",
       "type": "single",
-      "source": "https://music.apple.com/jp/album/%EA%B7%B8%EB%95%8C-%EA%B7%B8-%EA%B2%A8%EC%9A%B8-%EB%B0%9C%EB%9D%BC%EB%93%9C-single/1811664705",
+      "source": "https://music.apple.com/jp/album/1811664705",
       "credit": "Baby V.O.X, 클레오 & Y2K",
       "full": false,
       "tracks": [
@@ -2918,11 +2940,55 @@
       ],
       "artistParticipationSource": "https://music.apple.com/us/album/1811664705",
       "fullEditionLink": {
-        "artist": "source-edition-apple-1811664705",
         "routeId": "e10df0389b920e115ac5a",
         "title": "그때, 그 겨울 발라드 - Single",
         "source": "https://music.apple.com/jp/album/1811664705",
-        "catalogCount": 3
+        "catalogCount": 3,
+        "artist": "source-edition-apple-1811664705"
+      },
+      "previousEditionSource": "https://music.apple.com/jp/album/%EA%B7%B8%EB%95%8C-%EA%B7%B8-%EA%B2%A8%EC%9A%B8-%EB%B0%9C%EB%9D%BC%EB%93%9C-single/1811664705",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "jp",
+        "albumId": "1811664705",
+        "lookup": "https://itunes.apple.com/lookup?id=1811664705&entity=song&country=jp",
+        "date": "2016-01-15",
+        "catalogCount": 3,
+        "priorSource": "https://music.apple.com/jp/album/%EA%B7%B8%EB%95%8C-%EA%B7%B8-%EA%B2%A8%EC%9A%B8-%EB%B0%9C%EB%9D%BC%EB%93%9C-single/1811664705",
+        "canonicalSource": "https://music.apple.com/jp/album/1811664705",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
+      }
+    },
+    {
+      "title": "2013 핫 썸머 쿨 뮤직 (Hot Summer Cool Music)",
+      "type": "compilation",
+      "date": "2013-07-23",
+      "source": "https://music.bugs.co.kr/album/379768",
+      "typeSource": "https://music.bugs.co.kr/album/379768",
+      "credit": "Various Artists",
+      "full": false,
+      "catalogCount": 21,
+      "catalogCountSource": "https://music.bugs.co.kr/album/379768",
+      "dateSource": "https://music.bugs.co.kr/album/379768",
+      "tracks": [
+        {
+          "title": "Get Up",
+          "credit": "베이비 복스",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.bugs.co.kr/track/3131425",
+          "routeId": "tc098883616bf02e1b0cf"
+        }
+      ],
+      "routeId": "e30639f10d9820abd062f",
+      "editionNote": "正式母版21轨，艺人仅参加明确署名的一曲；不把其余编入个人／团体作品。",
+      "participationSource": "https://music.bugs.co.kr/album/379768",
+      "fullEditionLink": {
+        "artist": "source-edition-76497a94bcf991",
+        "routeId": "ebc123c702eed035d7236",
+        "source": "https://music.bugs.co.kr/album/379768",
+        "catalogCount": 21
       }
     }
   ],

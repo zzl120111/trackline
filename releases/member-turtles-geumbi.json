@@ -77,7 +77,18 @@
           "number": 7,
           "disc": 1,
           "url": "https://open.spotify.com/track/2k4uTYcq7cwsr7uYewCLlB",
-          "routeId": "t883a452a62f687bd9ca8"
+          "routeId": "t883a452a62f687bd9ca8",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2k4uTYcq7cwsr7uYewCLlB",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2k4uTYcq7cwsr7uYewCLlB",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://music.apple.com/us/album/1612043748",

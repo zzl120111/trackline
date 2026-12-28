@@ -8,7 +8,7 @@
       "type": "ep",
       "dateSource": "https://music.apple.com/us/album/msnz-beyond-beauty-ep/1852753248",
       "credit": "tripleS",
-      "source": "https://music.apple.com/us/album/msnz-beyond-beauty-ep/1852753248",
+      "source": "https://music.apple.com/us/album/msnz-beyond-beauty-ep/1852753248?uo=4",
       "identitySource": "https://www.triples-official.jp/profile/",
       "participationSource": "https://enews.imbc.com/News/RetrieveNewsInfo/485015",
       "full": false,
@@ -30,11 +30,11 @@
         }
       ],
       "fullEditionLink": {
-        "artist": "triples",
         "routeId": "efef1402c1b387d53f37d",
         "title": "msnz <Beyond Beauty>",
         "source": "https://music.apple.com/us/album/msnz-beyond-beauty-ep/1852753248?uo=4",
-        "catalogCount": 6
+        "catalogCount": 6,
+        "artist": "triples"
       },
       "cover": {
         "provider": "Apple Music",
@@ -44,6 +44,19 @@
         "h": 600,
         "title": "msnz <Beyond Beauty> - EP",
         "note": "精确发行ID对应原图实际解码；保留来源引用。"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/msnz-beyond-beauty-ep/1852753248",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1852753248",
+        "lookup": "https://itunes.apple.com/lookup?id=1852753248&entity=song&country=us",
+        "date": "2025-11-24",
+        "catalogCount": 6,
+        "priorSource": "https://music.apple.com/us/album/msnz-beyond-beauty-ep/1852753248",
+        "canonicalSource": "https://music.apple.com/us/album/msnz-beyond-beauty-ep/1852753248?uo=4",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
@@ -52,7 +65,7 @@
       "type": "single",
       "dateSource": "https://prtimes.jp/main/html/rd/p/000000715.000005358.html",
       "credit": "tripleS",
-      "source": "https://music.apple.com/us/album/welcome-to-heaven-single/6815633826",
+      "source": "https://music.apple.com/us/album/welcome-to-heaven-single/6815633826?uo=4",
       "identitySource": "https://www.triples-official.jp/profile/",
       "participationSource": "https://prtimes.jp/main/html/rd/p/000000715.000005358.html",
       "full": false,
@@ -74,11 +87,11 @@
         }
       ],
       "fullEditionLink": {
-        "artist": "triples",
         "routeId": "ed9f4708a37cb0de3da36",
         "title": "Welcome to Heaven",
         "source": "https://music.apple.com/us/album/welcome-to-heaven-single/6815633826?uo=4",
-        "catalogCount": 1
+        "catalogCount": 1,
+        "artist": "triples"
       },
       "cover": {
         "provider": "Apple Music",
@@ -87,6 +100,19 @@
         "w": 100,
         "h": 100,
         "title": "Welcome to Heaven"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/welcome-to-heaven-single/6815633826",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "6815633826",
+        "lookup": "https://itunes.apple.com/lookup?id=6815633826&entity=song&country=us",
+        "date": "2026-10-01",
+        "catalogCount": 1,
+        "priorSource": "https://music.apple.com/us/album/welcome-to-heaven-single/6815633826",
+        "canonicalSource": "https://music.apple.com/us/album/welcome-to-heaven-single/6815633826?uo=4",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     }
   ],

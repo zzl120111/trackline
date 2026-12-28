@@ -2147,7 +2147,7 @@
       "title": "2013 hot Summer Cool Music",
       "date": "2013-07-23",
       "type": "ep",
-      "source": "https://music.apple.com/us/album/2013-hot-summer-cool-music-ep/1700437774",
+      "source": "https://music.apple.com/us/album/1700437774",
       "credit": "Diva, Uhm Jung Hwa, Chakra & CB Mass",
       "full": false,
       "tracks": [
@@ -2176,18 +2176,31 @@
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/2013-hot-summer-cool-music-ep/1700437774?uo=4",
       "fullEditionLink": {
-        "artist": "source-edition-apple-1700437774",
         "routeId": "ea3dd69f72d014edf577f",
         "title": "2013 hot Summer Cool Music - EP",
         "source": "https://music.apple.com/us/album/1700437774",
-        "catalogCount": 4
+        "catalogCount": 4,
+        "artist": "source-edition-apple-1700437774"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/2013-hot-summer-cool-music-ep/1700437774",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1700437774",
+        "lookup": "https://itunes.apple.com/lookup?id=1700437774&entity=song&country=us",
+        "date": "2013-07-23",
+        "catalogCount": 4,
+        "priorSource": "https://music.apple.com/us/album/2013-hot-summer-cool-music-ep/1700437774",
+        "canonicalSource": "https://music.apple.com/us/album/1700437774",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
       "title": "응답하라 청춘뮤직 1990s",
       "date": "2014-03-26",
       "type": "compilation",
-      "source": "https://music.bugs.co.kr/album/421133?wl_ref=list_tr_11",
+      "source": "https://music.bugs.co.kr/album/421133",
       "typeSource": "https://music.bugs.co.kr/album/421133?wl_ref=list_tr_11",
       "credit": "Various Artists",
       "full": false,
@@ -2221,6 +2234,68 @@
         "title": "응답하라 청춘뮤직 1990s",
         "source": "https://music.bugs.co.kr/album/421133",
         "catalogCount": 33
+      },
+      "previousEditionSource": "https://music.bugs.co.kr/album/421133?wl_ref=list_tr_11",
+      "sourceAliasEvidence": {
+        "provider": "Bugs",
+        "albumId": "421133",
+        "date": "2014-03-26",
+        "catalogCount": 33,
+        "priorSource": "https://music.bugs.co.kr/album/421133?wl_ref=list_tr_11",
+        "canonicalSource": "https://music.bugs.co.kr/album/421133",
+        "positionMatches": 2,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 6,
+            "trackId": "3442004",
+            "oldTitle": "12월의 드라마",
+            "oldCredit": "DIVA",
+            "motherCredit": "디바(Diva)",
+            "motherUrl": "https://music.bugs.co.kr/track/3442004"
+          },
+          {
+            "disc": 2,
+            "number": 9,
+            "trackId": "3442023",
+            "oldTitle": "그래",
+            "oldCredit": "DIVA",
+            "motherCredit": "디바(Diva)",
+            "motherUrl": "https://music.bugs.co.kr/track/3442023"
+          }
+        ],
+        "note": "既存完整Bugs母版与参与视角同数字发行ID及发布日期/曲数；逐曲位相同Bugs曲ID和标题。仅去除查询参数差异，保留原来源、参与署名与路由。公开页面本轮未能重新打开，依据库中此前已核的精确平台ID与曲位，不冒称新抓取。"
+      }
+    },
+    {
+      "title": "2013 핫 썸머 쿨 뮤직 (Hot Summer Cool Music)",
+      "type": "compilation",
+      "date": "2013-07-23",
+      "source": "https://music.bugs.co.kr/album/379768",
+      "typeSource": "https://music.bugs.co.kr/album/379768",
+      "credit": "Various Artists",
+      "full": false,
+      "catalogCount": 21,
+      "catalogCountSource": "https://music.bugs.co.kr/album/379768",
+      "dateSource": "https://music.bugs.co.kr/album/379768",
+      "tracks": [
+        {
+          "title": "왜불러",
+          "credit": "디바(Diva)",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.bugs.co.kr/track/3131420",
+          "routeId": "t54d707973e601d24ba83"
+        }
+      ],
+      "routeId": "e608cd5c852a6d392956f",
+      "editionNote": "正式母版21轨，艺人仅参加明确署名的一曲；不把其余编入个人／团体作品。",
+      "participationSource": "https://music.bugs.co.kr/album/379768",
+      "fullEditionLink": {
+        "artist": "source-edition-76497a94bcf991",
+        "routeId": "ebc123c702eed035d7236",
+        "source": "https://music.bugs.co.kr/album/379768",
+        "catalogCount": 21
       }
     }
   ],

@@ -877,7 +877,18 @@
           "number": 8,
           "url": "https://open.spotify.com/track/4j47htUxKjmRfWmipg15A7",
           "credit": "Realslow",
-          "routeId": "tf9ee62d815540a46e7ff"
+          "routeId": "tf9ee62d815540a46e7ff",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/4j47htUxKjmRfWmipg15A7",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/4j47htUxKjmRfWmipg15A7",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "identitySource": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=232668&id=&lang=e&menu_cate=artist&page=135",

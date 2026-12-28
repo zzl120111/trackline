@@ -1925,7 +1925,18 @@
           "title": "Inst.",
           "credit": "MOMOLAND",
           "url": "https://open.spotify.com/track/3PRAbg5yjO15Kzc5PTkx3g",
-          "routeId": "tb012865932bc7094450f"
+          "routeId": "tb012865932bc7094450f",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/3PRAbg5yjO15Kzc5PTkx3g",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/3PRAbg5yjO15Kzc5PTkx3g",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "editionNote": "Spotify三轨，Qobuz同版为3曲；Apple当前公开同ID显示3曲，与旧美国区数据4曲标注冲突。韩国Bugs四轨含英文原曲，不能混为一版。",
@@ -1938,6 +1949,42 @@
         "h": 640,
         "title": "Thumbs Up",
         "note": "同一Spotify发行ID及全部有序录音ID精确一致；名称/当地日期存在展示差异，保留既有显示；原图实际解码。"
+      }
+    },
+    {
+      "title": "Okay!",
+      "date": "2021-08-27",
+      "type": "single",
+      "credit": "DJ SODA, Lost Chameleon & MOMOLAND",
+      "source": "https://open.spotify.com/album/3HrfgKUqsllQuP2yfxE3bE",
+      "typeSource": "https://open.spotify.com/album/3HrfgKUqsllQuP2yfxE3bE",
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/3HrfgKUqsllQuP2yfxE3bE",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Okay!",
+          "credit": "DJ SODA, Lost Chameleon & MOMOLAND",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/6BEactphhRFsNfi9MdEsUJ",
+          "spotify_source": "https://open.spotify.com/track/6BEactphhRFsNfi9MdEsUJ",
+          "routeId": "t2cba0fc0035624c9df2a"
+        }
+      ],
+      "routeId": "ede1865d1233795dd36c1",
+      "dateSource": "https://music.apple.com/us/album/okay-single/1805917001",
+      "verified_spotify_album": "https://open.spotify.com/album/3HrfgKUqsllQuP2yfxE3bE",
+      "editionNote": "正式平台团体名列共同艺人；实际成员AHIN与DJ SODA、Lost Chameleon合作，MLD经媒体确认 https://kstyle.com/article.ksn?articleNo=2175464 。不计其他MOMOLAND成员。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3HrfgKUqsllQuP2yfxE3bE",
+        "title": "Okay!",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e69148086c654ecab21581d9",
+        "w": 300,
+        "h": 300,
+        "sha256": "58c54d7b592d0f19b39ed584bd85d1e358db7aa0b99618979c7bcbaf9c8f0f59",
+        "note": "指定版次商品／Spotify公开元数据原封面，实测解码，仅引用展示。"
       }
     }
   ],

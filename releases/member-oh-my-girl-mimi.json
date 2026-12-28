@@ -105,7 +105,7 @@
       "title": "〈Second World〉 Episode 6",
       "date": "2022-10-12",
       "type": "compilation",
-      "source": "https://music.apple.com/us/album/second-world-episode-6-ep/1649468468?uo=4",
+      "source": "https://music.apple.com/us/album/1649468468",
       "catalogCountSource": "https://music.apple.com/us/album/second-world-episode-6-ep/1649468468?uo=4",
       "catalogCount": 4,
       "full": false,
@@ -123,11 +123,11 @@
       "editionNote": "Apple母版曲位与Bugs韩版艺人署名互证；个人页仅展示参与录音。",
       "routeId": "efe929f1781beb2599a58",
       "fullEditionLink": {
-        "artist": "source-edition-apple-1649468468",
         "routeId": "e906f4114bc31883d92aa",
         "title": "〈Second World〉 Episode 6 - EP",
+        "source": "https://music.apple.com/us/album/1649468468",
         "catalogCount": 4,
-        "source": "https://music.apple.com/us/album/1649468468"
+        "artist": "source-edition-apple-1649468468"
       },
       "cover": {
         "provider": "Apple Music",
@@ -137,13 +137,26 @@
         "h": 600,
         "title": "〈Second World〉 Episode 6 - EP",
         "note": "同源UUID和文件名的官方600px原图，已逐图解码核验；来源引用。"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/second-world-episode-6-ep/1649468468?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1649468468",
+        "lookup": "https://itunes.apple.com/lookup?id=1649468468&entity=song&country=us",
+        "date": "2022-10-12",
+        "catalogCount": 4,
+        "priorSource": "https://music.apple.com/us/album/second-world-episode-6-ep/1649468468?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1649468468",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
       "title": "〈Second World〉 Episode 8",
       "date": "2022-10-26",
       "type": "compilation",
-      "source": "https://music.apple.com/us/album/second-world-episode-8-single/1651549700?uo=4",
+      "source": "https://music.apple.com/us/album/1651549700",
       "catalogCountSource": "https://music.apple.com/us/album/second-world-episode-8-single/1651549700?uo=4",
       "catalogCount": 3,
       "full": false,
@@ -165,11 +178,11 @@
       "editionNote": "Apple母版曲位与Bugs韩版艺人署名互证；个人页仅展示参与录音。",
       "routeId": "e0c599907fcdc1d84fb30",
       "fullEditionLink": {
-        "artist": "source-edition-apple-1651549700",
         "routeId": "e0155c419179796e88756",
         "title": "〈Second World〉 Episode 8 - Single",
+        "source": "https://music.apple.com/us/album/1651549700",
         "catalogCount": 3,
-        "source": "https://music.apple.com/us/album/1651549700"
+        "artist": "source-edition-apple-1651549700"
       },
       "cover": {
         "provider": "Apple Music",
@@ -179,6 +192,19 @@
         "h": 600,
         "title": "〈Second World〉 Episode 8 - Single",
         "note": "同源UUID和文件名的官方600px原图，已逐图解码核验；来源引用。"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/second-world-episode-8-single/1651549700?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "storefront": "us",
+        "albumId": "1651549700",
+        "lookup": "https://itunes.apple.com/lookup?id=1651549700&entity=song&country=us",
+        "date": "2022-10-26",
+        "catalogCount": 3,
+        "priorSource": "https://music.apple.com/us/album/second-world-episode-8-single/1651549700?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1651549700",
+        "positionMatches": 1,
+        "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
       }
     },
     {
@@ -200,7 +226,16 @@
         }
       ],
       "editionNote": "Bugs发行母版7曲；MIMI个人参与第1位，并非7曲个人专辑。",
-      "routeId": "e9592d75458808b44993d"
+      "routeId": "e9592d75458808b44993d",
+      "alternateFullEditionEvidence": {
+        "routeId": "e1de216675d6420be4d02",
+        "title": "〈Second World〉 FINAL",
+        "source": "https://open.spotify.com/album/7EpLUXbyMXTU5Js29yUjyj",
+        "catalogCount": 7,
+        "artist": "source-edition-9c421bff0fade5",
+        "sameEditionVerified": false,
+        "note": "复用已核完整发行来源，日期、曲数与实际参与曲位对应；不同平台ID不计原版。"
+      }
     },
     {
       "title": "Dreamy Resonance",

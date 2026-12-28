@@ -31,15 +31,28 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0275eb40e025779661eb516db5",
         "source": "https://open.spotify.com/album/2pYKmfCQONAyN8CV0EXyuI",
+        "url": "https://i.scdn.co/image/ab67616d0000b27375eb40e025779661eb516db5",
         "title": "Miracle",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "1ad9f24d27b14dc26311db966bc7435cb7631ada82c529ca99d6398b5c2c8055",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/album/2pYKmfCQONAyN8CV0EXyuI"
+      "catalogCountSource": "https://open.spotify.com/album/2pYKmfCQONAyN8CV0EXyuI",
+      "verified_spotify_album": "https://open.spotify.com/album/2pYKmfCQONAyN8CV0EXyuI",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0275eb40e025779661eb516db5",
+          "source": "https://open.spotify.com/album/2pYKmfCQONAyN8CV0EXyuI",
+          "title": "Miracle",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Miracle (Korean Ver.)",
@@ -59,22 +72,43 @@
           "routeId": "tdec5d8dc15225052f937",
           "alternateSources": [
             "https://open.spotify.com/album/49qdIWncjvwN31r4A6PzhP"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/7wBmKoxUIx8yUIoE4SYeT6",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         }
       ],
       "additionalSource": "https://nexz.jype.com/discography",
       "routeId": "e7e45e706a0d236957b48",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026e4dbb4ca40f7a729f00bdcc",
         "source": "https://open.spotify.com/album/49qdIWncjvwN31r4A6PzhP",
+        "url": "https://i.scdn.co/image/ab67616d0000b2736e4dbb4ca40f7a729f00bdcc",
         "title": "Miracle (Korean Ver.)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "0ed4e488b61674ba26dc46726280145b588c4020c5c0f12b0024227ba7be525d",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/album/49qdIWncjvwN31r4A6PzhP"
+      "catalogCountSource": "https://open.spotify.com/album/49qdIWncjvwN31r4A6PzhP",
+      "verified_spotify_album": "https://open.spotify.com/album/49qdIWncjvwN31r4A6PzhP",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026e4dbb4ca40f7a729f00bdcc",
+          "source": "https://open.spotify.com/album/49qdIWncjvwN31r4A6PzhP",
+          "title": "Miracle (Korean Ver.)",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Ride the Vibe",
@@ -138,7 +172,15 @@
           "routeId": "tc92b66e679e15475e3b0",
           "alternateSources": [
             "https://open.spotify.com/album/1DMRtdHc6r0xkm9tAAHDN8"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/7cGPbFspknbvGM2be2eY2Z",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         }
       ],
       "additionalSource": "https://nexz.jype.com/discography",
@@ -172,7 +214,15 @@
           "routeId": "t7dd47830be572006c052",
           "alternateSources": [
             "https://open.spotify.com/album/5tyosIYVnbP67FGL9o8Xx6"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/1lpjuccSqlBpMB4qBlvhou",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         },
         {
           "title": "Keep on Moving",
@@ -212,15 +262,28 @@
       "routeId": "e01b84d8d4590b7323b90",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6fb1cb8aafd7c4df6d39c36",
         "source": "https://open.spotify.com/album/5tyosIYVnbP67FGL9o8Xx6",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f6fb1cb8aafd7c4df6d39c36",
         "title": "Ride the Vibe (Japanese Ver.) / Keep on Moving -Special Edition-",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "c65a6610085f16a21d31fdc9006723c140960c2dee60ef2609058457b40620e0",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 4,
-      "catalogCountSource": "https://open.spotify.com/album/5tyosIYVnbP67FGL9o8Xx6"
+      "catalogCountSource": "https://open.spotify.com/album/5tyosIYVnbP67FGL9o8Xx6",
+      "verified_spotify_album": "https://open.spotify.com/album/5tyosIYVnbP67FGL9o8Xx6",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6fb1cb8aafd7c4df6d39c36",
+          "source": "https://open.spotify.com/album/5tyosIYVnbP67FGL9o8Xx6",
+          "title": "Ride the Vibe (Japanese Ver.) / Keep on Moving -Special Edition-",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Keep on Moving (Korean Version)",
@@ -247,16 +310,29 @@
       "routeId": "ee90f1b95caf1c71aeedf",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b6f4b2f0b6531f89ff3c8229",
         "source": "https://open.spotify.com/album/4q1Pmz0UWvz6LoiNF6q63r",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b6f4b2f0b6531f89ff3c8229",
         "title": "Keep on Moving (Korean Version)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "bf3fc39d18ccf0b2916efaa9fff549556d4f2aa2ead40c1d7b5fc6ac020131e7",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/keep-on-moving-korean-ver-single/1766545640",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "verified_spotify_album": "https://open.spotify.com/album/4q1Pmz0UWvz6LoiNF6q63r",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b6f4b2f0b6531f89ff3c8229",
+          "source": "https://open.spotify.com/album/4q1Pmz0UWvz6LoiNF6q63r",
+          "title": "Keep on Moving (Korean Version)",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "NALLINA",
@@ -327,12 +403,13 @@
       "routeId": "e7f13200d3fa4159f772b",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0217d37d0e213df47eed0df970",
         "source": "https://open.spotify.com/album/1qrqShmhuHKGgm17rKNOA0",
+        "url": "https://i.scdn.co/image/ab67616d0000b27317d37d0e213df47eed0df970",
         "title": "NALLINA",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "d70c3f3e411cc361b30139a792abc7746c876ba6a77fadc7fc3957d2ff56bd1f",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2024 JYP Entertainment",
@@ -340,7 +417,19 @@
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/nallina-ep/1776021662",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "verified_spotify_album": "https://open.spotify.com/album/1qrqShmhuHKGgm17rKNOA0",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0217d37d0e213df47eed0df970",
+          "source": "https://open.spotify.com/album/1qrqShmhuHKGgm17rKNOA0",
+          "title": "NALLINA",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "O-RLY?",
@@ -411,19 +500,32 @@
       "routeId": "e5d3b19657cc9eead7acc",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0222d42897a23c9d6a8bdc7177",
         "source": "https://open.spotify.com/album/7C9c37nFn0HnRQl1ZQT2wg",
+        "url": "https://i.scdn.co/image/ab67616d0000b27322d42897a23c9d6a8bdc7177",
         "title": "O-RLY?",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "7ae4a80b8911958ca1d6b634a0308089295fec9b9f8b5564624b9820bff7d073",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2025 JYP Entertainment",
         "source": "https://music.apple.com/us/album/o-rly-ep/1805030750?uo=4"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://open.spotify.com/album/7C9c37nFn0HnRQl1ZQT2wg"
+      "catalogCountSource": "https://open.spotify.com/album/7C9c37nFn0HnRQl1ZQT2wg",
+      "verified_spotify_album": "https://open.spotify.com/album/7C9c37nFn0HnRQl1ZQT2wg",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0222d42897a23c9d6a8bdc7177",
+          "source": "https://open.spotify.com/album/7C9c37nFn0HnRQl1ZQT2wg",
+          "title": "O-RLY?",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Simmer (Japanese Ver.)",
@@ -443,7 +545,15 @@
           "routeId": "t22822d2f02ca68916608",
           "alternateSources": [
             "https://open.spotify.com/album/4aZhX5TMq56qe1D99M296n"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/16MjZTUg4p646phx0t4hF2",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         }
       ],
       "additionalSource": "https://nexz.jype.com/discography",
@@ -522,7 +632,15 @@
           "routeId": "t5af002e453cc9a5fd99d",
           "alternateSources": [
             "https://open.spotify.com/album/6dWrSCMiO8AWFvIXkoaQJg"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0Y32O2Ff4EbyksnWoU4fWS",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         },
         {
           "title": "Simmer (Japanese Ver.)",
@@ -533,22 +651,43 @@
           "routeId": "t1e9586e0ca48cedf3942",
           "alternateSources": [
             "https://open.spotify.com/album/6dWrSCMiO8AWFvIXkoaQJg"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/1CzTDAHD6sO3ChjTbpl8d0",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         }
       ],
       "additionalSource": "https://nexz.jype.com/discography",
       "routeId": "ef5a661caf6ca60a6f33d",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029f4141198a83966183edf0e1",
         "source": "https://open.spotify.com/album/6dWrSCMiO8AWFvIXkoaQJg",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739f4141198a83966183edf0e1",
         "title": "One Bite",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "f25f11bd124d48af1a470743f37ff7c3c81d0f3bba93118f91070ef2dabce984",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://open.spotify.com/album/6dWrSCMiO8AWFvIXkoaQJg"
+      "catalogCountSource": "https://open.spotify.com/album/6dWrSCMiO8AWFvIXkoaQJg",
+      "verified_spotify_album": "https://open.spotify.com/album/6dWrSCMiO8AWFvIXkoaQJg",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029f4141198a83966183edf0e1",
+          "source": "https://open.spotify.com/album/6dWrSCMiO8AWFvIXkoaQJg",
+          "title": "One Bite",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Beat-Boxer",
@@ -619,19 +758,32 @@
       "routeId": "e28f1d99efadee414c2f7",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d4af74eb72c308aa604facfd",
         "source": "https://open.spotify.com/album/6SPjS2fx5nvWvmhWfJjAHi",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d4af74eb72c308aa604facfd",
         "title": "Beat-Boxer",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "d6c0f5ec8aeda1cb8b47f027eb19507d5f601edf6c921520e6ce739568d09087",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2025 JYP Entertainment",
         "source": "https://music.apple.com/us/album/beat-boxer-ep/1840923109?uo=4"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://open.spotify.com/album/6SPjS2fx5nvWvmhWfJjAHi"
+      "catalogCountSource": "https://open.spotify.com/album/6SPjS2fx5nvWvmhWfJjAHi",
+      "verified_spotify_album": "https://open.spotify.com/album/6SPjS2fx5nvWvmhWfJjAHi",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d4af74eb72c308aa604facfd",
+          "source": "https://open.spotify.com/album/6SPjS2fx5nvWvmhWfJjAHi",
+          "title": "Beat-Boxer",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Beat-Boxer (English Version)",
@@ -651,7 +803,15 @@
           "routeId": "tfb287e0e4915cc798a02",
           "alternateSources": [
             "https://open.spotify.com/album/09aGOihcyvzWybjgyqRPS2"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/6JC6KKGVwpTGiJ4NNMpn7D",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         }
       ],
       "additionalSource": "https://nexz.jype.com/discography",
@@ -662,15 +822,28 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0234994df44f61313f960705cf",
         "source": "https://open.spotify.com/album/09aGOihcyvzWybjgyqRPS2",
+        "url": "https://i.scdn.co/image/ab67616d0000b27334994df44f61313f960705cf",
         "title": "Beat-Boxer (English Version)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "cedf27e119afc3aca5a3aacdd84e4c03eb055e2577ef03e81fa70474b891c542",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/album/09aGOihcyvzWybjgyqRPS2"
+      "catalogCountSource": "https://open.spotify.com/album/09aGOihcyvzWybjgyqRPS2",
+      "verified_spotify_album": "https://open.spotify.com/album/09aGOihcyvzWybjgyqRPS2",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0234994df44f61313f960705cf",
+          "source": "https://open.spotify.com/album/09aGOihcyvzWybjgyqRPS2",
+          "title": "Beat-Boxer (English Version)",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Mmchk",
@@ -712,26 +885,47 @@
           "routeId": "t3399ea5737906c371c8f",
           "alternateSources": [
             "https://open.spotify.com/album/0jjf6Q9c7lxYlITEyT1Je2"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/2dD9k1QteTAxL7jvRboBNt",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         }
       ],
       "additionalSource": "https://nexz.jype.com/discography",
       "routeId": "e6914012592d241450f14",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02079abd3aae70988d1f830951",
         "source": "https://open.spotify.com/album/0jjf6Q9c7lxYlITEyT1Je2",
+        "url": "https://i.scdn.co/image/ab67616d0000b273079abd3aae70988d1f830951",
         "title": "Mmchk",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "4ad369368d4b02c65113377180166521738a2ce51a5b2e6b9b31db567c940f81",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2026 JYP Entertainment",
         "source": "https://music.apple.com/us/album/mmchk-single/1890355793?uo=4"
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://open.spotify.com/album/0jjf6Q9c7lxYlITEyT1Je2"
+      "catalogCountSource": "https://open.spotify.com/album/0jjf6Q9c7lxYlITEyT1Je2",
+      "verified_spotify_album": "https://open.spotify.com/album/0jjf6Q9c7lxYlITEyT1Je2",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02079abd3aae70988d1f830951",
+          "source": "https://open.spotify.com/album/0jjf6Q9c7lxYlITEyT1Je2",
+          "title": "Mmchk",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Hands up, Yo!",
@@ -786,7 +980,15 @@
           "routeId": "t5be1f0e87b580b066647",
           "alternateSources": [
             "https://open.spotify.com/album/0cN58YnV70f4YZrw25J9Zr"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/5pVk2JHbT0yiPFPS4QtseD",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         }
       ],
       "additionalSource": "https://nexz.jype.com/discography",
@@ -854,7 +1056,15 @@
           "routeId": "td8c4c3a6938623c07452",
           "alternateSources": [
             "https://open.spotify.com/album/2fwVAld5LVcYWORe4LnZZv"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/3USkUpvV55t0z5rYnKv21w",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          }
         },
         {
           "title": "Hellmate (Instrumental)",
@@ -865,22 +1075,46 @@
           "routeId": "te6e678b63a70e2c2e13e",
           "alternateSources": [
             "https://open.spotify.com/album/2fwVAld5LVcYWORe4LnZZv"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/18YWFtHO5NJl77USR8dRJt",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；不推断整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/18YWFtHO5NJl77USR8dRJt",
+            "note": "Spotify同一录音正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "additionalSource": "https://nexz.jype.com/discography",
       "routeId": "e0f45cee38c032ae1d19f",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02faf5fd8480041d8c87510131",
         "source": "https://open.spotify.com/album/2fwVAld5LVcYWORe4LnZZv",
+        "url": "https://i.scdn.co/image/ab67616d0000b273faf5fd8480041d8c87510131",
         "title": "Hellmate",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "e9063e9a04326e25aaa4f754920a3952cd7c9181477ff04519d59fbeb05f80c8",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://open.spotify.com/album/2fwVAld5LVcYWORe4LnZZv"
+      "catalogCountSource": "https://open.spotify.com/album/2fwVAld5LVcYWORe4LnZZv",
+      "verified_spotify_album": "https://open.spotify.com/album/2fwVAld5LVcYWORe4LnZZv",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02faf5fd8480041d8c87510131",
+          "source": "https://open.spotify.com/album/2fwVAld5LVcYWORe4LnZZv",
+          "title": "Hellmate",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "SAUCIN'",
@@ -971,19 +1205,32 @@
       "routeId": "e01a9f96209a888c08eb7",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abb93db5b7ce2563edef0b89",
         "source": "https://open.spotify.com/album/7CtLf0D310EZZTgFtyTgAF",
+        "url": "https://i.scdn.co/image/ab67616d0000b273abb93db5b7ce2563edef0b89",
         "title": "SAUCIN'",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "sha256": "f85c74dd4d193e81701dc04bd78a04abc41a632971eacdacf97e4bcf7e68a75e",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
       },
       "rights": {
         "name": "℗ 2026 JYP Entertainment",
         "source": "https://music.apple.com/us/album/saucin-ep/6795351595?uo=4"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://nexz.jype.com/discography/gixbkb72"
+      "catalogCountSource": "https://nexz.jype.com/discography/gixbkb72",
+      "verified_spotify_album": "https://open.spotify.com/album/7CtLf0D310EZZTgFtyTgAF",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abb93db5b7ce2563edef0b89",
+          "source": "https://open.spotify.com/album/7CtLf0D310EZZTgFtyTgAF",
+          "title": "SAUCIN'",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "雪の星 (Yuki no Hoshi)",
