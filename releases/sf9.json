@@ -2019,14 +2019,33 @@
       "routeId": "e7cfc44a94f2ac105e6b0",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/3e/76/db3e7647-a2d4-83a7-b2f3-080399b705ab/886449820870.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/3e/76/db3e7647-a2d4-83a7-b2f3-080399b705ab/886449820870.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/savior-single/1601788262",
-        "w": 100,
-        "h": 100,
-        "title": "Savior"
+        "w": 600,
+        "h": 600,
+        "title": "Savior",
+        "sha256": "582682f435f323aa5d912a510cbfbbd1c20c5be142a958ff63cba804c21602c5",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "582682f435f323aa5d912a510cbfbbd1c20c5be142a958ff63cba804c21602c5",
+          "verdict": "clear",
+          "reason": "制服金线、编织纹样及各人脸部轮廓清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/savior-single/1601788262?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/savior-single/1601788262?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/3e/76/db3e7647-a2d4-83a7-b2f3-080399b705ab/886449820870.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/savior-single/1601788262",
+          "w": 100,
+          "h": 100,
+          "title": "Savior"
+        }
+      ]
     },
     {
       "title": "THE WAVE OF9",
@@ -2490,14 +2509,33 @@
       "routeId": "e7377a0026e13976eed9f",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/5a/68/e75a6818-6180-34d0-8207-3669974d0c5b/4589907333849_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/5a/68/e75a6818-6180-34d0-8207-3669974d0c5b/4589907333849_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/d-w-b-h-ep/1786036779",
-        "w": 100,
-        "h": 100,
-        "title": "D.W.B.H"
+        "w": 600,
+        "h": 600,
+        "title": "D.W.B.H",
+        "sha256": "43ded660482175a9fa59bbe204e93e492bee5ede4d2fbb9b06df822b6fec58a1",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "43ded660482175a9fa59bbe204e93e492bee5ede4d2fbb9b06df822b6fec58a1",
+          "verdict": "clear",
+          "reason": "衣物贴花、食品包装字线与手部细节清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/d-w-b-h-ep/1786036779?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/d-w-b-h-ep/1786036779?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/5a/68/e75a6818-6180-34d0-8207-3669974d0c5b/4589907333849_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/d-w-b-h-ep/1786036779",
+          "w": 100,
+          "h": 100,
+          "title": "D.W.B.H"
+        }
+      ]
     },
     {
       "title": "LOVE RACE",
@@ -3238,7 +3276,24 @@
           }
         }
       ],
-      "routeId": "eefbb0b997d480fce4923"
+      "routeId": "eefbb0b997d480fce4923",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273427ad567e2f6c194b50998f6",
+        "source": "https://open.spotify.com/album/2wkmyi76LN8RrTm6pIo79Z",
+        "title": "Now or Never (日本语版)",
+        "w": 640,
+        "h": 640,
+        "sha256": "0707f3a7f927f31b2671ab648c5678998e408ee5eea5fb710461aa8964989755",
+        "method": "Spotify该已核独立专辑ID的官方oEmbed封面，由原图CDN实际解码并目视原生像素。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0707f3a7f927f31b2671ab648c5678998e408ee5eea5fb710461aa8964989755",
+          "verdict": "clear",
+          "reason": "人物面部与发丝、手部饰物和服饰织纹可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      }
     },
     {
       "title": "Sensational Feeling Nine",
@@ -3481,7 +3536,24 @@
           }
         }
       ],
-      "routeId": "e1330420b6da4858ef3cb"
+      "routeId": "e1330420b6da4858ef3cb",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734210322946bfbdfa078cc12b",
+        "source": "https://open.spotify.com/album/5JBr6cukucoHgMB81gsfyx",
+        "title": "RPM (日本语版)",
+        "w": 640,
+        "h": 640,
+        "sha256": "faedb548658eafc4877f8a61b9ee522ce9eacf39a2e2b403996a14da711d647d",
+        "method": "Spotify该已核独立专辑ID的官方oEmbed封面，由原图CDN实际解码并目视原生像素。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "faedb548658eafc4877f8a61b9ee522ce9eacf39a2e2b403996a14da711d647d",
+          "verdict": "clear",
+          "reason": "人物眼睫、衣物细线及拼框边缘清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      }
     },
     {
       "title": "GOLDEN ECHO",
@@ -3740,7 +3812,24 @@
           }
         }
       ],
-      "routeId": "e7642e1c0d45861c4d2e8"
+      "routeId": "e7642e1c0d45861c4d2e8",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738bd1b5c3c7adf80b0f961d17",
+        "source": "https://open.spotify.com/album/78BhvHRotY80suQ7XRvccq",
+        "title": "Good Guy (日本语版)",
+        "w": 640,
+        "h": 640,
+        "sha256": "74a1f36397b225ce0e5cb1ec70a57d1e2886681ed0bb4ed2740301698e6ac6ed",
+        "method": "Spotify该已核独立专辑ID的官方oEmbed封面，由原图CDN实际解码并目视原生像素。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "74a1f36397b225ce0e5cb1ec70a57d1e2886681ed0bb4ed2740301698e6ac6ed",
+          "verdict": "clear",
+          "reason": "人物眉眼和发丝、服装细部清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      }
     },
     {
       "title": "Good Guy (Japanese ver.)（先行数字单曲）",
@@ -3777,7 +3866,24 @@
           }
         }
       ],
-      "routeId": "e37fe32c2ffea9cc59ad4"
+      "routeId": "e37fe32c2ffea9cc59ad4",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739e8e7b690f6903d7940f3312",
+        "source": "https://open.spotify.com/album/0mV6wpz4LGekzJNfIwWeQK",
+        "title": "Good Guy (Japanese ver.)（先行数字单曲）",
+        "w": 640,
+        "h": 640,
+        "sha256": "b0fd2112a7cd9f398f6d328482cbfc943f21ee6e82c540566a64a120b2a9e313",
+        "method": "Spotify该已核独立专辑ID的官方oEmbed封面，由原图CDN实际解码并目视原生像素。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b0fd2112a7cd9f398f6d328482cbfc943f21ee6e82c540566a64a120b2a9e313",
+          "verdict": "clear",
+          "reason": "人物眉眼和发丝、服装细部清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      }
     },
     {
       "title": "Easy Love (日本语版)",
@@ -3846,7 +3952,24 @@
           }
         }
       ],
-      "routeId": "efceee6af93b9755c2cd9"
+      "routeId": "efceee6af93b9755c2cd9",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273eba61898e938f25ba58d8e93",
+        "source": "https://open.spotify.com/album/6XDUmZsyIFwQpnndwBRzLW",
+        "title": "Easy Love (日本语版)",
+        "w": 640,
+        "h": 633,
+        "sha256": "f684dbf71f325daa586d89223284abaf80cf68ad1d5a10bca8c939c198f81982",
+        "method": "Spotify该已核独立专辑ID的官方oEmbed封面，由原图CDN实际解码并目视原生像素。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f684dbf71f325daa586d89223284abaf80cf68ad1d5a10bca8c939c198f81982",
+          "verdict": "clear",
+          "reason": "衣服格纹、头发及人物面部边缘清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      }
     },
     {
       "title": "Be My Baby (Japanese Version) - Single",
@@ -3884,7 +4007,24 @@
         "name": "℗ 2018 WARNER MUSIC JAPAN INC.",
         "source": "https://music.apple.com/jp/album/be-my-baby-japanese-version-single/1377616439"
       },
-      "routeId": "e6bf0ffa3d5661b58f8e7"
+      "routeId": "e6bf0ffa3d5661b58f8e7",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6a/6c/8e/6a6c8e4c-04cf-2a0f-5f8b-fda24270ae8b/190295626228.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/be-my-baby-japanese-version-single/1377616439",
+        "title": "Be My Baby (Japanese Version) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "8522fa6586609a2a6c48775a4bc97ef64833fdffe6bc9d4876af960eda859c33",
+        "method": "Apple官方固定发行ID页面日期2018-05-23、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8522fa6586609a2a6c48775a4bc97ef64833fdffe6bc9d4876af960eda859c33",
+          "verdict": "clear",
+          "reason": "服装、脸部和拼贴色块清晰，细发丝可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Summer Breeze (Japanese Version) - Single",
@@ -3927,7 +4067,24 @@
         "name": "℗ 2020 WARNER MUSIC JAPAN INC.",
         "source": "https://music.apple.com/jp/album/summer-breeze-japanese-version-single/1534910027"
       },
-      "routeId": "e0058e0d9e014375b5d5d"
+      "routeId": "e0058e0d9e014375b5d5d",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/0a/b8/f10ab804-4f3e-8905-d6cf-2204023ecc52/190295117580.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/summer-breeze-japanese-version-single/1534910027",
+        "title": "Summer Breeze (Japanese Version) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "96ffdeb04e05b410353363aca17bd5a96764948ce9fd874a83dc64d87e446f35",
+        "method": "Apple官方固定发行ID页面日期2020-10-16、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "96ffdeb04e05b410353363aca17bd5a96764948ce9fd874a83dc64d87e446f35",
+          "verdict": "clear",
+          "reason": "人物发丝与衣服细部清楚，天空渐层和光效不构成全图模糊",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Tear Drop (Japanese Version) - Single",
@@ -3973,7 +4130,24 @@
         "name": "℗ 2022 WARNER MUSIC JAPAN INC.",
         "source": "https://music.apple.com/jp/album/tear-drop-japanese-version-single/1626257084"
       },
-      "routeId": "e8ca050afbf7f1d9f000a"
+      "routeId": "e8ca050afbf7f1d9f000a",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9b/b7/a4/9bb7a4c9-ccb3-ed46-c808-1fc8309aa10f/5054197183775.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/tear-drop-japanese-version-single/1626257084",
+        "title": "Tear Drop (Japanese Version) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "a28dfefe3c75712c8156e1b719d74653e9cac50f871856a6e2fc8d59e9c154d2",
+        "method": "Apple官方固定发行ID页面日期2022-06-07、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a28dfefe3c75712c8156e1b719d74653e9cac50f871856a6e2fc8d59e9c154d2",
+          "verdict": "clear",
+          "reason": "礼服刺绣细纹、人物发丝和五官轮廓可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Live 2019 FNC KINGDOM -WINTER FOREST CAMP-",

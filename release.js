@@ -63,8 +63,13 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
   const retired=x.retiredTracks?.[targetT];
   const related=retired&&eid(retired.relatedEdition)&&tid(retired.relatedTrack)?catalog.find(z=>z.routeId===retired.relatedEdition):null;
   const found=related?.tracks?.some(z=>z.routeId===retired.relatedTrack);
+  // Retired participation bookmarks may point to their exact, independently verified full mother.
+  // Only the same edition relationship is accepted; no arbitrary keys or external redirects.
+  const mother=x.fullEditionLink;
+  const cross=retired&&typeof retired.relatedArtistKey==='string'&&/^source-edition-[a-z0-9-]+$/.test(retired.relatedArtistKey)&&mother?.artist===retired.relatedArtistKey&&mother?.routeId===retired.relatedEdition&&mother?.source===x.source&&eid(retired.relatedEdition)&&tid(retired.relatedTrack);
+  const target=found?address(retired.relatedEdition,retired.relatedTrack):cross?'release.html?artist='+encodeURIComponent(mother.artist)+'&id='+retired.relatedEdition+'&track='+retired.relatedTrack:null;
   if(retired&&out(retired.source,'纠错出处')){
-   root.innerHTML='<h1>'+esc(retired.title)+'</h1><p>'+esc(retired.note)+'</p><p>'+out(retired.source,'纠错出处')+(found?' · <a href="'+esc(address(retired.relatedEdition,retired.relatedTrack))+'">打开正确发行中的曲目</a>':'')+' · <a href="'+esc(address(x.routeId))+'">返回该版本</a></p>'+profiles;return;
+   root.innerHTML='<h1>'+esc(retired.title)+'</h1><p>'+esc(retired.note)+'</p><p>'+out(retired.source,'纠错出处')+(target?' · <a href="'+esc(target)+'">打开正确发行中的曲目</a>':'')+' · <a href="'+esc(address(x.routeId))+'">返回该版本</a></p>'+profiles;return;
   }
   fail();return;
  }

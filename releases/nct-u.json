@@ -1000,12 +1000,32 @@
         "provider": "Spotify",
         "source": "https://open.spotify.com/album/7lTV3zl1MT8axUtdHqRaWp",
         "title": "The Tale Of Nokdu (Original Television Soundtrack), Pt. 1",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f9bca6cadc5786b972bc0738",
-        "w": 300,
-        "h": 300,
-        "sha256": "84bb2cb430e2c44b52c7a1c74b86badeae1622f8758fd84146f882eb21ff329d",
-        "note": "指定版次商品／Spotify公开元数据原封面，实测解码，仅引用展示。"
-      }
+        "url": "https://i.scdn.co/image/ab67616d0000b273f9bca6cadc5786b972bc0738",
+        "w": 640,
+        "h": 640,
+        "sha256": "7be4daff18874d79f438c28f8dd926a4bf324a2ac9f33aa9ceac2d6389eda191",
+        "note": "指定版次商品／Spotify公开元数据原封面，实测解码，仅引用展示。",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7be4daff18874d79f438c28f8dd926a4bf324a2ac9f33aa9ceac2d6389eda191",
+          "verdict": "clear",
+          "reason": "人物发丝、眼部轮廓与衣物织纹可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "source": "https://open.spotify.com/album/7lTV3zl1MT8axUtdHqRaWp",
+          "title": "The Tale Of Nokdu (Original Television Soundtrack), Pt. 1",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f9bca6cadc5786b972bc0738",
+          "w": 300,
+          "h": 300,
+          "sha256": "84bb2cb430e2c44b52c7a1c74b86badeae1622f8758fd84146f882eb21ff329d",
+          "note": "指定版次商品／Spotify公开元数据原封面，实测解码，仅引用展示。"
+        }
+      ]
     }
   ],
   "routeHistory": [

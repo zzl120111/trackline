@@ -1408,15 +1408,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/99/06/e2990602-fea1-b211-a258-d0431709edba/1200220433919.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/99/06/e2990602-fea1-b211-a258-d0431709edba/1200220433919.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/still-valid-single/6830550018?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Still Valid"
+        "w": 600,
+        "h": 600,
+        "title": "Still Valid",
+        "sha256": "20f9233b451282ff5ef2a0f483f3d8c1e8116f6d29a685deaae3f0277be9f814",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "20f9233b451282ff5ef2a0f483f3d8c1e8116f6d29a685deaae3f0277be9f814",
+          "verdict": "clear",
+          "reason": "插画细网格、雪花纹饰及字形清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "routeId": "ececa8446ca7ffb2c15cd",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/still-valid-single/6830550018?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/still-valid-single/6830550018?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/99/06/e2990602-fea1-b211-a258-d0431709edba/1200220433919.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/still-valid-single/6830550018?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Still Valid"
+        }
+      ]
     },
     {
       "title": "BBoom BBoom",
@@ -1793,7 +1812,24 @@
       },
       "catalogCountSource": "https://music.apple.com/jp/album/baam-ep/1438701025",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e1a97623cd4186e14ef01"
+      "routeId": "e1a97623cd4186e14ef01",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4e/d2/60/4ed26034-85e0-3e84-68e2-44ca804f29f7/KICM-91896-1400.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/jp/album/baam-ep/1438701025",
+        "title": "BAAM",
+        "w": 600,
+        "h": 600,
+        "sha256": "437669a0f1390fe7506fa26e3d54f2b45a7118cb14b9d1b7cbc704ce9c0c49fc",
+        "method": "Apple官方固定发行ID页面日期2018-11-07、总曲数4、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "437669a0f1390fe7506fa26e3d54f2b45a7118cb14b9d1b7cbc704ce9c0c49fc",
+          "verdict": "clear",
+          "reason": "成员发丝、衣服条纹和图中文字清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "I'm So Hot",
@@ -1980,12 +2016,32 @@
         "provider": "Spotify",
         "source": "https://open.spotify.com/album/3HrfgKUqsllQuP2yfxE3bE",
         "title": "Okay!",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e69148086c654ecab21581d9",
-        "w": 300,
-        "h": 300,
-        "sha256": "58c54d7b592d0f19b39ed584bd85d1e358db7aa0b99618979c7bcbaf9c8f0f59",
-        "note": "指定版次商品／Spotify公开元数据原封面，实测解码，仅引用展示。"
-      }
+        "url": "https://i.scdn.co/image/ab67616d0000b273e69148086c654ecab21581d9",
+        "w": 640,
+        "h": 640,
+        "sha256": "55ca50706b88a152ca17eef5f458171d2a088c1820516eebd02aef4faec4c420",
+        "note": "指定版次商品／Spotify公开元数据原封面，实测解码，仅引用展示。",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "55ca50706b88a152ca17eef5f458171d2a088c1820516eebd02aef4faec4c420",
+          "verdict": "clear",
+          "reason": "卡通人像眼睛纹理、麦克风细线及色块边界清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "source": "https://open.spotify.com/album/3HrfgKUqsllQuP2yfxE3bE",
+          "title": "Okay!",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e69148086c654ecab21581d9",
+          "w": 300,
+          "h": 300,
+          "sha256": "58c54d7b592d0f19b39ed584bd85d1e358db7aa0b99618979c7bcbaf9c8f0f59",
+          "note": "指定版次商品／Spotify公开元数据原封面，实测解码，仅引用展示。"
+        }
+      ]
     }
   ],
   "routeHistory": [

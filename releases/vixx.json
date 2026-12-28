@@ -3282,14 +3282,33 @@
       "routeId": "e1d7ed1a64cc8f4d2df47",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/20/60/b02060b5-8545-3737-6855-c0028a0bde04/1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/20/60/b02060b5-8545-3737-6855-c0028a0bde04/1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/parallel-single/1523273028?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "PARALLEL"
+        "w": 600,
+        "h": 600,
+        "title": "PARALLEL",
+        "sha256": "4585c6f7cee5a6595baa7f27898e18f99601256c952a992cc33f5c1ce9efc85a",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4585c6f7cee5a6595baa7f27898e18f99601256c952a992cc33f5c1ce9efc85a",
+          "verdict": "clear",
+          "reason": "细线、标题笔画边及边框色块层次可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/parallel-single/1523273028?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/parallel-single/1523273028?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/20/60/b02060b5-8545-3737-6855-c0028a0bde04/1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/parallel-single/1523273028?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "PARALLEL"
+        }
+      ]
     },
     {
       "title": "PARALLEL",
@@ -3400,14 +3419,33 @@
       "routeId": "e60aec5f1f22c228db700",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/17/66/14/1766149a-a3a9-e92f-57d1-9f5a86d56230/VEATP-37042.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/17/66/14/1766149a-a3a9-e92f-57d1-9f5a86d56230/VEATP-37042.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/parallel-japanese-version-single/1489890939?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Parallel (Japanese Version)"
+        "w": 600,
+        "h": 600,
+        "title": "Parallel (Japanese Version)",
+        "sha256": "b451a5fa4a3eeb1748ed10e7de43b0a31f9f8a4c2c4da20581e3a08b21250217",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b451a5fa4a3eeb1748ed10e7de43b0a31f9f8a4c2c4da20581e3a08b21250217",
+          "verdict": "clear",
+          "reason": "纤细光线、白色标题字边及光斑轮廓可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/parallel-japanese-version-single/1489890939?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/parallel-japanese-version-single/1489890939?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/17/66/14/1766149a-a3a9-e92f-57d1-9f5a86d56230/VEATP-37042.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/parallel-japanese-version-single/1489890939?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Parallel (Japanese Version)"
+        }
+      ]
     },
     {
       "title": "Gonna Be Alright",

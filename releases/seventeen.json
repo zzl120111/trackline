@@ -1975,7 +1975,14 @@
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "; (Semicolon)",
         "editionSource": "https://music.apple.com/us/album/semicolon-ep/1535649370",
-        "versionEvidence": "https://music.apple.com/us/album/semicolon-ep/1535649370"
+        "versionEvidence": "https://music.apple.com/us/album/semicolon-ep/1535649370",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9292f6b29fa6d34d421406f361037240b131f39f6bb5736b87da9f15a9e27ced",
+          "verdict": "clear",
+          "reason": "已许可本地原文件实际解码500×500，SHA与档案一致；米色标点及环形文字边缘清楚，500px仍可辨。",
+          "checkedAt": "2026-12-28T17:21:00+08:00"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/semicolon-ep/1535649370?uo=4",
@@ -4599,14 +4606,33 @@
       "routeId": "e3670927c67431bb66667",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/ec/96/f4ec9661-c3bf-d38e-2e57-9e63e3d86870/26UMGIM16378.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/ec/96/f4ec9661-c3bf-d38e-2e57-9e63e3d86870/26UMGIM16378.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/tiny-light-single/1877599751",
-        "w": 100,
-        "h": 100,
-        "title": "Tiny Light"
+        "w": 600,
+        "h": 600,
+        "title": "Tiny Light",
+        "sha256": "f361d22dfd5e355930b05a221e36796251c1723ac33a6737a6142bb29b8845b5",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f361d22dfd5e355930b05a221e36796251c1723ac33a6737a6142bb29b8845b5",
+          "verdict": "clear",
+          "reason": "星点、斜笔文字边缘清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/tiny-light-single/1877599751?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/tiny-light-single/1877599751?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/ec/96/f4ec9661-c3bf-d38e-2e57-9e63e3d86870/26UMGIM16378.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/tiny-light-single/1877599751",
+          "w": 100,
+          "h": 100,
+          "title": "Tiny Light"
+        }
+      ]
     },
     {
       "title": "ALWAYS YOURS",
@@ -5201,13 +5227,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3f/89/ec3f89ab-872a-69c0-fcd1-746d2691dba2/198704235306_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3f/89/ec3f89ab-872a-69c0-fcd1-746d2691dba2/198704235306_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/love-money-fame-kenia-os-remix-feat-dj-khaled-single/1778349158?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "LOVE, MONEY, FAME (Kenia OS Remix) [feat. DJ Khaled] - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "319f0417a8c13d4e2b07dbe6d1354ba4ced62217e95be65231161ece8130f8f1",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "319f0417a8c13d4e2b07dbe6d1354ba4ced62217e95be65231161ece8130f8f1",
+          "verdict": "clear",
+          "reason": "图形轮廓、设计颗粒和小字清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3f/89/ec3f89ab-872a-69c0-fcd1-746d2691dba2/198704235306_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/love-money-fame-kenia-os-remix-feat-dj-khaled-single/1778349158?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "LOVE, MONEY, FAME (Kenia OS Remix) [feat. DJ Khaled] - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "Shohikigen - Single",
@@ -5238,13 +5284,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/09/88/c0098841-830a-2f47-7dfc-93342429db56/24UM1IM21475.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/09/88/c0098841-830a-2f47-7dfc-93342429db56/24UM1IM21475.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/shohikigen-single/1778356444?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Shohikigen - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "ddebd74b4961492cc0acfbac9e97ab28c6d0473bc66b4efa11956d3098d9a2ce",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ddebd74b4961492cc0acfbac9e97ab28c6d0473bc66b4efa11956d3098d9a2ce",
+          "verdict": "clear",
+          "reason": "标题及成员姓名小字边缘利落",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/09/88/c0098841-830a-2f47-7dfc-93342429db56/24UM1IM21475.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/shohikigen-single/1778356444?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Shohikigen - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "SEVENTEEN JAPAN 4TH SINGLE [Shohikigen] - Single",
@@ -5309,13 +5375,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/72/ef/aa72ef07-a5fd-e278-c642-379e183ad5e1/24UM1IM21479.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/72/ef/aa72ef07-a5fd-e278-c642-379e183ad5e1/24UM1IM21479.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/seventeen-japan-4th-single-shohikigen-single/1778356998?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "SEVENTEEN JAPAN 4TH SINGLE [Shohikigen] - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "10cef142f5a93fc5f9f7e08560495a981e9340159c2a8038434ee1166b836e26",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "10cef142f5a93fc5f9f7e08560495a981e9340159c2a8038434ee1166b836e26",
+          "verdict": "clear",
+          "reason": "标题边缘及成员小字清楚，黑色边界无整体模糊",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/72/ef/aa72ef07-a5fd-e278-c642-379e183ad5e1/24UM1IM21479.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/seventeen-japan-4th-single-shohikigen-single/1778356998?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "SEVENTEEN JAPAN 4TH SINGLE [Shohikigen] - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "Where love passed - Single",
@@ -5377,7 +5463,24 @@
           "routeId": "t4329477ad620fa84ea79"
         }
       ],
-      "routeId": "ea63f5498050a31d43141"
+      "routeId": "ea63f5498050a31d43141",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273cccd5e1d75d02082dfcfdc68",
+        "source": "https://open.spotify.com/album/1QdH3S0wckM5z6gjiOeZJY",
+        "title": "Illegal + SEVENTEEN",
+        "w": 640,
+        "h": 640,
+        "sha256": "923cbc03bf8549a94ac2e716f3aeb8be26496600a059332b8d535327a960fd69",
+        "method": "Spotify该已核独立专辑ID的官方oEmbed封面，由原图CDN实际解码并目视原生像素。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "923cbc03bf8549a94ac2e716f3aeb8be26496600a059332b8d535327a960fd69",
+          "verdict": "clear",
+          "reason": "红色衣服质感及人物细发丝、拼贴边沿清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      }
     },
     {
       "title": "LOVE, MONEY, FAME (Remixes)",

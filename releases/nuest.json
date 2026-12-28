@@ -1743,7 +1743,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/2QfGWFmHJJFLL1JKygFQjk",
-          "routeId": "t3fb324ef7ea2bba278b4"
+          "routeId": "t3fb324ef7ea2bba278b4",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20391670",
+            "note": "发行方专辑介绍明确标注该曲为主打曲，已核对应发行及曲位。"
+          }
         },
         {
           "title": "DON'T WANNA GO",
@@ -1767,7 +1772,15 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/5FYWNvJ8vE79j51UQTO2RU",
-          "routeId": "t6362c69eb42b433d0af7"
+          "routeId": "t6362c69eb42b433d0af7",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://music.bugs.co.kr/album/20391670",
+            "note": "发行方介绍明确是此前日本发行主打的韩语版本，以正式语言版本为准。"
+          }
         },
         {
           "title": "EARPHONE (MINHYUN SOLO)",

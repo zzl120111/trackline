@@ -16,6 +16,7 @@ with tempfile.TemporaryDirectory() as tmp:
  def js(path,obj):path.write_text('window.Mock='+json.dumps(obj)+';')
  def j(path,obj):path.write_text(json.dumps(obj))
  js(root/'metadata-data.js',{'artists':{},'releases':[]})
+ (root/'work-intro.js').write_text('const rows=[];')
  js(root/'song-genres-data.js',{'records':{},'tracks':{}})
  js(root/'artists/catalog.js',[{'id':'artist-test'}])
  j(root/'artists/member-catalogs.json',{'members':{}})

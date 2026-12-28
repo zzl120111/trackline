@@ -4639,7 +4639,14 @@
         "localSha256": "c2a18f2e990923f0caa105377157ef7bcd4e6783a0313a58d93b301c88908d32",
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "EXO PLANET #3 - The EXO'rDIUM (dot) [Live]",
-        "editionSource": "https://music.apple.com/us/album/exo-planet-3-the-exordium-dot-live/1299688509?uo=4"
+        "editionSource": "https://music.apple.com/us/album/exo-planet-3-the-exordium-dot-live/1299688509?uo=4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c2a18f2e990923f0caa105377157ef7bcd4e6783a0313a58d93b301c88908d32",
+          "verdict": "clear",
+          "reason": "已许可本地原文件实际解码630×630，SHA与档案一致；630px白色衬线字及小标志清楚，未见明显整体模糊。",
+          "checkedAt": "2026-12-28T17:21:00+08:00"
+        }
       },
       "catalogCount": 31,
       "catalogCountSource": "https://music.apple.com/us/album/exo-planet-3-the-exordium-dot-live/1299688509?uo=4",
@@ -5338,7 +5345,24 @@
           }
         }
       ],
-      "routeId": "edea1dd551491ab224901"
+      "routeId": "edea1dd551491ab224901",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/9a/62/419a621b-bd1a-c9ba-2c77-fe3b233a33b4/EXO_DC.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1446231540",
+        "title": "LOVE SHOT – The 5th Album Repackage - EP（独立4曲补充版）",
+        "w": 600,
+        "h": 600,
+        "sha256": "726373665daf8a11a2229aa3e9d255c587df294d6750c48d8767f3a571a570f5",
+        "method": "Apple官方固定发行ID页面日期2018-12-13、总曲数4、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "726373665daf8a11a2229aa3e9d255c587df294d6750c48d8767f3a571a570f5",
+          "verdict": "clear",
+          "reason": "钻石棱面光线交界与反射几何细边清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "LOVE SHOT– The 5th Album Repackage",

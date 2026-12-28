@@ -2413,15 +2413,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/bf/ea/d6bfea97-8f4d-04fd-5ad5-39cecb927214/cover_KM0019649_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/bf/ea/d6bfea97-8f4d-04fd-5ad5-39cecb927214/cover_KM0019649_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/real-love/1738879835",
-        "w": 100,
-        "h": 100,
-        "title": "Real Love"
+        "w": 600,
+        "h": 600,
+        "title": "Real Love",
+        "sha256": "b2ffd152dcdbfd893338b78e8629441289716c8fdeae5a2b6f5349f4c42ed569",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b2ffd152dcdbfd893338b78e8629441289716c8fdeae5a2b6f5349f4c42ed569",
+          "verdict": "clear",
+          "reason": "金色花纹细线、拉丁文字笔形和纸面纹理清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "routeId": "e746fcf6b2dff5215242c",
       "catalogCount": 10,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1738879835&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1738879835&entity=song&country=us&limit=200",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/bf/ea/d6bfea97-8f4d-04fd-5ad5-39cecb927214/cover_KM0019649_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/real-love/1738879835",
+          "w": 100,
+          "h": 100,
+          "title": "Real Love"
+        }
+      ]
     },
     {
       "title": "Real Love Japanese ver.",
@@ -2771,15 +2790,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/4d/94/b94d949f-223f-2e5b-565b-37cd09aaa6a2/4547366557572.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/4d/94/b94d949f-223f-2e5b-565b-37cd09aaa6a2/4547366557572.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/oh-my-girl-best/1614610561",
-        "w": 100,
-        "h": 100,
-        "title": "OH MY GIRL BEST"
+        "w": 600,
+        "h": 600,
+        "title": "OH MY GIRL BEST",
+        "sha256": "962d7dcc14e1bb0bf584196a431fa56e31f8252e70edfe2566db8e244afdf365",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "962d7dcc14e1bb0bf584196a431fa56e31f8252e70edfe2566db8e244afdf365",
+          "verdict": "clear",
+          "reason": "人物发丝、眼部及服装材料边界可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "routeId": "eed77b28417220bbbaf53",
       "catalogCount": 19,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1614610561&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1614610561&entity=song&country=us&limit=200",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/4d/94/b94d949f-223f-2e5b-565b-37cd09aaa6a2/4547366557572.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/oh-my-girl-best/1614610561",
+          "w": 100,
+          "h": 100,
+          "title": "OH MY GIRL BEST"
+        }
+      ]
     },
     {
       "title": "Miracle",

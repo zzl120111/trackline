@@ -21,7 +21,24 @@
         }
       ],
       "editionNote": "Apple原发行标团名；Bugs与发行厂牌明确AHIN合作声乐，原厂牌出处 https://press.beunfolded.com/djsodalostchameleonmomolandokay.html 。",
-      "routeId": "ecbec3ffb3d3dd7e1dbd0"
+      "routeId": "ecbec3ffb3d3dd7e1dbd0",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/ac/ee/d4acee5e-75e2-2c44-9b46-8969535e5e2b/195081537214.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/okay-single/1805917001",
+        "title": "Okay! (feat. Ahin of MOMOLAND)",
+        "w": 600,
+        "h": 600,
+        "sha256": "fdf3cd0d5d998d7beb4d01533d2c7b72ecc545dbdb064bddbde83e686cbaf48e",
+        "method": "Apple官方固定发行ID页面日期2021-08-27、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fdf3cd0d5d998d7beb4d01533d2c7b72ecc545dbdb064bddbde83e686cbaf48e",
+          "verdict": "clear",
+          "reason": "漫画眼睛、麦克风细线与不同色块边沿清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Feelings",
@@ -404,6 +421,13 @@
         "sameEditionVerified": false,
         "reason": "另一平台完整同序曲目，韩发行日期有证据但新平台未返回独立发布日期或不同平台ID。",
         "note": "Genie官方2018-03-20完整2曲、团体署名及原Bugs已核曲位对应；平台发行编号不同，保留原Bugs来源，不按同一ID计原版完整率。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20154752",
+        "routeId": "e9d921530030ae31fa1e6",
+        "source": "https://music.bugs.co.kr/album/20154752",
+        "catalogCount": 2,
+        "title": "위대한 유혹자 (MBC 월화드라마) OST - Part.1"
       }
     }
   ],

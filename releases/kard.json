@@ -1463,14 +1463,33 @@
       "routeId": "e66857ae7a0ce8a0dd314",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/4b/bc/8a4bbc49-3b5b-99b5-23bd-65d86eea355b/cover_KM0024950_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/4b/bc/8a4bbc49-3b5b-99b5-23bd-65d86eea355b/cover_KM0024950_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/kard-1st-album-where-to-now-pt-2-nowhere/6791470521?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "KARD 1st Album 'Where To Now? (Pt. 2) : NOWHERE'"
+        "w": 600,
+        "h": 600,
+        "title": "KARD 1st Album 'Where To Now? (Pt. 2) : NOWHERE'",
+        "sha256": "95cbff7cb7288dbd872660473e5bd2e2ad095e39bc4adc6f9399fd57d86030f3",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "95cbff7cb7288dbd872660473e5bd2e2ad095e39bc4adc6f9399fd57d86030f3",
+          "verdict": "clear",
+          "reason": "牛仔裤细布纹、缝线及褶皱清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 10,
-      "catalogCountSource": "https://music.apple.com/us/album/kard-1st-album-where-to-now-pt-2-nowhere/6791470521?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/kard-1st-album-where-to-now-pt-2-nowhere/6791470521?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/4b/bc/8a4bbc49-3b5b-99b5-23bd-65d86eea355b/cover_KM0024950_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/kard-1st-album-where-to-now-pt-2-nowhere/6791470521?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "KARD 1st Album 'Where To Now? (Pt. 2) : NOWHERE'"
+        }
+      ]
     },
     {
       "title": "Icky",

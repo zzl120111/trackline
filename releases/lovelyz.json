@@ -1897,14 +1897,33 @@
       "routeId": "e10e9e6204c5d488afcdb",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/cb/7d/f1cb7d4d-6e75-58bd-5d81-9aa232f0b02b/cover_KM0020559_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/cb/7d/f1cb7d4d-6e75-58bd-5d81-9aa232f0b02b/cover_KM0020559_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/november-single/1777993000",
-        "w": 100,
-        "h": 100,
-        "title": "November"
+        "w": 600,
+        "h": 600,
+        "title": "November",
+        "sha256": "e3ce0e7ba6d8f99a0dd2203c9be1de81e68e696b7be59f9ec0925ef54230f42a",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e3ce0e7ba6d8f99a0dd2203c9be1de81e68e696b7be59f9ec0925ef54230f42a",
+          "verdict": "clear",
+          "reason": "金色细线、粉色绳形标志、花叶纹样边界清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/november-single/1777993000"
+      "catalogCountSource": "https://music.apple.com/us/album/november-single/1777993000",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/cb/7d/f1cb7d4d-6e75-58bd-5d81-9aa232f0b02b/cover_KM0020559_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/november-single/1777993000",
+          "w": 100,
+          "h": 100,
+          "title": "November"
+        }
+      ]
     },
     {
       "title": "Dear",
@@ -1933,14 +1952,33 @@
       "routeId": "e3724365825ba863664cf",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/1b/8d/c41b8d61-dddb-1109-49fb-99c752ce4412/cover_KM0020655_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/1b/8d/c41b8d61-dddb-1109-49fb-99c752ce4412/cover_KM0020655_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/dear-single/1780506319",
-        "w": 100,
-        "h": 100,
-        "title": "Dear"
+        "w": 600,
+        "h": 600,
+        "title": "Dear",
+        "sha256": "b4607536f31882e77c2e17b22f0af6c3c179faf655f35bf6e88ee142482f88ba",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b4607536f31882e77c2e17b22f0af6c3c179faf655f35bf6e88ee142482f88ba",
+          "verdict": "clear",
+          "reason": "手写字边、现场灯光轮廓及原风格颗粒细节可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/dear-single/1780506319"
+      "catalogCountSource": "https://music.apple.com/us/album/dear-single/1780506319",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/1b/8d/c41b8d61-dddb-1109-49fb-99c752ce4412/cover_KM0020655_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dear-single/1780506319",
+          "w": 100,
+          "h": 100,
+          "title": "Dear"
+        }
+      ]
     }
   ],
   "routeHistory": [

@@ -448,7 +448,24 @@
         }
       ],
       "editionNote": "Apple公开发行页明确6首音频，Bugs发行说明同样确认6且顺序一致。iTunes lookup返回7个总媒体项目但只有6首song；不把MV/非音频项目当歌曲。",
-      "routeId": "e648e159e3d5c58a3627b"
+      "routeId": "e648e159e3d5c58a3627b",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/90/d1/b6/90d1b615-1e35-5d99-f2aa-83795d859e71/196871157353.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/overdrive-ep/1691511438",
+        "title": "OVERDRIVE",
+        "w": 600,
+        "h": 600,
+        "sha256": "c15184da0e06480bb32668b30ff715587b6f4ef770ab2ef147bed4fa99ac1882",
+        "method": "Apple官方固定发行ID页面日期2023-06-23、总曲数6、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c15184da0e06480bb32668b30ff715587b6f4ef770ab2ef147bed4fa99ac1882",
+          "verdict": "clear",
+          "reason": "金属字形、细纤维光带、背景网格可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Need to Know",

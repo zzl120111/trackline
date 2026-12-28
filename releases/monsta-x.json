@@ -2941,7 +2941,14 @@
         "localSha256": "31ade457936f8468b2c6a324deccd9b30f9bd466ec853fced14f1055c62e1386",
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "Fatal Love",
-        "editionSource": "https://music.apple.com/us/album/fatal-love/1537682956?uo=4"
+        "editionSource": "https://music.apple.com/us/album/fatal-love/1537682956?uo=4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "31ade457936f8468b2c6a324deccd9b30f9bd466ec853fced14f1055c62e1386",
+          "verdict": "clear",
+          "reason": "已许可本地原文件实际解码2048×2048，SHA与档案一致；大号衬线字轮廓清楚，红色做旧纹理可辨；黑点属于设计。",
+          "checkedAt": "2026-12-28T17:21:00+08:00"
+        }
       },
       "routeId": "e3d9b079593475d3c2bb6",
       "catalogCount": 10,
@@ -3684,7 +3691,14 @@
         "localSha256": "38afae5ae811eac360916bc55b55546279db59f8cf851a89029d674ad4812581",
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "SHAPE of LOVE",
-        "editionSource": "https://music.apple.com/us/album/shape-of-love-ep/1695507483?uo=4"
+        "editionSource": "https://music.apple.com/us/album/shape-of-love-ep/1695507483?uo=4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "38afae5ae811eac360916bc55b55546279db59f8cf851a89029d674ad4812581",
+          "verdict": "clear",
+          "reason": "已许可本地原文件实际解码1500×1500，SHA与档案一致；下方标题与手写of在100%裁切下细线清楚；中央留白是设计。",
+          "checkedAt": "2026-12-28T17:21:00+08:00"
+        }
       },
       "routeId": "e92d1f35799f019b4c7cc",
       "catalogCount": 6,
@@ -4878,15 +4892,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/a5/e7/54a5e7b2-ff4f-6306-c781-2cdf7a68c889/885288467420.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/a5/e7/54a5e7b2-ff4f-6306-c781-2cdf7a68c889/885288467420.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/the-phase-from-hyungwon/6807932003?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "The Phase (From HYUNGWON)"
+        "w": 600,
+        "h": 600,
+        "title": "The Phase (From HYUNGWON)",
+        "sha256": "5b4f98cbaaa22d920c21a0651068112e84221280cc27d1d3bee32179474b7dc8",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5b4f98cbaaa22d920c21a0651068112e84221280cc27d1d3bee32179474b7dc8",
+          "verdict": "clear",
+          "reason": "服饰褶皱、纽扣、砖墙和窗帘线条可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "routeId": "e00cc846c85538ba4bd57",
       "catalogCount": 8,
-      "catalogCountSource": "https://music.apple.com/us/album/the-phase-from-hyungwon/6807932003?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/the-phase-from-hyungwon/6807932003?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/a5/e7/54a5e7b2-ff4f-6306-c781-2cdf7a68c889/885288467420.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/the-phase-from-hyungwon/6807932003?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "The Phase (From HYUNGWON)"
+        }
+      ]
     },
     {
       "title": "The Phase (From JOOHONEY)",
@@ -4975,15 +5008,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/77/bd/b077bd8a-1f79-3b85-66f7-ee7d36cff176/885288383560.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/77/bd/b077bd8a-1f79-3b85-66f7-ee7d36cff176/885288383560.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/the-phase-from-joohoney/6807930838?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "The Phase (From JOOHONEY)"
+        "w": 600,
+        "h": 600,
+        "title": "The Phase (From JOOHONEY)",
+        "sha256": "f9dcbff629939c5d0c33ec449d76e3cafc18e6c75fd06891522d90daff4d4c00",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f9dcbff629939c5d0c33ec449d76e3cafc18e6c75fd06891522d90daff4d4c00",
+          "verdict": "clear",
+          "reason": "西服细部、缝线轮廓和纽扣线条清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "routeId": "efb20ad40d6082284f656",
       "catalogCount": 8,
-      "catalogCountSource": "https://music.apple.com/us/album/the-phase-from-joohoney/6807930838?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/the-phase-from-joohoney/6807930838?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/77/bd/b077bd8a-1f79-3b85-66f7-ee7d36cff176/885288383560.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/the-phase-from-joohoney/6807930838?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "The Phase (From JOOHONEY)"
+        }
+      ]
     },
     {
       "title": "The Phase (From KIHYUN)",
@@ -5072,15 +5124,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/8c/53/7c8c536c-09a9-5814-8b7c-150dd6c8aeda/885288467635.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/8c/53/7c8c536c-09a9-5814-8b7c-150dd6c8aeda/885288467635.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/the-phase-from-kihyun/6807931289?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "The Phase (From KIHYUN)"
+        "w": 600,
+        "h": 600,
+        "title": "The Phase (From KIHYUN)",
+        "sha256": "5beb50e2491f1d748f8a21287c9fe81cd4df62865db6a411734f91b9d988c546",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5beb50e2491f1d748f8a21287c9fe81cd4df62865db6a411734f91b9d988c546",
+          "verdict": "clear",
+          "reason": "条纹西装、墙面细纹及布料褶皱清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "routeId": "e205ccf266bd7f71010ce",
       "catalogCount": 8,
-      "catalogCountSource": "https://music.apple.com/us/album/the-phase-from-kihyun/6807931289?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/the-phase-from-kihyun/6807931289?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/8c/53/7c8c536c-09a9-5814-8b7c-150dd6c8aeda/885288467635.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/the-phase-from-kihyun/6807931289?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "The Phase (From KIHYUN)"
+        }
+      ]
     },
     {
       "title": "The Phase (From MINHYUK)",
@@ -5169,15 +5240,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/a8/0f/9aa80fc4-1a43-ae92-a0b2-b59437456e9c/885288467413.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/a8/0f/9aa80fc4-1a43-ae92-a0b2-b59437456e9c/885288467413.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/the-phase-from-minhyuk/6807930916?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "The Phase (From MINHYUK)"
+        "w": 600,
+        "h": 600,
+        "title": "The Phase (From MINHYUK)",
+        "sha256": "ae6f9306ac011569eb5c0d831c2c7eb09cb1352ec984f0989e7fe761fdd19a3f",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ae6f9306ac011569eb5c0d831c2c7eb09cb1352ec984f0989e7fe761fdd19a3f",
+          "verdict": "clear",
+          "reason": "人物细发丝、耳部和眉毛轮廓清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "routeId": "e5bf0835c0b6c506611d9",
       "catalogCount": 8,
-      "catalogCountSource": "https://music.apple.com/us/album/the-phase-from-minhyuk/6807930916?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/the-phase-from-minhyuk/6807930916?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/a8/0f/9aa80fc4-1a43-ae92-a0b2-b59437456e9c/885288467413.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/the-phase-from-minhyuk/6807930916?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "The Phase (From MINHYUK)"
+        }
+      ]
     },
     {
       "title": "The Phase (From SHOWNU)",
@@ -5358,15 +5448,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/51/b8/f951b852-ef47-689b-9542-c9ccec3438b6/885288638486.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/51/b8/f951b852-ef47-689b-9542-c9ccec3438b6/885288638486.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/now-project-vol-2/6814725137?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "NOW PROJECT vol.2"
+        "w": 600,
+        "h": 600,
+        "title": "NOW PROJECT vol.2",
+        "sha256": "34b14c0c02446e0c1bb72c89795b273fbffc7a52e04a7beaadc10ea39c2a1116",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "34b14c0c02446e0c1bb72c89795b273fbffc7a52e04a7beaadc10ea39c2a1116",
+          "verdict": "clear",
+          "reason": "文字锐边、灰红区域图形边缘清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "routeId": "e50ef67a5d695a589641f",
       "catalogCount": 8,
-      "catalogCountSource": "https://music.apple.com/us/album/now-project-vol-2/6814725137?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/now-project-vol-2/6814725137?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/51/b8/f951b852-ef47-689b-9542-c9ccec3438b6/885288638486.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/now-project-vol-2/6814725137?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "NOW PROJECT vol.2"
+        }
+      ]
     },
     {
       "title": "One Day",
@@ -5767,7 +5876,24 @@
         }
       ],
       "editionNote": "Apple美国区精确数字发行曲目、原位及署名；只列本艺人经核实参与曲目，非全生涯完整证明。",
-      "routeId": "e197b94fd84d593a6bb92"
+      "routeId": "e197b94fd84d593a6bb92",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/69/eb/01/69eb01f0-ad26-3e36-8aca-51e71075ee67/0617465004421.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/play-it-cool-dvbbs-remix-single/1462954604?uo=4",
+        "title": "Play It Cool (DVBBS Remix)",
+        "w": 600,
+        "h": 600,
+        "sha256": "bcb9cc1e052bce0ecab4014c34e746544950cb15ff417fe3d7d027c6bb05ff5c",
+        "method": "Apple官方固定发行ID页面日期2019-05-24、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bcb9cc1e052bce0ecab4014c34e746544950cb15ff417fe3d7d027c6bb05ff5c",
+          "verdict": "clear",
+          "reason": "星点、人物发丝及服装细线可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Play It Cool",
@@ -5789,7 +5915,24 @@
         }
       ],
       "editionNote": "Apple美国区精确数字发行曲目、原位及署名；只列本艺人经核实参与曲目，非全生涯完整证明。",
-      "routeId": "eb683f8ddbc360a108603"
+      "routeId": "eb683f8ddbc360a108603",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/70/c2/5f/70c25fae-aa72-6d7f-1238-cdeb6bcfd7a9/0617465002212.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/play-it-cool-single/1457115526?uo=4",
+        "title": "Play It Cool",
+        "w": 600,
+        "h": 600,
+        "sha256": "171afc399dbd194d8c76ebf0562db8241d46b5be2c04036352ff88d2a0968f16",
+        "method": "Apple官方固定发行ID页面日期2019-03-22、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "171afc399dbd194d8c76ebf0562db8241d46b5be2c04036352ff88d2a0968f16",
+          "verdict": "clear",
+          "reason": "头发、胡须、衣服褶皱与拼贴边缘可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Late Night Feels (Jonasu Remix)",
@@ -5816,7 +5959,24 @@
         }
       ],
       "editionNote": "Apple美国区精确数字发行曲目、原位及署名；只列本艺人经核实参与曲目，非全生涯完整证明。",
-      "routeId": "eba3591564ca9a071d50f"
+      "routeId": "eba3591564ca9a071d50f",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/99/b6/9899b664-955e-d16b-9c22-68a089603356/196925609326.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/late-night-feels-jonasu-remix-single/1639110026?uo=4",
+        "title": "Late Night Feels (Jonasu Remix)",
+        "w": 600,
+        "h": 600,
+        "sha256": "f7af03bb9830f8df3bbee88889382cfdc90f4fd44ab9fbd1d95eef4ec7b41440",
+        "method": "Apple官方固定发行ID页面日期2022-08-19、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f7af03bb9830f8df3bbee88889382cfdc90f4fd44ab9fbd1d95eef4ec7b41440",
+          "verdict": "clear",
+          "reason": "霓虹字轮廓内部细扫描纹、字形边缘及背景格线可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Late Night Feels (Öwnboss Remix)",
@@ -5843,7 +6003,24 @@
         }
       ],
       "editionNote": "Apple美国区精确数字发行曲目、原位及署名；只列本艺人经核实参与曲目，非全生涯完整证明。",
-      "routeId": "e6e601165e68aff236545"
+      "routeId": "e6e601165e68aff236545",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/d7/99/56d799c4-ad39-0083-51e9-2822735007a6/197187018857.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/late-night-feels-%C3%B6wnboss-remix-single/1645841681?uo=4",
+        "title": "Late Night Feels (Öwnboss Remix)",
+        "w": 600,
+        "h": 600,
+        "sha256": "8611b5d83b4a215c80e24479003463368f2954ff58d816f7d9b42bff43d9756d",
+        "method": "Apple官方固定发行ID页面日期2022-09-30、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8611b5d83b4a215c80e24479003463368f2954ff58d816f7d9b42bff43d9756d",
+          "verdict": "clear",
+          "reason": "霓虹笔画、水平扫描细线和小字号边缘可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Play It Cool (Quintino Remix)",
@@ -5870,7 +6047,24 @@
         }
       ],
       "editionNote": "Apple美国区精确数字发行曲目、原位及署名；只列本艺人经核实参与曲目，非全生涯完整证明。",
-      "routeId": "e9610bb2fd9d0e4f0817c"
+      "routeId": "e9610bb2fd9d0e4f0817c",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c6/43/82/c64382d9-d174-2158-7fd6-0e14f9d5d8ec/0617465003516.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/play-it-cool-quintino-remix-single/1460206634?uo=4",
+        "title": "Play It Cool (Quintino Remix)",
+        "w": 600,
+        "h": 600,
+        "sha256": "0cab4a00d4bd4c6e6a1231d3aeed9666a8764cac0003e281fa28364aca6b08ed",
+        "method": "Apple官方固定发行ID页面日期2019-05-24、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0cab4a00d4bd4c6e6a1231d3aeed9666a8764cac0003e281fa28364aca6b08ed",
+          "verdict": "clear",
+          "reason": "云层纹理、胡须和发丝结构清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
+      }
     },
     {
       "title": "Phenomenon [Japan limited A CD UPCH-29336]",

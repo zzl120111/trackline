@@ -59,6 +59,14 @@ def build(root,cover_valid,photo_counts,scope):
  member_index=json.loads((root/'artists/member-catalogs.json').read_text()).get('members',{})
  profiles={r['id'] for r in idx}|{x.stem for x in (root/'artists').glob('member-*.html')}
  contexts={k:v for p in (root/'artists').glob('profile-context-*.json') for k,v in json.loads(p.read_text()).items()}
+ # Older hand-authored introductions are a separate data path. Count only source-linked display copy,
+ # not automatic title/date placeholders; distinguish specific stable-ID intros from shared title rows.
+ def intro_norm(x):return re.sub(r'\s+',' ',norm(x).replace('‘',"'").replace('’',"'")).strip()
+ raw_intro=(root/'work-intro.js').read_text();at=raw_intro.index('const rows=')+len('const rows=')
+ authored,_=json.JSONDecoder().raw_decode(raw_intro[at:]);intro_rows={}
+ for row in authored:
+  if isinstance(row,list) and len(row)>=5 and https(row[2]):intro_rows.setdefault((row[0],intro_norm(row[1])),row)
+
  ages=json.loads((root/'artists/ages.json').read_text()).get('people',{})
  catalog_by_id={}
  for i in profiles:
@@ -103,7 +111,10 @@ def build(root,cover_valid,photo_counts,scope):
     if https(r.get('source')):c['editionSource']+=1
     if re.fullmatch(r'\d{4}-\d\d-\d\d',str(r.get('date',''))) and https(r.get('source')):c['editionDay']+=1
     if https(r.get('typeSource')) and r.get('type') not in (None,'unknown','pending'):c['editionType']+=1
-    if isinstance(r.get('intro'),str) and r['intro'].strip() and https(r.get('source')):c['editionIntro']+=1
+    ir=intro_rows.get((key,intro_norm(r.get('title'))))
+    if isinstance(r.get('intro'),str) and r['intro'].strip() and https(r.get('source')):c['editionIntroStored']+=1
+    if isinstance(r.get('intro'),str) and r['intro'].strip() and https(r.get('introSource')):c['editionIntro']+=1;c['editionIntroExact']+=1
+    elif ir and isinstance(ir[3],str) and ir[3].strip():c['editionIntro']+=1;c['editionIntroShared']+=1
     n=norm(r.get('title'));amb=freq[n]>1
     def meta(t):
      return next((v for v in maps.get((key,n,t),[]) if not amb or v.get('cover',{}).get('source')==r.get('source') or v.get('editionSource')==r.get('source')), {})
@@ -129,7 +140,10 @@ def build(root,cover_valid,photo_counts,scope):
      if isinstance(role,dict) and https(role.get('source')) and role.get('code',role.get('kind',role.get('role'))) not in (None,'unknown','pending'):c['trackRole']+=1
      if isinstance(lang,dict) and https(lang.get('source')) and (lang.get('codes') or lang.get('kind')=='instrumental'):c['trackLanguage']+=1
      if isinstance(lyr,dict) and lyr.get('status')=='source-only' and https(lyr.get('source')):c['trackLyricsSource']+=1
-     if isinstance(t.get('intro'),str) and t['intro'].strip() and https(t.get('url')):c['trackIntro']+=1
+     if isinstance(t.get('intro'),str) and t['intro'].strip() and https(t.get('introSource')):c['trackIntro']+=1;c['trackIntroExact']+=1
+     elif ir:
+      txt=next((v for k,v in ir[4].items() if intro_norm(k)==intro_norm(t.get('title'))),None)
+      if (isinstance(txt,str) and txt.strip()) or (isinstance(txt,list) and len(txt)>=2 and isinstance(txt[0],str) and txt[0].strip() and https(txt[1])):c['trackIntro']+=1;c['trackIntroShared']+=1
      g=genres.get('records',{}).get(genres.get('tracks',{}).get(t.get('routeId')),{})
      if g.get('primary') and https(g.get('source')):
       c['trackGenreAny']+=1
@@ -181,5 +195,5 @@ def build(root,cover_valid,photo_counts,scope):
  if scope:
   people=(set(scope.get('roots',[]))|set(scope.get('members',[])))&profiles
   result['batch']=cov(sorted({catalog_by_id[i] for i in people if i in catalog_by_id}),people)
- result['notes']=['音频发行视图和曲位分母排除身份待核／排除及纯视频，完整版次与成员实际参与视图分开，源母版单独保留。','覆盖率以当前已收录范围为分母；生涯发行总量和未发现的封面版本未知，不能宣称全生涯或准确率已达标。','仅按可核同平台录音ID合并，不凭曲名合并不同录音/平台；同一ID不同封面不增加歌曲数，同图分辨率归一。来源图标识不能证明视觉设计完全不同；历史替换图不算新版本。','清晰度仅承认原图目视锐度及SHA绑定的证据；大图尺寸、正常解码或已确认身份都不等于清晰。未测独立列示；目标99.98%，不以未知冒充达标。']
+ result['notes']=['音频发行视图和曲位分母排除身份待核／排除及纯视频，完整版次与成员实际参与视图分开，源母版单独保留。','覆盖率以当前已收录范围为分母；生涯发行总量和未发现的封面版本未知，不能宣称全生涯或准确率已达标。简介含此前已有源稿的共享题名说明，另列逐版逐曲位来源；自动标题／日期占位不计入。','仅按可核同平台录音ID合并，不凭曲名合并不同录音/平台；同一ID不同封面不增加歌曲数，同图分辨率归一。来源图标识不能证明视觉设计完全不同；历史替换图不算新版本。','清晰度仅承认原图目视锐度及SHA绑定的证据；大图尺寸、正常解码或已确认身份都不等于清晰。未测独立列示；目标99.98%，不以未知冒充达标。']
  return result

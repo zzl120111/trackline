@@ -61,17 +61,37 @@
       "cover": {
         "title": "When It Rains",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028dbdaa5fa809fc350132b94f",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738dbdaa5fa809fc350132b94f",
         "source": "https://open.spotify.com/album/576rgwaw57pZJSOIRqx9pv",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F576rgwaw57pZJSOIRqx9pv"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F576rgwaw57pZJSOIRqx9pv",
+        "sha256": "498aa2db8834edb4cdfd947cc16ce9f47d093efab2e874b20b6d02083f68de15",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "498aa2db8834edb4cdfd947cc16ce9f47d093efab2e874b20b6d02083f68de15",
+          "verdict": "clear",
+          "reason": "雨点、水珠及车镜细纹清楚，非整体插值软化",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/576rgwaw57pZJSOIRqx9pv",
       "spotify_catalog_title": "When It Rains",
       "routeId": "e001bc407ac2f3d7554c6",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/when-it-rains-single/1637803249?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/when-it-rains-single/1637803249?uo=4",
+      "previousCovers": [
+        {
+          "title": "When It Rains",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028dbdaa5fa809fc350132b94f",
+          "source": "https://open.spotify.com/album/576rgwaw57pZJSOIRqx9pv",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F576rgwaw57pZJSOIRqx9pv"
+        }
+      ]
     },
     {
       "title": "YOUR ENERGY",
@@ -116,11 +136,20 @@
       "cover": {
         "title": "YOUR ENERGY",
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0253d48aeb8689ea720e46b588",
+        "url": "https://i.scdn.co/image/ab67616d0000b27353d48aeb8689ea720e46b588",
         "source": "https://open.spotify.com/album/3SOhXH8ymSjdfYmOgHkaG2",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F3SOhXH8ymSjdfYmOgHkaG2"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F3SOhXH8ymSjdfYmOgHkaG2",
+        "sha256": "163e17e3b4bab06b49395d3404398a759f9d8874413b3508e55197c828440dad",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "163e17e3b4bab06b49395d3404398a759f9d8874413b3508e55197c828440dad",
+          "verdict": "clear",
+          "reason": "插画头发线条与衣服边界精细可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/3SOhXH8ymSjdfYmOgHkaG2",
       "spotify_catalog_title": "YOUR ENERGY",
@@ -133,7 +162,18 @@
         "https://music.apple.com/us/album/your-energy-single/1623720428"
       ],
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/your-energy-single/1623720428?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/your-energy-single/1623720428?uo=4",
+      "previousCovers": [
+        {
+          "title": "YOUR ENERGY",
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0253d48aeb8689ea720e46b588",
+          "source": "https://open.spotify.com/album/3SOhXH8ymSjdfYmOgHkaG2",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F3SOhXH8ymSjdfYmOgHkaG2"
+        }
+      ]
     },
     {
       "title": "Forest",
@@ -178,11 +218,20 @@
       "cover": {
         "title": "Forest",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023aa6b6d0e00a69feb25347d9",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733aa6b6d0e00a69feb25347d9",
         "source": "https://open.spotify.com/album/0RxO72QrJqbeqAxiP0hUFm",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0RxO72QrJqbeqAxiP0hUFm"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0RxO72QrJqbeqAxiP0hUFm",
+        "sha256": "f450b6c7ae07df5bd96368854a7a3b162b0ce7f94d610fe4f048a707ff4a1eb5",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f450b6c7ae07df5bd96368854a7a3b162b0ce7f94d610fe4f048a707ff4a1eb5",
+          "verdict": "clear",
+          "reason": "花草、树和画布颗粒细节可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/0RxO72QrJqbeqAxiP0hUFm",
       "spotify_catalog_title": "Forest",
@@ -195,7 +244,18 @@
         "https://music.apple.com/us/album/forest-single/1652834717"
       ],
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/forest-single/1652834717?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/forest-single/1652834717?uo=4",
+      "previousCovers": [
+        {
+          "title": "Forest",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023aa6b6d0e00a69feb25347d9",
+          "source": "https://open.spotify.com/album/0RxO72QrJqbeqAxiP0hUFm",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0RxO72QrJqbeqAxiP0hUFm"
+        }
+      ]
     },
     {
       "title": "Beautiful Memories",
@@ -240,11 +300,20 @@
       "cover": {
         "title": "Beautiful Memories",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ac50254381a399daa4505d9b",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ac50254381a399daa4505d9b",
         "source": "https://open.spotify.com/album/1AZCEOJIxQqENR722dAXDc",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1AZCEOJIxQqENR722dAXDc"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1AZCEOJIxQqENR722dAXDc",
+        "sha256": "3a50803aa9cfda0a3a19f8402cf440fec316ef4cc76a3cb443e733ecced9b427",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3a50803aa9cfda0a3a19f8402cf440fec316ef4cc76a3cb443e733ecced9b427",
+          "verdict": "clear",
+          "reason": "插画桥梁细线、窗格及字边可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/1AZCEOJIxQqENR722dAXDc",
       "spotify_catalog_title": "Beautiful Memories",
@@ -257,7 +326,18 @@
         "https://music.apple.com/us/album/beautiful-memories-single/1653737979"
       ],
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/beautiful-memories-single/1653737979?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/beautiful-memories-single/1653737979?uo=4",
+      "previousCovers": [
+        {
+          "title": "Beautiful Memories",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ac50254381a399daa4505d9b",
+          "source": "https://open.spotify.com/album/1AZCEOJIxQqENR722dAXDc",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1AZCEOJIxQqENR722dAXDc"
+        }
+      ]
     },
     {
       "title": "I'm now..",
@@ -558,17 +638,37 @@
       "cover": {
         "title": "Endless Love",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e8ae819eaea40e8d57daa99",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732e8ae819eaea40e8d57daa99",
         "source": "https://open.spotify.com/album/0TEaJqLdqYqle3NkASReMW",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0TEaJqLdqYqle3NkASReMW"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0TEaJqLdqYqle3NkASReMW",
+        "sha256": "0561355e1336508d1f3f4af645ef83c9f8b466089d2a79455ba36b052282ffc4",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0561355e1336508d1f3f4af645ef83c9f8b466089d2a79455ba36b052282ffc4",
+          "verdict": "clear",
+          "reason": "插画衣服边缘与细发纹、叶片图形可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/0TEaJqLdqYqle3NkASReMW",
       "spotify_catalog_title": "Endless Love",
       "routeId": "e76df1ebb8336bb66d3be",
       "catalogCount": 2,
-      "catalogCountSource": "https://open.spotify.com/album/0TEaJqLdqYqle3NkASReMW"
+      "catalogCountSource": "https://open.spotify.com/album/0TEaJqLdqYqle3NkASReMW",
+      "previousCovers": [
+        {
+          "title": "Endless Love",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e8ae819eaea40e8d57daa99",
+          "source": "https://open.spotify.com/album/0TEaJqLdqYqle3NkASReMW",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0TEaJqLdqYqle3NkASReMW"
+        }
+      ]
     },
     {
       "title": "To my ex-boyfriend",
@@ -613,11 +713,20 @@
       "cover": {
         "title": "To my ex-boyfriend",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02210d8d4f14f61e1310b7df19",
+        "url": "https://i.scdn.co/image/ab67616d0000b273210d8d4f14f61e1310b7df19",
         "source": "https://open.spotify.com/album/4YdON2JjgjpwEpwZwsaJx2",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F4YdON2JjgjpwEpwZwsaJx2"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F4YdON2JjgjpwEpwZwsaJx2",
+        "sha256": "bb0bdba2bac4a773df535dffc24cd830ab43a6f2f2a99fb333ea175cd5cfabf7",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bb0bdba2bac4a773df535dffc24cd830ab43a6f2f2a99fb333ea175cd5cfabf7",
+          "verdict": "clear",
+          "reason": "眼睫、发丝、脸部胶片粒感清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/4YdON2JjgjpwEpwZwsaJx2",
       "spotify_catalog_title": "To my ex-boyfriend",
@@ -630,7 +739,18 @@
         "https://music.apple.com/us/album/to-my-ex-boyfriend-single/1757749402"
       ],
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/to-my-ex-boyfriend-single/1757749402?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/to-my-ex-boyfriend-single/1757749402?uo=4",
+      "previousCovers": [
+        {
+          "title": "To my ex-boyfriend",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02210d8d4f14f61e1310b7df19",
+          "source": "https://open.spotify.com/album/4YdON2JjgjpwEpwZwsaJx2",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F4YdON2JjgjpwEpwZwsaJx2"
+        }
+      ]
     },
     {
       "title": "HOW MUCH",
@@ -675,17 +795,37 @@
       "cover": {
         "title": "HOW MUCH",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b73b69fdc2fba44fc4267851",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b73b69fdc2fba44fc4267851",
         "source": "https://open.spotify.com/album/4lJs0xNRawzyDLMHHP4OKc",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F4lJs0xNRawzyDLMHHP4OKc"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F4lJs0xNRawzyDLMHHP4OKc",
+        "sha256": "25165493c51f7829b8fa4bbd145782873e8b90cd688811a43bcd732b708515a4",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "25165493c51f7829b8fa4bbd145782873e8b90cd688811a43bcd732b708515a4",
+          "verdict": "clear",
+          "reason": "书法笔触细毛边与背景虚影区分清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/4lJs0xNRawzyDLMHHP4OKc",
       "spotify_catalog_title": "HOW MUCH",
       "routeId": "eb97658146b3a9cf26106",
       "catalogCount": 2,
-      "catalogCountSource": "https://open.spotify.com/album/4lJs0xNRawzyDLMHHP4OKc"
+      "catalogCountSource": "https://open.spotify.com/album/4lJs0xNRawzyDLMHHP4OKc",
+      "previousCovers": [
+        {
+          "title": "HOW MUCH",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b73b69fdc2fba44fc4267851",
+          "source": "https://open.spotify.com/album/4lJs0xNRawzyDLMHHP4OKc",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F4lJs0xNRawzyDLMHHP4OKc"
+        }
+      ]
     },
     {
       "title": "CRY",
@@ -730,17 +870,37 @@
       "cover": {
         "title": "CRY",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d6a80030f36e94d03c106ad6",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d6a80030f36e94d03c106ad6",
         "source": "https://open.spotify.com/album/1GHJYdO0IUEbCMaXNXhZf1",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1GHJYdO0IUEbCMaXNXhZf1"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1GHJYdO0IUEbCMaXNXhZf1",
+        "sha256": "d5e4ce42715c05de619324336478fa4914d21dc08db9e5750128027abdeca260",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d5e4ce42715c05de619324336478fa4914d21dc08db9e5750128027abdeca260",
+          "verdict": "clear",
+          "reason": "水彩画纸纹及候车亭细线清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/1GHJYdO0IUEbCMaXNXhZf1",
       "spotify_catalog_title": "CRY",
       "routeId": "eea8e13d0af4450425a09",
       "catalogCount": 2,
-      "catalogCountSource": "https://open.spotify.com/album/1GHJYdO0IUEbCMaXNXhZf1"
+      "catalogCountSource": "https://open.spotify.com/album/1GHJYdO0IUEbCMaXNXhZf1",
+      "previousCovers": [
+        {
+          "title": "CRY",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d6a80030f36e94d03c106ad6",
+          "source": "https://open.spotify.com/album/1GHJYdO0IUEbCMaXNXhZf1",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1GHJYdO0IUEbCMaXNXhZf1"
+        }
+      ]
     },
     {
       "title": "Sending signals to the star called you",
@@ -785,11 +945,20 @@
       "cover": {
         "title": "Sending signals to the star called you",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02af4d969422809cdc73abba9e",
+        "url": "https://i.scdn.co/image/ab67616d0000b273af4d969422809cdc73abba9e",
         "source": "https://open.spotify.com/album/7JmVTJZ0utHhkfAeKwZFK5",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F7JmVTJZ0utHhkfAeKwZFK5"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F7JmVTJZ0utHhkfAeKwZFK5",
+        "sha256": "2ca45a4e55f7018697a9c292ee4628d9ca83bbd560e726f546d122d1950584f1",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2ca45a4e55f7018697a9c292ee4628d9ca83bbd560e726f546d122d1950584f1",
+          "verdict": "clear",
+          "reason": "头发细线及星点、渐变细节可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/7JmVTJZ0utHhkfAeKwZFK5",
       "spotify_catalog_title": "Sending signals to the star called you",
@@ -802,7 +971,18 @@
         "https://music.apple.com/us/album/sending-signals-to-the-star-called-you-single/1840102888"
       ],
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/sending-signals-to-the-star-called-you-single/1840102888?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/sending-signals-to-the-star-called-you-single/1840102888?uo=4",
+      "previousCovers": [
+        {
+          "title": "Sending signals to the star called you",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02af4d969422809cdc73abba9e",
+          "source": "https://open.spotify.com/album/7JmVTJZ0utHhkfAeKwZFK5",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F7JmVTJZ0utHhkfAeKwZFK5"
+        }
+      ]
     },
     {
       "title": "LOVE AGAIN (2025)",
@@ -847,11 +1027,20 @@
       "cover": {
         "title": "LOVE AGAIN (2025)",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0220e0ca446d02940deb11d859",
+        "url": "https://i.scdn.co/image/ab67616d0000b27320e0ca446d02940deb11d859",
         "source": "https://open.spotify.com/album/5OoNPwb86H7XVzEfTQAvCy",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F5OoNPwb86H7XVzEfTQAvCy"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F5OoNPwb86H7XVzEfTQAvCy",
+        "sha256": "43cef0a2fa9fa001d6375dd65e475a8c581411361d5a942389249e3f4a27a7af",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "43cef0a2fa9fa001d6375dd65e475a8c581411361d5a942389249e3f4a27a7af",
+          "verdict": "clear",
+          "reason": "文字笔画及木面细纹、画面边缘可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/5OoNPwb86H7XVzEfTQAvCy",
       "spotify_catalog_title": "LOVE AGAIN (2025)",
@@ -864,7 +1053,18 @@
         "https://music.apple.com/us/album/love-again-2025-single/1851949254"
       ],
       "catalogCount": 2,
-      "catalogCountSource": "https://open.spotify.com/album/5OoNPwb86H7XVzEfTQAvCy"
+      "catalogCountSource": "https://open.spotify.com/album/5OoNPwb86H7XVzEfTQAvCy",
+      "previousCovers": [
+        {
+          "title": "LOVE AGAIN (2025)",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0220e0ca446d02940deb11d859",
+          "source": "https://open.spotify.com/album/5OoNPwb86H7XVzEfTQAvCy",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F5OoNPwb86H7XVzEfTQAvCy"
+        }
+      ]
     },
     {
       "title": "LOVE AGAIN (2026 GREEN ZONE Version)",
@@ -909,17 +1109,37 @@
       "cover": {
         "title": "LOVE AGAIN (2026 GREEN ZONE Version)",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023d2f5abeba815ddd33da4d6d",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733d2f5abeba815ddd33da4d6d",
         "source": "https://open.spotify.com/album/213XZZKEqapjGa7BU3KPC2",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F213XZZKEqapjGa7BU3KPC2"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F213XZZKEqapjGa7BU3KPC2",
+        "sha256": "28867e63c701c5d8be95e1dee57a0ac0b694175fa37c351908d277d159d4d02e",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "28867e63c701c5d8be95e1dee57a0ac0b694175fa37c351908d277d159d4d02e",
+          "verdict": "clear",
+          "reason": "深色衣物织纹、白色字边清楚，夕阳背景为景深处理",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/213XZZKEqapjGa7BU3KPC2",
       "spotify_catalog_title": "LOVE AGAIN (2026 GREEN ZONE Version)",
       "routeId": "e047fd9496e1f4abd094b",
       "catalogCount": 2,
-      "catalogCountSource": "https://open.spotify.com/album/213XZZKEqapjGa7BU3KPC2"
+      "catalogCountSource": "https://open.spotify.com/album/213XZZKEqapjGa7BU3KPC2",
+      "previousCovers": [
+        {
+          "title": "LOVE AGAIN (2026 GREEN ZONE Version)",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023d2f5abeba815ddd33da4d6d",
+          "source": "https://open.spotify.com/album/213XZZKEqapjGa7BU3KPC2",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F213XZZKEqapjGa7BU3KPC2"
+        }
+      ]
     },
     {
       "title": "LOVE AGAIN (2026 FEMALE Version)",
@@ -1126,11 +1346,20 @@
       "cover": {
         "title": "All the Love in the World",
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aaaa44d400b04a25cfb47798",
+        "url": "https://i.scdn.co/image/ab67616d0000b273aaaa44d400b04a25cfb47798",
         "source": "https://open.spotify.com/album/05ZlzeJDIvVlByT8jeeHhU",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F05ZlzeJDIvVlByT8jeeHhU"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F05ZlzeJDIvVlByT8jeeHhU",
+        "sha256": "5339448b1fa1db1bc7639633a2917d5a072993f5d48fa966cdf0388db33a58da",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5339448b1fa1db1bc7639633a2917d5a072993f5d48fa966cdf0388db33a58da",
+          "verdict": "clear",
+          "reason": "水波反光边缘与文字轮廓清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/05ZlzeJDIvVlByT8jeeHhU",
       "spotify_catalog_title": "All the Love in the World",
@@ -1143,7 +1372,18 @@
         "https://music.apple.com/us/album/all-the-love-in-the-world-single/6784130385"
       ],
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/all-the-love-in-the-world-single/6784130385?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/all-the-love-in-the-world-single/6784130385?uo=4",
+      "previousCovers": [
+        {
+          "title": "All the Love in the World",
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aaaa44d400b04a25cfb47798",
+          "source": "https://open.spotify.com/album/05ZlzeJDIvVlByT8jeeHhU",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F05ZlzeJDIvVlByT8jeeHhU"
+        }
+      ]
     },
     {
       "title": "So Strange",
@@ -1385,17 +1625,37 @@
       "cover": {
         "title": "MY LOVE(2025)",
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027cc0a8540f2bc982fac9138b",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737cc0a8540f2bc982fac9138b",
         "source": "https://open.spotify.com/album/0ybd1dq7LCwTc9feVv11Vs",
-        "w": 300,
-        "h": 300,
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0ybd1dq7LCwTc9feVv11Vs"
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0ybd1dq7LCwTc9feVv11Vs",
+        "sha256": "e6aafccece515a2fb097c7bdb233acaf848166419562814e7d4240f8596acc01",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e6aafccece515a2fb097c7bdb233acaf848166419562814e7d4240f8596acc01",
+          "verdict": "clear",
+          "reason": "树脂字块、细文字边界与反光轮廓清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/0ybd1dq7LCwTc9feVv11Vs",
       "spotify_catalog_title": "MY LOVE(2025)",
       "routeId": "e8651af4d268f65a20bf6",
       "catalogCount": 2,
-      "catalogCountSource": "https://open.spotify.com/album/0ybd1dq7LCwTc9feVv11Vs"
+      "catalogCountSource": "https://open.spotify.com/album/0ybd1dq7LCwTc9feVv11Vs",
+      "previousCovers": [
+        {
+          "title": "MY LOVE(2025)",
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027cc0a8540f2bc982fac9138b",
+          "source": "https://open.spotify.com/album/0ybd1dq7LCwTc9feVv11Vs",
+          "w": 300,
+          "h": 300,
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0ybd1dq7LCwTc9feVv11Vs"
+        }
+      ]
     },
     {
       "title": "동화 같은 우리의 크리스마스",

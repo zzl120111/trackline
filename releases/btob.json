@@ -2718,7 +2718,12 @@
           "number": 2,
           "credit": "BTOB",
           "url": "https://music.apple.com/us/album/the-song/1802486364?i=1802486367&uo=4",
-          "routeId": "t06f405da8b2dadfe2223"
+          "routeId": "t06f405da8b2dadfe2223",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4071446",
+            "note": "发行方专辑介绍明确标注该曲为主打曲，已核对应发行及曲位。"
+          }
         },
         {
           "title": "Blooming Day",
@@ -2964,14 +2969,33 @@
       "routeId": "eb1992ab3a8b65a7fedae",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/b8/68/fbb8686e-4db3-0c81-a0d3-40db62b4b36e/apple_KM0020643_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/b8/68/fbb8686e-4db3-0c81-a0d3-40db62b4b36e/apple_KM0020643_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/be-alright-single/1780439401?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Be Alright - Single"
+        "w": 600,
+        "h": 600,
+        "title": "Be Alright - Single",
+        "sha256": "38c9d1b974bcec3e55914964c33e26891b5a221423f6f9ed2a1fbc2cca22ece5",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "38c9d1b974bcec3e55914964c33e26891b5a221423f6f9ed2a1fbc2cca22ece5",
+          "verdict": "clear",
+          "reason": "蛋糕裱花纹理及字形边界细致",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/be-alright-single/1780439401?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/be-alright-single/1780439401?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/b8/68/fbb8686e-4db3-0c81-a0d3-40db62b4b36e/apple_KM0020643_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/be-alright-single/1780439401?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Be Alright - Single"
+        }
+      ]
     },
     {
       "title": "Hi Beautiful - Single",
@@ -2999,14 +3023,33 @@
       "routeId": "e256a8367065f2ec972fa",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/ab/54/fbab5424-3ec9-0dc7-2b2d-ad8a53177fcf/apple_KM0020820_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/ab/54/fbab5424-3ec9-0dc7-2b2d-ad8a53177fcf/apple_KM0020820_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/hi-beautiful-single/1787113091?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Hi Beautiful - Single"
+        "w": 600,
+        "h": 600,
+        "title": "Hi Beautiful - Single",
+        "sha256": "700c22b0bf867d063ba7db9a6a2eb2cc75a981330e0b88582aca8d2ad4b7f3db",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "700c22b0bf867d063ba7db9a6a2eb2cc75a981330e0b88582aca8d2ad4b7f3db",
+          "verdict": "clear",
+          "reason": "画笔刷痕、画布纹理及色块边缘清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/hi-beautiful-single/1787113091?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/hi-beautiful-single/1787113091?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/ab/54/fbab5424-3ec9-0dc7-2b2d-ad8a53177fcf/apple_KM0020820_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/hi-beautiful-single/1787113091?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Hi Beautiful - Single"
+        }
+      ]
     },
     {
       "title": "BTODAY - EP",
@@ -3074,14 +3117,33 @@
       "routeId": "e8310816293e0ec97e28c",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/28/2d/f7282de5-2ebe-9cc0-a449-8369ff458382/cover_KM0021350_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/28/2d/f7282de5-2ebe-9cc0-a449-8369ff458382/cover_KM0021350_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/btoday-ep/1798855168?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "BTODAY - EP"
+        "w": 600,
+        "h": 600,
+        "title": "BTODAY - EP",
+        "sha256": "c6e6947306a8e482354aeb7476523dbed23558317d38b40afb85441907e99eab",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c6e6947306a8e482354aeb7476523dbed23558317d38b40afb85441907e99eab",
+          "verdict": "clear",
+          "reason": "水滴边沿高光、磨砂表面和字形清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/btoday-ep/1798855168?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/btoday-ep/1798855168?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/28/2d/f7282de5-2ebe-9cc0-a449-8369ff458382/cover_KM0021350_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/btoday-ep/1798855168?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "BTODAY - EP"
+        }
+      ]
     },
     {
       "title": "We Together - Single",
@@ -3128,14 +3190,33 @@
       "routeId": "e3eb3badc755c4e16c6f3",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/ce/cb/76cecbbd-a8d8-7e59-89a4-54d7012f1088/apple_KM0024385_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/ce/cb/76cecbbd-a8d8-7e59-89a4-54d7012f1088/apple_KM0024385_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/we-together-single/1884859451?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "We Together - Single"
+        "w": 600,
+        "h": 600,
+        "title": "We Together - Single",
+        "sha256": "8baddd05e86c6bfdd483fd8a0d2a786aea98e6e13dd67b32a0ddd78c8291b5ee",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8baddd05e86c6bfdd483fd8a0d2a786aea98e6e13dd67b32a0ddd78c8291b5ee",
+          "verdict": "clear",
+          "reason": "纸面细颗粒、刻度、文字笔画可辨",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/we-together-single/1884859451?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/we-together-single/1884859451?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/ce/cb/76cecbbd-a8d8-7e59-89a4-54d7012f1088/apple_KM0024385_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/we-together-single/1884859451?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "We Together - Single"
+        }
+      ]
     }
   ],
   "routeHistory": [

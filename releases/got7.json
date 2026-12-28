@@ -2055,7 +2055,24 @@
       "additionalSource": "https://music.apple.com/us/song/1538132419",
       "routeId": "eafd5b489e5b6b2d7479b",
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/album/1O7vYLrpBkyZOXnh18MQhH"
+      "catalogCountSource": "https://open.spotify.com/album/1O7vYLrpBkyZOXnh18MQhH",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27370ec0f7c27fedafd9d9ab30e",
+        "source": "https://open.spotify.com/album/1O7vYLrpBkyZOXnh18MQhH",
+        "title": "MY SWAGGER (digital pre-release)",
+        "w": 640,
+        "h": 640,
+        "sha256": "7c44c256140675db5b3abef032c9210442a7e9c9737af3b4a2c03df923631f84",
+        "method": "Spotify该已核独立专辑ID的官方oEmbed封面，由原图CDN实际解码并目视原生像素。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7c44c256140675db5b3abef032c9210442a7e9c9737af3b4a2c03df923631f84",
+          "verdict": "clear",
+          "reason": "背景木柱墙面纹理、人物发丝和服饰细节清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
+      }
     },
     {
       "title": "MY SWAGGER",
@@ -3851,14 +3868,33 @@
       "routeId": "ec6eaee199fe0a761b905",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/44/2b/90/442b905c-d0f2-4cac-cf4b-8644f29ba6ea/738676857528_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/44/2b/90/442b905c-d0f2-4cac-cf4b-8644f29ba6ea/738676857528_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/dye-ep/1697804977?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "DYE - EP"
+        "w": 600,
+        "h": 600,
+        "title": "DYE - EP",
+        "sha256": "35e1d8a493490ce8c70132a8eab383ce83511c976ba746329cfe784be56aa422",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "35e1d8a493490ce8c70132a8eab383ce83511c976ba746329cfe784be56aa422",
+          "verdict": "clear",
+          "reason": "发丝、衣物细织纹与人物眼部可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/dye-ep/1697804977?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/dye-ep/1697804977?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/44/2b/90/442b905c-d0f2-4cac-cf4b-8644f29ba6ea/738676857528_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dye-ep/1697804977?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "DYE - EP"
+        }
+      ]
     },
     {
       "title": "Breath - Single",
@@ -3996,14 +4032,33 @@
       "routeId": "e9efc78e50bf1184e6b0a",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/44/a8/e2/44a8e21c-6eaa-46e5-35fd-53b6e0709253/738676860238_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/44/a8/e2/44a8e21c-6eaa-46e5-35fd-53b6e0709253/738676860238_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/breath-of-love-last-piece/1698695210?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Breath of Love : Last Piece"
+        "w": 600,
+        "h": 600,
+        "title": "Breath of Love : Last Piece",
+        "sha256": "e122ae2ccd3f33a39118ac8cbd1e0c04a545e8d74b0219ca55e503876a2c86df",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e122ae2ccd3f33a39118ac8cbd1e0c04a545e8d74b0219ca55e503876a2c86df",
+          "verdict": "clear",
+          "reason": "细白框、标题字边及服饰轮廓清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 10,
-      "catalogCountSource": "https://music.apple.com/us/album/breath-of-love-last-piece/1698695210?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/breath-of-love-last-piece/1698695210?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/44/a8/e2/44a8e21c-6eaa-46e5-35fd-53b6e0709253/738676860238_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/breath-of-love-last-piece/1698695210?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Breath of Love : Last Piece"
+        }
+      ]
     },
     {
       "title": "Encore - Single",
@@ -4166,14 +4221,33 @@
       "routeId": "e24808264d937aebf9832",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/83/c1/f183c159-8c51-ff97-cf8d-142a185c7533/5054197184345.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/83/c1/f183c159-8c51-ff97-cf8d-142a185c7533/5054197184345.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/got7-ep/1624841912?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "GOT7 - EP"
+        "w": 600,
+        "h": 600,
+        "title": "GOT7 - EP",
+        "sha256": "72fc1fb796ee9ca2e7168780e7ed4dedaeb32d0fd99b917d2d79a4a6d190c941",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "72fc1fb796ee9ca2e7168780e7ed4dedaeb32d0fd99b917d2d79a4a6d190c941",
+          "verdict": "clear",
+          "reason": "斜置曲目小字与细线轮廓清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/got7-ep/1624841912?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/got7-ep/1624841912?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/83/c1/f183c159-8c51-ff97-cf8d-142a185c7533/5054197184345.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/got7-ep/1624841912?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "GOT7 - EP"
+        }
+      ]
     },
     {
       "title": "WINTER HEPTAGON",

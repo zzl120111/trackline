@@ -1688,6 +1688,60 @@
       "routeId": "eecb8b3d60f930feaa127",
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/jp/album/shooting-star-ep/1445169668?uo=4"
+    },
+    {
+      "title": "小男人",
+      "date": "2015-02-18",
+      "type": "single",
+      "credit": "CROSS GENE",
+      "source": "https://open.spotify.com/album/3Yxtns0xw1XYNPP8ozzFpL",
+      "typeSource": "https://open.spotify.com/album/3Yxtns0xw1XYNPP8ozzFpL",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/3Yxtns0xw1XYNPP8ozzFpL",
+      "editionNote": "Spotify公开页HTTP200日期/类型/曲数，集合READY全曲位。Universal Music Japan官方公告2015-02-16确认2/18中文版《小男人》独立配信，Spotify同日1/1，非原韩语单曲。",
+      "tracks": [
+        {
+          "title": "小男人",
+          "credit": "CROSS GENE",
+          "url": "https://open.spotify.com/track/1K5if70qPe6Z8BUsQlIijf",
+          "disc": 1,
+          "number": 1,
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "zh"
+            ],
+            "source": "https://www.universal-music.co.jp/crossgene/news/page/6/",
+            "note": "正式发行明确标注语言版本"
+          },
+          "routeId": "t2dc27b69fd29af3a5796"
+        }
+      ],
+      "alternateSources": [
+        {
+          "url": "https://www.universal-music.co.jp/crossgene/news/page/6/",
+          "note": "独立发行交叉验证"
+        }
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27319a0a3dbba08a538b4cc344e",
+        "source": "https://open.spotify.com/album/3Yxtns0xw1XYNPP8ozzFpL",
+        "w": 640,
+        "h": 640,
+        "title": "小男人",
+        "method": "原版Spotify封面真实HTTP200解码；仅确认来源及像素，未完成视觉清晰度审核。",
+        "sha256": "49108a1dd51d476870342523e2a071e14b9c97b3374c489a1466705d2553f074",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "49108a1dd51d476870342523e2a071e14b9c97b3374c489a1466705d2553f074",
+          "verdict": "unclear",
+          "reason": "Spotify 原始640×640像素原图，逐像素目视：绿色标题和白色CROSS GENE边缘显著柔化，人物眼眉及发丝细节粘连、墙面低频颗粒，无法确认足够清晰原生细节；不因标称640像素计为清晰。SHA与上一轮解码一致。",
+          "checkedAt": "2026-12-28T17:21:00+08:00"
+        }
+      },
+      "routeId": "e411b8532f73a8c2e160d"
     }
   ],
   "routeHistory": [

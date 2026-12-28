@@ -9,7 +9,9 @@ const artist=(s)=>label(s)||'平台署名艺人';
 function release(key,x,track,index,types,esc,out){
  const item=rows.find(r=>key===r[0]&&norm(x.title)===norm(r[1]));
  const t=item&&track?Object.entries(item[4]).find(([k])=>norm(k)===norm(track.title))?.[1]:null;
- const note=track?(Array.isArray(t)?t:t?[t,item[2]]:null):item?[item[3],item[2]]:null;
+ const specific=track||x;
+ const exactIntro=label(specific.intro)&&typeof specific.introSource==='string'&&/^https:\/\//.test(specific.introSource)?[specific.intro,specific.introSource]:null;
+ const note=exactIntro??(track?(Array.isArray(t)?t:t?[t,item[2]]:null):item?[item[3],item[2]]:null);
  const date=label(x.date), on=date?'，该发行版本标注 '+date:'', type=types?.[x.type];
  const disc=track?(Number.isInteger(track.number)?'第 '+track.number+' 轨':'曲目表中第 '+(index+1)+' 项'):'';
  const edition=track&&(/\binst\.?\b|伴奏|instrumental/i.test(track.title)?'，曲名标示为伴奏版':/remix/i.test(track.title)?'，曲名标示为混音版':'');

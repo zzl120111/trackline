@@ -192,7 +192,7 @@
       "date": "2025-04-26",
       "type": "ost",
       "credit": "Kim Doyeon",
-      "source": "https://music.apple.com/us/album/id1810134610",
+      "source": "https://music.apple.com/us/album/1810134610",
       "catalogCount": 26,
       "catalogCountSource": "https://music.apple.com/us/album/id1810134610",
       "full": false,
@@ -229,10 +229,10 @@
       "routeId": "e1728466eca17a5276133",
       "fullEditionLink": {
         "artist": "source-edition-apple-1810134610",
-        "routeId": "ebe9cc7a5df36983df606",
         "title": "Heesu in Class 2 (Original Soundtrack)",
-        "catalogCount": 26,
-        "source": "https://music.apple.com/us/album/1810134610"
+        "routeId": "ebe9cc7a5df36983df606",
+        "source": "https://music.apple.com/us/album/1810134610",
+        "catalogCount": 26
       },
       "cover": {
         "provider": "Apple Music",
@@ -242,6 +242,12 @@
         "h": 600,
         "title": "Heesu in Class 2 (Original Soundtrack)",
         "note": "同源UUID和文件名的官方600px原图，已逐图解码核验；来源引用。"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/id1810134610",
+      "sourceAliasEvidence": {
+        "originalSource": "https://music.apple.com/us/album/id1810134610",
+        "canonicalSource": "https://music.apple.com/us/album/1810134610",
+        "note": "Apple美国区同一发行ID仅路径id前缀差异；现有已核同源26曲母版及本人原有实际2曲位对应，不重复取数据。"
       }
     },
     {

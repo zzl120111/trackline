@@ -1351,7 +1351,9 @@
         "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
       },
       "catalogCount": 9,
-      "catalogCountSource": "https://open.spotify.com/album/0mEeCuKJQ8Xh9tQ5dMm89X"
+      "catalogCountSource": "https://open.spotify.com/album/0mEeCuKJQ8Xh9tQ5dMm89X",
+      "intro": "BTS结束校园三部曲后开启青春主题系列，第三张迷你专辑把成长中的美好与不确定感并置。成员创作由说唱线扩展至演唱成员，作品在嘻哈基础上融入更柔和、感性的流行表达。",
+      "introSource": "https://bts.ibighit.com/eng/discography/detail/hwayangyeonhwa-pt1.html"
     },
     {
       "title": "FOR YOU （初回限定盤B・CD曲目）",
@@ -1971,7 +1973,9 @@
         "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
       },
       "catalogCount": 23,
-      "catalogCountSource": "https://open.spotify.com/album/1k5bJ8l5oL5xxVBVHjil09"
+      "catalogCountSource": "https://open.spotify.com/album/1k5bJ8l5oL5xxVBVHjil09",
+      "intro": "《花样年华》青春系列的特别专辑，以前两部的青春叙事为基础收束主题，表现年轻人面对现实的不安仍继续前进的心态；包含此前作品的不同编配及新作。",
+      "introSource": "https://ibighit.com/legacy/bts/hwayangyeonhwa-young_forever-en.html"
     },
     {
       "title": "Youth",
@@ -3296,7 +3300,9 @@
         "https://music.apple.com/us/album/love-yourself-%E8%BD%89-tear/1598660934"
       ],
       "catalogCount": 11,
-      "catalogCountSource": "https://open.spotify.com/album/4NIqCxqP9o8Tp6tGLBqd8O"
+      "catalogCountSource": "https://open.spotify.com/album/4NIqCxqP9o8Tp6tGLBqd8O",
+      "intro": "第三张正规专辑，是LOVE YOURSELF系列从爱情的悸动转向失去与分别的一章。与前期作品的明快情绪相比，此作从关系破裂的痛苦切入，展开关于真实情感与自我的探索。",
+      "introSource": "https://ibighit.com/en/bts/discography/detail/love_yourself-tear"
     },
     {
       "title": "FAKE LOVE (Rocking Vibe Mix) - Single",
@@ -4445,7 +4451,9 @@
         "h": 640,
         "title": "MAP OF THE SOUL : 7",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
-      }
+      },
+      "intro": "第四张正规专辑延续《PERSONA》的自我探索，但由外在面貌进入内在阴影与自我接纳。先行曲《Black Swan》另以当代舞艺术短片呈现，并结合CONNECT, BTS艺术企划探索流行音乐和艺术的关系。",
+      "introSource": "https://ibighit.com/en/bts/discography/detail/map_of_the_soul-7"
     },
     {
       "title": "MAP OF THE SOUL : 7 ~ THE JOURNEY ~",
@@ -4938,7 +4946,14 @@
         "localSha256": "3db634914323f20b6419d0dd742808fe9cee112b9062eb23363a903b850edb4f",
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "Dynamite - Single",
-        "editionSource": "https://music.apple.com/us/album/dynamite-single/1597017111?uo=4"
+        "editionSource": "https://music.apple.com/us/album/dynamite-single/1597017111?uo=4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3db634914323f20b6419d0dd742808fe9cee112b9062eb23363a903b850edb4f",
+          "verdict": "clear",
+          "reason": "已许可本地原文件实际解码300×300，SHA与档案一致；300px原文件重复线条及底部标志可辨，但原尺寸小，不能称高清；未插值。",
+          "checkedAt": "2026-12-28T17:21:00+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/dynamite-single/1597017111?uo=4",
@@ -5138,7 +5153,14 @@
         "localSha256": "0c26bc22167067a4abce0f17351b6656e6260758b237be5d5b38c928fc891ed4",
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "Dynamite (DayTime Version)",
-        "editionSource": "https://open.spotify.com/album/1Yo63a5AzPMyHiYMKYIrld"
+        "editionSource": "https://open.spotify.com/album/1Yo63a5AzPMyHiYMKYIrld",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0c26bc22167067a4abce0f17351b6656e6260758b237be5d5b38c928fc891ed4",
+          "verdict": "clear",
+          "reason": "已许可本地原文件实际解码1400×1400，SHA与档案一致；1400px原文件彩色多重细线轮廓清楚，可区分浅色版。",
+          "checkedAt": "2026-12-28T17:21:00+08:00"
+        }
       },
       "previousCover": {
         "provider": "Spotify",
@@ -5417,7 +5439,14 @@
         "localSha256": "6eedbe54d6082a8800cd98c522a0f2e52214b11c610f088b410e683d7347b403",
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "Dynamite (NightTime Version)",
-        "editionSource": "https://open.spotify.com/album/7cvsViO3Tg4w5ixs5Aq7mS"
+        "editionSource": "https://open.spotify.com/album/7cvsViO3Tg4w5ixs5Aq7mS",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6eedbe54d6082a8800cd98c522a0f2e52214b11c610f088b410e683d7347b403",
+          "verdict": "clear",
+          "reason": "已许可本地原文件实际解码1400×1400，SHA与档案一致；1400px原文件黑底彩色多重细线清楚，可区分深色版。",
+          "checkedAt": "2026-12-28T17:21:00+08:00"
+        }
       },
       "previousCover": {
         "provider": "Spotify",
@@ -5666,7 +5695,9 @@
         "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
       },
       "catalogCount": 8,
-      "catalogCountSource": "https://open.spotify.com/album/6nYfHQnvkvOTNHnOhDT3sr"
+      "catalogCountSource": "https://open.spotify.com/album/6nYfHQnvkvOTNHnOhDT3sr",
+      "intro": "2020年疫情改变日常后，BTS以八首作品表达焦虑、无力及坚持向前的复杂心情。主打《Life Goes On》传递对受困于新生活环境者的宽慰，与此前英语单曲《Dynamite》一起构成专辑的希望主题。",
+      "introSource": "https://ibighit.com/legacy/bts/be-en.html"
     },
     {
       "title": "Dynamite (Holiday Remix)",
@@ -6427,7 +6458,9 @@
         "h": 640,
         "title": "Butter / Permission to Dance",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
-      }
+      },
+      "intro": "在夏季英语单曲《Butter》之后推出的CD单曲辑，加入另一首英语歌曲《Permission to Dance》及伴奏版本。后者以钢琴、弦乐和舞曲流行节奏营造轻松的舞动体验。",
+      "introSource": "https://ibighit.com/legacy/bts/butter-2-en.html"
     },
     {
       "title": "Permission to Dance (Instrumental) - Single",
@@ -6942,7 +6975,9 @@
         "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
       },
       "catalogCount": 35,
-      "catalogCountSource": "https://open.spotify.com/album/6al2VdKbb6FIz9d7lU7WRB"
+      "catalogCountSource": "https://open.spotify.com/album/6al2VdKbb6FIz9d7lU7WRB",
+      "intro": "回顾BTS职业历程的精选合集，将历年主打、成员挑选的个人与小分队作品以及三首新歌并置。官方三CD实体版共48首并另含未发表曲与小样；本数字发行所列35首不应混同实体完整曲目。",
+      "introSource": "https://ibighit.com/legacy/bts/proof-en.html"
     },
     {
       "title": "Yet To Come (Hyundai Ver.) - Single",
@@ -7248,7 +7283,9 @@
         "h": 640,
         "title": "PERMISSION TO DANCE ON STAGE - LIVE",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
-      }
+      },
+      "intro": "BTS首张现场专辑，收录《PERMISSION TO DANCE ON STAGE》全球巡演表演中的22首现场录音。多首代表作针对巡演重新编排，保留舞台上的音乐变化，而非简单重发录音室原版。",
+      "introSource": "https://ibighit.com/legacy/bts/permission-to-dance-en.html"
     },
     {
       "title": "ARIRANG",
@@ -7384,7 +7421,9 @@
         "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
       },
       "catalogCount": 14,
-      "catalogCountSource": "https://open.spotify.com/album/3ukkRHDHbN8tNRPKsGZR1h"
+      "catalogCountSource": "https://open.spotify.com/album/3ukkRHDHbN8tNRPKsGZR1h",
+      "intro": "全员活动回归后的第五张正规专辑借韩国传统民歌《阿里郎》的象征意义联系团体来处与当下，围绕成长、重逢、坚韧及彼此承诺展开；《SWIM》等作品构成从自我审视走向未来的情绪线索。",
+      "introSource": "https://ibighit.com/en/bts/discography/detail/arirang"
     },
     {
       "title": "SWIM (Instrumental) - Single",
@@ -8071,14 +8110,33 @@
       "routeId": "e2d08b6ce91b8272e4b99",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/d1/51/36d151c6-2903-62f2-f9fe-668ff876c5f9/823375262794_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/d1/51/36d151c6-2903-62f2-f9fe-668ff876c5f9/823375262794_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-j-hope-version-single/6789390197?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "NORMAL (MV Still Alternate Cover j-hope Version) - Single"
+        "w": 600,
+        "h": 600,
+        "title": "NORMAL (MV Still Alternate Cover j-hope Version) - Single",
+        "sha256": "ff993f7bcb77a7b2e941c60f718b1e21e93f7259ae0fb9c1e16884e533aa9de3",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ff993f7bcb77a7b2e941c60f718b1e21e93f7259ae0fb9c1e16884e533aa9de3",
+          "verdict": "clear",
+          "reason": "大号字边、底布细纹清楚，深部暗调非整体软糊",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-j-hope-version-single/6789390197?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-j-hope-version-single/6789390197?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/d1/51/36d151c6-2903-62f2-f9fe-668ff876c5f9/823375262794_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-j-hope-version-single/6789390197?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "NORMAL (MV Still Alternate Cover j-hope Version) - Single"
+        }
+      ]
     },
     {
       "title": "NORMAL (MV Still Alternate Cover Jimin Version) - Single",
@@ -8141,14 +8199,33 @@
       "routeId": "ef717f097ab5366f2549d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/5a/e7/4f5ae7bc-f7ef-c950-afaa-3bfd6c8ee407/823375262770_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/5a/e7/4f5ae7bc-f7ef-c950-afaa-3bfd6c8ee407/823375262770_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-jin-version-single/6789390258?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "NORMAL (MV Still Alternate Cover Jin Version) - Single"
+        "w": 600,
+        "h": 600,
+        "title": "NORMAL (MV Still Alternate Cover Jin Version) - Single",
+        "sha256": "c29bc320cfe5587e994f108e6ecaf7783f8e6882f5e371d7d098b81fdb3bbdc1",
+        "method": "同一已核Apple Music发行ID的既有封面文件标识，平台600图实际解码、原尺寸局部目视清晰；无更优Spotify已核同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c29bc320cfe5587e994f108e6ecaf7783f8e6882f5e371d7d098b81fdb3bbdc1",
+          "verdict": "clear",
+          "reason": "字边、底布织纹和细线清楚",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-jin-version-single/6789390258?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-jin-version-single/6789390258?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/5a/e7/4f5ae7bc-f7ef-c950-afaa-3bfd6c8ee407/823375262770_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-jin-version-single/6789390258?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "NORMAL (MV Still Alternate Cover Jin Version) - Single"
+        }
+      ]
     },
     {
       "title": "NORMAL (MV Still Alternate Cover Jung Kook Version) - Single",
@@ -8176,14 +8253,33 @@
       "routeId": "e745237384cbf581b9d30",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/cf/76/9acf764f-37ff-81e2-f67b-96c6fb3b0de4/823375262824_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/cf/76/9acf764f-37ff-81e2-f67b-96c6fb3b0de4/823375262824_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-jung-kook-version-single/6789390739?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "NORMAL (MV Still Alternate Cover Jung Kook Version) - Single"
+        "w": 600,
+        "h": 600,
+        "title": "NORMAL (MV Still Alternate Cover Jung Kook Version) - Single",
+        "sha256": "c09dfd4297cc0c6816f31a1c06bdcf32840dc138d7b011e048ff112b7d450c86",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c09dfd4297cc0c6816f31a1c06bdcf32840dc138d7b011e048ff112b7d450c86",
+          "verdict": "clear",
+          "reason": "大号字边、狗牵引带及深色服装缝线可辨",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-jung-kook-version-single/6789390739?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-jung-kook-version-single/6789390739?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/cf/76/9acf764f-37ff-81e2-f67b-96c6fb3b0de4/823375262824_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-jung-kook-version-single/6789390739?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "NORMAL (MV Still Alternate Cover Jung Kook Version) - Single"
+        }
+      ]
     },
     {
       "title": "NORMAL (MV Still Alternate Cover RM Version) - Single",
@@ -8211,14 +8307,33 @@
       "routeId": "ed09bf069cd56fb867fc5",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/92/12/639212c1-b9ce-d2dd-16aa-e2d0011d9269/823375303022_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/92/12/639212c1-b9ce-d2dd-16aa-e2d0011d9269/823375303022_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-rm-version-single/6789390916?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "NORMAL (MV Still Alternate Cover RM Version) - Single"
+        "w": 600,
+        "h": 600,
+        "title": "NORMAL (MV Still Alternate Cover RM Version) - Single",
+        "sha256": "7b0dd1be3a518e534a5088de43221bc294fc7664bcd36866f69e43e3128e920e",
+        "method": "已核Apple Music同发行ID既有封面文件标识，平台600图替换100图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7b0dd1be3a518e534a5088de43221bc294fc7664bcd36866f69e43e3128e920e",
+          "verdict": "clear",
+          "reason": "文字边沿、金属链、底布细纹及服装轮廓清楚",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-rm-version-single/6789390916?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-rm-version-single/6789390916?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/92/12/639212c1-b9ce-d2dd-16aa-e2d0011d9269/823375303022_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/normal-mv-still-alternate-cover-rm-version-single/6789390916?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "NORMAL (MV Still Alternate Cover RM Version) - Single"
+        }
+      ]
     },
     {
       "title": "NORMAL (MV Still Alternate Cover SUGA Version) - Single",
