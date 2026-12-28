@@ -11094,7 +11094,7 @@
       "name": "Spotify KR",
       "kind": "playlist",
       "source": "https://open.spotify.com/playlist/37i9dQZEVXbNxXF4SkHj9F",
-      "period": "2026-12-27 · Spotify韩国官方Top 50播放列表，2026-12-27 23:05 SGT公开网页前30及Spotify连接器完整50名；无自然日榜期，非Spotify Charts日榜。 前30项网页与连接器全50按同曲名署名同位交叉确认，其中7、19位存在不同发行ID；前30使用网页曲目ID，余20用连接器。",
+      "period": "2026-12-27 · 暂定实际（参考快照）· Spotify韩国官方Top 50完整50名，2026-12-27 23:05 SGT实采（网页前30与官方连接器同位交叉，7、19位发行ID不同已保留原署名与证据）。距27日自然日结束已满24小时，正式日榜尚未核实；此为最近同地区Top50观察，非Spotify Charts自然日结算，不计算正式升降，获正式数据再修正。",
       "movement": false,
       "referenceOnly": true,
       "rows": [
@@ -11700,13 +11700,15 @@
           "sid": "cr-03fafa8ee533b28eda81",
           "cid": "7e770fbd485ccecf3c8b"
         }
-      ]
+      ],
+      "provisionalActual": true,
+      "provisionalSince": "2026-12-28T23:00:00+08:00"
     },
     {
       "name": "Apple Music KR",
       "kind": "snapshot",
       "source": "https://captunes.com/charts/kr/songs?date=2026-12-27",
-      "period": "2026-12-27 · Captunes韩国 Apple Music Top100 第三方同日期参考快照，04:05 SGT实取与浏览器核对日期、首末名及100个连续榜位；非Apple官方自然日结算。本期未满24小时，不转暂定实际；原始升降留档，不作正式可比升降。",
+      "period": "2026-12-27 · 暂定实际（参考快照）· Captunes韩国Apple Music Top100第三方同日期完整100名，12/28 04:05 SGT实际网页及名次核实。距27日自然日结束已满24小时，正式日榜未核实；非Apple官方自然日结算，原始升降证据留档，不作正式可比升降，获正式数据再修正。",
       "movement": false,
       "referenceOnly": true,
       "chartDate": "2026-12-27",
@@ -13113,7 +13115,9 @@
           "sid": "dec20-apple-89",
           "cid": "b7f44a06d42091953a0f"
         }
-      ]
+      ],
+      "provisionalActual": true,
+      "provisionalSince": "2026-12-28T23:00:00+08:00"
     }
   ],
   "news": [
@@ -17182,9 +17186,9 @@
   ],
   "chartCoverage": {
     "formalRows": 800,
-    "provisionalActualRows": 0,
-    "pureReferenceRows": 150,
-    "effectiveActualRows": 800,
+    "provisionalActualRows": 150,
+    "pureReferenceRows": 0,
+    "effectiveActualRows": 950,
     "totalUniquePositions": 950
   },
   "mv_observation": {
