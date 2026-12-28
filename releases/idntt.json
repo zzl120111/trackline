@@ -177,7 +177,15 @@
         "w": 600,
         "h": 600,
         "title": "Deep Dream",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "37a73edb6254849ec5a84cae327acdc36d5357cd0c459dfeb935004860f90781",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "37a73edb6254849ec5a84cae327acdc36d5357cd0c459dfeb935004860f90781",
+          "verdict": "clear",
+          "reason": "人物衣服与树林纹理可辨",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/deep-dream-single/6799845775?uo=4",
@@ -418,7 +426,15 @@
         "source": "https://music.apple.com/us/album/unevermet/1829366358?uo=4",
         "w": 100,
         "h": 100,
-        "title": "<unevermet>"
+        "title": "<unevermet>",
+        "sha256": "88bd5b4a4e0772aba56533d97106b27ecead3f5c8aa3cad476abe178551933bc",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "88bd5b4a4e0772aba56533d97106b27ecead3f5c8aa3cad476abe178551933bc",
+          "verdict": "unclear",
+          "reason": "原图100像素缩略图且逆光",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/unevermet/1829366358?uo=4"
@@ -486,7 +502,15 @@
         "title": "<yesweare>",
         "w": 640,
         "h": 640,
-        "note": "Spotify官方完整对应版次原封面，发行日期与全部音频曲名、曲位、署名核对；图片真实解码及同版来源核验，仅来源引用，非本地存档。 本轮同一Apple发行ID、日期、完整母版曲数、共同曲位与已有Spotify同版图源证据复核；复用既有解码结果，不增加新下载计数。"
+        "note": "Spotify官方完整对应版次原封面，发行日期与全部音频曲名、曲位、署名核对；图片真实解码及同版来源核验，仅来源引用，非本地存档。 本轮同一Apple发行ID、日期、完整母版曲数、共同曲位与已有Spotify同版图源证据复核；复用既有解码结果，不增加新下载计数。",
+        "sha256": "b91cb19dbede7e070b6a5881c650cfedae7760285cd991cd92c5163cc9045bbb",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b91cb19dbede7e070b6a5881c650cfedae7760285cd991cd92c5163cc9045bbb",
+          "verdict": "clear",
+          "reason": "人物面部、发丝与衣料轮廓清晰",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/yesweare-ep/1862743787?uo=4"

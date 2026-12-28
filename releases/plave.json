@@ -195,11 +195,23 @@
       "catalogCountSource": "https://music.apple.com/us/album/asterum-the-shape-of-things-to-come-ep/1704124846?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/72/6b/4a/726b4a3f-ec07-c604-b570-1b15ee1fe77c/PLAVE_ASTERUM_The_Shape_of_Things_to_Come.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/72/6b/4a/726b4a3f-ec07-c604-b570-1b15ee1fe77c/PLAVE_ASTERUM_The_Shape_of_Things_to_Come.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/asterum-the-shape-of-things-to-come-ep/1704124846?uo=4",
         "title": "ASTERUM : The Shape of Things to Come - EP",
-        "w": 100,
-        "h": 100
+        "w": 600,
+        "h": 600,
+        "sha256": "48bc8a18a5c7a6d32de980d1bddb2afcbb39a9f50c64cdca1e19a58874e6b89e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "48bc8a18a5c7a6d32de980d1bddb2afcbb39a9f50c64cdca1e19a58874e6b89e",
+          "verdict": "clear",
+          "reason": "同原资产600像素实际原图，人物/衣料/插画字样与边缘相较小图更清楚",
+          "checkedAt": "2026-12-29T06:23:59+08:00"
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/72/6b/4a/726b4a3f-ec07-c604-b570-1b15ee1fe77c/PLAVE_ASTERUM_The_Shape_of_Things_to_Come.jpg/100x100bb.jpg"
+        ],
+        "note": "同Apple来源原资产的600像素版本，原始服务端图片实际解码与目视核查；保留旧来源与原图记录，无人工放大。"
       }
     },
     {
@@ -292,11 +304,23 @@
       "catalogCountSource": "https://music.apple.com/us/album/merry-pllistmas-single/1720118404?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/5c/ed/045ced05-3769-f0f3-fba0-9d2070b4db65/8809973507187_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/5c/ed/045ced05-3769-f0f3-fba0-9d2070b4db65/8809973507187_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/merry-pllistmas-single/1720118404?uo=4",
         "title": "Merry PLLIstmas - Single",
-        "w": 100,
-        "h": 100
+        "w": 600,
+        "h": 600,
+        "sha256": "85a68c5f71fae655c6e9567159c3a03a47905fa78fed6c41173d675094f36133",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "85a68c5f71fae655c6e9567159c3a03a47905fa78fed6c41173d675094f36133",
+          "verdict": "clear",
+          "reason": "同原资产600像素实际原图，人物/衣料/插画字样与边缘相较小图更清楚",
+          "checkedAt": "2026-12-29T06:23:59+08:00"
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/5c/ed/045ced05-3769-f0f3-fba0-9d2070b4db65/8809973507187_cover.jpg/100x100bb.jpg"
+        ],
+        "note": "同Apple来源原资产的600像素版本，原始服务端图片实际解码与目视核查；保留旧来源与原图记录，无人工放大。"
       }
     },
     {
@@ -1355,7 +1379,15 @@
         "w": 640,
         "h": 640,
         "title": "Lowkey",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "25cde64e598c0a10ebe3587a17399f5bcf2ac2bce7eaed5c9f41ef754ec7c927",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "25cde64e598c0a10ebe3587a17399f5bcf2ac2bce7eaed5c9f41ef754ec7c927",
+          "verdict": "clear",
+          "reason": "插图光线标志与文字边缘清晰",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2026 SM Entertainment",

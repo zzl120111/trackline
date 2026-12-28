@@ -40,7 +40,7 @@
           }
         }
       ],
-      "editionNote": "选秀合作录音，保留原始发行曲位。Bugs曲位与唱片介绍署名清晰，但发行日期字段误为节目播出前2021-02-25，日期按Maniadb 2021-07-25及SBS节目2021-07-24确认；不是个人独立整张发行。",
+      "editionNote": "选秀合作录音，保留原始发行曲位。Bugs曲位与唱片介绍署名清晰，但发行日期字段误为节目播出前2021-02-25，日期按Maniadb 2021-07-25及SBS节目2021-07-24确认；不是个人独立整张发行。 同一Bugs发行母版曲序及唱名已通过该平台公开索引与既有记录交叉核对；此页仍只保留本人涉及曲位。",
       "routeId": "e09be78c03b79ee3daad1",
       "cover": {
         "provider": "Bugs",
@@ -72,7 +72,14 @@
           "sourceRelation": "alternate-provider-catalogue",
           "note": "Bugs原节目专辑ID20411014，官方搜索索引明确第3曲及演唱署名，真实成员参与曲与已有Spotify完整3曲母版第3曲吻合。Bugs此前实页不可取且日期与Spotify存在冲突，保留原Bugs曲位、链接及目录，Spotify仅作跨平台独立替代，不计严格同源修复。"
         }
-      ]
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20411014",
+        "routeId": "e8e13a146d922b94eb336",
+        "source": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+        "title": "LOUD 4라운드 PSY'S PICK Part.2",
+        "catalogCount": 3
+      }
     },
     {
       "title": "ONE PACK",
@@ -138,7 +145,15 @@
         "title": "ONE FACT",
         "w": 640,
         "h": 640,
-        "note": "独立Spotify版次：艺人、完整母版曲位及日期匹配，官方封面解码；原Apple发行来源保留。"
+        "note": "独立Spotify版次：艺人、完整母版曲位及日期匹配，官方封面解码；原Apple发行来源保留。",
+        "sha256": "bd78164bdaad7ba3bcb69ec09638c84ec1b61c8060bfed602c9a163b85896d3b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bd78164bdaad7ba3bcb69ec09638c84ec1b61c8060bfed602c9a163b85896d3b",
+          "verdict": "clear",
+          "reason": "金属环反光边缘和颗粒清楚",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "one-pact",

@@ -5975,17 +5975,29 @@
         }
       ],
       "typeSource": "https://music.bugs.co.kr/album/467775",
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。；Spotify同名同日版本第3曲署名仅成始璄，Bugs原始合唱署名保留，按来源区分。；Spotify同名同日版本第3曲署名仅成始璄，Bugs原始合唱署名保留，按来源区分。",
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。；Spotify同名同日版本第3曲署名仅成始璄，Bugs原始合唱署名保留，按来源区分。；Spotify同名同日版本第3曲署名仅成始璄，Bugs原始合唱署名保留，按来源区分。 本轮Bugs同发行ID公开索引完整核实1–11曲及第3原始合唱署名，保留Spotify独立来源为另一版本。",
       "routeId": "e90f9d2b06884e2675bac",
       "catalogCount": 11,
-      "catalogCountSource": "https://open.spotify.com/album/3RvuNWVPP5VF78Wnh8XpCx?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=b6b39875-62c2-4a1e-9be3-3aa119e2a46c",
+      "catalogCountSource": "https://music.bugs.co.kr/album/467775?wl_ref=list_tr_11_mab",
       "fullEditionLink": {
-        "artist": "source-edition-ddee118cb9278e",
-        "routeId": "eecd140fed7051829a7a2",
+        "artist": "source-edition-bugs-467775",
+        "routeId": "e6677d3dbe9c47a4991f2",
+        "source": "https://music.bugs.co.kr/album/467775",
         "title": "Winter Wonderland",
-        "catalogCount": 11,
-        "source": "https://open.spotify.com/album/3RvuNWVPP5VF78Wnh8XpCx"
-      }
+        "catalogCount": 11
+      },
+      "alternateFullEditionLinks": [
+        {
+          "artist": "source-edition-ddee118cb9278e",
+          "routeId": "eecd140fed7051829a7a2",
+          "title": "Winter Wonderland",
+          "catalogCount": 11,
+          "source": "https://open.spotify.com/album/3RvuNWVPP5VF78Wnh8XpCx",
+          "sameEditionVerified": false,
+          "sourceRelation": "alternate-provider-catalogue",
+          "note": "旧Spotify完整11曲母版保留，署名与Bugs有差异，不混同来源。"
+        }
+      ]
     },
     {
       "title": "곁에만 있어줘 (Feat. Ailee)",

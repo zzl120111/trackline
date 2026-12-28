@@ -43,7 +43,15 @@
         "w": 600,
         "h": 600,
         "title": "msnz <Beyond Beauty> - EP",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "note": "精确发行ID对应原图实际解码；保留来源引用。",
+        "sha256": "201bd413775de2d4f8661d9e9ed7e2da7305dcd22df033c02ffb0347167c27c8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "201bd413775de2d4f8661d9e9ed7e2da7305dcd22df033c02ffb0347167c27c8",
+          "verdict": "clear",
+          "reason": "线图案和灰色字形细节清楚",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "previousEditionSource": "https://music.apple.com/us/album/msnz-beyond-beauty-ep/1852753248",
       "sourceAliasEvidence": {
@@ -83,7 +91,15 @@
         "source": "https://music.apple.com/us/album/welcome-to-heaven-single/6815633826?uo=4",
         "w": 100,
         "h": 100,
-        "title": "Welcome to Heaven"
+        "title": "Welcome to Heaven",
+        "sha256": "6b646bc060d09e1658c4980a4991dc0bf1b45d1b32fe6d24067e1bb8b4b07692",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6b646bc060d09e1658c4980a4991dc0bf1b45d1b32fe6d24067e1bb8b4b07692",
+          "verdict": "unclear",
+          "reason": "100像素缩略图、人物细节糊",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/welcome-to-heaven-single/6815633826?uo=4"

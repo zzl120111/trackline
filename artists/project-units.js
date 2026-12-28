@@ -11,7 +11,7 @@ const person=(u,key,id,members,names,historical=false)=>{
  const r=members[id];if(!r||!valid(id))return '';
  const cn=names['member-'+id]?.name; const href=valid(r.artist_id)?'artist-'+r.artist_id+'.html':'member-'+id+'.html';
  const name=esc(r.name)+(cn?'（'+esc(cn)+'）':'');
- return '<li><a href="'+href+'">'+name+'</a>'+(r.roles?.[key]?' · '+esc(r.roles[key]):'')+(historical?' <span class="badge">历史成员</span>':'')+'</li>';
+ return '<li><a href="'+href+'">'+name+'</a>'+(r.roles?.[key]?' · '+esc(r.roles[key])+(safeSource(r.roleSources?.[key])?' <a href="'+esc(safeSource(r.roleSources[key]))+'" target="_blank" rel="noopener noreferrer">职责出处</a>':''):'')+(historical?' <span class="badge">历史成员</span>':'')+'</li>';
 };
 const roster=(u,key,members={},names={})=>{
  const ids=u.member_ids??[];

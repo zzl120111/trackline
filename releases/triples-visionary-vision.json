@@ -97,11 +97,23 @@
       "routeId": "e269db2dad626b983f77b",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/e2/80/c9e28024-e959-fc32-5c07-9ef8d9d644a0/198846561769.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/e2/80/c9e28024-e959-fc32-5c07-9ef8d9d644a0/198846561769.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/visionary-vision-performante/1773026296?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Visionary Vision <Performante>"
+        "w": 600,
+        "h": 600,
+        "title": "Visionary Vision <Performante>",
+        "sha256": "d274650ef72b1b6d9812526836cddf0611e520ab05e603357b0426acdefd6ac8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d274650ef72b1b6d9812526836cddf0611e520ab05e603357b0426acdefd6ac8",
+          "verdict": "clear",
+          "reason": "同原资产600像素图，实际人像或插画/织物/字样轮廓和纹理清楚",
+          "checkedAt": "2026-12-29T06:22:47+08:00"
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/e2/80/c9e28024-e959-fc32-5c07-9ef8d9d644a0/198846561769.jpg/100x100bb.jpg"
+        ],
+        "note": "同Apple来源原资产的600像素版本，原始服务端图片实际解码与目视核查；保留旧来源与原图记录，无人工放大。"
       },
       "catalogCount": 10,
       "catalogCountSource": "https://music.apple.com/us/album/visionary-vision-performante/1773026296?uo=4"

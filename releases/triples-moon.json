@@ -43,7 +43,15 @@
         "w": 600,
         "h": 600,
         "title": "msnz <Beyond Beauty> - EP",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "note": "精确发行ID对应原图实际解码；保留来源引用。",
+        "sha256": "201bd413775de2d4f8661d9e9ed7e2da7305dcd22df033c02ffb0347167c27c8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "201bd413775de2d4f8661d9e9ed7e2da7305dcd22df033c02ffb0347167c27c8",
+          "verdict": "clear",
+          "reason": "线图案和灰色字形细节清楚",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "previousEditionSource": "https://music.apple.com/us/album/msnz-beyond-beauty-ep/1852753248",
       "sourceAliasEvidence": {
@@ -83,7 +91,15 @@
         "source": "https://music.apple.com/us/album/dream-dress-single/6793950974?uo=4",
         "w": 100,
         "h": 100,
-        "title": "Dream Dress"
+        "title": "Dream Dress",
+        "sha256": "739d04a1ad6dcb97c47e34eb72531680f8f5d6eafc462a94132b367309bc02c5",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "739d04a1ad6dcb97c47e34eb72531680f8f5d6eafc462a94132b367309bc02c5",
+          "verdict": "unclear",
+          "reason": "现有100像素缩略图细节不足",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/dream-dress-single/6793950974?uo=4"
@@ -115,11 +131,23 @@
       "routeId": "eba4a3c4ef9264d53a7fb",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/87/d4/be87d4be-6c7d-1c77-14d8-f70b18db3c9b/885288282672.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/87/d4/be87d4be-6c7d-1c77-14d8-f70b18db3c9b/885288282672.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/world-wild-women-single/6800363331?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "<World Wild Women>"
+        "w": 600,
+        "h": 600,
+        "title": "<World Wild Women>",
+        "sha256": "0de8929ad15d8a89ebfdfd5809fd80d0aa3a728dbbf81e1a14064b2ecb8f4e7b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0de8929ad15d8a89ebfdfd5809fd80d0aa3a728dbbf81e1a14064b2ecb8f4e7b",
+          "verdict": "clear",
+          "reason": "同原资产600像素图，实际人像或插画/织物/字样轮廓和纹理清楚",
+          "checkedAt": "2026-12-29T06:22:47+08:00"
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/87/d4/be87d4be-6c7d-1c77-14d8-f70b18db3c9b/885288282672.jpg/100x100bb.jpg"
+        ],
+        "note": "同Apple来源原资产的600像素版本，原始服务端图片实际解码与目视核查；保留旧来源与原图记录，无人工放大。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/world-wild-women-single/6800363331?uo=4"

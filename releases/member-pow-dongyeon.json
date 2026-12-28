@@ -29,10 +29,11 @@
             "source": "https://open.spotify.com/album/2lyEq9xmHgDNGSgKGBHNkD",
             "sameEditionVerified": false,
             "note": "对应曲位、曲名或标题译名及参与署名已比对；保留原平台来源与版次。"
-          }
+          },
+          "sourceLinkScope": "edition"
         }
       ],
-      "editionNote": "选秀合作录音，保留原始发行曲位。Bugs曲位与唱片介绍署名清晰，但发行日期字段误为节目播出前2021-02-25，日期按Maniadb 2021-07-25及SBS节目2021-07-24确认；不是个人独立整张发行。",
+      "editionNote": "选秀合作录音，保留原始发行曲位。Bugs曲位与唱片介绍署名清晰，但发行日期字段误为节目播出前2021-02-25，日期按Maniadb 2021-07-25及SBS节目2021-07-24确认；不是个人独立整张发行。 同一Bugs发行母版曲序及唱名已通过该平台公开索引与既有记录交叉核对；此页仍只保留本人涉及曲位。",
       "routeId": "e49a9ccb99998d0f56902",
       "cover": {
         "provider": "Bugs",
@@ -64,7 +65,14 @@
           "sourceRelation": "alternate-provider-catalogue",
           "note": "原Bugs 20411014 官方索引显示日期2021-02-25，原节目发行证据及Spotify、Maniadb为2021-07-25。对应三曲及第2曲五人署名一致，但日期冲突不贸然算同版；已有Spotify独立3曲母版只作替代。原Bugs曲位#2正式艺人索引的真实目标32294092工具打不开，保留原发行资料链接，不算录音直达。"
         }
-      ]
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20411014",
+        "routeId": "e8e13a146d922b94eb336",
+        "source": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+        "title": "LOUD 4라운드 PSY'S PICK Part.2",
+        "catalogCount": 3
+      }
     }
   ],
   "routeHistory": []

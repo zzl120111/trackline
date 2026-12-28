@@ -1,0 +1,63 @@
+{
+  "artist": "Various Artists",
+  "artistId": null,
+  "sourceCreditOnly": true,
+  "releases": [
+    {
+      "title": "LOUD 4라운드 PSY'S PICK Part.2",
+      "date": "2021-07-25",
+      "credit": "Various Artists",
+      "source": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+      "type": "project",
+      "typeSource": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+      "full": true,
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+      "sourceMotherEdition": true,
+      "editionNote": "Bugs同发行ID公开索引确认第1位SHOCK及第3位混搭与发行说明三组完整署名；第2位与原已核个人曲位和同平台艺人曲目目录一致。第2曲直接录音URL未重新取得，沿用发行页来源，不猜ID。Bugs原日期字段误为2021-02-25，按原已核节目播出及Maniadb发行日2021-07-25保留纠错；不改旧平台来源。",
+      "sourceMetadataEvidence": [
+        "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+        "https://music.bugs.co.kr/track/32294091?wl_ref=list_tr_08",
+        "https://music.bugs.co.kr/artist/20139726",
+        "https://music.bugs.co.kr/artist/20138062?wl_ref=S_tr_01_02",
+        "https://www.maniadb.com/album/925707"
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "disc": 1,
+          "title": "SHOCK",
+          "credit": "우경준, 아마루, 이동현, 조두현",
+          "url": "https://music.bugs.co.kr/track/32294091",
+          "sourceLinkScope": "track",
+          "routeId": "t890cb0b6b49bf8ab2c81"
+        },
+        {
+          "number": 2,
+          "disc": 1,
+          "title": "10점 만점에 10점",
+          "credit": "고키, 최태훈, 이계훈, 윤동연, 김민성",
+          "url": "https://music.bugs.co.kr/album/20411014?wl_ref=S_tr_01_04",
+          "sourceLinkScope": "edition",
+          "routeId": "tb292890cae4e354a6118"
+        },
+        {
+          "number": 3,
+          "disc": 1,
+          "title": "달라달라 X New Face",
+          "credit": "이예담, 케이주, 장현수, 김정민",
+          "url": "https://music.bugs.co.kr/track/32294093",
+          "sourceLinkScope": "track",
+          "routeId": "t42e70048999a2898ab87"
+        }
+      ],
+      "additionalSource": "https://www.maniadb.com/album/925707",
+      "sourceDateConflict": {
+        "reported": "2021-02-25",
+        "resolved": "2021-07-25",
+        "note": "原记录日期冲突保留，节目与发行目录已核。"
+      },
+      "routeId": "e8e13a146d922b94eb336"
+    }
+  ]
+}
