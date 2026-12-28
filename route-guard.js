@@ -13,7 +13,11 @@ function canonical(href,base){
 window.TracklineCanonicalRoute={canonical};
 if(typeof location!=='undefined'&&old.has(location.hostname)){const next=canonical(location.href,location.href);if(next){location.replace(next);return}}
 if(typeof document==='undefined'||typeof document.querySelectorAll!=='function')return;
-const rewrite=a=>{if(!a?.getAttribute)return;const raw=a.getAttribute('href'),next=canonical(raw,location.href);if(next&&next!==raw)a.setAttribute('href',next)};
+// The observer sees our own canonical href writes, too. Keep a per-node result
+// for the current document URL so those records and subsequent clicks do not
+// resolve the same absolute URL again. A different href or base always rechecks.
+const processed=new WeakMap();
+const rewrite=a=>{if(!a?.getAttribute)return;const raw=a.getAttribute('href'),base=location.href,prior=processed.get(a);if(prior&&prior.raw===raw&&prior.base===base)return;const next=canonical(raw,base);processed.set(a,{raw:next??raw,base});if(next&&next!==raw)a.setAttribute('href',next)};
 const visit=root=>{if(root?.matches?.('a[href]'))rewrite(root);for(const a of root?.querySelectorAll?.('a[href]')??[])rewrite(a)};
 visit(document);
 if(typeof MutationObserver==='function'&&document.body)new MutationObserver(records=>{for(const r of records){if(r.type==='attributes'){rewrite(r.target);continue}for(const n of r.addedNodes)if(n.nodeType===1)visit(n)}}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
