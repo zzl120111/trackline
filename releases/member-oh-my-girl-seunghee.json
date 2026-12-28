@@ -383,7 +383,19 @@
         "w": 600,
         "h": 600,
         "note": "同一Apple发行ID和日期一致；排除视频后逐曲位/题名/音轨ID核实全部真实音频曲数匹配。标题或署名本地化差异仅在全部音轨ID逐项一致时纳入。原图实际解码，仅来源链接。"
-      }
+      },
+      "identityExcluded": true,
+      "identitySource": "https://music.bugs.co.kr/album/20248341",
+      "identityNote": "同名误归：KBS电视剧《各位国民》OST 第3部由CLC吴承姬与Yeeun实际署名参与，发行方明确证实；OH MY GIRL的Seunghee不属于该录音。旧地址保留，正确录音请前往CLC成员资料。",
+      "correctArtistKey": "member-clc-seunghee",
+      "correctReleaseRouteId": "e646a271a6decc14b42db",
+      "correctTrackRouteId": "t6f463cfad303f796acf3",
+      "correctTrackRouteMap": {
+        "td5500f54737c8925e266": "t6f463cfad303f796acf3",
+        "t4c814e85b0ff30d6b0b6": "t930e3e5a0dd7564588e4"
+      },
+      "identitySourceSecondary": "https://music.bugs.co.kr/track/31559942",
+      "identitySource2": "https://music.bugs.co.kr/track/31559942"
     },
     {
       "title": "Song No.1",
@@ -819,6 +831,167 @@
       ],
       "editionNote": "Apple 美国区指定版数及排名位置逐一核对；仅计明确艺人署名位置，不将其他歌手曲目计为个人作品。",
       "routeId": "e92534049c38f5bddc0c5"
+    },
+    {
+      "title": "아이돌보컬리그-걸스피릿 EPISODE 06",
+      "date": "2016-08-24",
+      "type": "compilation",
+      "credit": "Sojung, Seunghee (OH MY GIRL)",
+      "source": "https://open.spotify.com/album/28VGFUcY0HOZKWqEu3PAlc",
+      "typeSource": "https://music.bugs.co.kr/album/20052011",
+      "full": false,
+      "catalogCount": 3,
+      "catalogCountSource": "https://open.spotify.com/album/28VGFUcY0HOZKWqEu3PAlc",
+      "tracks": [
+        {
+          "title": "24시간이 모자라 + NoNoNo",
+          "credit": "Sojung, Seunghee (OH MY GIRL)",
+          "url": "https://open.spotify.com/track/3bOlY2FlQXfeOSrXDVU4U0",
+          "disc": 1,
+          "number": 1,
+          "intro": "Sojung与OH MY GIRL承熙把两首歌曲重新编排，从R&B舞台氛围衔接活泼女团风格。",
+          "introSource": "https://music.bugs.co.kr/album/20052011",
+          "isCover": true,
+          "coverOriginalArtist": "SUNMI / Apink",
+          "coverOriginalTitle": "24시간이 모자라 / NoNoNo",
+          "coverSource": "https://music.bugs.co.kr/album/20052011",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20052011"
+          },
+          "routeId": "te1fbe7f4f985a0e29274"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/20052011",
+      "intro": "JTBC《Girl Spirit》第六集正式三曲合唱发行，原曲的舞台重新编配由参赛女团歌手完成。",
+      "introSource": "https://music.bugs.co.kr/album/20052011",
+      "routeId": "e4800f2c498dcc6385f82",
+      "participationPositions": [
+        1
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-bddfa214f8a75d",
+        "routeId": "ed896587efd9a51117019",
+        "title": "아이돌보컬리그-걸스피릿 EPISODE 06",
+        "source": "https://open.spotify.com/album/28VGFUcY0HOZKWqEu3PAlc",
+        "catalogCount": 3
+      },
+      "identitySource": "https://music.bugs.co.kr/album/20052011",
+      "editionNote": "Spotify READY 3/3；JTBC官网逐名明确两位Seunghee身份，Bugs逐曲发行文案确认实际演唱及原作品。"
+    },
+    {
+      "title": "엘소드 OST : Set Fire",
+      "date": "2023-03-09",
+      "type": "ost",
+      "credit": "Seunghee (OH MY GIRL)",
+      "source": "https://music.bugs.co.kr/album/31166242",
+      "typeSource": "https://music.bugs.co.kr/album/31166242",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.bugs.co.kr/album/31166242",
+      "tracks": [
+        {
+          "title": "Set Fire",
+          "credit": "Seunghee (OH MY GIRL)",
+          "url": "https://music.bugs.co.kr/track/100998114",
+          "disc": 1,
+          "number": 1,
+          "intro": "角色Rose主题歌，以有力的电吉他及高音演唱刻画异世界战士形象。",
+          "introSource": "https://music.bugs.co.kr/album/31166242",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/31166242"
+          },
+          "routeId": "t464316e6714acf741e5c"
+        },
+        {
+          "title": "Set Fire (Inst.)",
+          "credit": "Seunghee (OH MY GIRL)",
+          "url": "https://music.bugs.co.kr/track/100998143",
+          "disc": 1,
+          "number": 2,
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/31166242"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/album/31166242",
+            "note": "正式录音标题明确为伴奏。"
+          },
+          "routeId": "tfb1bd892580feeee857f"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/31166242",
+      "intro": "NEXON游戏《Elsword》角色Rose主题曲，承熙高音和电吉他结合表现角色的坚强与活力。",
+      "introSource": "https://music.bugs.co.kr/album/31166242",
+      "routeId": "e13efe13069c5299d4074",
+      "identitySource": "https://music.bugs.co.kr/artist/80226923",
+      "editionNote": "Bugs NECORD/NEXON发行方完整2曲，正式目录明确OH MY GIRL承熙；无同名误归。"
+    },
+    {
+      "title": "A to B",
+      "date": "2025-11-19",
+      "type": "single",
+      "credit": "AIDEN, Seunghee (OH MY GIRL)",
+      "source": "https://open.spotify.com/album/2jI3LJyyIuehS7G6FtAG4P",
+      "typeSource": "https://music.bugs.co.kr/album/20770536",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/2jI3LJyyIuehS7G6FtAG4P",
+      "tracks": [
+        {
+          "title": "A to B",
+          "credit": "AIDEN, Seunghee (OH MY GIRL)",
+          "url": "https://open.spotify.com/track/7nmM9iSUAxouW3AW1Jxt0q",
+          "disc": 1,
+          "number": 1,
+          "routeId": "tf108040116c1bb038a53"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/20770536",
+      "routeId": "e187358cd62f7478b377a",
+      "identitySource": "https://music.bugs.co.kr/track/33747143",
+      "editionNote": "Spotify READY 1/1，Bugs逐曲正式明确OH MY GIRL的Seunghee客席；非其他同名人。"
+    },
+    {
+      "title": "Flip It Up (Galaxy CM)",
+      "date": "2022-08-26",
+      "type": "single",
+      "credit": "Seunghee (OH MY GIRL), Hyojung (OH MY GIRL), Galaxy Fans",
+      "source": "https://music.bugs.co.kr/album/4079136",
+      "typeSource": "https://music.bugs.co.kr/album/4079136",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.bugs.co.kr/album/4079136",
+      "tracks": [
+        {
+          "title": "Flip It Up (Galaxy CM)",
+          "credit": "Seunghee (OH MY GIRL), Hyojung (OH MY GIRL), Galaxy Fans",
+          "url": "https://music.bugs.co.kr/album/4079136",
+          "disc": 1,
+          "number": 1,
+          "intro": "以舞曲流行编配表达个性与自由，Hyojung与承熙参与正式音频录制。",
+          "introSource": "https://music.bugs.co.kr/album/4079136",
+          "genre": {
+            "primary": "舞曲流行",
+            "kind": "specific",
+            "source": "https://music.bugs.co.kr/album/4079136"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4079136"
+          },
+          "routeId": "t69128c63a6e7713be737"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/4079136",
+      "intro": "折叠手机宣传企划的正式数字单曲，GALACTIKA制作，OH MY GIRL两位歌手和三名Galaxy粉丝共同参加。",
+      "introSource": "https://music.bugs.co.kr/album/4079136",
+      "routeId": "e20c34dd084987a7d2dd7",
+      "identitySource": "https://music.bugs.co.kr/album/4079136",
+      "editionNote": "Bugs明确1曲及OMG两位歌手、日期、广告曲官方音频；未将整个团体误归个人。"
     }
   ],
   "routeHistory": []

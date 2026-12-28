@@ -2159,8 +2159,16 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t717613422fbb3c5a0c65"
+          "url": "https://music.apple.com/us/song/1746637268",
+          "routeId": "t717613422fbb3c5a0c65",
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://itunes.apple.com/lookup?id=1746637267&country=us&entity=song&limit=200",
+            "sourceTrackTitle": "Now",
+            "sourceCredit": "ONEUS",
+            "note": "Apple同ID日期2024-05-22、ONEUS 1/1；官方RBW日本目录及发行者Genie注明Now (Original by Fin.K.L)，保留原完整翻唱标题。 https://oneus.jp/korea/discography/digital"
+          }
         }
       ],
       "additionalSource": "https://oneus.jp/korea/discography",
@@ -3259,6 +3267,646 @@
         "title": "ROAD TO KINGDOM : ACE OF ACE 〈IDENTITY〉, Pt. 2",
         "note": "同发行Spotify官方页面OG原图，页面标题、年份、曲数及稳定album ID已核，实际解码尺寸核验；浏览器展示引用。"
       }
+    },
+    {
+      "title": "Twilight（日本通常CD版 A）",
+      "date": "2019-08-07",
+      "type": "single",
+      "typeSource": "https://oneus.jp/contents/253041",
+      "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+      "catalogCountSource": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+      "credit": "ONEUS",
+      "country": "JP",
+      "full": true,
+      "catalogCount": 4,
+      "editionNote": "官网列出的普通A盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "intro": "官网列出的普通A盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "introSource": "https://oneus.jp/contents/253041",
+      "alternateSources": [
+        "https://oneus.jp/japan/discography/single"
+      ],
+      "tracks": [
+        {
+          "title": "Twilight -Japanese ver.-",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官网曲名明确日本语版本。"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://oneus.jp/contents/253041",
+            "note": "官网明确发行领衔歌曲。"
+          },
+          "routeId": "t7037e8ff00b01ebd954f"
+        },
+        {
+          "title": "Valkyrie -Japanese ver.-",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官网曲名明确日本语版本。"
+          },
+          "routeId": "t349b13c4379c515503a2"
+        },
+        {
+          "title": "Twilight (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "t144ffc549dd5dd242ecc"
+        },
+        {
+          "title": "Valkyrie (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 4,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "t5774f4ab5af6b56a33aa"
+        }
+      ],
+      "routeId": "e37ead992d9095db5b0c3"
+    },
+    {
+      "title": "Twilight（日本通常CD版 B）",
+      "date": "2019-08-07",
+      "type": "single",
+      "typeSource": "https://oneus.jp/contents/253041",
+      "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+      "catalogCountSource": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+      "credit": "ONEUS",
+      "country": "JP",
+      "full": true,
+      "catalogCount": 4,
+      "editionNote": "官网列出的普通B盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "intro": "官网列出的普通B盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "introSource": "https://oneus.jp/contents/253041",
+      "alternateSources": [
+        "https://oneus.jp/japan/discography/single"
+      ],
+      "tracks": [
+        {
+          "title": "Twilight -Japanese ver.-",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+            "note": "官网曲名明确日本语版本。"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://oneus.jp/contents/253041",
+            "note": "官网明确发行领衔歌曲。"
+          },
+          "routeId": "t9e99902cb332894298ee"
+        },
+        {
+          "title": "恋しい",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "routeId": "t4a7d5a6bfde3f49d89cc"
+        },
+        {
+          "title": "Twilight (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "t97bcd116d49d6430a193"
+        },
+        {
+          "title": "恋しい (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 4,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "teea7c9714aac059af8fd"
+        }
+      ],
+      "routeId": "eadce34f8d084578429e4"
+    },
+    {
+      "title": "Twilight（日本通常CD版 C）",
+      "date": "2019-08-07",
+      "type": "single",
+      "typeSource": "https://oneus.jp/contents/253041",
+      "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+      "catalogCountSource": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+      "credit": "ONEUS",
+      "country": "JP",
+      "full": true,
+      "catalogCount": 4,
+      "editionNote": "官网列出的普通C盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "intro": "官网列出的普通C盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "introSource": "https://oneus.jp/contents/253041",
+      "alternateSources": [
+        "https://oneus.jp/japan/discography/single"
+      ],
+      "tracks": [
+        {
+          "title": "Twilight -Japanese ver.-",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+            "note": "官网曲名明确日本语版本。"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://oneus.jp/contents/253041",
+            "note": "官网明确发行领衔歌曲。"
+          },
+          "routeId": "te1f7f157d8d9461f2651"
+        },
+        {
+          "title": "キセキ",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "routeId": "t26b7947875f72a60ccc2"
+        },
+        {
+          "title": "Twilight (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "t5f5cb3d624561bf92cee"
+        },
+        {
+          "title": "キセキ (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 4,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/253041#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "te550aedc46a0ab27a612"
+        }
+      ],
+      "routeId": "e564f95b75f6b3514ed93"
+    },
+    {
+      "title": "Twilight（日本成员封面单曲CD版）",
+      "date": "2019-08-07",
+      "type": "single",
+      "typeSource": "https://oneus.jp/contents/253041",
+      "source": "https://oneus.jp/contents/253041#:~:text=%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%88%A5%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88%E7%9B%A4",
+      "catalogCountSource": "https://oneus.jp/contents/253041#:~:text=%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%88%A5%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88%E7%9B%A4",
+      "credit": "ONEUS",
+      "country": "JP",
+      "full": true,
+      "catalogCount": 1,
+      "editionNote": "官网明确六种成员封面版均同一首歌曲，作为一个独立单曲音频版保留，不因封面不同重复计六份。",
+      "intro": "官网明确六种成员封面版均同一首歌曲，作为一个独立单曲音频版保留，不因封面不同重复计六份。",
+      "introSource": "https://oneus.jp/contents/253041",
+      "alternateSources": [
+        "https://oneus.jp/japan/discography/single"
+      ],
+      "tracks": [
+        {
+          "title": "Twilight -Japanese ver.-",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://oneus.jp/contents/253041#:~:text=%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%88%A5%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88%E7%9B%A4",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://oneus.jp/contents/253041#:~:text=%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%88%A5%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88%E7%9B%A4",
+            "note": "官网曲名明确日本语版本。"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://oneus.jp/contents/253041",
+            "note": "官网明确发行领衔歌曲。"
+          },
+          "routeId": "tbe6b8dca8bfba5017a4c"
+        }
+      ],
+      "routeId": "ec6095f6b632a2f238d82"
+    },
+    {
+      "title": "808（日本通常CD版 A）",
+      "date": "2019-12-18",
+      "type": "single",
+      "typeSource": "https://oneus.jp/contents/278989",
+      "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+      "catalogCountSource": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+      "credit": "ONEUS",
+      "country": "JP",
+      "full": true,
+      "catalogCount": 4,
+      "editionNote": "官网列出的普通A盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "intro": "官网列出的普通A盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "introSource": "https://oneus.jp/contents/278989",
+      "alternateSources": [
+        "https://oneus.jp/japan/discography/single"
+      ],
+      "tracks": [
+        {
+          "title": "808",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackRole": {
+            "code": "title",
+            "source": "https://oneus.jp/contents/278989",
+            "note": "官网明确发行领衔歌曲。"
+          },
+          "routeId": "tb013316fe3f72f252a7d"
+        },
+        {
+          "title": "A Thousand Stars",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "routeId": "td23816609fbacbfe3bf2"
+        },
+        {
+          "title": "808 (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "t27ee19e59d51bd3f335c"
+        },
+        {
+          "title": "A Thousand Stars (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 4,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4A",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "t6d34448ac61189ae31db"
+        }
+      ],
+      "routeId": "e2ce3b2cf853f86277b5d"
+    },
+    {
+      "title": "808（日本通常CD版 B）",
+      "date": "2019-12-18",
+      "type": "single",
+      "typeSource": "https://oneus.jp/contents/278989",
+      "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+      "catalogCountSource": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+      "credit": "ONEUS",
+      "country": "JP",
+      "full": true,
+      "catalogCount": 4,
+      "editionNote": "官网列出的普通B盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "intro": "官网列出的普通B盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "introSource": "https://oneus.jp/contents/278989",
+      "alternateSources": [
+        "https://oneus.jp/japan/discography/single"
+      ],
+      "tracks": [
+        {
+          "title": "808",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackRole": {
+            "code": "title",
+            "source": "https://oneus.jp/contents/278989",
+            "note": "官网明确发行领衔歌曲。"
+          },
+          "routeId": "tc1fe8c251d5cad7b86ec"
+        },
+        {
+          "title": "LOST",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "routeId": "t53e4f220a886fc33f55c"
+        },
+        {
+          "title": "808 (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "tea616a0556adf7dc2191"
+        },
+        {
+          "title": "LOST (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 4,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4B",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "tc9367d493221abf30312"
+        }
+      ],
+      "routeId": "edfcadff2aa3161d7cca4"
+    },
+    {
+      "title": "808（日本通常CD版 C）",
+      "date": "2019-12-18",
+      "type": "single",
+      "typeSource": "https://oneus.jp/contents/278989",
+      "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+      "catalogCountSource": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+      "credit": "ONEUS",
+      "country": "JP",
+      "full": true,
+      "catalogCount": 4,
+      "editionNote": "官网列出的普通C盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "intro": "官网列出的普通C盘四曲实体规格，含不同B面及相应伴奏，区别既有5曲数字版。",
+      "introSource": "https://oneus.jp/contents/278989",
+      "alternateSources": [
+        "https://oneus.jp/japan/discography/single"
+      ],
+      "tracks": [
+        {
+          "title": "808",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackRole": {
+            "code": "title",
+            "source": "https://oneus.jp/contents/278989",
+            "note": "官网明确发行领衔歌曲。"
+          },
+          "routeId": "t4b4ec7781d7aba68fefa"
+        },
+        {
+          "title": "In My Arms",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "routeId": "t1160f8cca1bb9e3f235b"
+        },
+        {
+          "title": "808 (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "te957928e0c11a5837bf2"
+        },
+        {
+          "title": "In My Arms (Instrumental)",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 4,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+            "note": "官方曲名明确伴奏。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://oneus.jp/contents/278989#:~:text=%E9%80%9A%E5%B8%B8%E7%9B%A4C",
+            "note": "官方曲名明确伴奏。"
+          },
+          "routeId": "tf089feebd074ae4b64e9"
+        }
+      ],
+      "routeId": "e8e14593fb45bafd697cb"
+    },
+    {
+      "title": "808（日本成员封面单曲CD版）",
+      "date": "2019-12-18",
+      "type": "single",
+      "typeSource": "https://oneus.jp/contents/278989",
+      "source": "https://oneus.jp/contents/278989#:~:text=%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%88%A5%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88%E7%9B%A4",
+      "catalogCountSource": "https://oneus.jp/contents/278989#:~:text=%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%88%A5%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88%E7%9B%A4",
+      "credit": "ONEUS",
+      "country": "JP",
+      "full": true,
+      "catalogCount": 1,
+      "editionNote": "官网明确六种成员封面版均同一首歌曲，作为一个独立单曲音频版保留，不因封面不同重复计六份。",
+      "intro": "官网明确六种成员封面版均同一首歌曲，作为一个独立单曲音频版保留，不因封面不同重复计六份。",
+      "introSource": "https://oneus.jp/contents/278989",
+      "alternateSources": [
+        "https://oneus.jp/japan/discography/single"
+      ],
+      "tracks": [
+        {
+          "title": "808",
+          "credit": "ONEUS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://oneus.jp/contents/278989#:~:text=%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%88%A5%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88%E7%9B%A4",
+          "sourceLinkScope": "edition",
+          "trackSourceEvidence": "官网明确本实体版本歌曲表；不同音频曲序独立保留，非数字录音直达。",
+          "trackRole": {
+            "code": "title",
+            "source": "https://oneus.jp/contents/278989",
+            "note": "官网明确发行领衔歌曲。"
+          },
+          "routeId": "t4c877f28bf5540c1f38b"
+        }
+      ],
+      "routeId": "ea3ce1dfb951a958b3e72"
     }
   ],
   "routeHistory": [

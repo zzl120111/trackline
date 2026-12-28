@@ -488,14 +488,29 @@
           "credit": "ALICE",
           "disc": 1,
           "number": 2,
-          "url": "https://music.bugs.co.kr/album/20345075",
-          "routeId": "t330533817643bba3b5a9"
+          "url": "https://music.bugs.co.kr/track/32000229",
+          "routeId": "t330533817643bba3b5a9",
+          "previousTrackUrl": "https://music.bugs.co.kr/album/20345075",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.bugs.co.kr/album/20345075",
+            "sourceTrackTitle": "White Love(스키장에서)",
+            "sourceCredit": "앨리스 (ALICE)",
+            "note": "官方独立录音资料页索引与本版日期、曲序及演唱署名一致；保留原URL。权利受限不代表可播放。"
+          }
         }
       ],
       "routeId": "ef5528d189763124812e1",
       "catalogCount": 6,
-      "catalogCountSource": "https://musicbrainz.org/release/1da00682-971e-4309-9f4a-eefbb8e078f2",
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。"
+      "catalogCountSource": "https://music.bugs.co.kr/album/20345075",
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20345075",
+        "routeId": "e30de7a77250f48f077ba",
+        "title": "불후의 명곡 – 전설을 노래하다: 김종국X터보 편 1부",
+        "source": "https://music.bugs.co.kr/album/20345075",
+        "catalogCount": 6
+      }
     },
     {
       "title": "JACKPOT (Japanese Version)",

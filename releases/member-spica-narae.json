@@ -113,7 +113,20 @@
         }
       ],
       "editionNote": "Bugs发行ID、类型字段及原曲位核实；仅收录该成员明确署名的参与曲位；完整母版共8曲位。 原始类型：OST",
-      "routeId": "ed679422f6c910fde7c0a"
+      "routeId": "ed679422f6c910fde7c0a",
+      "alternateFullEditionLinks": [
+        {
+          "artist": "source-edition-genie-81119885",
+          "routeId": "e5bdbc96a57eb8ef0882e",
+          "title": "오늘의 탐정 OST (KBS 수목드라마)",
+          "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81119885",
+          "catalogCount": 19,
+          "date": "2018-10-31",
+          "sameEditionVerified": false,
+          "sourceRelation": "related-provider-count-discrepancy",
+          "note": "Genie公开官方同名同日期发行完整19首音源目录（前8含人声/伴奏，其后11项配乐）。原Bugs源20204289同日索引至少有#11，说明原声明8不足以代表整版，但直接页503且完整Bugs数量未显示。保留原Bugs曲序及发行，不确认两平台完整等价，Genie单独作为相关完整目录。"
+        }
+      ]
     },
     {
       "title": "Take Care",

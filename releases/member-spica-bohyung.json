@@ -1141,6 +1141,19 @@
           "source": "https://music.apple.com/us/song/1267768625",
           "identitySource": "https://music.bugs.co.kr/album/20050558"
         }
+      ],
+      "alternateFullEditionLinks": [
+        {
+          "artist": "source-edition-bugs-20050558",
+          "routeId": "e3135b9b9ae69e44bfcae",
+          "title": "아이돌보컬리그 - 걸스피릿 EPISODE 05",
+          "source": "https://music.bugs.co.kr/album/20050558",
+          "catalogCount": 3,
+          "date": "2016-08-17",
+          "sameEditionVerified": true,
+          "sourceRelation": "alternate-provider",
+          "note": "Apple原版1267768621实际HTTP200声明3首但仅第2、3曲可见；Bugs同发行2016-08-17及完整3、原参与曲位2题名及发行方署名相符。第1曲Bugs权利限制，保留Apple原URL、源曲数及未核原版缺口；作为独立跨平台母版。"
+        }
       ]
     },
     {
@@ -1628,6 +1641,49 @@
       },
       "identitySource": "https://music.apple.com/us/song/1559836955",
       "routeId": "e76f7306a1422f5adc18d"
+    },
+    {
+      "title": "아이돌보컬리그-걸스피릿 EPISODE 06",
+      "date": "2016-08-24",
+      "type": "compilation",
+      "credit": "Kim Bo Hyung (SPICA), Oh Seunghee (CLC)",
+      "source": "https://open.spotify.com/album/28VGFUcY0HOZKWqEu3PAlc",
+      "typeSource": "https://music.bugs.co.kr/album/20052011",
+      "full": false,
+      "catalogCount": 3,
+      "catalogCountSource": "https://open.spotify.com/album/28VGFUcY0HOZKWqEu3PAlc",
+      "tracks": [
+        {
+          "title": "엄마",
+          "credit": "Kim Bo Hyung (SPICA), Oh Seunghee (CLC)",
+          "url": "https://open.spotify.com/track/4qWfknLT9TdQF6terr9FIC",
+          "disc": 1,
+          "number": 3,
+          "intro": "SPICA Kim Bo Hyung与CLC吴承姬合唱Ra.D作品，表达对母亲的感情。",
+          "introSource": "https://music.bugs.co.kr/album/20052011",
+          "isCover": true,
+          "coverOriginalArtist": "Ra.D",
+          "coverOriginalTitle": "엄마",
+          "coverSource": "https://music.bugs.co.kr/album/20052011",
+          "routeId": "tdf7bbe6d16334e35197b"
+        }
+      ],
+      "additionalSource": "https://music.bugs.co.kr/album/20052011",
+      "intro": "JTBC《Girl Spirit》第六集正式三曲合唱发行，原曲的舞台重新编配由参赛女团歌手完成。",
+      "introSource": "https://music.bugs.co.kr/album/20052011",
+      "routeId": "ed95f3e37faba7e4aeefa",
+      "participationPositions": [
+        3
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-bddfa214f8a75d",
+        "routeId": "ed896587efd9a51117019",
+        "title": "아이돌보컬리그-걸스피릿 EPISODE 06",
+        "source": "https://open.spotify.com/album/28VGFUcY0HOZKWqEu3PAlc",
+        "catalogCount": 3
+      },
+      "identitySource": "https://music.bugs.co.kr/album/20052011",
+      "editionNote": "Spotify READY 3/3；JTBC官网逐名明确两位Seunghee身份，Bugs逐曲发行文案确认实际演唱及原作品。"
     }
   ],
   "routeHistory": []

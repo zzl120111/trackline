@@ -65,3 +65,9 @@ test('BOBBY competition opponent-only historical track routes link to the correc
   const [actual]=await render('?artist='+t.relatedArtistKey+'&id='+t.relatedEdition+'&track='+t.relatedTrack,m);assert.ok(actual.includes(track.title.replace(/&/g,'&amp;').replace(/'/g,'&#39;').replace(/</g,'&lt;').replace(/>/g,'&gt;')));
  }
 });
+test('OH MY GIRL Seunghee historical namesake tracks map individually to correct CLC source',async()=>{
+ const key='member-oh-my-girl-seunghee',id='e4f102f07cb88030d613a',data=JSON.parse(read('releases/'+key+'.json')),r=data.releases.find(x=>x.routeId===id);
+ assert.equal(r.identityExcluded,true);assert.equal(r.correctArtistKey,'member-clc-seunghee');assert.equal(Object.keys(r.correctTrackRouteMap).length,2);
+ const target=JSON.parse(read('releases/member-clc-seunghee.json')).releases.find(x=>x.routeId===r.correctReleaseRouteId);
+ for(const t of r.tracks){const dest=r.correctTrackRouteMap[t.routeId];assert.ok(target.tracks.some(x=>x.routeId===dest));const [body]=await render('?artist='+key+'&id='+id+'&track='+t.routeId,data);assert.match(body,/身份纠错/);assert.ok(body.includes('&amp;track='+dest));}
+});
