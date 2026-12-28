@@ -30,6 +30,8 @@ function filter(rows,{q='',scope='all',kind='',y=''}={}){
   if((kind&&row.type!==kind)||(y&&row.year!==y))return [];
   if(!query.text)return [{...row,matchedTracks:row.tracks,trackOnly:false}];
   const releaseMatch=scope!=='song'&&matches(row.search??indexed(row.parts),query);
+  // A matching release already returns every track; scanning all track aliases cannot change this result.
+  if(releaseMatch)return [{...row,matchedTracks:row.tracks,trackOnly:false}];
   const matched=scope==='release'?[]:row.tracks.filter(t=>matches(t.search??indexed(t.parts),query));
   if(!releaseMatch&&!matched.length)return [];
   return [{...row,matchedTracks:releaseMatch?row.tracks:matched,trackOnly:!releaseMatch}];
