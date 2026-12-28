@@ -318,11 +318,12 @@
       "full": false,
       "editionNote": "日本官方站与Spotify READY 5/5均明确第5首由Whee In、Jeff Bernat、B.O.署名。本人已有6月4日单曲版本；此条是6月22日Purple收录曲位，而非虚构新个人单曲。",
       "fullEditionLink": {
-        "artist": "mamamoo",
-        "routeId": "e16faec78cf658a3c38d0",
+        "artist": "source-edition-08dcd54dbe24cc",
+        "routeId": "e08dcd54dbe24cc8fd0ac",
+        "source": "https://open.spotify.com/album/4m89RpBz5h7RwySzGvrNjx",
         "title": "Purple",
-        "source": "https://music.apple.com/us/album/purple-ep/1888604291",
-        "catalogCount": 5
+        "catalogCount": 5,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "ed750999a7d22b3d18dc3",
       "tracks": [
@@ -344,6 +345,15 @@
         "w": 640,
         "h": 640,
         "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "mamamoo",
+        "routeId": "e16faec78cf658a3c38d0",
+        "title": "Purple",
+        "source": "https://music.apple.com/us/album/purple-ep/1888604291",
+        "catalogCount": 5,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {

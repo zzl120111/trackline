@@ -334,11 +334,12 @@
       "full": false,
       "editionNote": "Spotify READY 8/8；与原团体发行曲序对应，仅收录实际个人或合作署名曲位，不将团体整张发行算作个人专辑。",
       "fullEditionLink": {
-        "artist": "wayv",
-        "routeId": "e079230e8801b4fa02654",
+        "artist": "source-edition-09c423bc315513",
+        "routeId": "e09c423bc315513e37cce",
+        "source": "https://open.spotify.com/album/2CEDCFgac8o2GUAkXOmg1G",
         "title": "Phantom - The 4th Mini Album",
-        "source": "https://music.apple.com/us/album/phantom-the-4th-mini-album/1657125453?uo=4",
-        "catalogCount": 8
+        "catalogCount": 8,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/phantom-the-4th-mini-album/1657125453?uo=4"
@@ -363,6 +364,15 @@
         "w": 640,
         "h": 640,
         "note": "同版次经来源、日期、曲名/曲位核对的较清晰图源；图片真实解码及同版来源核验，仅来源引用，非本地存档。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "wayv",
+        "routeId": "e079230e8801b4fa02654",
+        "title": "Phantom - The 4th Mini Album",
+        "source": "https://music.apple.com/us/album/phantom-the-4th-mini-album/1657125453?uo=4",
+        "catalogCount": 8,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {

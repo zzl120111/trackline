@@ -803,20 +803,33 @@
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/cb/c4/a5cbc433-cfb3-d009-4484-de1219a0529b/191953603742.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/jp/album/on-my-way-single/6842378986",
-        "w": 600,
-        "h": 600,
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27338a87a4a3d7ba2680f2c3d01",
+        "source": "https://open.spotify.com/album/1QRmCd40bTIt1RAR5JD4FP",
+        "w": 640,
+        "h": 640,
+        "sha256": "b1c5657b5d7618d82e80482a99a54c69f4c778a809b621c7003cca9c508ad5f9",
         "title": "on my way",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2026-12-07、总曲数 1 一致；实解码 640×640。只使用平台封面链接。"
       },
       "alternateSources": [
         "https://open.spotify.com/album/1QRmCd40bTIt1RAR5JD4FP"
       ],
       "routeId": "eb5592d949abf3b2adbd6",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/jp/album/on-my-way-single/6842378986?uo=4"
+      "catalogCountSource": "https://music.apple.com/jp/album/on-my-way-single/6842378986?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/cb/c4/a5cbc433-cfb3-d009-4484-de1219a0529b/191953603742.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/jp/album/on-my-way-single/6842378986",
+          "w": 600,
+          "h": 600,
+          "title": "on my way",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        }
+      ]
     },
     {
       "title": "Summer Strike (Original Soundtrack)",

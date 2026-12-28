@@ -18,11 +18,12 @@
       "full": false,
       "editionNote": "Spotify READY 13/13，只录实际个人或合作曲位，不作为完整团体专辑；标题明确Il Hoon Solo。",
       "fullEditionLink": {
-        "artist": "btob",
-        "routeId": "ef688b80347dea8bade60",
+        "artist": "source-edition-35953e764c4c9a",
+        "routeId": "e35953e764c4c9ab8a3b6",
+        "source": "https://open.spotify.com/album/4Qouc2BnpMEPLXPWlq1dir",
         "title": "Complete",
-        "source": "https://music.bugs.co.kr/album/513953",
-        "catalogCount": 13
+        "catalogCount": 13,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "e8bab812d16c7eecb16a8",
       "tracks": [
@@ -35,7 +36,27 @@
           "durationMs": 245533,
           "routeId": "tdac4dac43ac217ef5436"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27308d7f0a90f59d739c276a2b6",
+        "source": "https://open.spotify.com/album/4Qouc2BnpMEPLXPWlq1dir",
+        "w": 640,
+        "h": 640,
+        "sha256": "18127d10292f669a0b7b2c129b20a45ec6870a246a3ed6fd9a59669055e6a58d",
+        "title": "Complete",
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2015-06-29、总曲数 13 一致；实解码 640×640。只使用平台封面链接。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "btob",
+        "routeId": "ef688b80347dea8bade60",
+        "title": "Complete",
+        "source": "https://music.bugs.co.kr/album/513953",
+        "catalogCount": 13,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
+      }
     },
     {
       "title": "Piece of BTOB, Vol. 2 - Fancy Shoes",

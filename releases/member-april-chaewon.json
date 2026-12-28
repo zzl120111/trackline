@@ -338,7 +338,18 @@
       ],
       "catalogCountSource": "https://music.bugs.co.kr/album/20488736",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
-      "routeId": "e0db88781382bd162ace6"
+      "routeId": "e0db88781382bd162ace6",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/97/b7/4597b795-682e-4bd9-a572-a4c9428fc87f/82872050.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1641669044",
+        "title": "TOMORROW",
+        "w": 600,
+        "h": 600,
+        "sha256": "2e552c1cde8a92d1d49b98f9e0457bd0ec3a721fe9833d51f9ca01cdb813d380",
+        "variantLabel": "Apple Music 正式数字版",
+        "note": "平台发行 ID、正式名称、发行日期 2022-08-29、曲数 2 一致；同一封面原资产，实际解码 600×600；无已知 Spotify 同版来源，作为缺图补位。"
+      }
     },
     {
       "title": "Tomorrow",
@@ -353,10 +364,14 @@
         {
           "title": "Tomorrow",
           "credit": "Kim Chae Won",
-          "url": "https://music.apple.com/us/album/tomorrow-single/1677735960",
+          "url": "https://music.apple.com/us/album/tomorrow/1677735960?i=1677735974&uo=4",
           "number": 1,
           "disc": 1,
-          "routeId": "tae5340de214982e4381d"
+          "routeId": "tae5340de214982e4381d",
+          "alternateSources": [
+            "https://music.apple.com/us/album/tomorrow-single/1677735960"
+          ],
+          "directLinkEvidence": "Apple iTunes lookup 同发行ID、日、署名、总数、曲位、曲名及独立歌曲ID一致：1677735960"
         }
       ],
       "alternateSources": [],

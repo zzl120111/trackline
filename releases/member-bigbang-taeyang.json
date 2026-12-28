@@ -34,22 +34,35 @@
         }
       ],
       "cover": {
-        "provider": "Wikimedia Commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cover_bigbang_2nd_single.gif",
-        "source": "https://commons.wikimedia.org/wiki/File:Cover_bigbang_2nd_single.gif",
-        "credit": "YG Entertainment",
-        "license": "YG Entertainment · CC BY 2.0",
-        "licenseCode": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "localPath": "assets/release-covers/bigbang-commons-86cbbd62a60c7a.webp",
-        "w": 400,
-        "h": 401,
-        "sourceSha1": "b173f29d951f98ae6e4afc9ec67fa0f5c4eb9b3f",
-        "localSha256": "86cbbd62a60c7a5870a3ce050cd4010985f916064e6a5e2842a19b8e88ef1a83",
-        "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273fdc981395ea990ca523480d6",
+        "source": "https://open.spotify.com/album/29dyjY5NipwZnTJcemohb1",
+        "w": 640,
+        "h": 617,
+        "sha256": "1fa6cce9a9be82746d4567012ca9d9a21fda9cf9b0b4546c728c92c02b8efd48",
         "title": "BigBang Is V.I.P",
-        "editionSource": "https://open.spotify.com/album/29dyjY5NipwZnTJcemohb1"
-      }
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2006-09-28、总曲数 4 一致；实解码 640×617。只使用平台封面链接。"
+      },
+      "previousCovers": [
+        {
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cover_bigbang_2nd_single.gif",
+          "source": "https://commons.wikimedia.org/wiki/File:Cover_bigbang_2nd_single.gif",
+          "credit": "YG Entertainment",
+          "license": "YG Entertainment · CC BY 2.0",
+          "licenseCode": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "localPath": "assets/release-covers/bigbang-commons-86cbbd62a60c7a.webp",
+          "w": 400,
+          "h": 401,
+          "sourceSha1": "b173f29d951f98ae6e4afc9ec67fa0f5c4eb9b3f",
+          "localSha256": "86cbbd62a60c7a5870a3ce050cd4010985f916064e6a5e2842a19b8e88ef1a83",
+          "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
+          "title": "BigBang Is V.I.P",
+          "editionSource": "https://open.spotify.com/album/29dyjY5NipwZnTJcemohb1"
+        }
+      ]
     },
     {
       "title": "BIGBANG Vol.1",
@@ -2654,6 +2667,44 @@
         "catalogCount": 16
       },
       "routeId": "ee1691a2a8015ca1610b4"
+    },
+    {
+      "title": "G-DRAGON 2013 WORLD TOUR 〜ONE OF A KIND〜 IN JAPAN DOME SPECIAL",
+      "date": "2013-11-20",
+      "type": "live",
+      "source": "https://music.apple.com/us/album/739071014",
+      "catalogCount": 22,
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=739071014&country=us&entity=song&limit=200",
+      "full": false,
+      "credit": "G-DRAGON (from BIGBANG)",
+      "tracks": [
+        {
+          "title": "WHERE U AT -G-DRAGON 2013 WORLD TOUR 〜ONE OF A KIND〜 IN JAPAN DOME SPECIAL-",
+          "credit": "SOL (from BIGBANG)",
+          "disc": 1,
+          "number": 12,
+          "url": "https://music.apple.com/us/song/739071122",
+          "routeId": "t443ecc47b94d25b44f57"
+        },
+        {
+          "title": "BREAK DOWN -G-DRAGON 2013 WORLD TOUR 〜ONE OF A KIND〜 IN JAPAN DOME SPECIAL-",
+          "credit": "SOL (from BIGBANG)",
+          "disc": 1,
+          "number": 13,
+          "url": "https://music.apple.com/us/song/739071123",
+          "routeId": "t5a54443a898171623626"
+        }
+      ],
+      "editionNote": "发行曲目明确署名该成员，按原发行曲序记录实际个人/合作演唱，不把整张发行算作个人发行。",
+      "identitySource": "https://music.apple.com/us/album/739071014",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-739071014",
+        "routeId": "eefafef56b340352345e8",
+        "title": "G-DRAGON 2013 WORLD TOUR 〜ONE OF A KIND〜 IN JAPAN DOME SPECIAL",
+        "source": "https://music.apple.com/us/album/739071014",
+        "catalogCount": 22
+      },
+      "routeId": "ecb42b938c280d6dfd35b"
     }
   ],
   "routeHistory": []

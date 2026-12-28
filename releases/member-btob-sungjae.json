@@ -224,11 +224,12 @@
       "full": false,
       "editionNote": "Spotify READY 7/7，只录实际个人或合作曲位，不作为完整团体专辑；第6首由四名主唱合作署名。",
       "fullEditionLink": {
-        "artist": "btob",
-        "routeId": "e3bff9863c58827924c7b",
-        "title": "This Is Us",
-        "source": "https://music.apple.com/us/album/this-is-us/1400169837?uo=4",
-        "catalogCount": 7
+        "artist": "source-edition-1ff17a6e3ec4cc",
+        "routeId": "e1ff17a6e3ec4cccffa8b",
+        "source": "https://open.spotify.com/album/1JpC31overHSqPenjJieXv",
+        "title": "THIS IS US",
+        "catalogCount": 7,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "e10b3a92f764f7dcfa670",
       "tracks": [
@@ -243,13 +244,35 @@
         }
       ],
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4d/4c/b1/4d4cb14a-cd84-afa2-122a-16217f8b11ce/cover-.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1400169837",
-        "w": 600,
-        "h": 600,
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273586cc9d2c7392e760b0e7b4f",
+        "source": "https://open.spotify.com/album/1JpC31overHSqPenjJieXv",
+        "w": 640,
+        "h": 640,
+        "sha256": "533f2b692cada9f4a803a3b50b71f2ac42e2988f62c0db889bf911a9b86f826f",
         "title": "This Is Us",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2018-06-18、总曲数 7 一致；实解码 640×640。只使用平台封面链接。"
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4d/4c/b1/4d4cb14a-cd84-afa2-122a-16217f8b11ce/cover-.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1400169837",
+          "w": 600,
+          "h": 600,
+          "title": "This Is Us",
+          "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        }
+      ],
+      "alternateFullEditionEvidence": {
+        "artist": "btob",
+        "routeId": "e3bff9863c58827924c7b",
+        "title": "This Is Us",
+        "source": "https://music.apple.com/us/album/this-is-us/1400169837?uo=4",
+        "catalogCount": 7,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {

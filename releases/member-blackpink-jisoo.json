@@ -56,13 +56,15 @@
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/5e/4a/1c5e4a1b-96bf-9df9-d468-aeccc45e2e3e/093624833550.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/amortage-ep/1794049581",
-        "w": 100,
-        "h": 100,
-        "note": "同发行Apple官方封面候选，Spotify无原图返回；需核实版权与下载，非Spotify原图。",
-        "title": "AMORTAGE"
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ea76f03ff30a6cb758809982",
+        "source": "https://open.spotify.com/album/1hmW4opQGq4hIYTbEWsyqW",
+        "w": 640,
+        "h": 640,
+        "sha256": "5462fdc1ec872146faac08d98122d0d714598df7b19879128e7aff8e45dacb23",
+        "title": "AMORTAGE",
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2025-02-14、总曲数 4 一致；实解码 640×640。只使用平台封面链接。"
       },
       "alternateSources": [
         "https://open.spotify.com/album/1hmW4opQGq4hIYTbEWsyqW",
@@ -70,7 +72,18 @@
       ],
       "routeId": "ed271937101048ab7d09c",
       "catalogCount": 4,
-      "catalogCountSource": "https://music.apple.com/jp/album/amortage-ep/1795564159"
+      "catalogCountSource": "https://music.apple.com/jp/album/amortage-ep/1795564159",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/5e/4a/1c5e4a1b-96bf-9df9-d468-aeccc45e2e3e/093624833550.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/amortage-ep/1794049581",
+          "w": 100,
+          "h": 100,
+          "note": "同发行Apple官方封面候选，Spotify无原图返回；需核实版权与下载，非Spotify原图。",
+          "title": "AMORTAGE"
+        }
+      ]
     },
     {
       "title": "ME",
@@ -112,17 +125,30 @@
         "https://music.apple.com/us/album/me-single/1679414586"
       ],
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/13/d1/c013d179-4cc3-0f48-e3e8-7b977e38dc0c/JISOO_Digital_Cover_4000px.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/jp/album/me-single/1678664644?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "ME - Single",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f35b8a6c03cc633f734bd8ac",
+        "source": "https://open.spotify.com/album/4QuczuzDZNzCDli5Gz6DQ0",
+        "w": 640,
+        "h": 640,
+        "sha256": "f2ca8a996918ea91281104c357147242170a2a273ac7c603b9c7ef4211a19bbf",
+        "title": "ME",
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2023-03-31、总曲数 2 一致；实解码 640×640。只使用平台封面链接。"
       },
       "routeId": "e86b7cc4b71cde32b0015",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/jp/album/me-single/1678664644"
+      "catalogCountSource": "https://music.apple.com/jp/album/me-single/1678664644",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/13/d1/c013d179-4cc3-0f48-e3e8-7b977e38dc0c/JISOO_Digital_Cover_4000px.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/jp/album/me-single/1678664644?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "ME - Single",
+          "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        }
+      ]
     },
     {
       "title": "CLICK",

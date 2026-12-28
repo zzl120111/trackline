@@ -1685,7 +1685,18 @@
             "https://music.apple.com/us/album/its-fine-instrumental-version/1492290154"
           ],
           "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1492290154&entity=song&country=us",
-          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。"
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/its-fine-instrumental-version/1492290154?i=1492290760&uo=4",
+            "note": "已录入的对应曲位正式曲名明确标注伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/its-fine-instrumental-version/1492290154?i=1492290760&uo=4",
+            "note": "已录入精确平台曲位的正式曲名明确标注伴奏版。"
+          }
         }
       ],
       "editionNote": "Apple Music 美国公开数字版本，目录与音频条数一致；历史实体版、其他区域及个人发行另核。",

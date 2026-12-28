@@ -2013,7 +2013,18 @@
           "url": "https://open.spotify.com/track/0BpqTzlEEWZKC3fqIvoVus",
           "routeId": "t9b8fde69fe6f6d892f6c"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738c2786f524bd8ef48027cac7",
+        "source": "https://open.spotify.com/album/7tUY4laAKO5MNBi6ZaPFWv",
+        "w": 640,
+        "h": 632,
+        "sha256": "ad5d642f9091e1706869b79e4023806350b7fedff99d11ffcad6511a39e73ad0",
+        "title": "Oh difficult (with GFRIEND)",
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2019-07-03、总曲数 3 一致；实解码 640×632。只使用平台封面链接。"
+      }
     },
     {
       "title": "Fallin’ Light(天使の梯子)",
@@ -2342,15 +2353,19 @@
           "disc": 1,
           "number": 2,
           "credit": "GFRIEND",
-          "url": "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91/1649550070",
-          "routeId": "td637a95e6fdeeae1db96"
+          "url": "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91/1649550070?i=1649550073&uo=4",
+          "routeId": "td637a95e6fdeeae1db96",
+          "alternateSources": [
+            "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91/1649550070"
+          ],
+          "directLinkEvidence": "同一既有已核发行ID、日期、署名、盘号曲位与曲名、版次数完全一致"
         },
         {
           "title": "칵테일 사랑 (Instrumental)",
           "disc": 1,
           "number": 4,
           "credit": "GFRIEND",
-          "url": "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91-instrumental/1649550070",
+          "url": "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91-instrumental/1649550070?i=1649550075&uo=4",
           "routeId": "t7fc9601a4943344e34db",
           "trackRole": {
             "code": "instrumental",
@@ -2362,7 +2377,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91-instrumental/1649550070",
             "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
-          }
+          },
+          "alternateSources": [
+            "https://music.apple.com/us/album/%EC%B9%B5%ED%85%8C%EC%9D%BC-%EC%82%AC%EB%9E%91-instrumental/1649550070"
+          ],
+          "directLinkEvidence": "同一既有已核发行ID、日期、署名、盘号曲位与曲名、版次数完全一致"
         }
       ]
     },

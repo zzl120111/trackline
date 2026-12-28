@@ -95,13 +95,15 @@
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/77/0a/6d770a0d-f90d-71d4-270d-6083177cdcfc/ROSE_DigitalAlbumCover_4000.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/jp/album/r-single/1556785521?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "R - Single",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730fdd9fc8745ed9185dc95873",
+        "source": "https://open.spotify.com/album/52MYcZ4Hzvy9vJcPicjfHZ",
+        "w": 640,
+        "h": 640,
+        "sha256": "955e1508f63082563ab975b395fed9fa730d7e1adb7510c6c1f025244bc3b23c",
+        "title": "R",
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2021-03-12、总曲数 2 一致；实解码 640×640。只使用平台封面链接。"
       },
       "alternateSources": [
         "https://open.spotify.com/album/52MYcZ4Hzvy9vJcPicjfHZ",
@@ -109,7 +111,18 @@
       ],
       "routeId": "e3fbb78ae2dc2c95c0e9a",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/jp/album/r-single/1556785521"
+      "catalogCountSource": "https://music.apple.com/jp/album/r-single/1556785521",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/77/0a/6d770a0d-f90d-71d4-270d-6083177cdcfc/ROSE_DigitalAlbumCover_4000.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/jp/album/r-single/1556785521?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "R - Single",
+          "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        }
+      ]
     },
     {
       "title": "BLACKPINK 2021 'THE SHOW' LIVE",

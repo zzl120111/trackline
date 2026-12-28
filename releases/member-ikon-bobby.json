@@ -190,11 +190,12 @@
       "full": false,
       "editionNote": "Spotify READY 12/12；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "epik-high",
-        "routeId": "e91f32f842f22a0f074cd",
+        "artist": "source-edition-0b6949f8d1d7dc",
+        "routeId": "e0b6949f8d1d7dc757045",
+        "source": "https://open.spotify.com/album/3jdV0dbTuNfdRwEimoJ28a",
         "title": "SHOEBOX",
-        "source": "https://music.apple.com/us/album/shoebox/1316881090",
-        "catalogCount": 12
+        "catalogCount": 12,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "e46014ac7122dc19c85fc",
       "tracks": [
@@ -216,6 +217,15 @@
         "h": 640,
         "title": "SHOEBOX",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "epik-high",
+        "routeId": "e91f32f842f22a0f074cd",
+        "title": "SHOEBOX",
+        "source": "https://music.apple.com/us/album/shoebox/1316881090",
+        "catalogCount": 12,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {
@@ -372,11 +382,12 @@
       "full": false,
       "editionNote": "Spotify READY 25/25，只录实际个人或合作曲位，不作为完整团体专辑；数字版25轨，另有同曲序实体2CD，不重复建立相同录音版；第6/23首分别为韩文及日文现场版本。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e9c2a7581c2648909210b",
-        "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN (Live)",
-        "source": "https://music.apple.com/jp/album/ikoncert-2016-showtime-tour-in-japan-live/1121906236",
-        "catalogCount": 25
+        "artist": "source-edition-909e1f20ec6da6",
+        "routeId": "e909e1f20ec6da6929d6c",
+        "source": "https://open.spotify.com/album/7ouScG271oaf5vim9vpb2w",
+        "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN",
+        "catalogCount": 25,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。 原显示名与平台标题的大小写/末尾Live显示差异不更改原显示名；版次ID及独立曲目ID一致。"
       },
       "routeId": "e06304172fe052c1ba2a4",
       "tracks": [
@@ -407,7 +418,16 @@
           "durationMs": 209773,
           "routeId": "t49be20747e20abe546df"
         }
-      ]
+      ],
+      "alternateFullEditionEvidence": {
+        "artist": "ikon",
+        "routeId": "e9c2a7581c2648909210b",
+        "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN (Live)",
+        "source": "https://music.apple.com/jp/album/ikoncert-2016-showtime-tour-in-japan-live/1121906236",
+        "catalogCount": 25,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
+      }
     },
     {
       "title": "HOLUP!",
@@ -460,11 +480,12 @@
       "full": false,
       "editionNote": "Spotify READY 22/22，只录实际个人或合作曲位，不作为完整团体专辑；第8/9首为MOBB分队（BOBBY及MINO）实际演出。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "eec7ec2365839d0073e3a",
-        "title": "iKON JAPAN TOUR 2016 (Live)",
-        "source": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
-        "catalogCount": 22
+        "artist": "source-edition-53dd6a0e13afc3",
+        "routeId": "e53dd6a0e13afc397cbcc",
+        "source": "https://open.spotify.com/album/0gPm3ZwLVYjLipsIT5p6jP",
+        "title": "iKON JAPAN TOUR 2016",
+        "catalogCount": 22,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。 原显示名与平台标题的大小写/末尾Live显示差异不更改原显示名；版次ID及独立曲目ID一致。"
       },
       "routeId": "e07bdc90ee95ad67ee81a",
       "tracks": [
@@ -495,7 +516,16 @@
           "durationMs": 192920,
           "routeId": "ta49f8c51718b0cee4589"
         }
-      ]
+      ],
+      "alternateFullEditionEvidence": {
+        "artist": "ikon",
+        "routeId": "eec7ec2365839d0073e3a",
+        "title": "iKON JAPAN TOUR 2016 (Live)",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
+        "catalogCount": 22,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
+      }
     },
     {
       "title": "LOVE AND FALL",
@@ -630,11 +660,12 @@
       "full": false,
       "editionNote": "Spotify READY 22/22，只录实际个人或合作曲位，不作为完整团体专辑；",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e99245ab470774546d5f2",
+        "artist": "source-edition-62f915754f5445",
+        "routeId": "e62f915754f5445e437af",
+        "source": "https://open.spotify.com/album/2yNXK5t2Dm48AOWDoePBUt",
         "title": "iKON JAPAN DOME TOUR 2017",
-        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017/1281875599?uo=4",
-        "catalogCount": 22
+        "catalogCount": 22,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "e327456704b369145f130",
       "tracks": [
@@ -670,6 +701,15 @@
         "h": 640,
         "title": "iKON JAPAN DOME TOUR 2017",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "ikon",
+        "routeId": "e99245ab470774546d5f2",
+        "title": "iKON JAPAN DOME TOUR 2017",
+        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017/1281875599?uo=4",
+        "catalogCount": 22,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {
@@ -819,11 +859,12 @@
       "full": false,
       "editionNote": "Spotify READY 20/20，只录实际个人或合作曲位，不作为完整团体专辑；SET LIST是录音集而非演唱会实况；与后续ADDITIONAL SHOWS实况版区分。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "ef0c20cb04fb590ffbdb1",
+        "artist": "source-edition-33c5f8a49682ef",
+        "routeId": "e33c5f8a49682eff7a9ca",
+        "source": "https://open.spotify.com/album/5NAs1mNigS6cn7wSgImG5V",
         "title": "iKON JAPAN DOME TOUR 2017 追加公演 SET LIST",
-        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-%E8%BF%BD%E5%8A%A0%E5%85%AC%E6%BC%94-set-list/1310116036?uo=4",
-        "catalogCount": 20
+        "catalogCount": 20,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "e265d4f08392e40bdeb9b",
       "tracks": [
@@ -868,6 +909,15 @@
         "h": 640,
         "title": "iKON JAPAN DOME TOUR 2017 追加公演 SET LIST",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "ikon",
+        "routeId": "ef0c20cb04fb590ffbdb1",
+        "title": "iKON JAPAN DOME TOUR 2017 追加公演 SET LIST",
+        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-%E8%BF%BD%E5%8A%A0%E5%85%AC%E6%BC%94-set-list/1310116036?uo=4",
+        "catalogCount": 20,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {
@@ -886,11 +936,12 @@
       "full": false,
       "editionNote": "Spotify READY 19/19，只录实际个人或合作曲位，不作为完整团体专辑；",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e9ac19f6507e82ea83b46",
-        "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)",
-        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
-        "catalogCount": 19
+        "artist": "source-edition-83cbea5f406755",
+        "routeId": "e83cbea5f406755cdf790",
+        "source": "https://open.spotify.com/album/6emwLQkhGmqcQDW1uKfntg",
+        "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS",
+        "catalogCount": 19,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。 原显示名与平台标题的大小写/末尾Live显示差异不更改原显示名；版次ID及独立曲目ID一致。"
       },
       "routeId": "e98cc448394d13360f872",
       "tracks": [
@@ -935,6 +986,15 @@
         "h": 640,
         "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "ikon",
+        "routeId": "e9ac19f6507e82ea83b46",
+        "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)",
+        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
+        "catalogCount": 19,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {
@@ -985,11 +1045,12 @@
       "full": false,
       "editionNote": "Spotify READY 19/19，只录实际个人或合作曲位，不作为完整团体专辑；",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e6906414fc282ac40ab30",
+        "artist": "source-edition-91ab5fdcaa549f",
+        "routeId": "e91ab5fdcaa549f2339cd",
+        "source": "https://open.spotify.com/album/2iIBLtvuCMko1fWTQ6vvhb",
         "title": "iKON JAPAN TOUR 2018",
-        "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035",
-        "catalogCount": 19
+        "catalogCount": 19,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "e40c35dfb5cb1e4d1944d",
       "tracks": [
@@ -1020,6 +1081,15 @@
         "h": 640,
         "title": "iKON JAPAN TOUR 2018",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "ikon",
+        "routeId": "e6906414fc282ac40ab30",
+        "title": "iKON JAPAN TOUR 2018",
+        "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035",
+        "catalogCount": 19,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {
@@ -1038,11 +1108,12 @@
       "full": false,
       "editionNote": "Spotify READY 27/27，只录实际个人或合作曲位，不作为完整团体专辑；第9/10、11/12、13/14为平台明确的双人演出。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e5024a34332dc2c2917d2",
+        "artist": "source-edition-9e1aa822eca15c",
+        "routeId": "e9e1aa822eca15c002dcc",
+        "source": "https://open.spotify.com/album/3tacrK4GpOSBayAbc8SbiI",
         "title": "iKON JAPAN TOUR 2019",
-        "source": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",
-        "catalogCount": 27
+        "catalogCount": 27,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "e08fcdeda726cf83932b2",
       "tracks": [
@@ -1091,6 +1162,15 @@
         "h": 640,
         "title": "iKON JAPAN TOUR 2019",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "ikon",
+        "routeId": "e5024a34332dc2c2917d2",
+        "title": "iKON JAPAN TOUR 2019",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",
+        "catalogCount": 27,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {
@@ -1326,11 +1406,12 @@
       "full": false,
       "editionNote": "Spotify READY 29/29，只录实际个人或合作曲位，不作为完整团体专辑；",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e8beb4d5c28b04cb3d9ff",
+        "artist": "source-edition-4989616edfc19c",
+        "routeId": "e4989616edfc19ce7aae0",
+        "source": "https://open.spotify.com/album/2vvQxmQOjAgMrlU1MT0qcC",
         "title": "iKON JAPAN TOUR 2022 [FLASHBACK] (Live)",
-        "source": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-live/1648503875?uo=4",
-        "catalogCount": 29
+        "catalogCount": 29,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "e9d3cfefce1f1814cf6b2",
       "tracks": [
@@ -1370,6 +1451,15 @@
         "h": 640,
         "title": "iKON JAPAN TOUR 2022 [FLASHBACK] (Live)",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "ikon",
+        "routeId": "e8beb4d5c28b04cb3d9ff",
+        "title": "iKON JAPAN TOUR 2022 [FLASHBACK] (Live)",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-live/1648503875?uo=4",
+        "catalogCount": 29,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {
@@ -1388,11 +1478,12 @@
       "full": false,
       "editionNote": "Spotify READY 28/28，只录实际个人或合作曲位，不作为完整团体专辑；",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "ec1224ba7e344bcd7b94e",
+        "artist": "source-edition-f1d6fe9ca04698",
+        "routeId": "ef1d6fe9ca0469850db22",
+        "source": "https://open.spotify.com/album/7cfesWBbmBi30d6km1LU4z",
         "title": "iKON JAPAN TOUR 2022 [FLASHBACK] ENCORE IN OSAKA",
-        "source": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-encore-in-osaka/1673628538?uo=4",
-        "catalogCount": 28
+        "catalogCount": 28,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "routeId": "e1d4da81d3084112e3864",
       "tracks": [
@@ -1432,6 +1523,15 @@
         "h": 640,
         "title": "iKON JAPAN TOUR 2022 [FLASHBACK] ENCORE IN OSAKA",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "ikon",
+        "routeId": "ec1224ba7e344bcd7b94e",
+        "title": "iKON JAPAN TOUR 2022 [FLASHBACK] ENCORE IN OSAKA",
+        "source": "https://music.apple.com/us/album/ikon-japan-tour-2022-flashback-encore-in-osaka/1673628538?uo=4",
+        "catalogCount": 28,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
       }
     },
     {
@@ -1706,10 +1806,14 @@
         {
           "title": "Run It Up",
           "credit": "YUNGIN, BM & BOBBY",
-          "url": "https://music.apple.com/us/album/run-it-up-single/1757378116",
+          "url": "https://music.apple.com/us/album/run-it-up/1757378116?i=1757378424&uo=4",
           "disc": 1,
           "number": 1,
-          "routeId": "tfaecc9403e334ea426dc"
+          "routeId": "tfaecc9403e334ea426dc",
+          "alternateSources": [
+            "https://music.apple.com/us/album/run-it-up-single/1757378116"
+          ],
+          "directLinkEvidence": "Apple iTunes lookup 同发行ID、日、署名、总数、曲位、曲名及独立歌曲ID一致：1757378116"
         }
       ],
       "rights": {
@@ -2160,7 +2264,18 @@
           "routeId": "t6b84ea7ae3eafab47212"
         }
       ],
-      "routeId": "e1db0ec0ee287fe76caa5"
+      "routeId": "e1db0ec0ee287fe76caa5",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/bf/b2/e2/bfb2e29b-2f8c-90d6-911a-30f4e9f10f17/DS_FIN.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1316887596",
+        "title": "I'm Different (feat. BOBBY) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "4f1f3c240a570296015d91eabf242f9c478bef51fd63ab7b44bd53adf92d0fe3",
+        "variantLabel": "Apple Music 正式数字版",
+        "note": "平台发行 ID、正式名称、发行日期 2014-11-11、曲数 1 一致；同一封面原资产，实际解码 600×600；无已知 Spotify 同版来源，作为缺图补位。"
+      }
     },
     {
       "title": "Come Here (feat. Dok2 & BOBBY) - Single",
@@ -2193,7 +2308,18 @@
           "routeId": "tac8beef8e1d1ec71f940"
         }
       ],
-      "routeId": "e2bb40274ca29ccd66ae4"
+      "routeId": "e2bb40274ca29ccd66ae4",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0d/5c/76/0d5c76e2-14ea-b8fc-3ef5-ef6ede2480fa/Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1315529921",
+        "title": "Come Here (feat. Dok2 & BOBBY) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "8d6df0444279567d356089bf13e7a31ae83a4a463cbcfd03ecda22135ad4be0c",
+        "variantLabel": "Apple Music 正式数字版",
+        "note": "平台发行 ID、正式名称、发行日期 2014-12-02、曲数 1 一致；同一封面原资产，实际解码 600×600；无已知 Spotify 同版来源，作为缺图补位。"
+      }
     },
     {
       "title": "LIT (feat. BOBBY) - Single",
@@ -2226,7 +2352,18 @@
           "routeId": "tdc77e8f5bb6d7d06d9b9"
         }
       ],
-      "routeId": "e31c81cfe0a4810f3c3d7"
+      "routeId": "e31c81cfe0a4810f3c3d7",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/32/50/8d3250fb-6711-c46d-2cf7-39a4c11d2f82/5054197751349.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1791699573",
+        "title": "LIT (feat. BOBBY) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "5b29b2d568b83084f3e4df227f67a784c98d76158437f8ffb25c01ded5b1aabd",
+        "variantLabel": "Apple Music 正式数字版",
+        "note": "平台发行 ID、正式名称、发行日期 2023-07-15、曲数 1 一致；同一封面原资产，实际解码 600×600；无已知 Spotify 同版来源，作为缺图补位。"
+      }
     },
     {
       "title": "ZERO (feat. BOBBY) - Single",
@@ -2259,7 +2396,18 @@
           "routeId": "teae14633c56ae9310341"
         }
       ],
-      "routeId": "e572fc34ba17d9dd0ddb7"
+      "routeId": "e572fc34ba17d9dd0ddb7",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/2b/0e/0c2b0e96-e950-dfb9-9897-3220a08e899d/cover_KM0025163_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/6807227546",
+        "title": "ZERO (feat. BOBBY) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "0dd889ddaa3b860b404ed8cf640921983348a0951aed9a1d503d6424b7a0a4d4",
+        "variantLabel": "Apple Music 正式数字版",
+        "note": "平台发行 ID、正式名称、发行日期 2026-09-06、曲数 1 一致；同一封面原资产，实际解码 600×600；无已知 Spotify 同版来源，作为缺图补位。"
+      }
     },
     {
       "title": "TAP TAP TAP (feat. BOBBY) - Single",
@@ -2292,7 +2440,18 @@
           "routeId": "t6e40cd22ecf5e6984dd8"
         }
       ],
-      "routeId": "ea3f7c61641b70829b5f9"
+      "routeId": "ea3f7c61641b70829b5f9",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/4b/26/cb4b2646-928a-b46e-fbea-2647160f0db1/26UM1IM37168.rgb.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/6826159361",
+        "title": "TAP TAP TAP (feat. BOBBY) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "0cefefe9652534d1eaddccd73c6d4fe81f924f6a757a714ea51f754b985297e9",
+        "variantLabel": "Apple Music 正式数字版",
+        "note": "平台发行 ID、正式名称、发行日期 2023-07-17、曲数 1 一致；同一封面原资产，实际解码 600×600；无已知 Spotify 同版来源，作为缺图补位。"
+      }
     },
     {
       "title": "X (feat. BOBBY) - Single",
@@ -2325,7 +2484,94 @@
           "routeId": "tdecbad6b7faf0ef5e8cd"
         }
       ],
-      "routeId": "e81b1aec71c4c823ddb59"
+      "routeId": "e81b1aec71c4c823ddb59",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/84/70/ad8470c8-455a-ee4f-3c12-7b51d7ee19d7/8800307184913_cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1871967566",
+        "title": "X (feat. BOBBY) - Single",
+        "w": 600,
+        "h": 600,
+        "sha256": "f35f610c342433443ba16577416f516bfd2ec93e1b4177b43ff1dc4076d1aec8",
+        "variantLabel": "Apple Music 正式数字版",
+        "note": "平台发行 ID、正式名称、发行日期 2026-01-29、曲数 1 一致；同一封面原资产，实际解码 600×600；无已知 Spotify 同版来源，作为缺图补位。"
+      }
+    },
+    {
+      "title": "LEE HI JAPAN DEBUT ALBUM (2CD+DVD / AVCY-58620–1/B)",
+      "date": "2018-03-21",
+      "type": "album",
+      "source": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+      "catalogCount": 28,
+      "catalogCountSource": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+      "full": false,
+      "credit": "LEEHI",
+      "tracks": [
+        {
+          "title": "VIDEO feat. BOBBY (from iKON)",
+          "credit": "LEEHI feat. BOBBY",
+          "disc": 1,
+          "number": 5,
+          "url": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+          "routeId": "tb872993008655ab228f7"
+        },
+        {
+          "title": "I'M DIFFERENT feat. BOBBY (from iKON)",
+          "credit": "HI SUHYUN (LEEHI, LEE SUHYUN) feat. BOBBY",
+          "disc": 1,
+          "number": 15,
+          "url": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+          "routeId": "t46ed920f40bae6e0ca4d"
+        }
+      ],
+      "editionNote": "发行曲目明确署名该成员，按原发行曲序记录实际个人/合作演唱，不把整张发行算作个人发行。",
+      "identitySource": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+      "fullEditionLink": {
+        "artist": "leehi",
+        "routeId": "e599ad08910860848cd53",
+        "title": "LEE HI JAPAN DEBUT ALBUM (2CD+DVD / AVCY-58620–1/B)",
+        "source": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+        "catalogCount": 28
+      },
+      "routeId": "e504df0251c0f9b9d5d06"
+    },
+    {
+      "title": "LEE HI JAPAN DEBUT ALBUM (CD only / AVCY-58622)",
+      "date": "2018-03-21",
+      "type": "album",
+      "source": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+      "catalogCount": 17,
+      "catalogCountSource": "https://ygex.jp/en/leehi/discography/detail.php?id=1015644",
+      "full": false,
+      "credit": "LEEHI",
+      "tracks": [
+        {
+          "title": "VIDEO feat. BOBBY (from iKON)",
+          "credit": "LEEHI feat. BOBBY",
+          "disc": 1,
+          "number": 5,
+          "url": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+          "routeId": "t10425bc3b642c3403535"
+        },
+        {
+          "title": "I'M DIFFERENT feat. BOBBY (from iKON)",
+          "credit": "HI SUHYUN (LEEHI, LEE SUHYUN) feat. BOBBY",
+          "disc": 1,
+          "number": 15,
+          "url": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+          "routeId": "t27075a0d4b9225921366"
+        }
+      ],
+      "editionNote": "发行曲目明确署名该成员，按原发行曲序记录实际个人/合作演唱，不把整张发行算作个人发行。",
+      "identitySource": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+      "fullEditionLink": {
+        "artist": "leehi",
+        "routeId": "e41890dd30a41b8f8098f",
+        "title": "LEE HI JAPAN DEBUT ALBUM (CD only / AVCY-58622)",
+        "source": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+        "catalogCount": 17
+      },
+      "routeId": "e531ea02a0f309ec4e65e"
     }
   ],
   "routeHistory": []

@@ -74,20 +74,33 @@
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/d3/60/5fd360da-a986-9b9d-6bf7-f04e137af171/888735953262.png/600x600bb.jpg",
-        "source": "https://music.apple.com/jp/album/from-joy-with-love-the-1st-mini-album-ep/1832681753",
-        "w": 600,
-        "h": 600,
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273eef2862a30bbd8880c281956",
+        "source": "https://open.spotify.com/album/4Q7CuacC5KIxOaeStpiGDV",
+        "w": 640,
+        "h": 640,
+        "sha256": "34137ab7cf355223368755643e2eb0fd3de7b178e5dac71976c0f7471d0b643f",
         "title": "From JOY, with Love - The 1st Mini Album",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2025-08-18、总曲数 6 一致；实解码 640×640。只使用平台封面链接。"
       },
       "alternateSources": [
         "https://open.spotify.com/album/4Q7CuacC5KIxOaeStpiGDV"
       ],
       "routeId": "e15a094e075355a35a692",
       "catalogCount": 6,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1832681753&entity=song&country=jp&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1832681753&entity=song&country=jp&limit=200",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/d3/60/5fd360da-a986-9b9d-6bf7-f04e137af171/888735953262.png/600x600bb.jpg",
+          "source": "https://music.apple.com/jp/album/from-joy-with-love-the-1st-mini-album-ep/1832681753",
+          "w": 600,
+          "h": 600,
+          "title": "From JOY, with Love - The 1st Mini Album",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        }
+      ]
     },
     {
       "title": "Je T'aime",

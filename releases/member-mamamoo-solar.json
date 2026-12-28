@@ -698,9 +698,13 @@
           "disc": 1,
           "number": 4,
           "credit": "MAMAMOO",
-          "url": "https://music.apple.com/us/album/hello-solo-solar/1444996256",
+          "url": "https://music.apple.com/us/album/hello-solo-solar/1444996256?i=1444996260&uo=4",
           "routeId": "td9f0ae02e7b2aeb21af8",
-          "participationSource": "https://music.apple.com/us/album/blue-s-ep/1444996256"
+          "participationSource": "https://music.apple.com/us/album/blue-s-ep/1444996256",
+          "alternateSources": [
+            "https://music.apple.com/us/album/hello-solo-solar/1444996256"
+          ],
+          "directLinkEvidence": "同一既有已核发行ID、日期、署名、盘号曲位与曲名、版次数完全一致"
         }
       ],
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
@@ -741,9 +745,13 @@
           "disc": 1,
           "number": 4,
           "credit": "MAMAMOO",
-          "url": "https://music.apple.com/us/album/hello-solo-%EC%86%94%EB%9D%BC/1695491416",
+          "url": "https://music.apple.com/us/album/hello-solo-%EC%86%94%EB%9D%BC/1695491416?i=1695491420&uo=4",
           "routeId": "t46c5cca9cbbab6fd0959",
-          "participationSource": "https://music.apple.com/us/album/blue-s/1695491416"
+          "participationSource": "https://music.apple.com/us/album/blue-s/1695491416",
+          "alternateSources": [
+            "https://music.apple.com/us/album/hello-solo-%EC%86%94%EB%9D%BC/1695491416"
+          ],
+          "directLinkEvidence": "同一既有已核发行ID、日期、署名、盘号曲位与曲名、版次数完全一致"
         }
       ],
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
@@ -1096,7 +1104,7 @@
       "type": "single",
       "date": "2022-01-04",
       "credit": "ITZY, SOYEON, Solar & Moon Byul",
-      "source": "https://music.apple.com/us/album/1603086713",
+      "source": "https://music.apple.com/us/album/street-dance-girls-fighter-sgf-special-single/1603086713",
       "full": false,
       "tracks": [
         {
@@ -1129,6 +1137,12 @@
         "source": "https://music.apple.com/us/album/street-dance-girls-fighter-sgf-special-single/1603086713",
         "catalogCount": 3,
         "artist": "itzy"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/1603086713",
+      "sourceAliasEvidence": {
+        "originalSource": "https://music.apple.com/us/album/1603086713",
+        "canonicalSource": "https://music.apple.com/us/album/street-dance-girls-fighter-sgf-special-single/1603086713",
+        "note": "同平台同地区发行ID、发行题名、精确日期、完整曲数和原参与曲位直接歌曲ID一致；统一URL差异，保留原始出处。"
       }
     },
     {
@@ -2192,6 +2206,36 @@
       },
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=6840855364"
+    },
+    {
+      "title": "20th Anniversary Edition ‘Dark Hole’",
+      "date": "2021-12-30",
+      "type": "ep",
+      "source": "https://music.bugs.co.kr/album/4069571",
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.bugs.co.kr/album/4069571",
+      "full": false,
+      "credit": "MC MONG",
+      "tracks": [
+        {
+          "title": "Bubble Love (Feat. Solar of MAMAMOO)",
+          "credit": "MC MONG, Solar",
+          "disc": 1,
+          "number": 5,
+          "url": "https://music.bugs.co.kr/album/4069571",
+          "routeId": "t475b1d3e7dfb5266c70a"
+        }
+      ],
+      "editionNote": "发行曲目明确署名该成员，按原发行曲序记录实际个人/合作演唱，不把整张发行算作个人发行。",
+      "identitySource": "https://music.bugs.co.kr/album/4069571",
+      "fullEditionLink": {
+        "artist": "mc-mong",
+        "routeId": "e63beceadfaa5879e8bdc",
+        "title": "20th Anniversary Edition ‘Dark Hole’",
+        "source": "https://music.bugs.co.kr/album/4069571",
+        "catalogCount": 6
+      },
+      "routeId": "e8b8a6b565adc112f0fe3"
     }
   ],
   "routeHistory": []

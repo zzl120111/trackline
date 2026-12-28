@@ -1086,12 +1086,14 @@
       ],
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022e7728122bf8f07d9b04ce7a",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732e7728122bf8f07d9b04ce7a",
         "source": "https://open.spotify.com/album/7Hsohl8K1M7Gb8OFCIxB1R",
-        "w": 300,
-        "h": 300,
+        "w": 640,
+        "h": 640,
+        "sha256": "e83d2e3cfcf30939ce4cce017bc6c4bce201970ed253e521acd16185419e1746",
         "title": "Scene #2",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2020-03-26、总曲数 6 一致；实解码 640×640。只使用平台封面链接。"
       },
       "fullEditionLink": {
         "artist": "source-edition-bddd93d92227f4",
@@ -1099,7 +1101,18 @@
         "title": "Scene #2",
         "source": "https://open.spotify.com/album/7Hsohl8K1M7Gb8OFCIxB1R",
         "catalogCount": 6
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022e7728122bf8f07d9b04ce7a",
+          "source": "https://open.spotify.com/album/7Hsohl8K1M7Gb8OFCIxB1R",
+          "w": 300,
+          "h": 300,
+          "title": "Scene #2",
+          "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        }
+      ]
     },
     {
       "title": "Cut #1 (feat. Def.)",
@@ -1497,11 +1510,12 @@
       "identitySource": "https://music.apple.com/us/song/1601927881",
       "full": false,
       "fullEditionLink": {
-        "artist": "junny",
-        "routeId": "e4196dee00096db2d5f6c",
+        "artist": "source-edition-191a5b17caeeee",
+        "routeId": "e191a5b17caeeeef7d802",
+        "source": "https://open.spotify.com/album/7posuhCeCtSWbHS2BJTuIG",
         "title": "nostalgia",
-        "source": "https://music.apple.com/us/album/nostalgia-single/1601927880",
-        "catalogCount": 2
+        "catalogCount": 2,
+        "note": "同一Spotify发行ID+精确日+完整曲数，成员参与曲位与原有独立歌曲ID/曲名全部相符。完整母发行不代表该成员演唱其余曲目。"
       },
       "editionNote": "JAY B on #1 only, #2 features lullaboy. Spotify READY 2 audio tracks in exact order.",
       "routeId": "e0537c36d8d1335dadbd8",
@@ -1518,12 +1532,14 @@
       ],
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027f39417a4fec79f29bc03d36",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737f39417a4fec79f29bc03d36",
         "source": "https://open.spotify.com/album/7posuhCeCtSWbHS2BJTuIG",
-        "w": 300,
-        "h": 300,
+        "w": 640,
+        "h": 640,
+        "sha256": "62e999aa5884f2a0aead2752c5e28c74a94acc366555f5ef2ffb87ebb7c80954",
         "title": "nostalgia",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "variantLabel": "Spotify 正式数字版",
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2021-12-27、总曲数 2 一致；实解码 640×640。只使用平台封面链接。"
       },
       "alternateFullEditionEvidence": {
         "routeId": "e4196dee00096db2d5f6c",
@@ -1533,7 +1549,29 @@
         "artist": "junny",
         "sameEditionVerified": false,
         "note": "现有完整Apple版2021-12-27 2曲与既有Spotify READY参与#1证据相符，精确Apple源URL含查询参数，跨平台不冒充同ID。"
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027f39417a4fec79f29bc03d36",
+          "source": "https://open.spotify.com/album/7posuhCeCtSWbHS2BJTuIG",
+          "w": 300,
+          "h": 300,
+          "title": "nostalgia",
+          "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        }
+      ],
+      "previousFullEditionLinks": [
+        {
+          "artist": "junny",
+          "routeId": "e4196dee00096db2d5f6c",
+          "title": "nostalgia",
+          "source": "https://music.apple.com/us/album/nostalgia-single/1601927880",
+          "catalogCount": 2,
+          "sameEditionVerified": false,
+          "note": "既有异平台完整母版证据；本轮独立同源核验，不称二者同一版。"
+        }
+      ]
     },
     {
       "title": "LOVE.",
@@ -2106,32 +2144,48 @@
           "credit": "Def.",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/abandoned-love-ep/6784142995",
-          "routeId": "t37447a428c0ea5834e36"
+          "url": "https://music.apple.com/us/album/my-bad/6784142995?i=6784142996&uo=4",
+          "routeId": "t37447a428c0ea5834e36",
+          "alternateSources": [
+            "https://music.apple.com/us/album/abandoned-love-ep/6784142995"
+          ],
+          "directLinkEvidence": "Apple iTunes lookup 同发行ID、日、署名、总数、曲位、曲名及独立歌曲ID一致：6784142995"
         },
         {
           "title": "calm down",
           "credit": "Def.",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/abandoned-love-ep/6784142995",
-          "routeId": "t8be0291fe46c6a7c5b33"
+          "url": "https://music.apple.com/us/album/calm-down/6784142995?i=6784142997&uo=4",
+          "routeId": "t8be0291fe46c6a7c5b33",
+          "alternateSources": [
+            "https://music.apple.com/us/album/abandoned-love-ep/6784142995"
+          ],
+          "directLinkEvidence": "Apple iTunes lookup 同发行ID、日、署名、总数、曲位、曲名及独立歌曲ID一致：6784142995"
         },
         {
           "title": "my abandoned love",
           "credit": "Def.",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/abandoned-love-ep/6784142995",
-          "routeId": "t317a6b401cb6b5ae4714"
+          "url": "https://music.apple.com/us/album/my-abandoned-love/6784142995?i=6784142998&uo=4",
+          "routeId": "t317a6b401cb6b5ae4714",
+          "alternateSources": [
+            "https://music.apple.com/us/album/abandoned-love-ep/6784142995"
+          ],
+          "directLinkEvidence": "Apple iTunes lookup 同发行ID、日、署名、总数、曲位、曲名及独立歌曲ID一致：6784142995"
         },
         {
           "title": "not easy",
           "credit": "Def.",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/abandoned-love-ep/6784142995",
-          "routeId": "t7940b09ae11460af4803"
+          "url": "https://music.apple.com/us/album/not-easy/6784142995?i=6784143329&uo=4",
+          "routeId": "t7940b09ae11460af4803",
+          "alternateSources": [
+            "https://music.apple.com/us/album/abandoned-love-ep/6784142995"
+          ],
+          "directLinkEvidence": "Apple iTunes lookup 同发行ID、日、署名、总数、曲位、曲名及独立歌曲ID一致：6784142995"
         },
         {
           "title": "맞아(right)",
@@ -2146,8 +2200,12 @@
           "credit": "Def.",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/abandoned-love-ep/6784142995",
-          "routeId": "t3cc831ce6cc5927de1d0"
+          "url": "https://music.apple.com/us/album/you-say/6784142995?i=6784143331&uo=4",
+          "routeId": "t3cc831ce6cc5927de1d0",
+          "alternateSources": [
+            "https://music.apple.com/us/album/abandoned-love-ep/6784142995"
+          ],
+          "directLinkEvidence": "Apple iTunes lookup 同发行ID、日、署名、总数、曲位、曲名及独立歌曲ID一致：6784142995"
         }
       ],
       "typeSource": "https://www.maniadb.com/album/966303",
