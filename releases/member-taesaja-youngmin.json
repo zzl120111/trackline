@@ -58,7 +58,12 @@
           "credit": "Kim Young-min",
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=90751149",
           "routeId": "tefe904ae48333a74700d",
-          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81554588"
+          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81554588",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81554588",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "일편단심 (Inst.)",
@@ -84,7 +89,16 @@
       "editionNote": "Exact two tracks and dates verified.",
       "routeId": "e031afe634a54e6d3278b",
       "catalogCount": 2,
-      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81554588"
+      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81554588",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/081/554/588/81554588_1598598188788_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81554588",
+        "w": 600,
+        "h": 600,
+        "title": "기막힌 유산 OST Part.28 (KBS1 일일드라마)",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。"
+      }
     },
     {
       "title": "태풍의 신부 OST Part.31",

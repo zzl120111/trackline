@@ -26,7 +26,12 @@
           "number": 2,
           "disc": 1,
           "url": "https://music.bugs.co.kr/album/8011253",
-          "routeId": "tc8e407940d7d8e7ffb83"
+          "routeId": "tc8e407940d7d8e7ffb83",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/8011253",
+            "note": "Bugs同一发行明确将该曲位标记타이틀곡。"
+          }
         },
         {
           "title": "No Way",
@@ -125,7 +130,16 @@
         "name": "SM ENTERTAINMENT（企划）；Kakao Entertainment（发行）",
         "source": "https://music.bugs.co.kr/album/8011253"
       },
-      "routeId": "eb61856666344be14c1a9"
+      "routeId": "eb61856666344be14c1a9",
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/80112/8011253.jpg",
+        "source": "https://music.bugs.co.kr/album/8011253",
+        "w": 1200,
+        "h": 1200,
+        "title": "Sweet Lips",
+        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。"
+      }
     },
     {
       "title": "Tell Me Why",

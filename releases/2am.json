@@ -1163,14 +1163,25 @@
       "routeId": "e5126dd630232646c7c31",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3f/e7/50/3fe7508f-e70c-35dc-ddee-97971a52a76c/jacket_BVXX00274B00Z_550.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3f/e7/50/3fe7508f-e70c-35dc-ddee-97971a52a76c/jacket_BVXX00274B00Z_550.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/voice/1536010552",
-        "w": 74,
-        "h": 100,
-        "title": "VOICE"
+        "w": 447,
+        "h": 600,
+        "title": "VOICE",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 12,
-      "catalogCountSource": "https://www.sonymusic.co.jp/artist/2am/discography/buy/BVCL-478"
+      "catalogCountSource": "https://www.sonymusic.co.jp/artist/2am/discography/buy/BVCL-478",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3f/e7/50/3fe7508f-e70c-35dc-ddee-97971a52a76c/jacket_BVXX00274B00Z_550.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/voice/1536010552",
+          "w": 74,
+          "h": 100,
+          "title": "VOICE"
+        }
+      ]
     },
     {
       "title": "VOICE",
@@ -2624,7 +2635,16 @@
         }
       ],
       "editionNote": "Exact audio positions 11/11; Spotify 11 tracks and Bugs SM/BigHit album description matches.",
-      "routeId": "e9eae776a43cdb87c1bcc"
+      "routeId": "e9eae776a43cdb87c1bcc",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b916f3f03d4a9be56876a84e",
+        "source": "https://open.spotify.com/album/4O14c1LHIXJPWrFL93zuYS",
+        "w": 640,
+        "h": 640,
+        "title": "Saint O'clock",
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。"
+      }
     },
     {
       "title": "Saint O'Clock [Korea Special Limited CD]",

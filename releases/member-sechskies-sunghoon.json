@@ -445,6 +445,60 @@
         "title": "Hoony 03",
         "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。"
       }
+    },
+    {
+      "title": "커플",
+      "date": "2014-04-15",
+      "type": "single",
+      "source": "https://music.bugs.co.kr/album/424395",
+      "credit": "강성훈",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.bugs.co.kr/album/424395",
+      "typeSource": "https://music.bugs.co.kr/album/424395",
+      "full": true,
+      "editionNote": "Bugs真实HTTP200发行原始完整音频曲序、发行日期、语种与成员身份核实；视频附录不计入音频曲位。",
+      "tracks": [
+        {
+          "title": "커플 (feat. 낯선)",
+          "credit": "강성훈",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.bugs.co.kr/track/3464609",
+          "trackId": 3464609,
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/424395",
+            "note": "发行来源曲位明确标主打。"
+          },
+          "coverOf": {
+            "artist": "SECHSKIES",
+            "title": "커플",
+            "source": "https://music.bugs.co.kr/album/424395"
+          },
+          "routeId": "t966d2723c7c6c65eed84"
+        },
+        {
+          "title": "커플 (inst.)",
+          "credit": "강성훈",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.bugs.co.kr/track/3464610",
+          "trackId": 3464610,
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.bugs.co.kr/album/424395",
+            "note": "正式曲名标明伴奏。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.bugs.co.kr/track/3464610",
+            "note": "正式曲名标明伴奏。"
+          },
+          "routeId": "tc4c525ff23a102122d3b"
+        }
+      ],
+      "routeId": "ed2a223629bfb03755177"
     }
   ],
   "routeHistory": []

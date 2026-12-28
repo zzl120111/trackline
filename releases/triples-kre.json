@@ -100,15 +100,26 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/a3/dc/46a3dca8-df08-845f-44a5-3e35dd1d41ff/198391531415.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/a3/dc/46a3dca8-df08-845f-44a5-3e35dd1d41ff/198391531415.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/touch-single/1737938743",
-        "w": 100,
-        "h": 100,
-        "title": "Touch+"
+        "w": 600,
+        "h": 600,
+        "title": "Touch+",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "e262173bf067817240a1f",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/touch-single/1737938743?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/touch-single/1737938743?uo=4",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/a3/dc/46a3dca8-df08-845f-44a5-3e35dd1d41ff/198391531415.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/touch-single/1737938743",
+          "w": 100,
+          "h": 100,
+          "title": "Touch+"
+        }
+      ]
     }
   ],
   "routeHistory": [

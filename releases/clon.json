@@ -17,7 +17,12 @@
           "number": 1,
           "credit": "클론(CLON)",
           "url": "https://music.bugs.co.kr/album/5210?wl_ref=list_tr_07_sp",
-          "routeId": "t13ddeda042270761ca0c"
+          "routeId": "t13ddeda042270761ca0c",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/5210",
+            "note": "Bugs同一发行明确将该曲位标记타이틀곡。"
+          }
         },
         {
           "title": "나는 왜 이런걸까 (Female Vocal:김태영)",
@@ -82,7 +87,16 @@
       "editionNote": "实际公开平台原曲序；尚未核其他区域和实体。",
       "routeId": "eefd53546e89b63598e36",
       "catalogCount": 8,
-      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=5210"
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=5210",
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/52/5210.jpg",
+        "source": "https://music.bugs.co.kr/album/5210",
+        "w": 1200,
+        "h": 1193,
+        "title": "Are You Ready?",
+        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。"
+      }
     },
     {
       "title": "We Are",

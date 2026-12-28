@@ -64,14 +64,26 @@
       "editionNote": "已核 Apple Music 指定发行版曲目；非全生涯。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/90/9c/ae/909cae15-9cdd-8bfc-5578-43d4aebf93b6/KM0001752-_100_WE_100_-0918.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/90/9c/ae/909cae15-9cdd-8bfc-5578-43d4aebf93b6/KM0001752-_100_WE_100_-0918.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/we-100-ep/564095802?uo=4",
-        "w": 100,
-        "h": 74,
+        "w": 600,
+        "h": 441,
         "title": "We, 100%",
-        "note": "实际解码原版封面，仅浏览器展示缓存"
+        "note": "实际解码原版封面，仅浏览器展示缓存",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
-      "routeId": "e75275349d7179806ac11"
+      "routeId": "e75275349d7179806ac11",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/90/9c/ae/909cae15-9cdd-8bfc-5578-43d4aebf93b6/KM0001752-_100_WE_100_-0918.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/we-100-ep/564095802?uo=4",
+          "w": 100,
+          "h": 74,
+          "title": "We, 100%",
+          "note": "实际解码原版封面，仅浏览器展示缓存"
+        }
+      ]
     },
     {
       "title": "Guy Like Me",
@@ -119,14 +131,26 @@
       "editionNote": "已核 Apple Music 指定发行版曲目；非全生涯。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f0/6b/40/f06b40fa-0ad6-200b-8407-344d98533e46/COVER-_100_DS.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f0/6b/40/f06b40fa-0ad6-200b-8407-344d98533e46/COVER-_100_DS.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/guy-like-me-single/586126626?uo=4",
-        "w": 100,
-        "h": 75,
+        "w": 600,
+        "h": 447,
         "title": "Guy Like Me",
-        "note": "实际解码原版封面，仅浏览器展示缓存"
+        "note": "实际解码原版封面，仅浏览器展示缓存",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
-      "routeId": "eb3f54fb43c12510f3b09"
+      "routeId": "eb3f54fb43c12510f3b09",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f0/6b/40/f06b40fa-0ad6-200b-8407-344d98533e46/COVER-_100_DS.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/guy-like-me-single/586126626?uo=4",
+          "w": 100,
+          "h": 75,
+          "title": "Guy Like Me",
+          "note": "实际解码原版封面，仅浏览器展示缓存"
+        }
+      ]
     },
     {
       "title": "Real 100%",
@@ -439,13 +463,25 @@
       "routeId": "e8e8e97029214ce949251",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/34/22/f23422bf-7f5d-2cd1-b09d-baa9e29573f8/859753369021_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/34/22/f23422bf-7f5d-2cd1-b09d-baa9e29573f8/859753369021_cover.jpg/600x600bb.jpg",
         "title": "How to Cry",
         "source": "https://music.apple.com/us/album/how-to-cry-single/1198462862?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+      },
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/34/22/f23422bf-7f5d-2cd1-b09d-baa9e29573f8/859753369021_cover.jpg/100x100bb.jpg",
+          "title": "How to Cry",
+          "source": "https://music.apple.com/us/album/how-to-cry-single/1198462862?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "Eternal",
@@ -475,13 +511,25 @@
       "routeId": "e64f5c33a585cbf64c8ca",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/82/f8/ac/82f8ac52-7271-8bd1-6b09-13d474f35d5f/859753369151_cover.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/82/f8/ac/82f8ac52-7271-8bd1-6b09-13d474f35d5f/859753369151_cover.png/600x600bb.jpg",
         "title": "Eternal",
         "source": "https://music.apple.com/us/album/eternal-single/1198546308?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+      },
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/82/f8/ac/82f8ac52-7271-8bd1-6b09-13d474f35d5f/859753369151_cover.png/100x100bb.jpg",
+          "title": "Eternal",
+          "source": "https://music.apple.com/us/album/eternal-single/1198546308?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "Sweet Memories",
@@ -511,13 +559,25 @@
       "routeId": "ec12ce0844ff06183d753",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/9a/f1/d4/9af1d424-60b2-eb25-1d1d-b0873e7786a1/859753369199_cover.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/9a/f1/d4/9af1d424-60b2-eb25-1d1d-b0873e7786a1/859753369199_cover.png/600x600bb.jpg",
         "title": "Sweet Memories",
         "source": "https://music.apple.com/us/album/sweet-memories-single/1198547082?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+      },
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/9a/f1/d4/9af1d424-60b2-eb25-1d1d-b0873e7786a1/859753369199_cover.png/100x100bb.jpg",
+          "title": "Sweet Memories",
+          "source": "https://music.apple.com/us/album/sweet-memories-single/1198547082?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "Snow",
@@ -1305,14 +1365,26 @@
       "editionNote": "已核 Apple Music 指定发行版曲目；非全生涯。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d8/d7/57/d8d757b0-accb-b04d-76b9-5536ce13356a/cover-.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d8/d7/57/d8d757b0-accb-b04d-76b9-5536ce13356a/cover-.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/re-tro-ep/1456233622?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "RE:tro",
-        "note": "实际解码原版封面，仅浏览器展示缓存"
+        "note": "实际解码原版封面，仅浏览器展示缓存",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
-      "routeId": "ede83251322718e5be0d8"
+      "routeId": "ede83251322718e5be0d8",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d8/d7/57/d8d757b0-accb-b04d-76b9-5536ce13356a/cover-.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/re-tro-ep/1456233622?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "RE:tro",
+          "note": "实际解码原版封面，仅浏览器展示缓存"
+        }
+      ]
     },
     {
       "title": "Can't say goodbye",

@@ -88,7 +88,17 @@
       ],
       "routeId": "eeedc127b848048d61871",
       "catalogCount": 6,
-      "catalogCountSource": "https://2pm.jype.com/discography/5199sw68"
+      "catalogCountSource": "https://2pm.jype.com/discography/5199sw68",
+      "cover": {
+        "provider": "JYP Entertainment",
+        "url": "https://d1meds70430yck.cloudfront.net/artist/twopm/ee42590e69434c1481488d1865431bb2-HOTTEST%20TIME%20OF%20THE%20DAY.png",
+        "source": "https://2pm.jype.com/discography/5199sw68",
+        "title": "HOTTEST TIME OF THE DAY",
+        "w": 600,
+        "h": 600,
+        "variantLabel": "原发行封套",
+        "method": "JYP官方同名发行日期及完整6音频曲序逐项吻合，原封面实际解码600像素。版权保留仅来源引用。"
+      }
     },
     {
       "title": "2:00PM Time for Change",
@@ -200,15 +210,26 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9a/31/279a3108-72d9-a460-a3d4-8214361730ed/mzi.jmlorloh.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9a/31/279a3108-72d9-a460-a3d4-8214361730ed/mzi.jmlorloh.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/2-00pm-time-for-change/313380030",
-        "w": 100,
-        "h": 69,
-        "title": "2:00PM Time for Change"
+        "w": 600,
+        "h": 417,
+        "title": "2:00PM Time for Change",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "ecac86f678698e8bdd124",
       "catalogCount": 8,
-      "catalogCountSource": "https://music.apple.com/us/album/2-00pm-time-for-change/313380030?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/2-00pm-time-for-change/313380030?uo=4",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9a/31/279a3108-72d9-a460-a3d4-8214361730ed/mzi.jmlorloh.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/2-00pm-time-for-change/313380030",
+          "w": 100,
+          "h": 69,
+          "title": "2:00PM Time for Change"
+        }
+      ]
     },
     {
       "title": "THE BEST OF 2PM in Japan 2011-2016",
@@ -8637,6 +8658,235 @@
       ],
       "editionNote": "4/4 官方发行音轨。Sony官方FC成员封面版共用4曲，不为同音轨6种封面重复增加发行。",
       "routeId": "e5d1e9f8dd7c92bcff623"
+    },
+    {
+      "title": "僕とまた",
+      "date": "2021-09-09",
+      "type": "single",
+      "source": "https://open.spotify.com/album/2KnzdewOTAh1duDb5SIMxI",
+      "typeSource": "https://www.sonymusic.co.jp/artist/2pm/info/533028",
+      "credit": "2PM",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/2KnzdewOTAh1duDb5SIMxI",
+      "tracks": [
+        {
+          "title": "僕とまた",
+          "credit": "2PM",
+          "url": "https://open.spotify.com/track/0ZiSP6pzdxgYAmG5dzN6Qx",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.sonymusic.co.jp/artist/2pm/info/533028",
+            "note": "Sony官方确认本单曲为后续迷你专辑的主打先行公开。"
+          },
+          "routeId": "tbab4f59d281d62d5b1e2"
+        }
+      ],
+      "editionNote": "Spotify真实单独数字先行发行1曲，Sony Music官方明确2021-09-09先行发布；与9/29正式迷你专辑独立保留。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27307a5531bba9fbef3773c1fe9",
+        "source": "https://open.spotify.com/album/2KnzdewOTAh1duDb5SIMxI",
+        "title": "僕とまた",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify该独立发行原图大版实际解码。"
+      },
+      "routeId": "e5ec127afdb1d95fd638e"
+    },
+    {
+      "title": "My Color",
+      "date": "2009-12-03",
+      "type": "single",
+      "credit": "2PM",
+      "source": "https://www.melon.com/album/detail.htm?albumId=732462",
+      "typeSource": "https://www.melon.com/album/detail.htm?albumId=732462",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=732462",
+      "tracks": [
+        {
+          "title": "My Color",
+          "credit": "2PM",
+          "url": "https://music.bugs.co.kr/track/1847005",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=732462",
+            "note": "Melon官方发行曲序标注Title。"
+          },
+          "editionNote": "Bugs曲目独立条目证实同名发行和演唱署名；跨平台直接歌曲来源。",
+          "routeId": "t29c534f6036512f16244"
+        }
+      ],
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/208513"
+      ],
+      "editionNote": "Melon官方索引完整1曲、日期和团体身份；Bugs具体歌曲编号交叉核实。Melon直连406，不冒称实时200。",
+      "routeId": "e180f7f57f7de1e2d4ff0"
+    },
+    {
+      "title": "Tik Tok",
+      "date": "2010-01-12",
+      "type": "single",
+      "credit": "2PM & 윤은혜",
+      "source": "https://www.melon.com/album/detail.htm?albumId=765652",
+      "typeSource": "https://www.melon.com/album/detail.htm?albumId=765652",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=765652",
+      "tracks": [
+        {
+          "title": "Tik Tok (feat. 윤은혜)",
+          "credit": "2PM & 윤은혜",
+          "url": "https://music.bugs.co.kr/track/1896571",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=765652",
+            "note": "Melon官方发行曲序标注Title。"
+          },
+          "editionNote": "Bugs曲目独立条目证实同名发行和演唱署名；跨平台直接歌曲来源。",
+          "routeId": "t2a3da236c30d13c39009"
+        }
+      ],
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/214523"
+      ],
+      "editionNote": "Melon官方索引完整1曲、日期和团体身份；Bugs具体歌曲编号交叉核实。Melon直连406，不冒称实时200。",
+      "routeId": "e696e6f4d097e4cec730b"
+    },
+    {
+      "title": "Cabi Song",
+      "date": "2010-05-20",
+      "type": "single",
+      "credit": "少女时代 (GIRLS' GENERATION) & 2PM",
+      "source": "https://www.melon.com/album/detail.htm?albumId=897853",
+      "typeSource": "https://www.melon.com/album/detail.htm?albumId=897853",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=897853",
+      "tracks": [
+        {
+          "title": "Cabi Song",
+          "credit": "少女时代 (GIRLS' GENERATION) & 2PM",
+          "url": "https://music.bugs.co.kr/track/1996450",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=897853",
+            "note": "Melon官方发行曲序标注Title。"
+          },
+          "editionNote": "Bugs曲目独立条目证实同名发行和演唱署名；跨平台直接歌曲来源。",
+          "routeId": "t73bf86f597c9fb71f0cf"
+        }
+      ],
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/223613"
+      ],
+      "editionNote": "Melon官方索引完整1曲、日期和团体身份；Bugs具体歌曲编号交叉核实。Melon直连406，不冒称实时200。",
+      "routeId": "e8b18773b4ed4612d7abf"
+    },
+    {
+      "title": "Fly To Seoul 'Boom Boom Boom'",
+      "date": "2010-08-23",
+      "type": "single",
+      "credit": "2PM",
+      "source": "https://www.melon.com/album/detail.htm?albumId=1001457",
+      "typeSource": "https://www.melon.com/album/detail.htm?albumId=1001457",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=1001457",
+      "tracks": [
+        {
+          "title": "Fly To Seoul \"Boom Boom Boom\"",
+          "credit": "2PM",
+          "url": "https://music.bugs.co.kr/track/2061242",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=1001457",
+            "note": "Melon官方发行曲序标注Title。"
+          },
+          "editionNote": "Bugs曲目独立条目证实同名发行和演唱署名；跨平台直接歌曲来源。",
+          "routeId": "tc5c7c7d834ccb869ab07"
+        }
+      ],
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/234769"
+      ],
+      "editionNote": "Melon官方索引完整1曲、日期和团体身份；Bugs具体歌曲编号交叉核实。Melon直连406，不冒称实时200。",
+      "routeId": "e3ac848f6a158cd82577d"
+    },
+    {
+      "title": "Only You (Winter Special)",
+      "date": "2008-12-10",
+      "type": "single",
+      "credit": "2PM",
+      "source": "https://www.melon.com/album/detail.htm?albumId=438661",
+      "typeSource": "https://www.melon.com/album/detail.htm?albumId=438661",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=438661",
+      "tracks": [
+        {
+          "title": "Only You (Winter Special)",
+          "credit": "2PM",
+          "url": "https://music.bugs.co.kr/track/1668067",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=438661",
+            "note": "Melon官方发行曲序标注Title。"
+          },
+          "editionNote": "Bugs曲目独立条目证实同名发行和演唱署名；跨平台直接歌曲来源。",
+          "routeId": "t3d0d03f1d64af65701c8"
+        }
+      ],
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/172781"
+      ],
+      "editionNote": "Melon官方索引完整1曲、日期和团体身份；Bugs具体歌曲编号交叉核实。Melon直连406，不冒称实时200。",
+      "routeId": "e19545d21edce453aaddf"
+    },
+    {
+      "title": "What's Your Celebration? (너만의 짜릿한 세레모니를 보여줘!)",
+      "date": "2010-05-20",
+      "type": "single",
+      "credit": "2PM",
+      "source": "https://www.melon.com/album/detail.htm?albumId=898652",
+      "typeSource": "https://www.melon.com/album/detail.htm?albumId=898652",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=898652",
+      "tracks": [
+        {
+          "title": "What's Your Celebration? (너만의 짜릿한 세레모니를 보여줘!)",
+          "credit": "2PM",
+          "url": "https://music.bugs.co.kr/track/1996452",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=898652",
+            "note": "Melon官方发行曲序标注Title。"
+          },
+          "editionNote": "Bugs曲目独立条目证实同名发行和演唱署名；跨平台直接歌曲来源。",
+          "routeId": "t5880b74186f3616a309a"
+        }
+      ],
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/223614"
+      ],
+      "editionNote": "Melon官方索引完整1曲、日期和团体身份；Bugs具体歌曲编号交叉核实。Melon直连406，不冒称实时200。",
+      "routeId": "e7daa7c4e66582c1c2227"
     }
   ],
   "routeHistory": [

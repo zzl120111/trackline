@@ -801,7 +801,12 @@
           "title": "비나이다",
           "credit": "J-WALK",
           "url": "https://music.bugs.co.kr/album/424937",
-          "routeId": "ta58cb636ff4cccfe7da8"
+          "routeId": "ta58cb636ff4cccfe7da8",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/424937",
+            "note": "Bugs同一发行明确将该曲位标记타이틀곡。"
+          }
         },
         {
           "disc": 1,
@@ -813,7 +818,16 @@
         }
       ],
       "editionNote": "Bugs正式发行。",
-      "routeId": "e99b3852da9ccd657fea4"
+      "routeId": "e99b3852da9ccd657fea4",
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/4249/424937.jpg",
+        "source": "https://music.bugs.co.kr/album/424937",
+        "w": 1200,
+        "h": 1200,
+        "title": "비나이다",
+        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。"
+      }
     }
   ],
   "routeHistory": [

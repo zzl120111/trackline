@@ -257,7 +257,12 @@
           "number": 2,
           "credit": "듀스 (DEUX)",
           "url": "https://music.bugs.co.kr/album/5256?wl_ref=list_tr_07_ar",
-          "routeId": "tdc158a74ac652a5a7af7"
+          "routeId": "tdc158a74ac652a5a7af7",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/5256",
+            "note": "Bugs同一发行明确将该曲位标记타이틀곡。"
+          }
         },
         {
           "title": "다투고 난 뒤",
@@ -362,7 +367,16 @@
       "editionNote": "实际公开平台原曲序；尚未核其他区域和实体。",
       "routeId": "eb8d9fc40d60bdffcb40c",
       "catalogCount": 14,
-      "catalogCountSource": "https://music.bugs.co.kr/album/5256?wl_ref=list_tr_07_ar"
+      "catalogCountSource": "https://music.bugs.co.kr/album/5256?wl_ref=list_tr_07_ar",
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/52/5256.jpg",
+        "source": "https://music.bugs.co.kr/album/5256",
+        "w": 1200,
+        "h": 1181,
+        "title": "Force Deux",
+        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。"
+      }
     },
     {
       "title": "DEUX 4TH",

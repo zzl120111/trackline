@@ -277,7 +277,7 @@
     },
     {
       "title": "몽(夢)",
-      "date": "1999-10",
+      "date": "1999-09",
       "type": "album",
       "source": "https://music.bugs.co.kr/album/3444",
       "typeSource": "https://music.bugs.co.kr/album/3444",
@@ -293,7 +293,7 @@
           "routeId": "t928b1a8b51183c7033c0"
         }
       ],
-      "editionNote": "已核实指定版共10首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。",
+      "editionNote": "来源版次已核实共10曲位；此档只列本人实际1曲位。既有计数／日期差异保留于来源更正记录。",
       "routeId": "ecee9ff984ba0ab7c212e",
       "catalogCount": 10,
       "catalogCountSource": "https://music.bugs.co.kr/album/3444",
@@ -304,7 +304,23 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/34/3444.jpg",
         "w": 1200,
         "h": 1200
-      }
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-3444",
+        "routeId": "ed223bb60ea53fed812c3",
+        "title": "몽(夢)",
+        "source": "https://music.bugs.co.kr/album/3444",
+        "catalogCount": 10
+      },
+      "dateSource": "https://music.bugs.co.kr/album/3444",
+      "previousEditionDate": "1999-10",
+      "dateCorrection": {
+        "previous": "1999-10",
+        "current": "1999-09",
+        "source": "https://music.bugs.co.kr/album/3444",
+        "note": "Bugs此ID正式索引日期1999.09；Apple https://music.apple.com/us/album/%EB%AA%BD/1664647566 及 Genie https://www.genie.co.kr/detail/albumInfo?axnm=15036419 均1999-10-01，保留原1999-10及跨平台日期差异，不冒称同发行日。"
+      },
+      "previousEditionNote": "已核实指定版共10首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。"
     },
     {
       "title": "1999 Fin.K.L First Live Concert",
@@ -2113,7 +2129,16 @@
       },
       "sourceEditionAlternative": true,
       "relatedOriginalRouteId": "ecee9ff984ba0ab7c212e",
-      "relatedOriginalSource": "https://music.bugs.co.kr/album/3444"
+      "relatedOriginalSource": "https://music.bugs.co.kr/album/3444",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e2/9b/bc/e29bbc00-1fe9-6700-4eca-1d9d7345a1cf/8809912886779.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/%EB%AA%BD/1664647566?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "몽",
+        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+      }
     }
   ],
   "routeHistory": [

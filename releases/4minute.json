@@ -267,11 +267,12 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/3b/9f/033b9ff8-e732-b54c-30c5-78dd8de7fe45/cover-Hit_Your_Heart_new.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/3b/9f/033b9ff8-e732-b54c-30c5-78dd8de7fe45/cover-Hit_Your_Heart_new.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/hit-your-heart/1336750925",
-        "w": 100,
-        "h": 73,
-        "title": "Hit Your Heart"
+        "w": 600,
+        "h": 438,
+        "title": "Hit Your Heart",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "e0e830f3f8859648bdce3",
       "rights": {
@@ -282,7 +283,17 @@
         "https://music.apple.com/jp/album/hit-your-heart/1607549573"
       ],
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/us/album/hit-your-heart/1336750925?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/hit-your-heart/1336750925?uo=4",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/3b/9f/033b9ff8-e732-b54c-30c5-78dd8de7fe45/cover-Hit_Your_Heart_new.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/hit-your-heart/1336750925",
+          "w": 100,
+          "h": 73,
+          "title": "Hit Your Heart"
+        }
+      ]
     },
     {
       "title": "Volume Up",
@@ -353,15 +364,26 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/18/05/50/18055091-26c9-174e-9dad-855539888f55/cover-Volume_Up_new.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/18/05/50/18055091-26c9-174e-9dad-855539888f55/cover-Volume_Up_new.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/volume-up/1336761081",
-        "w": 100,
-        "h": 79,
-        "title": "Volume Up"
+        "w": 600,
+        "h": 475,
+        "title": "Volume Up",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "e9ca1f627a6f2f3adf91b",
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/us/album/volume-up/1336761081?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/volume-up/1336761081?uo=4",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/18/05/50/18055091-26c9-174e-9dad-855539888f55/cover-Volume_Up_new.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/volume-up/1336761081",
+          "w": 100,
+          "h": 79,
+          "title": "Volume Up"
+        }
+      ]
     },
     {
       "title": "Is It Poppin'?",

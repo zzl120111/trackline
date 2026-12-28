@@ -1244,7 +1244,12 @@
           "number": 2,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=80595838",
           "routeId": "tdec65845281104db8d7e",
-          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80036433"
+          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80036433",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80036433",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "Vari2ty",
@@ -1362,7 +1367,16 @@
       "routeId": "e2ea66f0718620532853d",
       "catalogCount": 12,
       "catalogCountSource": "https://www.maniadb.com/album/403697",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/036/433/80036433_1406005961895_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80036433",
+        "w": 600,
+        "h": 600,
+        "title": "End And.. (Repackage)",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。"
+      }
     },
     {
       "title": "Back It Up",
@@ -2791,7 +2805,16 @@
       ],
       "sourceEditionAlternative": true,
       "relatedOriginalRouteId": "e2ea66f0718620532853d",
-      "relatedOriginalSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80036433"
+      "relatedOriginalSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80036433",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d8/b1/3c/d8b13cda-93a4-eb65-7f51-9ecdc2e18912/cover_KM0015539_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/end-and-repackage/1642517665?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "End And.. (Repackage)",
+        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+      }
     }
   ],
   "routeHistory": [

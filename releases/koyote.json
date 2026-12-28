@@ -3432,15 +3432,26 @@
       "routeId": "e39b44ff1791395bde0d2",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/59/84/88/5984885a-876b-c037-5228-ff74f1572f30/2.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/59/84/88/5984885a-876b-c037-5228-ff74f1572f30/2.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/stop-love-single/972927880?uo=4",
         "title": "Stop Love",
-        "w": 100,
-        "h": 67,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "w": 600,
+        "h": 400,
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/stop-love-single/972927880?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/stop-love-single/972927880?uo=4",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/59/84/88/5984885a-876b-c037-5228-ff74f1572f30/2.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/stop-love-single/972927880?uo=4",
+          "title": "Stop Love",
+          "w": 100,
+          "h": 67,
+          "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        }
+      ]
     },
     {
       "title": "1024",

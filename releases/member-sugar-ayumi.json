@@ -249,7 +249,16 @@
         "source": "https://music.apple.com/us/album/454676278",
         "catalogCount": 11
       },
-      "routeId": "efa6161189ee42cbbfa06"
+      "routeId": "efa6161189ee42cbbfa06",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/b7/10/4eb7103f-ce31-854d-35a4-0b009861ecb9/mzi.bvdllkkl.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/vivid/454676278?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Vivid",
+        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+      }
     },
     {
       "title": "m-flo inside -WORKS BEST IV-",
@@ -281,7 +290,16 @@
         "source": "https://music.apple.com/us/album/1246199462",
         "catalogCount": 35
       },
-      "routeId": "e4507d38bc804e1b4fb6a"
+      "routeId": "e4507d38bc804e1b4fb6a",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/6f/16/54/6f16546a-661f-83f6-ace0-613087b0f98d/ANTCD-23358.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/m-flo-inside-works-best-iv/1246199462?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "m-flo inside -WORKS BEST IV-",
+        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+      }
     },
     {
       "title": "Cutie Honey",
@@ -303,12 +321,26 @@
           "genre": "欧陆舞曲／电子舞曲融入Trot旋律",
           "genreSource": "https://www.genie.co.kr/detail/albumInfo?axnm=40901532",
           "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=40901532",
-          "routeId": "t8c4a71588a377ddd7d3a"
+          "routeId": "t8c4a71588a377ddd7d3a",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=40901532",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "editionNote": "Genie官方一首数字单曲，发行说明确认Sugar成员同一身份，韩语重新演绎版本；ManiaDB亦记载相同日期及曲数。",
       "identitySource": "https://www.melon.com/artist/detail.htm?artistId=192775",
-      "routeId": "ead1f0e6bc255b7698767"
+      "routeId": "ead1f0e6bc255b7698767",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/040/901/532/40901532_1323222426787_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=40901532",
+        "w": 600,
+        "h": 600,
+        "title": "Cutie Honey",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。"
+      }
     },
     {
       "title": "잘못된 만남",
@@ -333,11 +365,25 @@
           "version": "翻唱",
           "originalArtist": "김건모",
           "originalVersionSource": "https://www.starnewskorea.com/music/2006/11/06/2006110618483370053",
-          "routeId": "t4fcf96731c1e362099b8"
+          "routeId": "t4fcf96731c1e362099b8",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=43362353",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "editionNote": "Genie官方艺人相关单曲栏明确2006-11-07一曲；独立曲页与实取发行页核实身份、日期和同一发行ID。经纪公司发稿确认翻唱。",
-      "routeId": "eab9320ef5bbb114ad11e"
+      "routeId": "eab9320ef5bbb114ad11e",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/043/362/353/43362353_1323222514149_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=43362353",
+        "w": 600,
+        "h": 600,
+        "title": "잘못된 만남",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。"
+      }
     }
   ],
   "routeHistory": []

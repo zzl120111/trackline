@@ -448,12 +448,13 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/63/77/8a637738-9f50-104b-73da-66e03985c734/cover-.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/63/77/8a637738-9f50-104b-73da-66e03985c734/cover-.jpg/600x600bb.jpg",
         "title": "A'NDY to Z - Single",
         "source": "https://music.apple.com/us/album/1447801696",
-        "w": 100,
-        "h": 100,
-        "note": "Apple官方返回封面；未核更高清版。"
+        "w": 600,
+        "h": 600,
+        "note": "Apple官方返回封面；未核更高清版。",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "editionNote": "TOP Media官方目录及Apple美国版2曲完整；未核Spotify完整发行。",
       "routeId": "e25b0cd5495acd0a54b81",
@@ -464,6 +465,17 @@
           "role": "已核演唱／演奏署名",
           "source": "https://music.apple.com/us/song/1447801700",
           "identitySource": "https://www.itopgroup.com/bbs/board.php?bo_table=andy_discography&wr_id=72"
+        }
+      ],
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/63/77/8a637738-9f50-104b-73da-66e03985c734/cover-.jpg/100x100bb.jpg",
+          "title": "A'NDY to Z - Single",
+          "source": "https://music.apple.com/us/album/1447801696",
+          "w": 100,
+          "h": 100,
+          "note": "Apple官方返回封面；未核更高清版。"
         }
       ]
     },
@@ -1025,6 +1037,15 @@
         "title": "Shinhwa 2001 1st Live Concert [First Mythology]",
         "source": "https://music.bugs.co.kr/album/1972",
         "catalogCount": 25
+      },
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/19/1972.jpg",
+        "source": "https://music.bugs.co.kr/album/1972",
+        "w": 1200,
+        "h": 1200,
+        "title": "Shinhwa 2001 1st Live Concert [First Mythology]",
+        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。"
       }
     },
     {

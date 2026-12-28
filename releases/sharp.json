@@ -269,14 +269,25 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/d8/c9/59d8c994-09ea-bb70-1896-cd3f981a4f13/8806184752900_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/d8/c9/59d8c994-09ea-bb70-1896-cd3f981a4f13/8806184752900_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/near/1680663559?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Near"
+        "w": 600,
+        "h": 597,
+        "title": "Near",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 12,
-      "catalogCountSource": "https://music.bugs.co.kr/album/5355"
+      "catalogCountSource": "https://music.bugs.co.kr/album/5355",
+      "priorCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/d8/c9/59d8c994-09ea-bb70-1896-cd3f981a4f13/8806184752900_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/near/1680663559?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Near"
+        }
+      ]
     },
     {
       "title": "The Four Letter Word Love",

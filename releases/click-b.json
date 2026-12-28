@@ -811,7 +811,7 @@
           "routeId": "tea2b86ca492d6bba0926"
         }
       ],
-      "editionNote": "已核实指定版共22首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。",
+      "editionNote": "来源版次已核实共20曲位；此档只列本人实际1曲位。既有计数／日期差异保留于来源更正记录。",
       "routeId": "e7d1dce852dbbed8f5673",
       "cover": {
         "provider": "Bugs",
@@ -821,8 +821,23 @@
         "h": 1200,
         "title": "내사랑 싸가지"
       },
-      "catalogCount": 22,
-      "catalogCountSource": "https://music.bugs.co.kr/album/8000056"
+      "catalogCount": 20,
+      "catalogCountSource": "https://music.bugs.co.kr/album/8000056",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-8000056",
+        "routeId": "e1dc0607729000dc2a725",
+        "title": "내사랑 싸가지",
+        "source": "https://music.bugs.co.kr/album/8000056",
+        "catalogCount": 20
+      },
+      "previousCatalogCount": 22,
+      "catalogCountCorrection": {
+        "previous": 22,
+        "current": 20,
+        "source": "https://music.bugs.co.kr/album/8000056",
+        "note": "同Bugs ID当下明确20首且编号连续1–20；旧22曲计数记录保留为previousCatalogCount，不冒称22曲实体版完整。"
+      },
+      "previousEditionNote": "已核实指定版共22首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。"
     },
     {
       "title": "Smile (Remake Album)",

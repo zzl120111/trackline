@@ -774,10 +774,15 @@
         {
           "title": "정말싫어!",
           "number": 5,
-          "disc": 1,
+          "disc": 2,
           "credit": "DIVA",
           "url": "https://music.bugs.co.kr/track/111509",
-          "routeId": "te951a94979d7412be994"
+          "routeId": "te951a94979d7412be994",
+          "previousDisc": 1,
+          "positionCorrection": {
+            "source": "https://music.bugs.co.kr/album/8257",
+            "note": "Bugs正式发行页CD2第5曲，CD1第5曲Spring；原稳定曲目ID不改变。"
+          }
         }
       ],
       "editionNote": "已核实指定版共18首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。",
@@ -791,6 +796,13 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/82/8257.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-8257",
+        "routeId": "ee11f3f1dfc56da887821",
+        "title": "신라의 달밤 OST",
+        "source": "https://music.bugs.co.kr/album/8257",
+        "catalogCount": 18
       }
     },
     {
