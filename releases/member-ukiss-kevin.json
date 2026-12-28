@@ -13,12 +13,12 @@
       "typeSource": "https://bluebirdsnest.avex.jp/album/detail/2406/",
       "identitySource": "https://music.apple.com/us/album/u-kiss-solo-unit-album/1208435416",
       "full": false,
-      "editionNote": "Spotify READY 15/15；与原团体发行曲序对应，仅收录实际个人或合作署名曲位，不将团体整张发行算作个人专辑。第12首标题明确JUN version，非普通全团录音。",
+      "editionNote": "Spotify READY 15/15；与原团体发行曲序对应，仅收录实际个人或合作署名曲位，不将团体整张发行算作个人专辑。第12首标题明确JUN version，非普通全团录音。 Spotify同发行ID及全曲位本轮核实，原异平台母版另保留。",
       "fullEditionLink": {
-        "artist": "ukiss",
-        "routeId": "e0c8230ca2f5e705de0dd",
+        "artist": "source-edition-b416b220ec1503",
+        "routeId": "ef3d93d6c55e648826ad3",
         "title": "U-KISS solo&unit ALBUM",
-        "source": "https://music.apple.com/us/album/u-kiss-solo-unit-album/1208435416",
+        "source": "https://open.spotify.com/album/4hXzerWbH8neY7UkYxfTMD",
         "catalogCount": 15
       },
       "alternateSources": [
@@ -53,6 +53,15 @@
         "w": 640,
         "h": 640,
         "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "ukiss",
+        "routeId": "e0c8230ca2f5e705de0dd",
+        "title": "U-KISS solo&unit ALBUM",
+        "source": "https://music.apple.com/us/album/u-kiss-solo-unit-album/1208435416",
+        "catalogCount": 15,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据，Spotify独立目录已核，不冒称二者同一平台版。"
       }
     },
     {
@@ -511,13 +520,24 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021b27b7abd03f5e7c1efae194",
-        "title": "KPOP (Original Broadway Cast Recording)",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731b27b7abd03f5e7c1efae194",
         "source": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
-      }
+        "w": 640,
+        "h": 640,
+        "title": "KPOP (Original Broadway Cast Recording)",
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021b27b7abd03f5e7c1efae194",
+          "title": "KPOP (Original Broadway Cast Recording)",
+          "source": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+          "w": 300,
+          "h": 300,
+          "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        }
+      ]
     },
     {
       "title": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
@@ -562,13 +582,24 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024dcb6c5df15cf74596ab25a4",
-        "title": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
         "source": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
-      }
+        "w": 640,
+        "h": 640,
+        "title": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024dcb6c5df15cf74596ab25a4",
+          "title": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+          "source": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9",
+          "w": 300,
+          "h": 300,
+          "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        }
+      ]
     }
   ],
   "routeHistory": []

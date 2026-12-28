@@ -1523,12 +1523,12 @@
       "routeId": "e67b939cd070bf1ead2fa",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02201ddfdb68a1840da5729d26",
+        "url": "https://i.scdn.co/image/ab67616d0000b273201ddfdb68a1840da5729d26",
         "source": "https://open.spotify.com/album/2lpaVjkH5T1qyLVsOgFlz5",
+        "w": 640,
+        "h": 640,
         "title": "Kokoro [First Edition (Kyu-Jong Version)]",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/2lpaVjkH5T1qyLVsOgFlz5",
@@ -1539,7 +1539,18 @@
         "title": "Kokoro [First Edition (Kyu-Jong Version)]",
         "catalogCount": 6,
         "source": "https://open.spotify.com/album/2lpaVjkH5T1qyLVsOgFlz5"
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02201ddfdb68a1840da5729d26",
+          "source": "https://open.spotify.com/album/2lpaVjkH5T1qyLVsOgFlz5",
+          "title": "Kokoro [First Edition (Kyu-Jong Version)]",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "SS501 Collection",
@@ -1566,12 +1577,12 @@
       "routeId": "eeb9ea15d3fc185ba374f",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028ca7d6e4703f53b72f55349a",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738ca7d6e4703f53b72f55349a",
         "source": "https://open.spotify.com/album/2tQzhjCn57QSOnjE2ufegl",
+        "w": 640,
+        "h": 640,
         "title": "SS501 Collection",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 3,
       "catalogCountSource": "https://open.spotify.com/album/2tQzhjCn57QSOnjE2ufegl",
@@ -1582,7 +1593,18 @@
         "title": "SS501 Collection",
         "catalogCount": 3,
         "source": "https://open.spotify.com/album/2tQzhjCn57QSOnjE2ufegl"
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028ca7d6e4703f53b72f55349a",
+          "source": "https://open.spotify.com/album/2tQzhjCn57QSOnjE2ufegl",
+          "title": "SS501 Collection",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     }
   ],
   "routeHistory": []

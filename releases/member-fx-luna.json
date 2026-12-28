@@ -7,7 +7,7 @@
       "type": "single-album",
       "date": "2009-11-09",
       "credit": "f(x)",
-      "source": "https://music.apple.com/us/album/chu-the-1st-single-single/1077728802",
+      "source": "https://music.apple.com/us/album/chu-the-1st-single-single/1077728802?uo=4",
       "catalogCount": 3,
       "catalogCountSource": "https://music.apple.com/us/album/chu-the-1st-single-single/1077728802",
       "typeSource": "https://music.apple.com/us/album/chu-the-1st-single-single/1077728802",
@@ -40,6 +40,28 @@
         "title": "Chu~♡ - The 1st Single",
         "source": "https://music.apple.com/us/album/chu-the-1st-single-single/1077728802?uo=4",
         "catalogCount": 3
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/chu-the-1st-single-single/1077728802",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "albumId": "1077728802",
+        "date": "2009-11-09",
+        "catalogCount": 3,
+        "priorSource": "https://music.apple.com/us/album/chu-the-1st-single-single/1077728802",
+        "canonicalSource": "https://music.apple.com/us/album/chu-the-1st-single-single/1077728802?uo=4",
+        "positionMatches": 1,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 3,
+            "trackId": "1077728808",
+            "oldTitle": "You Are My Destiny (Sung By f[Luna+Krystal])",
+            "oldCredit": "Luna & Krystal",
+            "motherCredit": "f(x)",
+            "motherUrl": "https://music.apple.com/us/album/you-are-my-destiny-sung-by-f-luna-krystal/1077728802?i=1077728808&uo=4"
+          }
+        ],
+        "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
       }
     },
     {
@@ -56,12 +78,12 @@
       "typeSource": "https://www.youtube.com/watch?v=dMuEjtSYh9Y",
       "identitySource": "https://www.youtube.com/watch?v=dMuEjtSYh9Y",
       "full": false,
-      "editionNote": "SM提供的发行署名明确第4曲仅Amber/Luna/Krystal表演。Spotify READY 6/6，与既有Apple母版曲序一致。个人页只列该曲位；非个人EP。",
+      "editionNote": "SM提供的发行署名明确第4曲仅Amber/Luna/Krystal表演。Spotify READY 6/6，与既有Apple母版曲序一致。个人页只列该曲位；非个人EP。 Spotify同发行ID及全曲位本轮核实，原异平台母版另保留。",
       "fullEditionLink": {
-        "artist": "fx",
-        "routeId": "e4c7a699eb6eec4f057cb",
-        "title": "Electric Shock - EP",
-        "source": "https://music.apple.com/us/album/electric-shock-ep/854917461",
+        "artist": "source-edition-968487418449a7",
+        "routeId": "ed38db5729d19d7bff48f",
+        "title": "Electric Shock - The 2nd Mini Album",
+        "source": "https://open.spotify.com/album/7LVMjDwcyhVhDTHddKPjIs",
         "catalogCount": 6
       },
       "routeId": "e5d9984abadff957b1db6",
@@ -84,6 +106,15 @@
         "h": 640,
         "title": "Electric Shock - The 2nd Mini Album",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+      },
+      "alternateFullEditionEvidence": {
+        "artist": "fx",
+        "routeId": "e4c7a699eb6eec4f057cb",
+        "title": "Electric Shock - EP",
+        "source": "https://music.apple.com/us/album/electric-shock-ep/854917461",
+        "catalogCount": 6,
+        "sameEditionVerified": false,
+        "note": "既有异平台完整母版证据，Spotify独立目录已核，不冒称二者同一平台版。"
       }
     },
     {
@@ -1371,13 +1402,24 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021b27b7abd03f5e7c1efae194",
-        "title": "KPOP (Original Broadway Cast Recording)",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731b27b7abd03f5e7c1efae194",
         "source": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
-      }
+        "w": 640,
+        "h": 640,
+        "title": "KPOP (Original Broadway Cast Recording)",
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021b27b7abd03f5e7c1efae194",
+          "title": "KPOP (Original Broadway Cast Recording)",
+          "source": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+          "w": 300,
+          "h": 300,
+          "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        }
+      ]
     },
     {
       "title": "Heartbeat (feat. Ferry Corsten & Kago Pengchi)",

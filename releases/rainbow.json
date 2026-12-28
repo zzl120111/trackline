@@ -1826,15 +1826,26 @@
       "routeId": "e049a80510d1facbc94ac",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275d664a82b168ed06e4d4910",
+        "url": "https://i.scdn.co/image/ab67616d0000b27375d664a82b168ed06e4d4910",
         "source": "https://open.spotify.com/album/0fg7lYqzREtvKqU1mzmqUp",
+        "w": 640,
+        "h": 640,
         "title": "RAINBOW 4th Mini Album 'Prism'",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://open.spotify.com/album/0fg7lYqzREtvKqU1mzmqUp"
+      "catalogCountSource": "https://open.spotify.com/album/0fg7lYqzREtvKqU1mzmqUp",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275d664a82b168ed06e4d4910",
+          "source": "https://open.spotify.com/album/0fg7lYqzREtvKqU1mzmqUp",
+          "title": "RAINBOW 4th Mini Album 'Prism'",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Over the Rainbow",

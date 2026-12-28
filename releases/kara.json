@@ -763,7 +763,7 @@
       "date": "2010-01-21",
       "type": "live",
       "credit": "Suh Young Eun, KARA, Zitten & Ebonyhill",
-      "source": "https://music.apple.com/us/album/mbc-%EC%9D%8C%EC%95%85%EC%97%AC%ED%96%89-%EB%9D%BC%EB%9D%BC%EB%9D%BC-vol-7-live-version-ep/1710498044",
+      "source": "https://music.apple.com/us/album/1710498044",
       "identitySource": "https://music.apple.com/us/album/mbc-%EC%9D%8C%EC%95%85%EC%97%AC%ED%96%89-%EB%9D%BC%EB%9D%BC%EB%9D%BC-vol-7-live-version-ep/1710498044",
       "dateSource": "https://music.apple.com/us/album/mbc-%EC%9D%8C%EC%95%85%EC%97%AC%ED%96%89-%EB%9D%BC%EB%9D%BC%EB%9D%BC-vol-7-live-version-ep/1710498044",
       "typeSource": "https://music.apple.com/us/album/mbc-%EC%9D%8C%EC%95%85%EC%97%AC%ED%96%89-%EB%9D%BC%EB%9D%BC%EB%9D%BC-vol-7-live-version-ep/1710498044",
@@ -792,7 +792,29 @@
           "genreScope": "platform-category",
           "routeId": "t359c0cbc3666fb867b1f"
         }
-      ]
+      ],
+      "previousEditionSource": "https://music.apple.com/us/album/mbc-%EC%9D%8C%EC%95%85%EC%97%AC%ED%96%89-%EB%9D%BC%EB%9D%BC%EB%9D%BC-vol-7-live-version-ep/1710498044",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "albumId": "1710498044",
+        "date": "2010-01-21",
+        "catalogCount": 4,
+        "priorSource": "https://music.apple.com/us/album/mbc-%EC%9D%8C%EC%95%85%EC%97%AC%ED%96%89-%EB%9D%BC%EB%9D%BC%EB%9D%BC-vol-7-live-version-ep/1710498044",
+        "canonicalSource": "https://music.apple.com/us/album/1710498044",
+        "positionMatches": 1,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 2,
+            "trackId": "1710498126",
+            "oldTitle": "길",
+            "oldCredit": "KARA",
+            "motherCredit": "KARA",
+            "motherUrl": "https://music.apple.com/us/song/1710498126"
+          }
+        ],
+        "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
+      }
     },
     {
       "title": "Lupin",
@@ -6079,6 +6101,14 @@
             "code": "remix",
             "source": "https://www.universal-music.co.jp/kara/products/uice-9021/",
             "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/kara/products/uice-9021/",
+            "note": "既有已核对来源的正式曲位名称明确标注该语言版本；未重新抓取本日已核目录，不据此断言没有其他语言。"
           }
         },
         {
@@ -6364,7 +6394,15 @@
           "number": 2,
           "disc": 1,
           "url": "https://www.universal-music.co.jp/kara/products/uice-9117/",
-          "routeId": "t556bd263d2f69a8565c0"
+          "routeId": "t556bd263d2f69a8565c0",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/kara/products/uice-9117/",
+            "note": "既有已核对来源的正式曲位名称明确标注该语言版本；未重新抓取本日已核目录，不据此断言没有其他语言。"
+          }
         },
         {
           "title": "Hello",
@@ -6380,7 +6418,15 @@
           "number": 4,
           "disc": 1,
           "url": "https://www.universal-music.co.jp/kara/products/uice-9117/",
-          "routeId": "t89aa433ac706beda4d25"
+          "routeId": "t89aa433ac706beda4d25",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.universal-music.co.jp/kara/products/uice-9117/",
+            "note": "既有已核对来源的正式曲位名称明确标注该语言版本；未重新抓取本日已核目录，不据此断言没有其他语言。"
+          }
         }
       ],
       "editionNote": "日本实体四轨，六款封面版本同曲序；8月来日版蓝光只含影像。；环球日本官方UI CE-9117，详列CD 4轨",

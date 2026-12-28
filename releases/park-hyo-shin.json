@@ -739,7 +739,7 @@
       "date": "2004-04-30",
       "type": "album",
       "country": "US",
-      "source": "https://music.apple.com/us/album/the-4th-episode/1662298916?uo=4",
+      "source": "https://music.apple.com/us/album/1662298916",
       "catalogCountSource": "https://music.apple.com/us/album/the-4th-episode/1662298916?uo=4",
       "catalogCount": 14,
       "full": false,
@@ -776,6 +776,28 @@
         "title": "The 4th Episode",
         "source": "https://music.apple.com/us/album/1662298916",
         "catalogCount": 14
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/the-4th-episode/1662298916?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "albumId": "1662298916",
+        "date": "2004-04-30",
+        "catalogCount": 14,
+        "priorSource": "https://music.apple.com/us/album/the-4th-episode/1662298916?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1662298916",
+        "positionMatches": 1,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 5,
+            "trackId": "1662298921",
+            "oldTitle": "무제",
+            "oldCredit": "KIM BUMSOO & Park Hyo Shin",
+            "motherCredit": "KIM BUMSOO & Park Hyo Shin",
+            "motherUrl": "https://music.apple.com/us/song/1662298921"
+          }
+        ],
+        "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
       }
     },
     {
@@ -783,7 +805,7 @@
       "type": "ost",
       "date": "2004-09-23",
       "credit": "Park Hyo Shin, Kim Hyung Suk, Sung Si Kyung & Johan Kim",
-      "source": "https://music.apple.com/us/album/%EC%9A%B0%EB%A6%AC%ED%98%95-original-motion-picture-soundtrack/1544929530?uo=4",
+      "source": "https://music.apple.com/us/album/1544929530",
       "full": false,
       "tracks": [
         {
@@ -821,6 +843,28 @@
         "title": "우리형 (Original Motion Picture Soundtrack)",
         "source": "https://music.apple.com/us/album/1544929530",
         "catalogCount": 20
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/%EC%9A%B0%EB%A6%AC%ED%98%95-original-motion-picture-soundtrack/1544929530?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "albumId": "1544929530",
+        "date": "2004-09-23",
+        "catalogCount": 20,
+        "priorSource": "https://music.apple.com/us/album/%EC%9A%B0%EB%A6%AC%ED%98%95-original-motion-picture-soundtrack/1544929530?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1544929530",
+        "positionMatches": 1,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 1,
+            "trackId": "1544929532",
+            "oldTitle": "다시 만난다면",
+            "oldCredit": "Park Hyo Shin",
+            "motherCredit": "Park Hyo Shin",
+            "motherUrl": "https://music.apple.com/us/song/1544929532"
+          }
+        ],
+        "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
       }
     },
     {
@@ -2465,6 +2509,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/winter-ahead-instrumental/1782520273?i=1782520278&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/winter-ahead-instrumental/1782520273?i=1782520278&uo=4",
+            "note": "本次实时核实精确平台录音ID及其正式名称：明确标注伴奏版。"
           }
         },
         {
@@ -2676,19 +2725,30 @@
       "routeId": "efa7a62be73f8d07416e0",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a06d8be0084b10c40291c6cd",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a06d8be0084b10c40291c6cd",
         "source": "https://open.spotify.com/album/7droYw9f5Gby9pgjzGH8yh",
+        "w": 640,
+        "h": 640,
         "title": "A & E",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "rights": {
         "name": "℗ 2026 HERBIGHARO under licence to Genie Music Corporation",
         "source": "https://music.apple.com/us/album/a-e/1890117396?uo=4"
       },
       "catalogCount": 7,
-      "catalogCountSource": "https://open.spotify.com/embed/album/7droYw9f5Gby9pgjzGH8yh"
+      "catalogCountSource": "https://open.spotify.com/embed/album/7droYw9f5Gby9pgjzGH8yh",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a06d8be0084b10c40291c6cd",
+          "source": "https://open.spotify.com/album/7droYw9f5Gby9pgjzGH8yh",
+          "title": "A & E",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     }
   ],
   "routeHistory": []

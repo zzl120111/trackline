@@ -334,7 +334,12 @@
           "alternateSources": [
             "https://plave-official.jp/Discography/e3487fa22b99",
             "https://music.apple.com/us/album/asterum-134-1-ep/1732393368?uo=4"
-          ]
+          ],
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4096575",
+            "note": "发行方公开专辑资料的确切曲位及定位，核对发行日、署名、完整曲数。"
+          }
         },
         {
           "title": "Virtual Idol",
@@ -574,7 +579,12 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/2sDcIrosoXqiGv1D5OQUvF",
-          "routeId": "t4daf24724bb5bd101929"
+          "routeId": "t4daf24724bb5bd101929",
+          "trackRole": {
+            "code": "title",
+            "source": "https://en.ygselect.com/en/board/focus/read.html?board_no=20&no=510616",
+            "note": "发行方公开专辑资料的确切曲位及定位，核对发行日、署名、完整曲数。"
+          }
         },
         {
           "title": "RIZZ",
@@ -683,7 +693,18 @@
       "additionalSource": "https://plave-official.jp/Discography/36e0bd2d3ede",
       "routeId": "ed79df9f8869107a6c128",
       "catalogCount": 3,
-      "catalogCountSource": "https://plave-official.jp/Discography/36e0bd2d3ede"
+      "catalogCountSource": "https://plave-official.jp/Discography/36e0bd2d3ede",
+      "cover": {
+        "provider": "PLAVE Japan official",
+        "url": "https://image.weversejapan.com/official/live/plave/contents/Discography/a722049d9da047bfa1068245e06bfbb1.jpg",
+        "w": 8534,
+        "h": 8534,
+        "source": "https://plave-official.jp/Discography/36e0bd2d3ede",
+        "title": "かくれんぼ (Hide and Seek)",
+        "note": "发行方官方原图，实际解码验证；版权保留，网页显示引用。",
+        "variantLabel": "官网发行封面",
+        "sha256": "22708dc9a9719f742d5fe3681a422b464449ece4b210ee2b9b0678738e24a2c2"
+      }
     },
     {
       "title": "かくれんぼ (Hide and Seek) - Korean Ver.",
@@ -750,7 +771,15 @@
           "number": 2,
           "url": "https://open.spotify.com/track/3gDP2NEKXvjr43YDpvgmcH",
           "routeId": "tab1068e7e6dd8ab33032",
-          "trackSource": "https://open.spotify.com/album/1GhUgiGQRteSFrdB8DvXDJ"
+          "trackSource": "https://open.spotify.com/album/1GhUgiGQRteSFrdB8DvXDJ",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/3gDP2NEKXvjr43YDpvgmcH",
+            "note": "既有已核对来源的正式曲位名称明确标注该语言版本；未重新抓取本日已核目录，不据此断言没有其他语言。"
+          }
         },
         {
           "title": "Bongsoong-a",

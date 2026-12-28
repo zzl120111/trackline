@@ -742,22 +742,33 @@
       "routeId": "e5b4e50e865d4d1c682c6",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0267b36f7a497b66b3a8380f03",
+        "url": "https://i.scdn.co/image/ab67616d0000b27367b36f7a497b66b3a8380f03",
         "source": "https://open.spotify.com/album/7cEeYqp2ltesGDkU2niTtL",
+        "w": 640,
+        "h": 640,
         "title": "Psy 3",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 15,
-      "catalogCountSource": "https://open.spotify.com/embed/album/7cEeYqp2ltesGDkU2niTtL"
+      "catalogCountSource": "https://open.spotify.com/embed/album/7cEeYqp2ltesGDkU2niTtL",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0267b36f7a497b66b3a8380f03",
+          "source": "https://open.spotify.com/album/7cEeYqp2ltesGDkU2niTtL",
+          "title": "Psy 3",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Home Run",
       "date": "2003-05-03",
       "type": "album",
       "country": "US",
-      "source": "https://music.apple.com/us/album/home-run/1678912833?uo=4",
+      "source": "https://music.apple.com/us/album/1678912833",
       "catalogCountSource": "https://music.apple.com/us/album/home-run/1678912833?uo=4",
       "catalogCount": 8,
       "full": false,
@@ -793,6 +804,28 @@
         "title": "Home Run",
         "source": "https://music.apple.com/us/album/1678912833",
         "catalogCount": 8
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/home-run/1678912833?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "albumId": "1678912833",
+        "date": "2003-05-03",
+        "catalogCount": 8,
+        "priorSource": "https://music.apple.com/us/album/home-run/1678912833?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1678912833",
+        "positionMatches": 1,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 5,
+            "trackId": "1678913253",
+            "oldTitle": "홈런",
+            "oldCredit": "PSY",
+            "motherCredit": "PSY",
+            "motherUrl": "https://music.apple.com/us/song/1678913253"
+          }
+        ],
+        "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
       }
     },
     {
@@ -985,15 +1018,26 @@
       "routeId": "e543bdb9e46ab01a4275f",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022b5ae5165affdcabe28335be",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732b5ae5165affdcabe28335be",
         "source": "https://open.spotify.com/album/2xdJzg2ig5qzKFxZOR3CLa",
+        "w": 640,
+        "h": 640,
         "title": "REMAKE & MIX No. 18",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 16,
-      "catalogCountSource": "https://open.spotify.com/embed/album/2xdJzg2ig5qzKFxZOR3CLa"
+      "catalogCountSource": "https://open.spotify.com/embed/album/2xdJzg2ig5qzKFxZOR3CLa",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022b5ae5165affdcabe28335be",
+          "source": "https://open.spotify.com/album/2xdJzg2ig5qzKFxZOR3CLa",
+          "title": "REMAKE & MIX No. 18",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Psy From The Psycho World",
@@ -1372,15 +1416,26 @@
       "routeId": "ea79358d76454e4049b61",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021c39964ecb5b15fb7be5b78b",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731c39964ecb5b15fb7be5b78b",
         "source": "https://open.spotify.com/album/2ZhAZPjsWtCJ6ZDgtl6E63",
+        "w": 640,
+        "h": 640,
         "title": "싸집",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 14,
-      "catalogCountSource": "https://open.spotify.com/embed/album/2ZhAZPjsWtCJ6ZDgtl6E63"
+      "catalogCountSource": "https://open.spotify.com/embed/album/2ZhAZPjsWtCJ6ZDgtl6E63",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021c39964ecb5b15fb7be5b78b",
+          "source": "https://open.spotify.com/album/2ZhAZPjsWtCJ6ZDgtl6E63",
+          "title": "싸집",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "2006 올나잇스탠드 (Live)",
@@ -1745,15 +1800,26 @@
       "routeId": "e1d4fd7eef7ecdcd6d28c",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02faffca53c15ad4982d462d33",
+        "url": "https://i.scdn.co/image/ab67616d0000b273faffca53c15ad4982d462d33",
         "source": "https://open.spotify.com/album/6jYrnuvdOVxQjl0J2QBWRm",
+        "w": 600,
+        "h": 600,
         "title": "Psyfive",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 12,
-      "catalogCountSource": "https://open.spotify.com/embed/album/6jYrnuvdOVxQjl0J2QBWRm"
+      "catalogCountSource": "https://open.spotify.com/embed/album/6jYrnuvdOVxQjl0J2QBWRm",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02faffca53c15ad4982d462d33",
+          "source": "https://open.spotify.com/album/6jYrnuvdOVxQjl0J2QBWRm",
+          "title": "Psyfive",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Psyfive",
@@ -2031,15 +2097,26 @@
       "routeId": "ea061244188c3487e707f",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026cfc57e5358c5e39e79bccbd",
+        "url": "https://i.scdn.co/image/ab67616d0000b2736cfc57e5358c5e39e79bccbd",
         "source": "https://open.spotify.com/album/0ZjxizLeMyFEjR27JIvD99",
+        "w": 640,
+        "h": 640,
         "title": "Gangnam Style (강남스타일)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/embed/album/0ZjxizLeMyFEjR27JIvD99"
+      "catalogCountSource": "https://open.spotify.com/embed/album/0ZjxizLeMyFEjR27JIvD99",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026cfc57e5358c5e39e79bccbd",
+          "source": "https://open.spotify.com/album/0ZjxizLeMyFEjR27JIvD99",
+          "title": "Gangnam Style (강남스타일)",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "PSY SIX RULES, Pt. 1",
@@ -2120,15 +2197,26 @@
       "routeId": "e072b132fab407308461b",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028cacbdd7305b0651b4c0fec4",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738cacbdd7305b0651b4c0fec4",
         "source": "https://open.spotify.com/album/0Nq7k5hqml23K1VlrEnLNR",
+        "w": 640,
+        "h": 640,
         "title": "PSY SIX RULES, Pt. 1",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://open.spotify.com/embed/album/0Nq7k5hqml23K1VlrEnLNR"
+      "catalogCountSource": "https://open.spotify.com/embed/album/0Nq7k5hqml23K1VlrEnLNR",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028cacbdd7305b0651b4c0fec4",
+          "source": "https://open.spotify.com/album/0Nq7k5hqml23K1VlrEnLNR",
+          "title": "PSY SIX RULES, Pt. 1",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Gangnam Style (Remix Style)",
@@ -2280,15 +2368,26 @@
       "routeId": "ed24eb0f2dd04632c7b53",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028201b7723ec22be5aad9197d",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738201b7723ec22be5aad9197d",
         "source": "https://open.spotify.com/album/3V9e90jaA4vyV7dkO8dwND",
+        "w": 640,
+        "h": 640,
         "title": "Gangnam Style (강남스타일)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 4,
-      "catalogCountSource": "https://open.spotify.com/embed/album/3V9e90jaA4vyV7dkO8dwND"
+      "catalogCountSource": "https://open.spotify.com/embed/album/3V9e90jaA4vyV7dkO8dwND",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028201b7723ec22be5aad9197d",
+          "source": "https://open.spotify.com/album/3V9e90jaA4vyV7dkO8dwND",
+          "title": "Gangnam Style (강남스타일)",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Gentleman",
@@ -2340,15 +2439,26 @@
       "routeId": "e93dd72af03aab3eeac26",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c30bbe56e4355195f3255c2f",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c30bbe56e4355195f3255c2f",
         "source": "https://open.spotify.com/album/1LZ6fdYr5t1xfCKhrHgTLb",
+        "w": 640,
+        "h": 640,
         "title": "Hangover",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/embed/album/1LZ6fdYr5t1xfCKhrHgTLb"
+      "catalogCountSource": "https://open.spotify.com/embed/album/1LZ6fdYr5t1xfCKhrHgTLb",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c30bbe56e4355195f3255c2f",
+          "source": "https://open.spotify.com/album/1LZ6fdYr5t1xfCKhrHgTLb",
+          "title": "Hangover",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Hangover (feat. Snoop Dogg)",
@@ -2606,15 +2716,26 @@
       "routeId": "ed253f569f41e14791f75",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e76e23b5d422364e5c37063a",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e76e23b5d422364e5c37063a",
         "source": "https://open.spotify.com/album/5AtBwO35tOSWvxS4nFWHAi",
+        "w": 640,
+        "h": 640,
         "title": "PSY 8th 4X2=8",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 10,
-      "catalogCountSource": "https://open.spotify.com/embed/album/5AtBwO35tOSWvxS4nFWHAi"
+      "catalogCountSource": "https://open.spotify.com/embed/album/5AtBwO35tOSWvxS4nFWHAi",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e76e23b5d422364e5c37063a",
+          "source": "https://open.spotify.com/album/5AtBwO35tOSWvxS4nFWHAi",
+          "title": "PSY 8th 4X2=8",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Fantastic Duo 2 Part.4 '예술이야'",
@@ -2640,15 +2761,26 @@
       "routeId": "e8f0c425cdc90de8ac0a1",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023f92600aa3c7f9b613975dca",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733f92600aa3c7f9b613975dca",
         "source": "https://open.spotify.com/album/2HFB2rqa1X5tVthsb9y15K",
+        "w": 640,
+        "h": 640,
         "title": "Fantastic Duo 2 Part.4 '예술이야'",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/embed/album/2HFB2rqa1X5tVthsb9y15K"
+      "catalogCountSource": "https://open.spotify.com/embed/album/2HFB2rqa1X5tVthsb9y15K",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023f92600aa3c7f9b613975dca",
+          "source": "https://open.spotify.com/album/2HFB2rqa1X5tVthsb9y15K",
+          "title": "Fantastic Duo 2 Part.4 '예술이야'",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Fantastic Duo 2 Part.4 '예술이야' - Single (Original Soundtrack)",
@@ -2833,15 +2965,26 @@
       "routeId": "e3533c30344fc6defed79",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c136b1689ace30fc1af533b8",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c136b1689ace30fc1af533b8",
         "source": "https://open.spotify.com/album/0v13JjUm4NhojGCuGmxldQ",
+        "w": 640,
+        "h": 640,
         "title": "PSY 9th",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 12,
-      "catalogCountSource": "https://open.spotify.com/embed/album/0v13JjUm4NhojGCuGmxldQ"
+      "catalogCountSource": "https://open.spotify.com/embed/album/0v13JjUm4NhojGCuGmxldQ",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c136b1689ace30fc1af533b8",
+          "source": "https://open.spotify.com/album/0v13JjUm4NhojGCuGmxldQ",
+          "title": "PSY 9th",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     }
   ],
   "routeHistory": [

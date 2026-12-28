@@ -154,7 +154,7 @@
       "date": "2006-05-30",
       "type": "single",
       "credit": "ZoPD, Brown Eyed Girls, GAIN & COOL",
-      "source": "https://music.apple.com/us/album/hold-the-line-single/1654479753",
+      "source": "https://music.apple.com/us/album/1654479753",
       "identitySource": "https://music.apple.com/us/album/hold-the-line-single/1654479753",
       "dateSource": "https://music.apple.com/us/album/hold-the-line-single/1654479753",
       "typeSource": "https://music.apple.com/us/album/hold-the-line-single/1654479753",
@@ -167,7 +167,7 @@
         "artist": "source-edition-apple-1654479753",
         "routeId": "e2ce51d8c1c735b04e87a",
         "title": "HOLD THE LINE - Single",
-        "source": "https://music.apple.com/us/album/hold-the-line-single/1654479753",
+        "source": "https://music.apple.com/us/album/1654479753",
         "catalogCount": 3
       },
       "routeId": "e8de62b8530e6cde2bbed",
@@ -192,6 +192,28 @@
         "w": 600,
         "h": 600,
         "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/hold-the-line-single/1654479753",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "albumId": "1654479753",
+        "date": "2006-05-30",
+        "catalogCount": 3,
+        "priorSource": "https://music.apple.com/us/album/hold-the-line-single/1654479753",
+        "canonicalSource": "https://music.apple.com/us/album/1654479753",
+        "positionMatches": 1,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 1,
+            "trackId": "1654479754",
+            "oldTitle": "Hold the line",
+            "oldCredit": "ZoPD & Brown Eyed Girls",
+            "motherCredit": "ZoPD & Brown Eyed Girls",
+            "motherUrl": "https://music.apple.com/us/song/1654479754"
+          }
+        ],
+        "note": "既有完整同一Apple美国区发行ID，题名、发布日期、母版3曲、实际第1曲ID与署名完全吻合；规范化原来源URL，保留旧证据，不冒称本轮新抓取。"
       }
     },
     {
@@ -375,7 +397,7 @@
       "date": "2007-05-03",
       "type": "single",
       "credit": "ZoPD & Brown Eyed Girls",
-      "source": "https://music.apple.com/us/album/love-drive-single/1653101761",
+      "source": "https://music.apple.com/us/album/1653101761",
       "identitySource": "https://music.apple.com/us/album/love-drive-single/1653101761",
       "dateSource": "https://music.apple.com/us/album/love-drive-single/1653101761",
       "typeSource": "https://music.apple.com/us/album/love-drive-single/1653101761",
@@ -404,7 +426,29 @@
           "genreScope": "platform-category",
           "routeId": "t1333ae7752cafa518b68"
         }
-      ]
+      ],
+      "previousEditionSource": "https://music.apple.com/us/album/love-drive-single/1653101761",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "albumId": "1653101761",
+        "date": "2007-05-03",
+        "catalogCount": 3,
+        "priorSource": "https://music.apple.com/us/album/love-drive-single/1653101761",
+        "canonicalSource": "https://music.apple.com/us/album/1653101761",
+        "positionMatches": 1,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 1,
+            "trackId": "1653101762",
+            "oldTitle": "Hold the line",
+            "oldCredit": "ZoPD & Brown Eyed Girls",
+            "motherCredit": "ZoPD & Brown Eyed Girls",
+            "motherUrl": "https://music.apple.com/us/song/1653101762"
+          }
+        ],
+        "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
+      }
     },
     {
       "title": "내가 여름이다 Vol.1",

@@ -45,7 +45,7 @@
       "type": "single-album",
       "date": "2012-11-19",
       "credit": "Roy Kim, Jung Joon Young & DPNS",
-      "source": "https://music.apple.com/us/album/superstar-k4-top-12-pt-6-single/1633225720?uo=4",
+      "source": "https://music.apple.com/us/album/1633225720",
       "full": false,
       "tracks": [
         {
@@ -82,6 +82,28 @@
         "title": "Superstar K4 Top 12, Pt. 6 - Single",
         "source": "https://music.apple.com/us/album/1633225720",
         "catalogCount": 3
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/superstar-k4-top-12-pt-6-single/1633225720?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "albumId": "1633225720",
+        "date": "2012-11-19",
+        "catalogCount": 3,
+        "priorSource": "https://music.apple.com/us/album/superstar-k4-top-12-pt-6-single/1633225720?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1633225720",
+        "positionMatches": 1,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 1,
+            "trackId": "1633225723",
+            "oldTitle": "October Rain",
+            "oldCredit": "Roy Kim",
+            "motherCredit": "Roy Kim",
+            "motherUrl": "https://music.apple.com/us/song/1633225723"
+          }
+        ],
+        "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
       }
     },
     {
@@ -438,15 +460,26 @@
       "routeId": "ee7844b63c992a32023e7",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021f7620feaf75432b864228e0",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731f7620feaf75432b864228e0",
         "source": "https://open.spotify.com/album/0L9jGxveXS2A9XXr1JwvCZ",
+        "w": 640,
+        "h": 640,
         "title": "HOME",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
       },
       "catalogCount": 9,
-      "catalogCountSource": "https://music.bugs.co.kr/album/455714"
+      "catalogCountSource": "https://music.bugs.co.kr/album/455714",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021f7620feaf75432b864228e0",
+          "source": "https://open.spotify.com/album/0L9jGxveXS2A9XXr1JwvCZ",
+          "title": "HOME",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Pinocchio, Pt. 2 (Original Television Soundtrack)",
@@ -1671,7 +1704,7 @@
       "type": "ost",
       "date": "2023-03-02",
       "credit": "Roy Kim & Hyunji",
-      "source": "https://music.apple.com/us/album/call-it-love-pt-2-original-soundtrack-from-the-disney/1674688754?uo=4",
+      "source": "https://music.apple.com/us/album/1674688754",
       "full": false,
       "tracks": [
         {
@@ -1721,6 +1754,37 @@
         "title": "Call It Love, Pt. 2 (Original Soundtrack from the Disney+ Original Series) - EP",
         "source": "https://music.apple.com/us/album/1674688754",
         "catalogCount": 4
+      },
+      "previousEditionSource": "https://music.apple.com/us/album/call-it-love-pt-2-original-soundtrack-from-the-disney/1674688754?uo=4",
+      "sourceAliasEvidence": {
+        "provider": "Apple Music",
+        "albumId": "1674688754",
+        "date": "2023-03-02",
+        "catalogCount": 4,
+        "priorSource": "https://music.apple.com/us/album/call-it-love-pt-2-original-soundtrack-from-the-disney/1674688754?uo=4",
+        "canonicalSource": "https://music.apple.com/us/album/1674688754",
+        "positionMatches": 2,
+        "matchedTracks": [
+          {
+            "disc": 1,
+            "number": 1,
+            "trackId": "1674688755",
+            "oldTitle": "Flower",
+            "oldCredit": "Roy Kim",
+            "motherCredit": "Roy Kim",
+            "motherUrl": "https://music.apple.com/us/song/1674688755"
+          },
+          {
+            "disc": 1,
+            "number": 3,
+            "trackId": "1674688967",
+            "oldTitle": "Flower (Instrumental)",
+            "oldCredit": "Roy Kim",
+            "motherCredit": "Roy Kim",
+            "motherUrl": "https://music.apple.com/us/song/1674688967"
+          }
+        ],
+        "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
       }
     },
     {
