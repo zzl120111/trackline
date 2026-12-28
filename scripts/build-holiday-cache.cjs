@@ -19,7 +19,7 @@ function refreshHtml(html,assets={}){
 }
 function refresh(root){
  let pages=0,changed=0,missing=[];
- const paths=['metadata.js','metadata-data.js','metadata.css','release.js','release-types.js','artist-releases.js','song-genres-data.js','work-intro.js','entity.js','artists/index.js','artists/directory-meta.js','artists/directory-sort.js','artists/search.js','artists/work-search.js','catalog-stats.js','artists/catalog.js','artists/member-search.js','preference-graph.js','calendar-data.js','data.js','schedule-data.js','artists/profile-layout.css','room.css'];const assets={};for(const p of paths){const f=path.join(root,p);if(fs.existsSync(f))assets[path.basename(p)]=crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex').slice(0,12);}
+ const paths=['metadata.js','metadata-data.js','metadata.css','release.js','release-types.js','artist-releases.js','song-genres-data.js','work-intro.js','entity.js','artists/index.js','artists/directory-meta.js','artists/directory-sort.js','artists/search.js','artists/work-search.js','catalog-stats.js','artists/catalog.js','artists/member-search.js','preference-graph.js','calendar-data.js','data.js','schedule-data.js','artists/profile-layout.css','artists/age.js','room.css'];const assets={};for(const p of paths){const f=path.join(root,p);if(fs.existsSync(f))assets[path.basename(p)]=crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex').slice(0,12);}
  // Include calendar content and rendering dependencies in the navigation cache token.
  // Normalize generated version parameters so a repeated build is deterministic.
  const calendarFiles=['calendar.html','data.js','schedule-data.js','calendar-data.js','room.js','following.js'];

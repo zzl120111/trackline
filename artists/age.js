@@ -60,7 +60,27 @@
    const small=document.createElement('small');small.dataset.ageMember='true';small.className='muted';small.textContent=' · '+(member.deceased?'已故 · '+(value===null?'享年待核':'享年 '+value+' 岁'):value+' 周岁');li.append(small);
   }
  }
- function schedule(){if(queued)return;queued=true;queueMicrotask(()=>{queued=false;draw()});}
+ // The release search, photo controls, and preference widgets do not change membership.
+ // Preserve first draw, day/focus refresh, async/dynamic unit rosters and heading changes.
+ function rosterChanges(records){
+  const isBadge=n=>n?.nodeType===1&&n.matches?.('[data-age-summary],[data-age-member]');
+  const isStructure=n=>n?.nodeType===1&&(n.matches?.('section,h1,h2')||n.querySelector?.('section,h1,h2'));
+  return records.some(r=>{
+   const target=r.target?.nodeType===1?r.target:r.target?.parentElement;
+   if(!target)return false;
+   const added=Array.from(r.addedNodes??[]),removed=Array.from(r.removedNodes??[]);
+   // Own appended age badges should not trigger another full DOM walk.
+   if(added.length&&!removed.length&&added.every(isBadge))return false;
+   if(removed.some(isBadge))return true;
+   if(target.closest?.('h1,h2'))return true;
+   const section=target.closest?.('section');
+   if(section?.querySelector('h2')?.textContent?.includes('成员'))return true;
+   // The release panel intentionally has a nested, lazy track list, never a roster.
+   if(target.closest?.('#artist-releases,[data-catalog]'))return false;
+   return added.some(isStructure)||removed.some(isStructure);
+  });
+ }
+ function schedule(records){if(queued||!rosterChanges(records))return;queued=true;queueMicrotask(()=>{queued=false;draw()});}
  const projection=window.TracklineMetaData?.profileData;
  const ageData=projection?.id===path&&projection.ages?Promise.resolve(projection.ages):fetch('ages.json?v=20261224-0610',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('ages');return r.json()});
  ageData.then(x=>{db=x;draw();new MutationObserver(schedule).observe(root,{childList:true,subtree:true})}).catch(()=>{});

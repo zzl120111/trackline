@@ -22,6 +22,14 @@ if(/^artist-/.test(location.pathname.split('/').pop()||'')){
    if(!release)return;
    for(const x of sections.filter(x=>title(x).includes('成员档案')))if(sections.indexOf(x)>sections.indexOf(release))main.insertBefore(x,release);
   };
-  arrange();new MutationObserver(arrange).observe(main,{childList:true});
+  arrange();
+  const observer=new MutationObserver(records=>{
+   if(!records.some(r=>[...r.addedNodes,...r.removedNodes].some(node=>node.tagName==='SECTION')))return;
+   arrange();
+   // Moving an existing roster is synchronous; discard only the records generated
+   // by this arrange, avoiding a redundant callback for our own moves.
+   observer.takeRecords();
+  });
+  observer.observe(main,{childList:true});
  }
 }
