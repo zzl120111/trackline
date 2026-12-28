@@ -49,7 +49,20 @@
         "sameEditionVerified": false,
         "reason": "Apple同实际目录ID在美国/韩国各返回1/2；另一正版Spotify同日完整2曲可核但不是Apple版次，Apple第2曲现不可用。",
         "note": "可查看另一平台完整来源，不将Apple缺项视为同版补全。"
-      }
+      },
+      "alternateFullEditionLinks": [
+        {
+          "artist": "source-edition-3deec03703ef91",
+          "routeId": "ef2c28afe715fda8b197e",
+          "title": "Sugar Man2, Pt. 17",
+          "source": "https://open.spotify.com/album/1YhBDHVB96ZieE8RgbmpE2",
+          "catalogCount": 2,
+          "date": "2018-05-14",
+          "sameEditionVerified": false,
+          "sourceRelation": "alternate-provider-catalogue",
+          "note": "原Apple日本区同ID 1383667477 00:12本轮实际HTTP200声明2但仅第1曲可见，加上以前美国/韩国同源仅1。已有Spotify另一完整2曲同日版作为查看替代，仅保留原Apple缺口与原曲ID，不计严格补全。"
+        }
+      ]
     },
     {
       "title": "BOYHOOD - EP",
