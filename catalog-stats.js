@@ -22,8 +22,8 @@ fetch('catalog-stats.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('un
  const pg=section('照片专项完整率（全库）','仅计入已存本站、来源许可明确、成功解码且文件SHA/尺寸一致的不同照片；不把外部候选或重复照片计入。档案数为全部艺人、团体、分队及成员页。');
  const pgstats=el('div',null,'catalog-metrics');
  for(const [label,k] of [['0 张','photoProfilesZero'],['1 张','photoProfilesOne'],['2–4 张','photoProfilesTwoToFour'],['5–15 张','photoProfilesFiveToFifteen'],['超过 15 张','photoProfilesOverFifteen']])pgstats.append(metric(label,n(c[k]),pct(c[k],ptotal)+' · 档案数 / '+n(ptotal)));
- pgstats.append(metric('至少2张档案',n(c.photoProfilesAtLeastTwo),pct(c.photoProfilesAtLeastTwo,ptotal)+' · 全库目标100%'),metric('至少5张档案',n(c.photoProfilesAtLeastFive),pct(c.photoProfilesAtLeastFive,ptotal)+' · 每日最后一轮前目标>90%'),metric('已核原图文件（含关联图）',n(c.verifiedUniquePhotoFiles),'按文件SHA去重；非个人有效图库数量另列'));
- pg.append(pgstats,el('p','每轮应更新范围内，至少5张照片的档案占比目标>85%；此处为全库覆盖，不是本轮实查成绩。仍未达到目标的档案继续补核。（有条件继续扩至15张以上）','muted'));root.append(pg);
+ pgstats.append(metric('至少2张档案',n(c.photoProfilesAtLeastTwo),pct(c.photoProfilesAtLeastTwo,ptotal)+' · 全库目标100%'),metric('至少5张档案',n(c.photoProfilesAtLeastFive),pct(c.photoProfilesAtLeastFive,ptotal)+' · 阶段目标>90%，最终100%'),metric('已核原图文件（含关联图）',n(c.verifiedUniquePhotoFiles),'按文件SHA去重；非个人有效图库数量另列'));
+ pg.append(pgstats,el('p','每轮至少5张照片的阶段门槛>85%，最终完整目标100%；此处为全库覆盖，不是本轮实查成绩。仍未达到目标的档案继续补核。（有条件继续扩至15张以上）','muted'));root.append(pg);
 
  const coverage=s.completeness;
  if(coverage?.schema==='trackline-completeness.v1'){
@@ -50,7 +50,7 @@ fetch('catalog-stats.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('un
  const w=el('div',null,'catalog-stat-rows'),recent=section(s.recent.exactWindow?'最近24小时 · 净增':'自可核基线 · 净增',s.recent.exactWindow?'统计截至 '+time(s.recent.asOf)+'；对比边界的实际版本。':'24小时准确基线不全，以下为最近可核基线至今的净增。');const gs=el('div',null,'catalog-metrics catalog-delta');
  for(const [label,k] of [['艺人／团体','artists'],['成员','members'],['发行版本','releases'],['曲目位置','tracks'],['有照片档案','localPhotos']])gs.append(metric(label,signed(d[k]),'净增'));
  recent.append(gs,el('p','基线：'+time(s.recent.baseline)+'；净增不是复核成功率。','muted'));w.append(recent);
- const r=section('本轮更新 · '+s.round.label,s.round.status);for(const b of s.round.batches||[]){r.append(el('p',b.time+'  '+b.status+' · 艺人 '+signed(b.artists)+' / 成员 '+signed(b.members)+' / 发行 '+signed(b.releases)+' / 曲位 '+signed(b.tracks)+' / 照片 '+signed(b.photos),'catalog-run'));}r.append(el('p',s.round.gaps,'muted'));w.append(r);
+ const r=section('本轮更新 · '+s.round.label,s.round.status);for(const b of s.round.batches||[]){r.append(el('p',b.time+'  '+b.status+(Number.isInteger(b.checkedArtists)?' · 核查艺人 '+n(b.checkedArtists)+' / 核查成员 '+n(b.checkedMembers):'')+' · 新增艺人 '+signed(b.artists)+' / 新增成员 '+signed(b.members)+' / 发行 '+signed(b.releases)+' / 曲位 '+signed(b.tracks)+' / 照片 '+signed(b.photos),'catalog-run'));}r.append(el('p',s.round.gaps,'muted'));w.append(r);
  const nxt=section('下轮安排 · '+s.next.label,time(s.next.time)+'（计划）');if(s.next.detail)nxt.append(el('p',s.next.detail));w.append(nxt);root.append(w);
  const plan=el('details',null,'catalog-plan');plan.append(el('summary','查看每日更新计划（新加坡时间）'));for(const [label,key] of [['字母线 · 每日2轮','alpha'],['代际线 · 每日4轮','generation'],['上传与榜单巡检','upload']]){plan.append(el('h4',label),el('p',s.plan[key]));}plan.append(el('p',s.plan.note,'muted'));root.append(plan);
  const link=el('a',s.current.sourceKind==='base'?'查看本批合并前 GitHub 基线':'查看资料所对应的 GitHub 版本','textlink');link.href='https://github.com/zzl120111/trackline/commit/'+s.current.source;link.target='_blank';link.rel='noopener noreferrer';root.append(link);
