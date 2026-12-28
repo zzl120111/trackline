@@ -45,12 +45,16 @@ function requestWorks(term,scope,people,mode,requestedPage){
  const finish=results=>{if(request!==sequence)return;workRequest=null;currentResults=results;workError=!results;show();};
  async function prepareInChunks(items){
   const rows=[];
+  // Workerless fallback remains interruptible between chunks.
+  const compact=workSearch.isCompact(items);
+  items=workSearch.expand(items);
   for(let i=0;i<items.length;i+=500){rows.push(...workSearch.prepare(items.slice(i,i+500)));if(i+500<items.length)await new Promise(resolve=>setTimeout(resolve,0));}
+  if(compact&&rows.length!==items.length)throw Error('Incomplete compact work index');
   return rows;
  }
  const params={request,term,scope,mode,page:requestedPage,people:people.wire,categories:sections};
  function fallback(){
-  if(!workRows)workRows=fetch('work-index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('work index');return r.json()}).then(prepareInChunks);
+  if(!workRows)workRows=workSearch.load(undefined,prepareInChunks).catch(error=>{workRows=null;throw error});
   workRows.then(rows=>{if(request===sequence)finish(workSearch.page(rows,params,sort));}).catch(()=>finish(null));
  }
  latestFallback=fallback;
@@ -78,4 +82,4 @@ q('#cards').innerHTML=visible.map(x=>'<article class="panel artist-card"><strong
 q('#count').textContent=(people.suggested&&!(result?.workCount)?'没有精确结果，以下是近似拼写：':'')+count+(worksEnabled?' 条结果':' 份档案')+(worksEnabled&&!result?(workError?'，作品索引暂时不可用。':'，正在查找歌曲及发行…'):!count?'，可换一种拼法或清除筛选。':'');q('#page').textContent=page+' / '+pages;q('#prev').disabled=page<=1;q('#next').disabled=pending||page>=pages;
 history.replaceState(null,'','?'+new URLSearchParams({q:t,page:String(page),...(gen?{gen}:{}),...(scope?{type:scope}:{}),...(mode==='generation'?{sort:'generation'}:{})}).toString())
 }
-q('#directory-search').addEventListener('submit',e=>{e.preventDefault();if(!composing)applyQuery()});q('#prev').onclick=()=>{page--;show()};q('#next').onclick=()=>{page++;show()};show();
+q('#directory-search').addEventListener('submit',e=>{e.preventDefault();if(!composing){if(workError){workKey='';workError=false;}applyQuery()}});q('#prev').onclick=()=>{page--;show()};q('#next').onclick=()=>{page++;show()};show();

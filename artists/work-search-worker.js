@@ -8,7 +8,7 @@ self.onmessage=async ({data})=>{
  const {request,term,scope}=data;
  latestRequest=request;
  try{
-  prepared??=fetch('work-index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('work index');return r.json()}).then(window.TracklineWorkSearch.prepare);
+  prepared??=window.TracklineWorkSearch.load(undefined,window.TracklineWorkSearch.prepare).catch(error=>{prepared=null;throw error});
   const rows=await prepared;
   // While the large initial index loads, ignore queued obsolete searches.
   if(request!==latestRequest)return;

@@ -36,6 +36,12 @@ const paths=['entities','history','releases'].flatMap(dir=>fs.readdirSync(path.j
 const index=buildWorkIndex(paths,p=>fs.readFileSync(path.join(root,p),'utf8'));
 if(!index.length)throw new Error('No indexed work records');
 fs.writeFileSync(path.join(root,'artists','work-index.json'),JSON.stringify(index)+'\n');
+// Keep the complete canonical JSON; only Pages uses the smaller, lossless projection.
+if(path.basename(path.resolve(root))==='public'){
+ const compact=require('./work-index-compact.cjs').encode(index,root);
+ fs.writeFileSync(path.join(root,'artists','work-index-compact.json'),JSON.stringify(compact)+'\n');
+}
+
 console.log('Indexed '+index.length+' verified work routes.');
 require('./build-directory-meta.cjs').build(root);
 // Only the staged Pages artifact needs a new shared-script URL, preventing stale browser cache.

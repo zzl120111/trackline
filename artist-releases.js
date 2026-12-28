@@ -73,7 +73,9 @@ fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Er
   const edge=w=>e(w.date)+' · '+link(w);
   info.innerHTML='<h2>作品足迹</h2><p>已收录 '+works.length+' 个发行版本'+(years.size?'，分布在 '+years.size+' 个有记录的年份':'')+'。含合作及参与作品。</p><p>'+[...kinds].sort((a,b)=>b[1]-a[1]).map(([k,v])=>e(k)+' × '+v).join(' · ')+'</p>'+(dated.length?'<dl><dt>最早收录的发行</dt><dd>'+edge(dated[0])+'</dd>'+(dated.length>1?'<dt>最近收录的发行</dt><dd>'+edge(dated.at(-1))+'</dd>':'')+'</dl>':'');
   area.before(info);
-  fetch('../artists/style-index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(index=>{
+  const projectedStyles=window.TracklineMetaData?.profileData?.styles;
+  const stylePromise=projectedStyles&&Object.hasOwn(projectedStyles,name)?Promise.resolve(projectedStyles[name]):fetch('../artists/style-index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null);
+  stylePromise.then(index=>{
    if(!index)return;const styles=new Map();
    for(const w of works)for(const t of w.tracks){
     const tags=index[t.routeId];if(!tags)continue;

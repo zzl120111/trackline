@@ -47,7 +47,8 @@
     top.after(row('平均年龄',value+' · '+(x.total?x.count+'/'+x.total+' 人 · ':'')+x.label));
    }else if(path.startsWith('member-'))top.after(row('生日 / 年龄','待核'));
   }
-  for(const a of root.querySelectorAll('li a[href]')){
+  const sections=Array.from(root.querySelectorAll('section')).filter(section=>section.querySelector('h2')?.textContent?.includes('成员'));
+  for(const a of sections.flatMap(section=>Array.from(section.querySelectorAll('li a[href]')).filter(a=>a.closest('section')===section))){
    let m;try{const u=new URL(a.getAttribute('href')||'',location.href);if(u.origin!==location.origin)continue;m=u.pathname.match(/^\/trackline\/artists\/((?:member|artist)-[a-z0-9-]+)\.html$/)}catch{continue}
    if(!m)continue;
    const li=a.closest('li'),member=db.people[m[1]];
@@ -60,7 +61,9 @@
   }
  }
  function schedule(){if(queued)return;queued=true;queueMicrotask(()=>{queued=false;draw()});}
- fetch('ages.json?v=20261224-0610',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('ages');return r.json()}).then(x=>{db=x;draw();new MutationObserver(schedule).observe(root,{childList:true,subtree:true})}).catch(()=>{});
+ const projection=window.TracklineMetaData?.profileData;
+ const ageData=projection?.id===path&&projection.ages?Promise.resolve(projection.ages):fetch('ages.json?v=20261224-0610',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('ages');return r.json()});
+ ageData.then(x=>{db=x;draw();new MutationObserver(schedule).observe(root,{childList:true,subtree:true})}).catch(()=>{});
  window.addEventListener('pageshow',draw);window.addEventListener('focus',draw);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)draw()});
  setInterval(draw,60000);

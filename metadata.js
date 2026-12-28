@@ -238,8 +238,12 @@
 
 // Sourced profile context, loaded only on profile pages.
 if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
- fetch('profile-context-'+([...key].reduce((s,t)=>s+t.charCodeAt(0),0)%16)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(data=>{
-  const row=data?.[key];if(!row)return;
+ const projection=db.profileData;
+ const context=projection?.id===key&&Object.hasOwn(projection,'context')
+  ?Promise.resolve(projection.context)
+  :fetch('profile-context-'+([...key].reduce((s,t)=>s+t.charCodeAt(0),0)%16)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(data=>data?.[key]);
+ context.then(row=>{
+  if(!row)return;
   const block=document.createElement('section');block.className='panel artist-card';
   const links=(row.links||[]).map(([id,label,detail])=>'<a href="'+e(id)+'.html">'+e(label)+'</a>'+(detail?' <small>'+e(detail)+'</small>':'')).join(' · ');
   const genreNames={"a cappella":"无伴奏合唱","acoustic":"原声音乐","acoustic folk":"原声民谣","alt-pop":"另类流行","alternative hip hop":"另类嘻哈","alternative hip-hop":"另类嘻哈","alternative pop":"另类流行","alternative rock":"另类摇滚","alternative r&b":"另类节奏布鲁斯","alternative metal":"另类金属","art pop":"艺术流行","art rock":"艺术摇滚","ballad":"抒情歌曲","blues":"布鲁斯","bubblegum":"泡泡糖流行","bubblegum pop":"泡泡糖流行","chamber pop":"室内流行","c-pop":"华语流行","chinese hip-hop":"华语嘻哈","city pop":"城市流行","dance":"舞曲","dance music":"舞曲","dance pop":"流行舞曲","dance-pop":"流行舞曲","dance-rock":"舞曲摇滚","dancehall":"舞厅雷鬼","edm":"电子舞曲","electronic":"电子音乐","electronic music":"电子音乐","electronica":"电子音乐","electropop":"电子流行","electro hop":"电子嘻哈","electro swing":"电子摇摆","folk":"民谣","folk-pop":"民谣流行","folk rock":"民谣摇滚","funk":"放克","future bass":"未来贝斯","hard rock":"硬摇滚","hip hop":"嘻哈","hip-hop":"嘻哈","house":"浩室","deep house":"深度浩室","tropical house":"热带浩室","hyperpop":"超流行","indie folk":"独立民谣","indie pop":"独立流行","indie rock":"独立摇滚","j-pop":"日本流行","jazz":"爵士","k-ballad":"韩式抒情","k-pop":"韩国流行","kpop":"韩国流行","k-rap":"韩国说唱","k-rock":"韩国摇滚","korean ballad":"韩式抒情","korean hip hop":"韩国嘻哈","korean hip-hop":"韩国嘻哈","mandopop":"华语流行","pbr&b":"另类节奏布鲁斯","pop":"流行","pop ballad":"流行抒情","pop rock":"流行摇滚","pop-rock":"流行摇滚","pop punk":"流行朋克","pop-punk":"流行朋克","pop rap":"流行说唱","power ballad":"强力抒情","power pop":"强力流行","r&b":"节奏布鲁斯","rhythm & blues":"节奏布鲁斯","rap rock":"说唱摇滚","rock":"摇滚","synth-pop":"合成器流行","synthpop":"合成器流行","synth":"合成器音乐","t-pop":"泰国流行","thai pop":"泰国流行","trot":"韩式小调","ambient":"氛围音乐","disco":"迪斯科","disco-pop":"迪斯科流行","modern rock":"现代摇滚","moombahton":"穆姆巴顿","neo soul":"新灵魂乐","new jack swing":"新杰克摇摆","noise pop":"噪音流行","nu-disco":"新迪斯科","reggae":"雷鬼","reggaeton":"雷鬼顿","retro":"复古","soft rock":"软摇滚","soul":"灵魂乐","teen pop":"青少年流行","trap":"陷阱说唱","trip hop":"迷幻嘻哈","urban":"都市音乐"}; const profileValue=(label,v)=>label==='常见曲风'?String(v).split(' · ').map(g=>genreNames[g.toLowerCase()]||g).join(' · '):v;
@@ -291,7 +295,7 @@ if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
  };
 })();
 
-;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261224-0610";s.defer=true;document.head.append(s)})();
+;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261228-profileperf1";s.defer=true;document.head.append(s)})();
 
 ;(()=>{if(typeof document==='undefined'||!document.createElement||!document.head||window.TracklineCanonicalRoute)return;const q=document.createElement('script');q.src="https://zzl120111.github.io/trackline/route-guard.js?v=20261223-0152";q.async=false;document.head.append(q)})();
 
@@ -343,7 +347,7 @@ if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
 
 ;(()=>{if(typeof document==='undefined'||!/^\/trackline\/artists\/(?:artist|member)-[a-z0-9-]+\.html$/.test(location.pathname))return;
  const base="https://zzl120111.github.io/trackline/";function js(f){return new Promise((resolve,reject)=>{const q=document.createElement('script');q.src=base+f;q.onload=resolve;q.onerror=reject;document.head.append(q)})}
- js("preference-graph.js?v=20261224-1810").then(()=>js("preferences.js?v=20261224-perf1")).then(()=>js("preference-ui.js?v=20261223-pref1")).then(()=>js("member-profile-parity.js?v=20261227-2310")).catch(()=>{});
+ js("preference-graph.js?v=20261224-1810").then(()=>js("preferences.js?v=20261224-perf1")).then(()=>js("preference-ui.js?v=20261223-pref1")).then(()=>js("member-profile-parity.js?v=20261228-profileperf1")).catch(()=>{});
 })();
 
 ;(()=>{if(typeof document==="undefined"||!/^\/trackline\/(?:release|song|album)\.html$/.test(location.pathname))return;const t=document.createElement("script");t.src="https://zzl120111.github.io/trackline/cover-cache-init.js?v=20261223-cover1";document.head.append(t)})();
