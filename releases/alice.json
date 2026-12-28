@@ -323,14 +323,33 @@
       "routeId": "e8e7db295bb4c017d938b",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/d4/52/26d4529c-aa38-06d9-2cfb-95d7ac46263f/8809649892821.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/d4/52/26d4529c-aa38-06d9-2cfb-95d7ac46263f/8809649892821.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/i-hate-you-juliet-pt-2-original-television-soundtrack/1453824505?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "I Hate You Juliet, Pt. 2 (Original Television Soundtrack) - Single"
+        "w": 600,
+        "h": 600,
+        "title": "I Hate You Juliet, Pt. 2 (Original Television Soundtrack) - Single",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "840ab01102cbd4ec34a8a33bdee346a66e33b0fad17869fef63f1f76b4fbbc12",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "840ab01102cbd4ec34a8a33bdee346a66e33b0fad17869fef63f1f76b4fbbc12",
+          "verdict": "clear",
+          "reason": "发丝、衣料和边缘雕花细节可辨，背景自然模糊。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/i-hate-you-juliet-pt-2-original-television-soundtrack/1453824505?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/i-hate-you-juliet-pt-2-original-television-soundtrack/1453824505?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/d4/52/26d4529c-aa38-06d9-2cfb-95d7ac46263f/8809649892821.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/i-hate-you-juliet-pt-2-original-television-soundtrack/1453824505?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "I Hate You Juliet, Pt. 2 (Original Television Soundtrack) - Single"
+        }
+      ]
     },
     {
       "title": "Miss U",
@@ -495,17 +514,28 @@
       "routeId": "ed1088b10af15b1cde8a9",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/c9/5d/00c95dfc-7e85-3dca-6ad2-f0c6c5db0dc7/JACKPOT_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/c9/5d/00c95dfc-7e85-3dca-6ad2-f0c6c5db0dc7/JACKPOT_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/jp/album/jackpot-japanese-version-single/1559709207",
-        "w": 100,
-        "h": 100,
-        "title": "JACKPOT (Japanese Version)"
+        "w": 600,
+        "h": 600,
+        "title": "JACKPOT (Japanese Version)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/jackpot-japanese-version-single/1559709207"
       ],
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/jp/album/jackpot-japanese-version-single/1559709207?uo=4"
+      "catalogCountSource": "https://music.apple.com/jp/album/jackpot-japanese-version-single/1559709207?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/c9/5d/00c95dfc-7e85-3dca-6ad2-f0c6c5db0dc7/JACKPOT_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/jp/album/jackpot-japanese-version-single/1559709207",
+          "w": 100,
+          "h": 100,
+          "title": "JACKPOT (Japanese Version)"
+        }
+      ]
     },
     {
       "title": "POWER OF LOVE",

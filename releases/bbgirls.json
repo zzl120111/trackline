@@ -96,7 +96,12 @@
           "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80263834",
           "genre": "Reggae（中速）",
           "genreSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80263834",
-          "routeId": "t6173c1dd2d0f8100cb39"
+          "routeId": "t6173c1dd2d0f8100cb39",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80263834",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "비가 내리면",
@@ -139,7 +144,24 @@
         }
       ],
       "editionNote": "Genie 2011-07-29全6编号；第4曲明确原成员Eunyoung独唱，组盘完整保留。该成员现没有独立站内页；本次不扩容。",
-      "routeId": "ecb7c01474a91ed5abd3d"
+      "routeId": "ecb7c01474a91ed5abd3d",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/263/834/80263834_1311752673307_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80263834",
+        "w": 600,
+        "h": 600,
+        "title": "Back To Da Future",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
+        "sha256": "38da84f9dcdcbbe96fb347a0d483c22865bfe8b4ae40462edb43e400ca7ce8ad",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "38da84f9dcdcbbe96fb347a0d483c22865bfe8b4ae40462edb43e400ca7ce8ad",
+          "verdict": "unclear",
+          "reason": "人物脸部和绿色小字可见软糊与锯齿，600像素并非真实细节充分",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "툭하면 (Remix Version)",
@@ -193,12 +215,31 @@
       "catalogCountSource": "https://music.apple.com/us/album/%ED%88%AD%ED%95%98%EB%A9%B4-remix-version-single/1622365317?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7c/b4/71/7cb471b6-1d75-33f0-edd2-b3bc14c5c8cd/888618223055.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7c/b4/71/7cb471b6-1d75-33f0-edd2-b3bc14c5c8cd/888618223055.png/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1622365317",
-        "w": 100,
-        "h": 100,
-        "title": "툭하면 (Remix Version)"
-      }
+        "w": 600,
+        "h": 600,
+        "title": "툭하면 (Remix Version)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "1ff3370dc927dbdce73f8c18728b111f319cc083ae3f7839cbc200ddc99581c8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1ff3370dc927dbdce73f8c18728b111f319cc083ae3f7839cbc200ddc99581c8",
+          "verdict": "clear",
+          "reason": "多彩纹样、人物服装线条和小字可辨。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7c/b4/71/7cb471b6-1d75-33f0-edd2-b3bc14c5c8cd/888618223055.png/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1622365317",
+          "w": 100,
+          "h": 100,
+          "title": "툭하면 (Remix Version)"
+        }
+      ]
     },
     {
       "title": "Re:Issue",

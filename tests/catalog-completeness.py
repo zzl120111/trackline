@@ -1,0 +1,33 @@
+import sys,json
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
+from catalog_completeness import image_id,provider_id
+assert provider_id('https://music.apple.com/us/song/abc/1234','track')=='apple:1234'
+assert provider_id('https://music.apple.com/kr/album/x/999?i=1234','track')=='apple:1234'
+assert not provider_id('https://music.apple.com/kr/album/x/999','track')
+assert image_id({'url':'https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/x/a.jpg/100x100bb.jpg'})==image_id({'url':'https://is3-ssl.mzstatic.com/image/thumb/Music1/v4/x/a.jpg/600x600bb.jpg'})
+assert image_id({'url':'https://i.scdn.co/image/ab67616d0000b2730ba67450fc003b102670b9be'})==image_id({'url':'https://i.scdn.co/image/ab67616d000048510ba67450fc003b102670b9be'})
+assert image_id({'url':'https://example.com/a.jpg'})!=image_id({'url':'https://example.com/b.jpg'})
+print('PASS distinct direct recording ID, no album-as-track, known same asset sizes normalized, distinct sources retained')
+import tempfile
+from catalog_completeness import build
+with tempfile.TemporaryDirectory() as tmp:
+ root=Path(tmp);(root/'artists').mkdir();(root/'releases').mkdir()
+ def js(path,obj):path.write_text('window.Mock='+json.dumps(obj)+';')
+ def j(path,obj):path.write_text(json.dumps(obj))
+ js(root/'metadata-data.js',{'artists':{},'releases':[]})
+ js(root/'song-genres-data.js',{'records':{},'tracks':{}})
+ js(root/'artists/catalog.js',[{'id':'artist-test'}])
+ j(root/'artists/member-catalogs.json',{'members':{}})
+ j(root/'artists/ages.json',{'people':{}})
+ (root/'artists/artist-test.html').write_text('<section id="artist-releases" data-catalog="test"></section>')
+ track='https://open.spotify.com/track/AAAAAAAAAAAAAAAAAAAAAA'
+ def ed(id,image,trackurl=track):
+  return {'title':id,'routeId':'e'+id,'source':'https://open.spotify.com/album/'+('B'*21+id),'catalogCount':1,'full':True,'catalogCountSource':'https://example.com/source','tracks':[{'title':'Song','routeId':'t'+id,'url':trackurl}],'cover':{'provider':'Apple Music','url':image,'source':'https://example.com/source','w':600,'h':600}}
+ urls=['https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/x/a.jpg/100x100bb.jpg','https://is2-ssl.mzstatic.com/image/thumb/Music1/v4/x/a.jpg/600x600bb.jpg','https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/x/b.jpg/600x600bb.jpg']
+ j(root/'releases/test.json',{'artistId':'artist-test','releases':[ed('1',urls[0]),ed('2',urls[1]),ed('3',urls[2]),ed('4',urls[2],'https://music.apple.com/us/album/name/99')]})
+ r=build(root,lambda c,root:bool(c),{'artist-test':[]},{'roots':['artist-test'],'members':[]})['batch']
+ assert r['editions']==4 and r['positions']==4 and r['recordingsByProviderId']==1
+ assert r['recordingsWithCover']==1 and r['recordingsMultipleCoverAssetKeys']==1
+ assert r['uniqueCoverAssetKeys']==2 and r['coverRenditions']==3 and r['withoutDirectRecordingId']==1
+ print('PASS one same-ID recording, two source artwork identities, three actual rendition URLs; unresolved ID remains separate')

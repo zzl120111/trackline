@@ -481,7 +481,24 @@
       ],
       "routeId": "e6848c41f0bdd9ba46363",
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/album/47FXuO2iUe637uZRlZCo3c"
+      "catalogCountSource": "https://open.spotify.com/album/47FXuO2iUe637uZRlZCo3c",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d4f0a1e6c3d76ec632de7878",
+        "source": "https://open.spotify.com/album/47FXuO2iUe637uZRlZCo3c",
+        "w": 400,
+        "h": 400,
+        "title": "Because of you",
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "7b59be3f0ec432d872ae4be1d31cea43ada8468e478072f5a6053da4604aad35",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7b59be3f0ec432d872ae4be1d31cea43ada8468e478072f5a6053da4604aad35",
+          "verdict": "clear",
+          "reason": "灰底黑白黄标题的细线与字形边缘清楚",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "After School The 6th Maxi Single 'First Love'",
@@ -3041,15 +3058,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a8/7e/19/a87e19c3-65a3-75fd-2447-7a9ca9c9daa6/KM0001553-_After_School_-0620.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a8/7e/19/a87e19c3-65a3-75fd-2447-7a9ca9c9daa6/KM0001553-_After_School_-0620.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/afterschool-5th-maxi-ep/538722010",
-        "w": 100,
-        "h": 72,
-        "title": "Afterschool 5th Maxi"
+        "w": 600,
+        "h": 434,
+        "title": "Afterschool 5th Maxi",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "2f3f3726fe5125c6b38a4efd0e3c8e84128d044fe3d8766c796066893e40657f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2f3f3726fe5125c6b38a4efd0e3c8e84128d044fe3d8766c796066893e40657f",
+          "verdict": "unclear",
+          "reason": "高光设计之外，人物细节、服饰与底部长标题边缘也明显发虚；非足够清晰。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "routeId": "efe4e3937c38a9b9565c8",
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/afterschool-5th-maxi-ep/538722010?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/afterschool-5th-maxi-ep/538722010?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a8/7e/19/a87e19c3-65a3-75fd-2447-7a9ca9c9daa6/KM0001553-_After_School_-0620.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/afterschool-5th-maxi-ep/538722010",
+          "w": 100,
+          "h": 72,
+          "title": "Afterschool 5th Maxi"
+        }
+      ]
     },
     {
       "title": "Lady Luck / Dilly Dally",
@@ -3590,6 +3626,90 @@
         "title": "Bang!",
         "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
       }
+    },
+    {
+      "title": "대 동경소녀 (Dream Girl)",
+      "date": "2009-05-22",
+      "type": "single",
+      "credit": "After School",
+      "source": "https://www.melon.com/album/detail.htm?albumId=570657",
+      "typeSource": "https://www.melon.com/album/detail.htm?albumId=570657",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=570657",
+      "editionNote": "Melon、Bugs均明确2轨单曲；标题曲为Morning Musume《LOVEマシーン》改编翻唱，日韩选秀节目主题曲，迪斯科与电子舞曲风；2009-05-22正式发行。",
+      "tracks": [
+        {
+          "title": "Dream Girl",
+          "credit": "After School",
+          "url": "https://music.bugs.co.kr/track/1743981",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=570657",
+            "note": "原发行平台明确主打/主题曲"
+          },
+          "routeId": "t713223f9bb3c0a59e05e"
+        },
+        {
+          "title": "Dream Girl (Inst.)",
+          "credit": "After School",
+          "url": "https://music.bugs.co.kr/track/1743982",
+          "disc": 1,
+          "number": 2,
+          "routeId": "t7dd48d0107047a003d37"
+        }
+      ],
+      "alternateSources": [
+        {
+          "url": "https://music.bugs.co.kr/album/185561",
+          "note": "相同独立发行的交叉来源"
+        }
+      ],
+      "routeId": "ee5db23f255470a8ed51e"
+    },
+    {
+      "title": "아몰레드 (Amoled)",
+      "date": "2009-07-23",
+      "type": "single",
+      "credit": "Son Dam Bi, After School",
+      "source": "https://www.melon.com/album/detail.htm?albumId=614451",
+      "typeSource": "https://www.melon.com/album/detail.htm?albumId=614451",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=614451",
+      "editionNote": "Melon正式单曲2轨及Bugs同版两曲独立ID；三星广告合作发行，2009年7月23日，未创建新艺人身份。",
+      "tracks": [
+        {
+          "title": "아몰레드 (Amoled)",
+          "credit": "Son Dam Bi, After School",
+          "url": "https://music.bugs.co.kr/track/1777164",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=614451",
+            "note": "原发行平台明确主打/主题曲"
+          },
+          "routeId": "tc08178a25c19d3fb4b42"
+        },
+        {
+          "title": "아몰레드 (Amoled) (MR)",
+          "credit": "Son Dam Bi, After School",
+          "url": "https://music.bugs.co.kr/track/1777165",
+          "disc": 1,
+          "number": 2,
+          "routeId": "tc333361574242cf55bad"
+        }
+      ],
+      "alternateSources": [
+        {
+          "url": "https://music.bugs.co.kr/album/192781",
+          "note": "相同独立发行的交叉来源"
+        }
+      ],
+      "routeId": "e2394423afcbb67d39b39"
     }
   ],
   "routeHistory": [

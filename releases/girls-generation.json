@@ -629,15 +629,34 @@
       "routeId": "e45d57a8eab7e078ade5c",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029b57e9b31c831fb2137c38e2",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739b57e9b31c831fb2137c38e2",
         "source": "https://open.spotify.com/album/4e841RxorIoZIufX8v7p7E",
+        "w": 451,
+        "h": 640,
         "title": "Oh! - The Second Album",
-        "w": 211,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "22f23bdf7fe5711a4806932c87fc38a9267708cf9388637f7a4583a87f1972e6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "22f23bdf7fe5711a4806932c87fc38a9267708cf9388637f7a4583a87f1972e6",
+          "verdict": "clear",
+          "reason": "背景架子、书籍字线、人物发丝可见",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "catalogCount": 12,
-      "catalogCountSource": "https://open.spotify.com/album/4e841RxorIoZIufX8v7p7E"
+      "catalogCountSource": "https://open.spotify.com/album/4e841RxorIoZIufX8v7p7E",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029b57e9b31c831fb2137c38e2",
+          "source": "https://open.spotify.com/album/4e841RxorIoZIufX8v7p7E",
+          "title": "Oh! - The Second Album",
+          "w": 211,
+          "h": 300,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "Run Devil Run - The 2nd Album Repackage",
@@ -4578,16 +4597,27 @@
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/ad/19/23ad19da-f0a4-251d-dc1e-74391eaa3d87/K-POP_ScreaM_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/ad/19/23ad19da-f0a4-251d-dc1e-74391eaa3d87/K-POP_ScreaM_1.jpg/600x600bb.jpg",
         "provider": "Apple Music",
         "source": "https://music.apple.com/us/album/k-pop-scream-1-single/1783300389",
-        "w": 100,
-        "h": 100,
-        "title": "K-POP ScreaM 1"
+        "w": 600,
+        "h": 600,
+        "title": "K-POP ScreaM 1",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "ea40eec31c832653ef62b",
       "catalogCount": 2,
-      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1783300389"
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1783300389",
+      "previousCovers": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/ad/19/23ad19da-f0a4-251d-dc1e-74391eaa3d87/K-POP_ScreaM_1.jpg/100x100bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/k-pop-scream-1-single/1783300389",
+          "w": 100,
+          "h": 100,
+          "title": "K-POP ScreaM 1"
+        }
+      ]
     },
     {
       "title": "2008 SBS Hope TV24 'Hold hands' (Original Soundtrack)",

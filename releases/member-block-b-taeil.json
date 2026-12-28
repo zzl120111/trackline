@@ -702,6 +702,114 @@
         "variantLabel": "Spotify 正式数字版",
         "note": "平台发行ID已存在；正式发行名称、发行日期 2018-06-20、总曲数 20 一致；实解码 640×575。只使用平台封面链接。"
       }
+    },
+    {
+      "title": "Blooming Period",
+      "date": "2016-04-11",
+      "type": "ep",
+      "credit": "Block B",
+      "source": "https://music.bugs.co.kr/album/20030275",
+      "typeSource": "https://music.bugs.co.kr/album/20030275",
+      "full": false,
+      "tracks": [
+        {
+          "title": "사랑이었다 (Song By 태일)",
+          "credit": "Taeil",
+          "url": "https://music.bugs.co.kr/album/20030275",
+          "disc": 1,
+          "number": 3,
+          "lyricsReference": {
+            "provider": "Bugs",
+            "source": "https://music.bugs.co.kr/track/30218392",
+            "language": "韩语",
+            "themeZh": "以回忆昔日纯粹的爱情为主题，表达怀念与怀伤。",
+            "themeSource": "https://music.bugs.co.kr/album/20030275",
+            "status": "source-only",
+            "translationStatus": "未确认公开展示许可",
+            "checkedAt": "2026-12-25"
+          },
+          "participationSource": "https://music.bugs.co.kr/album/20030275",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-block-b-taeil",
+              "name": "TAEIL",
+              "role": "已核实实际演唱者",
+              "source": "https://music.bugs.co.kr/album/20030275",
+              "identitySource": "https://music.bugs.co.kr/album/20030275"
+            }
+          ],
+          "routeId": "t37da2beaa7b5dc2a04d3"
+        }
+      ],
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20030275",
+      "editionNote": "实际参与曲位视图：已核实具体来源发行与明确本人演唱署名；仅列实际独唱／合唱以及同名伴奏发行曲位，保留完整母版分母，不计全团作品。",
+      "fullEditionLink": {
+        "artist": "block-b",
+        "routeId": "ea22c091f538d5394937b",
+        "title": "Blooming Period",
+        "source": "https://music.bugs.co.kr/album/20030275",
+        "catalogCount": 6
+      },
+      "routeId": "ec12f32828cca39dc3584"
+    },
+    {
+      "title": "Re:MONTAGE",
+      "date": "2018-01-08",
+      "type": "repackage",
+      "source": "https://blockb.jp/musics/19197",
+      "credit": "Block B",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Like This",
+          "credit": "Block B Vocal Unit",
+          "number": 7,
+          "disc": 1,
+          "url": "https://blockb.jp/musics/19197",
+          "participationSource": "https://music.bugs.co.kr/album/20140571",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-block-b-taeil",
+              "name": "TAEIL",
+              "role": "已核实实际演唱者",
+              "source": "https://blockb.jp/musics/19197",
+              "identitySource": "https://music.bugs.co.kr/album/20140571"
+            },
+            {
+              "id": "member-block-b-jaehyo",
+              "name": "Jaehyo",
+              "role": "已核实实际演唱者",
+              "source": "https://blockb.jp/musics/19197",
+              "identitySource": "https://music.bugs.co.kr/album/20140571"
+            }
+          ],
+          "routeId": "ta15ac9fd76b9c77c7f47"
+        }
+      ],
+      "editionNote": "实际参与曲位视图：已核实具体来源发行与明确本人演唱署名；仅列实际独唱／合唱以及同名伴奏发行曲位，保留完整母版分母，不计全团作品。",
+      "typeSource": "https://blockb.jp/musics/19197",
+      "catalogCount": 8,
+      "catalogCountSource": "https://blockb.jp/musics/19197",
+      "cover": {
+        "provider": "Block B Japan official",
+        "url": "https://blockb.jp/s3/skiyaki/uploads/image/file/219072/13028_20180108.jpg",
+        "title": "Re:MONTAGE",
+        "source": "https://blockb.jp/musics/19197",
+        "w": 1000,
+        "h": 1000,
+        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+      },
+      "fullEditionLink": {
+        "artist": "block-b",
+        "routeId": "eb4e20988c961151132a5",
+        "title": "Re:MONTAGE",
+        "source": "https://blockb.jp/musics/19197",
+        "catalogCount": 8
+      },
+      "routeId": "e25172a43eec67cd6a32a"
     }
   ],
   "routeHistory": []

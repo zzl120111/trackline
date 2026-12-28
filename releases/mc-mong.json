@@ -677,7 +677,24 @@
           "genreSource": "https://music.apple.com/us/album/%EC%83%9D%ED%99%9C%EC%9D%98-%EC%9E%AC-%EB%B0%9C%EA%B2%AC/1639267738?i=1639267753&uo=4",
           "routeId": "t3f9ba18d31d41d046b71"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/83/33/4a/83334a3c-db04-3255-2c8d-81bdcd20f111/8809661191957_cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/the-way-i-am/1639267738?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "The Way I Am",
+        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。",
+        "sha256": "272bc489f883c71003e7f25ded611c8bb46b504be7f4ca8904c4f0873be4f564",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "272bc489f883c71003e7f25ded611c8bb46b504be7f4ca8904c4f0873be4f564",
+          "verdict": "unclear",
+          "reason": "面部、吉他细线和标题边缘明显软化与压缩锯齿，600并不足以证实真实清晰。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "So Fresh",
@@ -1062,7 +1079,14 @@
       "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
       "routeId": "e29ead608b57fbadbe623",
       "catalogCount": 5,
-      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80086733"
+      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80086733",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-218115",
+        "routeId": "e523bdf803309b15dc6cc",
+        "source": "https://music.bugs.co.kr/album/218115",
+        "catalogCount": 5,
+        "title": "조영수 All Star 2.5"
+      }
     },
     {
       "title": "Miss Me Or Diss Me",
@@ -1741,6 +1765,11 @@
             "codes": [],
             "source": "https://music.apple.com/us/album/cold-inst/1786483552?i=1786483555&uo=4",
             "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。正式曲名标明为伴奏版。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/cold-inst/1786483552?i=1786483555&uo=4",
+            "note": "平台核实具体录音，正式曲名明确标为伴奏版。 同平台同发行ID、日期、总曲数、录音ID及曲位一致，复用该版已核定位。"
           }
         }
       ],

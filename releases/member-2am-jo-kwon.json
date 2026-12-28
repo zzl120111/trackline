@@ -750,13 +750,33 @@
       "routeId": "eec24da0e851682b2ceda",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a3/f5/71/a3f5718f-2c80-1e3a-b28d-31b85c55f804/station-triple_t.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a3/f5/71/a3f5718f-2c80-1e3a-b28d-31b85c55f804/station-triple_t.jpg/600x600bb.jpg",
         "title": "Born to be Wild (feat.J.Y. Park)",
         "source": "https://music.apple.com/us/album/1147431424",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "sha256": "45baa3de7da9e2ec6d0332ef457fcb69ed275246ebf4980a199f64d7df89830d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "45baa3de7da9e2ec6d0332ef457fcb69ed275246ebf4980a199f64d7df89830d",
+          "verdict": "clear",
+          "reason": "细小纤维、字边及红色标签轮廓可辨。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a3/f5/71/a3f5718f-2c80-1e3a-b28d-31b85c55f804/station-triple_t.jpg/100x100bb.jpg",
+          "title": "Born to be Wild (feat.J.Y. Park)",
+          "source": "https://music.apple.com/us/album/1147431424",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "ONE / UNITED CUBE",
@@ -833,11 +853,19 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/28/04/41/28044112-5449-210b-0f82-b9f7e6805845/5054197332258.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/28/04/41/28044112-5449-210b-0f82-b9f7e6805845/5054197332258.jpg/1200x1200bb.jpg",
         "source": "https://music.apple.com/us/album/greetings-single/1641472691?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Greetings"
+        "title": "Greetings",
+        "w": 1200,
+        "h": 1200,
+        "method": "同一原始Apple Music封面CDN资源的1200像素版本，完整解码并比较100原图与原生裁切目视细节，非人工插值。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "插画黑色发丝轮廓、树叶笔触、路灯边缘与细韩文边界清楚，非简单插值。",
+          "sha256": "16f039a648b4762971ce5147e69ebcaf2c8418e16043ebc5a2d4805e4d8c38cc"
+        },
+        "sha256": "16f039a648b4762971ce5147e69ebcaf2c8418e16043ebc5a2d4805e4d8c38cc"
       },
       "full": true,
       "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
@@ -881,6 +909,33 @@
           },
           "participationSource": "https://music.apple.com/us/album/greetings-single/1641472691?uo=4",
           "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。"
+        }
+      ],
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/28/04/41/28044112-5449-210b-0f82-b9f7e6805845/5054197332258.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/greetings-single/1641472691?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Greetings"
+        },
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/28/04/41/28044112-5449-210b-0f82-b9f7e6805845/5054197332258.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/greetings-single/1641472691?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Greetings",
+          "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+          "sha256": "c000c8b5e21f384282955bac294c55bbd01af1aabb47f3fd46e9f4c90a00d340",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "c000c8b5e21f384282955bac294c55bbd01af1aabb47f3fd46e9f4c90a00d340",
+            "verdict": "unclear",
+            "reason": "实际原图100×100；人物轮廓及小字体在100px局限下明显模糊。",
+            "checkedAt": "2026-12-28T16:25:00+08:00"
+          }
         }
       ]
     },

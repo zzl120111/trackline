@@ -1138,12 +1138,14 @@
       "catalogCountSource": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7b/af/f1/7baff114-e6e5-ed65-6a7b-58fcdcfaf3e3/KM0001590-_OST-0717.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7b/af/f1/7baff114-e6e5-ed65-6a7b-58fcdcfaf3e3/KM0001590-_OST-0717.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/547136589",
+        "w": 600,
+        "h": 600,
         "title": "GHOST (Original Television Soundtrack)",
-        "source": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "sha256": "9504274ed52cafa6bbae2566cd9eb3c44a4c879dd8258e5da5fb30c7e15ed457",
+        "note": "同Apple Music数字发行ID及storefront的官方Artwork来源，实际原图解码尺寸；仅缺图时采用本平台准确底图，不替换更清晰既存图。",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
       },
       "fullEditionLink": {
         "routeId": "e7b5c47d97073aba6e90e",
@@ -1164,7 +1166,18 @@
         "canonicalSource": "https://music.apple.com/us/album/547136589",
         "positionMatches": 1,
         "note": "同Apple storefront与正式数字发行ID；当次Apple公开目录逐曲位/曲ID对应既有完整母版，原部分曲位的Apple曲ID一致，标题与署名保留来源；仅规范等价URL不新建版次。"
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7b/af/f1/7baff114-e6e5-ed65-6a7b-58fcdcfaf3e3/KM0001590-_OST-0717.jpg/100x100bb.jpg",
+          "title": "GHOST (Original Television Soundtrack)",
+          "source": "https://music.apple.com/us/album/ghost-original-television-soundtrack/547136589",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "The lord of the drama OST Part 4",
@@ -1951,6 +1964,34 @@
         "sha256": "b96bb372200b75a1fb3f8917ef2d3d4ee45bebf90dd3cff68c4fa4d719df4d25",
         "note": "指定版次商品／Spotify公开元数据原封面，实测解码，仅引用展示。"
       }
+    },
+    {
+      "title": "The Artist (조덕배 25주년 기념앨범 Part.4)",
+      "date": "2010-02-25",
+      "type": "single",
+      "credit": "MBLAQ",
+      "source": "https://music.bugs.co.kr/album/217855",
+      "typeSource": "https://music.bugs.co.kr/album/217855",
+      "full": true,
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.bugs.co.kr/album/217855",
+      "editionNote": "Bugs正式索引独立纪念单曲 1/1；조덕배原曲改编翻唱，C-LUV（Taewan）客串；总纪念专辑235310为后续合辑而非此独立版。Bugs直连503停止，来源为公开索引。",
+      "tracks": [
+        {
+          "title": "그대 내 맘에 들어오면은 (feat. C-LUV)",
+          "credit": "MBLAQ, C-LUV",
+          "url": "https://music.bugs.co.kr/track/1938820",
+          "disc": 1,
+          "number": 1,
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/217855",
+            "note": "平台标注主打"
+          },
+          "routeId": "tb16711dd73a5a549a180"
+        }
+      ],
+      "routeId": "e2e5038d4360af261bc54"
     }
   ],
   "routeHistory": [

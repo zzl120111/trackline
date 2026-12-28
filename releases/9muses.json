@@ -475,10 +475,32 @@
           "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80310839",
           "genre": "舞曲",
           "genreSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80310839",
-          "routeId": "t3e3c844e7bf2800a10a0"
+          "routeId": "t3e3c844e7bf2800a10a0",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80310839",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
-      "routeId": "e3b9d5bc4a68dca826b90"
+      "routeId": "e3b9d5bc4a68dca826b90",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/310/839/80310839_1346810283071_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80310839",
+        "w": 600,
+        "h": 600,
+        "title": "그 여자 작사 그 남자 작곡 시즌2 (MBC 뮤직)",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
+        "sha256": "f1f4c6bf417c437fd6c3ed9302a679bb43c43fb0e66fb16618dc3b7896584051",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f1f4c6bf417c437fd6c3ed9302a679bb43c43fb0e66fb16618dc3b7896584051",
+          "verdict": "clear",
+          "reason": "印刷标题、衣服格纹及头发线条能辨认，未见明显插值模糊",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "Dolls",

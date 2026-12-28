@@ -46,7 +46,12 @@
           "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80246621",
           "genre": "乡村吉他元素的流行舞曲",
           "genreSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80246621",
-          "routeId": "ta27be6208c5e1952573e"
+          "routeId": "ta27be6208c5e1952573e",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80246621",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "입술자국",
@@ -56,7 +61,12 @@
           "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80246621",
           "genre": "流行舞曲",
           "genreSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80246621",
-          "routeId": "tc82b8e3c8e5efc1a581f"
+          "routeId": "tc82b8e3c8e5efc1a581f",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80246621",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "쭈르르르르",
@@ -90,7 +100,24 @@
         }
       ],
       "sourceNote": "独立平台明确发行曲序及总数。",
-      "routeId": "e341a42e2b37103a8cbea"
+      "routeId": "e341a42e2b37103a8cbea",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/246/621/80246621_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80246621",
+        "w": 600,
+        "h": 600,
+        "title": "Charming Five Girls (EP)",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
+        "sha256": "fce8ec4dcf663af49e404a926bf42878783f15ae7d6ab087f21ef811ba2b43ab",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fce8ec4dcf663af49e404a926bf42878783f15ae7d6ab087f21ef811ba2b43ab",
+          "verdict": "unclear",
+          "reason": "人物脸部、衣服边缘明显模糊，小字呈像素化",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "Club Remix Time To Play",
@@ -121,7 +148,12 @@
           "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80256685",
           "genre": "乡村摇滚吉他元素的流行舞曲",
           "genreSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80256685",
-          "routeId": "te9633640a27bc39f7063"
+          "routeId": "te9633640a27bc39f7063",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80256685",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "네가 없이도",
@@ -210,7 +242,24 @@
         }
       ],
       "sourceNote": "独立平台明确发行曲序及总数。",
-      "routeId": "ee296626059dc2ec6f6f9"
+      "routeId": "ee296626059dc2ec6f6f9",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/256/685/80256685_1305093451662_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80256685",
+        "w": 600,
+        "h": 600,
+        "title": "Club Remix Time  To Play",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
+        "sha256": "5bf3f8b0bf6e92531942c409fa21ef55e8e7e4843af7a9520343193864366e85",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5bf3f8b0bf6e92531942c409fa21ef55e8e7e4843af7a9520343193864366e85",
+          "verdict": "unknown",
+          "reason": "原图刻意使用霓虹散射与光晕，不能从纯图形判定真实细节",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "Tears Of Mind",
@@ -292,7 +341,12 @@
           "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80371722",
           "genre": "中速流行抒情",
           "genreSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80371722",
-          "routeId": "tfa907218284a8ef5a608"
+          "routeId": "tfa907218284a8ef5a608",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80371722",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "사기쳤어",
@@ -346,7 +400,24 @@
         }
       ],
       "sourceNote": "Genie 6音频计数吻合，#1发行说明明确Dani参与feat；保留平台显示署名，注明Dani参与而非整碟成员。",
-      "routeId": "e32d18f0d737131773dc6"
+      "routeId": "e32d18f0d737131773dc6",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/371/722/80371722_1379384866807_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80371722",
+        "w": 600,
+        "h": 600,
+        "title": "First Love",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
+        "sha256": "44bfe3e33f5b44b38d91a1df938438036fe86ef94a5e50d3efb81610236714ec",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "44bfe3e33f5b44b38d91a1df938438036fe86ef94a5e50d3efb81610236714ec",
+          "verdict": "unknown",
+          "reason": "浅色风格柔焦，人物脸部细节偏少，难区分源图处理与放大",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

@@ -1426,7 +1426,8 @@
         "source": "https://music.apple.com/us/album/dream-high-2-original-soundtrack/512993607?uo=4",
         "w": 100,
         "h": 100,
-        "note": "Apple精确指定发行原图实际解码；仅显示来源。"
+        "note": "Apple精确指定发行原图实际解码；仅显示来源。",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-512993607",
@@ -1434,7 +1435,18 @@
         "title": "Dream High 2 (Original Soundtrack)",
         "catalogCount": 11,
         "source": "https://music.apple.com/us/album/512993607"
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/ba/f0/6bbaf011-b482-9531-3b69-fa6774417a18/DH2OffLine.jpg/100x100bb.jpg",
+          "title": "Dream High 2 (Original Soundtrack)",
+          "source": "https://music.apple.com/us/album/dream-high-2-original-soundtrack/512993607?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "Apple精确指定发行原图实际解码；仅显示来源。"
+        }
+      ]
     },
     {
       "title": "Together (From \"Dream High 2, Pt. 7 (Original Television Soundtrack)\")",
@@ -1509,14 +1521,26 @@
       "catalogCountSource": "https://music.apple.com/us/album/super-star-from-dream-high-2-pt-4-original-television/1782027253?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/86/0c/6f860cc4-25b5-a171-4ef4-0a92eeded2e3/8804775191558.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/86/0c/6f860cc4-25b5-a171-4ef4-0a92eeded2e3/8804775191558.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/super-star-from-dream-high-2-pt-4-original-television/1782027253?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Super Star (From \"Dream High 2, Pt. 4 (Original Television Soundtrack)\") - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
-      "editionNote": "Apple公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。"
+      "editionNote": "Apple公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/86/0c/6f860cc4-25b5-a171-4ef4-0a92eeded2e3/8804775191558.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/super-star-from-dream-high-2-pt-4-original-television/1782027253?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Super Star (From \"Dream High 2, Pt. 4 (Original Television Soundtrack)\") - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "Super Star (From \"Dream High 2,\" Pt. 4) - Single",
@@ -1542,14 +1566,34 @@
       "catalogCountSource": "https://music.apple.com/us/album/super-star-from-dream-high-2-pt-4-single/503933872?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6c/62/db/6c62db39-84bb-69db-7caf-9e6339f369a1/mzi.qglhicjp.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6c/62/db/6c62db39-84bb-69db-7caf-9e6339f369a1/mzi.qglhicjp.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/super-star-from-dream-high-2-pt-4-single/503933872?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Super Star (From \"Dream High 2,\" Pt. 4) - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "c40afede04fc01d6b3e1cf62083798112315f4b364ef947e41184eb8deb753e2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c40afede04fc01d6b3e1cf62083798112315f4b364ef947e41184eb8deb753e2",
+          "verdict": "clear",
+          "reason": "头发、眼睛和金色细字清楚，非插值。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
-      "editionNote": "Apple公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。"
+      "editionNote": "Apple公开发行母版完整曲目实时核实；此成员页仅列有明确署名的参与曲位，不将团体全曲当作个人录音。",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6c/62/db/6c62db39-84bb-69db-7caf-9e6339f369a1/mzi.qglhicjp.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/super-star-from-dream-high-2-pt-4-single/503933872?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Super Star (From \"Dream High 2,\" Pt. 4) - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     }
   ],
   "routeHistory": []

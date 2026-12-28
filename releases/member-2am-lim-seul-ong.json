@@ -1399,12 +1399,20 @@
         "source": "https://music.apple.com/us/album/good-start-2015-from-unpretty-rapstar-track-2-single/1740725737"
       },
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/c6/0b/56c60b7d-6e8d-501c-1385-6ccf9b62f69d/8809435813917_Cover.jpg/100x100bb.jpg",
         "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/c6/0b/56c60b7d-6e8d-501c-1385-6ccf9b62f69d/8809435813917_Cover.jpg/1200x1200bb.jpg",
         "source": "https://music.apple.com/us/album/good-start-2015-from-unpretty-rapstar-track-2-single/1740725737",
-        "w": 100,
-        "h": 100,
-        "title": "Good Start 2015 (From \"UNPRETTY RAPSTAR Track 2\")"
+        "title": "Good Start 2015 (From \"UNPRETTY RAPSTAR Track 2\")",
+        "w": 1200,
+        "h": 1200,
+        "method": "同一原始Apple Music封面CDN资源的1200像素版本，完整解码并比较100原图与原生裁切目视细节，非人工插值。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "肖像发丝、衣服字样及紫底细小署名清楚，真实细节明显增加。",
+          "sha256": "f3ef97ecb5dc52ed6e90035d77cfa3451f00b263b08355d8917a3e230c4b0d21"
+        },
+        "sha256": "f3ef97ecb5dc52ed6e90035d77cfa3451f00b263b08355d8917a3e230c4b0d21"
       },
       "full": true,
       "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
@@ -1431,6 +1439,33 @@
           "participationSource": "https://music.apple.com/us/album/good-start-2015-from-unpretty-rapstar-track-2-single/1740725737",
           "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
         }
+      ],
+      "previousCovers": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/c6/0b/56c60b7d-6e8d-501c-1385-6ccf9b62f69d/8809435813917_Cover.jpg/100x100bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/good-start-2015-from-unpretty-rapstar-track-2-single/1740725737",
+          "w": 100,
+          "h": 100,
+          "title": "Good Start 2015 (From \"UNPRETTY RAPSTAR Track 2\")"
+        },
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/c6/0b/56c60b7d-6e8d-501c-1385-6ccf9b62f69d/8809435813917_Cover.jpg/100x100bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/good-start-2015-from-unpretty-rapstar-track-2-single/1740725737",
+          "w": 100,
+          "h": 100,
+          "title": "Good Start 2015 (From \"UNPRETTY RAPSTAR Track 2\")",
+          "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+          "sha256": "cf253e747f39912d8dcdc194d481389585f740313556333fab8b06d33b701374",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "cf253e747f39912d8dcdc194d481389585f740313556333fab8b06d33b701374",
+            "verdict": "unclear",
+            "reason": "实际原图100×100；人像五官与底部说明文字无法清楚辨认。",
+            "checkedAt": "2026-12-28T16:25:00+08:00"
+          }
+        }
       ]
     },
     {
@@ -1452,7 +1487,8 @@
         "source": "https://music.apple.com/us/album/dr-jin-original-television-soundtrack-pt-3-single/1623596114?uo=4",
         "w": 100,
         "h": 100,
-        "title": "Dr. Jin (Original Television Soundtrack), Pt. 3"
+        "title": "Dr. Jin (Original Television Soundtrack), Pt. 3",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
       },
       "full": true,
       "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
@@ -1496,6 +1532,16 @@
           },
           "participationSource": "https://music.apple.com/us/album/dr-jin-original-television-soundtrack-pt-3-single/1623596114?uo=4",
           "participationNote": "该次发行平台同署名伴奏版，并不另计个人演唱。"
+        }
+      ],
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/84/52/908452c4-db78-0b2d-4a45-0bf2db06ee9e/8809856813848.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dr-jin-original-television-soundtrack-pt-3-single/1623596114?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Dr. Jin (Original Television Soundtrack), Pt. 3"
         }
       ]
     }

@@ -80,7 +80,16 @@
         "source": "https://music.apple.com/us/album/1056534490",
         "w": 100,
         "h": 100,
-        "title": "SUPER SHOW 6 - SUPER JUNIOR The 6th WORLD TOUR (Live)"
+        "title": "SUPER SHOW 6 - SUPER JUNIOR The 6th WORLD TOUR (Live)",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "sha256": "7c0b746f802dbb65896a36f2acb6c325efdbea0a1163cf8c0b676877f0aab9f1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7c0b746f802dbb65896a36f2acb6c325efdbea0a1163cf8c0b676877f0aab9f1",
+          "verdict": "unclear",
+          "reason": "实际原图100×100；封面顶部、底部文字因100px模糊不可读。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "catalogCount": 36,
       "catalogCountSource": "https://music.apple.com/us/album/super-show-6-super-junior-the-6th-world-tour-live/1056534490?uo=4",
@@ -93,6 +102,16 @@
       },
       "participationPositions": [
         11
+      ],
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/82/72/72/827272c6-585b-dc82-d4b9-2dd001b3b09e/mzm.pwybbvkp.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1056534490",
+          "w": 100,
+          "h": 100,
+          "title": "SUPER SHOW 6 - SUPER JUNIOR The 6th WORLD TOUR (Live)"
+        }
       ]
     },
     {
@@ -318,7 +337,8 @@
         "source": "https://music.apple.com/us/album/854898960",
         "w": 100,
         "h": 100,
-        "title": "Super Show 3 - The 3rd Asia Tour (Live)"
+        "title": "Super Show 3 - The 3rd Asia Tour (Live)",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
       },
       "catalogCount": 37,
       "catalogCountSource": "https://music.apple.com/us/album/super-show-3-the-3rd-asia-tour-live/854898960?uo=4",
@@ -346,7 +366,17 @@
         "title": "Super Show 3 - The 3rd Asia Tour (Live)",
         "source": "https://music.apple.com/us/album/854898960",
         "catalogCount": 37
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/854898960",
+          "w": 100,
+          "h": 100,
+          "title": "Super Show 3 - The 3rd Asia Tour (Live)"
+        }
+      ]
     }
   ],
   "routeHistory": []

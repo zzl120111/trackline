@@ -286,7 +286,14 @@
         }
       ],
       "editionNote": "18曲母版；仅IU #3。",
-      "routeId": "e1a1c5e4601f993859c2d"
+      "routeId": "e1a1c5e4601f993859c2d",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-186601",
+        "routeId": "e7f33059d626fdea40f05",
+        "source": "https://music.bugs.co.kr/album/186601",
+        "catalogCount": 18,
+        "title": "Strike Love / 2009 외인구단 (Original Soundtrack)"
+      }
     },
     {
       "title": "Queen Seondeok (Original Soundtrack)",
@@ -328,6 +335,13 @@
         "artist": "source-edition-15573c23bedb49",
         "sameEditionVerified": false,
         "note": "Melon官方2009-09-14完整20曲，#7/#11题名及IU署名与原Bugs参与位一致，不宣称跨平台同ID。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-198581",
+        "routeId": "ecd7fa433efc076dc17db",
+        "source": "https://music.bugs.co.kr/album/198581",
+        "catalogCount": 20,
+        "title": "Queen Seondeok (Original Soundtrack)"
       }
     },
     {
@@ -543,15 +557,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "ee503943c6c96559a2a89",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/1a/21/a3/1a21a325-660c-2175-8546-eda100f1cf3a/dj.jxgmbvvd.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/telecinema-project-vol-6-19-nineteen-soundtrack-single/381663972?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Telecinema Project, Vol. 6 - 19 (Nineteen) [Soundtrack]"
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734c03926869e8e25458a7f568",
+        "source": "https://open.spotify.com/album/087Qz67n7iBagSgjWa3qvY",
+        "w": 640,
+        "h": 640,
+        "title": "Telecinema Project Vol.6 - Five Finger",
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "0f12419501a8b8010b7e086ee06a60d6b627830d49723f3f66a640cd68309419",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0f12419501a8b8010b7e086ee06a60d6b627830d49723f3f66a640cd68309419",
+          "verdict": "unclear",
+          "reason": "脸部和发丝呈明显软糊且有粗糙压缩，文字边缘也软",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/telecinema-project-vol-6-19-nineteen-soundtrack-single/381663972?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/telecinema-project-vol-6-19-nineteen-soundtrack-single/381663972?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/1a/21/a3/1a21a325-660c-2175-8546-eda100f1cf3a/dj.jxgmbvvd.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/telecinema-project-vol-6-19-nineteen-soundtrack-single/381663972?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Telecinema Project, Vol. 6 - 19 (Nineteen) [Soundtrack]"
+        }
+      ]
     },
     {
       "title": "Nitpicking",
@@ -845,7 +878,14 @@
         }
       ],
       "editionNote": "原版两曲；IU仅#2，非IU曲目未混入。",
-      "routeId": "e63e70ceca985aa8e3c41"
+      "routeId": "e63e70ceca985aa8e3c41",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-254169",
+        "routeId": "ee39cb19f1a2d2320d772",
+        "source": "https://music.bugs.co.kr/album/254169",
+        "catalogCount": 2,
+        "title": "Dream High (Original Soundtrack), Part.1"
+      }
     },
     {
       "title": "Dream High (Original Soundtrack)",
@@ -870,7 +910,14 @@
         }
       ],
       "editionNote": "母版12曲，IU参与#2。",
-      "routeId": "e72bafa9e2ba153ccd9f5"
+      "routeId": "e72bafa9e2ba153ccd9f5",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-264185",
+        "routeId": "ee891db15c51e49915dea",
+        "source": "https://music.bugs.co.kr/album/264185",
+        "catalogCount": 12,
+        "title": "Dream High (Original Soundtrack)"
+      }
     },
     {
       "title": "Real+",
@@ -3498,13 +3545,33 @@
       "routeId": "eba0bc2d1cfcf79662442",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/fb/31/73fb31ac-1ca6-643d-3bef-44832b988fbf/cover_KM0014893_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/ganadara-feat-iu-single/1613272549",
-        "w": 100,
-        "h": 100,
-        "title": "GANADARA (feat. IU)",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/fb/31/73fb31ac-1ca6-643d-3bef-44832b988fbf/cover_KM0014893_1.jpg/600x600bb.jpg",
+        "title": "GANADARA (feat. IU) - Single",
+        "source": "https://music.apple.com/us/album/ganadara-feat-iu-single/1613272549?uo=4",
+        "w": 600,
+        "h": 600,
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "sha256": "e1ed124d81989c56f03a6793bf7d70c19d258a05ec467acc2bb7be126f60123b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e1ed124d81989c56f03a6793bf7d70c19d258a05ec467acc2bb7be126f60123b",
+          "verdict": "clear",
+          "reason": "上方文字直边清楚，立体字光泽渐变为设计原样。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/fb/31/73fb31ac-1ca6-643d-3bef-44832b988fbf/cover_KM0014893_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/ganadara-feat-iu-single/1613272549",
+          "w": 100,
+          "h": 100,
+          "title": "GANADARA (feat. IU)",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "People Pt.2",

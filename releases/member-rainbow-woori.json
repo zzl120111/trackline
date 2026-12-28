@@ -189,11 +189,33 @@
           "url": "https://www.genie.co.kr/detail/albumInfo?axnm=86977176",
           "disc": 1,
           "number": 1,
-          "routeId": "t3616bdd20b3b21f770c2"
+          "routeId": "t3616bdd20b3b21f770c2",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86977176",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "additionalSource": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008344277",
-      "routeId": "ee70dba15b583c346ad11"
+      "routeId": "ee70dba15b583c346ad11",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/086/977/176/86977176_1763953294303_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86977176",
+        "w": 600,
+        "h": 600,
+        "title": "Good In Smile",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
+        "sha256": "ebac6ba529421ff41eab27c2b34f954c2f9dfc48ae20ec0d4d921b1c54262565",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ebac6ba529421ff41eab27c2b34f954c2f9dfc48ae20ec0d4d921b1c54262565",
+          "verdict": "clear",
+          "reason": "黄色字边、烛芯与火焰边沿可辨，奶油背景有景深效果",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

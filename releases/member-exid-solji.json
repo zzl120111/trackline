@@ -369,12 +369,21 @@
       "routeId": "e99cd9b7c8d73c03c35c4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/f5/f2/mzi.nllmwvhl.jpg/100x100bb.jpg",
-        "title": "My Wife Came Back (Original Soundtrack), Pt. 2 - EP",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/f5/f2/mzi.nllmwvhl.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/361365597",
-        "w": 71,
-        "h": 100,
-        "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+        "w": 427,
+        "h": 600,
+        "title": "My Wife Came Back (Original Soundtrack), Pt. 2 - EP",
+        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
+        "sha256": "59d7869f3efdeccb4cbded63e7ec44a802f79a13cd948143532b44031197283e",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "59d7869f3efdeccb4cbded63e7ec44a802f79a13cd948143532b44031197283e",
+          "verdict": "clear",
+          "reason": "人物帽衣、发丝和文字清楚，尽管非方图。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-361365597",
@@ -382,7 +391,18 @@
         "title": "My Wife Came Back (Original Soundtrack), Pt. 2 - EP",
         "source": "https://music.apple.com/us/album/361365597",
         "catalogCount": 4
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/f5/f2/mzi.nllmwvhl.jpg/100x100bb.jpg",
+          "title": "My Wife Came Back (Original Soundtrack), Pt. 2 - EP",
+          "source": "https://music.apple.com/us/album/361365597",
+          "w": 71,
+          "h": 100,
+          "note": "同一Apple发行ID原封面响应实测解码，来源引用，非本地转载或截图。"
+        }
+      ]
     },
     {
       "identitySource": "https://music.bugs.co.kr/artist/80147421",
@@ -2126,6 +2146,13 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/203869/20386909.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20386909",
+        "routeId": "ef9ec6901025e9f8d022c",
+        "source": "https://music.bugs.co.kr/album/20386909",
+        "catalogCount": 17,
+        "title": "당신의 운명을 쓰고 있습니다 OST"
       }
     },
     {
@@ -2501,6 +2528,13 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/204742/20474299.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20474299",
+        "routeId": "ed7b24d1e667cb6206310",
+        "source": "https://music.bugs.co.kr/album/20474299",
+        "catalogCount": 11,
+        "title": "DNA 싱어 - 판타스틱 패밀리 Round 2&3"
       }
     },
     {
@@ -2534,6 +2568,13 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/40769/4076982.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4076982",
+        "routeId": "e22e52e751fc644831fc3",
+        "source": "https://music.bugs.co.kr/album/4076982",
+        "catalogCount": 5,
+        "title": "뉴페스타 EPISODE.3"
       }
     },
     {
@@ -3548,6 +3589,13 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/41375/4137557.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4137557",
+        "routeId": "e20c4ca2590e43fcb6a82",
+        "source": "https://music.bugs.co.kr/album/4137557",
+        "catalogCount": 20,
+        "title": "현역가왕3 본선 1차전 주홍글씨 PART 1"
       }
     },
     {
@@ -3810,6 +3858,13 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/41428/4142888.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4142888",
+        "routeId": "ed9a1d0a46e09638f953e",
+        "source": "https://music.bugs.co.kr/album/4142888",
+        "catalogCount": 16,
+        "title": "현역가왕3 결승 2차 현역의 노래"
       }
     },
     {

@@ -43,15 +43,34 @@
       "routeId": "e027117b970e1eb0e9bf1",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/1d/68/13/mzi.tjtpzosz.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/1d/68/13/mzi.tjtpzosz.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/432275879",
         "title": "Do U Wanna B?",
-        "w": 73,
-        "h": 100,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "w": 441,
+        "h": 600,
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "4c68c61ada7d489657531b5b9ef455a34a87cbc8c8c78a6bb1ed181e0c8b45a2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4c68c61ada7d489657531b5b9ef455a34a87cbc8c8c78a6bb1ed181e0c8b45a2",
+          "verdict": "clear",
+          "reason": "几何图案圆点与标志直线边缘清晰，小字可辨。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/432275879"
+      "catalogCountSource": "https://music.apple.com/us/album/432275879",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/1d/68/13/mzi.tjtpzosz.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/432275879",
+          "title": "Do U Wanna B?",
+          "w": 73,
+          "h": 100,
+          "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        }
+      ]
     },
     {
       "title": "New Kids On The Block",
@@ -678,7 +697,24 @@
       "routeId": "e73b514bdd426662e0c29",
       "catalogCount": 5,
       "catalogCountSource": "https://music.bugs.co.kr/album/389011",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c9c58101394306d8fccaeeb8",
+        "source": "https://open.spotify.com/album/5AujjoJ3gAth9YnrIXa7Ww",
+        "w": 640,
+        "h": 640,
+        "title": "Very Good",
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "1de7ce72baeb8bb5087587b3d52e0bd1d006d8cbc2355deba4388878dbf7643b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1de7ce72baeb8bb5087587b3d52e0bd1d006d8cbc2355deba4388878dbf7643b",
+          "verdict": "clear",
+          "reason": "金属标志边缘及背景细线装饰可辨",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "HER",
@@ -776,7 +812,24 @@
       "routeId": "ed396febf618bad086ae4",
       "catalogCount": 6,
       "catalogCountSource": "https://music.bugs.co.kr/album/424591",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739b5b9760a4d371d2253f4d6f",
+        "source": "https://open.spotify.com/album/5wHs7NGuapCYtY4wWsYMi3",
+        "w": 640,
+        "h": 640,
+        "title": "HER",
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "1dac45ac7c8c72c0e7993c5eb161fb17aed726b440d63712354ee6ad171d6e1f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1dac45ac7c8c72c0e7993c5eb161fb17aed726b440d63712354ee6ad171d6e1f",
+          "verdict": "clear",
+          "reason": "粉色装饰图案、线条和小字可辨，未见明显放大模糊",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "Blooming Period",
@@ -1114,7 +1167,24 @@
       "routeId": "ee8721c65d2fb7dc3471c",
       "catalogCount": 5,
       "catalogCountSource": "https://music.bugs.co.kr/album/20128315",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273abc339bef0027ea0cff76db0",
+        "source": "https://open.spotify.com/album/2E88InijeUw9UL0B7kmfe9",
+        "w": 640,
+        "h": 640,
+        "title": "MONTAGE",
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "469665724a99da258f7fd43e2157e1dc5ee78ecd8669a393ffe4a00a37417b4b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "469665724a99da258f7fd43e2157e1dc5ee78ecd8669a393ffe4a00a37417b4b",
+          "verdict": "clear",
+          "reason": "文字和做旧纹理层次清楚，非整体软糊",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "Block B THE BEST",

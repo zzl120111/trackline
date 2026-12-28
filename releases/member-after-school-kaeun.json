@@ -22,7 +22,12 @@
           "genre": "抒情",
           "genreSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81238510",
           "routeId": "t46937effc64ea474d1af",
-          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81238510"
+          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81238510",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81238510",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "기억할게 (inst.)",
@@ -48,7 +53,24 @@
         }
       ],
       "editionNote": "High Entertainment艺人官方履历、Genie及Bugs发行曲序一致。",
-      "routeId": "eea5b05175b2491c32281"
+      "routeId": "eea5b05175b2491c32281",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/081/238/510/81238510_1562573435022_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81238510",
+        "w": 600,
+        "h": 600,
+        "title": "기억할게",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
+        "sha256": "13b5729b0512811009845ddb65222440832e7f9df9806837a7cff0792c63cece",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "13b5729b0512811009845ddb65222440832e7f9df9806837a7cff0792c63cece",
+          "verdict": "clear",
+          "reason": "眼睛与发丝轮廓细节可见，皮肤柔化不影响局部细节",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "Project 10, Vol. 6",

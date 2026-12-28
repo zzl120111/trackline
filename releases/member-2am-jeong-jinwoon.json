@@ -745,7 +745,8 @@
         "source": "https://music.apple.com/us/album/dream-high-2-original-soundtrack/512993607?uo=4",
         "w": 100,
         "h": 100,
-        "note": "Apple精确指定发行原图实际解码；仅显示来源。"
+        "note": "Apple精确指定发行原图实际解码；仅显示来源。",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-512993607",
@@ -753,7 +754,18 @@
         "title": "Dream High 2 (Original Soundtrack)",
         "catalogCount": 11,
         "source": "https://music.apple.com/us/album/512993607"
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/ba/f0/6bbaf011-b482-9531-3b69-fa6774417a18/DH2OffLine.jpg/100x100bb.jpg",
+          "title": "Dream High 2 (Original Soundtrack)",
+          "source": "https://music.apple.com/us/album/dream-high-2-original-soundtrack/512993607?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "Apple精确指定发行原图实际解码；仅显示来源。"
+        }
+      ]
     },
     {
       "title": "KARA SoloCollection",
@@ -816,7 +828,8 @@
         "source": "https://music.apple.com/us/album/dream-high-pt-6-original-television-soundtrack-single/1781803856?uo=4",
         "w": 100,
         "h": 100,
-        "title": "Dream High, Pt. 6 (Original Television Soundtrack)"
+        "title": "Dream High, Pt. 6 (Original Television Soundtrack)",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
       },
       "full": false,
       "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
@@ -840,7 +853,74 @@
           "participationSource": "https://music.apple.com/us/album/dream-high-pt-6-original-television-soundtrack-single/1781803856?uo=4",
           "participationNote": "同一来源母版逐曲位明确署名，或曲名明确列出此成员；不把团体其他录音当个人发行。"
         }
+      ],
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/da/29/56da2944-34ba-ad11-57f1-d644250fe92e/8804775191510.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dream-high-pt-6-original-television-soundtrack-single/1781803856?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Dream High, Pt. 6 (Original Television Soundtrack)"
+        }
       ]
+    },
+    {
+      "title": "KARA ALBUM COLLECTION [Japan 5CD+5DVD box]",
+      "date": "2014-03-26",
+      "type": "compilation",
+      "credit": "KARA",
+      "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+      "typeSource": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+      "catalogCount": 60,
+      "catalogCountSource": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+      "full": false,
+      "tracks": [
+        {
+          "title": "ロスト （feat． ジヌン of 2AM）",
+          "credit": "Nicole feat. Jinwoon (2AM)",
+          "disc": 3,
+          "number": 2,
+          "url": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+          "participationSource": "https://www.universal-music.co.jp/kara/products/umck-1427/",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-2am-jeong-jinwoon",
+              "name": "Jeong Jinwoon",
+              "role": "已核实实际演唱者",
+              "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+              "identitySource": "https://www.universal-music.co.jp/kara/products/umck-1427/"
+            },
+            {
+              "id": "member-kara-nicole",
+              "name": "Nicole",
+              "role": "已核实实际演唱者",
+              "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+              "identitySource": "https://www.universal-music.co.jp/kara/products/umck-1427/"
+            }
+          ],
+          "routeId": "tc34dbeda318529979676"
+        }
+      ],
+      "editionNote": "实际参与曲位视图：已核实具体来源发行与明确本人演唱署名；仅列实际独唱／合唱以及同名伴奏发行曲位，保留完整母版分母，不计全团作品。",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "url": "https://content-jp.umgi.net/products/um/UMCK-9670_qpO_extralarge.jpg?12052017120228",
+        "title": "KARA ALBUM COLLECTION [Japan 5CD+5DVD box]",
+        "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+        "w": 500,
+        "h": 500,
+        "note": "日本环球相应版本商品官网 og:image，原图实测PNG 500×500，不作永久复制。"
+      },
+      "fullEditionLink": {
+        "artist": "kara",
+        "routeId": "e4017cfa038d9cdbdd4bd",
+        "title": "KARA ALBUM COLLECTION [Japan 5CD+5DVD box]",
+        "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+        "catalogCount": 60
+      },
+      "routeId": "e7ee5ff40667e79a50abd"
     }
   ],
   "routeHistory": []

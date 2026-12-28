@@ -397,7 +397,16 @@
         "w": 100,
         "h": 100,
         "title": "電視劇《山月不知心底事》原聲帶 - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "sha256": "f50794cbd86fa283a117eff5f8effb5b7acf106533385007730d8ba6d6ef31c3",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f50794cbd86fa283a117eff5f8effb5b7acf106533385007730d8ba6d6ef31c3",
+          "verdict": "unclear",
+          "reason": "实际原图100×100；手写标题、人物轮廓模糊。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-9b708855b1866b",
@@ -436,7 +445,18 @@
           }
         ],
         "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/40/0f/25400f76-f2c4-3ac8-8b9e-44a1ce8b87f8/4711508070872.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/%E9%9B%BB%E8%A6%96%E5%8A%87-%E5%B1%B1%E6%9C%88%E4%B8%8D%E7%9F%A5%E5%BF%83%E5%BA%95%E4%BA%8B-%E5%8E%9F%E8%81%B2%E5%B8%B6-ep/1743914410?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "電視劇《山月不知心底事》原聲帶 - EP",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     }
   ],
   "routeHistory": []

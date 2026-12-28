@@ -47,11 +47,12 @@
       "editionNote": "该节目合作企划完整来源共2曲，B.I仅参与第1首 BE I，第2首 I AM 为 Iron 独立演唱；保留完整源版与原有路由，第2首不计B.I个人录音。Apple与Spotify确切版次、曲序、艺人署名已核。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/d2/0b/bad20b04-139c-675f-4e72-603c457cf38a/8809388748861_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/d2/0b/bad20b04-139c-675f-4e72-603c457cf38a/8809388748861_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/show-me-the-money3-pt-1-single/1614751963?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Show Me the Money3, Pt. 1"
+        "w": 600,
+        "h": 600,
+        "title": "Show Me the Money3, Pt. 1",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "e59401c96a96f3b762aa5",
       "catalogCount": 2,
@@ -61,7 +62,17 @@
       ],
       "artistParticipationCount": 1,
       "archiveScope": "合作企划完整源版（非个人独立发行）",
-      "identitySource": "https://music.bugs.co.kr/artist/80200667?wl_ref=list_ar_01_ar"
+      "identitySource": "https://music.bugs.co.kr/artist/80200667?wl_ref=list_ar_01_ar",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/d2/0b/bad20b04-139c-675f-4e72-603c457cf38a/8809388748861_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/show-me-the-money3-pt-1-single/1614751963?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Show Me the Money3, Pt. 1"
+        }
+      ]
     },
     {
       "title": "SHOEBOX",
@@ -79,10 +90,10 @@
       "full": false,
       "editionNote": "Spotify READY 12/12；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "epik-high",
-        "routeId": "e91f32f842f22a0f074cd",
+        "artist": "source-edition-0b6949f8d1d7dc",
         "title": "SHOEBOX",
-        "source": "https://music.apple.com/us/album/shoebox/1316881090",
+        "routeId": "e0b6949f8d1d7dc757045",
+        "source": "https://open.spotify.com/album/3jdV0dbTuNfdRwEimoJ28a",
         "catalogCount": 12
       },
       "routeId": "ea20527e131325f579c5f",
@@ -105,7 +116,16 @@
         "h": 640,
         "title": "SHOEBOX",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "epik-high",
+          "routeId": "e91f32f842f22a0f074cd",
+          "title": "SHOEBOX",
+          "source": "https://music.apple.com/us/album/shoebox/1316881090",
+          "catalogCount": 12
+        }
+      ]
     },
     {
       "title": "WELCOME BACK",
@@ -220,10 +240,10 @@
       "full": false,
       "editionNote": "Spotify READY 25/25；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e9c2a7581c2648909210b",
-        "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN (Live)",
-        "source": "https://music.apple.com/jp/album/ikoncert-2016-showtime-tour-in-japan-live/1121906236",
+        "artist": "source-edition-909e1f20ec6da6",
+        "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN",
+        "routeId": "e909e1f20ec6da6929d6c",
+        "source": "https://open.spotify.com/album/7ouScG271oaf5vim9vpb2w",
         "catalogCount": 25
       },
       "routeId": "e9d312e004695cb5688be",
@@ -255,6 +275,15 @@
           "durationMs": 209773,
           "routeId": "t2edd00c883653b43ae36"
         }
+      ],
+      "previousFullEditionLinks": [
+        {
+          "artist": "ikon",
+          "routeId": "e9c2a7581c2648909210b",
+          "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN (Live)",
+          "source": "https://music.apple.com/jp/album/ikoncert-2016-showtime-tour-in-japan-live/1121906236",
+          "catalogCount": 25
+        }
       ]
     },
     {
@@ -273,10 +302,10 @@
       "full": false,
       "editionNote": "Spotify READY 22/22；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "eec7ec2365839d0073e3a",
-        "title": "iKON JAPAN TOUR 2016 (Live)",
-        "source": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
+        "artist": "source-edition-53dd6a0e13afc3",
+        "title": "iKON JAPAN TOUR 2016",
+        "routeId": "e53dd6a0e13afc397cbcc",
+        "source": "https://open.spotify.com/album/0gPm3ZwLVYjLipsIT5p6jP",
         "catalogCount": 22
       },
       "routeId": "ef87040485ff6ab7d3a58",
@@ -289,6 +318,15 @@
           "url": "https://open.spotify.com/track/78JXJxmapzYoqvkrFX1LNn",
           "durationMs": 205800,
           "routeId": "t7513ed0672a0105940ec"
+        }
+      ],
+      "previousFullEditionLinks": [
+        {
+          "artist": "ikon",
+          "routeId": "eec7ec2365839d0073e3a",
+          "title": "iKON JAPAN TOUR 2016 (Live)",
+          "source": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
+          "catalogCount": 22
         }
       ]
     },
@@ -308,10 +346,10 @@
       "full": false,
       "editionNote": "Spotify READY 22/22；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e99245ab470774546d5f2",
+        "artist": "source-edition-62f915754f5445",
         "title": "iKON JAPAN DOME TOUR 2017",
-        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017/1281875599?uo=4",
+        "routeId": "e62f915754f5445e437af",
+        "source": "https://open.spotify.com/album/2yNXK5t2Dm48AOWDoePBUt",
         "catalogCount": 22
       },
       "routeId": "ebe33e737389ca7cf7162",
@@ -348,7 +386,16 @@
         "h": 640,
         "title": "iKON JAPAN DOME TOUR 2017",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "ikon",
+          "routeId": "e99245ab470774546d5f2",
+          "title": "iKON JAPAN DOME TOUR 2017",
+          "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017/1281875599?uo=4",
+          "catalogCount": 22
+        }
+      ]
     },
     {
       "title": "iKON JAPAN DOME TOUR 2017 追加公演 SET LIST",
@@ -366,10 +413,10 @@
       "full": false,
       "editionNote": "Spotify READY 20/20；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "ef0c20cb04fb590ffbdb1",
+        "artist": "source-edition-33c5f8a49682ef",
         "title": "iKON JAPAN DOME TOUR 2017 追加公演 SET LIST",
-        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-%E8%BF%BD%E5%8A%A0%E5%85%AC%E6%BC%94-set-list/1310116036?uo=4",
+        "routeId": "e33c5f8a49682eff7a9ca",
+        "source": "https://open.spotify.com/album/5NAs1mNigS6cn7wSgImG5V",
         "catalogCount": 20
       },
       "routeId": "ef15f934e495fb45ae8f2",
@@ -397,7 +444,16 @@
         "h": 640,
         "title": "iKON JAPAN DOME TOUR 2017 追加公演 SET LIST",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "ikon",
+          "routeId": "ef0c20cb04fb590ffbdb1",
+          "title": "iKON JAPAN DOME TOUR 2017 追加公演 SET LIST",
+          "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-%E8%BF%BD%E5%8A%A0%E5%85%AC%E6%BC%94-set-list/1310116036?uo=4",
+          "catalogCount": 20
+        }
+      ]
     },
     {
       "title": "Return",
@@ -459,10 +515,10 @@
       "full": false,
       "editionNote": "Spotify READY 19/19；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e9ac19f6507e82ea83b46",
-        "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)",
-        "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
+        "artist": "source-edition-83cbea5f406755",
+        "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS",
+        "routeId": "e83cbea5f406755cdf790",
+        "source": "https://open.spotify.com/album/6emwLQkhGmqcQDW1uKfntg",
         "catalogCount": 19
       },
       "routeId": "e365647f5cdbdc28354d1",
@@ -499,7 +555,16 @@
         "h": 640,
         "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "ikon",
+          "routeId": "e9ac19f6507e82ea83b46",
+          "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)",
+          "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
+          "catalogCount": 19
+        }
+      ]
     },
     {
       "title": "RETURN",
@@ -517,11 +582,11 @@
       "full": false,
       "editionNote": "Spotify READY 11/11；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e0ce3e540d61d87c34993",
-        "title": "RETURN",
-        "source": "https://music.apple.com/us/album/return/1436069044?uo=4",
-        "catalogCount": 11
+        "artist": "source-edition-4cc272ff791d48",
+        "routeId": "e4cc272ff791d48cddbd5",
+        "source": "https://open.spotify.com/album/6OP6YVdB9w896N5fZ1niIM",
+        "catalogCount": 11,
+        "title": "RETURN"
       },
       "routeId": "e89f2af61e888334c7450",
       "tracks": [
@@ -543,7 +608,16 @@
         "h": 640,
         "title": "RETURN",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "ikon",
+          "routeId": "e0ce3e540d61d87c34993",
+          "title": "RETURN",
+          "source": "https://music.apple.com/us/album/return/1436069044?uo=4",
+          "catalogCount": 11
+        }
+      ]
     },
     {
       "title": "iKON JAPAN TOUR 2018",
@@ -561,10 +635,10 @@
       "full": false,
       "editionNote": "Spotify READY 19/19；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "e6906414fc282ac40ab30",
+        "artist": "source-edition-91ab5fdcaa549f",
         "title": "iKON JAPAN TOUR 2018",
-        "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035",
+        "routeId": "e91ab5fdcaa549f2339cd",
+        "source": "https://open.spotify.com/album/2iIBLtvuCMko1fWTQ6vvhb",
         "catalogCount": 19
       },
       "routeId": "ebc1d6fd5448dd74636e5",
@@ -596,7 +670,16 @@
         "h": 640,
         "title": "iKON JAPAN TOUR 2018",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "ikon",
+          "routeId": "e6906414fc282ac40ab30",
+          "title": "iKON JAPAN TOUR 2018",
+          "source": "https://music.apple.com/jp/album/ikon-japan-tour-2018/1455717035",
+          "catalogCount": 19
+        }
+      ]
     },
     {
       "title": "24℃",
@@ -614,11 +697,11 @@
       "full": false,
       "editionNote": "Spotify READY 5/5；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "leehi",
-        "routeId": "e1c0ba519208291da4f94",
-        "title": "24℃",
-        "source": "https://music.apple.com/us/album/24-ep/1465212910?uo=4",
-        "catalogCount": 5
+        "artist": "source-edition-473aa0077dca77",
+        "routeId": "e473aa0077dca774b3428",
+        "source": "https://open.spotify.com/album/5u9CP1NknadV33hZepVEy5",
+        "catalogCount": 5,
+        "title": "24℃"
       },
       "routeId": "edba5f83379836d34d1cd",
       "tracks": [
@@ -640,7 +723,16 @@
         "h": 640,
         "title": "24℃",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "leehi",
+          "routeId": "e1c0ba519208291da4f94",
+          "title": "24℃",
+          "source": "https://music.apple.com/us/album/24-ep/1465212910?uo=4",
+          "catalogCount": 5
+        }
+      ]
     },
     {
       "title": "Epik High Is Here 上, Pt.1",
@@ -658,11 +750,11 @@
       "full": false,
       "editionNote": "Spotify READY 10/10；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "epik-high",
-        "routeId": "ee8c5f71dda4bf4d5fa66",
-        "title": "Epik High Is Here 上, Pt.1",
-        "source": "https://music.apple.com/us/album/epik-high-is-here-%E4%B8%8A-pt-1/1606339087?uo=4",
-        "catalogCount": 10
+        "artist": "source-edition-90702b924ada3b",
+        "routeId": "e90702b924ada3bfbde16",
+        "source": "https://open.spotify.com/album/5MH95tw9aZo7ayqkfsRzMu",
+        "catalogCount": 10,
+        "title": "Epik High Is Here 上 (Part 1)"
       },
       "routeId": "eae51c2349b6170383e05",
       "tracks": [
@@ -684,7 +776,16 @@
         "h": 640,
         "title": "Epik High Is Here 上, Pt.1",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "epik-high",
+          "routeId": "ee8c5f71dda4bf4d5fa66",
+          "title": "Epik High Is Here 上, Pt.1",
+          "source": "https://music.apple.com/us/album/epik-high-is-here-%E4%B8%8A-pt-1/1606339087?uo=4",
+          "catalogCount": 10
+        }
+      ]
     },
     {
       "title": "Midnight Blue (LOVE STREAMING)",
@@ -780,15 +881,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/66/dd/e066dd90-8d29-27d9-d157-8558f82fdb43/8720205785886.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/66/dd/e066dd90-8d29-27d9-d157-8558f82fdb43/8720205785886.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/got-it-like-that-single/1769189457?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Got It Like That"
+        "w": 600,
+        "h": 600,
+        "title": "Got It Like That",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "f5098631d7e4ed58eb5c8c2bc77b8473a6a36e23d3227954ca9151b98b3d7d3b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f5098631d7e4ed58eb5c8c2bc77b8473a6a36e23d3227954ca9151b98b3d7d3b",
+          "verdict": "unknown",
+          "reason": "极简机翼渐变与雾化天空，缺少细节参照，无法确认实际高清。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "routeId": "e72e2b8cf99653b79e7fb",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/got-it-like-that-single/1769189457?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/got-it-like-that-single/1769189457?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/66/dd/e066dd90-8d29-27d9-d157-8558f82fdb43/8720205785886.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/got-it-like-that-single/1769189457?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Got It Like That"
+        }
+      ]
     },
     {
       "title": "WATERFALL",
@@ -976,11 +1096,11 @@
       "full": false,
       "editionNote": "Spotify READY 10/10；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
       "fullEditionLink": {
-        "artist": "leehi",
-        "routeId": "eb41bf1f935dc5ab121e8",
-        "title": "4 ONLY",
-        "source": "https://music.apple.com/us/album/4-only/1584615645?uo=4",
-        "catalogCount": 10
+        "artist": "source-edition-470df7ffc73abd",
+        "routeId": "e470df7ffc73abdef75e8",
+        "source": "https://open.spotify.com/album/1DKgZeAYrjslAPZVMe6EFt",
+        "catalogCount": 10,
+        "title": "4 ONLY"
       },
       "routeId": "e514966a2281cbdbc166c",
       "tracks": [
@@ -1002,7 +1122,16 @@
         "h": 640,
         "title": "4 ONLY",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "leehi",
+          "routeId": "eb41bf1f935dc5ab121e8",
+          "title": "4 ONLY",
+          "source": "https://music.apple.com/us/album/4-only/1584615645?uo=4",
+          "catalogCount": 10
+        }
+      ]
     },
     {
       "title": "Lost At Sea (Illa Illa 2)",
@@ -1029,18 +1158,29 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/28/76/f328766a-a755-cdd6-de40-64efb83802f8/5056495214700_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/28/76/f328766a-a755-cdd6-de40-64efb83802f8/5056495214700_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/lost-at-sea-illa-illa-2-single/1585988525?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Lost At Sea (Illa Illa 2)"
+        "w": 600,
+        "h": 600,
+        "title": "Lost At Sea (Illa Illa 2)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "eea13821f3d81ec36940b",
       "alternateSources": [
         "https://music.apple.com/us/album/lost-at-sea-illa-illa-2-single/1587661029"
       ],
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/lost-at-sea-illa-illa-2-single/1585988525?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/lost-at-sea-illa-illa-2-single/1585988525?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/28/76/f328766a-a755-cdd6-de40-64efb83802f8/5056495214700_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/lost-at-sea-illa-illa-2-single/1585988525?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Lost At Sea (Illa Illa 2)"
+        }
+      ]
     },
     {
       "title": "COSMOS",
@@ -1177,18 +1317,29 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/df/30/90df30ff-6234-f1af-7694-cf1af973b684/5056495126751_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/df/30/90df30ff-6234-f1af-7694-cf1af973b684/5056495126751_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/btbt-feat-devita-single/1621265616?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "BTBT (feat. DeVita)"
+        "w": 600,
+        "h": 600,
+        "title": "BTBT (feat. DeVita)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "eae0b34759764b0c8d5d9",
       "alternateSources": [
         "https://music.apple.com/us/album/btbt-feat-devita-single/1623527765"
       ],
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/btbt-feat-devita-single/1621265616?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/btbt-feat-devita-single/1621265616?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/df/30/90df30ff-6234-f1af-7694-cf1af973b684/5056495126751_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/btbt-feat-devita-single/1621265616?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "BTBT (feat. DeVita)"
+        }
+      ]
     },
     {
       "title": "lullaby",
@@ -1216,14 +1367,25 @@
       "routeId": "eb72e498a9c0cbf07959a",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/ec/2b/0eec2b7f-a614-af78-77f5-4a03f0015c70/8809887787385.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/ec/2b/0eec2b7f-a614-af78-77f5-4a03f0015c70/8809887787385.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/lullaby-single/1698665934?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "lullaby"
+        "w": 600,
+        "h": 600,
+        "title": "lullaby",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/lullaby-single/1698665934?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/lullaby-single/1698665934?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/ec/2b/0eec2b7f-a614-af78-77f5-4a03f0015c70/8809887787385.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/lullaby-single/1698665934?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "lullaby"
+        }
+      ]
     },
     {
       "title": "Love or Loved Part.1",
@@ -1333,18 +1495,29 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1f/44/21/1f442104-ae20-a759-b44f-17ab69f9fa60/197187099290.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1f/44/21/1f442104-ae20-a759-b44f-17ab69f9fa60/197187099290.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/love-or-loved-pt-1-ep/1647409980",
-        "w": 100,
-        "h": 100,
-        "title": "Love or Loved, Pt. 1"
+        "w": 600,
+        "h": 600,
+        "title": "Love or Loved, Pt. 1",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/love-or-loved-pt-1-ep/1652663021"
       ],
       "routeId": "e75f0f38366cfbce39117",
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/love-or-loved-pt-1-ep/1647409980?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/love-or-loved-pt-1-ep/1647409980?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1f/44/21/1f442104-ae20-a759-b44f-17ab69f9fa60/197187099290.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/love-or-loved-pt-1-ep/1647409980",
+          "w": 100,
+          "h": 100,
+          "title": "Love or Loved, Pt. 1"
+        }
+      ]
     },
     {
       "title": "TTM",
@@ -1371,15 +1544,26 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fd/43/2cfd4383-837f-23c7-c34a-a3468cc1daa2/8809933213226.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fd/43/2cfd4383-837f-23c7-c34a-a3468cc1daa2/8809933213226.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/ttm-single/1698631388?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "TTM"
+        "w": 600,
+        "h": 600,
+        "title": "TTM",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "ef871774809e11207fd34",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/ttm-single/1698631388?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/ttm-single/1698631388?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fd/43/2cfd4383-837f-23c7-c34a-a3468cc1daa2/8809933213226.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/ttm-single/1698631388?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "TTM"
+        }
+      ]
     },
     {
       "title": "TO DIE FOR",
@@ -1602,17 +1786,28 @@
       "routeId": "edfcd58623d367c0be259",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/eb/69/67eb69de-7f7c-1c6f-8abb-1ff3647782a5/196871495172.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/eb/69/67eb69de-7f7c-1c6f-8abb-1ff3647782a5/196871495172.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/4-letters-feat-james-reid-single/1708881303?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "4 Letters (feat. James Reid)"
+        "w": 600,
+        "h": 600,
+        "title": "4 Letters (feat. James Reid)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/4-letters-feat-james-reid-single/1708503039"
       ],
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/4-letters-feat-james-reid-single/1708881303?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/4-letters-feat-james-reid-single/1708881303?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/eb/69/67eb69de-7f7c-1c6f-8abb-1ff3647782a5/196871495172.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/4-letters-feat-james-reid-single/1708881303?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "4 Letters (feat. James Reid)"
+        }
+      ]
     },
     {
       "title": "Love or Loved Part.2",
@@ -1677,18 +1872,29 @@
       "routeId": "e261ffae46d2164b8a96a",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/ca/13/7bca1346-238e-8ec3-fc3e-977bd104be34/196871399692.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/ca/13/7bca1346-238e-8ec3-fc3e-977bd104be34/196871399692.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Love or Loved, Pt. 2"
+        "w": 600,
+        "h": 600,
+        "title": "Love or Loved, Pt. 2",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "rights": {
         "name": "℗ 2023 131 x Transparent Arts",
         "source": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020?uo=4"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://music.bugs.co.kr/album/33227996"
+      "catalogCountSource": "https://music.bugs.co.kr/album/33227996",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/ca/13/7bca1346-238e-8ec3-fc3e-977bd104be34/196871399692.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1711549020?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Love or Loved, Pt. 2"
+        }
+      ]
     },
     {
       "title": "Love or Loved Pt. 2",
@@ -1743,15 +1949,26 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/56/47/45564799-2180-090b-a7cc-8529adca2313/197190121124.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/56/47/45564799-2180-090b-a7cc-8529adca2313/197190121124.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1710819578",
-        "w": 100,
-        "h": 100,
-        "title": "Love or Loved Pt. 2"
+        "w": 600,
+        "h": 600,
+        "title": "Love or Loved Pt. 2",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "ee3bbe396f617f5839151",
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1710819578?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1710819578?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/56/47/45564799-2180-090b-a7cc-8529adca2313/197190121124.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/love-or-loved-pt-2-ep/1710819578",
+          "w": 100,
+          "h": 100,
+          "title": "Love or Loved Pt. 2"
+        }
+      ]
     },
     {
       "title": "Tadaima",
@@ -1811,14 +2028,25 @@
       "routeId": "e746853b5a98e80104be2",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fa/62/de/fa62dee9-4c0b-4da4-da08-83ed6bc90b46/COCP-42185.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fa/62/de/fa62dee9-4c0b-4da4-da08-83ed6bc90b46/COCP-42185.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/tadaima-ep/1729105066?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Tadaima"
+        "w": 600,
+        "h": 600,
+        "title": "Tadaima",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/tadaima-ep/1729105066?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/tadaima-ep/1729105066?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fa/62/de/fa62dee9-4c0b-4da4-da08-83ed6bc90b46/COCP-42185.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/tadaima-ep/1729105066?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Tadaima"
+        }
+      ]
     },
     {
       "title": "Tasty",
@@ -1841,11 +2069,12 @@
       "routeId": "eaea1285d752e982893a1",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/b6/af/8bb6afe8-a06b-9a60-f9d7-1695185c2b36/191953366036.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/b6/af/8bb6afe8-a06b-9a60-f9d7-1695185c2b36/191953366036.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/tasty-single/1746687437?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Tasty"
+        "w": 600,
+        "h": 600,
+        "title": "Tasty",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "rights": {
         "name": "℗ 2024 131, under license to Dreamus",
@@ -1855,7 +2084,17 @@
         "https://music.apple.com/us/album/tasty-single/1746687437"
       ],
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/tasty-single/1746687437?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/tasty-single/1746687437?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/b6/af/8bb6afe8-a06b-9a60-f9d7-1695185c2b36/191953366036.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/tasty-single/1746687437?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Tasty"
+        }
+      ]
     },
     {
       "title": "WONDERLAND",
@@ -2031,11 +2270,11 @@
       "full": false,
       "editionNote": "Spotify READY 6/6；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。第6首伴奏版仅为发行版本关联，不计实际人声。",
       "fullEditionLink": {
-        "artist": "member-kard-bm",
-        "routeId": "e7e134056800759e4a41e",
-        "title": "BM 2nd EP 'PO:INT' - EP",
-        "source": "https://music.apple.com/us/album/bm-2nd-ep-po-int-ep/1845306667?uo=4",
-        "catalogCount": 6
+        "artist": "source-edition-05296dd5f183ba",
+        "routeId": "e05296dd5f183ba788945",
+        "source": "https://open.spotify.com/album/7ipLXUuM0bH6x0KqgVf5hG",
+        "catalogCount": 6,
+        "title": "BM 2nd EP 'PO:INT'"
       },
       "routeId": "e75ee9de0f4573dad633e",
       "tracks": [
@@ -2078,7 +2317,16 @@
         "h": 640,
         "title": "BM 2nd EP 'PO:INT'",
         "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "member-kard-bm",
+          "routeId": "e7e134056800759e4a41e",
+          "title": "BM 2nd EP 'PO:INT' - EP",
+          "source": "https://music.apple.com/us/album/bm-2nd-ep-po-int-ep/1845306667?uo=4",
+          "catalogCount": 6
+        }
+      ]
     },
     {
       "title": "BUZZIN (feat. Coogie & GRAY)",
@@ -2105,15 +2353,26 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/c3/5d/1ec35d29-8e88-8af6-71d3-111ba62e6d3f/191953521381.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/c3/5d/1ec35d29-8e88-8af6-71d3-111ba62e6d3f/191953521381.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/buzzin-feat-coogie-gray-single/1880255839?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "BUZZIN (feat. Coogie & GRAY)"
+        "w": 600,
+        "h": 600,
+        "title": "BUZZIN (feat. Coogie & GRAY)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "routeId": "e1a7d188a8d792fc9f7fb",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/buzzin-feat-coogie-gray-single/1880255839?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/buzzin-feat-coogie-gray-single/1880255839?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/c3/5d/1ec35d29-8e88-8af6-71d3-111ba62e6d3f/191953521381.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/buzzin-feat-coogie-gray-single/1880255839?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "BUZZIN (feat. Coogie & GRAY)"
+        }
+      ]
     }
   ],
   "routeHistory": [

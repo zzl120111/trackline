@@ -601,7 +601,16 @@
         "source": "https://music.apple.com/us/album/bigbang-japan-dome-tour-2013-2014/834202427",
         "w": 100,
         "h": 100,
-        "title": "BIGBANG JAPAN DOME TOUR 2013~2014"
+        "title": "BIGBANG JAPAN DOME TOUR 2013~2014",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "sha256": "6e746f26475308cd23589e15f3b7cb7ea0b15aba5b4e1fe4e8be119f3f231f2a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6e746f26475308cd23589e15f3b7cb7ea0b15aba5b4e1fe4e8be119f3f231f2a",
+          "verdict": "unclear",
+          "reason": "实际原图100×100；舞台人员及字样细节模糊，放大见像素网格。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "full": false,
       "tracks": [
@@ -632,7 +641,17 @@
         "source": "https://music.apple.com/us/album/bigbang-japan-dome-tour-2013-2014/834202427",
         "catalogCount": 19
       },
-      "routeId": "eb628cd5f716110bd3868"
+      "routeId": "eb628cd5f716110bd3868",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/56/48/28564877-c3f8-c530-585f-ab12768868e8/ANTCD-11031.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/bigbang-japan-dome-tour-2013-2014/834202427",
+          "w": 100,
+          "h": 100,
+          "title": "BIGBANG JAPAN DOME TOUR 2013~2014"
+        }
+      ]
     },
     {
       "title": "THE BEST OF BIGBANG 2006-2014",
@@ -946,7 +965,8 @@
         "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
         "w": 100,
         "h": 100,
-        "title": "2014 BIGBANG +α IN SEOUL (Live)"
+        "title": "2014 BIGBANG +α IN SEOUL (Live)",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
       },
       "catalogCount": 16,
       "catalogCountSource": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793?uo=4",
@@ -957,7 +977,235 @@
         "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
         "catalogCount": 16
       },
-      "routeId": "eec83f735ff2795a9441f"
+      "routeId": "eec83f735ff2795a9441f",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/44/7f/76447f29-c3ee-6957-4e83-a0b01e1f2871/LIVE_CD.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
+          "w": 100,
+          "h": 100,
+          "title": "2014 BIGBANG +α IN SEOUL (Live)"
+        }
+      ]
+    },
+    {
+      "title": "E (YG 10-track edition)",
+      "date": "2015-08-05",
+      "type": "single-album",
+      "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+      "typeSource": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+      "credit": "BIGBANG",
+      "full": false,
+      "tracks": [
+        {
+          "title": "쩔어 (GD & T.O.P)",
+          "credit": "GD&T.O.P",
+          "number": 1,
+          "disc": 1,
+          "url": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+          "participationSource": "https://ygfamily.com/ko/artists/bigbang/discography/849",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-bigbang-top",
+              "name": "T.O.P",
+              "role": "已核实实际演唱者",
+              "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+              "identitySource": "https://ygfamily.com/ko/artists/bigbang/discography/849"
+            },
+            {
+              "id": "member-bigbang-g-dragon",
+              "name": "G-DRAGON",
+              "role": "已核实实际演唱者",
+              "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+              "identitySource": "https://ygfamily.com/ko/artists/bigbang/discography/849"
+            }
+          ],
+          "routeId": "t3d56860b1f95cd3fcc6c"
+        },
+        {
+          "title": "쩔어 (GD & T.O.P) (Inst.)",
+          "credit": "GD&T.O.P",
+          "number": 9,
+          "disc": 1,
+          "url": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+            "note": "正式曲名明确伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+            "note": "正式曲名明确伴奏。"
+          },
+          "participationSource": "https://ygfamily.com/ko/artists/bigbang/discography/849",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-bigbang-top",
+              "name": "T.O.P",
+              "role": "同一署名录音的伴奏版本",
+              "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+              "identitySource": "https://ygfamily.com/ko/artists/bigbang/discography/849"
+            },
+            {
+              "id": "member-bigbang-g-dragon",
+              "name": "G-DRAGON",
+              "role": "同一署名录音的伴奏版本",
+              "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+              "identitySource": "https://ygfamily.com/ko/artists/bigbang/discography/849"
+            }
+          ],
+          "routeId": "t5512ca636589cc3df7d4"
+        }
+      ],
+      "editionNote": "实际参与曲位视图：已核实具体来源发行与明确本人演唱署名；仅列实际独唱／合唱以及同名伴奏发行曲位，保留完整母版分母，不计全团作品。",
+      "catalogCount": 10,
+      "catalogCountSource": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+      "cover": {
+        "provider": "YG Entertainment",
+        "url": "https://www.ygfamily.com/contents/images/2023/04/bigbang-album-e.jpg",
+        "title": "E (YG 10-track edition)",
+        "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+        "w": 1000,
+        "h": 1000,
+        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+      },
+      "fullEditionLink": {
+        "artist": "bigbang",
+        "routeId": "e98e34a92ab1ec429fc1d",
+        "title": "E (YG 10-track edition)",
+        "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
+        "catalogCount": 10
+      },
+      "routeId": "e641d152a3a252efd6ef8"
+    },
+    {
+      "title": "MADE",
+      "date": "2016-12-13",
+      "type": "album",
+      "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/306",
+      "typeSource": "https://www.ygfamily.com/ko/artists/bigbang/discography/306",
+      "credit": "BIGBANG",
+      "full": false,
+      "tracks": [
+        {
+          "title": "ZUTTER (GD&T.O.P)",
+          "credit": "GD&T.O.P",
+          "number": 10,
+          "disc": 1,
+          "url": "https://www.ygfamily.com/ko/artists/bigbang/discography/306",
+          "participationSource": "https://www.ygfamily.com/ko/news/notice/3247",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-bigbang-top",
+              "name": "T.O.P",
+              "role": "已核实实际演唱者",
+              "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/306",
+              "identitySource": "https://www.ygfamily.com/ko/news/notice/3247"
+            },
+            {
+              "id": "member-bigbang-g-dragon",
+              "name": "G-DRAGON",
+              "role": "已核实实际演唱者",
+              "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/306",
+              "identitySource": "https://www.ygfamily.com/ko/news/notice/3247"
+            }
+          ],
+          "routeId": "t1676f6074a8c870aab3d"
+        }
+      ],
+      "editionNote": "实际参与曲位视图：已核实具体来源发行与明确本人演唱署名；仅列实际独唱／合唱以及同名伴奏发行曲位，保留完整母版分母，不计全团作品。",
+      "alternateSources": [
+        "https://music.apple.com/us/album/made/1313175579"
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/9b/8e/5b9b8ef2-998e-1210-8454-dfebfbf6271c/BB_COVER_IMAGE_4000.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/made/1313175579",
+        "w": 100,
+        "h": 100,
+        "title": "MADE"
+      },
+      "catalogCount": 11,
+      "catalogCountSource": "https://www.ygfamily.com/ko/artists/bigbang/discography/306",
+      "fullEditionLink": {
+        "artist": "bigbang",
+        "routeId": "e4af1af73fb00be2a99df",
+        "title": "MADE",
+        "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/306",
+        "catalogCount": 11
+      },
+      "routeId": "ec3a2d66f60446be9bb43"
+    },
+    {
+      "title": "MADE SERIES",
+      "date": "2016-02-03",
+      "type": "album",
+      "source": "https://open.spotify.com/album/4ls7QOvWzu4OGaQQSiKeDE",
+      "credit": "BIGBANG",
+      "full": false,
+      "tracks": [
+        {
+          "title": "ZUTTER - KR Ver.",
+          "credit": "GD&TOP",
+          "number": 11,
+          "disc": 1,
+          "url": "https://open.spotify.com/track/0RC8s8nCsiSmONOLSB78AP",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://open.spotify.com/track/0RC8s8nCsiSmONOLSB78AP",
+            "note": "正式曲名明确标注对应语言版本或伴奏，不据此推断逐句用语。"
+          },
+          "participationSource": "https://ygfamily.com/ko/artists/bigbang/discography/849",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-bigbang-top",
+              "name": "T.O.P",
+              "role": "已核实实际演唱者",
+              "source": "https://open.spotify.com/track/0RC8s8nCsiSmONOLSB78AP",
+              "identitySource": "https://ygfamily.com/ko/artists/bigbang/discography/849"
+            },
+            {
+              "id": "member-bigbang-g-dragon",
+              "name": "G-DRAGON",
+              "role": "已核实实际演唱者",
+              "source": "https://open.spotify.com/track/0RC8s8nCsiSmONOLSB78AP",
+              "identitySource": "https://ygfamily.com/ko/artists/bigbang/discography/849"
+            }
+          ],
+          "routeId": "tc6bdd12f365854848bc4"
+        }
+      ],
+      "typeSource": "https://open.spotify.com/album/4ls7QOvWzu4OGaQQSiKeDE",
+      "editionNote": "实际参与曲位视图：已核实具体来源发行与明确本人演唱署名；仅列实际独唱／合唱以及同名伴奏发行曲位，保留完整母版分母，不计全团作品。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4ls7QOvWzu4OGaQQSiKeDE",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c22c6d1dba584d35206a9f6",
+        "title": "MADE SERIES",
+        "w": 300,
+        "h": 300,
+        "method": "同一公开Spotify发行ID原封面，已读回验证；仅临时cache展示。"
+      },
+      "catalogCount": 11,
+      "catalogCountSource": "https://open.spotify.com/album/4ls7QOvWzu4OGaQQSiKeDE",
+      "fullEditionLink": {
+        "artist": "bigbang",
+        "routeId": "e0b692c37806c21ef10ae",
+        "title": "MADE SERIES",
+        "source": "https://open.spotify.com/album/4ls7QOvWzu4OGaQQSiKeDE",
+        "catalogCount": 11
+      },
+      "routeId": "e3b24ce9e7da0cb67571d"
     }
   ],
   "routeHistory": []

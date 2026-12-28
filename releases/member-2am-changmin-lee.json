@@ -570,7 +570,12 @@
           "url": "https://music.bugs.co.kr/track/30909271",
           "disc": 1,
           "number": 1,
-          "routeId": "t2aa1a6552374889fb5b6"
+          "routeId": "t2aa1a6552374889fb5b6",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81019569",
+            "note": "Genie本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "있어줘 (Inst.)",
@@ -596,7 +601,24 @@
         "name": "Universal Music",
         "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81019569"
       },
-      "routeId": "eaa32cac49a860f4379b4"
+      "routeId": "eaa32cac49a860f4379b4",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/081/019/569/81019569_1515390203977_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=81019569",
+        "w": 600,
+        "h": 600,
+        "title": "그냥 사랑하는 사이 OST Part.5 (JTBC 월화드라마)",
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
+        "sha256": "a41449364a4f6a882b494716eb600718231b0033746fe446402c2eaaaef2d0d8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a41449364a4f6a882b494716eb600718231b0033746fe446402c2eaaaef2d0d8",
+          "verdict": "clear",
+          "reason": "眼睛、耳部轮廓、发丝和衣服线条可见",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "The Bright Sky",
@@ -979,7 +1001,24 @@
         "name": "℗ 2021 빛이나는 사람들, under license to NHN Bugs Corp",
         "source": "https://music.apple.com/us/album/welcome-feat-changmin-lee-single/1695082139?uo=4"
       },
-      "routeId": "ec5a75781c7cba00b3c18"
+      "routeId": "ec5a75781c7cba00b3c18",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1d/d2/da/1dd2daf5-af43-71fb-19f9-a3200c02d8fd/191953291666.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/welcome-feat-changmin-lee-single/1695082139?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Welcome (feat. Changmin Lee) - Single",
+        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。",
+        "sha256": "e2ec354f8abbc73fd0e5cc6e4e861238d834a7ed4ae177b2628c8d4a1d6d9761",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e2ec354f8abbc73fd0e5cc6e4e861238d834a7ed4ae177b2628c8d4a1d6d9761",
+          "verdict": "clear",
+          "reason": "背景纤维和划痕细节真实，字体边界清楚。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "BALLAD COVERS",

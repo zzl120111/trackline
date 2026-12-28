@@ -2196,15 +2196,34 @@
       "routeId": "e0039440b20f4fa9c81b1",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d7c58f71a638b2bb3f9eb2bd",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d7c58f71a638b2bb3f9eb2bd",
         "source": "https://open.spotify.com/album/3XoemveVVhEFXWbWgyzKem",
+        "w": 640,
+        "h": 457,
         "title": "SS501 스페셜 앨범",
-        "w": 300,
-        "h": 214,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "33b1ad1a17ccf285e5a7c4c36c444340a8b8a2cfc8ef0cb686608a4c4a007c57",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "33b1ad1a17ccf285e5a7c4c36c444340a8b8a2cfc8ef0cb686608a4c4a007c57",
+          "verdict": "clear",
+          "reason": "黑白轮廓、书写笔划边缘与人物衣物细节可辨",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://open.spotify.com/album/3XoemveVVhEFXWbWgyzKem"
+      "catalogCountSource": "https://open.spotify.com/album/3XoemveVVhEFXWbWgyzKem",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d7c58f71a638b2bb3f9eb2bd",
+          "source": "https://open.spotify.com/album/3XoemveVVhEFXWbWgyzKem",
+          "title": "SS501 스페셜 앨범",
+          "w": 300,
+          "h": 214,
+          "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        }
+      ]
     },
     {
       "title": "U R Man (Remix Edition)",

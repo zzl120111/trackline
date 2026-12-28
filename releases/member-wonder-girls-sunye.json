@@ -104,7 +104,15 @@
         "source": "https://music.apple.com/us/album/greetings-single/1641472691?uo=4",
         "w": 100,
         "h": 100,
-        "title": "Greetings"
+        "title": "Greetings",
+        "sha256": "c000c8b5e21f384282955bac294c55bbd01af1aabb47f3fd46e9f4c90a00d340",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c000c8b5e21f384282955bac294c55bbd01af1aabb47f3fd46e9f4c90a00d340",
+          "verdict": "unclear",
+          "reason": "实际原图100×100；人物轮廓及小字体在100px局限下明显模糊。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "routeId": "e05148223afb800d37a5a",
       "catalogCount": 2,
@@ -581,6 +589,102 @@
         "title": "MBC Drama Feast of Gods (Original Soundtrack), Pt. 3 - Single",
         "note": "同一Apple发行ID、名称、署名及全部曲位完成核实；原图实际解码，Apple平台来源展示，后续优先更清晰Spotify同版。"
       }
+    },
+    {
+      "title": "Wonder World [Korea 12-song Edition]",
+      "date": "2011-11-07",
+      "type": "album",
+      "source": "https://music.bugs.co.kr/album/312047",
+      "typeSource": "https://music.bugs.co.kr/album/312047",
+      "credit": "Wonder Girls",
+      "full": false,
+      "catalogCount": 12,
+      "catalogCountSource": "https://music.bugs.co.kr/album/312047",
+      "tracks": [
+        {
+          "title": "두고두고 (Do Go Do Go)",
+          "disc": 1,
+          "number": 8,
+          "credit": "SUNYE & HA:TFELT",
+          "url": "https://music.bugs.co.kr/album/312047",
+          "participationSource": "https://music.bugs.co.kr/album/312047",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-wonder-girls-sunye",
+              "name": "SUNYE",
+              "role": "已核实实际演唱者",
+              "source": "https://music.bugs.co.kr/album/312047",
+              "identitySource": "https://music.bugs.co.kr/album/312047"
+            },
+            {
+              "id": "member-wonder-girls-yeeun",
+              "name": "HA:TFELT",
+              "role": "已核实实际演唱者",
+              "source": "https://music.bugs.co.kr/album/312047",
+              "identitySource": "https://music.bugs.co.kr/album/312047"
+            }
+          ],
+          "routeId": "t3077671c72a95d7141b8"
+        }
+      ],
+      "editionNote": "实际参与曲位视图：已核实具体来源发行与明确本人演唱署名；仅列实际独唱／合唱以及同名伴奏发行曲位，保留完整母版分母，不计全团作品。",
+      "fullEditionLink": {
+        "artist": "wonder-girls",
+        "routeId": "e8adb43f80c4daa649324",
+        "title": "Wonder World [Korea 12-song Edition]",
+        "source": "https://music.bugs.co.kr/album/312047",
+        "catalogCount": 12
+      },
+      "routeId": "e746ec4803482cfb21103"
+    },
+    {
+      "title": "Wonder World [Taiwan Deluxe Edition]",
+      "date": "2011-12-30",
+      "type": "album",
+      "source": "https://www.ccr.com.tw/goods/223133",
+      "typeSource": "https://www.hitoradio.com/newweb/12989album",
+      "credit": "Wonder Girls",
+      "full": false,
+      "catalogCount": 13,
+      "catalogCountSource": "https://www.ccr.com.tw/goods/223133",
+      "tracks": [
+        {
+          "title": "두고두고 (Do Go Do Go)",
+          "disc": 1,
+          "number": 8,
+          "credit": "SUNYE & HA:TFELT",
+          "url": "https://www.ccr.com.tw/goods/223133",
+          "participationSource": "https://music.bugs.co.kr/album/312047",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-wonder-girls-sunye",
+              "name": "SUNYE",
+              "role": "已核实实际演唱者",
+              "source": "https://www.ccr.com.tw/goods/223133",
+              "identitySource": "https://music.bugs.co.kr/album/312047"
+            },
+            {
+              "id": "member-wonder-girls-yeeun",
+              "name": "HA:TFELT",
+              "role": "已核实实际演唱者",
+              "source": "https://www.ccr.com.tw/goods/223133",
+              "identitySource": "https://music.bugs.co.kr/album/312047"
+            }
+          ],
+          "routeId": "tba1868ea4c27b3265dce"
+        }
+      ],
+      "editionNote": "实际参与曲位视图：已核实具体来源发行与明确本人演唱署名；仅列实际独唱／合唱以及同名伴奏发行曲位，保留完整母版分母，不计全团作品。",
+      "fullEditionLink": {
+        "artist": "wonder-girls",
+        "routeId": "e60a39cbc9ebfef50a0e5",
+        "title": "Wonder World [Taiwan Deluxe Edition]",
+        "source": "https://www.ccr.com.tw/goods/223133",
+        "catalogCount": 13
+      },
+      "routeId": "e1597d0f93683e28e6f1c"
     }
   ],
   "routeHistory": [],

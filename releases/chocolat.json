@@ -27,15 +27,34 @@
       "routeId": "ec9d95bc4e63f5867374c",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/99/55/fd/9955fd4b-c677-ff68-e4c8-28ae52dadc3d/00602527829470.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/99/55/fd/9955fd4b-c677-ff68-e4c8-28ae52dadc3d/00602527829470.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/syndrome-single/1445319328",
         "title": "Syndrome - Single",
-        "w": 100,
-        "h": 74,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "w": 600,
+        "h": 446,
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "ddc7480beafd6d3c88e92106b1f6db0826c4d64b93eb5349f925dc4ece7ba693",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ddc7480beafd6d3c88e92106b1f6db0826c4d64b93eb5349f925dc4ece7ba693",
+          "verdict": "clear",
+          "reason": "成员发丝、眼睛和服装花纹清楚。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1445319328"
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1445319328",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/99/55/fd/9955fd4b-c677-ff68-e4c8-28ae52dadc3d/00602527829470.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/syndrome-single/1445319328",
+          "title": "Syndrome - Single",
+          "w": 100,
+          "h": 74,
+          "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        }
+      ]
     },
     {
       "title": "The First Mini Album",

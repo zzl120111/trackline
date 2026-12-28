@@ -1,0 +1,185 @@
+"""Comparable catalog coverage, not estimates of the unknown entire discography."""
+import json,re,collections,unicodedata
+from urllib.parse import urlsplit,parse_qs
+def norm(x):return unicodedata.normalize('NFKC',str(x or '')).casefold().strip()
+def https(x):return isinstance(x,str) and x.startswith('https://')
+def provider_id(u,kind):
+ if not https(u):return None
+ p=urlsplit(u);q=parse_qs(p.query);h=p.hostname or '';path=p.path
+ if h=='open.spotify.com':
+  m=re.search(r'/'+kind+r'/([A-Za-z0-9]{22})(?:/|$)',path);return 'spotify:'+m[1] if m else None
+ if h=='music.apple.com':
+  if kind=='track':
+   if 'i' in q and q['i'][0].isdigit():return 'apple:'+q['i'][0]
+   m=re.search(r'/song/(?:[^/]+/)?(\d+)$',path)
+  else:m=re.search(r'/album/(?:[^/]+/)?(\d+)$',path)
+  return 'apple:'+m[1] if m else None
+ if h=='music.bugs.co.kr':
+  m=re.fullmatch('/'+kind+r'/(\d+)/?',path);return 'bugs:'+m[1] if m else None
+ if h.endswith('.melon.com'):
+  a=q.get('songId' if kind=='track' else 'albumId',[]);return 'melon:'+a[0] if a and a[0].isdigit() else None
+ if h.endswith('.genie.co.kr'):
+  a=q.get('xgnm' if kind=='track' else 'axnm',[]);return 'genie:'+a[0] if a and a[0].isdigit() else None
+ if kind=='album':return re.sub(r'#.*$','',u)
+ return None
+
+def image_id(c):
+ """Deduplicate known resolution variants and exact decoded SHA when available.
+ Different provider asset IDs are not a guarantee of different visual designs."""
+ u=c.get('url','');p=urlsplit(u);h=p.hostname or '';path=p.path
+ if h in ('i.scdn.co',) or h.endswith('.spotifycdn.com'):
+  m=re.search(r'/image/([0-9a-f]{40})$',path)
+  if m:return 'spotify-art:'+m[1][-24:] # Spotify size prefix is separate from stable image identifier.
+ if h.endswith('.mzstatic.com'):
+  path=re.sub(r'/\d+x\d+[^/]*\.(?:jpg|jpeg|png|webp)$','',path,flags=re.I)
+  return 'apple-art:'+path
+ if h in ('image.bugsm.co.kr','image.bugs.co.kr','image.genie.co.kr'):
+  path=re.sub(r'(?<=_)\d+x\d+(?=\.)','SIZE',path,flags=re.I)
+  path=re.sub(r'/\d{2,4}(?=/[^/]+$)','/SIZE',path)
+ if h.endswith('.melon.co.kr') or h.endswith('.melon.com'):
+  path=re.sub(r'_(?:\d{2,4})(?=\.[A-Za-z]+$)','_SIZE',path)
+ if h.startswith('shop.') and '/cdn/shop/files/' in path:
+  path=re.sub(r'_(?:\d{2,4}x\d{2,4})(?=\.[A-Za-z]+$)','',path)
+ if u:return h+path # URL query transformations are not recording/edition identifiers.
+ return 'sha:'+str(c.get('sha256') or c.get('localSha256') or c.get('localPath'))
+
+def exact(r):
+ return r.get('full') is True and isinstance(r.get('catalogCount'),int) and r['catalogCount']>0 and len(r.get('tracks',[]))==r['catalogCount'] and https(r.get('catalogCountSource'))
+
+def build(root,cover_valid,photo_counts,scope):
+ catalogs={p.stem:json.loads(p.read_text()) for p in (root/'releases').glob('*.json')}
+ md=json.loads((root/'metadata-data.js').read_text().split('=',1)[1].strip().rstrip(';')); maps=collections.defaultdict(list)
+ for a,b,c,v in md.get('releases',[]):maps[(a,norm(b),None if c is None else norm(c))].append(v)
+ genres=json.loads((root/'song-genres-data.js').read_text().split('=',1)[1].strip().rstrip(';'))
+ ove=root/'song-genre-overrides.json'
+ if ove.is_file():
+  o=json.loads(ove.read_text());genres['records'].update(o.get('records',{}))
+  for k,v in o.get('tracks',{}).items():genres['tracks'][k]=v.get('to')
+ idx=json.loads((root/'artists/catalog.js').read_text().split('=',1)[1].strip().rstrip(';'))
+ member_index=json.loads((root/'artists/member-catalogs.json').read_text()).get('members',{})
+ profiles={r['id'] for r in idx}|{x.stem for x in (root/'artists').glob('member-*.html')}
+ contexts={k:v for p in (root/'artists').glob('profile-context-*.json') for k,v in json.loads(p.read_text()).items()}
+ ages=json.loads((root/'artists/ages.json').read_text()).get('people',{})
+ catalog_by_id={}
+ for i in profiles:
+  if i.startswith('member-'):key=member_index.get(i,i)
+  else:
+   f=root/'artists'/f'{i}.html';s=f.read_text() if f.exists() else ''
+   m=re.search(r'data-catalog=[\"\']([a-z0-9-]+)',s);key=m[1] if m else None
+  if key in catalogs:catalog_by_id[i]=key
+ def is_audio(r):return not r.get('identityExcluded') and not r.get('identityPending') and r.get('videoOnly') is not True and r.get('type')!='video-only'
+ def cov(keys,people):
+  c=collections.Counter();rec={};assets=set();explicit=set();sha_alias={};clear_assets=set();unclear_assets=set();cover_cache={};renditions=set();clear_renditions=set();unclear_renditions=set();all_photo_sha=set();clear_photo_sha=set();unclear_photo_sha=set()
+  # Map true identical decoded asset bytes to canonical ID, in addition to provider size normalization.
+  def asset(cover):
+   k=image_id(cover);sha=cover.get('sha256') or cover.get('localSha256')
+   if sha and re.fullmatch('[a-f0-9]{64}',str(sha)):k=sha_alias.setdefault(sha,k)
+   return k
+  def usable(raw):
+   if not isinstance(raw,dict):return False
+   k=(raw.get('provider'),raw.get('url'),raw.get('source'),raw.get('w'),raw.get('h'),raw.get('localPath'))
+   if k not in cover_cache:cover_cache[k]=cover_valid(raw,root)
+   return cover_cache[k]
+  def add_asset(c):
+   if not usable(c):return None
+   k=asset(c);assets.add(k)
+   rendition=c.get('localSha256') or c.get('url');renditions.add(rendition)
+   quality=c.get('clarityReview',{})
+   if isinstance(quality,dict) and quality.get('method')=='visual-original' and quality.get('reason') and quality.get('sha256') in (c.get('sha256'),c.get('localSha256')) and quality.get('sha256'):
+    if quality.get('verdict')=='clear':clear_assets.add(k);clear_renditions.add(rendition)
+    elif quality.get('verdict')=='unclear':unclear_assets.add(k);unclear_renditions.add(rendition)
+   return k
+  for key in keys:
+   d=catalogs[key];rows=d.get('releases',[]);freq=collections.Counter(norm(r.get('title')) for r in rows)
+   for r in rows:
+    if r.get('identityPending'):c['pendingIdentityEditions']+=1
+    if not is_audio(r):continue
+    c['editions']+=1;trs=r.get('tracks',[]);c['positions']+=len(trs)
+    if exact(r):c['editionExact']+=1
+    else:
+     l=r.get('fullEditionLink') or {};m=next((a for a in catalogs.get(l.get('artist'),{}).get('releases',[]) if a.get('routeId')==l.get('routeId')),None)
+     if m and exact(m) and m.get('catalogCount')==r.get('catalogCount')==l.get('catalogCount') and provider_id(m.get('source'),'album')==provider_id(r.get('source'),'album') and provider_id(r.get('source'),'album'):
+      c['editionMother']+=1
+    if https(r.get('source')):c['editionSource']+=1
+    if re.fullmatch(r'\d{4}-\d\d-\d\d',str(r.get('date',''))) and https(r.get('source')):c['editionDay']+=1
+    if https(r.get('typeSource')) and r.get('type') not in (None,'unknown','pending'):c['editionType']+=1
+    if isinstance(r.get('intro'),str) and r['intro'].strip() and https(r.get('source')):c['editionIntro']+=1
+    n=norm(r.get('title'));amb=freq[n]>1
+    def meta(t):
+     return next((v for v in maps.get((key,n,t),[]) if not amb or v.get('cover',{}).get('source')==r.get('source') or v.get('editionSource')==r.get('source')), {})
+    cover=r.get('cover') or meta(None).get('cover')
+    ka=add_asset(cover);va={x for v in r.get('coverVariants',[]) if v.get('variantLabel') and (x:=add_asset(v)) is not None}
+    eassets=({ka} if ka else set())|va
+    if eassets:c['editionCover']+=1
+    if any(usable(v) and min(v.get('w',0),v.get('h',0))>=500 for v in [cover]+r.get('coverVariants',[])):c['editionLargeCover']+=1
+    if va:
+     c['editionWithExplicitVariants']+=1;c['editionVariantPositions']+=len(va);explicit.update(va)
+     if len(eassets)>1:c['editionWithMultipleCoverAssets']+=1
+    for t in trs:
+     tc=t.get('cover') or meta(norm(t.get('title'))).get('cover')
+     kt=add_asset(tc);ta=eassets|({kt} if kt else set())
+     if ta:c['trackCover']+=1
+     if any(usable(v) and min(v.get('w',0),v.get('h',0))>=500 for v in [tc,cover]+r.get('coverVariants',[])):c['trackLargeCover']+=1
+     k=provider_id(t.get('url'),'track')
+     if k:
+      c['directTrackPositions']+=1
+      row=rec.setdefault(k,[0,0,set()]);row[0]+=1;row[1]+=bool(ta);row[2].update(ta)
+     else:c['withoutDirectRecordingId']+=1
+     role=t.get('trackRole',{});lang=t.get('trackLanguage',{});lyr=t.get('lyricsReference',{})
+     if isinstance(role,dict) and https(role.get('source')) and role.get('code',role.get('kind',role.get('role'))) not in (None,'unknown','pending'):c['trackRole']+=1
+     if isinstance(lang,dict) and https(lang.get('source')) and (lang.get('codes') or lang.get('kind')=='instrumental'):c['trackLanguage']+=1
+     if isinstance(lyr,dict) and lyr.get('status')=='source-only' and https(lyr.get('source')):c['trackLyricsSource']+=1
+     if isinstance(t.get('intro'),str) and t['intro'].strip() and https(t.get('url')):c['trackIntro']+=1
+     g=genres.get('records',{}).get(genres.get('tracks',{}).get(t.get('routeId')),{})
+     if g.get('primary') and https(g.get('source')):
+      c['trackGenreAny']+=1
+      if g.get('kind','specific')=='specific':c['trackGenreSpecific']+=1
+  c['uniqueCoverAssetKeys']=len(assets);c['coverRenditions']=len(renditions);c['coverRenderClear']=len(clear_renditions-unclear_renditions);c['coverRenderUnclear']=len(unclear_renditions);c['coverRenderUnknown']=len(renditions-(clear_renditions|unclear_renditions));c['coverClearVerifiedAssets']=len(clear_assets-unclear_assets);c['coverUnclearVerifiedAssets']=len(unclear_assets);c['coverClarityUnknownAssets']=len(assets-(clear_assets|unclear_assets));c['uniqueExplicitVariantAssetKeys']=len(explicit);c['recordingsByProviderId']=len(rec);c['recordingsWithCover']=sum(bool(v[2]) for v in rec.values());c['recordingsAllPositionsCover']=sum(v[0]==v[1] for v in rec.values());c['recordingsMultipleCoverAssetKeys']=sum(len(v[2])>1 for v in rec.values())
+  c['profiles']=len(people)
+  for i in people:
+   eligible=set(photo_counts.get(i,[]));count=len(eligible);all_photo_sha.update(eligible);c['photoZero']+=count==0;c['photoOne']+=count==1;c['photoTwoToFour']+=2<=count<5;c['photoFiveToFifteen']+=5<=count<=15;c['photoOverFifteen']+=count>15;c['photoAtLeastTwo']+=count>=2;c['photoAtLeastFive']+=count>=5;c['photoAtLeastFifteen']+=count>=15;c['photoAssociations']+=count
+   pi=md.get('artists',{}).get(i,{}); clear_photos=set();unclear_photos=set()
+   for ph in [pi.get('photo',{}),*(pi.get('photos') or [])]:
+    if isinstance(ph,dict) and ph.get('nonOriginalDerivative') is True:c['excludedNonOriginalPhotos']+=1;continue
+    if not isinstance(ph,dict) or not ph.get('localSha256') or (i.startswith('member-') and (ph.get('contextOnly') or ph.get('fullGroupPortrait') or ph.get('personalPortrait') is False)):continue
+    q=ph.get('clarityReview',{}); h=ph.get('localSha256')
+    if h not in eligible:continue
+    if isinstance(q,dict) and q.get('method')=='visual-original' and q.get('reason') and q.get('sha256')==h:
+     if q.get('verdict')=='clear':clear_photos.add(h)
+     elif q.get('verdict')=='unclear':unclear_photos.add(h)
+   clear_photo_sha.update(clear_photos);unclear_photo_sha.update(unclear_photos);c['photoClearVerifiedAssociations']+=len(clear_photos-unclear_photos);c['photoUnclearVerifiedAssociations']+=len(unclear_photos);
+   if any(is_audio(r) for r in catalogs.get(catalog_by_id.get(i),{}).get('releases',[])):c['profilesWithAudio']+=1
+   p=root/'artists'/f'{i}.html';s=p.read_text() if p.exists() else ''
+   if i.startswith('member-'):
+    c['members']+=1
+    for key,pat in [('birthday',r'生日|出生日期'),('nationality',r'国籍(?:\s*[/／]\s*地区)?'),('memberPosition',r'团内定位|团内担当')]:
+     f=re.search(r'<dt>\s*(?:'+pat+r')\s*</dt>\s*<dd>(.*?)</dd>',s,re.S)
+     if key=='birthday' and ages.get(i,{}).get('birth') and https(ages[i].get('source')) or f and '<a ' in f[1] and not re.search('待核|未知|未公开|未确认|无明确|不明确',re.sub('<[^>]*>','',f[1])):c[key]+=1
+   f=re.search(r'<h2>\s*(?:个人简介|艺人简介|团体简介|简介)\s*</h2>(.*?)</section>',s,re.S)
+   fields=contexts.get(i,{}).get('fields',[])+md.get('artists',{}).get(i,{}).get('fields',[]);field_ok=lambda v:isinstance(v,list) and len(v)>=3 and https(v[2]) and isinstance(v[1],str) and not re.fullmatch(r'待核|未公开|无明确|未知',v[1])
+   if f and '<a ' in f[1] and len(re.sub('<[^>]*>','',f[1]).strip())>=25 or any(field_ok(v) and re.search(r'简介|个人经历|独立经历|团外|职业生涯|个人活动经历',v[0]) for v in fields):c['profileIntroSource']+=1
+   # Sourced archive entries; distinguish management from release label instead of assuming one from the other.
+   static_field=lambda name: any('<a ' in v and not re.search('待核|未知|未公开|未确认|无明确|不明确',re.sub('<[^>]*>','',v)) for v in re.findall(r'<dt>\s*(?:'+name+r')\s*</dt>\s*<dd>(.*?)</dd>',s,re.S))
+   categories=[('profileAgency',r'经纪公司|个人经纪公司|团体经纪公司|经纪业务|运营公司'),('profileLabel',r'发行厂牌|录音厂牌|运营厂牌|厂牌'),('profileOfficialName',r'官方中文名|官方艺名|官方姓名|原文写法|其他写法／本名'),('profileAlias',r'花名|其他写法|别名|别称')]
+   for name,rx in categories:
+    if static_field(rx) or any(field_ok(v) and re.search(rx,v[0]) for v in fields):c[name]+=1
+   # Fan/light-stick and emblems are mainly group/artist entries, not required of every group member.
+   if not i.startswith('member-'):
+    c['rootProfiles']+=1
+    for name,rx in [('rootFandom',r'粉丝名|粉丝昵称'),('rootLightstick',r'应援棒名称|应援棒名字|应援棒寓意'),('rootEmblem',r'团标|团徽|官方标志')]:
+     valid_fields=[v for v in fields if field_ok(v) and re.search(rx,v[0])]
+     if name=='rootLightstick':valid_fields=[v for v in valid_fields if not re.fullmatch(r'.*(?:OFFICIAL LIGHT STICK|官方应援棒)(?:\s*VER[.\s]*\d+)?',v[1],re.I)]
+     if static_field(rx) or valid_fields or name=='rootEmblem' and any(v.get('verified') is True and https(v.get('source')) for v in pi.get('logos',[])):c[name]+=1
+    if any(v.get('verifiedProduct') is True and https(v.get('source')) for v in pi.get('lightsticks',[])):c['rootLightstickProduct']+=1
+    if any(isinstance(ph,dict) and ph.get('localPath') and ph.get('license') and (root/ph['localPath']).is_file() for v in pi.get('lightsticks',[]) for ph in v.get('photos',[])):c['rootLightstickImage']+=1
+    if any(isinstance(ph,dict) and ph.get('localPath') and ph.get('license') and (root/ph['localPath']).is_file() for v in pi.get('logos',[]) for ph in v.get('images',[])):c['rootEmblemImage']+=1
+
+  c['photoClarityUnknownAssociations']=max(0,c['photoAssociations']-c['photoClearVerifiedAssociations']-c['photoUnclearVerifiedAssociations']);c['photoUniqueEligibleSHA']=len(all_photo_sha);c['photoUniqueClearVerified']=len(clear_photo_sha-unclear_photo_sha);c['photoUniqueUnclear']=len(unclear_photo_sha);c['photoUniqueUnknown']=len(all_photo_sha-(clear_photo_sha|unclear_photo_sha))
+  return dict(c)
+ allkeys=set(catalogs)
+ result={'schema':'trackline-completeness.v1','global':cov(sorted(allkeys),profiles)}
+ if scope:
+  people=(set(scope.get('roots',[]))|set(scope.get('members',[])))&profiles
+  result['batch']=cov(sorted({catalog_by_id[i] for i in people if i in catalog_by_id}),people)
+ result['notes']=['音频发行视图和曲位分母排除身份待核／排除及纯视频，完整版次与成员实际参与视图分开，源母版单独保留。','覆盖率以当前已收录范围为分母；生涯发行总量和未发现的封面版本未知，不能宣称全生涯或准确率已达标。','仅按可核同平台录音ID合并，不凭曲名合并不同录音/平台；同一ID不同封面不增加歌曲数，同图分辨率归一。来源图标识不能证明视觉设计完全不同；历史替换图不算新版本。','清晰度仅承认原图目视锐度及SHA绑定的证据；大图尺寸、正常解码或已确认身份都不等于清晰。未测独立列示；目标99.98%，不以未知冒充达标。']
+ return result

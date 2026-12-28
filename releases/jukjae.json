@@ -834,7 +834,24 @@
         }
       ],
       "editionNote": "Apple美国区指定数字发行，曲目署名及原位核对；仅本艺人真实参与位置。",
-      "routeId": "e5c81ecc994cc19b03d0c"
+      "routeId": "e5c81ecc994cc19b03d0c",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/41/9a/07419ab7-4780-8d6b-27df-84b18ec53bf3/8809717459246.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/parallel-lines-feat-%EC%A0%81%EC%9E%AC-single/1508242607?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Parallel Lines (feat. 적재) - Single",
+        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。",
+        "sha256": "b9ff4fdd6aefd5020e11cdfff4028e3a93316fb7c5395e862f0607eb8dfb1d5f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b9ff4fdd6aefd5020e11cdfff4028e3a93316fb7c5395e862f0607eb8dfb1d5f",
+          "verdict": "clear",
+          "reason": "原生裁切可见屋檐、木窗纹理和细线、字体轮廓清楚。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     },
     {
       "title": "No, Thanks (feat. Zion.T)",
@@ -915,7 +932,14 @@
         "note": "Apple精确指定发行原图实际解码；仅显示来源。"
       },
       "artworkEvidenceSha256": "4f37e99786f58527bb3e03e6bb1a1f5b8e1c59b8f98ba82c924a001523633e65",
-      "routeId": "e020d899359c2fb9a48ee"
+      "routeId": "e020d899359c2fb9a48ee",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1721099256",
+        "routeId": "e507c094f2c039235b29b",
+        "source": "https://music.apple.com/us/album/begin-again-korea-episode-6-original-television-soundtrack/1721099256?uo=4",
+        "catalogCount": 4,
+        "title": "Begin Again Korea, Episode. 6 (Original Television Soundtrack) - EP"
+      }
     },
     {
       "title": "Night Poem",
@@ -2053,11 +2077,19 @@
       "routeId": "e4cd79fdb0a9bbd8c0332",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/aa/7e/01/aa7e0140-929e-d4d0-7279-6da5752b015a/8720996605356.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/aa/7e/01/aa7e0140-929e-d4d0-7279-6da5752b015a/8720996605356.png/1200x1200bb.jpg",
         "source": "https://music.apple.com/us/album/one-drop-a-day-original-soundtrack-pt-1-ep/1704786277?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "One Drop a Day (Original Soundtrack) Pt. 1"
+        "title": "One Drop a Day (Original Soundtrack) Pt. 1",
+        "w": 1200,
+        "h": 1200,
+        "method": "同一原始Apple Music封面CDN资源的1200像素版本，完整解码并比较100原图与原生裁切目视细节，非人工插值。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "泳道浮标单独形状、人物轮廓、池水细线与画面小字清楚，非简单插值。",
+          "sha256": "ab5b24a3a8e393d5d9c22190f0651474c92d9755c5c04f06801491fe778602d1"
+        },
+        "sha256": "ab5b24a3a8e393d5d9c22190f0651474c92d9755c5c04f06801491fe778602d1"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/one-drop-a-day-original-soundtrack-pt-1-ep/1704786277?uo=4",
@@ -2066,7 +2098,34 @@
         "routeId": "ee6be47dcf60f498b180c",
         "source": "https://music.apple.com/us/album/1704786277",
         "catalogCount": 6
-      }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/aa/7e/01/aa7e0140-929e-d4d0-7279-6da5752b015a/8720996605356.png/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/one-drop-a-day-original-soundtrack-pt-1-ep/1704786277?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "One Drop a Day (Original Soundtrack) Pt. 1"
+        },
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/aa/7e/01/aa7e0140-929e-d4d0-7279-6da5752b015a/8720996605356.png/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/one-drop-a-day-original-soundtrack-pt-1-ep/1704786277?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "One Drop a Day (Original Soundtrack) Pt. 1",
+          "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+          "sha256": "48f1736e52d68c0948939477ccf86c44e2a57084ee8191d8dcaf5bcd9baa643f",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "48f1736e52d68c0948939477ccf86c44e2a57084ee8191d8dcaf5bcd9baa643f",
+            "verdict": "unclear",
+            "reason": "实际原图100×100；小字与池中人物无法细辨，100px纹理不足。",
+            "checkedAt": "2026-12-28T16:25:00+08:00"
+          }
+        }
+      ]
     },
     {
       "title": "Midnight Call",
@@ -2293,6 +2352,13 @@
         "h": 600,
         "title": "Perfect Family (Original Television Soundtrack) Special",
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1768030710",
+        "routeId": "ec1a3053caf4f1369d806",
+        "source": "https://music.apple.com/us/album/1768030710",
+        "catalogCount": 14,
+        "title": "Perfect Family (Original Television Soundtrack) Special"
       }
     },
     {
@@ -2536,6 +2602,13 @@
         "h": 600,
         "title": "The Queen Who Crowns (Original Television Soundtrack)",
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1896023139",
+        "routeId": "ecfea8dfb053a66219a24",
+        "source": "https://music.apple.com/us/album/1896023139",
+        "catalogCount": 60,
+        "title": "The Queen Who Crowns (Original Television Soundtrack)"
       }
     },
     {
@@ -2621,6 +2694,13 @@
         "h": 600,
         "title": "Once We Were Us (Original Motion Picture Soundtrack)",
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1864886373",
+        "routeId": "e71fdd156f57e1055e8eb",
+        "source": "https://music.apple.com/us/album/1864886373",
+        "catalogCount": 17,
+        "title": "Once We Were Us (Original Motion Picture Soundtrack)"
       }
     },
     {
@@ -2759,6 +2839,13 @@
         "h": 600,
         "title": "Phantom Lawyer Special All Track (Original Soundtrack)",
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1895707694",
+        "routeId": "e2c7a996c7a73f737fe09",
+        "source": "https://music.apple.com/us/album/1895707694",
+        "catalogCount": 27,
+        "title": "Phantom Lawyer Special All Track (Original Soundtrack)"
       }
     },
     {

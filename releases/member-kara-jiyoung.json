@@ -184,7 +184,15 @@
         "source": "https://music.apple.com/us/album/2012-sbs-gayo-daejeon-the-color-of-k-pop-mystic/1860402484?uo=4",
         "title": "2012 SBS Gayo Daejeon The Color Of K-Pop 'Mystic White' - The Little Mermaid - Single",
         "w": 100,
-        "h": 100
+        "h": 100,
+        "sha256": "6ff6210967f4af1d5efa477c7e42a6e2110bcaa03af1e2da0039e36f13046c22",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6ff6210967f4af1d5efa477c7e42a6e2110bcaa03af1e2da0039e36f13046c22",
+          "verdict": "unclear",
+          "reason": "实际原图100×100；人像表情和服装细节低清，标识模糊。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "eb2208bce616047c69973"
@@ -1312,6 +1320,86 @@
         }
       ],
       "routeId": "eac1a1d50cda16017f112"
+    },
+    {
+      "title": "KARA ALBUM COLLECTION [Japan 5CD+5DVD box]",
+      "date": "2014-03-26",
+      "type": "compilation",
+      "credit": "KARA",
+      "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+      "typeSource": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+      "catalogCount": 60,
+      "catalogCountSource": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+      "full": false,
+      "tracks": [
+        {
+          "title": "ワナドゥ",
+          "credit": "Jiyoung",
+          "disc": 3,
+          "number": 1,
+          "url": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+          "participationSource": "https://www.universal-music.co.jp/kara/products/umck-1427/",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-kara-jiyoung",
+              "name": "Jiyoung",
+              "role": "已核实实际演唱者",
+              "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+              "identitySource": "https://www.universal-music.co.jp/kara/products/umck-1427/"
+            }
+          ],
+          "routeId": "t6c2f8c170cb865ff79c3"
+        },
+        {
+          "title": "ワナドゥ （Instrumental）",
+          "credit": "Jiyoung",
+          "disc": 3,
+          "number": 7,
+          "url": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+            "note": "正式曲名明确伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+            "note": "正式曲名明确伴奏。"
+          },
+          "participationSource": "https://www.universal-music.co.jp/kara/products/umck-1427/",
+          "participationNote": "发行方明确列出本人参与此曲位，非全团一般录音。",
+          "verifiedContributors": [
+            {
+              "id": "member-kara-jiyoung",
+              "name": "Jiyoung",
+              "role": "同一署名录音的伴奏版本",
+              "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+              "identitySource": "https://www.universal-music.co.jp/kara/products/umck-1427/"
+            }
+          ],
+          "routeId": "t551e2207367564657d4a"
+        }
+      ],
+      "editionNote": "实际参与曲位视图：已核实具体来源发行与明确本人演唱署名；仅列实际独唱／合唱以及同名伴奏发行曲位，保留完整母版分母，不计全团作品。",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "url": "https://content-jp.umgi.net/products/um/UMCK-9670_qpO_extralarge.jpg?12052017120228",
+        "title": "KARA ALBUM COLLECTION [Japan 5CD+5DVD box]",
+        "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+        "w": 500,
+        "h": 500,
+        "note": "日本环球相应版本商品官网 og:image，原图实测PNG 500×500，不作永久复制。"
+      },
+      "fullEditionLink": {
+        "artist": "kara",
+        "routeId": "e4017cfa038d9cdbdd4bd",
+        "title": "KARA ALBUM COLLECTION [Japan 5CD+5DVD box]",
+        "source": "https://www.universal-music.co.jp/kara/products/umck-9670/",
+        "catalogCount": 60
+      },
+      "routeId": "ec13cfbc244e08047eea9"
     }
   ],
   "routeHistory": []
