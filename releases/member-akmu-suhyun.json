@@ -677,7 +677,8 @@
           "number": 1,
           "url": "https://open.spotify.com/track/2LzGykthJBl5wGQxHGHSHH",
           "routeId": "t416432be103a56ad9b84",
-          "participationSource": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj"
+          "participationSource": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj",
+          "spotify_source": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj"
         }
       ],
       "dateSource": "https://music.bugs.co.kr/album/462609",
@@ -690,7 +691,18 @@
         "title": "I'm Different",
         "source": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj",
         "catalogCount": 1
-      }
+      },
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734ea544462b3341bdf094bc99",
+        "title": "I'm Different",
+        "w": 640,
+        "h": 640,
+        "sha256": "475908d9f7695333f16cc0134c4db7cc7dcc328324b9092259c934d7f0a1ba51",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+      },
+      "verified_spotify_album": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj"
     },
     {
       "title": "LEE HI JAPAN DEBUT ALBUM (2CD+DVD / AVCY-58620–1/B)",
@@ -805,6 +817,48 @@
         "title": "Made in Christmas (feat. LEE SUHYUN)",
         "source": "https://music.apple.com/us/album/made-in-christmas-feat-lee-suhyun-single/1447614721?uo=4",
         "catalogCount": 1
+      }
+    },
+    {
+      "title": "It's Okay to Not Be Okay (Original Television Soundtrack)",
+      "date": "2020-08-09",
+      "type": "ost",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/755HTtRdITPRmXkcZysj27",
+      "typeSource": "https://open.spotify.com/album/755HTtRdITPRmXkcZysj27",
+      "full": false,
+      "catalogCount": 36,
+      "catalogCountSource": "https://open.spotify.com/album/755HTtRdITPRmXkcZysj27",
+      "editionNote": "来源完整原声汇总《It's Okay to Not Be Okay (Original Television Soundtrack)》第5曲原始署名与该成员既有个人OST发行一致；此处仅列实际署名录音，不计个人独立发行。",
+      "tracks": [
+        {
+          "title": "In Your Time",
+          "credit": "LEE SUHYUN",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/34rc76UGjdoiJ9gyKf8IFu",
+          "durationMs": 268386,
+          "routeId": "t7e7cdf44a0bc04e7b119",
+          "verifiedContributors": [
+            {
+              "id": "member-akmu-suhyun",
+              "name": "LEE SUHYUN",
+              "role": "实际演唱或客串",
+              "source": "https://open.spotify.com/track/34rc76UGjdoiJ9gyKf8IFu",
+              "identitySource": "https://open.spotify.com/album/76vBXydusWbXsHibhixOoO"
+            }
+          ]
+        }
+      ],
+      "routeId": "edb2c26f34d3e768b9869",
+      "participation": true,
+      "participationSource": "https://open.spotify.com/track/34rc76UGjdoiJ9gyKf8IFu",
+      "fullEditionLink": {
+        "artist": "source-edition-7834d0fb9d0dc7",
+        "routeId": "e861d4ae6fa159e5662b1",
+        "title": "It's Okay to Not Be Okay (Original Television Soundtrack)",
+        "source": "https://open.spotify.com/album/755HTtRdITPRmXkcZysj27",
+        "catalogCount": 36
       }
     }
   ],

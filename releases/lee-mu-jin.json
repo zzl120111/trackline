@@ -1018,7 +1018,8 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/7yxBovpwIP2SF9BjS56soN",
-          "routeId": "tf9a5e0d435ea2f70e9a2"
+          "routeId": "tf9a5e0d435ea2f70e9a2",
+          "spotify_source": "https://open.spotify.com/album/2GKkOiDgietmK2ixB5fXoU"
         },
         {
           "title": "Murphy (Feat. LEE MU JIN) (Inst.)",
@@ -1026,12 +1027,35 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/2llYfyLNtQH6rFU6AnF4vW",
-          "routeId": "ta385b5f7ef61753334d7"
+          "routeId": "ta385b5f7ef61753334d7",
+          "spotify_source": "https://open.spotify.com/album/2GKkOiDgietmK2ixB5fXoU",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2llYfyLNtQH6rFU6AnF4vW",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2llYfyLNtQH6rFU6AnF4vW",
+            "note": "Spotify同一录音的正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "editionNote": "Spotify官方发行目录 READY 逐曲位核；Apple原先查询超时，独立平台同版元数据数目一致。",
       "dateSource": "https://music.apple.com/us/album/1673325151",
-      "routeId": "e9d139bd48a34953a91c1"
+      "routeId": "e9d139bd48a34953a91c1",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2GKkOiDgietmK2ixB5fXoU",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a8c97db10f69fbeb53d8682d",
+        "title": "Murphy (Feat. LEE MU JIN)",
+        "w": 640,
+        "h": 640,
+        "sha256": "f3c566c3c78043cb62ab32cd9666051a5fc19f9b12b33ed520d9a1a3770d048f",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+      },
+      "verified_spotify_album": "https://open.spotify.com/album/2GKkOiDgietmK2ixB5fXoU"
     },
     {
       "title": "Ordinary Confession",

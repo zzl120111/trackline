@@ -348,7 +348,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://tws-official.jp/Discography/0e841c9f6fad"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/1wDhFS3mm7PlF93J6tu8My"
         },
         {
           "title": "Last Festival",
@@ -361,7 +362,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://tws-official.jp/Discography/0e841c9f6fad"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/1wDhFS3mm7PlF93J6tu8My"
         },
         {
           "title": "Comma,",
@@ -374,20 +376,34 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://tws-official.jp/Discography/0e841c9f6fad"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/1wDhFS3mm7PlF93J6tu8My"
         }
       ],
       "routeId": "e69c1781c5feb5a2b9b3d",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/4e/ba/f44ebacd-1e87-d3ec-79d5-f3dde10b9cab/198704208546_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/last-bell/1779150243?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Last Bell"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/1wDhFS3mm7PlF93J6tu8My",
+        "url": "https://i.scdn.co/image/ab67616d0000b273803d1b2e663e0c137a15921d",
+        "title": "Last Bell",
+        "w": 640,
+        "h": 640,
+        "sha256": "cc26de95471308911857c6013e8a4a66b482d278d76affe8815bbcc85f321cf1",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/last-bell/1779150243?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/last-bell/1779150243?uo=4",
+      "verified_spotify_album": "https://open.spotify.com/album/1wDhFS3mm7PlF93J6tu8My",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/4e/ba/f44ebacd-1e87-d3ec-79d5-f3dde10b9cab/198704208546_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/last-bell/1779150243?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Last Bell"
+        }
+      ]
     },
     {
       "title": "TRY WITH US",
@@ -702,7 +718,15 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://tws-official.jp/Discography/0fc3893f09ce"
-          ]
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          }
         }
       ],
       "routeId": "eacc89c9f82a05adaa298",

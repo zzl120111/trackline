@@ -487,13 +487,25 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://music.bugs.co.kr/artist/80401603/albums?type=RELEASE"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/2IcNmYGjDug2nEzCD0LiTp"
         }
       ],
       "routeId": "e7ff71e5098d04380bd7f",
       "catalogCount": 1,
       "catalogCountSource": "https://music.bugs.co.kr/album/40771053",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2IcNmYGjDug2nEzCD0LiTp",
+        "url": "https://i.scdn.co/image/ab67616d0000b27316faafe6a4a30c3d652fac1d",
+        "title": "DUMB HOT!",
+        "w": 640,
+        "h": 640,
+        "sha256": "e025ab3126f2eb5e4ed33d38a5f8e9e7affcb4062dea559115247f70210717b7",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+      },
+      "verified_spotify_album": "https://open.spotify.com/album/2IcNmYGjDug2nEzCD0LiTp"
     },
     {
       "title": "HANDLE WITH CARE",

@@ -1186,7 +1186,15 @@
           "number": 2,
           "url": "https://open.spotify.com/track/0cyyRzvCp22yPwHB7zmg41",
           "routeId": "tb0a1a7b4940a94b5241a",
-          "trackSource": "https://open.spotify.com/album/5jdhMhfZ5gdaQnLsrFgcw4"
+          "trackSource": "https://open.spotify.com/album/5jdhMhfZ5gdaQnLsrFgcw4",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/0cyyRzvCp22yPwHB7zmg41",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          }
         },
         {
           "title": "EASY - English ver. (Slowed + Reverb ver.)",
@@ -1195,7 +1203,15 @@
           "number": 3,
           "url": "https://open.spotify.com/track/6lliRg7AiW61pc2nrxjPNX",
           "routeId": "t551c4279b03f044f40db",
-          "trackSource": "https://open.spotify.com/album/5jdhMhfZ5gdaQnLsrFgcw4"
+          "trackSource": "https://open.spotify.com/album/5jdhMhfZ5gdaQnLsrFgcw4",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "en"
+            ],
+            "source": "https://open.spotify.com/track/6lliRg7AiW61pc2nrxjPNX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/20158908/albums?wl_ref=S_ar_01_03",
@@ -2013,6 +2029,14 @@
             "code": "remix",
             "source": "https://open.spotify.com/track/53f0i5CNeNICVm67yqCXQM",
             "note": "现有来源确切发行曲位及正式曲名明确标注混音版本；不按曲序或热度猜测。"
+          },
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/53f0i5CNeNICVm67yqCXQM",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
           }
         }
       ],

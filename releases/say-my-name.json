@@ -81,7 +81,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://in-kode.com/album_saymyname.html"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/46axlrG3csbSmbRci3j8ON"
         },
         {
           "title": "1,2,3,4",
@@ -94,7 +95,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://in-kode.com/album_saymyname.html"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/46axlrG3csbSmbRci3j8ON"
         },
         {
           "title": "ShaLala",
@@ -107,7 +109,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://in-kode.com/album_saymyname.html"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/46axlrG3csbSmbRci3j8ON"
         },
         {
           "title": "For My Dream",
@@ -120,7 +123,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://in-kode.com/album_saymyname.html"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/46axlrG3csbSmbRci3j8ON"
         },
         {
           "title": "처음 만난 그날처럼(He told me)",
@@ -133,14 +137,26 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://in-kode.com/album_saymyname.html"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/46axlrG3csbSmbRci3j8ON"
         }
       ],
       "routeId": "e17d9716114953a66d0e5",
       "editionNote": "He told me为新粉丝作品，不是《All In》同名OST翻唱。",
       "additionalSource": "https://music.bugs.co.kr/album/4116210",
       "catalogCount": 5,
-      "catalogCountSource": "https://music.bugs.co.kr/album/4116210?wl_ref=list_tr_11_mab"
+      "catalogCountSource": "https://music.bugs.co.kr/album/4116210?wl_ref=list_tr_11_mab",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/46axlrG3csbSmbRci3j8ON",
+        "url": "https://i.scdn.co/image/ab67616d0000b27325ea7d41f82973ac33cb3b99",
+        "title": "My Name Is…",
+        "w": 640,
+        "h": 640,
+        "sha256": "75bf2138cbe9d56e22ebe559e353257be7366c15998112260247f16d191d0694",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+      },
+      "verified_spotify_album": "https://open.spotify.com/album/46axlrG3csbSmbRci3j8ON"
     },
     {
       "title": "ShaLala (Japanese version)",
@@ -512,8 +528,11 @@
           "credit": "16",
           "disc": 1,
           "number": 2,
-          "url": "https://music.bugs.co.kr/album/4146068",
-          "routeId": "tf4aff0581ebf1058add0"
+          "url": "https://music.bugs.co.kr/track/6456946",
+          "routeId": "tf4aff0581ebf1058add0",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4146068"
+          ]
         },
         {
           "title": "Sweet & Sour (Inst.)",
@@ -539,7 +558,7 @@
           "credit": "16",
           "disc": 1,
           "number": 4,
-          "url": "https://music.bugs.co.kr/album/4146068",
+          "url": "https://music.bugs.co.kr/track/6456948",
           "routeId": "ta757b72417c8961f0cc4",
           "trackRole": {
             "code": "instrumental",
@@ -551,7 +570,10 @@
             "codes": [],
             "source": "https://music.bugs.co.kr/album/4146068",
             "note": "已核来源版次曲位正式曲名注明伴奏版。"
-          }
+          },
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4146068"
+          ]
         }
       ],
       "routeId": "e4ce38b7f92714538b284",

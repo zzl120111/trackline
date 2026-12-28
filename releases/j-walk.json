@@ -433,7 +433,18 @@
           "disc": 1,
           "number": 11,
           "url": "https://open.spotify.com/track/2YaaTVWd7ndzBJ15eJl3NX",
-          "routeId": "tbbbbd55fc03187d2a5b0"
+          "routeId": "tbbbbd55fc03187d2a5b0",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2YaaTVWd7ndzBJ15eJl3NX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2YaaTVWd7ndzBJ15eJl3NX",
+            "note": "Spotify同一录音的正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "routeId": "e486f08daf15e76182137",
@@ -462,16 +473,22 @@
           "disc": 1,
           "number": 1,
           "credit": "제이워크(J-Walk)",
-          "url": "https://music.bugs.co.kr/album/180181",
-          "routeId": "t8e7d10dcb37469f871af"
+          "url": "https://music.bugs.co.kr/track/1712051",
+          "routeId": "t8e7d10dcb37469f871af",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/180181"
+          ]
         },
         {
           "title": "가슴속",
           "disc": 1,
           "number": 2,
           "credit": "제이워크(J-Walk)",
-          "url": "https://music.bugs.co.kr/album/180181",
-          "routeId": "tcd30d70a0105bb35219e"
+          "url": "https://music.bugs.co.kr/track/1712052",
+          "routeId": "tcd30d70a0105bb35219e",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/180181"
+          ]
         }
       ],
       "credit": "제이워크(J-Walk)",
@@ -494,16 +511,22 @@
           "disc": 1,
           "number": 1,
           "credit": "제이워크(J-Walk)",
-          "url": "https://music.bugs.co.kr/album/383075",
-          "routeId": "t045c9860afcf9f3de207"
+          "url": "https://music.bugs.co.kr/track/3157725",
+          "routeId": "t045c9860afcf9f3de207",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/383075"
+          ]
         },
         {
           "title": "프라프치노 (inst.)",
           "disc": 1,
           "number": 2,
           "credit": "제이워크(J-Walk)",
-          "url": "https://music.bugs.co.kr/album/383075",
-          "routeId": "t3d8bcaf415d226082bc9"
+          "url": "https://music.bugs.co.kr/track/3157726",
+          "routeId": "t3d8bcaf415d226082bc9",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/383075"
+          ]
         }
       ],
       "credit": "제이워크(J-Walk)",
@@ -526,8 +549,11 @@
           "disc": 1,
           "number": 1,
           "credit": "제이워크(J-Walk)",
-          "url": "https://music.bugs.co.kr/album/399404",
-          "routeId": "tec4b1d436d284993727c"
+          "url": "https://music.bugs.co.kr/track/3294520",
+          "routeId": "tec4b1d436d284993727c",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/399404"
+          ]
         }
       ],
       "credit": "제이워크(J-Walk)",

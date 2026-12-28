@@ -85,7 +85,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://plave-official.jp/Discography/da65d4ceede5"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/2dWSYfa0TQ1cDlzMCdzJlJ"
         }
       ],
       "additionalSource": "https://plave-official.jp/Discography/da65d4ceede5",
@@ -97,13 +98,26 @@
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/why-single/1689415124?uo=4",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/cc/84/77cc8474-03e6-f0de-8c17-da0203fae8b2/8809929746097_cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/why-single/1689415124?uo=4",
-        "title": "Why? - Single",
-        "w": 100,
-        "h": 100
-      }
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2dWSYfa0TQ1cDlzMCdzJlJ",
+        "url": "https://i.scdn.co/image/ab67616d0000b273867ce456b595f274603b5aa2",
+        "title": "Why?",
+        "w": 640,
+        "h": 640,
+        "sha256": "30b9755e868696981bae19d538140798d2f6f19c32b0852bdd71fa04ad2e168b",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+      },
+      "verified_spotify_album": "https://open.spotify.com/album/2dWSYfa0TQ1cDlzMCdzJlJ",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/cc/84/77cc8474-03e6-f0de-8c17-da0203fae8b2/8809929746097_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/why-single/1689415124?uo=4",
+          "title": "Why? - Single",
+          "w": 100,
+          "h": 100
+        }
+      ]
     },
     {
       "title": "ASTERUM : The Shape of Things to Come",

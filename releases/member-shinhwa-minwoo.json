@@ -956,7 +956,18 @@
           "number": 5,
           "credit": "LEE MIN-WOO",
           "url": "https://open.spotify.com/track/2IzgUNrWG4vO3cvza2Octa",
-          "routeId": "tdead488fa7f6a215170a"
+          "routeId": "tdead488fa7f6a215170a",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2IzgUNrWG4vO3cvza2Octa",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://open.spotify.com/track/2IzgUNrWG4vO3cvza2Octa",
+            "note": "Spotify同一录音的正式版本名明确标记Instrumental/Inst.。"
+          }
         }
       ],
       "dateSource": "https://music.apple.com/us/album/if-you-ep/401585988",

@@ -150,19 +150,33 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://music.bugs.co.kr/album/4115709"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/1kEvaRXCMFPpiIEYM081ow"
         }
       ],
       "routeId": "ec1e9934d240797e95ccc",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/df/61/b1df616a-940d-92bf-0d5e-8adbf8faae0c/5021732721303.jpg/100x100bb.jpg",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/1kEvaRXCMFPpiIEYM081ow",
+        "url": "https://i.scdn.co/image/ab67616d0000b27374b95cdfe8531e466885ea75",
         "title": "CARNIVAL",
-        "source": "https://music.apple.com/us/album/carnival-single/1797256842?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "独立Apple记录 1797256842 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
-      }
+        "w": 640,
+        "h": 640,
+        "sha256": "19007c27f5820b710d98d8d019069b28d60bb8dd5f5a7dc5a40aa8ed60dd863b",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+      },
+      "verified_spotify_album": "https://open.spotify.com/album/1kEvaRXCMFPpiIEYM081ow",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/df/61/b1df616a-940d-92bf-0d5e-8adbf8faae0c/5021732721303.jpg/100x100bb.jpg",
+          "title": "CARNIVAL",
+          "source": "https://music.apple.com/us/album/carnival-single/1797256842?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "独立Apple记录 1797256842 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        }
+      ]
     }
   ],
   "routeHistory": []

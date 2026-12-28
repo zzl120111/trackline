@@ -462,7 +462,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://music.bugs.co.kr/album/20829499"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/0AW2Lj917xRO8KoPzrtWO8"
         },
         {
           "title": "Party Like A Rock Star",
@@ -475,7 +476,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://music.bugs.co.kr/album/20829499"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/0AW2Lj917xRO8KoPzrtWO8"
         },
         {
           "title": "That's Smoove!",
@@ -488,7 +490,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://music.bugs.co.kr/album/20829499"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/0AW2Lj917xRO8KoPzrtWO8"
         },
         {
           "title": "떨어 (Shiver)",
@@ -501,7 +504,8 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://music.bugs.co.kr/album/20829499"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/0AW2Lj917xRO8KoPzrtWO8"
         },
         {
           "title": "이랬다 저랬다 (Back and Forth)",
@@ -514,22 +518,36 @@
           "sourceLinkNote": "Spotify READY 元数据：完整曲数、原曲序、曲名、署名与原发行记录逐一相符；保留原始发行来源和日期。",
           "alternateSources": [
             "https://music.bugs.co.kr/album/20829499"
-          ]
+          ],
+          "spotify_source": "https://open.spotify.com/album/0AW2Lj917xRO8KoPzrtWO8"
         }
       ],
       "routeId": "ea38bf33cae41d9c43c5e",
       "additionalSource": "https://music.apple.com/us/album/6794976959",
       "editionNote": "同一发行的跨平台曲序及本地化曲名核对，保留原入口。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/13/b9/b913b9d5-4e79-fae2-d172-d7ffa9c12c32/191953564647.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/6794976959",
-        "w": 100,
-        "h": 100,
-        "title": "The Wind 4th Mini Album <Second wind : S#00>"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0AW2Lj917xRO8KoPzrtWO8",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c678d007f159787e8bbf9246",
+        "title": "The Wind 4th Mini Album <Second wind : S#00>",
+        "w": 640,
+        "h": 640,
+        "sha256": "09c51266e31f7d84f8aa5810d86e959de2abded1281c264dcdff0ae6a2d82391",
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/6794976959"
+      "catalogCountSource": "https://music.apple.com/us/album/6794976959",
+      "verified_spotify_album": "https://open.spotify.com/album/0AW2Lj917xRO8KoPzrtWO8",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/13/b9/b913b9d5-4e79-fae2-d172-d7ffa9c12c32/191953564647.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/6794976959",
+          "w": 100,
+          "h": 100,
+          "title": "The Wind 4th Mini Album <Second wind : S#00>"
+        }
+      ]
     }
   ],
   "routeHistory": []
