@@ -715,7 +715,7 @@
         {
           "title": "사랑이었다 (Song By 태일)",
           "credit": "Taeil",
-          "url": "https://music.bugs.co.kr/album/20030275",
+          "url": "https://music.bugs.co.kr/track/30218392",
           "disc": 1,
           "number": 3,
           "lyricsReference": {
@@ -739,7 +739,13 @@
               "identitySource": "https://music.bugs.co.kr/album/20030275"
             }
           ],
-          "routeId": "t37da2beaa7b5dc2a04d3"
+          "routeId": "t37da2beaa7b5dc2a04d3",
+          "previousTrackUrl": "https://music.bugs.co.kr/album/20030275",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/20030275"
+          ],
+          "trackSourceEvidence": "https://music.bugs.co.kr/album/20030275",
+          "sourceLinkNote": "Bugs同一原版、碟序1曲序3、原题名《사랑이었다 (Song By 태일)》及原平台署名블락비(Block B)对应；原资料参与署名不变。"
         }
       ],
       "catalogCount": 6,
@@ -810,6 +816,46 @@
         "catalogCount": 8
       },
       "routeId": "e25172a43eec67cd6a32a"
+    },
+    {
+      "title": "BLOCKBUSTER",
+      "date": "2012-10-17",
+      "type": "album",
+      "credit": "Block B",
+      "source": "https://blockb.jp/musics/19233",
+      "typeSource": "https://blockb.jp/musics/19233",
+      "catalogCount": 12,
+      "catalogCountSource": "https://blockb.jp/musics/19233",
+      "cover": {
+        "provider": "Block B Japan official",
+        "url": "https://blockb.jp/s3/skiyaki/uploads/image/file/219176/13064_20121017-BLOCKBUSTER.jpg",
+        "title": "BLOCKBUSTER",
+        "source": "https://blockb.jp/musics/19233",
+        "w": 1000,
+        "h": 1000,
+        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+      },
+      "full": false,
+      "routeId": "ed5ee8df0ea6d1d5dfd78",
+      "fullEditionLink": {
+        "artist": "block-b",
+        "routeId": "e0dd870f04a902aedacfa",
+        "title": "BLOCKBUSTER",
+        "catalogCount": 12,
+        "source": "https://blockb.jp/musics/19233"
+      },
+      "editionNote": "原发行由团体署名，本页仅列原始发行曲位明确标注的成员独唱、合唱或个人演出；不当作成员独立发行。",
+      "tracks": [
+        {
+          "title": "넌 어디에 (Where You At)",
+          "credit": "TAEIL",
+          "disc": 1,
+          "number": 7,
+          "url": "https://blockb.jp/musics/19233",
+          "participationSource": "https://blockb.jp/musics/19233",
+          "routeId": "t2d35798df45c5982a773"
+        }
+      ]
     }
   ],
   "routeHistory": []

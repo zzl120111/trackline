@@ -1,5 +1,5 @@
 """Comparable catalog coverage, not estimates of the unknown entire discography."""
-import json,re,collections,unicodedata
+import json,re,collections,unicodedata,hashlib,xml.etree.ElementTree as ET
 from urllib.parse import urlsplit,parse_qs
 def norm(x):return unicodedata.normalize('NFKC',str(x or '')).casefold().strip()
 def https(x):return isinstance(x,str) and x.startswith('https://')
@@ -56,6 +56,7 @@ def build(root,cover_valid,photo_counts,scope):
   o=json.loads(ove.read_text());genres['records'].update(o.get('records',{}))
   for k,v in o.get('tracks',{}).items():genres['tracks'][k]=v.get('to')
  idx=json.loads((root/'artists/catalog.js').read_text().split('=',1)[1].strip().rstrip(';'))
+ root_rows={r['id']:r for r in idx}
  member_index=json.loads((root/'artists/member-catalogs.json').read_text()).get('members',{})
  profiles={r['id'] for r in idx}|{x.stem for x in (root/'artists').glob('member-*.html')}
  contexts={k:v for p in (root/'artists').glob('profile-context-*.json') for k,v in json.loads(p.read_text()).items()}
@@ -67,7 +68,7 @@ def build(root,cover_valid,photo_counts,scope):
  for row in authored:
   if isinstance(row,list) and len(row)>=5 and https(row[2]):intro_rows.setdefault((row[0],intro_norm(row[1])),row)
 
- ages=json.loads((root/'artists/ages.json').read_text()).get('people',{})
+ age_db=json.loads((root/'artists/ages.json').read_text());ages=age_db.get('people',{});group_rosters=age_db.get('groups',{})
  name_path=root/'artists/member-chinese-names.json'
  official_names=json.loads(name_path.read_text()).get('records',{}) if name_path.is_file() else {}
  catalog_by_id={}
@@ -90,14 +91,34 @@ def build(root,cover_valid,photo_counts,scope):
    k=(raw.get('provider'),raw.get('url'),raw.get('source'),raw.get('w'),raw.get('h'),raw.get('localPath'))
    if k not in cover_cache:cover_cache[k]=cover_valid(raw,root)
    return cover_cache[k]
+  def verified_quality(v):
+   if not isinstance(v,dict):return 'missing'
+   if v.get('qualityExcluded') is True or v.get('nonOriginalDerivative') is True:return 'unclear'
+   q=v.get('clarityReview',{})
+   if isinstance(q,dict) and q.get('method')=='visual-original' and q.get('reason') and q.get('sha256') and q.get('sha256') in (v.get('sha256'),v.get('localSha256')):
+    return q.get('verdict','unknown')
+   return 'unknown'
+  def hd(v):return usable(v) and verified_quality(v)=='clear'
+  def visible(v):return usable(v) and verified_quality(v)!='unclear'
+  def vector(v):
+   if not isinstance(v,dict) or not v.get('license') or not https(v.get('licenseUrl')) or not https(v.get('source')) or not v.get('credit'):return False
+   p=v.get('localPath','')
+   if not re.fullmatch(r'assets/(?:artist|group)-logos/[a-z0-9-]+\.svg',p):return False
+   try:
+    b=(root/p).read_bytes()
+    if hashlib.sha256(b).hexdigest()!=v.get('sha256'):return False
+    xml=ET.fromstring(b)
+    tags={e.tag.split('}')[-1] for e in xml.iter()}
+    return xml.tag.split('}')[-1]=='svg' and bool(tags&{'path','rect','circle','ellipse','polygon','polyline','line','text','use'}) and not tags&{'image','foreignObject','script'} and not any(k.endswith('href') and not v.startswith('#') for e in xml.iter() for k,v in e.attrib.items())
+   except (OSError,ValueError,ET.ParseError):return False
   def add_asset(c):
    if not usable(c):return None
    k=asset(c);assets.add(k)
    rendition=c.get('localSha256') or c.get('url');renditions.add(rendition)
    quality=c.get('clarityReview',{})
    if isinstance(quality,dict) and quality.get('method')=='visual-original' and quality.get('reason') and quality.get('sha256') in (c.get('sha256'),c.get('localSha256')) and quality.get('sha256'):
-    if quality.get('verdict')=='clear':clear_assets.add(k);clear_renditions.add(rendition)
-    elif quality.get('verdict')=='unclear':unclear_assets.add(k);unclear_renditions.add(rendition)
+    if quality.get('verdict')=='clear' and not c.get('qualityExcluded'):clear_assets.add(k);clear_renditions.add(rendition)
+    elif quality.get('verdict')=='unclear' or c.get('qualityExclusionReason','').startswith('同一原像素SHA'):unclear_assets.add(k);unclear_renditions.add(rendition)
    return k
   for key in keys:
    d=catalogs[key];rows=d.get('releases',[]);freq=collections.Counter(norm(r.get('title')) for r in rows)
@@ -124,6 +145,9 @@ def build(root,cover_valid,photo_counts,scope):
     ka=add_asset(cover);va={x for v in r.get('coverVariants',[]) if v.get('variantLabel') and (x:=add_asset(v)) is not None}
     eassets=({ka} if ka else set())|va
     if eassets:c['editionCover']+=1
+    cover_list=[cover]+[v for v in r.get('coverVariants',[]) if v.get('variantLabel')]
+    if any(hd(v) for v in cover_list):c['editionHDCover']+=1
+    if any(visible(v) for v in cover_list):c['editionVisibleCover']+=1
     if any(usable(v) and min(v.get('w',0),v.get('h',0))>=500 for v in [cover]+r.get('coverVariants',[])):c['editionLargeCover']+=1
     if va:
      c['editionWithExplicitVariants']+=1;c['editionVariantPositions']+=len(va);explicit.update(va)
@@ -132,6 +156,8 @@ def build(root,cover_valid,photo_counts,scope):
      tc=t.get('cover') or meta(norm(t.get('title'))).get('cover')
      kt=add_asset(tc);ta=eassets|({kt} if kt else set())
      if ta:c['trackCover']+=1
+     if any(hd(v) for v in [tc]+cover_list):c['trackHDCover']+=1
+     if any(visible(v) for v in [tc]+cover_list):c['trackVisibleCover']+=1
      if any(usable(v) and min(v.get('w',0),v.get('h',0))>=500 for v in [tc,cover]+r.get('coverVariants',[])):c['trackLargeCover']+=1
      k=provider_id(t.get('url'),'track')
      if k:
@@ -161,9 +187,10 @@ def build(root,cover_valid,photo_counts,scope):
     q=ph.get('clarityReview',{}); h=ph.get('localSha256')
     if h not in eligible:continue
     if isinstance(q,dict) and q.get('method')=='visual-original' and q.get('reason') and q.get('sha256')==h:
-     if q.get('verdict')=='clear':clear_photos.add(h)
-     elif q.get('verdict')=='unclear':unclear_photos.add(h)
+     if q.get('verdict')=='clear' and not ph.get('qualityExcluded'):clear_photos.add(h)
+     elif q.get('verdict')=='unclear' or ph.get('qualityExclusionReason','').startswith('同一原像素SHA'):unclear_photos.add(h)
    clear_photo_sha.update(clear_photos);unclear_photo_sha.update(unclear_photos);c['photoClearVerifiedAssociations']+=len(clear_photos-unclear_photos);c['photoUnclearVerifiedAssociations']+=len(unclear_photos);
+   hc=len(clear_photos-unclear_photos);c['photoHDAtLeastOne']+=hc>=1;c['photoHDAtLeastTwo']+=hc>=2;c['photoHDAtLeastFive']+=hc>=5;c['photoHDAtLeastFifteen']+=hc>=15;c['photoVisibleAssociations']+=len(eligible-unclear_photos)
    if any(is_audio(r) for r in catalogs.get(catalog_by_id.get(i),{}).get('releases',[])):c['profilesWithAudio']+=1
    p=root/'artists'/f'{i}.html';s=p.read_text() if p.exists() else ''
    if i.startswith('member-'):
@@ -182,6 +209,16 @@ def build(root,cover_valid,photo_counts,scope):
    # Fan/light-stick and emblems are mainly group/artist entries, not required of every group member.
    if not i.startswith('member-'):
     c['rootProfiles']+=1
+    meta=root_rows.get(i,{}).get('meta','');is_solo=bool(re.search(r'个人|独唱|solo',meta,re.I)) or i=='artist-boa'
+    known_group=not is_solo and (i in group_rosters or bool(re.search(r'(?:^|[ ·（(])(?:第?[一二三四五六七八九十\d]+代|男团|女团|混合团|团体|分队|限定团|企划团)',meta)) or bool(root_rows.get(i,{}).get('groupType')))
+    if known_group:
+     c['rootGroupProfiles']+=1
+     marks=[v for v in pi.get('logos',[]) if v.get('verified') is True and https(v.get('source'))]
+     c['rootGroupEmblemKnown']+=bool(marks)
+     c['rootGroupEmblemVector']+=any(vector(im) for v in marks for im in v.get('images',[]))
+     c['rootGroupEmblemOfficialNativeVector']+=any(vector(im) and im.get('officialNativeVector') is True and https(im.get('officialNativeSource')) for v in marks for im in v.get('images',[]))
+    elif not is_solo:c['rootGroupClassificationUnknown']+=1
+
     for name,rx in [('rootFandom',r'粉丝名|粉丝昵称'),('rootLightstick',r'应援棒名称|应援棒名字|应援棒寓意'),('rootEmblem',r'团标|团徽|官方标志')]:
      valid_fields=[v for v in fields if field_ok(v) and re.search(rx,v[0])]
      if name=='rootLightstick':valid_fields=[v for v in valid_fields if not re.fullmatch(r'.*(?:OFFICIAL LIGHT STICK|官方应援棒)(?:\s*VER[.\s]*\d+)?',v[1],re.I)]
@@ -197,5 +234,5 @@ def build(root,cover_valid,photo_counts,scope):
  if scope:
   people=(set(scope.get('roots',[]))|set(scope.get('members',[])))&profiles
   result['batch']=cov(sorted({catalog_by_id[i] for i in people if i in catalog_by_id}),people)
- result['notes']=['音频发行视图和曲位分母排除身份待核／排除及纯视频，完整版次与成员实际参与视图分开，源母版单独保留。','覆盖率以当前已收录范围为分母；生涯发行总量和未发现的封面版本未知，不能宣称全生涯或准确率已达标。简介含此前已有源稿的共享题名说明，另列逐版逐曲位来源；自动标题／日期占位不计入。','仅按可核同平台录音ID合并，不凭曲名合并不同录音/平台；同一ID不同封面不增加歌曲数，同图分辨率归一。来源图标识不能证明视觉设计完全不同；历史替换图不算新版本。','清晰度仅承认原图目视锐度及SHA绑定的证据；大图尺寸、正常解码或已确认身份都不等于清晰。未测独立列示；目标99.98%，不以未知冒充达标。']
+ result['notes']=['音频发行视图和曲位分母排除身份待核／排除及纯视频，完整版次与成员实际参与视图分开，源母版单独保留。','覆盖率以当前已收录范围为分母；生涯发行总量和未发现的封面版本未知，不能宣称全生涯或准确率已达标。简介含此前已有源稿的共享题名说明，另列逐版逐曲位来源；自动标题／日期占位不计入。','仅按可核同平台录音ID合并，不凭曲名合并不同录音/平台；同一ID不同封面不增加歌曲数，同图分辨率归一。来源图标识不能证明视觉设计完全不同；历史替换图不算新版本。','清晰度仅承认原图目视锐度及SHA绑定的证据；大图尺寸、正常解码或已确认身份都不等于清晰。未测独立列示；最终目标100%，99.98%仅阶段线，不以未知冒充达标。已确认不清晰的原图停止展示但保留原始证据，历史原图覆盖与实际可展示覆盖分列。官方标识的合法归档矢量仅计已核团体/分队且有本地SVG、SHA一致、不含嵌入位图；另列有确证官方母图来源的原生矢量；尚未能判定团体类型独立列示。']
  return result

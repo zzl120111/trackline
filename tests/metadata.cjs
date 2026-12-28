@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('nod
 let inserted='';
 const c=vm.createContext({URL,fetch:()=>Promise.resolve({ok:false}),location:{pathname:'/trackline/artists/artist-ive.html'},window:{},document:{querySelector:()=>({querySelector:()=>({insertAdjacentHTML:(where,s)=>inserted=s})})}});
 for(const p of ['metadata-data.js','metadata.js'])vm.runInContext(fs.readFileSync(p,'utf8'),c);
-for(const v of ['官方粉丝名','DIVE','爱芙','应援棒花名','아이해봉','CC BY 3.0','../assets/artist-photos/artist-ive.jpg','../song.html?id=ive-all-night'])assert.ok(inserted.includes(v),v);
+for(const v of ['官方粉丝名','DIVE','爱芙','应援棒花名','아이해봉','CC BY 3.0','../song.html?id=ive-all-night'])assert.ok(inserted.includes(v),v);
 const meta=c.window.TracklineMeta;
 assert.ok(meta.entity('song','3d3f94d9b5516b292fbc').includes('tuki.'));
 assert.ok(meta.entity('song','9e2d417c6503ab8a4929').includes('KARA'));
@@ -17,6 +17,8 @@ assert.ok(!meta.entity('album','bts-hwayangyeonhwa-pt1').includes('<iframe'));
 console.log('Passed: field provenance, original artist, title variants, artwork and identity scoping.');
 
 const data=c.window.TracklineMetaData;
+const rejected=p=>p?.qualityExcluded===true||p?.nonOriginalDerivative===true||p?.clarityReview?.method==='visual-original'&&p.clarityReview.verdict==='unclear'&&Boolean(p.clarityReview.sha256)&&[p.localSha256,p.sha256].includes(p.clarityReview.sha256);
+assert.equal(inserted.includes('../assets/artist-photos/artist-ive.jpg'),!rejected(data.artists['artist-ive'].photo));
 for (const v of Object.values(data.artists)) for(const [key,value] of v.fields??[]) {
   if (key==='应援棒名称'||key==='应援棒花名') assert.ok(!/^(?:[A-Z0-9 ()-]*official (?:light ?stick|fanlight)|[^·]*官方应援棒)/i.test(value),value);
 }
@@ -79,6 +81,6 @@ assert.equal(mockTrack.scrollLeft,15*112,'navigate backward');
 console.log('PASS gallery navigation step to photos 16 and 17 and back.');
 
 // Licensed government photos must actually be rendered and carry source attribution.
-for(const id of ['member-2pm-taecyeon','member-apink-eunji','member-girls-generation-hyoyeon','member-2pm-junho','member-shinee-minho','artist-ftisland','artist-girl-s-day','artist-epex','artist-evnne','artist-apink']){let html='';const ctx=vm.createContext({URL,fetch:()=>Promise.resolve({ok:false}),location:{pathname:'/trackline/artists/'+id+'.html'},window:{TracklineMetaData:data},document:{querySelector:()=>({querySelector:()=>({insertAdjacentHTML:(_,v)=>html=v})})}});vm.runInContext(fs.readFileSync('metadata.js','utf8'),ctx);const x=data.artists[id];for(const p of [x?.photo,...(x?.photos??[])].filter(v=>v&&verifiedGovernmentPhoto(v)))assert.ok(html.includes(p.localPath),'government gallery not rendered: '+id);}
+for(const id of ['member-2pm-taecyeon','member-apink-eunji','member-girls-generation-hyoyeon','member-2pm-junho','member-shinee-minho','artist-ftisland','artist-girl-s-day','artist-epex','artist-evnne','artist-apink']){let html='';const ctx=vm.createContext({URL,fetch:()=>Promise.resolve({ok:false}),location:{pathname:'/trackline/artists/'+id+'.html'},window:{TracklineMetaData:data},document:{querySelector:()=>({querySelector:()=>({insertAdjacentHTML:(_,v)=>html=v})})}});vm.runInContext(fs.readFileSync('metadata.js','utf8'),ctx);const x=data.artists[id];for(const p of [x?.photo,...(x?.photos??[])].filter(v=>v&&verifiedGovernmentPhoto(v)))assert.equal(html.includes(p.localPath),!rejected(p),'government gallery quality policy: '+id);}
 
 for(const id of ["artist-epex","artist-evnne"]){const x=data.artists[id];const list=[x.photo,...(x.photos??[])].filter(Boolean);assert.ok(new Set(list.filter(p=>p.localPath).map(p=>p.localSha256)).size>=5, id+" gallery requires five distinct local licensed photos")};

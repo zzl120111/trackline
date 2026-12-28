@@ -5,12 +5,19 @@
  const web=(x,host)=>{try{const u=new URL(x);return u.protocol==='https:'&&(!host||u.hostname===host)?u.href:null}catch{return null}};
  const href=(url,text)=>{const u=web(url);return u?'<a href="'+e(u)+'" target="_blank" rel="noopener noreferrer">'+e(text)+'</a>':''};
  const has=(db,k)=>Object.prototype.hasOwnProperty.call(db,k)?db[k]:null;
+ // Preserve all historical sources in the catalog; never render a verified low-quality
+ // rendition or a known non-original derivative. A missing review remains unknown,
+ // not verified HD. Check the exact reviewed rendition rather than the artist or title.
+ const exactReview=v=>Boolean(v?.clarityReview?.method==='visual-original'&&v.clarityReview?.reason&&v.clarityReview?.sha256&&(v.clarityReview.sha256===v.localSha256||v.clarityReview.sha256===v.sha256));
+ const qualityRejected=v=>Boolean(v&&(v.qualityExcluded===true||v.nonOriginalDerivative===true||(exactReview(v)&&v.clarityReview.verdict==='unclear')));
+ const verifiedClear=v=>Boolean(v&&!qualityRejected(v)&&exactReview(v)&&v.clarityReview.verdict==='clear');
+
  function view(x,h){
   if(!x)return '';
   const fields=(x.fields??[]).filter(v=>Array.isArray(v)&&v[0]&&v[1]&&web(v[2])).map(([k,v,u])=>'<dt>'+e(k)+'</dt><dd>'+e(v)+' <small>· '+href(u,'出处')+'</small></dd>').join('');
   // Photos are a primary image plus an optional array of independently sourced images.
   function photoItem(p){
-   if(!p||typeof p!=='object'||p.qualityExcluded)return '';
+   if(!p||typeof p!=='object'||qualityRejected(p))return '';
    const local=/^assets\/artist-photos\/(?:artist|member)-[a-z0-9-]+\.(?:jpg|png|webp)$/.test(p.localPath??'')&&Number.isInteger(p.localW)&&Number.isInteger(p.localH)?'../'+p.localPath:null;
    const press=local&&p.permissionSource===p.page&&['https://prtimes.com/main/html/rd/p/000003204.000064643.html','https://prtimes.com/main/html/rd/p/000003205.000064643.html'].includes(p.page)&&p.credit==='©Chapter-I'&&p.license==='新闻稿图片使用许可（署名）';
    const tainan=local&&p.credit==='臺南市政府新聞及國際關係處'&&p.license==='臺南市政府網站資料開放宣告（署名）'&&p.licenseUrl==='https://www.tainan.gov.tw/cp.aspx?n=13612'&&p.permissionSource===p.licenseUrl&&['https://commons.wikimedia.org/wiki/File:EPEX_2022_(3).jpg','https://commons.wikimedia.org/wiki/File:Evnne_Tainan_2024.jpg'].includes(p.page);
@@ -43,7 +50,7 @@
   for(const p of [x.photo,...(Array.isArray(x.photos)?x.photos:[])]){if(!p||p.nonOriginalDerivative===true)continue;const id=p.localSha256||p.localPath||p.url||p.page;if(!id||seenPhotos.has(id))continue;const item=photoItem(p);if(item){seenPhotos.add(id);photoRows.push({item,date:dateKey(p),time:timeKey(p),sequence:seqKey(p),id:String(id)})}}
   photoRows.sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time)||a.sequence-b.sequence||a.id.localeCompare(b.id));
   const photoHtml=photoRows.map(row=>row.item).join('');
-  const photo=photoRows.length>1?'<div class="artist-gallery" aria-label="艺人照片图集"><div class="gallery-toolbar"><p class="gallery-count">艺人照片 · '+photoRows.length+' 张</p><div class="gallery-controls"><button type="button" data-gallery-step="-1" aria-label="上一张照片">‹ 上一张</button><button type="button" data-gallery-step="1" aria-label="下一张照片">下一张 ›</button></div></div><div class="gallery-track" role="region" aria-label="照片图集，可横向滑动" tabindex="0">'+photoHtml+'</div></div>':photoHtml;
+  const photo=photoRows.length>1?'<div class="artist-gallery" aria-label="艺人照片图集"><div class="gallery-toolbar"><p class="gallery-count">艺人照片 · '+photoRows.length+' 张</p><div class="gallery-controls"><button type="button" data-gallery-step="-1" aria-label="上一张照片">‹ 上一张</button><button type="button" data-gallery-step="1" aria-label="下一张照片">下一张 ›</button></div></div><div class="gallery-track" role="region" aria-label="照片图集，可横向滑动" tabindex="0">'+photoHtml+'</div></div>':photoHtml||([x.photo,...(x.photos??[])].some(qualityRejected)?'<p class="sourced-photo-note muted">暂无通过当前清晰度要求的照片，原始资料保留待补。</p>':'');
   const m=x.player, play=m&&/^\d{6,14}$/.test(m.albumId)&&(!m.trackId||/^\d{6,14}$/.test(m.trackId))?'https://embed.music.apple.com/us/album/'+m.albumId+(m.trackId?'?i='+m.trackId:''):'';
   const media=play?'<p class="muted">发行资料来源：'+href(play.replace('embed.music.apple.com','music.apple.com'),'Apple Music')+'</p>':'';
   // Profile views commonly have no release artwork. Avoid evaluating all release-only
@@ -51,6 +58,7 @@
   const extra=(x.works??[]).filter(([u])=>/^(song|album)\.html\?id=[a-z0-9-]+$/.test(u)).map(([u,t])=>'<li><a href="../'+e(u)+'">'+e(t)+'</a></li>').join('');
   const finish=artwork=>fields||photo||artwork||media||extra?'<section class="panel details sourced-meta"><h2>'+e(h)+'</h2>'+(fields?'<dl>'+fields+'</dl>':'')+photo+artwork+media+(extra?'<ul>'+extra+'</ul>':'')+'</section>':'';
   if(!x.cover)return finish('');
+  if(qualityRejected(x.cover)){const source=href(x.cover.source,'原始出处');return finish('<p class="muted">原图清晰度不足，暂不展示。'+source+'</p>');}
   const ygApprovedCovers=[["https://ygfamily.com/en/artists/bigbang/discography/291","https://ygfamily.com/contents/images/2023/04/bigbang-album-stillalive.jpg","assets/release-covers/bigbang-yg-403794038e3d8c94.jpg","403794038e3d8c943d8ba0a169d99358a8c965477bc9901608cca561a4fabe46"],["https://ygfamily.com/en/artists/bigbang/discography/288","https://ygfamily.com/contents/images/2023/04/bigbang-album-alive.jpg","assets/release-covers/bigbang-yg-76d93d552e2ad2cc.jpg","76d93d552e2ad2cc897c06cdc01c3c1bb837f3f10c3cdd017413052da77de43a"],["https://ygfamily.com/en/artists/bigbang/discography/285","https://ygfamily.com/contents/images/2023/04/bigbang-album-specialedition.jpg","assets/release-covers/bigbang-yg-4f1e153faa525503.jpg","4f1e153faa525503df708b6b9bb3aafb34b7af129e51c34acaa31bd0ec97a349"],["https://ygfamily.com/en/artists/bigbang/discography/282","https://ygfamily.com/contents/images/2023/04/bigbang-album-4thminialbum.jpg","assets/release-covers/bigbang-yg-909d1bf54c89442a.jpg","909d1bf54c89442ac9cc4bf9775235d6fdb7243e078dd9ce80bc80d06369bb3a"],["https://ygfamily.com/en/artists/bigbang/discography/279","https://ygfamily.com/contents/images/2023/04/bigbang-album-remember.jpg","assets/release-covers/bigbang-yg-c00e9e0b5c122316.jpg","c00e9e0b5c1223167941ed6205674bb7d6c3f6c323a9aabed41142cb03ea8e25"],["https://ygfamily.com/en/artists/bigbang/discography/276","https://ygfamily.com/contents/images/2023/04/bigbang-album-standup.jpg","assets/release-covers/bigbang-yg-cc7f6d8ab0cd9967.jpg","cc7f6d8ab0cd9967c1ceefd6921d37cc05c592c07448e5c66b26fe9e2a433708"],["https://ygfamily.com/en/artists/bigbang/discography/273","https://ygfamily.com/contents/images/2023/04/bigbang-album-hotissue.jpg","assets/release-covers/bigbang-yg-a00722f41ddd7d95.jpg","a00722f41ddd7d9542a9cc429485d041c30ad0d74ed30d536bb8fcd5c8d827f2"],["https://ygfamily.com/en/artists/bigbang/discography/270","https://ygfamily.com/contents/images/2023/04/bigbang-album-always.jpg","assets/release-covers/bigbang-yg-22dcc2f23de896df.jpg","22dcc2f23de896df90c0190da374bd001353fcc68c74a8907b2a23ff9d6ffc57"],["https://ygfamily.com/en/artists/bigbang/discography/261","https://ygfamily.com/contents/images/2023/04/bigbang-album-bigbangisvip.jpg","assets/release-covers/bigbang-yg-2c1f6cedbd55d8cc.jpg","2c1f6cedbd55d8cce5d0643e26b64f36bbcbce09fd849fce414f6db645ed65dd"],["https://ygfamily.com/en/artists/bigbang/discography/264","https://ygfamily.com/contents/images/2023/04/bigbang-album-bigbang03.jpg","assets/release-covers/bigbang-yg-0319740ad790be3f.jpg","0319740ad790be3f93f2a6d6ca83cbd7e709a9e01209676c346d13aef8df62ef"],["https://ygfamily.com/en/artists/bigbang/discography/258","https://ygfamily.com/contents/images/2023/04/bigbang-album-firstsingle.jpg","assets/release-covers/bigbang-yg-918a48e45e02b8d4.jpg","918a48e45e02b8d49678a44a99aa961c45ce93128d4126ce066b7e1242cfd51a"],["https://ygfamily.com/en/artists/bigbang/discography/267","https://ygfamily.com/contents/images/2023/04/bigbang-album-bigbangisvip-1.jpg","assets/release-covers/bigbang-yg-85b9f218a7a75a85.jpg","85b9f218a7a75a85d0794e11f8a3f1f87e361d4afc97c8c212f1c6902ca3ed7b"]];
   const c=x.cover, cu=web(c?.url), providers={
    'SAY MY NAME Japan official':{image:/^https:\/\/saymyname\.jp\/wp-content\/uploads\//,source:/^https:\/\/saymyname\.jp\/discography\/$/},
@@ -182,7 +190,7 @@
    const figures=[];
    for(const image of item.photos??[]){
     const path=image.localPath,licensed=web(image.licenseUrl)&&image.license&&image.credit&&web(image.source);
-    if(!licensed||!/^assets\/lightsticks\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$/.test(path??'')||!Number.isInteger(image.w)||!Number.isInteger(image.h)||image.w<=0||image.h<=0||image.qualityExcluded)continue;
+    if(!licensed||!/^assets\/lightsticks\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$/.test(path??'')||!Number.isInteger(image.w)||!Number.isInteger(image.h)||image.w<=0||image.h<=0||qualityRejected(image))continue;
     const f=document.createElement('figure');f.className='lightstick-photo';
     const img=document.createElement('img');img.src='../'+path;img.alt=item.name+(item.version?' · '+item.version:'')+' 实物照片';img.width=image.w;img.height=image.h;img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
     const cap=document.createElement('figcaption');cap.append((image.credit||'')+' · '+(image.license||'')+' · ');
@@ -222,7 +230,7 @@
    }
    const figures=[];
    for(const im of item.images??[]){
-    if(!/^assets\/(?:artist|group)-logos\/[a-z0-9-]+\.(?:svg|png|jpg|jpeg|webp)$/.test(im.localPath??'')||!im.license||!im.credit||!web(im.source)||!web(im.licenseUrl)||!Number.isInteger(im.w)||!Number.isInteger(im.h)||im.w<=0||im.h<=0)continue;
+    if(!/^assets\/(?:artist|group)-logos\/[a-z0-9-]+\.(?:svg|png|jpg|jpeg|webp)$/.test(im.localPath??'')||!im.license||!im.credit||!web(im.source)||!web(im.licenseUrl)||!Number.isInteger(im.w)||!Number.isInteger(im.h)||im.w<=0||im.h<=0||qualityRejected(im))continue;
     const f=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');f.className='group-logo-image'+(im.backgroundHint==='dark'?' group-logo-dark':'');img.src='../'+im.localPath;img.alt=item.name;img.width=im.w;img.height=im.h;img.loading='lazy';img.decoding='async';cap.textContent=im.credit+' · '+im.license+' · ';
     const a=document.createElement('a');a.href=web(im.licenseUrl);a.target='_blank';a.rel='noopener noreferrer';a.textContent='使用许可';cap.append(a);f.append(img,cap);figures.push(f)
    }
@@ -234,7 +242,7 @@
   // Keep gallery controls, ordering, source attributions and responsive scrolling intact.
   const rendered=view({...x,fields:[]},'档案');if(!rendered)return;
   const box=document.createElement('div');box.innerHTML=rendered;const extra=box.firstElementChild;if(!extra)return;
-  const visuals=Array.from(extra.children).filter(el=>el.classList.contains('artist-gallery')||el.classList.contains('sourced-photo')||el.classList.contains('release-cover'));
+  const visuals=Array.from(extra.children).filter(el=>el.classList.contains('artist-gallery')||el.classList.contains('sourced-photo')||el.classList.contains('sourced-photo-note')||el.classList.contains('release-cover'));
   if(visuals.length){const area=document.createElement('section');area.className='profile-image-section';area.setAttribute('aria-label','图片区');const h=document.createElement('h3');h.textContent='图片区';area.append(h,...visuals);card.append(area)}
   const others=Array.from(extra.children).filter(el=>el.tagName!=='H2');
   if(others.length){const area=document.createElement('div');area.className='profile-archive-related';const h=document.createElement('h3');h.textContent='相关资料';area.append(h,...others);card.append(area)}
@@ -279,12 +287,18 @@ if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
     const album=track==null?null:(db.releases??[]).find(([x,y,z,v])=>x===artist&&n(y)===n(title)&&z==null&&exact(v));
     const own=row?.[3], ownCover=version?.track?.cover??(track==null?version?.release?.cover:null)??own?.cover;
     const parentCover=version?.release?.cover??album?.[3]?.cover;
-    const cover=ownCover??(track!=null&&parentCover?{...parentCover,inherited:true}:null);
+    let cover=ownCover??(track!=null&&parentCover?{...parentCover,inherited:true}:null);
+    // Preserve the specific track artwork, but when its pixels are rejected or not
+    // reviewed and the exact parent edition has a verified clear cover, prefer that
+    // clearly labelled parent rendition. Distinct original track artwork stays linked.
+    const alternateTrackArtwork=track!=null&&ownCover&&parentCover&&ownCover.url!==parentCover.url&&
+      (qualityRejected(ownCover)||(!verifiedClear(ownCover)&&verifiedClear(parentCover)))&&!qualityRejected(parentCover)?ownCover:null;
+    if(alternateTrackArtwork)cover={...parentCover,inherited:true};
     const variants=version?.release?.coverVariants;
     const primaryVariant=Array.isArray(variants)&&variants.find(v=>v?.variantLabel&&cover&&(v.url===cover.url||(v.localSha256&&v.localSha256===cover.localSha256)));
-    const main=view(own||cover?{...own,...(cover?{cover}:{})}:null,primaryVariant?'封面版本 · '+primaryVariant.variantLabel:'名称、版本与封面');
+    const main=view(own||cover?{...own,...(cover?{cover}:{})}:null,primaryVariant?'封面版本 · '+primaryVariant.variantLabel:'名称、版本与封面')+(alternateTrackArtwork?view({cover:alternateTrackArtwork},'曲目原版封面出处'):'');
     if(!Array.isArray(variants)||!variants.length)return main;
-    const known=new Set([cover?.localSha256,cover?.localPath,cover?.url].filter(Boolean));
+    const known=new Set([cover?.localSha256,cover?.localPath,cover?.url,alternateTrackArtwork?.localSha256,alternateTrackArtwork?.localPath,alternateTrackArtwork?.url].filter(Boolean));
     const panels=[];
     for(const art of variants){
      if(!art||typeof art!=='object'||!art.variantLabel)continue;
