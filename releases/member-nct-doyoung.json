@@ -304,9 +304,18 @@
           "disc": 1,
           "number": 1,
           "credit": "NCT U",
-          "url": "https://music.apple.com/us/album/new-love-sung-by-%EB%8F%84%EC%98%81-%EC%9E%AC%ED%98%84/1706792957",
+          "url": "https://music.apple.com/us/album/new-love-sung-by-%EB%8F%84%EC%98%81-%EC%9E%AC%ED%98%84/1706792957?i=1706792974&uo=4",
           "routeId": "ta9e9be75866bde434858",
-          "participationSource": "https://music.apple.com/us/album/when-youre-on-the-blacklist-of-bullies-pt-1/1706792957"
+          "participationSource": "https://music.apple.com/us/album/when-youre-on-the-blacklist-of-bullies-pt-1/1706792957",
+          "previousTrackUrl": "https://music.apple.com/us/album/new-love-sung-by-%EB%8F%84%EC%98%81-%EC%9E%AC%ED%98%84/1706792957",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/when-youre-on-the-blacklist-of-bullies-pt-1/1706792957",
+            "catalog": "nct-u",
+            "editionRouteId": "ed712e98f6a569bd532a8",
+            "trackRouteId": "t576e7a23f608e55402ee",
+            "note": "已核同源发行ID、日期、原曲数、曲位、题名及署名一致的录音直链；原地址留档。"
+          }
         }
       ],
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
@@ -1556,15 +1565,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/fa/18/9efa18ba-f030-1e3a-d7c3-32a9d875410c/8800362303809.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/fa/18/9efa18ba-f030-1e3a-d7c3-32a9d875410c/8800362303809.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/filing-for-love-original-television-soundtrack-pt-4-single/6764824385?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Filing for Love (Original Television Soundtrack) Pt.4"
+        "w": 600,
+        "h": 600,
+        "title": "Filing for Love (Original Television Soundtrack) Pt.4",
+        "sha256": "f48b52488b17ab8ce78d4a33b7c4ea0b462c64b95f437b3f76dabdbfd7048a4a",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f48b52488b17ab8ce78d4a33b7c4ea0b462c64b95f437b3f76dabdbfd7048a4a",
+          "verdict": "clear",
+          "reason": "人物发丝、衣物细褶纹及面部轮廓可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "routeId": "ee367ac02fbb6c7554d04",
       "catalogCount": 2,
-      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=6764824385"
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=6764824385",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/fa/18/9efa18ba-f030-1e3a-d7c3-32a9d875410c/8800362303809.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/filing-for-love-original-television-soundtrack-pt-4-single/6764824385?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Filing for Love (Original Television Soundtrack) Pt.4"
+        }
+      ]
     },
     {
       "title": "NCT RESONANCE, Pt. 2 - The 2nd Album",
@@ -1886,6 +1914,104 @@
         "catalogCount": 13
       },
       "routeId": "e28a0f9fa8a19ff298e5d"
+    },
+    {
+      "title": "STATION X 4 LOVEs for Winter Pt. 2",
+      "date": "2019-12-13",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/station-x-4-loves-for-winter-pt-2-single/1490822028",
+      "typeSource": "https://music.apple.com/us/album/station-x-4-loves-for-winter-pt-2-single/1490822028",
+      "credit": "NCT U",
+      "editionNote": "仅收录本人具名实际参与的2/2曲位，不把整张他人／团体作品归为个人发行。",
+      "rights": {
+        "name": "℗ 2019 SM Entertainment",
+        "source": "https://music.apple.com/us/album/station-x-4-loves-for-winter-pt-2-single/1490822028"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3d/76/ae/3d76ae6b-cb32-de1b-3e93-40e07da698aa/Coming_Home_Cover.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/station-x-4-loves-for-winter-pt-2-single/1490822028",
+        "w": 100,
+        "h": 100,
+        "title": "STATION X 4 LOVEs for Winter Pt. 2"
+      },
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/station-x-4-loves-for-winter-pt-2-single/1490822028",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Coming Home (Sung by TAEIL, DOYOUNG, JAEHYUN, HAECHAN)",
+          "disc": 1,
+          "number": 1,
+          "credit": "NCT U",
+          "url": "https://music.apple.com/us/album/coming-home-sung-by-taeil-doyoung-jaehyun-haechan/1490822028?i=1490822029&uo=4",
+          "alternateSources": [
+            "https://music.apple.com/us/album/coming-home-sung-by-taeil-doyoung-jaehyun-haechan/1490822028"
+          ],
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1490822028&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "verifiedContributors": [
+            {
+              "id": "member-nct-doyoung",
+              "name": "DOYOUNG",
+              "role": "该曲实际署名参与演唱／录音",
+              "source": "https://music.bugs.co.kr/album/20294367",
+              "identitySource": "https://music.bugs.co.kr/album/20294367"
+            }
+          ],
+          "participationSource": "https://music.bugs.co.kr/album/20294367",
+          "genre": {
+            "primary": "R&B抒情曲",
+            "kind": "specific",
+            "source": "https://music.bugs.co.kr/album/20294367"
+          },
+          "intro": "NCT U四位成员首次组成这一演唱组合，以吉他、钢琴和弦乐诠释冬日主题。",
+          "introSource": "https://music.bugs.co.kr/album/20294367",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20294367",
+            "note": "发行方逐曲表和作品介绍明确标注。"
+          },
+          "routeId": "t8c348e11b0d5d575a438"
+        },
+        {
+          "title": "Coming Home (Sung by TAEIL, DOYOUNG, JAEHYUN, HAECHAN) [Instrumental]",
+          "disc": 1,
+          "number": 2,
+          "credit": "NCT U",
+          "url": "https://music.apple.com/us/album/coming-home-sung-by-taeil-doyoung-jaehyun-haechan-instrumental/1490822028?i=1490822032&uo=4",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/coming-home-sung-by-taeil-doyoung-jaehyun-haechan-instrumental/1490822028",
+            "note": "已有来源版次曲位及正式曲名明确标注伴奏版；本轮补齐定位，不以曲序猜测。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/coming-home-sung-by-taeil-doyoung-jaehyun-haechan-instrumental/1490822028",
+            "note": "对应来源的正式曲名明确标注伴奏版，不据此推断语言。"
+          },
+          "alternateSources": [
+            "https://music.apple.com/us/album/coming-home-sung-by-taeil-doyoung-jaehyun-haechan-instrumental/1490822028"
+          ],
+          "trackSourceEvidence": "https://itunes.apple.com/lookup?id=1490822028&entity=song&country=us",
+          "sourceLinkNote": "Apple Music 原发行ID、日期、曲数、全部曲名、艺人署名及碟序曲序逐项核实一致；改用该曲位真实曲目ID。",
+          "verifiedContributors": [
+            {
+              "id": "member-nct-doyoung",
+              "name": "DOYOUNG",
+              "role": "原录音署名的伴奏版本，非另一次演唱",
+              "source": "https://music.bugs.co.kr/album/20294367",
+              "identitySource": "https://music.bugs.co.kr/album/20294367"
+            }
+          ],
+          "participationSource": "https://music.bugs.co.kr/album/20294367",
+          "routeId": "t675e2cb0fb1658c5a754"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/album/20294367",
+      "participationSource": "https://music.bugs.co.kr/album/20294367",
+      "routeId": "e3769e3d56383e8d91e1c"
     }
   ],
   "routeHistory": []

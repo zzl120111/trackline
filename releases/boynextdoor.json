@@ -1072,7 +1072,15 @@
         "w": 640,
         "h": 640,
         "title": "The Action",
-        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。"
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "5cd691fae7fc7e4df1717e1185a0cad3c3b8998dd9419fdf0f158de725a645b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5cd691fae7fc7e4df1717e1185a0cad3c3b8998dd9419fdf0f158de725a645b0",
+          "verdict": "clear",
+          "reason": "黑白版画网点、文字与建筑图线清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       }
     },
     {
@@ -2797,7 +2805,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://open.spotify.com/track/3U7iIHygNSOcjcL98KwHQg",
-          "routeId": "tfac553ae7b8e3855759c"
+          "routeId": "tfac553ae7b8e3855759c",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14593412",
+            "note": "Melon该14轨发行曲序明确第1曲标Title，不以曲序推断。"
+          }
         },
         {
           "title": "CLICHE",
@@ -2878,7 +2891,12 @@
           "number": 11,
           "url": "https://music.bugs.co.kr/track/6509579",
           "availabilityNote": "仅CD录音，Bugs元数据可查，不支持播放或下载。",
-          "routeId": "t792dea2ad9cbbbb7a760"
+          "routeId": "t792dea2ad9cbbbb7a760",
+          "trackRole": {
+            "code": "bonus",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14593412",
+            "note": "Melon该14轨发行明确第11曲标注CD Only。"
+          }
         },
         {
           "title": "Count To Love (Korean Ver.)",
@@ -2886,7 +2904,15 @@
           "disc": 1,
           "number": 12,
           "url": "https://open.spotify.com/track/0rYC9C03Wcfpf9w54Fvp7x",
-          "routeId": "t9fb05618bbbf78ae19ee"
+          "routeId": "t9fb05618bbbf78ae19ee",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ko"
+            ],
+            "source": "https://www.melon.com/album/detail.htm?albumId=14593412",
+            "note": "Melon该确切发行曲名标明Korean Ver.，未逐句推断语言。"
+          }
         },
         {
           "title": "400 Years",
@@ -2922,7 +2948,24 @@
           "note": "数字版13曲"
         }
       ],
-      "routeId": "ea4cfd0c7541ecf0ee437"
+      "routeId": "ea4cfd0c7541ecf0ee437",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/145/93/412/14593412_20260928093719_500.jpg?5d18b61807b9234835aac7ec4c00a611",
+        "source": "https://www.melon.com/album/detail.htm?albumId=14593412",
+        "title": "HOME: DELUXE（韩国实体CD版）",
+        "w": 500,
+        "h": 500,
+        "sha256": "627aad51ba4bcc07a58aa42820fc925a00402ef323dcb6c7e409a972f591b5f8",
+        "method": "已存该版独立交叉来源 Melon固定发行ID，明确发行日期2026-09-28、全部14曲位置及录音版本一致；非音频下载；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "627aad51ba4bcc07a58aa42820fc925a00402ef323dcb6c7e409a972f591b5f8",
+          "verdict": "clear",
+          "reason": "两张照片中发丝、针织帽沟纹、T恤图案及标题细字可辨",
+          "checkedAt": "2026-12-28T20:25:28+08:00"
+        }
+      }
     }
   ],
   "routeHistory": [

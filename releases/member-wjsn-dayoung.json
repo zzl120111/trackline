@@ -43,15 +43,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/13/fd/2713fd94-b3c7-084f-5821-162da4f6da64/cover_KM0023403_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/13/fd/2713fd94-b3c7-084f-5821-162da4f6da64/cover_KM0023403_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/gonna-love-me-right-single/1837850356?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "gonna love me, right?"
+        "w": 600,
+        "h": 600,
+        "title": "gonna love me, right?",
+        "sha256": "7afae7c7a5a2cd7c363c1b7f1dcc7f0d4cfe34a90b3be91d3230f9ace75139d3",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7afae7c7a5a2cd7c363c1b7f1dcc7f0d4cfe34a90b3be91d3230f9ace75139d3",
+          "verdict": "clear",
+          "reason": "剪影人物发丝、细边及背景色阶清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "routeId": "e37f08f49b17e62becf65",
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/gonna-love-me-right-single/1837850356?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/gonna-love-me-right-single/1837850356?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/13/fd/2713fd94-b3c7-084f-5821-162da4f6da64/cover_KM0023403_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/gonna-love-me-right-single/1837850356?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "gonna love me, right?"
+        }
+      ]
     },
     {
       "title": "What's a girl to do",
@@ -252,13 +271,32 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "ea98c0451d0e81b8b36e0",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/e7/0b/37e70bdc-0ce7-4960-7b8e-98934e8e98f0/8800243587960.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/e7/0b/37e70bdc-0ce7-4960-7b8e-98934e8e98f0/8800243587960.jpg/600x600bb.jpg",
         "provider": "Apple Music",
         "source": "https://music.apple.com/us/album/doctor-slump-original-television-soundtrack-pt-5-single/1733170617",
-        "w": 100,
-        "h": 100,
-        "title": "Doctor Slump (Original Television Soundtrack) Pt.5"
-      }
+        "w": 600,
+        "h": 600,
+        "title": "Doctor Slump (Original Television Soundtrack) Pt.5",
+        "sha256": "6df1ab9c2ea9b4610c698b55c68e02d9e1cc1a1af0cecb111088c013bbdd0870",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6df1ab9c2ea9b4610c698b55c68e02d9e1cc1a1af0cecb111088c013bbdd0870",
+          "verdict": "clear",
+          "reason": "人物眼部、发丝、手指及衣服细纹清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/e7/0b/37e70bdc-0ce7-4960-7b8e-98934e8e98f0/8800243587960.jpg/100x100bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/doctor-slump-original-television-soundtrack-pt-5-single/1733170617",
+          "w": 100,
+          "h": 100,
+          "title": "Doctor Slump (Original Television Soundtrack) Pt.5"
+        }
+      ]
     },
     {
       "title": "Meow the Secret Boy (Original Television Soundtrack), Pt. 1 - Single",

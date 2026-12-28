@@ -79,7 +79,15 @@
         "title": "<All I Need>",
         "w": 640,
         "h": 640,
-        "note": "Spotify官方完整对应版次原封面，发行日期与全部音频曲名、曲位、署名核对；图片真实解码及同版来源核验，仅来源引用，非本地存档。 本轮同一Apple发行ID、日期、完整母版曲数、共同曲位与已有Spotify同版图源证据复核；复用既有解码结果，不增加新下载计数。"
+        "note": "Spotify官方完整对应版次原封面，发行日期与全部音频曲名、曲位、署名核对；图片真实解码及同版来源核验，仅来源引用，非本地存档。 本轮同一Apple发行ID、日期、完整母版曲数、共同曲位与已有Spotify同版图源证据复核；复用既有解码结果，不增加新下载计数。",
+        "sha256": "5ad5f8e02dc1933cb6360434dac4a718d3a38012478e877fd75f2f6e7d02c23a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5ad5f8e02dc1933cb6360434dac4a718d3a38012478e877fd75f2f6e7d02c23a",
+          "verdict": "clear",
+          "reason": "细发丝、衣服织纹及标题笔画清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/all-i-need-single/1874216266?uo=4"
@@ -304,14 +312,33 @@
       "routeId": "efe6f06fa549f18b4c165",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/b5/ba/0bb5ba21-0793-7352-f2c0-4d1700d7514b/8804775403682.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/b5/ba/0bb5ba21-0793-7352-f2c0-4d1700d7514b/8804775403682.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/itsnotover/6784586121?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "<itsnotover>"
+        "w": 600,
+        "h": 600,
+        "title": "<itsnotover>",
+        "sha256": "50711d25e92a13760dbf4cb2b7ea986e4d360f368ed1fd70af68364ab3527376",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "50711d25e92a13760dbf4cb2b7ea986e4d360f368ed1fd70af68364ab3527376",
+          "verdict": "clear",
+          "reason": "群像不同服装细节、白底与小字清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/us/album/itsnotover/6784586121?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/itsnotover/6784586121?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/b5/ba/0bb5ba21-0793-7352-f2c0-4d1700d7514b/8804775403682.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/itsnotover/6784586121?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "<itsnotover>"
+        }
+      ]
     },
     {
       "title": "<unevermet>",

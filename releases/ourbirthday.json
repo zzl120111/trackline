@@ -27,15 +27,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/56/12/b35612f2-0080-5eb2-48f7-59eb6c8ff5d0/8809928957227_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/56/12/b35612f2-0080-5eb2-48f7-59eb6c8ff5d0/8809928957227_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/hungry-side-a-single/6786602247",
-        "w": 100,
-        "h": 100,
-        "title": "HUNGRY (Side A)"
+        "w": 600,
+        "h": 600,
+        "title": "HUNGRY (Side A)",
+        "sha256": "d58b5e7b16cfdc04290cdeb471cc56b55c59786032789b9c8073cbaf8cbb5a93",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d58b5e7b16cfdc04290cdeb471cc56b55c59786032789b9c8073cbaf8cbb5a93",
+          "verdict": "clear",
+          "reason": "红色印刷喷点、字形笔触和纸面颗粒细节可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "routeId": "ebc2c757c2fb80650afc6",
       "catalogCount": 1,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=6786602247&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=6786602247&entity=song&country=us&limit=200",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/56/12/b35612f2-0080-5eb2-48f7-59eb6c8ff5d0/8809928957227_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/hungry-side-a-single/6786602247",
+          "w": 100,
+          "h": 100,
+          "title": "HUNGRY (Side A)"
+        }
+      ]
     },
     {
       "title": "Our Birthday",

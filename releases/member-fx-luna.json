@@ -172,7 +172,14 @@
           "url": "https://music.bugs.co.kr/track/2760562",
           "routeId": "t8caf936fd9398e4ee4cb"
         }
-      ]
+      ],
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-341830",
+        "routeId": "ee16523abd702b9f8b7b1",
+        "title": "아름다운 그대에게 (SBS 수목드라마) OST",
+        "source": "https://music.bugs.co.kr/album/341830",
+        "catalogCount": 25
+      }
     },
     {
       "title": "MBC TV Drama Kill Me Heal Me (Original Television Soundtrack), Pt. 2 – Single",
@@ -1045,13 +1052,33 @@
       "catalogCountSource": "https://music.apple.com/jp/album/madonna-single/1589039624?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/bb/4d/34bb4d64-b12b-b6f5-eb33-dfd4646a7d0d/Madonna2.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/bb/4d/34bb4d64-b12b-b6f5-eb33-dfd4646a7d0d/Madonna2.jpg/600x600bb.jpg",
         "title": "Madonna",
         "source": "https://music.apple.com/jp/album/madonna-single/1589039624",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "sha256": "f14c3a262e3f96a2ef556807ae285727d9d915d247afbabe02196872b73fd11e",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f14c3a262e3f96a2ef556807ae285727d9d915d247afbabe02196872b73fd11e",
+          "verdict": "clear",
+          "reason": "金属环链、饰珠、眼部与发丝细节清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/bb/4d/34bb4d64-b12b-b6f5-eb33-dfd4646a7d0d/Madonna2.jpg/100x100bb.jpg",
+          "title": "Madonna",
+          "source": "https://music.apple.com/jp/album/madonna-single/1589039624",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "When this night is over (feat. Danny Jung)",
@@ -1586,6 +1613,377 @@
         "h": 600,
         "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码。原版日期/署名沿既有版次，未另查。仅展示源图链接。"
       }
+    },
+    {
+      "title": "The 2nd Album 'Pink Tape'",
+      "type": "album",
+      "credit": "f(x)",
+      "date": "2013-07-29",
+      "source": "https://music.apple.com/us/album/905856933",
+      "rights": {
+        "name": "℗ 2013 SM Entertainment",
+        "source": "https://music.apple.com/us/album/the-2nd-album-pink-tape/905856933?uo=4"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/90/05/84/9005841d-8b2a-a266-af60-309f31ba40d8/f_x_02_web.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/the-2nd-album-pink-tape/905856933?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "The 2nd Album 'Pink Tape'",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+      },
+      "catalogCount": 12,
+      "catalogCountSource": "https://music.apple.com/us/album/the-2nd-album-pink-tape/905856933?uo=4",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Goodbye Summer (feat. D.O.)",
+          "credit": "f(x)",
+          "disc": 1,
+          "number": 7,
+          "url": "https://music.apple.com/us/song/905856950",
+          "verifiedContributors": [
+            {
+              "id": "member-fx-luna",
+              "name": "LUNA",
+              "role": "该曲实际署名参与演唱／录音",
+              "source": "https://music.bugs.co.kr/album/380675",
+              "identitySource": "https://music.bugs.co.kr/album/380675"
+            }
+          ],
+          "participationSource": "https://music.bugs.co.kr/album/380675",
+          "genre": {
+            "primary": "原声流行",
+            "kind": "specific",
+            "source": "https://music.bugs.co.kr/album/380675"
+          },
+          "intro": "Amber与Gen Neo共同创作，以夏夜意象展开对学生时代的情感回忆，Luna与Amber、Krystal、D.O.共同参与演唱。",
+          "introSource": "https://music.bugs.co.kr/album/380675",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/album/380675",
+            "note": "发行方逐曲表和作品介绍明确标注。"
+          },
+          "routeId": "t1ec4a24ce49efd3eef81"
+        }
+      ],
+      "editionNote": "仅收录本人具名实际参与的1/12曲位，不把整张他人／团体作品归为个人发行。",
+      "identitySource": "https://music.bugs.co.kr/album/380675",
+      "participationSource": "https://music.bugs.co.kr/album/380675",
+      "fullEditionLink": {
+        "artist": "fx",
+        "routeId": "e732c251eff534b505b4e",
+        "title": "The 2nd Album 'Pink Tape'",
+        "source": "https://music.apple.com/us/album/905856933",
+        "catalogCount": 12
+      },
+      "routeId": "e8ec1e6e0cdf10ae83e3b"
+    },
+    {
+      "title": "2009, Year Of Us - The Third Mini Album",
+      "date": "2009-10-14",
+      "type": "ep",
+      "source": "https://music.bugs.co.kr/album/202342",
+      "typeSource": "https://music.bugs.co.kr/album/202342",
+      "credit": "SHINee",
+      "catalogCount": 6,
+      "catalogCountSource": "https://music.bugs.co.kr/album/202342",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Get Down (feat. 루나 Of f(x))",
+          "credit": "SHINee",
+          "disc": 1,
+          "number": 4,
+          "url": "https://music.bugs.co.kr/track/1820363",
+          "verifiedContributors": [
+            {
+              "id": "member-fx-luna",
+              "name": "LUNA",
+              "role": "该曲实际署名参与演唱／录音",
+              "source": "https://music.bugs.co.kr/track/1820363",
+              "identitySource": "https://music.bugs.co.kr/track/1820363"
+            }
+          ],
+          "participationSource": "https://music.bugs.co.kr/track/1820363",
+          "genre": {
+            "primary": "嘻哈／说唱",
+            "kind": "specific",
+            "source": "https://music.bugs.co.kr/track/1820363"
+          },
+          "intro": "SHINee的Minho与Key以说唱对决展现曲目风格，f(x)成员Luna作为客演参与。",
+          "introSource": "https://music.bugs.co.kr/track/1820363",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://music.bugs.co.kr/track/1820363",
+            "note": "发行方逐曲表和作品介绍明确标注。"
+          },
+          "routeId": "ta413a0bf2800a0d3c592"
+        }
+      ],
+      "editionNote": "仅收录本人具名实际参与的1/6曲位，不把整张他人／团体作品归为个人发行。",
+      "identitySource": "https://music.bugs.co.kr/track/1820363",
+      "participationSource": "https://music.bugs.co.kr/track/1820363",
+      "fullEditionLink": {
+        "artist": "shinee",
+        "routeId": "e1ecc939aa00b58170a88",
+        "title": "2009, Year Of Us - The Third Mini Album",
+        "source": "https://music.bugs.co.kr/album/202342",
+        "catalogCount": 6
+      },
+      "routeId": "e271496af0d912c87481b"
+    },
+    {
+      "title": "Sing for Eternity (feat. 소향, 루나, 이보람, 이지훈, 김다현, 조권 & 범키)",
+      "date": "2023-12-06",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/sing-for-eternity-feat-%EC%86%8C%ED%96%A5-%EB%A3%A8%EB%82%98-%EC%9D%B4%EB%B3%B4%EB%9E%8C-%EC%9D%B4%EC%A7%80%ED%9B%88-%EA%B9%80%EB%8B%A4%ED%98%84-%EC%A1%B0%EA%B6%8C-%EB%B2%94%ED%82%A4-single/1728871350?uo=4",
+      "typeSource": "https://music.apple.com/us/album/sing-for-eternity-feat-%EC%86%8C%ED%96%A5-%EB%A3%A8%EB%82%98-%EC%9D%B4%EB%B3%B4%EB%9E%8C-%EC%9D%B4%EC%A7%80%ED%9B%88-%EA%B9%80%EB%8B%A4%ED%98%84-%EC%A1%B0%EA%B6%8C-%EB%B2%94%ED%82%A4-single/1728871350?uo=4",
+      "credit": "SunYe",
+      "editionNote": "仅收录本人具名实际参与的1/1曲位，不把整张他人／团体作品归为个人发行。",
+      "rights": {
+        "name": "℗ 2023 코너스톤, under license to Sound Republica, Inc.",
+        "source": "https://music.apple.com/us/album/sing-for-eternity-feat-%EC%86%8C%ED%96%A5-%EB%A3%A8%EB%82%98-%EC%9D%B4%EB%B3%B4%EB%9E%8C-%EC%9D%B4%EC%A7%80%ED%9B%88-%EA%B9%80%EB%8B%A4%ED%98%84-%EC%A1%B0%EA%B6%8C-%EB%B2%94%ED%82%A4-single/1728871350?uo=4"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/02/4e/a6024e6a-df5b-654b-bd5b-fe62eab027e6/8721056210435.png/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/sing-for-eternity-feat-%EC%86%8C%ED%96%A5-%EB%A3%A8%EB%82%98-%EC%9D%B4%EB%B3%B4%EB%9E%8C-%EC%9D%B4%EC%A7%80%ED%9B%88-%EA%B9%80%EB%8B%A4%ED%98%84-%EC%A1%B0%EA%B6%8C-%EB%B2%94%ED%82%A4-single/1728871350?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "Sing for Eternity (feat. 소향, 루나, 이보람, 이지훈, 김다현, 조권 & 범키)"
+      },
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/1728871350",
+      "full": true,
+      "tracks": [
+        {
+          "title": "Sing for Eternity (feat. 소향, 루나, 이보람, 이지훈, 김다현, 조권 & 범키)",
+          "disc": 1,
+          "number": 1,
+          "credit": "SunYe",
+          "url": "https://music.apple.com/us/album/sing-for-eternity-feat-%EC%86%8C%ED%96%A5-%EB%A3%A8%EB%82%98-%EC%9D%B4%EB%B3%B4%EB%9E%8C-%EC%9D%B4%EC%A7%80%ED%9B%88-%EA%B9%80%EB%8B%A4%ED%98%84-%EC%A1%B0%EA%B6%8C-%EB%B2%94%ED%82%A4/1728871350?i=1728871351&uo=4",
+          "verifiedContributors": [
+            {
+              "id": "member-fx-luna",
+              "name": "LUNA",
+              "role": "该曲实际署名参与演唱／录音",
+              "source": "https://music.bugs.co.kr/album/20609930",
+              "identitySource": "https://music.bugs.co.kr/album/20609930"
+            }
+          ],
+          "participationSource": "https://music.bugs.co.kr/album/20609930",
+          "intro": "由先艺及七位音乐人共同演唱，围绕希望与共同信念展开，Luna为明确客演之一。",
+          "introSource": "https://music.bugs.co.kr/album/20609930",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20609930",
+            "note": "发行方逐曲表和作品介绍明确标注。"
+          },
+          "routeId": "t891be98941a560067f62"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/album/20609930",
+      "participationSource": "https://music.bugs.co.kr/album/20609930",
+      "routeId": "e1c2b46e54eee91717e8b"
+    },
+    {
+      "title": "Break Up 2 Make Up - Single",
+      "date": "2016-01-25",
+      "type": "single",
+      "credit": "ZICO",
+      "source": "https://music.apple.com/us/album/break-up-2-make-up-single/1804659491?uo=4",
+      "typeSource": "https://music.apple.com/us/album/break-up-2-make-up-single/1804659491?uo=4",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/break-up-2-make-up-single/1804659491?uo=4",
+      "rights": {
+        "name": "℗ 2016 Beyond Music,under license to Kakao Entertainment",
+        "source": "https://music.apple.com/us/album/break-up-2-make-up-single/1804659491?uo=4"
+      },
+      "editionNote": "仅收录本人具名实际参与的1/2曲位，不把整张他人／团体作品归为个人发行。",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/af/a6/dbafa664-5092-dc01-cef2-88976198be7f/cover_KM0020984_1.jpg/100x100bb.jpg",
+        "source": "https://music.apple.com/us/album/break-up-2-make-up-single/1804659491?uo=4",
+        "w": 100,
+        "h": 100,
+        "title": "Break Up 2 Make Up - Single",
+        "note": "已核指定发行原版封面实际解码；浏览器展示缓存"
+      },
+      "full": false,
+      "tracks": [
+        {
+          "title": "It Was Love (feat. LUNA)",
+          "disc": 1,
+          "number": 2,
+          "credit": "ZICO",
+          "url": "https://music.apple.com/us/album/it-was-love-feat-luna/1804659491?i=1804659496&uo=4",
+          "genrePlatform": "K-Pop",
+          "genrePlatformSource": "https://music.apple.com/us/album/it-was-love-feat-luna/1804659491?i=1804659496&uo=4",
+          "verifiedContributors": [
+            {
+              "id": "member-fx-luna",
+              "name": "LUNA",
+              "role": "该曲实际署名参与演唱／录音",
+              "source": "https://music.bugs.co.kr/album/20018879",
+              "identitySource": "https://music.bugs.co.kr/album/20018879"
+            }
+          ],
+          "participationSource": "https://music.bugs.co.kr/album/20018879",
+          "genre": {
+            "primary": "抒情曲",
+            "kind": "specific",
+            "source": "https://music.bugs.co.kr/album/20018879"
+          },
+          "intro": "ZICO特别单曲双主打之一，采用具有戏剧感的抒情编曲，Luna以具有情感张力的人声完成合作。",
+          "introSource": "https://music.bugs.co.kr/album/20018879",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20018879",
+            "note": "发行方逐曲表和作品介绍明确标注。"
+          },
+          "routeId": "t37a326fd9cdaa166e90e"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/album/20018879",
+      "participationSource": "https://music.bugs.co.kr/album/20018879",
+      "fullEditionLink": {
+        "artist": "member-block-b-zico",
+        "routeId": "e4c123c218cd123defeb8",
+        "title": "Break Up 2 Make Up - Single",
+        "source": "https://music.apple.com/us/album/break-up-2-make-up-single/1804659491?uo=4",
+        "catalogCount": 2
+      },
+      "routeId": "e000a2a4ea482c3af7270"
+    },
+    {
+      "title": "It’s You - Single",
+      "date": "2016-12-16",
+      "credit": "SHIN YONGJAE & LUNA",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/its-you-single/1186107186?uo=4",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/its-you-single/1186107186?uo=4",
+      "identitySource": "https://music.bugs.co.kr/album/20072398",
+      "participationSource": "https://music.bugs.co.kr/album/20072398",
+      "tracks": [
+        {
+          "title": "It’s You",
+          "credit": "SHIN YONGJAE & LUNA",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/its-you/1186107186?i=1186107206&uo=4",
+          "verifiedContributors": [
+            {
+              "id": "member-fx-luna",
+              "name": "LUNA",
+              "role": "二重唱共同署名",
+              "source": "https://music.apple.com/us/album/its-you-single/1186107186?uo=4",
+              "identitySource": "https://music.bugs.co.kr/album/20072398"
+            }
+          ],
+          "participationSource": "https://music.bugs.co.kr/album/20072398",
+          "intro": "SM STATION第45首合作发行，申容财与Luna的两种人声音色交织，以华尔兹节拍表现冬日的温暖爱情。",
+          "introSource": "https://music.bugs.co.kr/album/20072398",
+          "genre": {
+            "primary": "华尔兹风格抒情曲",
+            "kind": "specific",
+            "source": "https://music.bugs.co.kr/album/20072398"
+          },
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20072398",
+            "note": "发行方正式标注主打。"
+          },
+          "routeId": "t8a3e8651ab56ec63c3d6"
+        },
+        {
+          "title": "It’s You (Instrumental)",
+          "credit": "SHIN YONGJAE & LUNA",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/album/its-you-instrumental/1186107186?i=1186107209&uo=4",
+          "verifiedContributors": [
+            {
+              "id": "member-fx-luna",
+              "name": "LUNA",
+              "role": "原录音署名的伴奏版本，非另一次演唱",
+              "source": "https://music.apple.com/us/album/its-you-single/1186107186?uo=4",
+              "identitySource": "https://music.bugs.co.kr/album/20072398"
+            }
+          ],
+          "participationSource": "https://music.bugs.co.kr/album/20072398",
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/album/its-you-single/1186107186?uo=4",
+            "note": "正式标题标明伴奏版本。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/album/its-you-single/1186107186?uo=4",
+            "note": "正式标题标明伴奏版本。"
+          },
+          "routeId": "ta65688b0a04de264064b"
+        }
+      ],
+      "editionNote": "Apple与SM发行方Bugs一致，二重唱原版及伴奏完整双曲。",
+      "routeId": "e65f809d090aeccea19ad"
+    },
+    {
+      "title": "Still… - Single",
+      "date": "2018-10-10",
+      "type": "single",
+      "credit": "Bernard Park",
+      "source": "https://music.apple.com/us/album/still-single/1697091063?uo=4",
+      "catalogCountSource": "https://music.apple.com/us/album/still-single/1697091063?uo=4",
+      "catalogCount": 3,
+      "full": false,
+      "tracks": [
+        {
+          "title": "Still (feat. LUNA)",
+          "credit": "Bernard Park",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/album/still-feat-luna/1697091063?i=1697091066&uo=4",
+          "verifiedContributors": [
+            {
+              "id": "member-fx-luna",
+              "name": "LUNA",
+              "role": "正式署名客演",
+              "source": "https://music.apple.com/us/album/still-single/1697091063?uo=4",
+              "identitySource": "https://music.bugs.co.kr/album/20198751"
+            }
+          ],
+          "participationSource": "https://music.bugs.co.kr/album/20198751",
+          "genre": {
+            "primary": "流行抒情曲",
+            "kind": "specific",
+            "source": "https://music.bugs.co.kr/album/20198751"
+          },
+          "intro": "Bernard Park与Luna合作的双人流行抒情曲，以钢琴与两位歌手的声音表现分开后仍然怀念对方的感情。",
+          "introSource": "https://music.bugs.co.kr/album/20198751",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/20198751",
+            "note": "发行方明确标明主打。"
+          },
+          "routeId": "t804b32245d9eb7a2cc20"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/album/20198751",
+      "participationSource": "https://music.bugs.co.kr/album/20198751",
+      "editionNote": "仅收录个人确证署名参与曲位。",
+      "fullEditionLink": {
+        "artist": "source-edition-apple-1697091063",
+        "routeId": "e5b647d6a204b47463073",
+        "title": "Still… - Single",
+        "source": "https://music.apple.com/us/album/still-single/1697091063",
+        "catalogCount": 3
+      },
+      "routeId": "e9a1f10c1fb02ab1ca64a"
     }
   ],
   "routeHistory": []

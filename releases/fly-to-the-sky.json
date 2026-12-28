@@ -160,7 +160,15 @@
         "w": 640,
         "h": 640,
         "title": "Day by Day - The 1st Album",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "d3a9884e9054d08207546ffc87759623f04f2e8112373cf60df948cce6701844",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d3a9884e9054d08207546ffc87759623f04f2e8112373cf60df948cce6701844",
+          "verdict": "unclear",
+          "reason": "人像面部和衣物边缘存在明显旧图放大软化",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 12,
       "catalogCountSource": "https://open.spotify.com/album/3zy9O20SYPOpz76rf92EX5",
@@ -437,7 +445,15 @@
         "w": 636,
         "h": 640,
         "title": "The Promise - The 2nd Album",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "acf72017ac64975c5160bc9084161a3496ccf3c26ab7d37b03c0c95426917dca",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "acf72017ac64975c5160bc9084161a3496ccf3c26ab7d37b03c0c95426917dca",
+          "verdict": "clear",
+          "reason": "大标题描边、衣物织纹及原摄影颗粒结构清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       }
     },
     {
@@ -2946,7 +2962,24 @@
       "editionNote": "翻唱原唱曹冠宇 조관우《겨울이야기》；Bugs https://music.bugs.co.kr/album/20011963 官方专辑简介确认，但曲行重复署名박정현，因此以Genie完整合作署名为准。",
       "routeId": "ef6813b99fd569fa1f8f7",
       "catalogCount": 1,
-      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80759425"
+      "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80759425",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/759/425/80759425_1449537837407_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80759425",
+        "title": "겨울이야기",
+        "w": 600,
+        "h": 600,
+        "sha256": "c5cb23ad9296b93b1397dcc3e24cc5aa7ba56d4e766f1b5ceb6dcb6d62829849",
+        "method": "Genie固定发行ID原页面发行日期、完整曲序与数量一致；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c5cb23ad9296b93b1397dcc3e24cc5aa7ba56d4e766f1b5ceb6dcb6d62829849",
+          "verdict": "clear",
+          "reason": "人像细发丝、轮廓及拼贴边界清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      }
     },
     {
       "title": "Your Season",
@@ -3332,16 +3365,32 @@
           "credit": "FLY TO THE SKY",
           "disc": 1,
           "number": 1,
-          "url": "https://sports.khan.co.kr/en/article/202611220905007",
-          "routeId": "tf4dfafdaac20be5ff72f"
+          "url": "https://music.apple.com/us/album/who-i-am/6836675262?i=6836675267&uo=4",
+          "routeId": "tf4dfafdaac20be5ff72f",
+          "previousTrackUrl": "https://sports.khan.co.kr/en/article/202611220905007",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/solitude-single/6836675262",
+            "sourceTrackTitle": "Who I Am",
+            "sourceCredit": "FLY TO THE SKY",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          }
         },
         {
           "title": "Story",
           "credit": "FLY TO THE SKY",
           "disc": 1,
           "number": 2,
-          "url": "https://www.youtube.com/watch?v=4IdOwQbKVw8",
-          "routeId": "t17f4be6365a0717e8c24"
+          "url": "https://music.apple.com/us/album/story/6836675262?i=6836675469&uo=4",
+          "routeId": "t17f4be6365a0717e8c24",
+          "previousTrackUrl": "https://www.youtube.com/watch?v=4IdOwQbKVw8",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/solitude-single/6836675262",
+            "sourceTrackTitle": "Story",
+            "sourceCredit": "FLY TO THE SKY",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          }
         }
       ],
       "routeId": "eafec91fa2905fd758ba5",

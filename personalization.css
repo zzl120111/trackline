@@ -90,3 +90,28 @@
 @keyframes tl-click-firework-ray{0%{transform:translate(-50%,-50%) rotate(var(--rot)) scale(.2);opacity:1}30%{opacity:1}70%{opacity:.78}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy) + 9px)) rotate(var(--rot)) scale(.55);opacity:0}}
 
 .tl-spark-snow:not(.tl-spark-move) svg{animation:none;filter:drop-shadow(0 1px 3px #8ebfd690)}.tl-spark-fireworks:not(.tl-spark-move) svg{animation:tl-firework-pop var(--firework-life,1.2s) ease-out both}
+
+/* Permanent opt-in festival cursors. Existing native/hide/trail rules stay unchanged;
+   particles are bounded, non-interactive and never inserted when reduced motion is on. */
+.tl-spark-knot:not(.tl-spark-move),.tl-spark-lantern:not(.tl-spark-move){animation:tl-local-click-box var(--local-festival-life,1.3s) ease-out both}
+.tl-spark-knot:not(.tl-spark-move) svg{animation:tl-knot-lift var(--local-festival-life,1.3s) cubic-bezier(.18,.6,.35,1) both;filter:drop-shadow(0 1px 3px #a3404c45)}
+.tl-spark-lantern:not(.tl-spark-move) svg{animation:tl-lantern-bloom var(--local-festival-life,1.4s) ease-out both;filter:drop-shadow(0 0 4px #eeaa7970)}
+.tl-local-festival-particle{position:absolute;left:50%;top:50%;width:var(--local-size,3px);height:calc(var(--local-size,3px)*.7);background:var(--local-color,#f6cf78);border-radius:48%;pointer-events:none;box-shadow:0 0 2px var(--local-color,#f6cf78);animation:tl-local-festival-drift calc(var(--local-festival-life,1.3s) - var(--local-delay,0ms)) cubic-bezier(.12,.55,.25,1) var(--local-delay,0ms) both}
+.tl-spark-lantern .tl-local-festival-particle{border-radius:80% 15% 80% 15%;height:calc(var(--local-size,3px)*1.4);width:calc(var(--local-size,3px)*.8)}
+.tl-lantern-ring{position:absolute;left:50%;top:50%;width:19px;height:19px;border:1px solid #f7c76fa8;border-radius:50%;pointer-events:none;box-shadow:0 0 4px #f3c47a55;animation:tl-lantern-ring calc(var(--local-festival-life,1.4s) - var(--ring-delay,0ms)) ease-out var(--ring-delay,0ms) both}
+@keyframes tl-local-click-box{0%{opacity:1;transform:translate(-50%,-50%)}62%{opacity:.9}100%{opacity:0;transform:translate(-50%,-50%)}}
+@keyframes tl-knot-lift{0%{opacity:.88;transform:translateY(0) rotate(-7deg) scale(.88)}28%{opacity:1;transform:translateY(-11px) rotate(8deg) scale(1.05)}65%{opacity:.92;transform:translateY(-15px) rotate(-4deg) scale(.98)}100%{opacity:0;transform:translateY(-23px) rotate(4deg) scale(.8)}}
+@keyframes tl-lantern-bloom{0%{opacity:.92;transform:scale(.78) rotate(-4deg)}32%{opacity:1;transform:scale(1.12) rotate(3deg)}72%{opacity:.8;transform:scale(1.03)}100%{opacity:0;transform:translateY(-8px) scale(.94)}}
+@keyframes tl-local-festival-drift{0%{opacity:0;transform:translate(-50%,-50%) rotate(var(--local-rot)) scale(.35)}20%{opacity:1}60%{opacity:.85}100%{opacity:0;transform:translate(calc(-50% + var(--local-dx)),calc(-50% + var(--local-dy))) rotate(calc(var(--local-rot) + 35deg)) scale(.55)}}
+@keyframes tl-lantern-ring{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}18%{opacity:.85}100%{opacity:0;transform:translate(-50%,-50%) scale(3.6)}}
+@media(prefers-reduced-motion:reduce){.tl-spark-knot,.tl-spark-lantern,.tl-local-festival-particle,.tl-lantern-ring{display:none!important;animation:none!important}}
+
+/* Multi-layer fine firework rays: no extra JavaScript particles or larger event budget. */
+.tl-click-firework{height:3px;background:none;box-shadow:none;border-radius:0;animation:tl-click-firework-ray calc(var(--firework-life,1.2s) - var(--ray-delay,0ms)) cubic-bezier(.12,.55,.3,1) var(--ray-delay,0ms) both}
+.tl-click-firework::before{content:"";position:absolute;inset:0;border-top:1.2px solid var(--dot-color);border-radius:70% 20% 0 0;transform:skewX(-13deg);opacity:.9;box-shadow:0 -1px 2px #ffc97640}
+.tl-click-firework::after{content:"";position:absolute;right:0;top:-1px;width:2.1px;height:2.1px;border-radius:50%;background:#fff1c4;box-shadow:-3px 1.2px 0 -.35px #f4c974,0 0 3px var(--dot-color)}
+.tl-click-firework-inner{height:2px;opacity:.85}
+.tl-click-firework-inner::before{border-top-width:.8px}
+.tl-click-firework-inner::after{width:1.5px;height:1.5px;box-shadow:-2px .7px 0 -.35px #ffdd8a}
+@keyframes tl-click-firework-ray{0%{transform:translate(-50%,-50%) rotate(var(--rot)) scale(.17);opacity:0}16%{opacity:1}48%{opacity:.91}76%{opacity:.58}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy) + 9px)) rotate(var(--rot)) scale(.44);opacity:0}}
+@media(prefers-reduced-motion:reduce){.tl-click-firework{display:none!important;animation:none!important}}

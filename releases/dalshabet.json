@@ -145,7 +145,15 @@
         "w": 640,
         "h": 640,
         "title": "Pink Rocket",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "899b5dcbdfeb4cc12ea5713523869fd19587d765bc33bdc8d419d30e20094457",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "899b5dcbdfeb4cc12ea5713523869fd19587d765bc33bdc8d419d30e20094457",
+          "verdict": "unclear",
+          "reason": "人物面部和衣饰明显有旧图放大软糊",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/pink-rocket-ep/1499596918"
@@ -222,7 +230,15 @@
         "w": 640,
         "h": 640,
         "title": "Bling Bling",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "24f35d12d2330982931521215714f86eb246e0f54c3dc29f4b5e657e7698c5c7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "24f35d12d2330982931521215714f86eb246e0f54c3dc29f4b5e657e7698c5c7",
+          "verdict": "clear",
+          "reason": "人像发丝及印花字形网点清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2011 Warner Music Korea",
@@ -1516,7 +1532,24 @@
         "https://news.samsung.com/kr/2896",
         "https://world.kbs.co.kr/service/contents_view.htm?board_seq=177901&id=&lang=e&menu_cate=enternews&page=27"
       ],
-      "routeId": "e3a172ea5b894104e5a75"
+      "routeId": "e3a172ea5b894104e5a75",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/021/36/464/2136464_500.jpg",
+        "source": "https://www.melon.com/album/detail.htm?albumId=2136464",
+        "title": "Win The Day (모두 애쓰리)",
+        "w": 500,
+        "h": 500,
+        "sha256": "264acff0ed3486656c48b6b2b8f3b2601306bb4f3fb585fcf1f5881b3642478d",
+        "method": "Melon固定发行ID原页面发行日期、完整曲序与数量一致；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "264acff0ed3486656c48b6b2b8f3b2601306bb4f3fb585fcf1f5881b3642478d",
+          "verdict": "clear",
+          "reason": "标题笔画、标识边缘与人物发丝细节可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      }
     }
   ],
   "routeHistory": [

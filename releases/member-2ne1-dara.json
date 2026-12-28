@@ -455,15 +455,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，1 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c2/19/70/c21970a2-7753-c4c4-edc3-e8bfa3b6f0e2/797885045294_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c2/19/70/c21970a2-7753-c4c4-edc3-e8bfa3b6f0e2/797885045294_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/2-proud-single/1733548730",
-        "w": 100,
-        "h": 100,
-        "title": "2 Proud"
+        "w": 600,
+        "h": 600,
+        "title": "2 Proud",
+        "sha256": "4f5b421ebff940652f9b5d03d3f4385f3ab5db98707c1cff9ce3d27eee06880f",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4f5b421ebff940652f9b5d03d3f4385f3ab5db98707c1cff9ce3d27eee06880f",
+          "verdict": "clear",
+          "reason": "插画电视机旋钮、字体、各色块边缘清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "routeId": "ec7f54ccc35d772b1edb6",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/1733548730"
+      "catalogCountSource": "https://music.apple.com/us/album/1733548730",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c2/19/70/c21970a2-7753-c4c4-edc3-e8bfa3b6f0e2/797885045294_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/2-proud-single/1733548730",
+          "w": 100,
+          "h": 100,
+          "title": "2 Proud"
+        }
+      ]
     },
     {
       "title": "REPRISM",

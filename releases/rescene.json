@@ -1259,14 +1259,33 @@
       "routeId": "e864c17c0172d27617804",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/53/86/fb5386eb-f9df-0eca-ef1b-85d127125e96/cover_KM0020027_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/53/86/fb5386eb-f9df-0eca-ef1b-85d127125e96/cover_KM0020027_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/counting-star-the-magic-star-single/1752835268?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Counting Star (The Magic Star)"
+        "w": 600,
+        "h": 600,
+        "title": "Counting Star (The Magic Star)",
+        "sha256": "910bb673f338c1e0ddd2e32770aa3d6b7a6bda901750ec3db867775f6177df0b",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "910bb673f338c1e0ddd2e32770aa3d6b7a6bda901750ec3db867775f6177df0b",
+          "verdict": "clear",
+          "reason": "舞台灯线、三角板边缘及标题字形清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/counting-star-the-magic-star-single/1752835268?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/counting-star-the-magic-star-single/1752835268?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/53/86/fb5386eb-f9df-0eca-ef1b-85d127125e96/cover_KM0020027_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/counting-star-the-magic-star-single/1752835268?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Counting Star (The Magic Star)"
+        }
+      ]
     }
   ],
   "routeHistory": []

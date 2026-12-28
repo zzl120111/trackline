@@ -133,13 +133,32 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/ba/f4/01baf4e2-3328-4622-69f2-c0f74568bcc0/5034644399867.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/ba/f4/01baf4e2-3328-4622-69f2-c0f74568bcc0/5034644399867.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1790415034",
-        "w": 100,
-        "h": 100,
-        "title": "STUDY GROUP (Music from the Tving Original Series), Pt. 1"
+        "w": 600,
+        "h": 600,
+        "title": "STUDY GROUP (Music from the Tving Original Series), Pt. 1",
+        "sha256": "b8537fc36adc6c8d1b920719fe49f192e3a5c170f6ffc6d87ea5c7eceafd7b5b",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b8537fc36adc6c8d1b920719fe49f192e3a5c170f6ffc6d87ea5c7eceafd7b5b",
+          "verdict": "clear",
+          "reason": "镜架、发丝、衣领及文案字形清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
-      "routeId": "e7bb55ba443866453df7d"
+      "routeId": "e7bb55ba443866453df7d",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/ba/f4/01baf4e2-3328-4622-69f2-c0f74568bcc0/5034644399867.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1790415034",
+          "w": 100,
+          "h": 100,
+          "title": "STUDY GROUP (Music from the Tving Original Series), Pt. 1"
+        }
+      ]
     },
     {
       "title": "BLUE PARADISE",

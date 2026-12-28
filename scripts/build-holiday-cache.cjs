@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const VERSION='20261227-inknav3';
+const VERSION='20261228-season1';
 // Only exact authored eyebrow labels are translated; content, official titles and
 // search aliases never enter this map. The generated public HTML is localized.
 const EYEBROW_ZH=Object.freeze({'MEMBER PROFILE':'成员档案','ARTIST FILE':'艺人档案','ARTIST DIRECTORY':'艺人目录','MUSIC PROJECT':'音乐企划','LABEL DIRECTORY':'厂牌目录','WISH POOL · COMMUNITY FEEDBACK':'许愿池 · 用户反馈','THE BRIEF':'新闻简报','ISSUE ARCHIVE':'历史刊期','FOLLOWING':'关注动态','DAILY MUSIC DESK':'每日音乐成绩','CHART DESK':'分榜','CATALOG STATUS':'资料库更新状态'});

@@ -90,7 +90,15 @@
         "w": 640,
         "h": 640,
         "title": "UNO - YONAKA Ver.",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "5c6fd0903de2b4d94e82f1e095709db89203d5d6df68105f7259b5aad0ed953c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5c6fd0903de2b4d94e82f1e095709db89203d5d6df68105f7259b5aad0ed953c",
+          "verdict": "clear",
+          "reason": "白色印刷笔划细纹、边缘及擦痕清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://www.melon.com/artist/album.htm?artistId=3883247"
@@ -380,13 +388,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/ff/f9/a7fff9d0-3e15-60aa-06c2-26a426b378bc/26UM1IM45149.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/ff/f9/a7fff9d0-3e15-60aa-06c2-26a426b378bc/26UM1IM45149.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/madein-forever-ep/6834285917?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "MADEIN FOREVER - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "6edd021fbaa986d1f81f904b080a128080201b93a6f6d950ed22b8dacd24a7a3",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6edd021fbaa986d1f81f904b080a128080201b93a6f6d950ed22b8dacd24a7a3",
+          "verdict": "clear",
+          "reason": "标题字体锐边、色阶与背景微颗粒清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/ff/f9/a7fff9d0-3e15-60aa-06c2-26a426b378bc/26UM1IM45149.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/madein-forever-ep/6834285917?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "MADEIN FOREVER - EP",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     }
   ],
   "routeHistory": [

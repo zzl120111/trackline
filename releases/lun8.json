@@ -65,7 +65,15 @@
         "w": 640,
         "h": 640,
         "title": "CONTINUE?",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "2c8bbaa7a1d0b82fea756a53f77321574943d363b7e222fb8ebe82b87bd93c16",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2c8bbaa7a1d0b82fea756a53f77321574943d363b7e222fb8ebe82b87bd93c16",
+          "verdict": "clear",
+          "reason": "群像发丝与服装字图细节可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/1692136710"
@@ -642,14 +650,33 @@
       "routeId": "ee84221f78fa67b6ff67e",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/91/65/7d9165af-b0b7-a153-d05e-618ab1495fa7/cover_KM0021283_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/91/65/7d9165af-b0b7-a153-d05e-618ab1495fa7/cover_KM0021283_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/butterfly-single/1795571774?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Butterfly"
+        "w": 600,
+        "h": 600,
+        "title": "Butterfly",
+        "sha256": "561393f448dcda165f72d78bb339f4d7b1b1f04cdc29852bc5788c02ca2c734e",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "561393f448dcda165f72d78bb339f4d7b1b1f04cdc29852bc5788c02ca2c734e",
+          "verdict": "clear",
+          "reason": "复杂花纹细线、金属彩色反光及深色边界清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/butterfly-single/1795571774?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/butterfly-single/1795571774?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/91/65/7d9165af-b0b7-a153-d05e-618ab1495fa7/cover_KM0021283_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/butterfly-single/1795571774?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Butterfly"
+        }
+      ]
     },
     {
       "title": "Together Forever",

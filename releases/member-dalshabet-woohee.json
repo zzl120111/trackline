@@ -25,13 +25,32 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/78/88/28/788828be-9fa1-ea91-e9ed-5e268bb13511/8809390301795.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/78/88/28/788828be-9fa1-ea91-e9ed-5e268bb13511/8809390301795.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1553232663",
-        "w": 100,
-        "h": 100,
-        "title": "낮잠 (feat. Woo-hee) - Single"
+        "w": 600,
+        "h": 600,
+        "title": "낮잠 (feat. Woo-hee) - Single",
+        "sha256": "97ae0d00e689f79b19c5bd27e0d499d3c5ba51ce07bb957cee549cf57559289f",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "97ae0d00e689f79b19c5bd27e0d499d3c5ba51ce07bb957cee549cf57559289f",
+          "verdict": "clear",
+          "reason": "手绘文字边形与太阳、云朵图形边界清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
-      "routeId": "e5dc413e166af3c834539"
+      "routeId": "e5dc413e166af3c834539",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/78/88/28/788828be-9fa1-ea91-e9ed-5e268bb13511/8809390301795.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1553232663",
+          "w": 100,
+          "h": 100,
+          "title": "낮잠 (feat. Woo-hee) - Single"
+        }
+      ]
     },
     {
       "title": "구름다리",

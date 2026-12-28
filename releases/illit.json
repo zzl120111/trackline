@@ -113,7 +113,15 @@
         "w": 640,
         "h": 640,
         "title": "SUPER REAL ME",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "b7bbdd6a685be48094d7a7f69fb8eae6ce3f06fbee9e166c6eb5fa80279209ab",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b7bbdd6a685be48094d7a7f69fb8eae6ce3f06fbee9e166c6eb5fa80279209ab",
+          "verdict": "clear",
+          "reason": "粗糙地面颗粒、像素体字形边缘、鞋面边界清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2024 BELIFT LAB",
@@ -177,7 +185,15 @@
         "w": 640,
         "h": 640,
         "title": "SUPER REAL ME (Sped Up)",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "b7bbdd6a685be48094d7a7f69fb8eae6ce3f06fbee9e166c6eb5fa80279209ab",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b7bbdd6a685be48094d7a7f69fb8eae6ce3f06fbee9e166c6eb5fa80279209ab",
+          "verdict": "clear",
+          "reason": "砂石纹理、衣服边界、像素字体轮廓清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2024 BELIFT LAB",
@@ -1808,14 +1824,33 @@
       "routeId": "e201a2c2fbfbbf3bf0b4f",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/6d/0d/b66d0d0d-80c9-e6c2-2965-51e165b8d3a6/823375563808_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/6d/0d/b66d0d0d-80c9-e6c2-2965-51e165b8d3a6/823375563808_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/youre-under-arrest-remixes/6830467291?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "You're Under Arrest (Remixes)"
+        "w": 600,
+        "h": 600,
+        "title": "You're Under Arrest (Remixes)",
+        "sha256": "95e2b8f6c75d36cc6689828301326f43dbf81c3e9f4870e89e5f82c900ab5c32",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "95e2b8f6c75d36cc6689828301326f43dbf81c3e9f4870e89e5f82c900ab5c32",
+          "verdict": "clear",
+          "reason": "粉色标题及多行小字笔画清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/us/album/youre-under-arrest-remixes/6830467291?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/youre-under-arrest-remixes/6830467291?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/6d/0d/b66d0d0d-80c9-e6c2-2965-51e165b8d3a6/823375563808_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/youre-under-arrest-remixes/6830467291?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "You're Under Arrest (Remixes)"
+        }
+      ]
     },
     {
       "title": "ICONIC BY MISTAKE",

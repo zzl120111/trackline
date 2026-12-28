@@ -62,7 +62,12 @@
           "url": "https://poclanos.com/album/white-3/",
           "genre": "R&B POP（发行介绍）",
           "genreSource": "https://poclanos.com/album/white-3/",
-          "routeId": "td44b4c9352a539599fac"
+          "routeId": "td44b4c9352a539599fac",
+          "trackRole": {
+            "code": "title",
+            "source": "https://poclanos.com/album/white-3/",
+            "note": "官方发行方该精确版次完整曲序与主打/附加曲说明核对一致。"
+          }
         },
         {
           "title": "Movie in my mind",
@@ -72,7 +77,12 @@
           "url": "https://poclanos.com/album/white-3/",
           "genre": "R&B POP（发行介绍）",
           "genreSource": "https://poclanos.com/album/white-3/",
-          "routeId": "tbfb2ffe86e1d67ead0f2"
+          "routeId": "tbfb2ffe86e1d67ead0f2",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://poclanos.com/album/white-3/",
+            "note": "官方发行方该精确版次完整曲序与主打/附加曲说明核对一致。"
+          }
         },
         {
           "title": "Sometimes I cry",
@@ -82,7 +92,12 @@
           "url": "https://poclanos.com/album/white-3/",
           "genre": "R&B POP（发行介绍）",
           "genreSource": "https://poclanos.com/album/white-3/",
-          "routeId": "t388471812d4dd794c0c0"
+          "routeId": "t388471812d4dd794c0c0",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://poclanos.com/album/white-3/",
+            "note": "官方发行方该精确版次完整曲序与主打/附加曲说明核对一致。"
+          }
         },
         {
           "title": "Stay (JP ver.)",
@@ -92,7 +107,20 @@
           "url": "https://poclanos.com/album/white-3/",
           "genre": "R&B POP（发行介绍）",
           "genreSource": "https://poclanos.com/album/white-3/",
-          "routeId": "t1a78580f277019d39656"
+          "routeId": "t1a78580f277019d39656",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://poclanos.com/album/white-3/",
+            "note": "官方发行方该精确版次完整曲序与主打/附加曲说明核对一致。"
+          },
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://poclanos.com/album/white-3/",
+            "note": "官方发行名称中明确JP ver.，仅记录发行版语种，不判断逐句用语。"
+          }
         },
         {
           "title": "sorry (JP ver.)",
@@ -102,10 +130,42 @@
           "url": "https://poclanos.com/album/white-3/",
           "genre": "R&B POP（发行介绍）",
           "genreSource": "https://poclanos.com/album/white-3/",
-          "routeId": "tccecbb953f68e60ac796"
+          "routeId": "tccecbb953f68e60ac796",
+          "trackRole": {
+            "code": "b-side",
+            "source": "https://poclanos.com/album/white-3/",
+            "note": "官方发行方该精确版次完整曲序与主打/附加曲说明核对一致。"
+          },
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://poclanos.com/album/white-3/",
+            "note": "官方发行名称中明确JP ver.，仅记录发行版语种，不判断逐句用语。"
+          }
         }
       ],
-      "routeId": "e28bc7b6e68fdd64eff22"
+      "routeId": "e28bc7b6e68fdd64eff22",
+      "cover": {
+        "provider": "POCLANOS",
+        "url": "https://poclanos.com/drmvsn/wp-content/uploads/2019/06/0624-12-02.jpg",
+        "source": "https://poclanos.com/album/white-3/",
+        "title": "WHITE",
+        "w": 1000,
+        "h": 1000,
+        "sha256": "af6d7e4e525d082222c0d9a1ccd1a651cdf3b605091b2330bd8027cf772df7ac",
+        "method": "发行厂牌POCLANOS明确JunHyeok、2019.06.24、完整5曲依次一致；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "af6d7e4e525d082222c0d9a1ccd1a651cdf3b605091b2330bd8027cf772df7ac",
+          "verdict": "clear",
+          "reason": "细笔画、衣料织纹和文字边沿可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      },
+      "intro": "俊赫离开DAY6后在日本推出的首次迷你专辑，原版于2018年5月31日发行，此处记录发行方2019年6月24日的韩国数字版。作品以柔和细腻的人声与Neo R&B Pop为整体风格；五曲均有俊赫参与作曲，第五曲另有Dalnara Jiyoungi参与，Suzuki“Daichi”Hideyuki负责编曲，CUL参与日文歌词。主打曲为《Her》。",
+      "introSource": "https://poclanos.com/album/white-3/"
     },
     {
       "title": "TINK",

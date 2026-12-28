@@ -641,13 +641,32 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/76/0c/27760c57-8dea-3122-b6dd-dcc342afed21/1200214428501.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/76/0c/27760c57-8dea-3122-b6dd-dcc342afed21/1200214428501.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/puzzl-ov-e-ep/6784053900?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "PUZZL(OV)E"
+        "w": 600,
+        "h": 600,
+        "title": "PUZZL(OV)E",
+        "sha256": "90f5e3897bfadcad0e3dc1818f2cf408d89336ecc32cb51fcdfe429fe9542e12",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "90f5e3897bfadcad0e3dc1818f2cf408d89336ecc32cb51fcdfe429fe9542e12",
+          "verdict": "clear",
+          "reason": "服装织纹、人物脸部和心形图案边界清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
-      "routeId": "eb98698d81c1087bf8b17"
+      "routeId": "eb98698d81c1087bf8b17",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/76/0c/27760c57-8dea-3122-b6dd-dcc342afed21/1200214428501.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/puzzl-ov-e-ep/6784053900?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "PUZZL(OV)E"
+        }
+      ]
     },
     {
       "title": "Robinson",
@@ -676,13 +695,32 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/5b/a6/db5ba6c2-903b-b6a0-54f6-cfb3b642df08/1200220541942.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/5b/a6/db5ba6c2-903b-b6a0-54f6-cfb3b642df08/1200220541942.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/robinson-single/6838561071?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Robinson"
+        "w": 600,
+        "h": 600,
+        "title": "Robinson",
+        "sha256": "5e6029468e9b9913cf4c00837f3fe23e6ecbc4e20304adc44b671c718bc6244f",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5e6029468e9b9913cf4c00837f3fe23e6ecbc4e20304adc44b671c718bc6244f",
+          "verdict": "clear",
+          "reason": "金属护栏细杆和字形细线清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
-      "routeId": "e919388c5fbab49f1afac"
+      "routeId": "e919388c5fbab49f1afac",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/5b/a6/db5ba6c2-903b-b6a0-54f6-cfb3b642df08/1200220541942.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/robinson-single/6838561071?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Robinson"
+        }
+      ]
     }
   ],
   "routeHistory": []

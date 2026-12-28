@@ -29,13 +29,33 @@
       "catalogCountSource": "https://music.apple.com/us/album/meow-single/1765597768?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/7f/b9/9b7fb97f-57fd-0a2e-64de-30cd3a259c71/198704128974_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/7f/b9/9b7fb97f-57fd-0a2e-64de-30cd3a259c71/198704128974_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1765597768",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "MEOW - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "fba3aba295eb4d73260cafb447cdcbd3efedf83d772f9d51d47f1d0985a6f203",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fba3aba295eb4d73260cafb447cdcbd3efedf83d772f9d51d47f1d0985a6f203",
+          "verdict": "clear",
+          "reason": "动物毛发、金属吊饰与玻璃细边可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/7f/b9/9b7fb97f-57fd-0a2e-64de-30cd3a259c71/198704128974_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1765597768",
+          "w": 100,
+          "h": 100,
+          "title": "MEOW - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "TOXIC",
@@ -72,7 +92,15 @@
         "w": 640,
         "h": 640,
         "title": "TOXIC",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "24b36d5b8e9f5186b4140d3a0b6da292ae51fd731ff254d9f9378bcf6d980af5",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "24b36d5b8e9f5186b4140d3a0b6da292ae51fd731ff254d9f9378bcf6d980af5",
+          "verdict": "unknown",
+          "reason": "中心大片纯黑、仅边部剪影光晕，无法证实原图清晰",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=11643642"

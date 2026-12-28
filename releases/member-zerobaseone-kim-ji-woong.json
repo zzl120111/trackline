@@ -518,14 +518,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/f8/68/46f8680b-531c-a94c-9ee1-65727db216ab/888272194883_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/f8/68/46f8680b-531c-a94c-9ee1-65727db216ab/888272194883_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/noise-in-blue/6845439402?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "NOISE IN BLUE",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "1f643c7eb578a330c5b45ab6f23aa211e6f6f1064489c16c150060afdfd05a03",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1f643c7eb578a330c5b45ab6f23aa211e6f6f1064489c16c150060afdfd05a03",
+          "verdict": "clear",
+          "reason": "发丝、鼻唇轮廓及胶片颗粒清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
-      "routeId": "e85824571f809483dad0e"
+      "routeId": "e85824571f809483dad0e",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/f8/68/46f8680b-531c-a94c-9ee1-65727db216ab/888272194883_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/noise-in-blue/6845439402?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "NOISE IN BLUE",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     }
   ],
   "routeHistory": []

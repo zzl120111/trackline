@@ -107,7 +107,15 @@
         "w": 640,
         "h": 640,
         "title": "KISS OF LIFE",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "f03b28f6acb5cd80b0551e83cad24dd0e40ca4c6d5a2e39a9102c293747cea2a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f03b28f6acb5cd80b0551e83cad24dd0e40ca4c6d5a2e39a9102c293747cea2a",
+          "verdict": "clear",
+          "reason": "人物发丝、皮衣反光、衣物细纹清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/5k34rAvlw3WV7Kh6dAZnxG",
@@ -231,7 +239,15 @@
         "w": 640,
         "h": 640,
         "title": "Born to be XX",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "95cf1a2fa63b7615fe4b540b17be0bb9f022330fc67a5dd80f3c9befbb1603a2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "95cf1a2fa63b7615fe4b540b17be0bb9f022330fc67a5dd80f3c9befbb1603a2",
+          "verdict": "clear",
+          "reason": "睫毛、网格印刷颗粒和高反差线条清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/born-to-be-xx/1714373032?uo=4",
@@ -492,12 +508,31 @@
       "routeId": "ea05091d533087bbbd652",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/46/74/ff46747c-a54d-17cf-08ce-1424c7d3eca2/888272140323_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/46/74/ff46747c-a54d-17cf-08ce-1424c7d3eca2/888272140323_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/stage-fighter-stf-original-vol-1-original-television/1769583325?uo=4",
         "title": "STAGE FIGHTER(STF) Original, Vol. 1 (Original Television Soundtrack) - Single",
-        "w": 100,
-        "h": 100
-      }
+        "w": 600,
+        "h": 600,
+        "sha256": "cccb3e5ae7c69bc377bf814ebc90e5cc6264cf3b1322996bbb0268d39bd503ea",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cccb3e5ae7c69bc377bf814ebc90e5cc6264cf3b1322996bbb0268d39bd503ea",
+          "verdict": "clear",
+          "reason": "金属晶体棱线、字形边缘与细几何线可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/46/74/ff46747c-a54d-17cf-08ce-1424c7d3eca2/888272140323_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/stage-fighter-stf-original-vol-1-original-television/1769583325?uo=4",
+          "title": "STAGE FIGHTER(STF) Original, Vol. 1 (Original Television Soundtrack) - Single",
+          "w": 100,
+          "h": 100
+        }
+      ]
     },
     {
       "title": "R.E.M",

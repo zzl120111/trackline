@@ -2562,7 +2562,15 @@
         "w": 640,
         "h": 640,
         "title": "Finale",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "b7b5c65becd6e0e257b73c5c143792b99b0326697aacd5a327b85a5932643b5d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b7b5c65becd6e0e257b73c5c143792b99b0326697aacd5a327b85a5932643b5d",
+          "verdict": "clear",
+          "reason": "黑白字形边缘与轮廓线清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/finale-single/1482792259"
@@ -3464,91 +3472,189 @@
           "credit": "DAY6",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/welcome-to-the-show/1732319005",
+          "url": "https://open.spotify.com/track/6je5cTal6PyeITNrOzkCoS",
           "routeId": "t59860a6bd31ef8d4be77",
           "trackRole": {
             "code": "title",
             "source": "https://straykids.jype.com/discography/ru7pkyf0",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/welcome-to-the-show/1732319005",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1732319005",
+            "sourceTrackTitle": "Welcome to the Show",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/29pgfsXVV0cLsvfylWRZJ9",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/welcome-to-the-show/1732319005",
+            "https://music.apple.com/us/album/welcome-to-the-show/1732319005?i=1732319011&uo=4"
+          ]
         },
         {
           "title": "HAPPY",
           "credit": "DAY6",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/happy/1732319005",
+          "url": "https://open.spotify.com/track/1k68vKHNQXU5CHqcM7Yp7N",
           "routeId": "t2e5dc96173cfa41747ae",
           "trackRole": {
             "code": "b-side",
             "source": "https://straykids.jype.com/discography/ru7pkyf0",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/happy/1732319005",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1732319005",
+            "sourceTrackTitle": "HAPPY",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/29pgfsXVV0cLsvfylWRZJ9",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/happy/1732319005",
+            "https://music.apple.com/us/album/happy/1732319005?i=1732319018&uo=4"
+          ]
         },
         {
           "title": "The Power of Love",
           "credit": "DAY6",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/the-power-of-love/1732319005",
+          "url": "https://open.spotify.com/track/0LdpgzRupg6P511GEACdm2",
           "routeId": "tb779e6b57cf97d4ba4fa",
           "trackRole": {
             "code": "b-side",
             "source": "https://straykids.jype.com/discography/ru7pkyf0",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/the-power-of-love/1732319005",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1732319005",
+            "sourceTrackTitle": "The Power of Love",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/29pgfsXVV0cLsvfylWRZJ9",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/the-power-of-love/1732319005",
+            "https://music.apple.com/us/album/the-power-of-love/1732319005?i=1732319361&uo=4"
+          ]
         },
         {
           "title": "Get The Hell Out",
           "credit": "DAY6",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/get-the-hell-out/1732319005",
+          "url": "https://open.spotify.com/track/54Nmnszi5JHkDad4HJ5Cul",
           "routeId": "ted6889bfce814ec00317",
           "trackRole": {
             "code": "b-side",
             "source": "https://straykids.jype.com/discography/ru7pkyf0",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/get-the-hell-out/1732319005",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1732319005",
+            "sourceTrackTitle": "Get The Hell Out",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/29pgfsXVV0cLsvfylWRZJ9",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/get-the-hell-out/1732319005",
+            "https://music.apple.com/us/album/get-the-hell-out/1732319005?i=1732319363&uo=4"
+          ]
         },
         {
           "title": "Sad Ending",
           "credit": "DAY6",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/sad-ending/1732319005",
+          "url": "https://open.spotify.com/track/68Jm50sJpUdqu3IyMdFaXp",
           "routeId": "tc8c214276d03869b76ae",
           "trackRole": {
             "code": "b-side",
             "source": "https://straykids.jype.com/discography/ru7pkyf0",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/sad-ending/1732319005",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1732319005",
+            "sourceTrackTitle": "Sad Ending",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/29pgfsXVV0cLsvfylWRZJ9",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/sad-ending/1732319005",
+            "https://music.apple.com/us/album/sad-ending/1732319005?i=1732319373&uo=4"
+          ]
         },
         {
           "title": "Let Me Love You",
           "credit": "DAY6",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/let-me-love-you/1732319005",
+          "url": "https://open.spotify.com/track/3A5urMlHvbqkxMaz5AtXGN",
           "routeId": "t2b7e1212a27cb0a5c220",
           "trackRole": {
             "code": "b-side",
             "source": "https://straykids.jype.com/discography/ru7pkyf0",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/let-me-love-you/1732319005",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1732319005",
+            "sourceTrackTitle": "Let Me Love You",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/29pgfsXVV0cLsvfylWRZJ9",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/let-me-love-you/1732319005",
+            "https://music.apple.com/us/album/let-me-love-you/1732319005?i=1732319567&uo=4"
+          ]
         },
         {
           "title": "didn't know",
           "credit": "DAY6",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/didnt-know/1732319005",
+          "url": "https://open.spotify.com/track/5w7gTLyEWG3zXlawkP4Kf7",
           "routeId": "td9ea78c7e90e692e248d",
           "trackRole": {
             "code": "b-side",
             "source": "https://straykids.jype.com/discography/ru7pkyf0",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/didnt-know/1732319005",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1732319005",
+            "sourceTrackTitle": "didn't know",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/29pgfsXVV0cLsvfylWRZJ9",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/didnt-know/1732319005",
+            "https://music.apple.com/us/album/didnt-know/1732319005?i=1732319572&uo=4"
+          ]
         }
       ],
       "editionNote": "Spotify公开音轨与Apple Music实际公开音轨一致；iTunes目录总数含另计项，不虚增歌曲。",
@@ -3648,64 +3754,176 @@
           "credit": "DAY6",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/monster/1764219750",
-          "routeId": "t503f72d689ad6aa76416"
+          "url": "https://open.spotify.com/track/3nSyllwWNp9XuLKqCWswVv",
+          "routeId": "t503f72d689ad6aa76416",
+          "previousTrackUrl": "https://music.apple.com/us/album/monster/1764219750",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1764219750",
+            "sourceTrackTitle": "Monster",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/4X4EwXwRephm7JyukTWByX",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/monster/1764219750",
+            "https://music.apple.com/us/album/monster/1764219750?i=1764219752&uo=4"
+          ]
         },
         {
           "title": "Melt Down",
           "credit": "DAY6",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/melt-down/1764219750",
-          "routeId": "t23c7bac850193a95b17b"
+          "url": "https://open.spotify.com/track/0T6J3Ipbe06lm7p3grH2bg",
+          "routeId": "t23c7bac850193a95b17b",
+          "previousTrackUrl": "https://music.apple.com/us/album/melt-down/1764219750",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1764219750",
+            "sourceTrackTitle": "Melt Down",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/4X4EwXwRephm7JyukTWByX",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/melt-down/1764219750",
+            "https://music.apple.com/us/album/melt-down/1764219750?i=1764219756&uo=4"
+          ]
         },
         {
           "title": "She Smiled",
           "credit": "DAY6",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/she-smiled/1764219750",
-          "routeId": "ta0f7983c719de146a320"
+          "url": "https://open.spotify.com/track/6e5L42GYpMs0jHODC9VEes",
+          "routeId": "ta0f7983c719de146a320",
+          "previousTrackUrl": "https://music.apple.com/us/album/she-smiled/1764219750",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1764219750",
+            "sourceTrackTitle": "She Smiled",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/4X4EwXwRephm7JyukTWByX",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/she-smiled/1764219750",
+            "https://music.apple.com/us/album/she-smiled/1764219750?i=1764219767&uo=4"
+          ]
         },
         {
           "title": "Shxtty Game",
           "credit": "DAY6",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/shxtty-game/1764219750",
-          "routeId": "t6f101e6cd8abf2cac14e"
+          "url": "https://open.spotify.com/track/4UToDzb0OxKTPQNZt1aL4x",
+          "routeId": "t6f101e6cd8abf2cac14e",
+          "previousTrackUrl": "https://music.apple.com/us/album/shxtty-game/1764219750",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1764219750",
+            "sourceTrackTitle": "Shxtty Game",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/4X4EwXwRephm7JyukTWByX",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/shxtty-game/1764219750",
+            "https://music.apple.com/us/album/shxtty-game/1764219750?i=1764220133&uo=4"
+          ]
         },
         {
           "title": "Help Me Rock&Roll",
           "credit": "DAY6",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/help-me-rock-roll/1764219750",
-          "routeId": "te18a7e71af9b04e09af0"
+          "url": "https://open.spotify.com/track/61Jmp8gGCF2pZDlGZ3d9D2",
+          "routeId": "te18a7e71af9b04e09af0",
+          "previousTrackUrl": "https://music.apple.com/us/album/help-me-rock-roll/1764219750",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1764219750",
+            "sourceTrackTitle": "Help Me Rock&Roll",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/4X4EwXwRephm7JyukTWByX",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/help-me-rock-roll/1764219750",
+            "https://music.apple.com/us/album/help-me-rock-roll/1764219750?i=1764220139&uo=4"
+          ]
         },
         {
           "title": "COUNTER",
           "credit": "DAY6",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/counter/1764219750",
-          "routeId": "tf2f91907e50caecf25c3"
+          "url": "https://open.spotify.com/track/0oDDoTLcHPMnHJNmB2Ts40",
+          "routeId": "tf2f91907e50caecf25c3",
+          "previousTrackUrl": "https://music.apple.com/us/album/counter/1764219750",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1764219750",
+            "sourceTrackTitle": "COUNTER",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/4X4EwXwRephm7JyukTWByX",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/counter/1764219750",
+            "https://music.apple.com/us/album/counter/1764219750?i=1764220146&uo=4"
+          ]
         },
         {
           "title": "I'm Fine",
           "credit": "DAY6",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/im-fine/1764219750",
-          "routeId": "t6745deedc980a3993fe5"
+          "url": "https://open.spotify.com/track/0HEeafoIUSw9baWulU9WYC",
+          "routeId": "t6745deedc980a3993fe5",
+          "previousTrackUrl": "https://music.apple.com/us/album/im-fine/1764219750",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1764219750",
+            "sourceTrackTitle": "I'm Fine",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/4X4EwXwRephm7JyukTWByX",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/im-fine/1764219750",
+            "https://music.apple.com/us/album/im-fine/1764219750?i=1764220152&uo=4"
+          ]
         },
         {
           "title": "Still There",
           "credit": "DAY6",
           "disc": 1,
           "number": 8,
-          "url": "https://music.apple.com/us/album/still-there/1764219750",
-          "routeId": "tc07897a996786d946dd4"
+          "url": "https://open.spotify.com/track/5royC4vK6AQGfkRwbnL0Qa",
+          "routeId": "tc07897a996786d946dd4",
+          "previousTrackUrl": "https://music.apple.com/us/album/still-there/1764219750",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1764219750",
+            "sourceTrackTitle": "Still There",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/4X4EwXwRephm7JyukTWByX",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/still-there/1764219750",
+            "https://music.apple.com/us/album/still-there/1764219750?i=1764220341&uo=4"
+          ]
         }
       ],
       "editionNote": "Spotify公开音轨与Apple Music实际公开音轨一致；iTunes目录总数含另计项，不虚增歌曲。",
@@ -3838,16 +4056,44 @@
           "credit": "DAY6",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/maybe-tomorrow/1810090445",
-          "routeId": "t0784b7d6f1f98e258a6d"
+          "url": "https://open.spotify.com/track/1XDSuZ5ZSExGZYC7IuiU5l",
+          "routeId": "t0784b7d6f1f98e258a6d",
+          "previousTrackUrl": "https://music.apple.com/us/album/maybe-tomorrow/1810090445",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1810090445",
+            "sourceTrackTitle": "Maybe Tomorrow",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/2HhzHLoaQWdkvPQjoopUy6",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/maybe-tomorrow/1810090445",
+            "https://music.apple.com/us/album/maybe-tomorrow/1810090445?i=1810090446&uo=4"
+          ]
         },
         {
           "title": "game over",
           "credit": "DAY6",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/game-over/1810090445",
-          "routeId": "t3173636bd790f470b23b"
+          "url": "https://open.spotify.com/track/7kSLZValVDXliHGiknAtZA",
+          "routeId": "t3173636bd790f470b23b",
+          "previousTrackUrl": "https://music.apple.com/us/album/game-over/1810090445",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1810090445",
+            "sourceTrackTitle": "game over",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/2HhzHLoaQWdkvPQjoopUy6",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/game-over/1810090445",
+            "https://music.apple.com/us/album/game-over/1810090445?i=1810090448&uo=4"
+          ]
         }
       ],
       "editionNote": "Spotify公开音轨与Apple Music实际公开音轨一致；iTunes目录总数含另计项，不虚增歌曲。",
@@ -3878,7 +4124,7 @@
           "credit": "DAY6",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/dream-bus/1833827616",
+          "url": "https://open.spotify.com/track/46SiQnMkzPXPgnxnr1t5Lr",
           "routeId": "te2548f36ed259468fd95",
           "lyricsReference": {
             "provider": "Bugs",
@@ -3889,79 +4135,219 @@
             "status": "source-only",
             "translationStatus": "未确认公开展示许可",
             "checkedAt": "2026-12-25"
-          }
+          },
+          "previousTrackUrl": "https://music.apple.com/us/album/dream-bus/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "Dream Bus",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/dream-bus/1833827616",
+            "https://music.apple.com/us/album/dream-bus/1833827616?i=1833827617&uo=4"
+          ]
         },
         {
           "title": "INSIDE OUT",
           "credit": "DAY6",
           "disc": 1,
           "number": 2,
-          "url": "https://music.apple.com/us/album/inside-out/1833827616",
-          "routeId": "t2dd67d9e4b91895f29eb"
+          "url": "https://open.spotify.com/track/29lXkyQjeQGU3auxcbtgV1",
+          "routeId": "t2dd67d9e4b91895f29eb",
+          "previousTrackUrl": "https://music.apple.com/us/album/inside-out/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "INSIDE OUT",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/inside-out/1833827616",
+            "https://music.apple.com/us/album/inside-out/1833827616?i=1833827618&uo=4"
+          ]
         },
         {
           "title": "Sun, Stay Asleep",
           "credit": "DAY6",
           "disc": 1,
           "number": 3,
-          "url": "https://music.apple.com/us/album/sun-stay-asleep/1833827616",
-          "routeId": "t682f3a5a54b1b7e8e6f9"
+          "url": "https://open.spotify.com/track/2yLRVW5TPUr2xbuaIx2EqY",
+          "routeId": "t682f3a5a54b1b7e8e6f9",
+          "previousTrackUrl": "https://music.apple.com/us/album/sun-stay-asleep/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "Sun, Stay Asleep",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/sun-stay-asleep/1833827616",
+            "https://music.apple.com/us/album/sun-stay-asleep/1833827616?i=1833827621&uo=4"
+          ]
         },
         {
           "title": "Disco Day",
           "credit": "DAY6",
           "disc": 1,
           "number": 4,
-          "url": "https://music.apple.com/us/album/disco-day/1833827616",
-          "routeId": "tdafbdf9d75cd4a27deff"
+          "url": "https://open.spotify.com/track/2m10VLkPg4RDnNywmh7OkU",
+          "routeId": "tdafbdf9d75cd4a27deff",
+          "previousTrackUrl": "https://music.apple.com/us/album/disco-day/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "Disco Day",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/disco-day/1833827616",
+            "https://music.apple.com/us/album/disco-day/1833827616?i=1833827632&uo=4"
+          ]
         },
         {
           "title": "My Way",
           "credit": "DAY6",
           "disc": 1,
           "number": 5,
-          "url": "https://music.apple.com/us/album/my-way/1833827616",
-          "routeId": "t99d0a494a1fb039afd77"
+          "url": "https://open.spotify.com/track/7dcSYjJXcJUsaiPzjqojKA",
+          "routeId": "t99d0a494a1fb039afd77",
+          "previousTrackUrl": "https://music.apple.com/us/album/my-way/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "My Way",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/my-way/1833827616",
+            "https://music.apple.com/us/album/my-way/1833827616?i=1833827633&uo=4"
+          ]
         },
         {
           "title": "Before the Stars",
           "credit": "DAY6",
           "disc": 1,
           "number": 6,
-          "url": "https://music.apple.com/us/album/before-the-stars/1833827616",
-          "routeId": "t82edc80605d00fc7203c"
+          "url": "https://open.spotify.com/track/4iiz8WStKz4CZmGTG2Ui1m",
+          "routeId": "t82edc80605d00fc7203c",
+          "previousTrackUrl": "https://music.apple.com/us/album/before-the-stars/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "Before the Stars",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/before-the-stars/1833827616",
+            "https://music.apple.com/us/album/before-the-stars/1833827616?i=1833827634&uo=4"
+          ]
         },
         {
           "title": "Take All My Heart",
           "credit": "DAY6",
           "disc": 1,
           "number": 7,
-          "url": "https://music.apple.com/us/album/take-all-my-heart/1833827616",
-          "routeId": "tf8069e20efc8ba44e735"
+          "url": "https://open.spotify.com/track/1CRtr1ZKeo8EuGwU692NoX",
+          "routeId": "tf8069e20efc8ba44e735",
+          "previousTrackUrl": "https://music.apple.com/us/album/take-all-my-heart/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "Take All My Heart",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/take-all-my-heart/1833827616",
+            "https://music.apple.com/us/album/take-all-my-heart/1833827616?i=1833827638&uo=4"
+          ]
         },
         {
           "title": "Dream Rider",
           "credit": "DAY6",
           "disc": 1,
           "number": 8,
-          "url": "https://music.apple.com/us/album/dream-rider/1833827616",
-          "routeId": "t9344b2c0df64f438c208"
+          "url": "https://open.spotify.com/track/0SoeUz2EAoRITKGY5JLkUJ",
+          "routeId": "t9344b2c0df64f438c208",
+          "previousTrackUrl": "https://music.apple.com/us/album/dream-rider/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "Dream Rider",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/dream-rider/1833827616",
+            "https://music.apple.com/us/album/dream-rider/1833827616?i=1833827643&uo=4"
+          ]
         },
         {
           "title": "So It’s the End",
           "credit": "DAY6",
           "disc": 1,
           "number": 9,
-          "url": "https://music.apple.com/us/album/so-its-the-end/1833827616",
-          "routeId": "t55a9f22a115a2bd16a17"
+          "url": "https://open.spotify.com/track/6DVP1wg6jwAWYbLLqlMCrK",
+          "routeId": "t55a9f22a115a2bd16a17",
+          "previousTrackUrl": "https://music.apple.com/us/album/so-its-the-end/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "So It’s the End",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/so-its-the-end/1833827616",
+            "https://music.apple.com/us/album/so-its-the-end/1833827616?i=1833827644&uo=4"
+          ]
         },
         {
           "title": "Our Season",
           "credit": "DAY6",
           "disc": 1,
           "number": 10,
-          "url": "https://music.apple.com/us/album/our-season/1833827616",
-          "routeId": "t5d701427ef4b995ebe7d"
+          "url": "https://open.spotify.com/track/6YFF5vYvQMMnuS0ML9Ptjs",
+          "routeId": "t5d701427ef4b995ebe7d",
+          "previousTrackUrl": "https://music.apple.com/us/album/our-season/1833827616",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/1833827616",
+            "sourceTrackTitle": "Our Season",
+            "sourceCredit": "DAY6",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          },
+          "trackSourceEvidence": "https://open.spotify.com/album/6X6qxxLabrBzjZZwnUGAiv",
+          "sourceLinkNote": "完整Spotify READY有序录音目录与既有原Apple发行音频数、原题名、署名、曲序逐项一致；视频不计音频，保留原Apple日期和母版ID。",
+          "alternateSources": [
+            "https://music.apple.com/us/album/our-season/1833827616",
+            "https://music.apple.com/us/album/our-season/1833827616?i=1833827795&uo=4"
+          ]
         }
       ],
       "editionNote": "Spotify公开音轨与Apple Music实际公开音轨一致；iTunes目录总数含另计项，不虚增歌曲。",
@@ -4052,7 +4438,24 @@
           "note": "补充来源或实体发行区分"
         }
       ],
-      "routeId": "e215470373ff23a91e335"
+      "routeId": "e215470373ff23a91e335",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273cf065d3721bc726501f9f684",
+        "source": "https://open.spotify.com/album/3JQkWHPS8qKzeAHCLLgEsl",
+        "title": "Breaking Down",
+        "w": 640,
+        "h": 640,
+        "sha256": "a938d580ef3a75ad1eb7587bf31022a1d1971917a470a16a8154c450b93cdc08",
+        "method": "已核Spotify固定专辑ID；该确切专辑官方oEmbed封面；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a938d580ef3a75ad1eb7587bf31022a1d1971917a470a16a8154c450b93cdc08",
+          "verdict": "clear",
+          "reason": "衣物缝线、细发丝、琴颈木纹可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      }
     }
   ],
   "routeHistory": [

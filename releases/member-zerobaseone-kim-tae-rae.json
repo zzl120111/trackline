@@ -583,13 +583,32 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/b3/6d/c6b36dea-497b-220e-7b77-70c90639fac2/888272190687_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/b3/6d/c6b36dea-497b-220e-7b77-70c90639fac2/888272190687_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/6823083769",
-        "w": 100,
-        "h": 100,
-        "title": "100 Days of Deception, Pt. 1 (Original Soundtrack)"
+        "w": 600,
+        "h": 600,
+        "title": "100 Days of Deception, Pt. 1 (Original Soundtrack)",
+        "sha256": "cfd8695effc18cd6680622c54f29690eb4ae30b5a4e1c40df94366af820de664",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cfd8695effc18cd6680622c54f29690eb4ae30b5a4e1c40df94366af820de664",
+          "verdict": "clear",
+          "reason": "服饰布纹、扣子轮廓和背景建筑线条可辨",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
-      "routeId": "e8d8840f71f5bdbb7e447"
+      "routeId": "e8d8840f71f5bdbb7e447",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/b3/6d/c6b36dea-497b-220e-7b77-70c90639fac2/888272190687_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/6823083769",
+          "w": 100,
+          "h": 100,
+          "title": "100 Days of Deception, Pt. 1 (Original Soundtrack)"
+        }
+      ]
     },
     {
       "title": "Spooky in Love (Original Soundtrack)",

@@ -1,0 +1,38 @@
+/* Trackline local-calendar celebrations / seasonal visual treatment.
+   Brand and non-interactive light only. Never changes hitboxes, layout,
+   navigation state, button motion or cursor preferences. */
+html[data-tl-theme-spring-festival]{--tl-season-a:rgba(226,97,114,.15);--tl-season-b:rgba(246,189,85,.16);--tl-season-edge:#cb976678;--tl-season-glow:#b63c5c45;--tl-season-ink:#98374d}
+html[data-tl-theme-lantern-festival]{--tl-season-a:rgba(231,138,103,.14);--tl-season-b:rgba(244,204,118,.17);--tl-season-edge:#cf9d7070;--tl-season-glow:#b85d5845;--tl-season-ink:#934858}
+html[data-tl-theme-spring]{--tl-season-a:rgba(126,192,159,.12);--tl-season-b:rgba(236,169,199,.13);--tl-season-edge:#87bba976;--tl-season-glow:#63a18a3b;--tl-season-ink:#397362}
+html[data-tl-theme-summer]{--tl-season-a:rgba(80,176,225,.12);--tl-season-b:rgba(245,211,125,.12);--tl-season-edge:#75bacc73;--tl-season-glow:#4da0cb3b;--tl-season-ink:#246d8e}
+html[data-tl-theme-autumn]{--tl-season-a:rgba(224,155,100,.13);--tl-season-b:rgba(204,145,176,.11);--tl-season-edge:#cba17a75;--tl-season-glow:#b6775e3b;--tl-season-ink:#955d4f}
+html[data-tl-theme-winter]{--tl-season-a:rgba(137,169,222,.13);--tl-season-b:rgba(183,171,229,.13);--tl-season-edge:#a3b3d473;--tl-season-glow:#7895cb40;--tl-season-ink:#425c96}
+html:is([data-tl-theme-spring-festival],[data-tl-theme-lantern-festival],[data-tl-theme-spring],[data-tl-theme-summer],[data-tl-theme-autumn],[data-tl-theme-winter]) body{
+ background-image:radial-gradient(ellipse 36rem 24rem at -3% 0%,var(--tl-season-a),transparent 82%),radial-gradient(ellipse 33rem 22rem at 103% 3%,var(--tl-season-b),transparent 80%);
+ background-repeat:no-repeat;
+}
+html:is([data-tl-theme-spring-festival],[data-tl-theme-lantern-festival],[data-tl-theme-spring],[data-tl-theme-summer],[data-tl-theme-autumn],[data-tl-theme-winter]) .top{
+ background-image:linear-gradient(105deg,var(--tl-season-a),transparent 45%,var(--tl-season-b));
+ border-bottom-color:var(--tl-season-edge);
+ box-shadow:0 2px 0 -1px var(--tl-season-edge),0 8px 20px -18px var(--tl-season-glow);
+}
+html:is([data-tl-theme-spring-festival],[data-tl-theme-lantern-festival],[data-tl-theme-spring],[data-tl-theme-summer],[data-tl-theme-autumn],[data-tl-theme-winter]) .hero{
+ background-image:radial-gradient(ellipse 25rem 16rem at top right,var(--tl-season-b),transparent 80%),radial-gradient(ellipse 19rem 13rem at bottom left,var(--tl-season-a),transparent 85%);
+}
+html:is([data-tl-theme-spring-festival],[data-tl-theme-lantern-festival],[data-tl-theme-spring],[data-tl-theme-summer],[data-tl-theme-autumn],[data-tl-theme-winter]) footer{border-top-color:var(--tl-season-edge)}
+/* Festive accents are pinned inside an existing hero background, no new node. */
+html[data-tl-theme-spring-festival] .hero{
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='140' viewBox='0 0 220 140'%3E%3Cg fill='none' stroke='%23b87b55' stroke-width='1.5' stroke-linecap='round' opacity='.35'%3E%3Cpath d='M175 19v32m-16-16h32m-27-11 22 22m0-22-22 22M113 79v22m-11-11h22m-19-8 16 16m0-16-16 16'/%3E%3C/g%3E%3Cg fill='%23cc6b76' opacity='.38'%3E%3Cpath d='m203 68 3 7 7 3-7 3-3 7-3-7-7-3 7-3z'/%3E%3Ccircle cx='150' cy='68' r='2.3'/%3E%3Ccircle cx='188' cy='104' r='2'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(ellipse 25rem 16rem at top right,var(--tl-season-b),transparent 80%);
+ background-repeat:no-repeat;background-size:220px 140px,100% 100%;background-position:top right,center;
+}
+html[data-tl-theme-lantern-festival] .hero{
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='140' viewBox='0 0 220 140'%3E%3Cg fill='none' stroke='%23b66a5d' opacity='.35' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M177 0v16m0 57v14m-6-5 6 5 6-5'/%3E%3Crect x='157' y='17' width='40' height='55' rx='19'/%3E%3Cellipse cx='177' cy='44.5' rx='10' ry='27'/%3E%3Cpath d='M162 18h30m-30 53h30M120 3v11m0 36v9'/%3E%3Crect x='107' y='14' width='26' height='36' rx='12'/%3E%3C/g%3E%3Ccircle cx='203' cy='19' r='5' fill='%23c9a16c' opacity='.35'/%3E%3Ccircle cx='145' cy='102' r='3' fill='%23c9a16c' opacity='.5'/%3E%3C/svg%3E"),radial-gradient(ellipse 25rem 16rem at top right,var(--tl-season-b),transparent 80%);
+ background-repeat:no-repeat;background-size:220px 140px,100% 100%;background-position:top right,center;
+}
+@media(max-width:720px){
+ html:is([data-tl-theme-spring-festival],[data-tl-theme-lantern-festival]) .hero{background-size:110px 70px,100% 100%}
+}
+@media(prefers-reduced-motion:no-preference){
+ html:is([data-tl-theme-spring-festival],[data-tl-theme-lantern-festival]) .brand .brandmark{animation:tl-local-festival-glow 8s ease-in-out infinite}
+ @keyframes tl-local-festival-glow{0%,100%{filter:drop-shadow(0 0 0 transparent)}50%{filter:drop-shadow(0 0 4px var(--tl-season-glow))}}
+}

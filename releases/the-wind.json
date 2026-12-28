@@ -85,14 +85,33 @@
       "routeId": "e2fdb3314d0f82b38fdc9",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bd/31/b0/bd31b0fa-03c0-d361-9547-2ae1e976a9b5/888272120233_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bd/31/b0/bd31b0fa-03c0-d361-9547-2ae1e976a9b5/888272120233_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1698110025",
-        "w": 100,
-        "h": 100,
-        "title": "Summer vacation"
+        "w": 600,
+        "h": 600,
+        "title": "Summer vacation",
+        "sha256": "6dfb9f17a73da02ceee1aa38067628cfdcce36ac638cb768f519394818c8d354",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6dfb9f17a73da02ceee1aa38067628cfdcce36ac638cb768f519394818c8d354",
+          "verdict": "clear",
+          "reason": "黑板粉笔笔画的擦痕和细线清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/summer-vacation-single/1698110025?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/summer-vacation-single/1698110025?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bd/31/b0/bd31b0fa-03c0-d361-9547-2ae1e976a9b5/888272120233_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1698110025",
+          "w": 100,
+          "h": 100,
+          "title": "Summer vacation"
+        }
+      ]
     },
     {
       "title": "Ready : 여름방학",

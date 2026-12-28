@@ -130,7 +130,15 @@
         "w": 640,
         "h": 640,
         "title": "WISH",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "8ca714684a4672d7af8c98ae319c30932a932927b05d154a12dee54a1c08b23d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8ca714684a4672d7af8c98ae319c30932a932927b05d154a12dee54a1c08b23d",
+          "verdict": "clear",
+          "reason": "甜点微颗粒、手部指甲与饰珠细节可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://open.spotify.com/album/0BY5GFkY77dWu3AjengDay"
@@ -1687,14 +1695,33 @@
       "routeId": "eaa1de7a4993c8f79af05",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/72/cc/b672ccea-a2c3-c377-fb75-ac4ad43aafc1/albumcover_green_4000.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/72/cc/b672ccea-a2c3-c377-fb75-ac4ad43aafc1/albumcover_green_4000.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/re-works-2-single/6818066370?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "RE:WORKS 2"
+        "w": 600,
+        "h": 600,
+        "title": "RE:WORKS 2",
+        "sha256": "97eb3cd34624240219fab12fdd77171a983866b71cde7191da53e817fdd0a44b",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "97eb3cd34624240219fab12fdd77171a983866b71cde7191da53e817fdd0a44b",
+          "verdict": "clear",
+          "reason": "蜡笔画纸纹、发丝笔和眼睛线条清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/re-works-2-single/6818066370?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/re-works-2-single/6818066370?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/72/cc/b672ccea-a2c3-c377-fb75-ac4ad43aafc1/albumcover_green_4000.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/re-works-2-single/6818066370?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "RE:WORKS 2"
+        }
+      ]
     },
     {
       "title": "K-POP ScreaM 3",
@@ -1738,6 +1765,322 @@
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/k-pop-scream-3-single/6771280871?uo=4"
+    },
+    {
+      "title": "WISHFUL（日本实体CD版）",
+      "date": "2024-12-25",
+      "type": "album",
+      "typeSource": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+      "source": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+      "credit": "NCT WISH",
+      "full": true,
+      "catalogCount": 13,
+      "catalogCountSource": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+      "editionNote": "NCT WISH首张日本专辑实体版，发行方明确按13首同顺序收录；2024-11-27数字版保留独立记录。同CD音频曲序合一，不冒充不同音频；实际官方图源403，封面缺口留待后续。",
+      "tracks": [
+        {
+          "title": "Wishful Winter",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "routeId": "tfd361e917b3b6b80de6e"
+        },
+        {
+          "title": "WISH (Japanese Ver.)",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+            "note": "官方发行曲名明确日语版本。"
+          },
+          "routeId": "t166faa52f611a7a5af67"
+        },
+        {
+          "title": "Songbird (Japanese Ver.)",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 3,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+            "note": "官方发行曲名明确日语版本。"
+          },
+          "routeId": "t38a01af150f9c3440477"
+        },
+        {
+          "title": "FAR AWAY",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 4,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "routeId": "t011efab9e5f1efd17f3b"
+        },
+        {
+          "title": "We Go!",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 5,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "routeId": "ta0cbb368843ece7166ec"
+        },
+        {
+          "title": "Touchdown",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 6,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "routeId": "t0cf346d4fbd068af08df"
+        },
+        {
+          "title": "Hands Up",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 7,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "routeId": "t0e0a04626acf35e94492"
+        },
+        {
+          "title": "Sail Away (Japanese Ver.)",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 8,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+            "note": "官方发行曲名明确日语版本。"
+          },
+          "routeId": "tc00d49749947d12890a7"
+        },
+        {
+          "title": "CHOO CHOO",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 9,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "routeId": "td9a553b6e7b36980e4d1"
+        },
+        {
+          "title": "NASA",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 10,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "routeId": "td6bfe551ef1c29455a74"
+        },
+        {
+          "title": "P.O.V",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 11,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "routeId": "t0bb636275281b7132106"
+        },
+        {
+          "title": "Tears Are Falling (Japanese Ver.)",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 12,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+            "note": "官方发行曲名明确日语版本。"
+          },
+          "routeId": "t29bd61d0aaccab253894"
+        },
+        {
+          "title": "Our Adventures",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 13,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1020578",
+          "routeId": "tf230946414ef5be40edc"
+        }
+      ],
+      "routeId": "e04cf4bf0b6e71eec3a6a"
+    },
+    {
+      "title": "YO-I-DON! / BOY MEETS GIRL（日本实体CD版）",
+      "date": "2026-07-15",
+      "type": "single-album",
+      "typeSource": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+      "source": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+      "credit": "NCT WISH",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+      "editionNote": "日本双A面实体单曲，全部八种封面同曲序，数字版2026-07-13保留独立记录。BOY MEETS GIRL为TRF原作改编。同CD音频曲序合一，不冒充不同音频；实际官方图源403，封面缺口留待后续。",
+      "tracks": [
+        {
+          "title": "YO-I-DON!",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+            "note": "日本官方发行方明确双A面单曲。"
+          },
+          "routeId": "tf565e16189ed642e54d6"
+        },
+        {
+          "title": "BOY MEETS GIRL",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+          "trackSourceEvidence": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+          "trackRole": {
+            "code": "co-title",
+            "source": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+            "note": "日本官方发行方明确双A面单曲。"
+          },
+          "version": "remake",
+          "originalArtist": "TRF",
+          "originalTitle": "BOY MEETS GIRL",
+          "versionSource": "https://www.nct-jp.net/discography/detail.php?id=1021607",
+          "versionNote": "日本官方发行方明确为TRF原曲的重新演绎。",
+          "routeId": "te72358ad08fb7c154f8b"
+        }
+      ],
+      "routeId": "e54f2823d614810c5ae47"
+    },
+    {
+      "title": "WISH（日本实体CD版）",
+      "date": "2024-02-28",
+      "type": "single-album",
+      "typeSource": "https://nct-jp.net/discography/package_detail.php?id=1036228",
+      "source": "https://nct-jp.net/discography/package_detail.php?id=1036228",
+      "alternateSources": [
+        "https://nct-jp.net/en/news/detail.php?id=1113862"
+      ],
+      "credit": "NCT WISH",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://nct-jp.net/en/news/detail.php?id=1113862",
+      "editionNote": "日本出道实体版，两首日语录音而非四首日韩语合集数字版；七种包装共同曲序，不重复母版。",
+      "tracks": [
+        {
+          "title": "WISH (Japanese ver.)",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 1,
+          "url": "https://nct-jp.net/discography/package_detail.php?id=1036228",
+          "trackSourceEvidence": "https://nct-jp.net/en/news/detail.php?id=1113862",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://nct-jp.net/en/news/detail.php?id=1113862",
+            "note": "官方标题明确日语版本。"
+          },
+          "routeId": "tfce2075c39d75c7c21fd"
+        },
+        {
+          "title": "Sail Away (Japanese ver.)",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 2,
+          "url": "https://nct-jp.net/discography/package_detail.php?id=1036228",
+          "trackSourceEvidence": "https://nct-jp.net/en/news/detail.php?id=1113862",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://nct-jp.net/en/news/detail.php?id=1113862",
+            "note": "官方标题明确日语版本。"
+          },
+          "routeId": "te8c276607cfe5f773384"
+        }
+      ],
+      "routeId": "e0fab804b00bad5468fab"
+    },
+    {
+      "title": "Songbird（日本实体CD版）",
+      "date": "2024-06-26",
+      "type": "single-album",
+      "typeSource": "https://nct-jp.net/discography/package_detail.php?id=1036557",
+      "source": "https://nct-jp.net/discography/package_detail.php?id=1036557",
+      "alternateSources": [
+        "https://nct-jp.net/news/detail.php?id=1116995"
+      ],
+      "credit": "NCT WISH",
+      "full": true,
+      "catalogCount": 2,
+      "catalogCountSource": "https://nct-jp.net/news/detail.php?id=1116995",
+      "editionNote": "日本第二张实体单曲，两首日语录音、发行日期晚于数字版一天；七种包装共同曲序，不重复母版。",
+      "tracks": [
+        {
+          "title": "Songbird (Japanese Ver.)",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 1,
+          "url": "https://nct-jp.net/discography/package_detail.php?id=1036557",
+          "trackSourceEvidence": "https://nct-jp.net/news/detail.php?id=1116995",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://nct-jp.net/news/detail.php?id=1116995",
+            "note": "官方标题明确日语版本。"
+          },
+          "routeId": "te9d6df3a53f42dd6e5bd"
+        },
+        {
+          "title": "Tears Are Falling (Japanese Ver.)",
+          "credit": "NCT WISH",
+          "disc": 1,
+          "number": 2,
+          "url": "https://nct-jp.net/discography/package_detail.php?id=1036557",
+          "trackSourceEvidence": "https://nct-jp.net/news/detail.php?id=1116995",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://nct-jp.net/news/detail.php?id=1116995",
+            "note": "官方标题明确日语版本。"
+          },
+          "routeId": "ta65990c36a6f944c0995"
+        }
+      ],
+      "routeId": "ec833d658ccfb22cb6b43"
     }
   ],
   "routeHistory": [

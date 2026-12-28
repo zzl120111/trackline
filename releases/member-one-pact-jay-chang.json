@@ -616,14 +616,34 @@
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1856078579&entity=song&country=us&limit=200",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/10/b5/3910b556-fd44-60c4-097b-e06e26934832/5026854286235.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/10/b5/3910b556-fd44-60c4-097b-e06e26934832/5026854286235.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/runaway-single/1856078579",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Runaway - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sha256": "0b108df4c53e5e758bc2563536a4455e4fe1521c68e24bfc4e65d99220e66b4e",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0b108df4c53e5e758bc2563536a4455e4fe1521c68e24bfc4e65d99220e66b4e",
+          "verdict": "clear",
+          "reason": "面部发丝、耳饰、衣领细线清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
-      "routeId": "e0f1b26dd110aeb10dde8"
+      "routeId": "e0f1b26dd110aeb10dde8",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/10/b5/3910b556-fd44-60c4-097b-e06e26934832/5026854286235.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/runaway-single/1856078579",
+          "w": 100,
+          "h": 100,
+          "title": "Runaway - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "FEEL - Single",
@@ -743,8 +763,16 @@
           "credit": "RAPH4EL feat. Jay Chang",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/be-my-gf-feat-jay-chang/6807877341",
-          "routeId": "t28334f9d259c7351a572"
+          "url": "https://music.apple.com/us/album/be-my-gf-feat-jay-chang/6807877341?i=6807877884&uo=4",
+          "routeId": "t28334f9d259c7351a572",
+          "previousTrackUrl": "https://music.apple.com/us/album/be-my-gf-feat-jay-chang/6807877341",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/its-4-ep/6807877341",
+            "sourceTrackTitle": "(BE MY GF) [feat. Jay Chang]",
+            "sourceCredit": "RAPH4EL",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          }
         }
       ],
       "additionalSource": "https://music.bugs.co.kr/artist/80348103",

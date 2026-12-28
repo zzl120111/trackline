@@ -413,7 +413,15 @@
         "w": 640,
         "h": 640,
         "title": "Don't Go Insane",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。旧图实际300×300；封面一致性MAE 0.39，原图对旧图放大残差6.32。"
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。旧图实际300×300；封面一致性MAE 0.39，原图对旧图放大残差6.32。",
+        "sha256": "0c2e190425c31c1f2c7f947bb964b76fd7569ad5b9809107e581a74e07c5443e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0c2e190425c31c1f2c7f947bb964b76fd7569ad5b9809107e581a74e07c5443e",
+          "verdict": "clear",
+          "reason": "撕纸细边、手写字笔画及原艺术颗粒可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "routeId": "e2d7a2a6d8cd81d4fdba2",
       "catalogCount": 1,
@@ -514,7 +522,15 @@
         "w": 640,
         "h": 640,
         "title": "So I Danced",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。旧图实际300×300；封面一致性MAE 0.50，原图对旧图放大残差11.06。"
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。旧图实际300×300；封面一致性MAE 0.50，原图对旧图放大残差11.06。",
+        "sha256": "6abceff076f920a7842d8f1b10df8dba18047567b724616c616ad28b43aec5d8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6abceff076f920a7842d8f1b10df8dba18047567b724616c616ad28b43aec5d8",
+          "verdict": "clear",
+          "reason": "原艺术印刷网点、拼贴裁切与花纹结构清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "routeId": "ef296dc70d63fbd267d57",
       "catalogCount": 1,
@@ -814,15 +830,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/66/e7/a766e76b-58ef-49da-4098-bae2e4f4374d/820233563192.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/66/e7/a766e76b-58ef-49da-4098-bae2e4f4374d/820233563192.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/mood-remix-version-single/6775720943",
-        "w": 100,
-        "h": 100,
-        "title": "Mood (Remix Version)"
+        "w": 600,
+        "h": 600,
+        "title": "Mood (Remix Version)",
+        "sha256": "3fa706a33b5173d4333e11afe4e405d156a5a301d29e046010c7a7b5f9155ade",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3fa706a33b5173d4333e11afe4e405d156a5a301d29e046010c7a7b5f9155ade",
+          "verdict": "clear",
+          "reason": "虹膜、发丝、眼部皮肤微纹清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "routeId": "e8f527cf5ef617618f079",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/mood-remix-version-single/6775720943?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/mood-remix-version-single/6775720943?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/66/e7/a766e76b-58ef-49da-4098-bae2e4f4374d/820233563192.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/mood-remix-version-single/6775720943",
+          "w": 100,
+          "h": 100,
+          "title": "Mood (Remix Version)"
+        }
+      ]
     },
     {
       "title": "Flex x Cop 2, Pt. 1 (Original Soundtrack)",
@@ -864,15 +899,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/ef/77/caef7781-aa97-a0cf-ec00-dd433a143b2c/888272185966.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/ef/77/caef7781-aa97-a0cf-ec00-dd433a143b2c/888272185966.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/flex-x-cop-2-pt-1-original-soundtrack-single/6797756369",
-        "w": 100,
-        "h": 100,
-        "title": "Flex x Cop 2, Pt. 1 (Original Soundtrack)"
+        "w": 600,
+        "h": 600,
+        "title": "Flex x Cop 2, Pt. 1 (Original Soundtrack)",
+        "sha256": "5b3f38d79281e283d045bacfe950fd059222c76a5c1d1281bb513451250a9499",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5b3f38d79281e283d045bacfe950fd059222c76a5c1d1281bb513451250a9499",
+          "verdict": "clear",
+          "reason": "服装缝线、玻璃杯轮廓、人物发丝及勋章图形清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "routeId": "ed038fc9189eaef888a0d",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/flex-x-cop-2-pt-1-original-soundtrack-single/6797756369?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/flex-x-cop-2-pt-1-original-soundtrack-single/6797756369?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/ef/77/caef7781-aa97-a0cf-ec00-dd433a143b2c/888272185966.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/flex-x-cop-2-pt-1-original-soundtrack-single/6797756369",
+          "w": 100,
+          "h": 100,
+          "title": "Flex x Cop 2, Pt. 1 (Original Soundtrack)"
+        }
+      ]
     },
     {
       "title": "Prankstar",

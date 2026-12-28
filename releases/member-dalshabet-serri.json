@@ -364,13 +364,32 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7e/31/58/7e3158e5-2b25-0f76-8b62-65b9c3317727/8809764904553.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7e/31/58/7e3158e5-2b25-0f76-8b62-65b9c3317727/8809764904553.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1531426565",
-        "w": 100,
-        "h": 100,
-        "title": "Come Closer - Single"
+        "w": 600,
+        "h": 600,
+        "title": "Come Closer - Single",
+        "sha256": "9ae9f7f6c5daf9b5ca13ce86b5f91651c8a02a6de47f77c033515d5d626f0d89",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9ae9f7f6c5daf9b5ca13ce86b5f91651c8a02a6de47f77c033515d5d626f0d89",
+          "verdict": "clear",
+          "reason": "花瓣叶脉、针织衣领及人物轮廓可辨",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
-      "routeId": "e48a38e43e0cc56d060a4"
+      "routeId": "e48a38e43e0cc56d060a4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7e/31/58/7e3158e5-2b25-0f76-8b62-65b9c3317727/8809764904553.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1531426565",
+          "w": 100,
+          "h": 100,
+          "title": "Come Closer - Single"
+        }
+      ]
     },
     {
       "title": "When you call me - Single",
@@ -648,13 +667,33 @@
       "routeId": "e0c5adcc0c4a85ef35789",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/2b/83/e42b8362-3cf2-5267-7c71-3b543a2d8168/8800280906939.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/2b/83/e42b8362-3cf2-5267-7c71-3b543a2d8168/8800280906939.jpg/600x600bb.jpg",
         "title": "SbyMe",
         "source": "https://music.apple.com/us/album/1786533540",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "sha256": "86908f6b401a7108ee1b0fb1c88ac1e98b161b535d495926491f3ce49cb9d2b6",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "86908f6b401a7108ee1b0fb1c88ac1e98b161b535d495926491f3ce49cb9d2b6",
+          "verdict": "clear",
+          "reason": "眼睫、细发丝、蕾丝与水晶饰点细节可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/2b/83/e42b8362-3cf2-5267-7c71-3b543a2d8168/8800280906939.jpg/100x100bb.jpg",
+          "title": "SbyMe",
+          "source": "https://music.apple.com/us/album/1786533540",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "RiRi Mini Album - RUSH(YES YES, CALL IT LOVE)",

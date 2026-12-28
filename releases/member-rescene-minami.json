@@ -91,11 +91,36 @@
           "credit": "Loco (feat. MINAMI of RESCENE)",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/tata-feat-minami-of-rescene-single/6821782173",
-          "routeId": "ta7ab42f43f50472e7fb1"
+          "url": "https://music.apple.com/us/album/tata-feat-minami-of-rescene/6821782173?i=6821782174&uo=4",
+          "routeId": "ta7ab42f43f50472e7fb1",
+          "previousTrackUrl": "https://music.apple.com/us/album/tata-feat-minami-of-rescene-single/6821782173",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/tata-feat-minami-of-rescene-single/6821782173",
+            "sourceTrackTitle": "TATA (feat. MINAMI of RESCENE)",
+            "sourceCredit": "Loco",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          }
         }
       ],
-      "routeId": "e86640133d6d3804b4aeb"
+      "routeId": "e86640133d6d3804b4aeb",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/eb/8f/02eb8fe4-5035-4871-8648-d66a8551c840/8800388626555_cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/tata-feat-minami-of-rescene-single/6821782173",
+        "title": "TATA (feat. MINAMI of RESCENE)",
+        "w": 600,
+        "h": 600,
+        "sha256": "9a1d03370494f73e4cc93a3646fe68a2811b00011817f49c0b0ac467fe7d77d3",
+        "method": "Apple官方固定发行ID日期2026-10-15、总曲数1、完整曲序一致；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9a1d03370494f73e4cc93a3646fe68a2811b00011817f49c0b0ac467fe7d77d3",
+          "verdict": "clear",
+          "reason": "原像素风设计中几何块边缘与微小图形清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

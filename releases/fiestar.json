@@ -129,15 +129,34 @@
       "routeId": "ee75c5fbb3b5942d07f1f",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4b/9f/b1/4b9fb15e-6c2e-8841-6506-48a0e903fd3c/KM0001718-_FIESTAR_-0824_0831.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4b/9f/b1/4b9fb15e-6c2e-8841-6506-48a0e903fd3c/KM0001718-_FIESTAR_-0824_0831.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/557787992",
         "title": "Vista",
-        "w": 100,
-        "h": 75,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "w": 600,
+        "h": 450,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "sha256": "81fa3e18b1ff3636afb86ca20e1cb06f848466293b2aa6004a01f2b0efb55e0d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "81fa3e18b1ff3636afb86ca20e1cb06f848466293b2aa6004a01f2b0efb55e0d",
+          "verdict": "clear",
+          "reason": "人物发丝、服装纹样、色彩几何边界可辨",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/vista-single/557787992?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/vista-single/557787992?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4b/9f/b1/4b9fb15e-6c2e-8841-6506-48a0e903fd3c/KM0001718-_FIESTAR_-0824_0831.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/557787992",
+          "title": "Vista",
+          "w": 100,
+          "h": 75,
+          "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        }
+      ]
     },
     {
       "title": "We Don't Stop",
@@ -191,8 +210,16 @@
           "credit": "FIESTAR, Eric Benét",
           "disc": 1,
           "number": 1,
-          "url": "https://music.apple.com/us/album/whoo-with-eric-benet-single/693968741",
-          "routeId": "tc5aeac18d3bf3a18493a"
+          "url": "https://music.apple.com/us/album/whoo-with-eric-benet/693968741?i=693968915&uo=4",
+          "routeId": "tc5aeac18d3bf3a18493a",
+          "previousTrackUrl": "https://music.apple.com/us/album/whoo-with-eric-benet-single/693968741",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/whoo-with-eric-benet-single/693968741",
+            "sourceTrackTitle": "Whoo! (with Eric Benet)",
+            "sourceCredit": "FIESTAR",
+            "note": "Apple公开Lookup实际HTTP200，同源集合ID、发行日期、原音频数量、碟/曲位、题名及原主表演署名一一对应，客席/双语原题名保留；不改原数据，仅补录音直达。"
+          }
         }
       ],
       "routeId": "e4b5cc215b8e6c7c0a329",
@@ -528,7 +555,15 @@
         "w": 640,
         "h": 640,
         "title": "BLACK LABEL",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "fcd6fb6f7564f7966d3c8e0c72c3d624437f83717b580b421f83510f13bc417c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fcd6fb6f7564f7966d3c8e0c72c3d624437f83717b580b421f83510f13bc417c",
+          "verdict": "clear",
+          "reason": "人像发丝、网状衣物及标题边缘清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/black-label-ep/973327199"

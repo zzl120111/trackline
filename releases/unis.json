@@ -752,14 +752,33 @@
       "routeId": "e65d9c509b5bbabdcfe45",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/94/97/2094979b-0745-2ff1-d905-2eeaa13f1995/PA00210250_0_238571_jacket.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/94/97/2094979b-0745-2ff1-d905-2eeaa13f1995/PA00210250_0_238571_jacket.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/mwah-en-version-single/1868897976?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Mwah... (En Version)"
+        "w": 600,
+        "h": 600,
+        "title": "Mwah... (En Version)",
+        "sha256": "899281af953937a2b64a48ef31e596cf2b0ab3d1c48e675cab643a82936e51ed",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "899281af953937a2b64a48ef31e596cf2b0ab3d1c48e675cab643a82936e51ed",
+          "verdict": "clear",
+          "reason": "人像发丝、帽子绒毛及衣服饰边清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/mwah-en-version-single/1868897976?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/mwah-en-version-single/1868897976?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/94/97/2094979b-0745-2ff1-d905-2eeaa13f1995/PA00210250_0_238571_jacket.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/mwah-en-version-single/1868897976?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Mwah... (En Version)"
+        }
+      ]
     },
     {
       "title": "Shaking My Head",

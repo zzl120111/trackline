@@ -3160,14 +3160,33 @@
       "routeId": "e158b9bd9a9f6880d0f08",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/f5/4a/9df54a8f-713d-cc4f-0862-d8e79fc84a1c/4547366848281.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/f5/4a/9df54a8f-713d-cc4f-0862-d8e79fc84a1c/4547366848281.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/dna-single/6803078543?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "DNA"
+        "w": 600,
+        "h": 600,
+        "title": "DNA",
+        "sha256": "06f1787fdfd441ce87c1da074a1e9eec654ea40cb2f3b0c69fd580a77dd44fd7",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "06f1787fdfd441ce87c1da074a1e9eec654ea40cb2f3b0c69fd580a77dd44fd7",
+          "verdict": "clear",
+          "reason": "团员发丝、衣饰细节与舞台光线轮廓清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/dna-single/6803078543?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/dna-single/6803078543?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/f5/4a/9df54a8f-713d-cc4f-0862-d8e79fc84a1c/4547366848281.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dna-single/6803078543?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "DNA"
+        }
+      ]
     },
     {
       "title": "トキメティック",

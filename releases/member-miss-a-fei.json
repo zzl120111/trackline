@@ -233,14 +233,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/da/22/b1/da22b1e4-58f3-6772-2ddf-d293489222f7/9555150725606.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/da/22/b1/da22b1e4-58f3-6772-2ddf-d293489222f7/9555150725606.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1445144488",
         "title": "Hello (feat. Jackson Wang)",
-        "w": 100,
-        "h": 100,
-        "method": "Apple原始封面文件解码，非截图；浏览器临时缓存。"
+        "w": 600,
+        "h": 600,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "sha256": "08294c0689c2a0df42ef06986e36d0e17b09043c8a49a1f4eadbcc67964ccd90",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "08294c0689c2a0df42ef06986e36d0e17b09043c8a49a1f4eadbcc67964ccd90",
+          "verdict": "clear",
+          "reason": "金链及耳饰细部、服装褶线、字形边界清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
-      "routeId": "e8ad812bc282c02639c7a"
+      "routeId": "e8ad812bc282c02639c7a",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/da/22/b1/da22b1e4-58f3-6772-2ddf-d293489222f7/9555150725606.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1445144488",
+          "title": "Hello (feat. Jackson Wang)",
+          "w": 100,
+          "h": 100,
+          "method": "Apple原始封面文件解码，非截图；浏览器临时缓存。"
+        }
+      ]
     },
     {
       "title": "Stalker窺探者",
@@ -526,13 +545,33 @@
       "routeId": "e2288671df1a2b5f60ae3",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/54/e2/7f/54e27f8a-d4a8-817e-2987-930ab2e0f7fc/cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/54/e2/7f/54e27f8a-d4a8-817e-2987-930ab2e0f7fc/cover.jpg/600x600bb.jpg",
         "title": "TAKE A POSE",
         "source": "https://music.apple.com/us/album/1725269404",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "sha256": "5d38c9c1b1183e89248c669bf048ff89674266c4631cf60a23ec0f18217f51cc",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5d38c9c1b1183e89248c669bf048ff89674266c4631cf60a23ec0f18217f51cc",
+          "verdict": "clear",
+          "reason": "主体服装及珠链、金属字边清楚，背景运动模糊有意",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/54/e2/7f/54e27f8a-d4a8-817e-2987-930ab2e0f7fc/cover.jpg/100x100bb.jpg",
+          "title": "TAKE A POSE",
+          "source": "https://music.apple.com/us/album/1725269404",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "天赐的声音第五季 第12期 (Live)",

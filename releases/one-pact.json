@@ -432,15 +432,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/c5/70/cfc5701c-1cd1-3268-899c-3892723fc3fb/5021732743701.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/c5/70/cfc5701c-1cd1-3268-899c-3892723fc3fb/5021732743701.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/until-now-korean-version-single/1801662233",
-        "w": 100,
-        "h": 100,
-        "title": "Until now (Korean Version)"
+        "w": 600,
+        "h": 600,
+        "title": "Until now (Korean Version)",
+        "sha256": "7c7c7b344bb2ced1582edc000dbe96d0f10ed14e43c313621b90d00c11526556",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7c7c7b344bb2ced1582edc000dbe96d0f10ed14e43c313621b90d00c11526556",
+          "verdict": "clear",
+          "reason": "电话按键小字图形、光影边界可辨",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "routeId": "e5f1326222d1ff786dda1",
       "catalogCount": 1,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1801662233&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1801662233&entity=song&country=us&limit=200",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/c5/70/cfc5701c-1cd1-3268-899c-3892723fc3fb/5021732743701.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/until-now-korean-version-single/1801662233",
+          "w": 100,
+          "h": 100,
+          "title": "Until now (Korean Version)"
+        }
+      ]
     },
     {
       "title": "ONE PACK",
@@ -745,15 +764,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/17/13/4b17131f-329d-667b-dd5e-40a397685ed7/1200220622696.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/17/13/4b17131f-329d-667b-dd5e-40a397685ed7/1200220622696.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/our-season-single/6845311082",
-        "w": 100,
-        "h": 100,
-        "title": "OUR SEASON"
+        "w": 600,
+        "h": 600,
+        "title": "OUR SEASON",
+        "sha256": "d2f048862b657843d45784fbb4fe922d5f20a8b1218873e038d9c1602fe1662d",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d2f048862b657843d45784fbb4fe922d5f20a8b1218873e038d9c1602fe1662d",
+          "verdict": "clear",
+          "reason": "水滴、玻璃细纹和手写笔画边界清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "routeId": "ede0ae513504e80b5bf0b",
       "catalogCount": 2,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=6845311082&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=6845311082&entity=song&country=us&limit=200",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/17/13/4b17131f-329d-667b-dd5e-40a397685ed7/1200220622696.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/our-season-single/6845311082",
+          "w": 100,
+          "h": 100,
+          "title": "OUR SEASON"
+        }
+      ]
     }
   ],
   "routeHistory": [

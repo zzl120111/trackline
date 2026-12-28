@@ -590,7 +590,15 @@
         "w": 640,
         "h": 640,
         "title": "My First Kick",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "309a70ffdc0b46ab70d9f64765e19bca837b678435fc358b03799e990c266443",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "309a70ffdc0b46ab70d9f64765e19bca837b678435fc358b03799e990c266443",
+          "verdict": "clear",
+          "reason": "手绘涂鸦字形、纸面颗粒和笔线清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       }
     },
     {
@@ -746,7 +754,15 @@
         "title": "From KickFlip, To WeFlip",
         "w": 640,
         "h": 640,
-        "note": "独立Spotify版次：艺人、完整母版曲位及日期匹配，官方封面解码；原Apple发行来源保留。"
+        "note": "独立Spotify版次：艺人、完整母版曲位及日期匹配，官方封面解码；原Apple发行来源保留。",
+        "sha256": "8a8174a591feb9dee4b6e56d01b17c7439f18213ce3ab96f39910a6fe1e09287",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8a8174a591feb9dee4b6e56d01b17c7439f18213ce3ab96f39910a6fe1e09287",
+          "verdict": "clear",
+          "reason": "纸张纹理、蓝色印刷笔画和横格线结构清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/from-kickflip-to-weflip-single/1867426650?uo=4"
@@ -866,14 +882,33 @@
       "routeId": "ef00409d857983ff470fd",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/c1/17/0dc11741-f027-236c-5e8f-8a2a4f610c18/8809928959993_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/c1/17/0dc11741-f027-236c-5e8f-8a2a4f610c18/8809928959993_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/kick-off-the-wall-midnight-drift-remix-single/6828240700?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Kick Off The Wall (Midnight Drift Remix)"
+        "w": 600,
+        "h": 600,
+        "title": "Kick Off The Wall (Midnight Drift Remix)",
+        "sha256": "c58b5261bb6ef58ae09752abfc1c45f205a2f1b867afa06375868e8fb40b6b7d",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c58b5261bb6ef58ae09752abfc1c45f205a2f1b867afa06375868e8fb40b6b7d",
+          "verdict": "clear",
+          "reason": "涂鸦黑线、细网格、图形轮廓清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/kick-off-the-wall-midnight-drift-remix-single/6828240700?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/kick-off-the-wall-midnight-drift-remix-single/6828240700?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/c1/17/0dc11741-f027-236c-5e8f-8a2a4f610c18/8809928959993_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/kick-off-the-wall-midnight-drift-remix-single/6828240700?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Kick Off The Wall (Midnight Drift Remix)"
+        }
+      ]
     },
     {
       "title": "Kick Off The Wall (Twilight Glitch Remix)",
@@ -901,14 +936,33 @@
       "routeId": "e4ee5eccaa1de7db11b19",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/3d/4e/603d4e13-dba3-121f-6fcb-58defa51292f/8809928959894_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/3d/4e/603d4e13-dba3-121f-6fcb-58defa51292f/8809928959894_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/kick-off-the-wall-twilight-glitch-remix-single/6837326779?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Kick Off The Wall (Twilight Glitch Remix)"
+        "w": 600,
+        "h": 600,
+        "title": "Kick Off The Wall (Twilight Glitch Remix)",
+        "sha256": "fa6e2583af4028347e0bb0e6c946be08e7212ab3c90854cdbb503ff8621e9d13",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fa6e2583af4028347e0bb0e6c946be08e7212ab3c90854cdbb503ff8621e9d13",
+          "verdict": "clear",
+          "reason": "漫画线条、细小网格与星形边界清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/kick-off-the-wall-twilight-glitch-remix-single/6837326779?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/kick-off-the-wall-twilight-glitch-remix-single/6837326779?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/3d/4e/603d4e13-dba3-121f-6fcb-58defa51292f/8809928959894_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/kick-off-the-wall-twilight-glitch-remix-single/6837326779?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Kick Off The Wall (Twilight Glitch Remix)"
+        }
+      ]
     },
     {
       "title": "Everyday, Everynight (Youth of Revelation X KickFlip) (Original Webtoon Soundtrack)",

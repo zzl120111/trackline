@@ -75,7 +75,14 @@
         "w": 640,
         "h": 640,
         "sha256": "73408dd291b9c4ceb6a4a72605c203f0dd9fb885b57f6d268db98d9a00409c25",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "73408dd291b9c4ceb6a4a72605c203f0dd9fb885b57f6d268db98d9a00409c25",
+          "verdict": "clear",
+          "reason": "字形边缘、黑红印刷颗粒和拼贴边界清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
       "routeId": "e99e07cb655a47f6b043f",
       "alternateSources": [
@@ -131,14 +138,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/b1/13/4cb11326-0952-836b-6fc4-47738882859a/cover_KM0020161_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/b1/13/4cb11326-0952-836b-6fc4-47738882859a/cover_KM0020161_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/kr/album/rainy-day-2024-remake-ver-single/1757391216?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Rainy day (2024 Remake ver.)",
-        "note": "实际解码原版封面，仅浏览器展示缓存"
+        "note": "实际解码原版封面，仅浏览器展示缓存",
+        "sha256": "cdc463d166fcc377cdd0f82fa23e01663a0a99ddce3fd35d677fe03ada38be85",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cdc463d166fcc377cdd0f82fa23e01663a0a99ddce3fd35d677fe03ada38be85",
+          "verdict": "clear",
+          "reason": "电子屏字体、按键及设备细磨纹清楚",
+          "checkedAt": "2026-12-28T20:22:24+08:00"
+        }
       },
-      "routeId": "ebd4808d826b9c587ab8c"
+      "routeId": "ebd4808d826b9c587ab8c",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/b1/13/4cb11326-0952-836b-6fc4-47738882859a/cover_KM0020161_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/kr/album/rainy-day-2024-remake-ver-single/1757391216?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Rainy day (2024 Remake ver.)",
+          "note": "实际解码原版封面，仅浏览器展示缓存"
+        }
+      ]
     },
     {
       "title": "NOWHERE",
@@ -716,14 +743,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/77/ea/2377eafd-76dc-82db-4d95-f72ec8035208/cover_KM0024578_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/77/ea/2377eafd-76dc-82db-4d95-f72ec8035208/cover_KM0024578_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/kr/album/us-single/1896235407?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Us",
-        "note": "实际解码原版封面，仅浏览器展示缓存"
+        "note": "实际解码原版封面，仅浏览器展示缓存",
+        "sha256": "c01cbddb6379ccf56f4de985e1cf38e6462b472f7ddae2435336a3e042dcb1ec",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；公开原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c01cbddb6379ccf56f4de985e1cf38e6462b472f7ddae2435336a3e042dcb1ec",
+          "verdict": "clear",
+          "reason": "气球反光边缘、人物发丝与衣物细节清楚",
+          "checkedAt": "2026-12-28T20:18:16+08:00"
+        }
       },
-      "routeId": "ebfafbe3d380fcfdcb4ab"
+      "routeId": "ebfafbe3d380fcfdcb4ab",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/77/ea/2377eafd-76dc-82db-4d95-f72ec8035208/cover_KM0024578_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/kr/album/us-single/1896235407?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Us",
+          "note": "实际解码原版封面，仅浏览器展示缓存"
+        }
+      ]
     },
     {
       "title": "드라마 '공감세포' Original Soundtrack Part.2",
