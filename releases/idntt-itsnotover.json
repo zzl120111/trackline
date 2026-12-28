@@ -111,16 +111,27 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/38/14/4d3814d6-3e8e-02a2-0f2d-4c1c7730044a/885288253924.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/38/14/4d3814d6-3e8e-02a2-0f2d-4c1c7730044a/885288253924.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/deep-dream-single/6799845775?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Deep Dream"
+        "w": 600,
+        "h": 600,
+        "title": "Deep Dream",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/deep-dream-single/6799845775?uo=4",
       "participationSource": "https://music.bugs.co.kr/album/4153432",
-      "routeId": "ec92a348b9839d284ed67"
+      "routeId": "ec92a348b9839d284ed67",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/38/14/4d3814d6-3e8e-02a2-0f2d-4c1c7730044a/885288253924.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/deep-dream-single/6799845775?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Deep Dream"
+        }
+      ]
     }
   ],
   "routeHistory": []

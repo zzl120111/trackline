@@ -361,11 +361,25 @@
           "number": 1,
           "disc": 1,
           "url": "https://www.melon.com/album/detail.htm?albumId=14614465",
-          "routeId": "t922eecb48002f12d39b4"
+          "routeId": "t922eecb48002f12d39b4",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=14614465",
+            "note": "Melon本发行该精确曲位明确标示타이틀 곡。"
+          }
         }
       ],
       "editionNote": "正式来源曲位已核；成员视图不代表完整生涯。",
-      "routeId": "e567fda4445e95bb677bf"
+      "routeId": "e567fda4445e95bb677bf",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/146/14/465/14614465_20261002154841_500.jpg?8586daef2f47d3f17cb825a4c7b75a86",
+        "source": "https://www.melon.com/album/detail.htm?albumId=14614465",
+        "w": 500,
+        "h": 500,
+        "title": "하절기 OST",
+        "method": "Melon同一固定官方发行ID，日期、完整曲数及本视图各曲位录音ID或正式曲名匹配，原封面实际解码。"
+      }
     },
     {
       "title": "뮤지컬 <태양의 노래> OST",
@@ -389,7 +403,14 @@
         }
       ],
       "editionNote": "正式来源曲位已核；成员视图不代表完整生涯。",
-      "routeId": "e8d15457496135a7af3f6"
+      "routeId": "e8d15457496135a7af3f6",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4075079",
+        "routeId": "ee6f4c0505780b046d9e9",
+        "title": "뮤지컬 <태양의 노래> OST",
+        "source": "https://music.bugs.co.kr/album/4075079",
+        "catalogCount": 8
+      }
     },
     {
       "title": "Best Mistake 2 (Original Television Soundtrack) - Single",

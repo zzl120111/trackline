@@ -19,7 +19,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.melon.com/song/detail.htm?songId=604191123",
-          "routeId": "tc2d83360422cdd28dd70"
+          "routeId": "tc2d83360422cdd28dd70",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=15241777",
+            "note": "Melon本发行该精确曲位明确标示타이틀 곡。"
+          }
         },
         {
           "title": "Perfect Ruin (Inst.)",
@@ -45,7 +50,16 @@
         "name": "BY4M STUDIO / Studio Dragon；Kakao Entertainment 发行",
         "source": "https://www.melon.com/album/detail.htm?albumId=15241777"
       },
-      "routeId": "ea9e3764168e01b859c97"
+      "routeId": "ea9e3764168e01b859c97",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/777/15241777_20261204143931_500.jpg?bb3c87af1856df24d93bfb5a6350f788",
+        "source": "https://www.melon.com/album/detail.htm?albumId=15241777",
+        "w": 500,
+        "h": 500,
+        "title": "기프트 OST Part.2",
+        "method": "Melon同一固定官方发行ID，日期、完整曲数及本视图各曲位录音ID或正式曲名匹配，原封面实际解码。"
+      }
     }
   ],
   "routeHistory": []

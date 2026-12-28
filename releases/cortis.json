@@ -295,11 +295,12 @@
       "routeId": "ef0e2e634c048fd66c279",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/39/cf/9239cfbe-7b2e-598f-cef2-ddfb98bed8b5/198704622304_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/39/cf/9239cfbe-7b2e-598f-cef2-ddfb98bed8b5/198704622304_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/what-you-want-single/1832509818?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "What You Want"
+        "w": 600,
+        "h": 600,
+        "title": "What You Want",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "rights": {
         "name": "℗ 2025 BIGHIT MUSIC",
@@ -309,7 +310,17 @@
         "https://music.apple.com/jp/album/what-you-want-single/1831768074"
       ],
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/what-you-want-single/1832509818?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/what-you-want-single/1832509818?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/39/cf/9239cfbe-7b2e-598f-cef2-ddfb98bed8b5/198704622304_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/what-you-want-single/1832509818?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "What You Want"
+        }
+      ]
     },
     {
       "title": "What You Want (feat. Teezo Touchdown)",

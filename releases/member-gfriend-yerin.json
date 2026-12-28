@@ -747,7 +747,12 @@
           "originalTitle": "All For You",
           "version": "翻唱",
           "versionSource": "https://www.melon.com/album/detail.htm?albumId=13374324",
-          "routeId": "t8aa585bc95ffaff24540"
+          "routeId": "t8aa585bc95ffaff24540",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=13374324",
+            "note": "Melon本发行该精确曲位明确标示타이틀 곡。"
+          }
         },
         {
           "title": "All For You (Inst.)",
@@ -770,7 +775,16 @@
         }
       ],
       "editionNote": "正式版次来源；组合/合作参与资料按真实署名，非独唱归属。",
-      "routeId": "e9f2fed698e47a5730671"
+      "routeId": "e9f2fed698e47a5730671",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/133/74/324/13374324_20260506160834_500.jpg?07b960d1bdd7f3e457c212bf94b5585d",
+        "source": "https://www.melon.com/album/detail.htm?albumId=13374324",
+        "w": 500,
+        "h": 500,
+        "title": "All For You (Lulu-lala Friends 2)",
+        "method": "Melon同一固定官方发行ID，日期、完整曲数及本视图各曲位录音ID或正式曲名匹配，原封面实际解码。"
+      }
     },
     {
       "title": "So Pretty (YERIN X Lulu-lala Friends 2)",
@@ -932,6 +946,108 @@
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/reach-you-ep/6770424465",
       "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+    },
+    {
+      "title": "Colors - Single",
+      "date": "2022-10-11",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/colors-single/1648887656?uo=4",
+      "credit": "YOUNGJAE & Yerin",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/colors-single/1648887656?uo=4",
+      "typeSource": "https://music.bugs.co.kr/album/4080495",
+      "full": true,
+      "editionNote": "Apple同一发行ID的完整曲序逐项核实；发行方另核实际成员演唱身份，伴奏版是同版曲位不计独立演唱。",
+      "tracks": [
+        {
+          "title": "Colors",
+          "credit": "YOUNGJAE & Yerin",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1648887657",
+          "trackId": 1648887657,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yerin",
+              "name": "Yerin",
+              "role": "已核实联合／独立演唱",
+              "source": "https://music.apple.com/us/song/1648887657",
+              "identitySource": "https://music.bugs.co.kr/album/4080495"
+            },
+            {
+              "id": "member-got7-youngjae",
+              "name": "YOUNGJAE",
+              "role": "已核实联合／独立演唱",
+              "source": "https://music.apple.com/us/song/1648887657",
+              "identitySource": "https://music.bugs.co.kr/album/4080495"
+            }
+          ],
+          "routeId": "tef5dbcc66102274f52ce"
+        }
+      ],
+      "routeId": "e3960e899acd8c51cdfb8"
+    },
+    {
+      "title": "All I need is you (Original Television Soundtrack From \"The Witch Store Reopening\") - Single",
+      "date": "2023-09-15",
+      "type": "ost",
+      "source": "https://music.apple.com/us/album/all-i-need-is-you-original-television-soundtrack-from/1707337328?uo=4",
+      "credit": "송이한 & Yerin",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/all-i-need-is-you-original-television-soundtrack-from/1707337328?uo=4",
+      "typeSource": "https://music.bugs.co.kr/artist/80229498/albums",
+      "full": true,
+      "editionNote": "Apple同一发行ID的完整曲序逐项核实；发行方另核实际成员演唱身份，伴奏版是同版曲位不计独立演唱。",
+      "tracks": [
+        {
+          "title": "All I need is you",
+          "credit": "송이한 & Yerin",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1707337330",
+          "trackId": 1707337330,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yerin",
+              "name": "Yerin",
+              "role": "已核实联合／独立演唱",
+              "source": "https://music.apple.com/us/song/1707337330",
+              "identitySource": "https://music.bugs.co.kr/artist/80229498/albums"
+            }
+          ],
+          "routeId": "t40329028aa853ce95102"
+        },
+        {
+          "title": "All I need is you (Instrumental)",
+          "credit": "송이한 & Yerin",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1707337331",
+          "trackId": 1707337331,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yerin",
+              "name": "Yerin",
+              "role": "同署名伴奏版本",
+              "source": "https://music.apple.com/us/song/1707337331",
+              "identitySource": "https://music.bugs.co.kr/artist/80229498/albums"
+            }
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1707337331",
+            "note": "正式曲目名明确伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1707337331",
+            "note": "正式曲名标明伴奏。"
+          },
+          "routeId": "t24236be099b94f496370"
+        }
+      ],
+      "routeId": "e6b5d742b32be0a0e0c27"
     }
   ],
   "routeHistory": []

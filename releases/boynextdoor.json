@@ -585,7 +585,16 @@
       ],
       "routeId": "ed3adc9126f2ac3bf6a65",
       "catalogCount": 7,
-      "catalogCountSource": "https://music.bugs.co.kr/album/4106585?wl_ref=list_tr_11_mab"
+      "catalogCountSource": "https://music.bugs.co.kr/album/4106585?wl_ref=list_tr_11_mab",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27381909c1add057c602193daab",
+        "source": "https://open.spotify.com/album/4AvNQasUXJ4uHHmtypy6BF",
+        "w": 640,
+        "h": 640,
+        "title": "19.99",
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。"
+      }
     },
     {
       "title": "IF I SAY, I LOVE YOU",
@@ -622,15 +631,27 @@
       "catalogCountSource": "https://music.apple.com/us/album/if-i-say-i-love-you-single/1785637094?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/03/16/8c03163b-065d-5f3c-ba55-73c4603a3c05/198704289064_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/03/16/8c03163b-065d-5f3c-ba55-73c4603a3c05/198704289064_Cover.jpg/600x600bb.jpg",
         "title": "IF I SAY, I LOVE YOU",
         "source": "https://music.apple.com/us/album/if-i-say-i-love-you-single/1785637094?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "独立Apple记录 1785637094 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        "w": 600,
+        "h": 600,
+        "note": "独立Apple记录 1785637094 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "alternateSources": [
         "https://open.spotify.com/album/0oG7GdJqiwdDcVfz1FwZEe"
+      ],
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/03/16/8c03163b-065d-5f3c-ba55-73c4603a3c05/198704289064_Cover.jpg/100x100bb.jpg",
+          "title": "IF I SAY, I LOVE YOU",
+          "source": "https://music.apple.com/us/album/if-i-say-i-love-you-single/1785637094?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "独立Apple记录 1785637094 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        }
       ]
     },
     {
@@ -661,7 +682,16 @@
       ],
       "routeId": "ef91adc57d7a8426f7eb1",
       "catalogCount": 1,
-      "catalogCountSource": "https://boynextdoor-official.jp/Discography/e3fe7230c1bd"
+      "catalogCountSource": "https://boynextdoor-official.jp/Discography/e3fe7230c1bd",
+      "cover": {
+        "provider": "BOYNEXTDOOR Japan official",
+        "url": "https://image.weversejapan.com/official/live/boynextdoor/contents/Discography/5d73bc234e954d37ab1e560e5ea6bd44.jpg",
+        "source": "https://boynextdoor-official.jp/Discography/e3fe7230c1bd",
+        "title": "今日だけ I LOVE YOU (Japanese Ver.)",
+        "w": 3000,
+        "h": 3000,
+        "method": "日本官网同日期及单曲完整曲序，真实原封面。源文件实际解码，未确认可永久复制许可，仅原出处引用。"
+      }
     },
     {
       "title": "No Genre",
@@ -807,15 +837,27 @@
       "catalogCountSource": "https://music.apple.com/us/album/no-genre/1811077675?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/b5/16/14b516e1-8525-1fee-aa3e-9fe20224c775/198704452000_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/b5/16/14b516e1-8525-1fee-aa3e-9fe20224c775/198704452000_Cover.jpg/600x600bb.jpg",
         "title": "No Genre",
         "source": "https://music.apple.com/us/album/no-genre/1811077675?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "独立Apple记录 1811077675 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        "w": 600,
+        "h": 600,
+        "note": "独立Apple记录 1811077675 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "alternateSources": [
         "https://open.spotify.com/album/2E8hkTJKnSCv69mjVAh6hL"
+      ],
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/b5/16/14b516e1-8525-1fee-aa3e-9fe20224c775/198704452000_Cover.jpg/100x100bb.jpg",
+          "title": "No Genre",
+          "source": "https://music.apple.com/us/album/no-genre/1811077675?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "独立Apple记录 1811077675 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        }
       ]
     },
     {
@@ -1014,7 +1056,16 @@
       ],
       "routeId": "e8de78579140699db27cd",
       "catalogCount": 5,
-      "catalogCountSource": "https://music.bugs.co.kr/album/4131052?wl_ref=list_tr_07_mab"
+      "catalogCountSource": "https://music.bugs.co.kr/album/4131052?wl_ref=list_tr_07_mab",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273faf06fafdeefbc5c4365a0f9",
+        "source": "https://open.spotify.com/album/6NKAKKTVPPE85NIDY9u6QD",
+        "w": 640,
+        "h": 640,
+        "title": "The Action",
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。"
+      }
     },
     {
       "title": "SAY CHEESE!",
@@ -1047,17 +1098,28 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/41/09/d041094a-8e9c-ceed-3a54-2265bd0fdfaa/25UM1IM67987.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/41/09/d041094a-8e9c-ceed-3a54-2265bd0fdfaa/25UM1IM67987.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/say-cheese-single/1849113580",
-        "w": 100,
-        "h": 100,
-        "title": "SAY CHEESE!"
+        "w": 600,
+        "h": 600,
+        "title": "SAY CHEESE!",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/say-cheese-single/1849113580"
       ],
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/say-cheese-single/1849113580?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/say-cheese-single/1849113580?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/41/09/d041094a-8e9c-ceed-3a54-2265bd0fdfaa/25UM1IM67987.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/say-cheese-single/1849113580",
+          "w": 100,
+          "h": 100,
+          "title": "SAY CHEESE!"
+        }
+      ]
     },
     {
       "title": "BOYNEXTDOOR TOUR ‘KNOCK ON Vol.1’ FINAL - LIVE",
@@ -1268,18 +1330,29 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/58/2d/92582d41-5957-1894-f3e6-9bffd49224cc/198704944123_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/58/2d/92582d41-5957-1894-f3e6-9bffd49224cc/198704944123_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/boynextdoor-tour-knock-on-vol-1-final-live/1871444896",
-        "w": 100,
-        "h": 100,
-        "title": "BOYNEXTDOOR TOUR ‘KNOCK ON Vol.1’ FINAL (LIVE)"
+        "w": 600,
+        "h": 600,
+        "title": "BOYNEXTDOOR TOUR ‘KNOCK ON Vol.1’ FINAL (LIVE)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/boynextdoor-tour-knock-on-vol-1-final-live/1871444896",
         "https://open.spotify.com/album/4ToqvVUbHU1bJNNmkJSkLK"
       ],
       "catalogCount": 16,
-      "catalogCountSource": "https://music.apple.com/us/album/boynextdoor-tour-knock-on-vol-1-final-live/1871444896?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/boynextdoor-tour-knock-on-vol-1-final-live/1871444896?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/58/2d/92582d41-5957-1894-f3e6-9bffd49224cc/198704944123_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/boynextdoor-tour-knock-on-vol-1-final-live/1871444896",
+          "w": 100,
+          "h": 100,
+          "title": "BOYNEXTDOOR TOUR ‘KNOCK ON Vol.1’ FINAL (LIVE)"
+        }
+      ]
     },
     {
       "title": "HOME (CD)",
@@ -1812,18 +1885,29 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/e9/7c/18e97c93-27e9-59f0-7ed5-b2834fc435f4/823375401643_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/e9/7c/18e97c93-27e9-59f0-7ed5-b2834fc435f4/823375401643_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/home-deluxe/6806965442",
-        "w": 100,
-        "h": 100,
-        "title": "HOME: DELUXE"
+        "w": 600,
+        "h": 600,
+        "title": "HOME: DELUXE",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/home-deluxe/6806965442",
         "https://open.spotify.com/album/7xB5Mzz9ScCgVHzzhx1sGq"
       ],
       "catalogCount": 13,
-      "catalogCountSource": "https://music.apple.com/us/album/home-deluxe/6806965442?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/home-deluxe/6806965442?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/e9/7c/18e97c93-27e9-59f0-7ed5-b2834fc435f4/823375401643_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/home-deluxe/6806965442",
+          "w": 100,
+          "h": 100,
+          "title": "HOME: DELUXE"
+        }
+      ]
     },
     {
       "title": "Fadeaway (From \"GARBAGE TIME\")",
@@ -1870,14 +1954,25 @@
       "routeId": "eb9dfdbed9d45fcd464fa",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/9c/ca/699cca63-c3ac-7d2b-4d87-8c7b88e65356/191953313634.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/9c/ca/699cca63-c3ac-7d2b-4d87-8c7b88e65356/191953313634.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/fadeaway-from-garbage-time-single/1714939004?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Fadeaway (From \"GARBAGE TIME\")"
+        "w": 600,
+        "h": 600,
+        "title": "Fadeaway (From \"GARBAGE TIME\")",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/fadeaway-from-garbage-time-single/1714939004?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/fadeaway-from-garbage-time-single/1714939004?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/9c/ca/699cca63-c3ac-7d2b-4d87-8c7b88e65356/191953313634.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/fadeaway-from-garbage-time-single/1714939004?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Fadeaway (From \"GARBAGE TIME\")"
+        }
+      ]
     },
     {
       "title": "It's Beginning To Look A Lot Like Christmas",
@@ -1905,14 +2000,25 @@
       "routeId": "e48f204b71a0e8de0efee",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/45/32/7345320e-7982-2b58-134c-69bb332efcdc/198704205507_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/45/32/7345320e-7982-2b58-134c-69bb332efcdc/198704205507_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas-single/1775992380?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "It's Beginning To Look A Lot Like Christmas"
+        "w": 600,
+        "h": 600,
+        "title": "It's Beginning To Look A Lot Like Christmas",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas-single/1775992380?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas-single/1775992380?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/45/32/7345320e-7982-2b58-134c-69bb332efcdc/198704205507_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas-single/1775992380?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "It's Beginning To Look A Lot Like Christmas"
+        }
+      ]
     },
     {
       "title": "ddok ddok ddok",
@@ -1940,14 +2046,25 @@
       "routeId": "e1e7230d5ddf635856437",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/5e/dd/355edd73-3fdb-9eb8-e03e-eff76fde6ea1/823375143130_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/5e/dd/355edd73-3fdb-9eb8-e03e-eff76fde6ea1/823375143130_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/ddok-ddok-ddok-single/6764203481?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "ddok ddok ddok"
+        "w": 600,
+        "h": 600,
+        "title": "ddok ddok ddok",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/ddok-ddok-ddok-single/6764203481?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/ddok-ddok-ddok-single/6764203481?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/5e/dd/355edd73-3fdb-9eb8-e03e-eff76fde6ea1/823375143130_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/ddok-ddok-ddok-single/6764203481?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "ddok ddok ddok"
+        }
+      ]
     },
     {
       "title": "Dangerous",
@@ -1975,14 +2092,25 @@
       "routeId": "ede6d0d3c719a4a252443",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/0f/67/760f6715-d994-b3a6-709a-91aa1a10f492/198704115554_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/0f/67/760f6715-d994-b3a6-709a-91aa1a10f492/198704115554_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/dangerous-single/1763903973?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Dangerous"
+        "w": 600,
+        "h": 600,
+        "title": "Dangerous",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/dangerous-single/1763903973?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/dangerous-single/1763903973?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/0f/67/760f6715-d994-b3a6-709a-91aa1a10f492/198704115554_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dangerous-single/1763903973?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Dangerous"
+        }
+      ]
     },
     {
       "title": "Miss Night and Day (Original Television Soundtrack), Pt. 3",
@@ -2029,14 +2157,25 @@
       "routeId": "ec6caa8febe4497030d85",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/94/2a/1d942aa9-976f-e06c-114b-523d0789be76/5021732422170.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/94/2a/1d942aa9-976f-e06c-114b-523d0789be76/5021732422170.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/miss-night-and-day-original-television-soundtrack-pt/1754078720?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Miss Night and Day (Original Television Soundtrack), Pt. 3"
+        "w": 600,
+        "h": 600,
+        "title": "Miss Night and Day (Original Television Soundtrack), Pt. 3",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/miss-night-and-day-original-television-soundtrack-pt/1754078720?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/miss-night-and-day-original-television-soundtrack-pt/1754078720?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/94/2a/1d942aa9-976f-e06c-114b-523d0789be76/5021732422170.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/miss-night-and-day-original-television-soundtrack-pt/1754078720?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Miss Night and Day (Original Television Soundtrack), Pt. 3"
+        }
+      ]
     },
     {
       "title": "Perfect Crown (Original Soundtrack) Pt. 3",
@@ -2083,14 +2222,25 @@
       "routeId": "e3898fbb41b500862f336",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/e9/ed/0ae9ed14-0e70-96e5-9714-5c7e386cdb9e/cover_KM0024496_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/e9/ed/0ae9ed14-0e70-96e5-9714-5c7e386cdb9e/cover_KM0024496_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/perfect-crown-original-soundtrack-pt-3-single/1893559925?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Perfect Crown (Original Soundtrack) Pt. 3"
+        "w": 600,
+        "h": 600,
+        "title": "Perfect Crown (Original Soundtrack) Pt. 3",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/perfect-crown-original-soundtrack-pt-3-single/1893559925?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/perfect-crown-original-soundtrack-pt-3-single/1893559925?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/e9/ed/0ae9ed14-0e70-96e5-9714-5c7e386cdb9e/cover_KM0024496_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/perfect-crown-original-soundtrack-pt-3-single/1893559925?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Perfect Crown (Original Soundtrack) Pt. 3"
+        }
+      ]
     },
     {
       "title": "Never Loved This Way Before (Odd Girl Out X BOYNEXTDOOR) [Original Soundtrack]",
@@ -2137,14 +2287,25 @@
       "routeId": "efcbdf79e59b93b87e293",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/67/a1/1567a1bf-63ff-68c6-86fd-441c11e621a7/191953428086.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/67/a1/1567a1bf-63ff-68c6-86fd-441c11e621a7/191953428086.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/never-loved-this-way-before-odd-girl-out-x-boynextdoor/1801666531?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Never Loved This Way Before (Odd Girl Out X BOYNEXTDOOR) [Original Soundtrack]"
+        "w": 600,
+        "h": 600,
+        "title": "Never Loved This Way Before (Odd Girl Out X BOYNEXTDOOR) [Original Soundtrack]",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/never-loved-this-way-before-odd-girl-out-x-boynextdoor/1801666531?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/never-loved-this-way-before-odd-girl-out-x-boynextdoor/1801666531?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/67/a1/1567a1bf-63ff-68c6-86fd-441c11e621a7/191953428086.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/never-loved-this-way-before-odd-girl-out-x-boynextdoor/1801666531?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Never Loved This Way Before (Odd Girl Out X BOYNEXTDOOR) [Original Soundtrack]"
+        }
+      ]
     },
     {
       "title": "VIRAL (SANTOS BRAVOS Remix)",
@@ -2177,14 +2338,25 @@
       "routeId": "e9d58ce89827b8945f3eb",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/52/87/a0528714-75de-b361-6177-05c5b371306a/823375220268_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/52/87/a0528714-75de-b361-6177-05c5b371306a/823375220268_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/viral-santos-bravos-remix-single/6778451308?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "VIRAL (SANTOS BRAVOS Remix)"
+        "w": 600,
+        "h": 600,
+        "title": "VIRAL (SANTOS BRAVOS Remix)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/viral-santos-bravos-remix-single/6778451308?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/viral-santos-bravos-remix-single/6778451308?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/52/87/a0528714-75de-b361-6177-05c5b371306a/823375220268_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/viral-santos-bravos-remix-single/6778451308?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "VIRAL (SANTOS BRAVOS Remix)"
+        }
+      ]
     },
     {
       "title": "Earth, Wind & Fire (Japanese Version)",
@@ -2220,14 +2392,25 @@
       "routeId": "ea1f9cb98512a0f988a93",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/ee/50/48ee5085-4dd8-cf87-0ac5-575a093eabc8/24UMGIM60613.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/ee/50/48ee5085-4dd8-cf87-0ac5-575a093eabc8/24UMGIM60613.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/earth-wind-fire-japanese-version-single/1751454195?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Earth, Wind & Fire (Japanese Version)"
+        "w": 600,
+        "h": 600,
+        "title": "Earth, Wind & Fire (Japanese Version)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/earth-wind-fire-japanese-version-single/1751454195?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/earth-wind-fire-japanese-version-single/1751454195?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/ee/50/48ee5085-4dd8-cf87-0ac5-575a093eabc8/24UMGIM60613.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/earth-wind-fire-japanese-version-single/1751454195?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Earth, Wind & Fire (Japanese Version)"
+        }
+      ]
     },
     {
       "title": "IF I SAY, I LOVE YOU (Japanese Ver.)",
@@ -2263,14 +2446,25 @@
       "routeId": "e3d9ed89690892b01945b",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/0f/9d/450f9d37-87db-aae6-f2dd-3c3bbc8f56b4/24UM1IM43371.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/0f/9d/450f9d37-87db-aae6-f2dd-3c3bbc8f56b4/24UM1IM43371.rgb.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/if-i-say-i-love-you-japanese-ver-single/1791454629?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "IF I SAY, I LOVE YOU (Japanese Ver.)"
+        "w": 600,
+        "h": 600,
+        "title": "IF I SAY, I LOVE YOU (Japanese Ver.)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/if-i-say-i-love-you-japanese-ver-single/1791454629?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/if-i-say-i-love-you-japanese-ver-single/1791454629?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/0f/9d/450f9d37-87db-aae6-f2dd-3c3bbc8f56b4/24UM1IM43371.rgb.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/if-i-say-i-love-you-japanese-ver-single/1791454629?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "IF I SAY, I LOVE YOU (Japanese Ver.)"
+        }
+      ]
     },
     {
       "title": "EXchange4, Pt. 1 (Original Soundtrack)",
@@ -2317,14 +2511,25 @@
       "routeId": "e662c7fbc26f435f3e9ff",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/e7/62/f7e76212-75a6-bd42-7013-128b5651d693/888272161809_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/e7/62/f7e76212-75a6-bd42-7013-128b5651d693/888272161809_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/exchange4-pt-1-original-soundtrack-single/1843016487?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "EXchange4, Pt. 1 (Original Soundtrack)"
+        "w": 600,
+        "h": 600,
+        "title": "EXchange4, Pt. 1 (Original Soundtrack)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/exchange4-pt-1-original-soundtrack-single/1843016487?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/exchange4-pt-1-original-soundtrack-single/1843016487?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/e7/62/f7e76212-75a6-bd42-7013-128b5651d693/888272161809_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/exchange4-pt-1-original-soundtrack-single/1843016487?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "EXchange4, Pt. 1 (Original Soundtrack)"
+        }
+      ]
     },
     {
       "title": "Pokémon | Wonder Voyage (Original Soundtrack, Korea)",
@@ -2371,14 +2576,25 @@
       "routeId": "ed03d2e22d43975987b88",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/f3/fc/c2f3fc67-337e-8291-e625-5f5a502da7ee/888272191554.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/f3/fc/c2f3fc67-337e-8291-e625-5f5a502da7ee/888272191554.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/pok%C3%A9mon-wonder-voyage-original-soundtrack-korea-single/6826108768?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Pokémon | Wonder Voyage (Original Soundtrack, Korea)"
+        "w": 600,
+        "h": 600,
+        "title": "Pokémon | Wonder Voyage (Original Soundtrack, Korea)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/pok%C3%A9mon-wonder-voyage-original-soundtrack-korea-single/6826108768?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/pok%C3%A9mon-wonder-voyage-original-soundtrack-korea-single/6826108768?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/f3/fc/c2f3fc67-337e-8291-e625-5f5a502da7ee/888272191554.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/pok%C3%A9mon-wonder-voyage-original-soundtrack-korea-single/6826108768?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Pokémon | Wonder Voyage (Original Soundtrack, Korea)"
+        }
+      ]
     },
     {
       "title": "VIRAL (Alan Walker Remix)",
@@ -2411,14 +2627,25 @@
       "routeId": "e78b4d6ed9d6720d593cd",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/81/79/e1817940-a3e6-9de0-a799-c36f6f77f28a/823375317845_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/81/79/e1817940-a3e6-9de0-a799-c36f6f77f28a/823375317845_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/viral-alan-walker-remix-single/6792787223?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "VIRAL (Alan Walker Remix)"
+        "w": 600,
+        "h": 600,
+        "title": "VIRAL (Alan Walker Remix)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/viral-alan-walker-remix-single/6792787223?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/viral-alan-walker-remix-single/6792787223?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/81/79/e1817940-a3e6-9de0-a799-c36f6f77f28a/823375317845_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/viral-alan-walker-remix-single/6792787223?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "VIRAL (Alan Walker Remix)"
+        }
+      ]
     },
     {
       "title": "VIRAL (袁一琦YUAN YIQI Remix)",
@@ -2451,14 +2678,25 @@
       "routeId": "e7313a7923ce3b2c9060a",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/a3/0a/aca30a59-4aaa-dff8-c444-6eea1d69f35c/823375238812_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/a3/0a/aca30a59-4aaa-dff8-c444-6eea1d69f35c/823375238812_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/viral-%E8%A2%81%E4%B8%80%E7%90%A6yuan-yiqi-remix-single/6782887676?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "VIRAL (袁一琦YUAN YIQI Remix)"
+        "w": 600,
+        "h": 600,
+        "title": "VIRAL (袁一琦YUAN YIQI Remix)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/viral-%E8%A2%81%E4%B8%80%E7%90%A6yuan-yiqi-remix-single/6782887676?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/viral-%E8%A2%81%E4%B8%80%E7%90%A6yuan-yiqi-remix-single/6782887676?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/a3/0a/aca30a59-4aaa-dff8-c444-6eea1d69f35c/823375238812_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/viral-%E8%A2%81%E4%B8%80%E7%90%A6yuan-yiqi-remix-single/6782887676?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "VIRAL (袁一琦YUAN YIQI Remix)"
+        }
+      ]
     },
     {
       "title": "VIRAL (AiNA THE END Remix)",
@@ -2491,14 +2729,25 @@
       "routeId": "ee0c9c4190f61f0ab32e8",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/ee/11/a8ee114e-a259-2f26-8d50-e08b56d32a0e/823375238843_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/ee/11/a8ee114e-a259-2f26-8d50-e08b56d32a0e/823375238843_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/viral-aina-the-end-remix-single/6785850857?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "VIRAL (AiNA THE END Remix)"
+        "w": 600,
+        "h": 600,
+        "title": "VIRAL (AiNA THE END Remix)",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/viral-aina-the-end-remix-single/6785850857?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/viral-aina-the-end-remix-single/6785850857?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/ee/11/a8ee114e-a259-2f26-8d50-e08b56d32a0e/823375238843_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/viral-aina-the-end-remix-single/6785850857?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "VIRAL (AiNA THE END Remix)"
+        }
+      ]
     }
   ],
   "routeHistory": [

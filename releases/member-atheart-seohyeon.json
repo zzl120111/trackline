@@ -19,12 +19,26 @@
           "number": 1,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=116279251",
           "genre": "Synth-pop / City pop / Easy listening",
-          "routeId": "tb99340dff3ae36486e71"
+          "routeId": "tb99340dff3ae36486e71",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=87979259",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "additionalSource": "https://news.tf.co.kr/read/entertain/2354134.htm",
       "editionNote": "TITAN CONTENT发布消息中明确仅BOME、SEOHYEON、NAHYUN三位参与演唱；Genie发行及曲风说明与Melon日期、曲目一致。非个人独唱。",
-      "routeId": "e567a5423149a3bdd5354"
+      "routeId": "e567a5423149a3bdd5354",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/979/259/87979259_1785985918210_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=87979259",
+        "w": 600,
+        "h": 600,
+        "title": "내 마음 한 조각",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
+      }
     }
   ],
   "routeHistory": []

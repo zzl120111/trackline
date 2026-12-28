@@ -35,12 +35,21 @@
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
       },
       "fullEditionLink": {
-        "artist": "source-edition-apple-1702668108",
-        "routeId": "e8cd04448559542ea635d",
+        "artist": "source-edition-a39a31019a66a9",
+        "routeId": "ea39a31019a66a9b6bb72",
         "title": "D.N.A",
-        "source": "https://music.apple.com/us/album/1702668108",
+        "source": "https://music.apple.com/vn/album/d-n-a/1702668108?uo=4",
         "catalogCount": 12
-      }
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "source-edition-apple-1702668108",
+          "routeId": "e8cd04448559542ea635d",
+          "title": "D.N.A",
+          "source": "https://music.apple.com/us/album/1702668108",
+          "catalogCount": 12
+        }
+      ]
     },
     {
       "title": "MAKE MATE1, PART1",
@@ -59,12 +68,26 @@
           "number": 1,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=106480828",
           "genre": "Synth hybrid pop",
-          "routeId": "tcd1d457e1b8cf0264573"
+          "routeId": "tcd1d457e1b8cf0264573",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85143894",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "additionalSource": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=452704&id=&lang=k&menu_cate=enternews",
       "editionNote": "Genie发行说明确认35位参赛者共同首次录音，为DAY6歌曲改编翻唱；KBS官方确认该成员参赛并进入最终出道阵容。完整节目母版仅1曲，非个人独唱。",
-      "routeId": "ec19182d042dcab5cb68d"
+      "routeId": "ec19182d042dcab5cb68d",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/085/143/894/85143894_1715239603755_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85143894",
+        "w": 600,
+        "h": 600,
+        "title": "MAKE MATE1, PART1",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
+      }
     },
     {
       "title": "MAKE MATE1, PART2",
@@ -83,7 +106,12 @@
           "number": 2,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=107250975",
           "genre": "Melodic house",
-          "routeId": "tca47f3f3aecb6bcf07a2"
+          "routeId": "tca47f3f3aecb6bcf07a2",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85431848",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "additionalSource": "https://mary81.xsrv.jp/makemate1-10wa/",
@@ -95,6 +123,15 @@
         "title": "MAKE MATE1, PART2",
         "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85431848",
         "catalogCount": 2
+      },
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/085/431/848/85431848_1721199701467_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85431848",
+        "w": 600,
+        "h": 600,
+        "title": "MAKE MATE1, PART2",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
       }
     },
     {
@@ -152,7 +189,12 @@
           "participationSource": "https://www.genie.co.kr/detail/albumInfo?axnm=88513957",
           "sourceIdentifier": "Genie 88513957 mother edition #1",
           "routeId": "t7b98a8f93464e2863928",
-          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=88513957"
+          "trackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=88513957",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88513957",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "routeId": "e6ce03d426ca797bc75e0",
@@ -162,6 +204,15 @@
         "title": "크래시2 : 분노의 도로 OST Part.2",
         "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88513957",
         "catalogCount": 2
+      },
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/513/957/88513957_1795673513587_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88513957",
+        "w": 600,
+        "h": 600,
+        "title": "크래시2 : 분노의 도로 OST Part.2",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
       }
     }
   ],

@@ -110,16 +110,27 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/7b/2d/997b2d9d-e8b3-796c-5956-4ee523a18f3c/8804775401725.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/7b/2d/997b2d9d-e8b3-796c-5956-4ee523a18f3c/8804775401725.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1850898242",
-        "w": 100,
-        "h": 100,
-        "title": "<Eight Eleven>"
+        "w": 600,
+        "h": 600,
+        "title": "<Eight Eleven>",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/eight-eleven-single/1850898242?uo=4",
       "participationSource": "https://music.bugs.co.kr/album/4133040",
-      "routeId": "e1bf77d67d9c1efa7b681"
+      "routeId": "e1bf77d67d9c1efa7b681",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/7b/2d/997b2d9d-e8b3-796c-5956-4ee523a18f3c/8804775401725.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1850898242",
+          "w": 100,
+          "h": 100,
+          "title": "<Eight Eleven>"
+        }
+      ]
     }
   ],
   "routeHistory": []

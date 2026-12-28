@@ -26,7 +26,12 @@
           "originalArtist": "Barry Manilow",
           "routeId": "tc887f61ae16dfd737b7e",
           "previousTrackSource": "https://www.genie.co.kr/detail/albumInfo?axnm=83138764",
-          "trackSourceEvidence": "https://www.genie.co.kr/detail/albumInfo?axnm=83138764"
+          "trackSourceEvidence": "https://www.genie.co.kr/detail/albumInfo?axnm=83138764",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=83138764",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         },
         {
           "title": "One voice (Percussion Ver)",
@@ -51,6 +56,15 @@
         "title": "One Voice",
         "source": "https://www.genie.co.kr/detail/albumInfo?axnm=83138764",
         "catalogCount": 4
+      },
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/083/138/764/83138764_1667547529996_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=83138764",
+        "w": 600,
+        "h": 600,
+        "title": "One Voice",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
       }
     }
   ],

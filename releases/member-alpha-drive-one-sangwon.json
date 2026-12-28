@@ -19,7 +19,12 @@
           "number": 1,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=111739507",
           "genre": "Dance / K-pop",
-          "routeId": "t4665e1d29df4ea682469"
+          "routeId": "t4665e1d29df4ea682469",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86703000",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "additionalSource": "https://www.youtube.com/watch?v=SHpPnTdWy28",
@@ -31,6 +36,15 @@
         "title": "BOYS II PLANET – DEBUT CONCEPT BATTLE",
         "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86703000",
         "catalogCount": 4
+      },
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/086/703/000/86703000_1757385143389_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86703000",
+        "w": 600,
+        "h": 600,
+        "title": "BOYS II PLANET – DEBUT CONCEPT BATTLE",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
       }
     },
     {
@@ -50,7 +64,12 @@
           "number": 2,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=111938295",
           "genre": "Dance pop",
-          "routeId": "t70010bdaf4fe150b6d7a"
+          "routeId": "t70010bdaf4fe150b6d7a",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86757024",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "additionalSource": "https://www.youtube.com/watch?v=5z1DugfqFmA",
@@ -62,6 +81,15 @@
         "title": "BOYS II PLANET – FINAL DEBUT BATTLE",
         "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86757024",
         "catalogCount": 3
+      },
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/086/757/024/86757024_1758615106708_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=86757024",
+        "w": 600,
+        "h": 600,
+        "title": "BOYS II PLANET – FINAL DEBUT BATTLE",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
       }
     }
   ],

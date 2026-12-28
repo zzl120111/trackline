@@ -19,12 +19,26 @@
           "number": 1,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=106480828",
           "genre": "Synth hybrid pop",
-          "routeId": "t390d5df3203fe9c4e753"
+          "routeId": "t390d5df3203fe9c4e753",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85143894",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "additionalSource": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=452704&id=&lang=k&menu_cate=enternews",
       "editionNote": "Genie发行说明确认35位参赛者共同首次录音，为DAY6歌曲改编翻唱；KBS官方确认该成员参赛并进入最终出道阵容。完整节目母版仅1曲，非个人独唱。",
-      "routeId": "ed19e0e7e1b2af99fcaf2"
+      "routeId": "ed19e0e7e1b2af99fcaf2",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/085/143/894/85143894_1715239603755_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85143894",
+        "w": 600,
+        "h": 600,
+        "title": "MAKE MATE1, PART1",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
+      }
     },
     {
       "title": "MAKE MATE1, PART2",
@@ -43,7 +57,12 @@
           "number": 1,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=107250974",
           "genre": "Medium dance pop / Ethnic jazz",
-          "routeId": "t886f757dbabb82cb7e27"
+          "routeId": "t886f757dbabb82cb7e27",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85431848",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "additionalSource": "https://mary81.xsrv.jp/makemate1-10wa/",
@@ -55,6 +74,15 @@
         "title": "MAKE MATE1, PART2",
         "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85431848",
         "catalogCount": 2
+      },
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/085/431/848/85431848_1721199701467_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85431848",
+        "w": 600,
+        "h": 600,
+        "title": "MAKE MATE1, PART2",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
       }
     }
   ],

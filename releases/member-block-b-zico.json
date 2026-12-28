@@ -1938,7 +1938,12 @@
           "number": 6,
           "url": "https://www.genie.co.kr/detail/songInfo?xgnm=86856148",
           "routeId": "tb6633978034920088787",
-          "participationSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872"
+          "participationSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872",
+            "note": "Genie 本发行曲目位置明确标记 TITLE。"
+          }
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
@@ -1948,6 +1953,15 @@
         "title": "무한도전 위대한 유산",
         "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872",
         "catalogCount": 6
+      },
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/909/872/80909872_1483080613789_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80909872",
+        "w": 600,
+        "h": 600,
+        "title": "무한도전 위대한 유산",
+        "method": "Genie 官方发行页HTTP200，原发行ID、标题、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名/艺人匹配，600像素原图实际解码。"
       }
     }
   ],

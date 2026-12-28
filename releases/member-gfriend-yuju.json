@@ -59,7 +59,12 @@
           "disc": 1,
           "number": 1,
           "url": "https://www.melon.com/album/detail.htm?albumId=2319553",
-          "routeId": "t9698f545f332a5b3e237"
+          "routeId": "t9698f545f332a5b3e237",
+          "trackRole": {
+            "code": "title",
+            "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
+            "note": "Melon本发行该精确曲位明确标示타이틀 곡。"
+          }
         },
         {
           "title": "우연히 봄",
@@ -109,7 +114,16 @@
         }
       ],
       "editionNote": "Melon发行方实际曲目表；不是个人生涯全量。",
-      "routeId": "e31fa25fa5b7b963edf67"
+      "routeId": "e31fa25fa5b7b963edf67",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/023/19/553/2319553_500.jpg",
+        "source": "https://www.melon.com/album/detail.htm?albumId=2319553",
+        "w": 500,
+        "h": 500,
+        "title": "우연히 봄 Special Edition",
+        "method": "Melon同一固定官方发行ID，日期、完整曲数及本视图各曲位录音ID或正式曲名匹配，原封面实际解码。"
+      }
     },
     {
       "title": "Cherish",
@@ -2002,6 +2016,225 @@
         "h": 100,
         "title": "Lalala"
       }
+    },
+    {
+      "title": "Happiness index - Single",
+      "date": "2023-03-23",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/happiness-index-single/1678705517?uo=4",
+      "credit": "이우 & Yuju",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/happiness-index-single/1678705517?uo=4",
+      "typeSource": "https://music.bugs.co.kr/album/4084862",
+      "full": true,
+      "editionNote": "Apple同一发行ID的完整曲序逐项核实；发行方另核实际成员演唱身份，伴奏版是同版曲位不计独立演唱。",
+      "tracks": [
+        {
+          "title": "Happiness index",
+          "credit": "이우 & Yuju",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1678705518",
+          "trackId": 1678705518,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yuju",
+              "name": "Yuju",
+              "role": "已核实联合／独立演唱",
+              "source": "https://music.apple.com/us/song/1678705518",
+              "identitySource": "https://music.bugs.co.kr/album/4084862"
+            }
+          ],
+          "routeId": "t7f23e75ddb90d6861e99"
+        },
+        {
+          "title": "Happiness index (Instrumental)",
+          "credit": "이우 & Yuju",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1678705519",
+          "trackId": 1678705519,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yuju",
+              "name": "Yuju",
+              "role": "同署名伴奏版本",
+              "source": "https://music.apple.com/us/song/1678705519",
+              "identitySource": "https://music.bugs.co.kr/album/4084862"
+            }
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1678705519",
+            "note": "正式曲目名明确伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1678705519",
+            "note": "正式曲名标明伴奏。"
+          },
+          "routeId": "tfbde4ee2fce1f5493874"
+        }
+      ],
+      "routeId": "ec069a22264465f3901ac"
+    },
+    {
+      "title": "This Isn't The End (with YUJU) - Single",
+      "date": "2025-03-05",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/this-isnt-the-end-with-yuju-single/1799899143?uo=4",
+      "credit": "Kwon Soon Kwan",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/this-isnt-the-end-with-yuju-single/1799899143?uo=4",
+      "typeSource": "https://music.bugs.co.kr/album/20709300",
+      "full": true,
+      "editionNote": "Apple同一发行ID的完整曲序逐项核实；发行方另核实际成员演唱身份，伴奏版是同版曲位不计独立演唱。",
+      "tracks": [
+        {
+          "title": "This Isn't The End (with YUJU)",
+          "credit": "Kwon Soon Kwan",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1799899144",
+          "trackId": 1799899144,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yuju",
+              "name": "Yuju",
+              "role": "已核实联合／独立演唱",
+              "source": "https://music.apple.com/us/song/1799899144",
+              "identitySource": "https://music.bugs.co.kr/album/20709300"
+            }
+          ],
+          "routeId": "t5957d644687e697e1cfb"
+        },
+        {
+          "title": "This Isn't The End (with YUJU) [Inst.]",
+          "credit": "Kwon Soon Kwan",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1799899156",
+          "trackId": 1799899156,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yuju",
+              "name": "Yuju",
+              "role": "同署名伴奏版本",
+              "source": "https://music.apple.com/us/song/1799899156",
+              "identitySource": "https://music.bugs.co.kr/album/20709300"
+            }
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1799899156",
+            "note": "正式曲目名明确伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1799899156",
+            "note": "正式曲名标明伴奏。"
+          },
+          "routeId": "t316a4b6644e9246e2451"
+        }
+      ],
+      "routeId": "ed3a75086a9ca8290d83a"
+    },
+    {
+      "title": "유별나! 문셰프 (Original Television Soundtrack), Pt. 1 - Single",
+      "date": "2020-03-27",
+      "type": "ost",
+      "source": "https://music.apple.com/us/album/%EC%9C%A0%EB%B3%84%EB%82%98-%EB%AC%B8%EC%85%B0%ED%94%84-original-television-soundtrack-pt-1-single/1789487690?uo=4",
+      "credit": "Yuju",
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.apple.com/us/album/%EC%9C%A0%EB%B3%84%EB%82%98-%EB%AC%B8%EC%85%B0%ED%94%84-original-television-soundtrack-pt-1-single/1789487690?uo=4",
+      "typeSource": "https://music.bugs.co.kr/album/972307",
+      "full": true,
+      "editionNote": "Apple同一发行ID的完整曲序逐项核实；发行方另核实际成员演唱身份，伴奏版是同版曲位不计独立演唱。",
+      "tracks": [
+        {
+          "title": "이랬다 저랬다",
+          "credit": "Yuju",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1789487695",
+          "trackId": 1789487695,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yuju",
+              "name": "Yuju",
+              "role": "已核实联合／独立演唱",
+              "source": "https://music.apple.com/us/song/1789487695",
+              "identitySource": "https://music.bugs.co.kr/album/972307"
+            }
+          ],
+          "routeId": "t6805c16bde93d173b1ab"
+        },
+        {
+          "title": "이랬다 저랬다 (Instrumental)",
+          "credit": "Yuju",
+          "disc": 1,
+          "number": 2,
+          "url": "https://music.apple.com/us/song/1789487697",
+          "trackId": 1789487697,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yuju",
+              "name": "Yuju",
+              "role": "同署名伴奏版本",
+              "source": "https://music.apple.com/us/song/1789487697",
+              "identitySource": "https://music.bugs.co.kr/album/972307"
+            }
+          ],
+          "trackRole": {
+            "code": "instrumental",
+            "source": "https://music.apple.com/us/song/1789487697",
+            "note": "正式曲目名明确伴奏版。"
+          },
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://music.apple.com/us/song/1789487697",
+            "note": "正式曲名标明伴奏。"
+          },
+          "routeId": "t4416465e3ba374ce6137"
+        }
+      ],
+      "routeId": "e53b30826d4db6b5e820b"
+    },
+    {
+      "title": "The Last Exam (Monthly Project 2018 November Yoon Jong Shin) - Single",
+      "date": "2018-11-09",
+      "type": "single",
+      "source": "https://music.apple.com/us/album/the-last-exam-monthly-project-2018-november-yoon-jong/1500389593?uo=4",
+      "credit": "Yoon Jong Shin & Yuju",
+      "catalogCount": 1,
+      "catalogCountSource": "https://music.apple.com/us/album/the-last-exam-monthly-project-2018-november-yoon-jong/1500389593?uo=4",
+      "typeSource": "https://music.bugs.co.kr/album/20206291",
+      "full": true,
+      "editionNote": "Apple同一发行ID的完整曲序逐项核实；发行方另核实际成员演唱身份，伴奏版是同版曲位不计独立演唱。",
+      "tracks": [
+        {
+          "title": "The Last Exam (Monthly Project 2018 November Yoon Jong Shin)",
+          "credit": "Yoon Jong Shin & Yuju",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.apple.com/us/song/1500389594",
+          "trackId": 1500389594,
+          "verifiedContributors": [
+            {
+              "id": "member-gfriend-yuju",
+              "name": "Yuju",
+              "role": "已核实联合／独立演唱",
+              "source": "https://music.apple.com/us/song/1500389594",
+              "identitySource": "https://music.bugs.co.kr/album/20206291"
+            }
+          ],
+          "routeId": "t10c920a7742cb3bc7aa2"
+        }
+      ],
+      "routeId": "e9bd0dcc10bcdb4a8edf9"
     }
   ],
   "routeHistory": []
