@@ -80,7 +80,15 @@
         "w": 640,
         "h": 640,
         "title": "New Schoolgirl",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "7e05f4957c3ae817ce45c663d9cf15bd75b4c450db6d139d86bc493a63460ce0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7e05f4957c3ae817ce45c663d9cf15bd75b4c450db6d139d86bc493a63460ce0",
+          "verdict": "unclear",
+          "reason": "人脸和衣物边缘明显有低清软化、压缩感",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://open.spotify.com/album/2Q31NDN3oge50lfmvw63tz"
@@ -145,7 +153,15 @@
         "source": "https://open.spotify.com/album/2Gwu5SCjiLprQy9GTaAQ5h",
         "title": "Afterschool 3rd Single BANG",
         "w": 640,
-        "h": 640
+        "h": 640,
+        "sha256": "e9b6a8586d73db61ee33ec1b87d4dcec6812f98a2d5dfa0574f08159ff7eed27",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e9b6a8586d73db61ee33ec1b87d4dcec6812f98a2d5dfa0574f08159ff7eed27",
+          "verdict": "unclear",
+          "reason": "演出人像细部和标题边缘明显有压缩软化及像素块",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://open.spotify.com/album/2Gwu5SCjiLprQy9GTaAQ5h"
@@ -332,15 +348,35 @@
       ],
       "cover": {
         "title": "VIRGIN",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dacc10e0d0c58d9483ac3e61",
+        "url": "https://i.scdn.co/image/ab67616d0000b273dacc10e0d0c58d9483ac3e61",
         "source": "https://open.spotify.com/album/1fgyOFuEGFnWRTT1SwWH0V",
-        "w": 300,
-        "h": 300,
+        "w": 445,
+        "h": 640,
         "provider": "Spotify",
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1fgyOFuEGFnWRTT1SwWH0V"
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1fgyOFuEGFnWRTT1SwWH0V",
+        "sha256": "ddaec3530a3abb5ef99ca63b94263b0dcb6734f4650738fc1ebd7dcdffa4c6d6",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ddaec3530a3abb5ef99ca63b94263b0dcb6734f4650738fc1ebd7dcdffa4c6d6",
+          "verdict": "clear",
+          "reason": "服装图纹、桌布、人物发丝及现场物件细节可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 13,
-      "catalogCountSource": "https://open.spotify.com/album/1fgyOFuEGFnWRTT1SwWH0V"
+      "catalogCountSource": "https://open.spotify.com/album/1fgyOFuEGFnWRTT1SwWH0V",
+      "previousCovers": [
+        {
+          "title": "VIRGIN",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dacc10e0d0c58d9483ac3e61",
+          "source": "https://open.spotify.com/album/1fgyOFuEGFnWRTT1SwWH0V",
+          "w": 300,
+          "h": 300,
+          "provider": "Spotify",
+          "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1fgyOFuEGFnWRTT1SwWH0V"
+        }
+      ]
     },
     {
       "title": "Diva",
@@ -3667,7 +3703,24 @@
           "note": "相同独立发行的交叉来源"
         }
       ],
-      "routeId": "ee5db23f255470a8ed51e"
+      "routeId": "ee5db23f255470a8ed51e",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/005/70/657/570657_500.jpg",
+        "source": "https://www.melon.com/album/detail.htm?albumId=570657",
+        "title": "대 동경소녀 (Dream Girl)",
+        "w": 500,
+        "h": 500,
+        "sha256": "bc871816d96dd14616246de6066dc2010c4ac71a8b89356637ebab92bca17d02",
+        "method": "同Melon发行ID原官方页，日期及全部曲序标题一致；原专辑元图。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bc871816d96dd14616246de6066dc2010c4ac71a8b89356637ebab92bca17d02",
+          "verdict": "clear",
+          "reason": "文字笔画、花朵细线及白底渐层结构清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
+      }
     },
     {
       "title": "아몰레드 (Amoled)",
@@ -3709,7 +3762,24 @@
           "note": "相同独立发行的交叉来源"
         }
       ],
-      "routeId": "e2394423afcbb67d39b39"
+      "routeId": "e2394423afcbb67d39b39",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/006/14/451/614451_500.jpg",
+        "source": "https://www.melon.com/album/detail.htm?albumId=614451",
+        "title": "아몰레드 (Amoled)",
+        "w": 500,
+        "h": 500,
+        "sha256": "f3c609039c65e814ddf4040e6dc8527373dec09f34591a78b10fd8da5a08d7ac",
+        "method": "同Melon发行ID原官方页，日期及全部曲序标题一致；原专辑元图。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f3c609039c65e814ddf4040e6dc8527373dec09f34591a78b10fd8da5a08d7ac",
+          "verdict": "clear",
+          "reason": "衣物亮片、人物面部与彩色背景边界可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
+      }
     }
   ],
   "routeHistory": [

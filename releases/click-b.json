@@ -116,7 +116,15 @@
         "w": 640,
         "h": 640,
         "title": "Click-B 1st",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "fad7ddfaa4fe52b054ae7871396f2ce2c16d9a1897b36dc4c77b80a413864766",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fad7ddfaa4fe52b054ae7871396f2ce2c16d9a1897b36dc4c77b80a413864766",
+          "verdict": "unclear",
+          "reason": "人物脸部及图形边缘明显压缩软化",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "catalogCount": 12,
       "catalogCountSource": "https://open.spotify.com/album/1wD0a0lKZALago4fMCkoSA"
@@ -1039,7 +1047,24 @@
       "routeId": "eadce7dd7a9c44ecce0ba",
       "catalogCount": 16,
       "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=40470390",
-      "editionNote": "指定发行实际音频曲数及位置与原版来源吻合；不代表全生涯。"
+      "editionNote": "指定发行实际音频曲数及位置与原版来源吻合；不代表全生涯。",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/040/470/390/40470390_1406527852283_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=40470390",
+        "title": "Smile (Remake Album)",
+        "w": 600,
+        "h": 600,
+        "sha256": "6a5804e03a4c937ea93ce0fcf39d95a8efaa675ced5a9b2078aef75b4de8e4d9",
+        "method": "原Genie发行ID官方页，发行日期及完整顺序曲目数核实；同产品元数据原封面。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6a5804e03a4c937ea93ce0fcf39d95a8efaa675ced5a9b2078aef75b4de8e4d9",
+          "verdict": "clear",
+          "reason": "留声机细线、画纸纹理与字形边界可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
+      }
     },
     {
       "title": "To Be Continued",

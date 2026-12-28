@@ -452,14 +452,33 @@
       "routeId": "e9f3599fcd53af8576c64",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/78/8d/64788db6-9c40-57a1-95af-6da3f46b55e0/2237220.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/78/8d/64788db6-9c40-57a1-95af-6da3f46b55e0/2237220.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/a-c-e-adventures-in-wonderland/1716274598?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "A.C.E Adventures in Wonderland"
+        "w": 600,
+        "h": 600,
+        "title": "A.C.E Adventures in Wonderland",
+        "sha256": "32fd559df89a584a61fbb6523a6431560c7acae8488555e827d1be13f9935959",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "32fd559df89a584a61fbb6523a6431560c7acae8488555e827d1be13f9935959",
+          "verdict": "clear",
+          "reason": "手写笔触、纸面颗粒、叶片插画细节可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 9,
-      "catalogCountSource": "https://music.apple.com/us/album/a-c-e-adventures-in-wonderland/1716274598?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/a-c-e-adventures-in-wonderland/1716274598?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/78/8d/64788db6-9c40-57a1-95af-6da3f46b55e0/2237220.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/a-c-e-adventures-in-wonderland/1716274598?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "A.C.E Adventures in Wonderland"
+        }
+      ]
     },
     {
       "title": "UNDER COVER",
@@ -1760,7 +1779,14 @@
         "sha256": "3fafe51ef831030ecba9eca4f35f5264b2067a9ca0935f07e9e4a4bc78eb4da6",
         "title": "Supernatural",
         "variantLabel": "Spotify 正式数字版",
-        "note": "平台发行ID已存在；正式发行名称、发行日期 2024-05-31、总曲数 6 一致；实解码 640×640。只使用平台封面链接。"
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2024-05-31、总曲数 6 一致；实解码 640×640。只使用平台封面链接。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3fafe51ef831030ecba9eca4f35f5264b2067a9ca0935f07e9e4a4bc78eb4da6",
+          "verdict": "clear",
+          "reason": "人物眼部、发丝以及镜架细纹清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       }
     },
     {
@@ -1988,7 +2014,14 @@
         "sha256": "bcbaede10bcc9e035a91ba2c9f6ecbf0674feaa096bf589b7ac8fa489d93e3b9",
         "title": "Supernatural Remix vol.1",
         "variantLabel": "Spotify 正式数字版",
-        "note": "平台发行ID已存在；正式发行名称、发行日期 2024-06-07、总曲数 12 一致；实解码 640×640。只使用平台封面链接。"
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2024-06-07、总曲数 12 一致；实解码 640×640。只使用平台封面链接。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bcbaede10bcc9e035a91ba2c9f6ecbf0674feaa096bf589b7ac8fa489d93e3b9",
+          "verdict": "clear",
+          "reason": "主标题锐利笔画与小字边沿清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "catalogCount": 12,
       "catalogCountSource": "https://open.spotify.com/album/0KUykVwqWqm8JhXlugrHtD?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=e9844625-d279-446c-98a2-ada41eef8588",

@@ -112,7 +112,15 @@
         "w": 640,
         "h": 640,
         "title": "POWER",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。",
+        "sha256": "267db1c8e6144ebde43277bb015bd8b62c8e06174519cbc2b1f947ac151bf381",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "267db1c8e6144ebde43277bb015bd8b62c8e06174519cbc2b1f947ac151bf381",
+          "verdict": "clear",
+          "reason": "机械兔内部线路、蓝色线框、细小结构清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/power-ep/1888260353"
@@ -1690,14 +1698,33 @@
       "routeId": "ed769edbe486648d1c63e",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/ba/ad/4fbaad9b-2472-41b4-1598-c3333efad1b1/4062851833981.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/ba/ad/4fbaad9b-2472-41b4-1598-c3333efad1b1/4062851833981.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/honey-single/1783428783?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Honey - Single"
+        "w": 600,
+        "h": 600,
+        "title": "Honey - Single",
+        "sha256": "70fb86b353515581eb60ea2c3e8a1a95929b6801b35ae1b59ff789da636804bc",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "70fb86b353515581eb60ea2c3e8a1a95929b6801b35ae1b59ff789da636804bc",
+          "verdict": "clear",
+          "reason": "插画红唇细笔画、文字边线和黄色背景颗粒可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/honey-single/1783428783?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/honey-single/1783428783?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/ba/ad/4fbaad9b-2472-41b4-1598-c3333efad1b1/4062851833981.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/honey-single/1783428783?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Honey - Single"
+        }
+      ]
     },
     {
       "title": "Goodbye (feat. Matoki)",

@@ -107,7 +107,15 @@
         "w": 640,
         "h": 628,
         "title": "Chakra",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "55fe3d11a0914d1b1898992c4c6d669bfd1eb97ce47d1040b730bd7ab5bf9698",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "55fe3d11a0914d1b1898992c4c6d669bfd1eb97ce47d1040b730bd7ab5bf9698",
+          "verdict": "unclear",
+          "reason": "头发与皮肤主体整体明显软糊，并有像素块感",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/6OyRVeIEwsqTT1v7OLLTlI",
       "spotify_catalog_title": "Chakra",
@@ -658,18 +666,40 @@
         {
           "title": "난 너에게 (To You)",
           "credit": "Chakra",
-          "url": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
+          "url": "https://music.bugs.co.kr/track/482907",
           "disc": 1,
           "number": 2,
-          "routeId": "te33b0169f7c8db87e93e"
+          "routeId": "te33b0169f7c8db87e93e",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11"
+          ],
+          "sourceLinkScope": "track",
+          "previousTrackUrl": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
+          "trackLinkEvidence": {
+            "source": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
+            "sourceTrackTitle": "난 너에게 (To You)",
+            "sourceCredit": "샤크라(Chakra)",
+            "note": "同源Bugs官方公开录音索引，曲名、发行名及原演唱者全部相符；不改原曲位和演唱者原存字段。"
+          }
         },
         {
           "title": "왜 나만",
           "credit": "Chakra",
-          "url": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
+          "url": "https://music.bugs.co.kr/track/482908",
           "disc": 1,
           "number": 3,
-          "routeId": "t44c6817a1b43b14ba4fc"
+          "routeId": "t44c6817a1b43b14ba4fc",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11"
+          ],
+          "sourceLinkScope": "track",
+          "previousTrackUrl": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
+          "trackLinkEvidence": {
+            "source": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
+            "sourceTrackTitle": "왜 나만",
+            "sourceCredit": "샤크라(Chakra)",
+            "note": "同源Bugs官方公开录音索引，曲名、发行名及原演唱者全部相符；不改原曲位和演唱者原存字段。"
+          }
         },
         {
           "title": "이 세상에 진실한 사랑은 거짓말이다",
@@ -771,7 +801,7 @@
         {
           "title": "난 너에게 (Remix ver.)",
           "credit": "Chakra",
-          "url": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
+          "url": "https://music.bugs.co.kr/track/482920",
           "disc": 1,
           "number": 15,
           "routeId": "t740dea7ab9970f8507dc",
@@ -779,6 +809,17 @@
             "code": "remix",
             "source": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
             "note": "正式曲名明确标注此录音版本或曲目定位，不由曲序或热度推断主打。"
+          },
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11"
+          ],
+          "sourceLinkScope": "track",
+          "previousTrackUrl": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
+          "trackLinkEvidence": {
+            "source": "https://music.bugs.co.kr/album/32557?wl_ref=list_tr_11",
+            "sourceTrackTitle": "난 너에게 (Remix ver.)",
+            "sourceCredit": "샤크라(Chakra)",
+            "note": "同源Bugs官方公开录音索引，曲名、发行名及原演唱者全部相符；不改原曲位和演唱者原存字段。"
           }
         }
       ],

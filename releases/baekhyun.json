@@ -154,7 +154,15 @@
         "w": 640,
         "h": 640,
         "title": "Dream",
-        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "837008cf4f9ea5a2b7c2aa039192918d1dfe222278cf7a7d450a1e1ac4521fc9",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "837008cf4f9ea5a2b7c2aa039192918d1dfe222278cf7a7d450a1e1ac4521fc9",
+          "verdict": "clear",
+          "reason": "文字细边、麦克风支架与衣料边界可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       }
     },
     {
@@ -2145,7 +2153,24 @@
           "routeId": "t1c222dd2524fa79bed58"
         }
       ],
-      "routeId": "e3c650c8098651490e45b"
+      "routeId": "e3c650c8098651490e45b",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2736cd409e754994862d8a68468",
+        "source": "https://open.spotify.com/album/5R1Tccp8xtfsvohFWvEPqi",
+        "title": "Runner (feat. CHANGMO)",
+        "w": 640,
+        "h": 640,
+        "sha256": "00cef6b01f0d7b9852db579830bf6eb43a79a5b7c611df36d8a33f2fb397fead",
+        "method": "已核Spotify固定专辑ID；该确切专辑官方oEmbed封面；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "00cef6b01f0d7b9852db579830bf6eb43a79a5b7c611df36d8a33f2fb397fead",
+          "verdict": "clear",
+          "reason": "星点、细长光束、文字边界与颜色层次清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
+      }
     }
   ],
   "routeHistory": [

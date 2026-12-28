@@ -357,7 +357,15 @@
         "source": "https://open.spotify.com/album/7klpmNtYwM5Q0fCRIdC21I",
         "title": "butterFLY",
         "w": 640,
-        "h": 640
+        "h": 640,
+        "sha256": "eeada014b08b15f40f903d1f9a6a2d7478e9f2aba8bedf68be6d4cc007e381d4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "eeada014b08b15f40f903d1f9a6a2d7478e9f2aba8bedf68be6d4cc007e381d4",
+          "verdict": "clear",
+          "reason": "染色发丝、耳饰、衣物细线和皮肤边界可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/butterfly/1471248210"
@@ -489,7 +497,15 @@
         "source": "https://open.spotify.com/album/0qocbypKL5iOqhvbt3n3uo",
         "title": "AMY",
         "w": 640,
-        "h": 640
+        "h": 640,
+        "sha256": "0e3bc096dad61a5c355516eac2e4067b1ea84a9e6d93016580012246f9257ce2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0e3bc096dad61a5c355516eac2e4067b1ea84a9e6d93016580012246f9257ce2",
+          "verdict": "clear",
+          "reason": "眼睫、细发丝、耳环亮珠与字形反光纹理可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "catalogCount": 12,
       "catalogCountSource": "https://music.apple.com/us/album/amy/1698505986?uo=4"
@@ -5714,6 +5730,13 @@
         "additionalSources": [
           "https://music.amazon.com.au/albums/B0749QMMT3"
         ]
+      },
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20109762",
+        "routeId": "e6e0834c5a9157cffa12e",
+        "title": "EVERYWHERE",
+        "source": "https://music.bugs.co.kr/album/20109762",
+        "catalogCount": 7
       }
     },
     {
@@ -5906,12 +5929,21 @@
       "catalogCount": 7,
       "catalogCountSource": "https://open.spotify.com/album/6rVQBEcYMuOshZ7T9ldvV1?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=dad3842c-f611-4450-8474-4c14ee39b20f",
       "fullEditionLink": {
-        "artist": "source-edition-68d997331b6c0f",
-        "routeId": "ea1ecb4271f221f463ccc",
-        "title": "HU+MAN",
-        "catalogCount": 7,
-        "source": "https://open.spotify.com/album/6rVQBEcYMuOshZ7T9ldvV1"
-      }
+        "artist": "source-edition-bugs-333214",
+        "routeId": "e476c2bc1dd742a00631e",
+        "title": "Hu+Man",
+        "source": "https://music.bugs.co.kr/album/333214",
+        "catalogCount": 7
+      },
+      "previousFullEditionLinks": [
+        {
+          "artist": "source-edition-68d997331b6c0f",
+          "routeId": "ea1ecb4271f221f463ccc",
+          "title": "HU+MAN",
+          "catalogCount": 7,
+          "source": "https://open.spotify.com/album/6rVQBEcYMuOshZ7T9ldvV1"
+        }
+      ]
     },
     {
       "title": "Winter Wonderland",

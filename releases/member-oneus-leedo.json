@@ -106,7 +106,24 @@
       ],
       "additionalSource": "https://music.bugs.co.kr/album/4144570",
       "editionNote": "Apple Music指定版总曲位与韩国发行方艺人身份交叉验证；联合署名作品与其他艺人母版分开。",
-      "routeId": "e398858953c7eaf9e9dca"
+      "routeId": "e398858953c7eaf9e9dca",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/d2/ab/e9d2ab41-2e80-7a3c-ed2e-63d2af591c54/5026854961651.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/vivienne-girl-with-lee-do-single/1888340681?uo=4",
+        "title": "Vivienne Girl (with LEE DO)",
+        "w": 600,
+        "h": 600,
+        "sha256": "3047f0d193d79e3b5d460a1657303f8f7efc78d924329051241ce70d6187e81d",
+        "method": "Apple官方固定发行ID页面日期2026-04-03、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3047f0d193d79e3b5d460a1657303f8f7efc78d924329051241ce70d6187e81d",
+          "verdict": "clear",
+          "reason": "格纹织物、透明塑料反光、浮雕文字边缘清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

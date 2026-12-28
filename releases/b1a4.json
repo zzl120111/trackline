@@ -115,7 +115,15 @@
         "w": 640,
         "h": 640,
         "title": "This Time Is Over",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "18f4808940a88c250ccc71122e6330f877ea9b9ed3ca1a097d376b19829ea89f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "18f4808940a88c250ccc71122e6330f877ea9b9ed3ca1a097d376b19829ea89f",
+          "verdict": "clear",
+          "reason": "木纹裂痕、剥落纸皮碎边和字形轮廓清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/this-time-is-over-single/1738877725"
@@ -200,7 +208,15 @@
         "w": 640,
         "h": 640,
         "title": "It B1A4",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "6d6581651891adaaf88d772bc78a0a3bf2a53e8389913893e4463a5d47b1eb1e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6d6581651891adaaf88d772bc78a0a3bf2a53e8389913893e4463a5d47b1eb1e",
+          "verdict": "clear",
+          "reason": "人物发丝、眼镜与服装图案细部可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/6AUxzDHeqd3uqtqmUjhCP1"
@@ -2505,7 +2521,24 @@
       "routeId": "ecbc000223ad380dfddd4",
       "catalogCount": 10,
       "catalogCountSource": "https://store.universal-music.co.jp/products/upch2166",
-      "editionNote": "日本环球官方对应CD目录及日期核验，题名顺序一致；Best 2CD各10不计附Blu-ray。"
+      "editionNote": "日本环球官方对应CD目录及日期核验，题名顺序一致；Best 2CD各10不计附Blu-ray。",
+      "cover": {
+        "provider": "Universal Music Japan Store",
+        "url": "https://store.universal-music.co.jp/cdn/shop/files/UPCH-2166.png?v=1747519762",
+        "source": "https://store.universal-music.co.jp/products/upch2166",
+        "title": "5 (通常盤 UPCH-2166)",
+        "w": 500,
+        "h": 500,
+        "sha256": "86aeb6fa325c1f965394203dbb26c913bd336b7c7127832701c17f542098b120",
+        "method": "官方商品固定SKU及版式标题一致；商品全曲序标题核实；元数据商品封面。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "86aeb6fa325c1f965394203dbb26c913bd336b7c7127832701c17f542098b120",
+          "verdict": "clear",
+          "reason": "人物发丝、服装织纹、背景窗框细边可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
+      }
     },
     {
       "title": "B1A4 JAPAN BEST ALBUM 2012-2018",

@@ -507,15 +507,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7e/09/46/7e0946f0-0b92-c305-00aa-6e6a83ad7f15/8809231382068_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7e/09/46/7e0946f0-0b92-c305-00aa-6e6a83ad7f15/8809231382068_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/two-things-needed-for-the-same-purpose-and-5-objets/1698315987",
-        "w": 100,
-        "h": 100,
-        "title": "Two Things Needed For The Same Purpose And 5 Objets"
+        "w": 600,
+        "h": 600,
+        "title": "Two Things Needed For The Same Purpose And 5 Objets",
+        "sha256": "7c6b09cd5e583dfffe3d61bf63a80f93526fe59d6075afb76ea995e5fad8752b",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7c6b09cd5e583dfffe3d61bf63a80f93526fe59d6075afb76ea995e5fad8752b",
+          "verdict": "clear",
+          "reason": "版画线条极细密，纸面纹理、笔触清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "routeId": "e9add5c49a6abb9f92063",
       "catalogCount": 14,
-      "catalogCountSource": "https://music.apple.com/us/album/two-things-needed-for-the-same-purpose-and-5-objets/1698315987?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/two-things-needed-for-the-same-purpose-and-5-objets/1698315987?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7e/09/46/7e0946f0-0b92-c305-00aa-6e6a83ad7f15/8809231382068_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/two-things-needed-for-the-same-purpose-and-5-objets/1698315987",
+          "w": 100,
+          "h": 100,
+          "title": "Two Things Needed For The Same Purpose And 5 Objets"
+        }
+      ]
     },
     {
       "title": "The Very Best Of Browneyes 'Take A Favorite'",
@@ -704,7 +723,24 @@
       ],
       "editionNote": "Melon与Genie列出该精选辑的完整19曲位与2007-06-12日期。第2曲为成员Naul独唱；第3曲为与张惠珍合唱的翻唱版本。曲位已核，除第3、19曲独立平台链接外，其余外部来源指向该精选辑，不能视为已核实单曲ID。",
       "creditsNote": "官方平台专辑署名Brown Eyes；非每一曲均由两名成员演唱。",
-      "routeId": "eb747ae5106e4472e7559"
+      "routeId": "eb747ae5106e4472e7559",
+      "cover": {
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/003/52/513/352513_500.jpg",
+        "source": "https://www.melon.com/album/music.htm?albumId=352513",
+        "title": "The Very Best Of Browneyes 'Take A Favorite'",
+        "w": 500,
+        "h": 500,
+        "sha256": "d6f356ef07c74358ad692b7ffd17c9ac18a9b515793070562cfd0e3ee12dcdb7",
+        "method": "同Melon发行ID原官方页，日期及全部曲序标题一致；原专辑元图。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d6f356ef07c74358ad692b7ffd17c9ac18a9b515793070562cfd0e3ee12dcdb7",
+          "verdict": "clear",
+          "reason": "书刊印刷纹、插画发丝及纸面裂纹细节清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

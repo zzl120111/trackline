@@ -456,7 +456,24 @@
         }
       ],
       "editionNote": "Genie同一发行官方发行方详细曲序及5曲说明；Melon2692927同日期5曲。直接Bugs受403、Apple同版超时未宣称取得。",
-      "routeId": "ef9b471bf1cd166fd6812"
+      "routeId": "ef9b471bf1cd166fd6812",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/835/702/80835702_1466760867629_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80835702",
+        "title": "HIGH HEELS",
+        "w": 600,
+        "h": 600,
+        "sha256": "9371dd38bfb29c9638eff9be4b4e0c9e0994e8525217027cf180225ded240d02",
+        "method": "原Genie发行ID官方页，发行日期及完整顺序曲目数核实；同产品元数据原封面。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9371dd38bfb29c9638eff9be4b4e0c9e0994e8525217027cf180225ded240d02",
+          "verdict": "clear",
+          "reason": "文字边缘、高跟鞋及人体轮廓清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
+      }
     },
     {
       "title": "변했어",
@@ -1411,7 +1428,15 @@
         "w": 640,
         "h": 640,
         "title": "LOVE 2",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "9e43f0b27dfbb371b62b3e5ddca7532a0686b0c371f8239d5d79428dfd002c3c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9e43f0b27dfbb371b62b3e5ddca7532a0686b0c371f8239d5d79428dfd002c3c",
+          "verdict": "clear",
+          "reason": "拼贴相片边界、金属环纹与花瓣细节清晰",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/love-2-single/1856827689"

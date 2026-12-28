@@ -67,7 +67,24 @@
       "routeId": "e0eedee3ef07a9d17913a",
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/1600423424",
-      "editionNote": "该指定发行的实际音频曲数及曲序已与来源核对；非全生涯。"
+      "editionNote": "该指定发行的实际音频曲数及曲序已与来源核对；非全生涯。",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/082/439/519/82439519_1641186585030_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=82439519",
+        "title": "FIRST IMPACT",
+        "w": 600,
+        "h": 600,
+        "sha256": "14789b8f45f0748adcda0f962f114487a5820c8ccd973823e9d952d135eda98f",
+        "method": "原Genie发行ID官方页，发行日期及完整顺序曲目数核实；同产品元数据原封面。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "14789b8f45f0748adcda0f962f114487a5820c8ccd973823e9d952d135eda98f",
+          "verdict": "clear",
+          "reason": "金属字边、细暗光束与渐层纹理清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
+      }
     },
     {
       "title": "<Queendom2>, Pt. 1-2",
@@ -1738,7 +1755,15 @@
         "w": 640,
         "h": 640,
         "title": "Yum",
-        "note": "同发行Spotify官方页面OG原图，页面标题、年份、曲数及稳定album ID已核，实际解码尺寸核验；浏览器展示引用。"
+        "note": "同发行Spotify官方页面OG原图，页面标题、年份、曲数及稳定album ID已核，实际解码尺寸核验；浏览器展示引用。",
+        "sha256": "01b149ddabf62e348e8de339800afc65101f8f347101a21be2f99b939108e9e2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "01b149ddabf62e348e8de339800afc65101f8f347101a21be2f99b939108e9e2",
+          "verdict": "clear",
+          "reason": "金属浮雕字体微细边缘、反光层次及细纹可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       }
     },
     {
@@ -2185,7 +2210,47 @@
           "routeId": "tb773db27cc8b8f03525d"
         }
       ],
-      "routeId": "e03c2c30ce859dbf8234c"
+      "routeId": "e03c2c30ce859dbf8234c",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyupyujin.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-yujin-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian YUJIN ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "056c2bcbfee033e549a49bf69d8409fd712b6c6fe6e2e78b70d23647d0a6f801",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "056c2bcbfee033e549a49bf69d8409fd712b6c6fe6e2e78b70d23647d0a6f801",
+          "verdict": "clear",
+          "reason": "眼睫、虹膜、针织衣物和透明耳饰细部可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (YUJIN ver.)",
+        "catalogNumber": "BVC8-20"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyupyujin.png",
+          "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-yujin-ver-%e3%80%91/",
+          "title": "<FLY-UP>（日本CD Kep1ian YUJIN ver.）",
+          "w": 904,
+          "h": 902,
+          "sha256": "056c2bcbfee033e549a49bf69d8409fd712b6c6fe6e2e78b70d23647d0a6f801",
+          "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "056c2bcbfee033e549a49bf69d8409fd712b6c6fe6e2e78b70d23647d0a6f801",
+            "verdict": "clear",
+            "reason": "眼睫、虹膜、针织衣物和透明耳饰细部可辨",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (YUJIN ver.)",
+          "catalogNumber": "BVC8-20"
+        }
+      ]
     },
     {
       "title": "<FLY-UP>（日本CD Kep1ian XIAOTING ver.）",
@@ -2256,7 +2321,47 @@
           "routeId": "t3e51db8723e4f47334d9"
         }
       ],
-      "routeId": "ea5b7e6e0fab2e7808cda"
+      "routeId": "ea5b7e6e0fab2e7808cda",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyupxia.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian XIAOTING ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "9e4188b7234de67b2b08cb9a8d720914b568bef39fb2f23e18c106036c19626d",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9e4188b7234de67b2b08cb9a8d720914b568bef39fb2f23e18c106036c19626d",
+          "verdict": "clear",
+          "reason": "面部细雀斑、眼睫及红色发丝清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (XIAOTING ver.)",
+        "catalogNumber": "BVC8-21"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyupxia.png",
+          "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+          "title": "<FLY-UP>（日本CD Kep1ian XIAOTING ver.）",
+          "w": 904,
+          "h": 902,
+          "sha256": "9e4188b7234de67b2b08cb9a8d720914b568bef39fb2f23e18c106036c19626d",
+          "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "9e4188b7234de67b2b08cb9a8d720914b568bef39fb2f23e18c106036c19626d",
+            "verdict": "clear",
+            "reason": "面部细雀斑、眼睫及红色发丝清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (XIAOTING ver.)",
+          "catalogNumber": "BVC8-21"
+        }
+      ]
     },
     {
       "title": "<FLY-UP>（日本CD Kep1ian MASHIRO ver.）",
@@ -2327,7 +2432,47 @@
           "routeId": "t58f0fbffb992d3243e5d"
         }
       ],
-      "routeId": "e8eb2b29221d9e94f4988"
+      "routeId": "e8eb2b29221d9e94f4988",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyup-mashiro.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-mashiro-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian MASHIRO ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "f3ea8a7a537f65bb1337e1faa4a001dbfefb6a03df4eac853c31702dd4f88f05",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f3ea8a7a537f65bb1337e1faa4a001dbfefb6a03df4eac853c31702dd4f88f05",
+          "verdict": "clear",
+          "reason": "眼部、嘴唇细纹、编织项链和花形耳饰清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (MASHIRO ver.)",
+        "catalogNumber": "BVC8-22"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyup-mashiro.png",
+          "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-mashiro-ver-%e3%80%91/",
+          "title": "<FLY-UP>（日本CD Kep1ian MASHIRO ver.）",
+          "w": 904,
+          "h": 902,
+          "sha256": "f3ea8a7a537f65bb1337e1faa4a001dbfefb6a03df4eac853c31702dd4f88f05",
+          "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "f3ea8a7a537f65bb1337e1faa4a001dbfefb6a03df4eac853c31702dd4f88f05",
+            "verdict": "clear",
+            "reason": "眼部、嘴唇细纹、编织项链和花形耳饰清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (MASHIRO ver.)",
+          "catalogNumber": "BVC8-22"
+        }
+      ]
     },
     {
       "title": "<FLY-UP>（日本CD Kep1ian CHAEHYUN ver.）",
@@ -2398,7 +2543,47 @@
           "routeId": "t6391eb7fdce2e819cf6b"
         }
       ],
-      "routeId": "e64440db1de02d4f4a577"
+      "routeId": "e64440db1de02d4f4a577",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyupchaehyun.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-chaehyun-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian CHAEHYUN ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "8c43f758ab50413afd29e4fdb3ecec65214f6c627bbba18e229c288c6fb2b393",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8c43f758ab50413afd29e4fdb3ecec65214f6c627bbba18e229c288c6fb2b393",
+          "verdict": "clear",
+          "reason": "眼睫、面部细雀斑与发丝边缘清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (CHAEHYUN ver.)",
+        "catalogNumber": "BVC8-23"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyupchaehyun.png",
+          "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-chaehyun-ver-%e3%80%91/",
+          "title": "<FLY-UP>（日本CD Kep1ian CHAEHYUN ver.）",
+          "w": 904,
+          "h": 902,
+          "sha256": "8c43f758ab50413afd29e4fdb3ecec65214f6c627bbba18e229c288c6fb2b393",
+          "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "8c43f758ab50413afd29e4fdb3ecec65214f6c627bbba18e229c288c6fb2b393",
+            "verdict": "clear",
+            "reason": "眼睫、面部细雀斑与发丝边缘清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (CHAEHYUN ver.)",
+          "catalogNumber": "BVC8-23"
+        }
+      ]
     },
     {
       "title": "<FLY-UP>（日本CD Kep1ian DAYEON ver.）",
@@ -2469,7 +2654,47 @@
           "routeId": "t7835b3f5fb23398e25b8"
         }
       ],
-      "routeId": "e9b59910dc469f36a72fa"
+      "routeId": "e9b59910dc469f36a72fa",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyupdayeon.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-dayeon-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian DAYEON ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "c565a3df71676607cff4e1c9aaa11e3216dbdac77df9a76a6019059114a443e9",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c565a3df71676607cff4e1c9aaa11e3216dbdac77df9a76a6019059114a443e9",
+          "verdict": "clear",
+          "reason": "人像虹膜、发丝及唇部轮廓清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (DAYEON ver.)",
+        "catalogNumber": "BVC8-24"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyupdayeon.png",
+          "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-dayeon-ver-%e3%80%91/",
+          "title": "<FLY-UP>（日本CD Kep1ian DAYEON ver.）",
+          "w": 904,
+          "h": 902,
+          "sha256": "c565a3df71676607cff4e1c9aaa11e3216dbdac77df9a76a6019059114a443e9",
+          "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "c565a3df71676607cff4e1c9aaa11e3216dbdac77df9a76a6019059114a443e9",
+            "verdict": "clear",
+            "reason": "人像虹膜、发丝及唇部轮廓清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (DAYEON ver.)",
+          "catalogNumber": "BVC8-24"
+        }
+      ]
     },
     {
       "title": "<FLY-UP>（日本CD Kep1ian HIKARU ver.）",
@@ -2540,7 +2765,47 @@
           "routeId": "tf0fbef14805dbcaccfe3"
         }
       ],
-      "routeId": "ee945b27ce85d4b4a1c20"
+      "routeId": "ee945b27ce85d4b4a1c20",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyuphikaru.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-hikaru-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian HIKARU ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "63c6dcd18134920910e9f06c7e7684b54fb75b5a2dbe645ded6df900ee3ffb99",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "63c6dcd18134920910e9f06c7e7684b54fb75b5a2dbe645ded6df900ee3ffb99",
+          "verdict": "clear",
+          "reason": "人像眼睫、细发丝和唇部高光细节可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (HIKARU ver.)",
+        "catalogNumber": "BVC8-25"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyuphikaru.png",
+          "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-hikaru-ver-%e3%80%91/",
+          "title": "<FLY-UP>（日本CD Kep1ian HIKARU ver.）",
+          "w": 904,
+          "h": 902,
+          "sha256": "63c6dcd18134920910e9f06c7e7684b54fb75b5a2dbe645ded6df900ee3ffb99",
+          "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "63c6dcd18134920910e9f06c7e7684b54fb75b5a2dbe645ded6df900ee3ffb99",
+            "verdict": "clear",
+            "reason": "人像眼睫、细发丝和唇部高光细节可辨",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (HIKARU ver.)",
+          "catalogNumber": "BVC8-25"
+        }
+      ]
     },
     {
       "title": "<FLY-UP>（日本CD Kep1ian HUENING BAHIYYIH ver.）",
@@ -2611,7 +2876,47 @@
           "routeId": "tce2b9a6e1d51fb916500"
         }
       ],
-      "routeId": "ea339b575c1cff23a753a"
+      "routeId": "ea339b575c1cff23a753a",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2022/09/flyup-huening.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-huening-bahiyyih-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian HUENING BAHIYYIH ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "a25553933bda7f8145da75c02e37ec50ac135fbc4b9125a2aabba896b64e81ec",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a25553933bda7f8145da75c02e37ec50ac135fbc4b9125a2aabba896b64e81ec",
+          "verdict": "clear",
+          "reason": "眼睫、细雀斑及发丝清楚，原风格肤质细节可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (HUENING BAHIYYIH ver.)",
+        "catalogNumber": "BVC8-26"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2022/09/flyup-huening.png",
+          "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-huening-bahiyyih-ver-%e3%80%91/",
+          "title": "<FLY-UP>（日本CD Kep1ian HUENING BAHIYYIH ver.）",
+          "w": 904,
+          "h": 902,
+          "sha256": "a25553933bda7f8145da75c02e37ec50ac135fbc4b9125a2aabba896b64e81ec",
+          "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "a25553933bda7f8145da75c02e37ec50ac135fbc4b9125a2aabba896b64e81ec",
+            "verdict": "clear",
+            "reason": "眼睫、细雀斑及发丝清楚，原风格肤质细节可辨",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (HUENING BAHIYYIH ver.)",
+          "catalogNumber": "BVC8-26"
+        }
+      ]
     },
     {
       "title": "<FLY-UP>（日本CD Kep1ian YOUNGEUN ver.）",
@@ -2682,7 +2987,47 @@
           "routeId": "t06237dafab877a6f503b"
         }
       ],
-      "routeId": "e6a9da6498a21352635c5"
+      "routeId": "e6a9da6498a21352635c5",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyup-youngeun.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-youngeun-ver-%e3%80%91-2/",
+        "title": "<FLY-UP>（日本CD Kep1ian YOUNGEUN ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "eb009d11b269b25c5b962a42f43aea1c0ad99b8bc91f0fedfc89a3d4abeab77d",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "eb009d11b269b25c5b962a42f43aea1c0ad99b8bc91f0fedfc89a3d4abeab77d",
+          "verdict": "clear",
+          "reason": "发辫细线、面部雀斑和唇部高光纹理可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (YOUNGEUN ver.)",
+        "catalogNumber": "BVC8-27"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyup-youngeun.png",
+          "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-youngeun-ver-%e3%80%91-2/",
+          "title": "<FLY-UP>（日本CD Kep1ian YOUNGEUN ver.）",
+          "w": 904,
+          "h": 902,
+          "sha256": "eb009d11b269b25c5b962a42f43aea1c0ad99b8bc91f0fedfc89a3d4abeab77d",
+          "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "eb009d11b269b25c5b962a42f43aea1c0ad99b8bc91f0fedfc89a3d4abeab77d",
+            "verdict": "clear",
+            "reason": "发辫细线、面部雀斑和唇部高光纹理可辨",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (YOUNGEUN ver.)",
+          "catalogNumber": "BVC8-27"
+        }
+      ]
     },
     {
       "title": "<FLY-UP>（日本CD Kep1ian YESEO ver.）",
@@ -2753,7 +3098,47 @@
           "routeId": "tc2987435403900b4737e"
         }
       ],
-      "routeId": "e1a7c8910cda89ec18d8e"
+      "routeId": "e1a7c8910cda89ec18d8e",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyup-yeseo.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-yeseo-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian YESEO ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "36de863f57376e0d9cd69e72ac7ea03475103172fcb9e11a8ee297f7eac3261d",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "36de863f57376e0d9cd69e72ac7ea03475103172fcb9e11a8ee297f7eac3261d",
+          "verdict": "clear",
+          "reason": "花形耳饰细边、发丝及衣领织纹清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (YESEO ver.)",
+        "catalogNumber": "BVC8-28"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyup-yeseo.png",
+          "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-yeseo-ver-%e3%80%91/",
+          "title": "<FLY-UP>（日本CD Kep1ian YESEO ver.）",
+          "w": 904,
+          "h": 902,
+          "sha256": "36de863f57376e0d9cd69e72ac7ea03475103172fcb9e11a8ee297f7eac3261d",
+          "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "36de863f57376e0d9cd69e72ac7ea03475103172fcb9e11a8ee297f7eac3261d",
+            "verdict": "clear",
+            "reason": "花形耳饰细边、发丝及衣领织纹清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (YESEO ver.)",
+          "catalogNumber": "BVC8-28"
+        }
+      ]
     },
     {
       "title": "<FLY-BY>（日本CD 初回限定A/B（同CD曲序））",
@@ -3179,7 +3564,66 @@
           "routeId": "t982104e046335c051520"
         }
       ],
-      "routeId": "ecddd7724a5549302469a"
+      "routeId": "ecddd7724a5549302469a",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2024/06/画像40.png",
+        "source": "https://kep1er.jp/discography/fly-high%e3%80%90%e5%88%9d%e5%9b%9e%e7%94%9f%e7%94%a3%e9%99%90%e5%ae%9a%e7%9b%a4b-cd%ef%bc%8b%e3%83%96%e3%83%83%e3%82%af%e3%83%ac%e3%83%83%e3%83%88%e3%80%91/",
+        "title": "<FLY-HIGH>（日本CD 初回限定A/B（同CD曲序））",
+        "w": 602,
+        "h": 601,
+        "sha256": "af76885c1941ddf02a4a1c980ada454597d4a4e91b263634ba0a30a4d9fb6f8a",
+        "method": "官方产品该特定版次名及货号、2023.11.22发行日、原CD全部曲序核实。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "af76885c1941ddf02a4a1c980ada454597d4a4e91b263634ba0a30a4d9fb6f8a",
+          "verdict": "clear",
+          "reason": "群像服饰图案、发丝与背景棋盘纹路清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "初回生産限定盤B",
+        "catalogNumber": "BVCL-1362"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2024/06/画像41.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90%e5%88%9d%e5%9b%9e%e7%94%9f%e7%94%a3%e9%99%90%e5%ae%9a%e7%9b%a4acd%ef%bc%8bblu-ray%ef%bc%8b%e3%83%96%e3%83%83%e3%82%af%e3%83%ac%e3%83%83%e3%83%88%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD 初回限定A/B（同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "094f8e5c0c2fb082d32e2b35a556fb2dbe14300f68db88a764867bdf0a2f64c1",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "094f8e5c0c2fb082d32e2b35a556fb2dbe14300f68db88a764867bdf0a2f64c1",
+            "verdict": "unknown",
+            "reason": "成员脸部微小且暗调群像局部偏软，不能证明高清",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "初回生産限定盤A",
+          "catalogNumber": "BVCL-1360～1361",
+          "method": "官方产品日2023-11-22、BVCL-1360～1361，CD音频与蓝光演唱会内容分别；原图已解码，清晰度未证。"
+        },
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2024/06/画像40.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90%e5%88%9d%e5%9b%9e%e7%94%9f%e7%94%a3%e9%99%90%e5%ae%9a%e7%9b%a4b-cd%ef%bc%8b%e3%83%96%e3%83%83%e3%82%af%e3%83%ac%e3%83%83%e3%83%88%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD 初回限定A/B（同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "af76885c1941ddf02a4a1c980ada454597d4a4e91b263634ba0a30a4d9fb6f8a",
+          "method": "官方产品该特定版次名及货号、2023.11.22发行日、原CD全部曲序核实。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "af76885c1941ddf02a4a1c980ada454597d4a4e91b263634ba0a30a4d9fb6f8a",
+            "verdict": "clear",
+            "reason": "群像服饰图案、发丝与背景棋盘纹路清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "初回生産限定盤B",
+          "catalogNumber": "BVCL-1362"
+        }
+      ]
     },
     {
       "title": "<FLY-HIGH>（日本CD 通常盘）",
@@ -3265,7 +3709,47 @@
           "routeId": "t189f135109d20f6590c0"
         }
       ],
-      "routeId": "e982390714b2059081c9b"
+      "routeId": "e982390714b2059081c9b",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2024/06/画像42.png",
+        "source": "https://kep1er.jp/discography/fly-high%e3%80%90%e9%80%9a%e5%b8%b8%e7%9b%a4-cd%e3%80%91/",
+        "title": "<FLY-HIGH>（日本CD 通常盘）",
+        "w": 602,
+        "h": 601,
+        "sha256": "6fd72d163ea9253f4404278a059a02ecaf6091a8af702394a51609d6b07707da",
+        "method": "官方独立产品标题、发行日及CD音轨列表明确；主产品封面文件；不把蓝光/DVD项目算音轨。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6fd72d163ea9253f4404278a059a02ecaf6091a8af702394a51609d6b07707da",
+          "verdict": "clear",
+          "reason": "人像发丝、格纹衣服和背景几何边界可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "通常盤 (CD)",
+        "catalogNumber": "BVCL-1363"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2024/06/画像42.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90%e9%80%9a%e5%b8%b8%e7%9b%a4-cd%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD 通常盘）",
+          "w": 602,
+          "h": 601,
+          "sha256": "6fd72d163ea9253f4404278a059a02ecaf6091a8af702394a51609d6b07707da",
+          "method": "官方独立产品标题、发行日及CD音轨列表明确；主产品封面文件；不把蓝光/DVD项目算音轨。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "6fd72d163ea9253f4404278a059a02ecaf6091a8af702394a51609d6b07707da",
+            "verdict": "clear",
+            "reason": "人像发丝、格纹衣服和背景几何边界可辨",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "通常盤 (CD)",
+          "catalogNumber": "BVCL-1363"
+        }
+      ]
     },
     {
       "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
@@ -3348,7 +3832,199 @@
           "routeId": "t80608dcdc14babd50947"
         }
       ],
-      "routeId": "ee10d963c5e34e90bc8bc"
+      "routeId": "ee10d963c5e34e90bc8bc",
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2024/06/画像39.png",
+        "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4-yujin-ver-%e3%80%91/",
+        "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+        "w": 602,
+        "h": 601,
+        "sha256": "7d8d923088d946d1a1eeeb67dc474623849ea25609d1096ceb84479de210d110",
+        "method": "官方独立产品标题、发行日及CD音轨列表明确；主产品封面文件；不把蓝光/DVD项目算音轨。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7d8d923088d946d1a1eeeb67dc474623849ea25609d1096ceb84479de210d110",
+          "verdict": "clear",
+          "reason": "人物耳饰、指甲、细发丝和服饰纹理清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (YUJIN ver.)",
+        "catalogNumber": "BVC8-71"
+      },
+      "coverVariants": [
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2024/06/画像39.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4-yujin-ver-%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "7d8d923088d946d1a1eeeb67dc474623849ea25609d1096ceb84479de210d110",
+          "method": "官方独立产品标题、发行日及CD音轨列表明确；主产品封面文件；不把蓝光/DVD项目算音轨。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "7d8d923088d946d1a1eeeb67dc474623849ea25609d1096ceb84479de210d110",
+            "verdict": "clear",
+            "reason": "人物耳饰、指甲、细发丝和服饰纹理清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (YUJIN ver.)",
+          "catalogNumber": "BVC8-71"
+        },
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2023/11/画像29.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4-chaehyun-ver-%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "63409606d396cf91bb5556a04a63c545be49dbfb57003d1b308004718d878eff",
+          "method": "官方产品该特定版次名及货号、2023.11.22发行日、原CD全部曲序核实。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "63409606d396cf91bb5556a04a63c545be49dbfb57003d1b308004718d878eff",
+            "verdict": "clear",
+            "reason": "耳饰金属边缘、皮衣纹理及唇部细节清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (CHAEHYUN ver.)",
+          "catalogNumber": "BVC8-74"
+        },
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2023/11/画像31.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4-dayeon-ver-%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "0c176f821f5770e726b51f37b9956794fa2538d2bce77905e75da4db575066fc",
+          "method": "官方DAYEON单成员版商品BVC8-75，日期与CD四曲一致，第1曲官网拼写Grand Pri明显缺末字x；其他三个曲序均一致。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "0c176f821f5770e726b51f37b9956794fa2538d2bce77905e75da4db575066fc",
+            "verdict": "clear",
+            "reason": "人像细发丝、眼睫和皮革金属扣边缘清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (DAYEON ver.)",
+          "catalogNumber": "BVC8-75"
+        },
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2023/11/画像32.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4-hikaru-ver-%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "cbea999413a64c0582dd4a8df656b4ff7778b8b1c3d341387336f051de8063e9",
+          "method": "官方产品该特定版次名及货号、2023.11.22发行日、原CD全部曲序核实。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "cbea999413a64c0582dd4a8df656b4ff7778b8b1c3d341387336f051de8063e9",
+            "verdict": "clear",
+            "reason": "皮衣高光折线、细发丝与面部细节清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (HIKARU ver.)",
+          "catalogNumber": "BVC8-76"
+        },
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2023/11/画像33.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4-huening-bahiyyih-ver-%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "3f7d2d3d9f1a8bf4917a6fce781b1324aa38691155c4c083e877038cee591273",
+          "method": "官方产品该特定版次名及货号、2023.11.22发行日、原CD全部曲序核实。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "3f7d2d3d9f1a8bf4917a6fce781b1324aa38691155c4c083e877038cee591273",
+            "verdict": "clear",
+            "reason": "细发丝、项链金属纹及皮衣折痕可辨",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (HUENING BAHIYYIH ver.)",
+          "catalogNumber": "BVC8-77"
+        },
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2023/11/画像28.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "5ca1900c9b12eb207240e61ed56c10ce0d8ab214c36904dc757a4d4c4e44f0ee",
+          "method": "官方产品该特定版次名及货号、2023.11.22发行日、原CD全部曲序核实。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "5ca1900c9b12eb207240e61ed56c10ce0d8ab214c36904dc757a4d4c4e44f0ee",
+            "verdict": "clear",
+            "reason": "粉发细丝、唇部纹理和黑色服装表面细节可辨",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (XIAOTING ver.)",
+          "catalogNumber": "BVC8-72"
+        },
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2023/11/画像35.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4-yeseo-ver-%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "c06d082e2564045c3d07d4dd4e7c58cb50d22e6a5b5642c0e0717ad9ebf8f570",
+          "method": "官方产品该特定版次名及货号、2023.11.22发行日、原CD全部曲序核实。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "c06d082e2564045c3d07d4dd4e7c58cb50d22e6a5b5642c0e0717ad9ebf8f570",
+            "verdict": "clear",
+            "reason": "长发细线、发夹和服装边缘细部清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (YESEO ver.)",
+          "catalogNumber": "BVC8-79"
+        },
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2023/11/画像34.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4-youngeun-ver-%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "d0122cfe6a493efbd9108ccc372638080b391a8daf2db614923e9c14dac22c50",
+          "method": "官方产品该特定版次名及货号、2023.11.22发行日、原CD全部曲序核实。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "d0122cfe6a493efbd9108ccc372638080b391a8daf2db614923e9c14dac22c50",
+            "verdict": "clear",
+            "reason": "人像眼睫、虹膜、发丝及耳饰清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤 (YOUNGEUN ver.)",
+          "catalogNumber": "BVC8-78"
+        },
+        {
+          "provider": "Kep1er Japan Official",
+          "url": "https://kep1er.jp/wp-content/uploads/2023/11/画像30.png",
+          "source": "https://kep1er.jp/discography/fly-high%e3%80%90kep1ian%e7%9b%a4mashiro-ver-%e3%80%91/",
+          "title": "<FLY-HIGH>（日本CD Kep1ian盘（9种成员封面，同CD曲序））",
+          "w": 602,
+          "h": 601,
+          "sha256": "0498c1cbbfac31df7eca22340c7fbcc438123093c32dd0a8904f03933c734116",
+          "method": "官方产品该特定版次名及货号、2023.11.22发行日、原CD全部曲序核实。；原图实际解码，原始像素局部目视。",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "0498c1cbbfac31df7eca22340c7fbcc438123093c32dd0a8904f03933c734116",
+            "verdict": "clear",
+            "reason": "人像细发丝、虹膜、眼睫及衣服细纹清楚",
+            "checkedAt": "2026-12-28T18:36:14+08:00"
+          },
+          "variantLabel": "Kep1ian盤(MASHIRO ver.)",
+          "catalogNumber": "BVC8-73"
+        }
+      ]
     }
   ],
   "routeHistory": [

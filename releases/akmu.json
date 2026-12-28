@@ -35,7 +35,14 @@
         "sha256": "9a5574ba38bf0613bf5559682db80f56a765b691f2ff9443832484d763ea337a",
         "title": "KPOPSTAR Season2 'Don't Cross Your Leg",
         "variantLabel": "Spotify 正式数字版",
-        "note": "平台发行ID已存在；正式发行名称、发行日期 2012-11-25、总曲数 1 一致；实解码 640×640。只使用平台封面链接。"
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2012-11-25、总曲数 1 一致；实解码 640×640。只使用平台封面链接。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9a5574ba38bf0613bf5559682db80f56a765b691f2ff9443832484d763ea337a",
+          "verdict": "clear",
+          "reason": "人物眼镜、吉他细弦、麦克风网罩和标题边界可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/kpopstar-season2-dont-cross-your-leg-single/1860420683"
@@ -87,7 +94,14 @@
         "sha256": "c505da84244ffdbcfd6f364146342a7ffa2177a81589dbc037bdb08246934d9c",
         "title": "KPOPSTAR Season2 'You Are Attractive'",
         "variantLabel": "Spotify 正式数字版",
-        "note": "平台发行ID已存在；正式发行名称、发行日期 2012-12-12、总曲数 1 一致；实解码 640×640。只使用平台封面链接。"
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2012-12-12、总曲数 1 一致；实解码 640×640。只使用平台封面链接。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c505da84244ffdbcfd6f364146342a7ffa2177a81589dbc037bdb08246934d9c",
+          "verdict": "clear",
+          "reason": "玻璃镜框、人物发丝与灯点细节清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/kpopstar-season2-you-are-attractive-single/1860420947"
@@ -1887,14 +1901,33 @@
       "routeId": "e1bc487d6dfee250364ec",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/fb/10/f2fb105f-a056-cf12-36b0-bb2550f6d49b/8800303087386_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/fb/10/f2fb105f-a056-cf12-36b0-bb2550f6d49b/8800303087386_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/dada-akmu-x-cookierun-single/1804252950?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "DADA (AKMU X CookieRun) - Single"
+        "w": 600,
+        "h": 600,
+        "title": "DADA (AKMU X CookieRun) - Single",
+        "sha256": "f5d6f9714c5a6bf7f6896da49bdaee0f68d2e49e4855e8c7f27e4f2e20b4b04d",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f5d6f9714c5a6bf7f6896da49bdaee0f68d2e49e4855e8c7f27e4f2e20b4b04d",
+          "verdict": "clear",
+          "reason": "饼干表面细颗粒、糖霜纹与图形文字边缘可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/dada-akmu-x-cookierun-single/1804252950?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/dada-akmu-x-cookierun-single/1804252950?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/fb/10/f2fb105f-a056-cf12-36b0-bb2550f6d49b/8800303087386_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dada-akmu-x-cookierun-single/1804252950?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "DADA (AKMU X CookieRun) - Single"
+        }
+      ]
     },
     {
       "title": "DADA (쿠키런 뮤직 콜라보 프로젝트)",

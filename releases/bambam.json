@@ -591,7 +591,15 @@
         "w": 640,
         "h": 640,
         "title": "Skrrt",
-        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "727431ad7cb3df6dad8200cf892c68378ad681cb092b7268f03e5fc1f4591461",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "727431ad7cb3df6dad8200cf892c68378ad681cb092b7268f03e5fc1f4591461",
+          "verdict": "clear",
+          "reason": "图形字体、首饰反光及原版划痕颗粒细节可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       }
     },
     {
@@ -1143,15 +1151,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/0f/b5/d50fb5ae-847b-f2f4-bf78-35484290d194/4896016210887.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/0f/b5/d50fb5ae-847b-f2f4-bf78-35484290d194/4896016210887.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/carry-you-single/1887802598?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "CARRY YOU"
+        "w": 600,
+        "h": 600,
+        "title": "CARRY YOU",
+        "sha256": "5ad5676838620861dc9d026dc077add49126ae0917f468e3ac9ebf13831beb86",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5ad5676838620861dc9d026dc077add49126ae0917f468e3ac9ebf13831beb86",
+          "verdict": "clear",
+          "reason": "人像五官与细发丝、服装饰物、高光边缘可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "routeId": "e21cff0b13381f1b33a3f",
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/carry-you-single/1887802598?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/carry-you-single/1887802598?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/0f/b5/d50fb5ae-847b-f2f4-bf78-35484290d194/4896016210887.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/carry-you-single/1887802598?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "CARRY YOU"
+        }
+      ]
     }
   ],
   "routeHistory": [

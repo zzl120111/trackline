@@ -64,14 +64,33 @@
       "routeId": "ee1628392d7472c5e35a8",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/83/51/4c83515e-b506-3e93-7804-932f1c804ed0/cover_-.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/83/51/4c83515e-b506-3e93-7804-932f1c804ed0/cover_-.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/killa-mirae-1st-mini-album-ep/1558430174?uo=4",
         "title": "KILLA",
-        "w": 100,
-        "h": 100
+        "w": 600,
+        "h": 600,
+        "sha256": "a65f2989f05238b3310770a20f601d11dd9bee3141ec4938c10c556d0a1eebff",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a65f2989f05238b3310770a20f601d11dd9bee3141ec4938c10c556d0a1eebff",
+          "verdict": "clear",
+          "reason": "透明立方体棱线和细小光束边界、色彩渐层可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/killa-mirae-1st-mini-album-ep/1558430174?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/killa-mirae-1st-mini-album-ep/1558430174?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/83/51/4c83515e-b506-3e93-7804-932f1c804ed0/cover_-.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/killa-mirae-1st-mini-album-ep/1558430174?uo=4",
+          "title": "KILLA",
+          "w": 100,
+          "h": 100
+        }
+      ]
     },
     {
       "title": "Splash",

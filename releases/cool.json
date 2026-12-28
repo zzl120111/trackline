@@ -1593,14 +1593,33 @@
       "routeId": "ef6e3a6a42d29fbf923b6",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/3b/4f/63/3b4f6359-2367-ec7c-4a97-ff77557e0821/1.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/3b/4f/63/3b4f6359-2367-ec7c-4a97-ff77557e0821/1.png/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/cool-all-time-greatest-hits-pt-1/1085987661?uo=4",
-        "w": 90,
-        "h": 100,
-        "title": "COOL: All Time Greatest Hits, Pt. 1"
+        "w": 539,
+        "h": 600,
+        "title": "COOL: All Time Greatest Hits, Pt. 1",
+        "sha256": "c67a86fe3b14d6760c32439ad62dbe8bbbf7b23276f09ae7593f013693244d9c",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c67a86fe3b14d6760c32439ad62dbe8bbbf7b23276f09ae7593f013693244d9c",
+          "verdict": "clear",
+          "reason": "楼房窗格、路灯细线与文字边沿可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 11,
-      "catalogCountSource": "https://music.apple.com/us/album/cool-all-time-greatest-hits-pt-1/1085987661?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/cool-all-time-greatest-hits-pt-1/1085987661?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/3b/4f/63/3b4f6359-2367-ec7c-4a97-ff77557e0821/1.png/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/cool-all-time-greatest-hits-pt-1/1085987661?uo=4",
+          "w": 90,
+          "h": 100,
+          "title": "COOL: All Time Greatest Hits, Pt. 1"
+        }
+      ]
     },
     {
       "title": "Summer Story",

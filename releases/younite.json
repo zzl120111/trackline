@@ -765,15 +765,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/00/86/fa008680-4dbb-8a31-aa58-f9bd82cb8c6e/820200823915.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/00/86/fa008680-4dbb-8a31-aa58-f9bd82cb8c6e/820200823915.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/acorda-pedrinho-single/6795487800?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "ACORDA PEDRINHO"
+        "w": 600,
+        "h": 600,
+        "title": "ACORDA PEDRINHO",
+        "sha256": "2d72ae3ed6405db1eea93ca5b137890eaaea5cac84d1be82283191aa549d485b",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2d72ae3ed6405db1eea93ca5b137890eaaea5cac84d1be82283191aa549d485b",
+          "verdict": "clear",
+          "reason": "大号文字笔画、原风格颗粒与渐层色块清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "routeId": "e467b816318394c7f69aa",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/acorda-pedrinho-single/6795487800?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/acorda-pedrinho-single/6795487800?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/00/86/fa008680-4dbb-8a31-aa58-f9bd82cb8c6e/820200823915.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/acorda-pedrinho-single/6795487800?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "ACORDA PEDRINHO"
+        }
+      ]
     }
   ],
   "routeHistory": [

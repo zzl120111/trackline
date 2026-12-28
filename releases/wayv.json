@@ -1804,14 +1804,33 @@
       "routeId": "ed29c36775dbe983c3b16",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/64/e1/e564e1f1-fa4d-dabe-dd0a-96d9024561c8/888735956584.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/64/e1/e564e1f1-fa4d-dabe-dd0a-96d9024561c8/888735956584.png/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/vision-wings-the-8th-mini-album/6793823334?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Vision Wings - The 8th Mini Album"
+        "w": 600,
+        "h": 600,
+        "title": "Vision Wings - The 8th Mini Album",
+        "sha256": "3646e12104df5c375cebfc4f25943b1d4f188f55703089fb1dca9a53a54ed75e",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3646e12104df5c375cebfc4f25943b1d4f188f55703089fb1dca9a53a54ed75e",
+          "verdict": "clear",
+          "reason": "金属纹章细线、刻纹和黑白边界清晰",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 7,
-      "catalogCountSource": "https://music.apple.com/us/album/vision-wings-the-8th-mini-album/6793823334?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/vision-wings-the-8th-mini-album/6793823334?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/64/e1/e564e1f1-fa4d-dabe-dd0a-96d9024561c8/888735956584.png/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/vision-wings-the-8th-mini-album/6793823334?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Vision Wings - The 8th Mini Album"
+        }
+      ]
     }
   ],
   "routeHistory": [

@@ -102,15 +102,34 @@
         }
       ],
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/6a/b0/fe6ab01b-3051-1021-90d2-1bb3c6b8e6e5/cover.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/6a/b0/fe6ab01b-3051-1021-90d2-1bb3c6b8e6e5/cover.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "provider": "Apple Music",
         "source": "https://music.apple.com/us/album/icons-single/1587838589?uo=4",
         "title": "ICONS - Single",
-        "method": "精确原版ID封面已实际解码，仅临时缓存"
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "sha256": "af624cf8d1ccd53d264ff0ac6898ff48b8a1b5121dfaba412e20205c4f2193c1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "af624cf8d1ccd53d264ff0ac6898ff48b8a1b5121dfaba412e20205c4f2193c1",
+          "verdict": "clear",
+          "reason": "衣物小图纹、发丝与人物五官清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
-      "routeId": "e98ffce7ac802236006d7"
+      "routeId": "e98ffce7ac802236006d7",
+      "previousCovers": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/6a/b0/fe6ab01b-3051-1021-90d2-1bb3c6b8e6e5/cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100,
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/icons-single/1587838589?uo=4",
+          "title": "ICONS - Single",
+          "method": "精确原版ID封面已实际解码，仅临时缓存"
+        }
+      ]
     }
   ],
   "routeHistory": []

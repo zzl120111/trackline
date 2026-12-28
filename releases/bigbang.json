@@ -1394,11 +1394,19 @@
       "cover": {
         "provider": "Spotify",
         "source": "https://open.spotify.com/album/75LBd3Qv8p2DqqGk3oykdx",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023e04b4993e7417526bdffbc5",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733e04b4993e7417526bdffbc5",
         "title": "FLOWER ROAD",
-        "w": 300,
-        "h": 300,
-        "method": "同一公开Spotify发行ID原封面，已读回验证；仅临时cache展示。"
+        "w": 640,
+        "h": 640,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "sha256": "5b2b7d8d276d755289a33efa2a1311441af78fad229f63d3616ec9d8e87f3633",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5b2b7d8d276d755289a33efa2a1311441af78fad229f63d3616ec9d8e87f3633",
+          "verdict": "clear",
+          "reason": "花瓣细脉络、水彩纹理、白线边缘清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/flower-road-single/1358544330",
@@ -1406,7 +1414,18 @@
       ],
       "routeId": "e6e775ada71d24e6f69a9",
       "catalogCount": 1,
-      "catalogCountSource": "https://open.spotify.com/album/75LBd3Qv8p2DqqGk3oykdx"
+      "catalogCountSource": "https://open.spotify.com/album/75LBd3Qv8p2DqqGk3oykdx",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "source": "https://open.spotify.com/album/75LBd3Qv8p2DqqGk3oykdx",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023e04b4993e7417526bdffbc5",
+          "title": "FLOWER ROAD",
+          "w": 300,
+          "h": 300,
+          "method": "同一公开Spotify发行ID原封面，已读回验证；仅临时cache展示。"
+        }
+      ]
     },
     {
       "title": "BiiiG",
@@ -1557,15 +1576,34 @@
       "cover": {
         "provider": "Spotify",
         "source": "https://open.spotify.com/album/4ls7QOvWzu4OGaQQSiKeDE",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c22c6d1dba584d35206a9f6",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738c22c6d1dba584d35206a9f6",
         "title": "MADE SERIES",
-        "w": 300,
-        "h": 300,
-        "method": "同一公开Spotify发行ID原封面，已读回验证；仅临时cache展示。"
+        "w": 600,
+        "h": 600,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "sha256": "481f27adc72966098724ff1b602b7d858e282b23b545ade1e52deb0d7b205392",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "481f27adc72966098724ff1b602b7d858e282b23b545ade1e52deb0d7b205392",
+          "verdict": "clear",
+          "reason": "黑白色条的锐利边缘和做旧印刷颗粒清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "routeId": "e0b692c37806c21ef10ae",
       "catalogCount": 11,
-      "catalogCountSource": "https://open.spotify.com/album/4ls7QOvWzu4OGaQQSiKeDE"
+      "catalogCountSource": "https://open.spotify.com/album/4ls7QOvWzu4OGaQQSiKeDE",
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "source": "https://open.spotify.com/album/4ls7QOvWzu4OGaQQSiKeDE",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c22c6d1dba584d35206a9f6",
+          "title": "MADE SERIES",
+          "w": 300,
+          "h": 300,
+          "method": "同一公开Spotify发行ID原封面，已读回验证；仅临时cache展示。"
+        }
+      ]
     },
     {
       "title": "GiiiRIP",

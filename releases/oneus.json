@@ -22,7 +22,24 @@
       ],
       "editionNote": "Apple美国区母版，保留实际联合署名及参与曲位，不将合作者的其他曲目计入本团。 Spotify This Is ONEUS署名互证（非版本总曲数来源）。",
       "additionalSource": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO26RWQa",
-      "routeId": "e0e24addade3245d2924e"
+      "routeId": "e0e24addade3245d2924e",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/1e/99/0b1e990c-bf90-349e-4df0-e1a2348fef71/cover-_DS.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/last-song-single/1437510154?uo=4",
+        "title": "Last Song",
+        "w": 600,
+        "h": 600,
+        "sha256": "06fc6904ab92bfe7e5e98ad8484ddc227d2d55abde925dc04826c4a141dcc1e0",
+        "method": "Apple官方固定发行ID页面日期2018-09-27、总曲数1、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "06fc6904ab92bfe7e5e98ad8484ddc227d2d55abde925dc04826c4a141dcc1e0",
+          "verdict": "clear",
+          "reason": "红绿蜡笔的细笔触与手绘线条可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
+      }
     },
     {
       "title": "Light Us",
@@ -461,16 +478,38 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t10f077fe8e5abdd21e46"
+          "url": "https://music.apple.com/us/album/a-song-written-easily/1504211733?i=1504211734&uo=4",
+          "routeId": "t10f077fe8e5abdd21e46",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/in-its-time-single/1504211733",
+            "sourceTrackTitle": "A Song Written Easily",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开Lookup同源实际HTTP200；同集合ID、日期、音频曲数、碟/原曲序、题名或已知双语题名及源署名相符；保留旧URL和原署名。"
+          }
         },
         {
           "title": "꼭꼭 숨어라 (Hide and Seek)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 2,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t4c248b59772060ad16b5"
+          "url": "https://music.apple.com/us/album/hide-and-seek/1504211733?i=1504211735&uo=4",
+          "routeId": "t4c248b59772060ad16b5",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/in-its-time-single/1504211733",
+            "sourceTrackTitle": "Hide and Seek",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开Lookup同源实际HTTP200；同集合ID、日期、音频曲数、碟/原曲序、题名或已知双语题名及源署名相符；保留旧URL和原署名。"
+          }
         }
       ],
       "additionalSource": "https://oneus.jp/korea/discography",
@@ -649,15 +688,26 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tb9a5287b274b9ab4e8ac"
+          "url": "https://music.apple.com/us/album/bbusyeo/1542749096?i=1542749097&uo=4",
+          "routeId": "tb9a5287b274b9ab4e8ac",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/bbusyeo-single/1542749096",
+            "sourceTrackTitle": "BBUSYEO",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开Lookup同源实际HTTP200；同集合ID、日期、音频曲数、碟/原曲序、题名或已知双语题名及源署名相符；保留旧URL和原署名。"
+          }
         },
         {
           "title": "뿌셔 (BBUSYEO) (Inst.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 2,
-          "url": "https://oneus.jp/korea/discography",
+          "url": "https://music.apple.com/us/album/bbusyeo-instrumental/1542749096?i=1542749100&uo=4",
           "routeId": "t26547612ddaca454b85a",
           "trackLanguage": {
             "kind": "instrumental",
@@ -669,6 +719,17 @@
             "code": "instrumental",
             "source": "https://oneus.jp/korea/discography",
             "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          },
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/bbusyeo-single/1542749096",
+            "sourceTrackTitle": "BBUSYEO (Instrumental)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开Lookup同源实际HTTP200；同集合ID、日期、音频曲数、碟/原曲序、题名或已知双语题名及源署名相符；保留旧URL和原署名。"
           }
         }
       ],
@@ -925,16 +986,38 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t69a4a0fd9431f6548772"
+          "url": "https://music.apple.com/us/album/black-mirror/1566551189?i=1566551190&uo=4",
+          "routeId": "t69a4a0fd9431f6548772",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/binary-code-ep/1566551189",
+            "sourceTrackTitle": "BLACK MIRROR",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "Connect with US",
           "credit": "ONEUS",
           "disc": 1,
           "number": 2,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t6603459a9fbb319a7167"
+          "url": "https://music.apple.com/us/album/connect-with-us/1566551189?i=1566551191&uo=4",
+          "routeId": "t6603459a9fbb319a7167",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/binary-code-ep/1566551189",
+            "sourceTrackTitle": "Connect with US",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "물과 기름 (Polarity)",
@@ -949,8 +1032,19 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 4,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t96e46e4bce0f22c68379"
+          "url": "https://music.apple.com/us/album/happy-birthday/1566551189?i=1566551193&uo=4",
+          "routeId": "t96e46e4bce0f22c68379",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/binary-code-ep/1566551189",
+            "sourceTrackTitle": "Happy Birthday",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "발키리 (Valkyrie) (Rock ver.)",
@@ -1142,15 +1236,26 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tcca6746bfad43e4accf1"
+          "url": "https://music.apple.com/us/album/life-is-beautiful/1583691378?i=1583691389&uo=4",
+          "routeId": "tcca6746bfad43e4accf1",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/oneus-theatre-life-is-beautiful-single/1583691378",
+            "sourceTrackTitle": "Life Is Beautiful",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开Lookup同源实际HTTP200；同集合ID、日期、音频曲数、碟/原曲序、题名或已知双语题名及源署名相符；保留旧URL和原署名。"
+          }
         },
         {
           "title": "Life is Beautiful (English ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 2,
-          "url": "https://oneus.jp/korea/discography",
+          "url": "https://music.apple.com/us/album/life-is-beautiful-english-version/1583691378?i=1583691390&uo=4",
           "routeId": "t3579a3b66dc41183a5d7",
           "trackLanguage": {
             "kind": "vocal",
@@ -1159,6 +1264,17 @@
             ],
             "source": "https://oneus.jp/korea/discography",
             "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          },
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/oneus-theatre-life-is-beautiful-single/1583691378",
+            "sourceTrackTitle": "Life Is Beautiful (English Version)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开Lookup同源实际HTTP200；同集合ID、日期、音频曲数、碟/原曲序、题名或已知双语题名及源署名相符；保留旧URL和原署名。"
           }
         }
       ],
@@ -1196,56 +1312,133 @@
           "credit": "ONEUS feat. Choi Ye Lim",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t8fb0248b6583f07b896c"
+          "url": "https://music.apple.com/us/album/intro-window-feat-%EC%B5%9C%EC%98%88%EB%A6%BC/1593129786?i=1593129787&uo=4",
+          "routeId": "t8fb0248b6583f07b896c",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/blood-moon/1593129786",
+            "sourceTrackTitle": "Intro : Window (feat. 최예림)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "LUNA",
           "credit": "ONEUS",
           "disc": 1,
           "number": 2,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "td973792f2fc5eac6ddb4"
+          "url": "https://music.apple.com/us/album/luna/1593129786?i=1593129788&uo=4",
+          "routeId": "td973792f2fc5eac6ddb4",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/blood-moon/1593129786",
+            "sourceTrackTitle": "LUNA",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "Yes Or No",
           "credit": "ONEUS",
           "disc": 1,
           "number": 3,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tc7afbdb1c6b944bdcd4a"
+          "url": "https://music.apple.com/us/album/yes-or-no/1593129786?i=1593129789&uo=4",
+          "routeId": "tc7afbdb1c6b944bdcd4a",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/blood-moon/1593129786",
+            "sourceTrackTitle": "Yes Or No",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "Life Is Beautiful",
           "credit": "ONEUS",
           "disc": 1,
           "number": 4,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t743408f8a748b27120b3"
+          "url": "https://music.apple.com/us/album/life-is-beautiful/1593129786?i=1593129790&uo=4",
+          "routeId": "t743408f8a748b27120b3",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/blood-moon/1593129786",
+            "sourceTrackTitle": "Life is Beautiful",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "Shut up 받고 Crazy Hot!",
           "credit": "ONEUS",
           "disc": 1,
           "number": 5,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t29237e4567b0ea10c947"
+          "url": "https://music.apple.com/us/album/shut-up-%EB%B0%9B%EA%B3%A0-crazy-hot/1593129786?i=1593129791&uo=4",
+          "routeId": "t29237e4567b0ea10c947",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/blood-moon/1593129786",
+            "sourceTrackTitle": "Shut Up 받고 Crazy Hot!",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "We're in Love",
           "credit": "ONEUS",
           "disc": 1,
           "number": 6,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tfb766501b9acd723d79a"
+          "url": "https://music.apple.com/us/album/were-in-love/1593129786?i=1593129792&uo=4",
+          "routeId": "tfb766501b9acd723d79a",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/blood-moon/1593129786",
+            "sourceTrackTitle": "We're in Love",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "Who You Are",
           "credit": "ONEUS",
           "disc": 1,
           "number": 7,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "td583aaa344a671ff5efb"
+          "url": "https://music.apple.com/us/album/who-you-are/1593129786?i=1593129793&uo=4",
+          "routeId": "td583aaa344a671ff5efb",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/blood-moon/1593129786",
+            "sourceTrackTitle": "Who You Are",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         }
       ],
       "additionalSource": "https://oneus.jp/korea/discography",
@@ -1307,7 +1500,24 @@
       ],
       "editionNote": "Apple美国区母版，保留实际联合署名及参与曲位，不将合作者的其他曲目计入本团。 Spotify This Is ONEUS署名互证（非版本总曲数来源）。",
       "additionalSource": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO26RWQa",
-      "routeId": "ec3ca79cf0c24b4e2ac9f"
+      "routeId": "ec3ca79cf0c24b4e2ac9f",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a0/8f/45/a08f45a0-589d-4f4c-4b59-bff073c2fcd5/cover_KM0014457_1.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/stay-single/1600385854?uo=4",
+        "title": "STAY",
+        "w": 600,
+        "h": 600,
+        "sha256": "3b1f4a4bacee7794438bcd02d6452a657852daad2f9ee02213f82d2d7f25a573",
+        "method": "Apple官方固定发行ID页面日期2021-12-21、总曲数2、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3b1f4a4bacee7794438bcd02d6452a657852daad2f9ee02213f82d2d7f25a573",
+          "verdict": "clear",
+          "reason": "沙漏细点绘纹理及雪花细线清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
+      }
     },
     {
       "title": "TRICKSTER",
@@ -1828,7 +2038,24 @@
           "genreSource": "https://music.apple.com/us/album/halleys-comet/1695548398?i=1695548403&uo=4",
           "routeId": "t84a943e4b3fd499a27ac"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/6d/39/706d3921-07ad-ac6e-1f01-72c19b1a0e8c/6942248343577.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1695548398",
+        "title": "PYGMALION - EP",
+        "w": 600,
+        "h": 600,
+        "sha256": "6db8b1f43e2c4a7d6263fe83847e9978a0e23f59776f7d5f728e29fc8a0f31b0",
+        "method": "Apple官方固定发行ID页面日期2023-05-08、总曲数4、逐曲序标题一致；原专辑图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6db8b1f43e2c4a7d6263fe83847e9978a0e23f59776f7d5f728e29fc8a0f31b0",
+          "verdict": "clear",
+          "reason": "暗背景中人物细发丝、条纹衣物和五官边界清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
+      }
     },
     {
       "title": "La Dolce Vita",
@@ -2133,15 +2360,26 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tfa0dc3d6e4ed85064f8d"
+          "url": "https://music.apple.com/us/album/ruperts-drop/1784152012?i=1784152013&uo=4",
+          "routeId": "tfa0dc3d6e4ed85064f8d",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/ruperts-drop-single/1784152012",
+            "sourceTrackTitle": "Rupert's drop",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开Lookup同源实际HTTP200；同集合ID、日期、音频曲数、碟/原曲序、题名或已知双语题名及源署名相符；保留旧URL和原署名。"
+          }
         },
         {
           "title": "Rupert's drop (Inst.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 2,
-          "url": "https://oneus.jp/korea/discography",
+          "url": "https://music.apple.com/us/album/ruperts-drop-instrumental/1784152012?i=1784152014&uo=4",
           "routeId": "te0117ecb0b1dd3a107a8",
           "trackLanguage": {
             "kind": "instrumental",
@@ -2153,6 +2391,17 @@
             "code": "instrumental",
             "source": "https://oneus.jp/korea/discography",
             "note": "已核发行清单明确命名的曲目版本，非曲序推断。"
+          },
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/ruperts-drop-single/1784152012",
+            "sourceTrackTitle": "Rupert's drop (Instrumental)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开Lookup同源实际HTTP200；同集合ID、日期、音频曲数、碟/原曲序、题名或已知双语题名及源署名相符；保留旧URL和原署名。"
           }
         }
       ],
@@ -2190,136 +2439,323 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "te7fddc5103b29f18fc3d"
+          "url": "https://music.apple.com/us/album/ikuk/1789017572?i=1789017573&uo=4",
+          "routeId": "te7fddc5103b29f18fc3d",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "IKUK",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "We Are Young",
           "credit": "ONEUS",
           "disc": 1,
           "number": 2,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t05ce91782a6c1375acd2"
+          "url": "https://music.apple.com/us/album/we-are-young/1789017572?i=1789017574&uo=4",
+          "routeId": "t05ce91782a6c1375acd2",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "We Are Young",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "DEVILISH LOVE",
           "credit": "ONEUS",
           "disc": 1,
           "number": 3,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t103b884b98ae52861e9a"
+          "url": "https://music.apple.com/us/album/devilish-love/1789017572?i=1789017575&uo=4",
+          "routeId": "t103b884b98ae52861e9a",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "DEVILISH LOVE",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "W",
           "credit": "ONEUS",
           "disc": 1,
           "number": 4,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tff41a7f943f3720b2e5f"
+          "url": "https://music.apple.com/us/album/w/1789017572?i=1789017577&uo=4",
+          "routeId": "tff41a7f943f3720b2e5f",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "W",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "루퍼트의 눈물 (Rupert's drop)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 5,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tf7c410771e7ff957244a"
+          "url": "https://music.apple.com/us/album/ruperts-drop/1789017572?i=1789017578&uo=4",
+          "routeId": "tf7c410771e7ff957244a",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "Rupert's drop",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "발키리 (Valkyrie) (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 6,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t3c0cbf06dac30214d835"
+          "url": "https://music.apple.com/us/album/valkyrie-penta-ver/1789017572?i=1789017579&uo=4",
+          "routeId": "t3c0cbf06dac30214d835",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "Valkyrie (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "태양이 떨어진다 (Twilight) (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 7,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tb63b60f191bda7dae5b8"
+          "url": "https://music.apple.com/us/album/twilight-penta-ver/1789017572?i=1789017581&uo=4",
+          "routeId": "tb63b60f191bda7dae5b8",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "Twilight (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "가자 (LIT) (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 8,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t221893ec21673c516e46"
+          "url": "https://music.apple.com/us/album/lit-penta-ver/1789017572?i=1789017582&uo=4",
+          "routeId": "t221893ec21673c516e46",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "LIT (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "쉽게 쓰여진 노래 (A Song Written Easily) (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 9,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t057a9a219ad99113a78a"
+          "url": "https://music.apple.com/us/album/a-song-written-easily-penta-ver/1789017572?i=1789017583&uo=4",
+          "routeId": "t057a9a219ad99113a78a",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "A Song Written Easily (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "TO BE OR NOT TO BE (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 10,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tdc5184ae9d44cfde3c01"
+          "url": "https://music.apple.com/us/album/to-be-or-not-to-be-penta-ver/1789017572?i=1789017584&uo=4",
+          "routeId": "tdc5184ae9d44cfde3c01",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "TO BE OR NOT TO BE (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "뿌셔 (BBUSYEO) (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 11,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t15ff22e810eb4b72a074"
+          "url": "https://music.apple.com/us/album/bbusyeo-penta-ver/1789017572?i=1789017586&uo=4",
+          "routeId": "t15ff22e810eb4b72a074",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "BBUSYEO (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "반박불가 (No diggity) (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 12,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t8cf50197f3870b48a9b0"
+          "url": "https://music.apple.com/us/album/no-diggity-penta-ver/1789017572?i=1789017587&uo=4",
+          "routeId": "t8cf50197f3870b48a9b0",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "No diggity (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "BLACK MIRROR (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 13,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t0232b2664cb1288b997e"
+          "url": "https://music.apple.com/us/album/black-mirror-penta-ver/1789017572?i=1789017588&uo=4",
+          "routeId": "t0232b2664cb1288b997e",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "BLACK MIRROR (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "Life is Beautiful (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 14,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t1ea11ca13503b5014981"
+          "url": "https://music.apple.com/us/album/life-is-beautiful-penta-ver/1789017572?i=1789017739&uo=4",
+          "routeId": "t1ea11ca13503b5014981",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "Life is Beautiful (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "월하미인 (月下美人 : LUNA) (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 15,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tfc8f2b996c3f37633009"
+          "url": "https://music.apple.com/us/album/luna-penta-ver/1789017572?i=1789017740&uo=4",
+          "routeId": "tfc8f2b996c3f37633009",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "LUNA (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "덤벼 (Bring it on) (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 16,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tfee4d503284f95483773"
+          "url": "https://music.apple.com/us/album/bring-it-on-penta-ver/1789017572?i=1789017741&uo=4",
+          "routeId": "tfee4d503284f95483773",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "Bring it on (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、韩/英文授权题名对应及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "Same Scent (Penta Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 17,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "tb7783ae48bdbe57fad7a"
+          "url": "https://music.apple.com/us/album/same-scent-penta-ver/1789017572?i=1789017742&uo=4",
+          "routeId": "tb7783ae48bdbe57fad7a",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/dear-m/1789017572",
+            "sourceTrackTitle": "Same Scent (Penta Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         }
       ],
       "additionalSource": "https://oneus.jp/korea/discography",
@@ -2395,39 +2831,83 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "te3d88a2d2eb24ef94948"
+          "url": "https://music.apple.com/us/album/x/1822191908?i=1822191909&uo=4",
+          "routeId": "te3d88a2d2eb24ef94948",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/5x-ep/1822191908",
+            "sourceTrackTitle": "X",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "LOVE ME or LOSER",
           "credit": "ONEUS",
           "disc": 1,
           "number": 2,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t3b8d375cd7d71a588c7e"
+          "url": "https://music.apple.com/us/album/love-me-or-loser/1822191908?i=1822191913&uo=4",
+          "routeId": "t3b8d375cd7d71a588c7e",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/5x-ep/1822191908",
+            "sourceTrackTitle": "LOVE ME or LOSER",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "RELOAD",
           "credit": "ONEUS",
           "disc": 1,
           "number": 3,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t9edc7161a2be6b05a148"
+          "url": "https://music.apple.com/us/album/reload/1822191908?i=1822191915&uo=4",
+          "routeId": "t9edc7161a2be6b05a148",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/5x-ep/1822191908",
+            "sourceTrackTitle": "RELOAD",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "BAD",
           "credit": "ONEUS",
           "disc": 1,
           "number": 4,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "ta1a199fb5a89b190a2cc"
+          "url": "https://music.apple.com/us/album/bad/1822191908?i=1822191917&uo=4",
+          "routeId": "ta1a199fb5a89b190a2cc",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/5x-ep/1822191908",
+            "sourceTrackTitle": "BAD",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "TIME MACHINE (Korean Ver.)",
           "credit": "ONEUS",
           "disc": 1,
           "number": 5,
-          "url": "https://oneus.jp/korea/discography",
+          "url": "https://music.apple.com/us/album/time-machine-korean-ver/1822191908?i=1822191918&uo=4",
           "routeId": "t4c443a3c0a6e559bcdb8",
           "trackLanguage": {
             "kind": "vocal",
@@ -2436,6 +2916,17 @@
             ],
             "source": "https://oneus.jp/korea/discography",
             "note": "已核发行曲目名明确标注语言版本，不判断每一句用语。"
+          },
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/5x-ep/1822191908",
+            "sourceTrackTitle": "TIME MACHINE (Korean Ver.)",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
           }
         }
       ],
@@ -2511,24 +3002,57 @@
           "credit": "ONEUS",
           "disc": 1,
           "number": 1,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t74cce3160336db8d0c31"
+          "url": "https://music.apple.com/us/album/grenade/1868336540?i=1868336541&uo=4",
+          "routeId": "t74cce3160336db8d0c31",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/%E5%8E%9F-single/1868336540",
+            "sourceTrackTitle": "Grenade",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "STOP & MOVE",
           "credit": "ONEUS",
           "disc": 1,
           "number": 2,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "taddd149c11c406ff7629"
+          "url": "https://music.apple.com/us/album/stop-move/1868336540?i=1868336963&uo=4",
+          "routeId": "taddd149c11c406ff7629",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/%E5%8E%9F-single/1868336540",
+            "sourceTrackTitle": "STOP & MOVE",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         },
         {
           "title": "When you're close to me",
           "credit": "ONEUS",
           "disc": 1,
           "number": 3,
-          "url": "https://oneus.jp/korea/discography",
-          "routeId": "t19b88a258e5eedcf2b76"
+          "url": "https://music.apple.com/us/album/when-youre-close-to-me/1868336540?i=1868336964&uo=4",
+          "routeId": "t19b88a258e5eedcf2b76",
+          "alternateSources": [
+            "https://oneus.jp/korea/discography"
+          ],
+          "previousTrackUrl": "https://oneus.jp/korea/discography",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://music.apple.com/us/album/%E5%8E%9F-single/1868336540",
+            "sourceTrackTitle": "When you're close to me",
+            "sourceCredit": "ONEUS",
+            "note": "Apple公开iTunes Lookup HTTP200：原US集合ID、发行日期、音频曲数、碟/轨原序、题名及署名匹配。保留原曲名、署名和URL；源署名原文另记。"
+          }
         }
       ],
       "additionalSource": "https://oneus.jp/korea/discography",

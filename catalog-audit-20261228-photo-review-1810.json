@@ -1,0 +1,4377 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-28T18:49:02+08:00",
+  "methods": "已有授权图完整画面及原像素局部目视，SHA复算；不把尺寸视为清晰证据。成员须独立单人图；多人移到关联情境图，不删原始数据。",
+  "reviews": [
+    {
+      "counts": {
+        "reviewed": 48,
+        "clear": 15,
+        "unclear": 33,
+        "contextMoves": 9,
+        "strict_clear": 15,
+        "strict_unclear": 24
+      },
+      "reviews": [
+        {
+          "i": 0,
+          "id": "member-100percent-changbum",
+          "path": "assets/artist-photos/member-100percent-changbum-2012-11-03-7d6657eb6e.jpg",
+          "sha": "7d6657eb6e0af20d8e8aef606a27622530ea270d3564e49e247bde8e32b9e08b",
+          "w": 1200,
+          "h": 800,
+          "verdict": "unclear",
+          "reason": "旁侧另有人物可见，非严格独立构图。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 1,
+          "id": "member-2am-changmin-lee",
+          "path": "assets/artist-photos/member-2am-changmin-lee.jpg",
+          "sha": "92378640a86f1cfb5302cb032030f17997829df8be2fac28217904d0fd7fb835",
+          "w": 1200,
+          "h": 798,
+          "verdict": "clear",
+          "reason": "眼镜、持麦指节和西服边线可辨，舞台主体清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 2,
+          "id": "member-2am-changmin-lee",
+          "path": "assets/artist-photos/member-2am-changmin-lee-tl28-31701802-32ef4b94.webp",
+          "sha": "32ef4b9467e08cd16fab2fe880a3d7fd87b04a9e8ce5c2838b0e79c5c1385873",
+          "w": 1920,
+          "h": 1280,
+          "verdict": "unclear",
+          "reason": "原像素面部和眼缘明显偏软，有舞台噪声。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 3,
+          "id": "member-2ne1-cl",
+          "path": "assets/artist-photos/member-2ne1-cl.jpg",
+          "sha": "6417bf6f1196359ea6d2158eb09cd3c49719e6d0f8b8063398bf7b097f90dd38",
+          "w": 599,
+          "h": 743,
+          "verdict": "unclear",
+          "reason": "主体眼部细节不足且边缘柔化，不能证实原图真实锐度。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 4,
+          "id": "member-2ne1-cl",
+          "path": "assets/artist-photos/member-2ne1-cl-tl27-147373419-6c76b6bc.webp",
+          "sha": "6c76b6bc7b881de610bb1b7f7a7e11d808c010a2e8cb494b5ffb6df17378c12f",
+          "w": 1259,
+          "h": 1170,
+          "verdict": "unclear",
+          "reason": "面部轮廓及近景发丝呈明显柔化。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 5,
+          "id": "member-2ne1-cl",
+          "path": "assets/artist-photos/member-2ne1-cl-tl27-154010339-9e840d3f.webp",
+          "sha": "9e840d3f15ddc2d2fa3552b618f8231847102fda48b3154171fb113af8c6e51e",
+          "w": 812,
+          "h": 1026,
+          "verdict": "unclear",
+          "reason": "眼部与睫毛边缘偏软，放大无可靠细部。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 6,
+          "id": "member-2ne1-cl",
+          "path": "assets/artist-photos/member-2ne1-cl-tl27-114870065-56bbbe93.webp",
+          "sha": "56bbbe939efaab5ce388b506135b6986c69fed2f28a9b8954008347d2f4d5836",
+          "w": 798,
+          "h": 1274,
+          "verdict": "clear",
+          "reason": "耳饰边沿、唇线和服装细节清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 7,
+          "id": "member-2ne1-cl",
+          "path": "assets/artist-photos/member-2ne1-cl-tl27-40708564-e5783f77.webp",
+          "sha": "e5783f7744ab50566df2b2261d5e5cdf44bd996a5383b257d89ad569f0e28dc9",
+          "w": 782,
+          "h": 1174,
+          "verdict": "clear",
+          "reason": "皮衣缝线与高光边缘明显，舞台主体轮廓清晰。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 8,
+          "id": "member-2ne1-cl",
+          "path": "assets/artist-photos/member-2ne1-cl-tl27-96000557-e629c3f4.webp",
+          "sha": "e629c3f4597de58440592ba8796df33239a404c99aefdf26031b42288e11ff34",
+          "w": 810,
+          "h": 1100,
+          "verdict": "unclear",
+          "reason": "妆面眼缘与脸部细节偏软，麦克风局部清晰不足代表主体清晰。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 9,
+          "id": "member-a-jax-yunyoung",
+          "path": "assets/artist-photos/member-a-jax-yunyoung-2012-07-11.jpg",
+          "sha": "6fb11062a9bcf886506ca78ba838dc05f62079cb24602ac275637b2e3755fde7",
+          "w": 78,
+          "h": 331,
+          "verdict": "unclear",
+          "reason": "原像素轮廓模糊且强压缩，无法显示脸部细节。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 10,
+          "id": "member-a2o-lite-rada",
+          "path": "assets/artist-photos/member-a2o-lite-rada-tl27-202800836-4b371990.webp",
+          "sha": "4b3719904d15d18de2cf67308664403f5804531b61c905e9b229a88be33109df",
+          "w": 897,
+          "h": 1076,
+          "verdict": "unclear",
+          "reason": "面部原像素细节明显柔化。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 11,
+          "id": "member-ab6ix-daehwi",
+          "path": "assets/artist-photos/member-ab6ix-daehwi-2022-04-07-2614c35d.jpg",
+          "sha": "eaa9bdddc804f1c20c7df838eaa56a17757c153fa315d791a928033bb3b77dbf",
+          "w": 1400,
+          "h": 1372,
+          "verdict": "clear",
+          "reason": "镜框、瞳孔及头发细线可辨。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 12,
+          "id": "member-ab6ix-woojin",
+          "path": "assets/artist-photos/member-ab6ix-woojin-tl27-118830934-c00e9c07.webp",
+          "sha": "c00e9c079f56965c52af563e8a30265bc57978f6bb015b279ea4108d724b7319",
+          "w": 1267,
+          "h": 1308,
+          "verdict": "unclear",
+          "reason": "面部原像素轮廓和皮肤细节偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 13,
+          "id": "member-ab6ix-woojin",
+          "path": "assets/artist-photos/member-ab6ix-woojin-tl28-148376476-b2f365b7.webp",
+          "sha": "b2f365b76c370b0e96c8378bfffa1aaaba761726b7d11493fa9869c6d1d7c2b5",
+          "w": 1706,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "低光下眼缘与皮肤细节不足。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 14,
+          "id": "member-ab6ix-youngmin",
+          "path": "assets/artist-photos/member-ab6ix-youngmin-2017-10-26-7fbc9c5c.jpg",
+          "sha": "0b892701b643e0e20ff58938153103fc68ee169954d49681bbcf49df8407a672",
+          "w": 933,
+          "h": 1400,
+          "verdict": "clear",
+          "reason": "发丝、蝴蝶结织物图案可辨，主体轮廓清晰。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 15,
+          "id": "member-ab6ix-youngmin",
+          "path": "assets/artist-photos/member-ab6ix-youngmin-tl27-61914827-0c87c6fa.webp",
+          "sha": "0c87c6fadedc78fae09b749a2d70a29878f9aa9a0b7b7777b6cd0c6fd128e4c6",
+          "w": 1280,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "高光过曝且面部细节磨平。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 16,
+          "id": "member-ab6ix-youngmin",
+          "path": "assets/artist-photos/member-ab6ix-youngmin-tl27-62457768-6c808d27.webp",
+          "sha": "6c808d278cc04873497d69824f073595b42b40c2379f6bf42dfd3d08d3812cc7",
+          "w": 728,
+          "h": 1092,
+          "verdict": "clear",
+          "reason": "针织纹理、链条细节及人物轮廓清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 17,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle.jpg",
+          "sha": "aaa63dacc2a4ceecf572c014d4f29988e168e539d9b1827a8ebc96ec59ca4dcc",
+          "w": 710,
+          "h": 960,
+          "verdict": "unclear",
+          "reason": "眼部边缘和面部纹理软化，明显噪声。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 18,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-9706ac4cd3931a.webp",
+          "sha": "9706ac4cd3931a7692b93aff42065268fb53c660d6a07db84d3eb0ab5cc6242a",
+          "w": 695,
+          "h": 950,
+          "verdict": "unclear",
+          "reason": "面部妆容与细节磨平，眼缘不够锐。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 19,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-07c1d160efaa8f.webp",
+          "sha": "07c1d160efaa8f8d7cc1c828818127d1927e4978493ae5a26207f3b0cf8363a3",
+          "w": 633,
+          "h": 950,
+          "verdict": "unclear",
+          "reason": "相邻舞台成员同框。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 20,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-f7949a3dfc4603.webp",
+          "sha": "f7949a3dfc4603b31a2dc7214bfbfc813af23746291273a17df6d7034b2dbc4f",
+          "w": 633,
+          "h": 950,
+          "verdict": "clear",
+          "reason": "发丝、麦克风细节和唇部边缘清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 21,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-25a2b8af32919f.webp",
+          "sha": "25a2b8af32919f89d0ec7aeef7a21c0a00b9a0f23512563134ffe1605602f335",
+          "w": 633,
+          "h": 950,
+          "verdict": "clear",
+          "reason": "发丝、麦克风及服装轮廓分明。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 22,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-52f7cd8a45967f.webp",
+          "sha": "52f7cd8a45967f93f3e68dc64c5b37666f57f1ebf0fce379cf869aeeb7958651",
+          "w": 682,
+          "h": 950,
+          "verdict": "unclear",
+          "reason": "眼鼻唇边缘明显模糊。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 23,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-a51ae22f5534ab.webp",
+          "sha": "a51ae22f5534ab86bc91a7d0edb19015c755de9c7f0d8843ad9f4eb532368c74",
+          "w": 695,
+          "h": 950,
+          "verdict": "clear",
+          "reason": "眼部睫毛、瞳孔与发丝细节可辨。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 24,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-abf277aca32e99.webp",
+          "sha": "abf277aca32e996142465ef22907c8eb3f24c2a1ed88f777075d3bbbdba83139",
+          "w": 655,
+          "h": 950,
+          "verdict": "unclear",
+          "reason": "面部细纹不足且有明显平滑。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 25,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-6d0414a977fd08.webp",
+          "sha": "6d0414a977fd08f225e2015235de4b5e045543e0fe1fdc1a2b50c8958245b466",
+          "w": 678,
+          "h": 950,
+          "verdict": "unclear",
+          "reason": "眼缘和面部纹理偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 26,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-tl27-163607495-cb73f37f.webp",
+          "sha": "cb73f37f13b9e2cd7f813a31e49c5e2c76e89842942605dc0450da8bc7d85cae",
+          "w": 1280,
+          "h": 1920,
+          "verdict": "clear",
+          "reason": "麦克风网面、唇线和发丝清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 27,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-tl27-150003437-b664d93c.webp",
+          "sha": "b664d93c6261aa1cdf4c9b772274806257660d122d4d155b7af068c02198258e",
+          "w": 1311,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "镜头右侧有其他人物。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 28,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-tl27-182716988-3917f647.webp",
+          "sha": "3917f647824360c5651be7e676ce81a54c167c165620d99077d7a7b7cf0a66fd",
+          "w": 1274,
+          "h": 1920,
+          "verdict": "clear",
+          "reason": "原像素可见面部细微皮肤纹理，眼缘与发丝较清晰。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 29,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-tl27-164862752-d79b83e4.webp",
+          "sha": "d79b83e499af9fd6b855af84ce33a59b4b84d76b8f696456fa6a644fd870cf68",
+          "w": 1280,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "后方另一成员面部清晰入镜。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 30,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-tl27-184579078-37189e8f.webp",
+          "sha": "37189e8fa62b445a96a2281027f63075d28cf6472613c791039de638dda51e89",
+          "w": 949,
+          "h": 1395,
+          "verdict": "unclear",
+          "reason": "右侧另有成员肩侧及身体同框。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 31,
+          "id": "member-aespa-giselle",
+          "path": "assets/artist-photos/member-aespa-giselle-tl27-117416830-75d3f793.webp",
+          "sha": "75d3f793055ab4ae7f3e9cda5381146d7f85bc2968ef1309aea8c7052e279207",
+          "w": 1116,
+          "h": 1740,
+          "verdict": "clear",
+          "reason": "面部原像素纹理与眉眼轮廓清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 32,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning.jpg",
+          "sha": "c069b392209c4f0d5803111a5f89d1dfbfdcc50ae234852eb58864608e954f42",
+          "w": 726,
+          "h": 960,
+          "verdict": "clear",
+          "reason": "眼线、睫毛与面部边缘分明。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 33,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-8a8dfa35e45bef.webp",
+          "sha": "8a8dfa35e45befa45de72d7b8b6a55b1a01fe3288606e87720c5a7e36f561527",
+          "w": 538,
+          "h": 696,
+          "verdict": "unclear",
+          "reason": "原像素眼鼻边界明显模糊。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 34,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-868f023a00c57e.webp",
+          "sha": "868f023a00c57e647e6129eb1a6283fcbfb029f698bc1fda49907d1dc6e18fec",
+          "w": 409,
+          "h": 679,
+          "verdict": "unclear",
+          "reason": "面部边缘软化，无法见可靠细节。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 35,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-d49923c5f196c1.webp",
+          "sha": "d49923c5f196c103a65651c80005f9f225e455b86b18546b7c12c82da1920392",
+          "w": 506,
+          "h": 900,
+          "verdict": "unclear",
+          "reason": "面部鼻唇与发丝细节不足。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 36,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-89058946576eae.webp",
+          "sha": "89058946576eae61bdf443faef45b7bc8a68526c4e55e967dc9fdd188154d544",
+          "w": 499,
+          "h": 900,
+          "verdict": "unclear",
+          "reason": "全身人物面部细节不足；服装局部不代表人物清晰。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 37,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-8788d58d81e9ab.webp",
+          "sha": "8788d58d81e9ab56fd6292ad4f71f0f09bc1609abf9d3754eec9ddc03fe3cd79",
+          "w": 553,
+          "h": 900,
+          "verdict": "clear",
+          "reason": "珠宝、唇齿与衣服细节清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 38,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-db5fed4de6d4c4.webp",
+          "sha": "db5fed4de6d4c4cfbcb5493824ceeb253f6ded02acc76dfb7f8cfe342e203972",
+          "w": 620,
+          "h": 823,
+          "verdict": "unclear",
+          "reason": "眼部和脸部边缘软化。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 39,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-446f26734ee458.webp",
+          "sha": "446f26734ee458aadc5cb5da988d8b8672b3e1bc4fcf66b57a99a3cf0ca651e3",
+          "w": 671,
+          "h": 950,
+          "verdict": "unclear",
+          "reason": "脸部原像素眼缘和纹理偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 40,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-5ee9fb61ebfa8c.webp",
+          "sha": "5ee9fb61ebfa8c99b72d01c3a3850d2f694322aac6b394b67ccc9abd30accd40",
+          "w": 820,
+          "h": 547,
+          "verdict": "unclear",
+          "reason": "左侧另一成员头部入镜。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 41,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-975c5a9f9a13d3.webp",
+          "sha": "975c5a9f9a13d3abbf78420a8d4e765532dce7865934575d7ed60a39d5d473bc",
+          "w": 680,
+          "h": 937,
+          "verdict": "clear",
+          "reason": "原像素眼睛虹膜和睫毛细节可辨。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 42,
+          "id": "member-aespa-ningning",
+          "path": "assets/artist-photos/member-aespa-ningning-tl27-202738096-4c9bdec8.webp",
+          "sha": "4c9bdec81471a417e89bfb44dae566e28c56fd8db9bf3dc04d7833b2a65ab71d",
+          "w": 1452,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "低光面部纹理及轮廓明显模糊。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 43,
+          "id": "member-after-school-bekah",
+          "path": "assets/artist-photos/member-after-school-bekah-commons-2011-10-17-1a205331.jpg",
+          "sha": "1a205331db154fa75f9db1951991f5bab4277fe49a98a91feaa3467e9068f523",
+          "w": 572,
+          "h": 1288,
+          "verdict": "unclear",
+          "reason": "低光主体轮廓和五官细节不足。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 44,
+          "id": "member-after-school-ju-yeon",
+          "path": "assets/artist-photos/member-after-school-ju-yeon-tl28-64851774-99b9eff5.webp",
+          "sha": "99b9eff54f68faded0945b104727a9a33ce67cdc2cbeaa756b91613ae1ea0ba1",
+          "w": 1439,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "右侧另有人物身体入镜。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 45,
+          "id": "member-after-school-kaeun",
+          "path": "assets/artist-photos/member-after-school-kaeun-commons-2013-06-29-e7a1adec.jpg",
+          "sha": "e7a1adec7f306e9c8f1314b9be3f92e9737a451e560ff46cd0ffbe3051d42749",
+          "w": 2036,
+          "h": 3054,
+          "verdict": "unclear",
+          "reason": "活动人员身体与手部同时入镜。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 46,
+          "id": "member-after-school-kaeun",
+          "path": "assets/artist-photos/member-after-school-kaeun-commons-2013-06-29-79656fbd.jpg",
+          "sha": "79656fbd0c5565206b0ad85ff3cc7c2008ce36f3e1f48b0e8d65ffebfadbc2df",
+          "w": 2389,
+          "h": 3583,
+          "verdict": "unclear",
+          "reason": "原像素面部与头发细节软化。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        },
+        {
+          "i": 47,
+          "id": "member-after-school-kaeun",
+          "path": "assets/artist-photos/member-after-school-kaeun-commons-2012-07-01-3e62407b.jpg",
+          "sha": "3e62407bb9f30e52201568af4fbfbade4493352a3d494920da9adece003c462d",
+          "w": 554,
+          "h": 730,
+          "verdict": "unclear",
+          "reason": "活动中其他人员的身形与手部共同入镜。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:19:11+08:00"
+        }
+      ]
+    },
+    {
+      "counts": {
+        "reviewed": 192,
+        "clear": 94,
+        "strict_clear": 83,
+        "unclear": 98,
+        "strict_unclear": 79,
+        "contextMoves": 30
+      },
+      "reviews": [
+        {
+          "i": 0,
+          "id": "member-after-school-lizzy",
+          "path": "assets/artist-photos/member-after-school-lizzy-tl28-64303964-7cc4033d.webp",
+          "sha": "7cc4033d82d61a6f3b958130d0dc400a6861358cf979ca2b71030550016ac0dc",
+          "w": 1000,
+          "h": 1500,
+          "verdict": "clear",
+          "reason": "牙齿、话筒网面和指甲边缘可辨。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "7cc4033d82d61a6f3b958130d0dc400a6861358cf979ca2b71030550016ac0dc"
+        },
+        {
+          "i": 1,
+          "id": "member-after-school-raina",
+          "path": "assets/artist-photos/member-after-school-raina-commons-2013-06-29-baac7505.jpg",
+          "sha": "baac75055a08a289926da09af33380e23379634c8695043042c5b92286f1abb9",
+          "w": 1503,
+          "h": 2254,
+          "verdict": "unclear",
+          "reason": "原像素眼部模糊且颗粒较重。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "baac75055a08a289926da09af33380e23379634c8695043042c5b92286f1abb9"
+        },
+        {
+          "i": 2,
+          "id": "member-after-school-uee",
+          "path": "assets/artist-photos/member-after-school-uee-commons-2018-0325f2cde8.png",
+          "sha": "0325f2cde8f67fafc96ee49da2821c014c6576e681b2e86be3b14dbd24f821b4",
+          "w": 450,
+          "h": 599,
+          "verdict": "unclear",
+          "reason": "面部及眉眼轮廓明显模糊。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "0325f2cde8f67fafc96ee49da2821c014c6576e681b2e86be3b14dbd24f821b4"
+        },
+        {
+          "i": 3,
+          "id": "member-allday-project-woochan",
+          "path": "assets/artist-photos/member-allday-project-woochan-tl27-179600020-7bc0ecf5.webp",
+          "sha": "7bc0ecf5f21cab10b96fe7358f44bcc4a1517c56b1a6a44bf03ffb2ab070ac39",
+          "w": 672,
+          "h": 1080,
+          "verdict": "unclear",
+          "reason": "眼鼻唇边界偏软，服装纹理不替代主体细节。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "7bc0ecf5f21cab10b96fe7358f44bcc4a1517c56b1a6a44bf03ffb2ab070ac39"
+        },
+        {
+          "i": 4,
+          "id": "member-aoa-dohwa",
+          "path": "assets/artist-photos/member-aoa-dohwa-2016-09-07-ea0459df.jpg",
+          "sha": "00bbcdbb71dd676c4ebbe18bfa6853f5e40518ae44d4ad1ee934811972d81de4",
+          "w": 875,
+          "h": 1400,
+          "verdict": "unclear",
+          "reason": "人物面部细节不足、边缘呈压缩锐化痕迹。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "00bbcdbb71dd676c4ebbe18bfa6853f5e40518ae44d4ad1ee934811972d81de4"
+        },
+        {
+          "i": 5,
+          "id": "member-aoa-jimin",
+          "path": "assets/artist-photos/member-aoa-jimin.jpg",
+          "sha": "4872499acb4905ac4d24fe792ce0cf901b1665055d2db3dfac34a89ea83d9ad0",
+          "w": 780,
+          "h": 1200,
+          "verdict": "clear",
+          "reason": "眼缘睫毛和头发原像素细纹明确。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "4872499acb4905ac4d24fe792ce0cf901b1665055d2db3dfac34a89ea83d9ad0"
+        },
+        {
+          "i": 6,
+          "id": "member-aoa-seolhyun",
+          "path": "assets/artist-photos/member-aoa-seolhyun-commons-2015-10-11-8ff4f1ef.jpg",
+          "sha": "8ff4f1ef48f352bd6046b4e9a5ca385dfa9f99a92602b4c4ac17c8ca7bf33152",
+          "w": 900,
+          "h": 1352,
+          "verdict": "unclear",
+          "reason": "面部颗粒与软化明显。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "8ff4f1ef48f352bd6046b4e9a5ca385dfa9f99a92602b4c4ac17c8ca7bf33152"
+        },
+        {
+          "i": 7,
+          "id": "member-aoa-yuna",
+          "path": "assets/artist-photos/member-aoa-yuna-2016-03-12-cf10e3ac.jpg",
+          "sha": "23f9e381f4fe33e6a586bf9503080920067a12c5a9cfd08375f3a29ad510648d",
+          "w": 801,
+          "h": 1185,
+          "verdict": "clear",
+          "reason": "发丝层次、衣料与面部边缘可辨。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "23f9e381f4fe33e6a586bf9503080920067a12c5a9cfd08375f3a29ad510648d"
+        },
+        {
+          "i": 8,
+          "id": "member-apink-chorong",
+          "path": "assets/artist-photos/member-apink-chorong-2016-12-09-721bcffb.jpg",
+          "sha": "1060b8aaa5f7068aa3568d93504b7e150eda69d1a3b76f24e53125fcafb56f2a",
+          "w": 1127,
+          "h": 1400,
+          "verdict": "unclear",
+          "reason": "眼缘与皮肤原像素细节偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "1060b8aaa5f7068aa3568d93504b7e150eda69d1a3b76f24e53125fcafb56f2a"
+        },
+        {
+          "i": 9,
+          "id": "member-apink-hayoung",
+          "path": "assets/artist-photos/member-apink-hayoung-kyunghee-0010.jpg",
+          "sha": "54d77ea2171d671f66339e5f02cc531145fef36d1c91a332bc74ce51aeaa65c4",
+          "w": 771,
+          "h": 1200,
+          "verdict": "unclear",
+          "reason": "唇齿轮廓与发丝局部明显柔化。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "54d77ea2171d671f66339e5f02cc531145fef36d1c91a332bc74ce51aeaa65c4"
+        },
+        {
+          "i": 10,
+          "id": "member-apink-namjoo",
+          "path": "assets/artist-photos/member-apink-namjoo-kyunghee-0010.jpg",
+          "sha": "5162d7cf2b00d23554bb0c5e51ce7874c11a61bacc29ddf32d38b679e9c212c4",
+          "w": 799,
+          "h": 1200,
+          "verdict": "unclear",
+          "reason": "面部细节偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "5162d7cf2b00d23554bb0c5e51ce7874c11a61bacc29ddf32d38b679e9c212c4"
+        },
+        {
+          "i": 11,
+          "id": "member-april-chaekyung",
+          "path": "assets/artist-photos/member-april-chaekyung-tl28-68461425-7fd067fe.webp",
+          "sha": "7fd067fed3778d43ea2bfc9c4e31de343b375384fca4a0210400fe8c1f4ddb79",
+          "w": 1750,
+          "h": 1300,
+          "verdict": "clear",
+          "reason": "原像素眉毛、睫毛及细发丝明确。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "7fd067fed3778d43ea2bfc9c4e31de343b375384fca4a0210400fe8c1f4ddb79"
+        },
+        {
+          "i": 12,
+          "id": "member-april-naeun",
+          "path": "assets/artist-photos/member-april-naeun-tl28-74776431-18cfe32f.webp",
+          "sha": "18cfe32f74c22652352fe8626fe71c29d087fe33ba1fddd06a31ae43cee3c3a8",
+          "w": 1700,
+          "h": 1300,
+          "verdict": "clear",
+          "reason": "眼部、牙齿边缘与发丝清楚，局部高光不影响主体辨认。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "18cfe32f74c22652352fe8626fe71c29d087fe33ba1fddd06a31ae43cee3c3a8"
+        },
+        {
+          "i": 13,
+          "id": "member-april-somin",
+          "path": "assets/artist-photos/member-april-somin-2017-07-30.jpg",
+          "sha": "b7844e5b16d2b82b84a57d86676ff85bf262c96910e252827f901658401113b7",
+          "w": 746,
+          "h": 1200,
+          "verdict": "unclear",
+          "reason": "左侧其他成员同桌并部分入镜。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "b7844e5b16d2b82b84a57d86676ff85bf262c96910e252827f901658401113b7"
+        },
+        {
+          "i": 14,
+          "id": "member-astro-cha-eunwoo",
+          "path": "assets/artist-photos/member-astro-cha-eunwoo-tl27-163120359-dc2c0c5f.webp",
+          "sha": "dc2c0c5f56d14816648de3f19f9c63b6b694b057925bc7d18d9344ec38fff60d",
+          "w": 1463,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "面部原像素纹理不足，眼缘偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "dc2c0c5f56d14816648de3f19f9c63b6b694b057925bc7d18d9344ec38fff60d"
+        },
+        {
+          "i": 15,
+          "id": "member-astro-mj",
+          "path": "assets/artist-photos/member-astro-mj-tl28-148017622-867065bf.webp",
+          "sha": "867065bf8836e962f95684b9684495c66d994d44623e343a28ac7205467d5abd",
+          "w": 1280,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "面部低光颗粒、唇线细节不足。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "867065bf8836e962f95684b9684495c66d994d44623e343a28ac7205467d5abd"
+        },
+        {
+          "i": 16,
+          "id": "member-ateez-hongjoong",
+          "path": "assets/artist-photos/member-ateez-hongjoong.jpg",
+          "sha": "4209e66ce56c0f2a53faece69a1704a902a3066f348dcba7e9a91733eaf9edac",
+          "w": 904,
+          "h": 1200,
+          "verdict": "unclear",
+          "reason": "唇缘与脸部细节显著柔化。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "4209e66ce56c0f2a53faece69a1704a902a3066f348dcba7e9a91733eaf9edac"
+        },
+        {
+          "i": 17,
+          "id": "member-ateez-mingi",
+          "path": "assets/artist-photos/member-ateez-mingi.jpg",
+          "sha": "899b18f8102bdd8728c87068a2d5f6a332dfa4b9479a803550cfe9d549da17c9",
+          "w": 861,
+          "h": 1080,
+          "verdict": "unclear",
+          "reason": "眼缘偏软且面部纹理不足。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "899b18f8102bdd8728c87068a2d5f6a332dfa4b9479a803550cfe9d549da17c9"
+        },
+        {
+          "i": 18,
+          "id": "member-ateez-seonghwa",
+          "path": "assets/artist-photos/member-ateez-seonghwa.jpg",
+          "sha": "c07a16548ab7c25b093790226a15d7c5e524359fd054b7d64fff092d97a71433",
+          "w": 1101,
+          "h": 1200,
+          "verdict": "unclear",
+          "reason": "舞台远景下主体面部细节偏软，前景有观众遮挡。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "c07a16548ab7c25b093790226a15d7c5e524359fd054b7d64fff092d97a71433"
+        },
+        {
+          "i": 19,
+          "id": "member-ateez-yeosang",
+          "path": "assets/artist-photos/member-ateez-yeosang-official-2023-06-15-01.jpg",
+          "sha": "0622981bd40f3f5889ed6d53afe165b8bb40a6c8029dd957b316a8fc2e2bbf4a",
+          "w": 1770,
+          "h": 1180,
+          "verdict": "unclear",
+          "reason": "眼鼻唇轮廓偏软，细纹不清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "0622981bd40f3f5889ed6d53afe165b8bb40a6c8029dd957b316a8fc2e2bbf4a"
+        },
+        {
+          "i": 20,
+          "id": "member-atheart-arin",
+          "path": "assets/artist-photos/member-atheart-arin-tl28-204516878-7d3dc9e1.webp",
+          "sha": "7d3dc9e13fe1c216a83a6b6e03963fd764dc2928ab213e2e780207a76323c844",
+          "w": 1080,
+          "h": 1080,
+          "verdict": "clear",
+          "reason": "头发质感及眉缘层次分明。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "7d3dc9e13fe1c216a83a6b6e03963fd764dc2928ab213e2e780207a76323c844"
+        },
+        {
+          "i": 21,
+          "id": "member-atheart-bome",
+          "path": "assets/artist-photos/member-atheart-bome-tl28-204516873-dd250771.webp",
+          "sha": "dd2507718fec239ad07207caedb2501c2c3da87d2763bc11908482ec3bb0dfb0",
+          "w": 1080,
+          "h": 1080,
+          "verdict": "clear",
+          "reason": "发丝原像素细节清楚，主体眼部轮廓明晰。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "dd2507718fec239ad07207caedb2501c2c3da87d2763bc11908482ec3bb0dfb0"
+        },
+        {
+          "i": 22,
+          "id": "member-atheart-michi",
+          "path": "assets/artist-photos/member-atheart-michi-tl28-204516874-00361508.webp",
+          "sha": "003615088dc190442ec063a95da8571111f5e7621f2491df82378ee1ed928517",
+          "w": 1080,
+          "h": 1080,
+          "verdict": "clear",
+          "reason": "发丝细纹和眼缘可辨，存在轻微颗粒但不等同模糊。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "003615088dc190442ec063a95da8571111f5e7621f2491df82378ee1ed928517"
+        },
+        {
+          "i": 23,
+          "id": "member-atheart-seohyeon",
+          "path": "assets/artist-photos/member-atheart-seohyeon-tl28-204516877-0ca8d8d2.webp",
+          "sha": "0ca8d8d27f131bab2dd7d92f2bc1e878ab2c38ddcff052a9553010b282fd9c57",
+          "w": 1080,
+          "h": 1080,
+          "verdict": "clear",
+          "reason": "眉毛细丝、睫毛及眼影边缘清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "0ca8d8d27f131bab2dd7d92f2bc1e878ab2c38ddcff052a9553010b282fd9c57"
+        },
+        {
+          "i": 24,
+          "id": "member-b1a4-cnu",
+          "path": "assets/artist-photos/member-b1a4-cnu-tl27-51526729-20371031.webp",
+          "sha": "20371031a2030f57a9f9cfb454f4716fb71be7bbb370afaf2e8c66d085129431",
+          "w": 1282,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "远景面部细节不足，衣服线条不能替代面部锐度。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "20371031a2030f57a9f9cfb454f4716fb71be7bbb370afaf2e8c66d085129431"
+        },
+        {
+          "i": 25,
+          "id": "member-babymonster-ahyeon",
+          "path": "assets/artist-photos/member-babymonster-ahyeon-tl28-199663553-c4565aae.webp",
+          "sha": "c4565aaeb18c212ce9cd9daa427ee1e570d96f90d0701d9130e85ac832cfbbb8",
+          "w": 1080,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "其他同台表演者面部与主体同框。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "c4565aaeb18c212ce9cd9daa427ee1e570d96f90d0701d9130e85ac832cfbbb8"
+        },
+        {
+          "i": 26,
+          "id": "member-babymonster-chiquita",
+          "path": "assets/artist-photos/member-babymonster-chiquita-2025-06-20.jpg",
+          "sha": "7e6877eddb149b18918315a0b372b310df56345031d1f6826afa1e3734d1dd85",
+          "w": 1000,
+          "h": 1400,
+          "verdict": "unclear",
+          "reason": "邻近其他人物头部、手部入镜。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "7e6877eddb149b18918315a0b372b310df56345031d1f6826afa1e3734d1dd85"
+        },
+        {
+          "i": 27,
+          "id": "member-babymonster-ruka",
+          "path": "assets/artist-photos/member-babymonster-ruka-2025-06-20.jpg",
+          "sha": "b803cbbc6bc23d5aa9474c81dc2b2b6d9f5278fc9d28b383aa8cabb7e6158007",
+          "w": 1000,
+          "h": 1400,
+          "verdict": "unclear",
+          "reason": "其他同伴身体同时入镜，不计严格单人。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "b803cbbc6bc23d5aa9474c81dc2b2b6d9f5278fc9d28b383aa8cabb7e6158007"
+        },
+        {
+          "i": 28,
+          "id": "member-babyvox-eun-hye",
+          "path": "assets/artist-photos/member-babyvox-eun-hye-df71-extra-1.jpg",
+          "sha": "46f0f4748e384f755e7639021e6d4fa6b5d8047925ed09000dd7849742fa8e93",
+          "w": 681,
+          "h": 1023,
+          "verdict": "unclear",
+          "reason": "面部原像素不够细，局部首饰清楚不足以证明照片整体清晰。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "46f0f4748e384f755e7639021e6d4fa6b5d8047925ed09000dd7849742fa8e93"
+        },
+        {
+          "i": 29,
+          "id": "member-babyvox-hee-jin",
+          "path": "assets/artist-photos/member-babyvox-hee-jin-2009-10-15-1bb477d6d3.jpg",
+          "sha": "1bb477d6d304302302b88bf43365f9a77d6f387c984bd3ed69cb8e71781a43bb",
+          "w": 1288,
+          "h": 1936,
+          "verdict": "unclear",
+          "reason": "面部和唇边原像素轮廓柔软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "1bb477d6d304302302b88bf43365f9a77d6f387c984bd3ed69cb8e71781a43bb"
+        },
+        {
+          "i": 30,
+          "id": "member-babyvox-mi-youn",
+          "path": "assets/artist-photos/member-babyvox-mi-youn.jpg",
+          "sha": "0ce7f087912058486f4fe3e3120b2e15fce650c042f53711093f3085372e18cf",
+          "w": 477,
+          "h": 607,
+          "verdict": "unclear",
+          "reason": "眼部与发丝边缘模糊。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "0ce7f087912058486f4fe3e3120b2e15fce650c042f53711093f3085372e18cf"
+        },
+        {
+          "i": 31,
+          "id": "member-bap-daehyun",
+          "path": "assets/artist-photos/member-bap-daehyun-2013-06-22-848d63a4b8.jpg",
+          "sha": "848d63a4b8a3f78decabb491744ca0bc12f81bef9d39d923c3483545d77047eb",
+          "w": 1500,
+          "h": 1000,
+          "verdict": "unclear",
+          "reason": "舞台原像素颗粒较重且脸部边界偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "848d63a4b8a3f78decabb491744ca0bc12f81bef9d39d923c3483545d77047eb"
+        },
+        {
+          "i": 32,
+          "id": "member-bap-jongup",
+          "path": "assets/artist-photos/member-bap-jongup-tl27-59906025-f26d2391.webp",
+          "sha": "f26d239133f42c7636a9551a8ba16ffd902c570c5061b622fa25127b35dbc2c6",
+          "w": 1162,
+          "h": 1404,
+          "verdict": "unclear",
+          "reason": "眼缘与面部细节明显柔化。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "f26d239133f42c7636a9551a8ba16ffd902c570c5061b622fa25127b35dbc2c6"
+        },
+        {
+          "i": 33,
+          "id": "member-bestie-haeryung",
+          "path": "assets/artist-photos/member-bestie-haeryung-tl27-38550231-849e31a4.webp",
+          "sha": "849e31a4570608cf86afc97958673a8eaf56936a814f122172df14f0de8167cb",
+          "w": 1280,
+          "h": 1920,
+          "verdict": "clear",
+          "reason": "舞台头发纹理与服装边缘可辨。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "849e31a4570608cf86afc97958673a8eaf56936a814f122172df14f0de8167cb"
+        },
+        {
+          "i": 34,
+          "id": "member-bestie-uji",
+          "path": "assets/artist-photos/member-bestie-uji-tl28-40474400-e943079d.webp",
+          "sha": "e943079d9ed290ae6f9ea0e4f70f19111c84ab6a8ab5befe8f6666c88288cef8",
+          "w": 804,
+          "h": 1229,
+          "verdict": "clear",
+          "reason": "眼部和瞳孔、头发层次清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "e943079d9ed290ae6f9ea0e4f70f19111c84ab6a8ab5befe8f6666c88288cef8"
+        },
+        {
+          "i": 35,
+          "id": "member-bigbang-taeyang",
+          "path": "assets/artist-photos/member-bigbang-taeyang-tl27-21847878-2bbb07ec.webp",
+          "sha": "2bbb07ecb8093a3230b52abe6f5234a8f58434a064a8278de33a42b0a80de7df",
+          "w": 1366,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "原像素衣物图案局部可辨，人物远景面部细节不足。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "2bbb07ecb8093a3230b52abe6f5234a8f58434a064a8278de33a42b0a80de7df"
+        },
+        {
+          "i": 36,
+          "id": "member-billlie-tsuki",
+          "path": "assets/artist-photos/member-billlie-tsuki-20220919.jpg",
+          "sha": "7110826c5bef5ff3c99cf55c4796634714ee78847249a8ba3e6e1a820a9618a9",
+          "w": 716,
+          "h": 946,
+          "verdict": "unclear",
+          "reason": "前额和眼周轮廓明显模糊。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "7110826c5bef5ff3c99cf55c4796634714ee78847249a8ba3e6e1a820a9618a9"
+        },
+        {
+          "i": 37,
+          "id": "member-blackpink-jisoo",
+          "path": "assets/artist-photos/member-blackpink-jisoo.jpg",
+          "sha": "bb350aab3d4ccff6426c06bd7141ef1909856d011783e6f6713874dccf81b11a",
+          "w": 720,
+          "h": 960,
+          "verdict": "clear",
+          "reason": "眼周与发丝边缘细节分明。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "bb350aab3d4ccff6426c06bd7141ef1909856d011783e6f6713874dccf81b11a"
+        },
+        {
+          "i": 38,
+          "id": "member-blackpink-rose",
+          "path": "assets/artist-photos/member-blackpink-rose.jpg",
+          "sha": "d19c0cfee3fd7c6e8e1363ff5d655c1ccf48282f6b6b9c29f379808a8f5e7108",
+          "w": 687,
+          "h": 960,
+          "verdict": "unclear",
+          "reason": "眉眼及面部高光细节偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "d19c0cfee3fd7c6e8e1363ff5d655c1ccf48282f6b6b9c29f379808a8f5e7108"
+        },
+        {
+          "i": 39,
+          "id": "member-bol4-ahn-jiyoung",
+          "path": "assets/artist-photos/member-bol4-ahn-jiyoung-0510-86759f67.jpg",
+          "sha": "86759f67bb54a32b7ee957e8741393ae7c05ec81e44d14d17cc85bab115ef997",
+          "w": 593,
+          "h": 775,
+          "verdict": "unclear",
+          "reason": "舞台面部边缘软化，局部过曝。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "86759f67bb54a32b7ee957e8741393ae7c05ec81e44d14d17cc85bab115ef997"
+        },
+        {
+          "i": 40,
+          "id": "member-boynextdoor-jaehyun",
+          "path": "assets/artist-photos/member-boynextdoor-jaehyun.jpg",
+          "sha": "e0a15c1beaad1f0ce3fe0585bba803b5fed202ba442cc74f593e23939064f7b7",
+          "w": 899,
+          "h": 1200,
+          "verdict": "clear",
+          "reason": "唇线细节及发丝轮廓清楚。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "e0a15c1beaad1f0ce3fe0585bba803b5fed202ba442cc74f593e23939064f7b7"
+        },
+        {
+          "i": 41,
+          "id": "member-boynextdoor-riwoo",
+          "path": "assets/artist-photos/member-boynextdoor-riwoo-tl27-185458780-2df9b07c.webp",
+          "sha": "2df9b07c28281c4c0e5b1a6f25e5fbe498e47fab97d21dc519e06c4fe91a7b2e",
+          "w": 900,
+          "h": 1100,
+          "verdict": "unclear",
+          "reason": "左右两侧其他艺人明显同框。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "2df9b07c28281c4c0e5b1a6f25e5fbe498e47fab97d21dc519e06c4fe91a7b2e"
+        },
+        {
+          "i": 42,
+          "id": "member-boynextdoor-taesan",
+          "path": "assets/artist-photos/member-boynextdoor-taesan-tl27-147256382-7a767387.webp",
+          "sha": "7a767387fb660b2a647554d6dea31f6a41f5c3924c987a6968b9738634b9bf82",
+          "w": 1438,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "右侧其他成员身体同时入镜。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "7a767387fb660b2a647554d6dea31f6a41f5c3924c987a6968b9738634b9bf82"
+        },
+        {
+          "i": 43,
+          "id": "member-brown-eyed-girls-gain",
+          "path": "assets/artist-photos/member-brown-eyed-girls-gain-tl27-30832992-f1b938ae.webp",
+          "sha": "f1b938ae357a5df38f1e6fa016858d86a6899f800e792fb35b8a13d48dbd1842",
+          "w": 700,
+          "h": 1050,
+          "verdict": "unclear",
+          "reason": "低光噪声较重，眼周细部偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "f1b938ae357a5df38f1e6fa016858d86a6899f800e792fb35b8a13d48dbd1842"
+        },
+        {
+          "i": 44,
+          "id": "member-btob-changsub",
+          "path": "assets/artist-photos/member-btob-changsub-tl27-61051502-1ec13833.webp",
+          "sha": "1ec138339fbd3cd4aa6ae3f4f790906a222d9571b29492371df7bfdef4698501",
+          "w": 900,
+          "h": 1290,
+          "verdict": "unclear",
+          "reason": "舞台蓝光下主体细节明显柔化。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "1ec138339fbd3cd4aa6ae3f4f790906a222d9571b29492371df7bfdef4698501"
+        },
+        {
+          "i": 45,
+          "id": "member-btob-hyunsik",
+          "path": "assets/artist-photos/member-btob-hyunsik-tl28-57827947-8bb59f7b.webp",
+          "sha": "8bb59f7b10bfce44a58d42c7ab404bbf7833217f48a380b22a8960fdbe1b76a5",
+          "w": 1427,
+          "h": 1920,
+          "verdict": "unclear",
+          "reason": "人物面部与头发边缘细节偏软。",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "8bb59f7b10bfce44a58d42c7ab404bbf7833217f48a380b22a8960fdbe1b76a5"
+        },
+        {
+          "i": 46,
+          "id": "member-btob-minhyuk",
+          "path": "assets/artist-photos/member-btob-minhyuk-kbs-0010.jpg",
+          "sha": "95846cea6f99f6b19b82dfb07085961812c5db97bbd5a70a1eff80c7d5b40116",
+          "w": 710,
+          "h": 1102,
+          "verdict": "unclear",
+          "reason": "右侧其他同台成员身体入镜。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "95846cea6f99f6b19b82dfb07085961812c5db97bbd5a70a1eff80c7d5b40116"
+        },
+        {
+          "i": 47,
+          "id": "member-btob-sungjae",
+          "path": "assets/artist-photos/member-btob-sungjae-wfmf-0010.jpg",
+          "sha": "44d568cae7832235f9a0b39a58429a30bf09da6735c530841579d9649ab66aed",
+          "w": 855,
+          "h": 1200,
+          "verdict": "unclear",
+          "reason": "左侧其他同台成员身体入镜，保留关联图片。",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:21:02+08:00",
+          "sha256": "44d568cae7832235f9a0b39a58429a30bf09da6735c530841579d9649ab66aed"
+        },
+        {
+          "id": "artist-a2o-lite",
+          "page": "https://commons.wikimedia.org/wiki/File:A2O_Lite_on_21102026.png",
+          "localSHA": "c48ba8e77434be1e3b8f63f49bde35902548577b0a56ffc95c58cb224a9d9513",
+          "verdict": "unclear",
+          "reason": "群体脸部低清软化、发丝和眼眉细节合并，植物背景比人物清楚；视频帧式观感。",
+          "dimensions": [
+            1280,
+            644
+          ],
+          "sha256": "c48ba8e77434be1e3b8f63f49bde35902548577b0a56ffc95c58cb224a9d9513",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-ab6ix",
+          "page": "https://commons.wikimedia.org/wiki/File:190522_AB6IX_01.png",
+          "localSHA": "7f9e6748e4a02cc2e4abe6e985b304c548bfe7af423a29d78c1f7f7dc4bab242",
+          "verdict": "unclear",
+          "reason": "人物脸部眼鼻细节有压缩块、发丝成团，背景LED网纹较锐不能代表人物。",
+          "dimensions": [
+            1200,
+            811
+          ],
+          "sha256": "7f9e6748e4a02cc2e4abe6e985b304c548bfe7af423a29d78c1f7f7dc4bab242",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-aespa",
+          "page": "https://commons.wikimedia.org/wiki/File:241005_aespa_K-Link_Festival.jpg",
+          "localSHA": "83f900145ef3208a054112486b9dc01f05a40ed227306c5b718d9116fac88108",
+          "verdict": "clear",
+          "reason": "成员眼缘、细发丝及衣服图案可辨，舞台紫光没有掩盖主要脸部细节。",
+          "dimensions": [
+            1200,
+            800
+          ],
+          "sha256": "83f900145ef3208a054112486b9dc01f05a40ed227306c5b718d9116fac88108",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-after-school",
+          "page": "https://commons.wikimedia.org/wiki/File:After_School_fan_meeting_2013-6-16.jpg",
+          "localSHA": "be65a2854f9c43c1c327f1683566cd64ddc456ac9d8c0bf44958e5e75c3d0a96",
+          "verdict": "clear",
+          "reason": "多位成员眼部轮廓、发丝、发饰与衣料细节可辨，背景路人不作为清晰证据。",
+          "dimensions": [
+            1200,
+            719
+          ],
+          "sha256": "be65a2854f9c43c1c327f1683566cd64ddc456ac9d8c0bf44958e5e75c3d0a96",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-ahof",
+          "page": "https://commons.wikimedia.org/wiki/File:AHOF_Airport_Departure,_August_8,_2025.png",
+          "localSHA": "280ac68ad3c91f4ab32f314c2e75d476009460dbd01c4bf05397fecb86878778",
+          "verdict": "unclear",
+          "reason": "成员眼眉与发丝显得色块化、边缘柔化，大图分辨率未转换为实际主体细节。",
+          "dimensions": [
+            1812,
+            819
+          ],
+          "sha256": "280ac68ad3c91f4ab32f314c2e75d476009460dbd01c4bf05397fecb86878778",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-allday-project",
+          "page": "https://commons.wikimedia.org/wiki/File:Allday_Project_40th_GDA_2.jpg",
+          "localSHA": "ba51fb8eb33543d00b212c4d956939bc14998d70a7fed54e3716472a8f45f296",
+          "verdict": "clear",
+          "reason": "侧脸眼缘、发丝和眼妆轮廓仍可辨，红毯背景字不作为主体判断。",
+          "dimensions": [
+            1737,
+            950
+          ],
+          "sha256": "ba51fb8eb33543d00b212c4d956939bc14998d70a7fed54e3716472a8f45f296",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-allhours",
+          "page": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8788619",
+          "localSHA": "b452edfa7248e075904b055b946c23b4872dd135a3934cc196ab5db0787454b9",
+          "verdict": "unclear",
+          "reason": "成员主体小，眼鼻轮廓较软、发丝不够细；背后印刷人像不计。",
+          "dimensions": [
+            705,
+            470
+          ],
+          "sha256": "b452edfa7248e075904b055b946c23b4872dd135a3934cc196ab5db0787454b9",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-ampersandone",
+          "page": "https://commons.wikimedia.org/wiki/File:Ampers_and_One.jpg",
+          "localSHA": "37a78cf52c012844af0ff86990fa6788585db7fc0193fbc37050eba47ff1b66d",
+          "verdict": "clear",
+          "reason": "人物眼缘、发丝、衣服和望远镜金属纹理清楚，现场多人均可辨。",
+          "dimensions": [
+            1067,
+            1600
+          ],
+          "sha256": "37a78cf52c012844af0ff86990fa6788585db7fc0193fbc37050eba47ff1b66d",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-and2ble",
+          "page": "https://commons.wikimedia.org/wiki/File:And2ble,_August_2026.jpg",
+          "localSHA": "48da7073bd9d8e4c628f618e7e44ae82952aeb49089d827956f8174f7e8399a1",
+          "verdict": "unclear",
+          "reason": "中央人脸眼部及发丝软化，整体有视频式涂抹；大画幅不足以证明清晰。",
+          "dimensions": [
+            1920,
+            960
+          ],
+          "sha256": "48da7073bd9d8e4c628f618e7e44ae82952aeb49089d827956f8174f7e8399a1",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-apink",
+          "page": "https://commons.wikimedia.org/wiki/File:Apink_at_Unison_Festival%2C_5_September_2014.jpg",
+          "localSHA": "04bc64ad0e8ec097636cee9d07cc9d100ee44a122579a21156d3cb5eda72ed53",
+          "verdict": "clear",
+          "reason": "成员眼鼻轮廓、衣服纹理和麦克风清楚，原图较小但主体无明显失焦。",
+          "dimensions": [
+            800,
+            453
+          ],
+          "sha256": "04bc64ad0e8ec097636cee9d07cc9d100ee44a122579a21156d3cb5eda72ed53",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-apink-chobom",
+          "page": "https://commons.wikimedia.org/wiki/File:Apink_CHOBOM_220723.jpg",
+          "localSHA": "74b41492be59f1e176c1acc341e6bf08ec0e0ac61e0b6688033a16eb6589243c",
+          "verdict": "clear",
+          "reason": "成员眼缘、眉毛、发丝与耳机细部可辨，背景简洁。",
+          "dimensions": [
+            1920,
+            928
+          ],
+          "sha256": "74b41492be59f1e176c1acc341e6bf08ec0e0ac61e0b6688033a16eb6589243c",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-artms",
+          "page": "https://commons.wikimedia.org/wiki/File:20240531_ARTMS_@_Dall_Showcase.png",
+          "localSHA": "863402e42cd5707f325a46fe9d75d04584a2d6dd29bce495cc5ad9514c10548a",
+          "verdict": "clear",
+          "reason": "多成员脸部眼缘及衣服装饰可辨，背景LED有网格但主体轮廓仍清楚。",
+          "dimensions": [
+            1200,
+            609
+          ],
+          "sha256": "863402e42cd5707f325a46fe9d75d04584a2d6dd29bce495cc5ad9514c10548a",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-ateez",
+          "page": "https://commons.wikimedia.org/wiki/File:Ateez_at_The_World_EP._2_Outlaw_Showcase.jpg",
+          "localSHA": "ceb9539e6aa38f28903135a91012ff2d71421836005166ef27a2fd8a95a988c5",
+          "verdict": "unclear",
+          "reason": "成员眼缘软化、细发丝与面部纹理不足，背后LED细纹不代表人物。",
+          "dimensions": [
+            1200,
+            585
+          ],
+          "sha256": "ceb9539e6aa38f28903135a91012ff2d71421836005166ef27a2fd8a95a988c5",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-atheart",
+          "page": "https://commons.wikimedia.org/wiki/File:AtHeart_250813.jpg",
+          "localSHA": "8d8acfab9ecba1162f3e134ef71996c083d405bda59aae791e69e409c0ba8fa9",
+          "verdict": "clear",
+          "reason": "舞台多人眼眉轮廓、发丝和衣料纹理可辨，对焦清楚。",
+          "dimensions": [
+            1301,
+            753
+          ],
+          "sha256": "8d8acfab9ecba1162f3e134ef71996c083d405bda59aae791e69e409c0ba8fa9",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-b1a4",
+          "page": "https://commons.wikimedia.org/wiki/File:B1A4_2014.jpg",
+          "localSHA": "76c3d8f070a83bf62773031dc71d6bbaa77bcfd56889dba70c3082508c0a643c",
+          "verdict": "unclear",
+          "reason": "远距离人物脸部明显软糊且有曝光白化，背景LED锐不代表主体。",
+          "dimensions": [
+            880,
+            588
+          ],
+          "sha256": "76c3d8f070a83bf62773031dc71d6bbaa77bcfd56889dba70c3082508c0a643c",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-baby-dont-cry",
+          "page": "https://www.taichung.gov.tw/8868/8872/9962/3053404",
+          "localSHA": "5e64bff36eb58b5ca16616e1ae55befb1af9d7a206a8166cbbef06e5e4a9d5b8",
+          "verdict": "clear",
+          "reason": "多位成员眼缘、发丝、衣领清楚；背景印刷人物不参与清晰判断。",
+          "dimensions": [
+            1400,
+            933
+          ],
+          "sha256": "5e64bff36eb58b5ca16616e1ae55befb1af9d7a206a8166cbbef06e5e4a9d5b8",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-babyvox",
+          "page": "https://commons.wikimedia.org/wiki/File:%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%B3%B5%EC%8A%A4.jpg",
+          "localSHA": "b0674e797a9e6c3a85aae3a5cdf050311000deb28483f05d568a05a75519a920",
+          "verdict": "unclear",
+          "reason": "历史图较小且人物多处眼眉及五官成色块，明显压缩；不影响历史照片属性。",
+          "dimensions": [
+            430,
+            280
+          ],
+          "sha256": "b0674e797a9e6c3a85aae3a5cdf050311000deb28483f05d568a05a75519a920",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-bae173",
+          "page": "https://commons.wikimedia.org/wiki/File:20230630_BAE173.jpg",
+          "localSHA": "eae5739f017f8edef5e5ecff0576aab6459bd0ed2a7bf4889eb60fbd55ca74f6",
+          "verdict": "clear",
+          "reason": "多人眼眉轮廓、发丝和衣服图案可辨，实际有效细节清楚。",
+          "dimensions": [
+            1200,
+            636
+          ],
+          "sha256": "eae5739f017f8edef5e5ecff0576aab6459bd0ed2a7bf4889eb60fbd55ca74f6",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-baekhyun",
+          "page": "https://commons.wikimedia.org/wiki/File:Baekhyun_at_Billboard_K_POWER_100_on_August_27%2C_2024.png",
+          "localSHA": "4cb4bd8ce81231bd2393f3ff8b5a9d9bd8ac3967a91041159897d46ff8302a08",
+          "verdict": "unclear",
+          "reason": "眼部轮廓、皮肤与发丝呈明显视频式涂抹，实际人物偏软。",
+          "dimensions": [
+            864,
+            916
+          ],
+          "sha256": "4cb4bd8ce81231bd2393f3ff8b5a9d9bd8ac3967a91041159897d46ff8302a08",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-bambam",
+          "page": "https://commons.wikimedia.org/wiki/File:BamBam_for_Ten_Asia_Top_Ten_Awards_%28TTA%29_2023_03.png",
+          "localSHA": "e3521f6f0c0b0a92ce983fdc34e0cba48ff9b9b17f25e3e119b85583863fe1b7",
+          "verdict": "unclear",
+          "reason": "脸部五官和发丝明显柔化，奖杯高亮边亦有软边，非清楚原生细节。",
+          "dimensions": [
+            878,
+            1080
+          ],
+          "sha256": "e3521f6f0c0b0a92ce983fdc34e0cba48ff9b9b17f25e3e119b85583863fe1b7",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-bestie",
+          "page": "https://commons.wikimedia.org/wiki/File:BESTie_at_Incheon_multicultural_youth_event%2C_13_December_2014.jpg",
+          "localSHA": "26d583ef0d1cdbd247fa32768893492b731ed7403b82fef15117aecdebbd94de",
+          "verdict": "clear",
+          "reason": "多位成员发丝、耳饰、衣物网纹及麦克风网纹可辨；转身成员属活动资料。",
+          "dimensions": [
+            1176,
+            908
+          ],
+          "sha256": "26d583ef0d1cdbd247fa32768893492b731ed7403b82fef15117aecdebbd94de",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-bibi",
+          "page": "https://commons.wikimedia.org/wiki/File:BIBI_at_the_Paramount_Theatre_in_Seattle_01.jpg",
+          "localSHA": "c325edb79c64297136c83ed97226f81204f1bee23b62cdf89cbc69b81e19c16d",
+          "verdict": "clear",
+          "reason": "眼缘、发丝和衣领纹理清楚，强灯光局部高亮未掩盖主体。",
+          "dimensions": [
+            820,
+            656
+          ],
+          "sha256": "c325edb79c64297136c83ed97226f81204f1bee23b62cdf89cbc69b81e19c16d",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-billlie",
+          "page": "https://commons.wikimedia.org/wiki/File:230404_Billlie_at_SBS_Radio_in_April_2023_04.png",
+          "localSHA": "02cc1a3774081032d8319fe66eb0362d78b6b53fb9ae6badb8dc02b180b8b76f",
+          "verdict": "unclear",
+          "reason": "多人脸部在原像素呈模糊块、眼眉和头发细节丢失，背景木纹不计。",
+          "dimensions": [
+            1920,
+            1036
+          ],
+          "sha256": "02cc1a3774081032d8319fe66eb0362d78b6b53fb9ae6badb8dc02b180b8b76f",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-block-b",
+          "page": "https://commons.wikimedia.org/wiki/File:Block_B_at_KCON_2015_in_Los_Angeles.jpg",
+          "localSHA": "7c924997c25294319bf467042128b8cb61f0b9c19e89c7bab757c127fb5494d6",
+          "verdict": "unclear",
+          "reason": "远距离舞台多人眼鼻细部较少、低光噪声及软边，现场照保留历史性。",
+          "dimensions": [
+            1200,
+            718
+          ],
+          "sha256": "7c924997c25294319bf467042128b8cb61f0b9c19e89c7bab757c127fb5494d6",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-boa",
+          "page": "https://commons.wikimedia.org/wiki/File:BoA_at_Incheon_Airport_on_May_15,_2019_(2).png",
+          "localSHA": "61fdbb6c6dd26436d71954b9304b82461f229714a522f12ca023b708d0ac2ce3",
+          "verdict": "unclear",
+          "reason": "眉眼和唇缘整体软化，发丝合并，画面低细节，非高清肖像。",
+          "dimensions": [
+            727,
+            960
+          ],
+          "sha256": "61fdbb6c6dd26436d71954b9304b82461f229714a522f12ca023b708d0ac2ce3",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-bol4",
+          "page": "https://commons.wikimedia.org/wiki/File:180228_Ahn_Ji-young_at_the_Japan_Tokyo_Showcase.jpg",
+          "localSHA": "86759f67bb54a32b7ee957e8741393ae7c05ec81e44d14d17cc85bab115ef997",
+          "verdict": "clear",
+          "reason": "眼鼻轮廓、发丝与麦克风网纹仍可辨，小原图也有有效主体细节。",
+          "dimensions": [
+            593,
+            775
+          ],
+          "sha256": "86759f67bb54a32b7ee957e8741393ae7c05ec81e44d14d17cc85bab115ef997",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-boynextdoor",
+          "page": "https://commons.wikimedia.org/wiki/File:BoyNextDoor_Knock_On_Vol.1_Tour_(20250325).jpg",
+          "localSHA": "17e738d162232ee0124ddac3a6a870e610c94cdbbff269b757eba899aedf477a",
+          "verdict": "unclear",
+          "reason": "舞台人物距离极远，脸部几乎无可辨细节，屏幕投影不作为成员本人清晰。",
+          "dimensions": [
+            1400,
+            788
+          ],
+          "sha256": "17e738d162232ee0124ddac3a6a870e610c94cdbbff269b757eba899aedf477a",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-brown-eyed-girls",
+          "page": "https://commons.wikimedia.org/wiki/File:K-POP_group_Brown_Eyed_Girls_performs_to_celebrate_the_2013_World_Rowing_Championship.jpg",
+          "localSHA": "78ae17d001995f1891a7e5b59fd672a15d11480546887c60e72a7b56e3d6905c",
+          "verdict": "clear",
+          "reason": "舞台成员眼缘和发丝、服装装饰可辨；前后同台人员保留语境。",
+          "dimensions": [
+            1200,
+            731
+          ],
+          "sha256": "78ae17d001995f1891a7e5b59fd672a15d11480546887c60e72a7b56e3d6905c",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-bss",
+          "page": "https://commons.wikimedia.org/wiki/File:230216_BSS_(%EB%B6%80%EC%84%9D%EC%88%9C).jpg",
+          "localSHA": "2742ac0ec9dfd1d59dee56d024603b61cc3499e8c2350eebe84bd8254b8dd5ab",
+          "verdict": "clear",
+          "reason": "中央成员瞳孔反光、眉睫和发丝清晰，原图真实细节可辨。",
+          "dimensions": [
+            1920,
+            1216
+          ],
+          "sha256": "2742ac0ec9dfd1d59dee56d024603b61cc3499e8c2350eebe84bd8254b8dd5ab",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-chakra",
+          "page": "https://commons.wikimedia.org/wiki/File:Chakra_korean.jpg",
+          "localSHA": "5e9059a9043749b877e9d9d2a4a2ae341310d7e364a94ab7e41400b536d9b78b",
+          "verdict": "clear",
+          "reason": "较小历史图中眼缘、鼻唇与发丝仍可辨，不能误称高清大图。",
+          "dimensions": [
+            640,
+            480
+          ],
+          "sha256": "5e9059a9043749b877e9d9d2a4a2ae341310d7e364a94ab7e41400b536d9b78b",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-cherry-bullet",
+          "page": "https://commons.wikimedia.org/wiki/File:190604_%EC%B2%B4%EB%A6%AC%EB%B8%94%EB%A0%9B(Cherry_Bullet)_tbs_%ED%8C%A9%ED%8A%B8%EC%9D%B8%EC%8A%A4%ED%83%80_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png",
+          "localSHA": "2fd9b8f17b69c04caeffe2d658b4d61adfe31d971111c9e7e9a7253b7839d582",
+          "verdict": "clear",
+          "reason": "多位成员眼眉、细发丝、制服格纹可见，强灯背景未完全吞没主体。",
+          "dimensions": [
+            1200,
+            624
+          ],
+          "sha256": "2fd9b8f17b69c04caeffe2d658b4d61adfe31d971111c9e7e9a7253b7839d582",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-chocolat",
+          "page": "https://commons.wikimedia.org/wiki/File:ChoColat.jpg",
+          "localSHA": "c07e557ae1bf9e15d682cf193053eaaed9551372bcb60c0aa9e4361f1cf912f0",
+          "verdict": "clear",
+          "reason": "舞台成员眼缘、服装图案与话筒边缘清楚，原图小但仍保留主体细节。",
+          "dimensions": [
+            619,
+            463
+          ],
+          "sha256": "c07e557ae1bf9e15d682cf193053eaaed9551372bcb60c0aa9e4361f1cf912f0",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-cignature",
+          "page": "https://commons.wikimedia.org/wiki/File:211217_%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98.jpg",
+          "localSHA": "4144895470e5e343f64865d6c0aafaf28b3773a27f50d31c94f56ceb51718d1e",
+          "verdict": "unclear",
+          "reason": "人脸及发丝柔化、细微轮廓不足；照片背景白并不等同清晰。",
+          "dimensions": [
+            850,
+            602
+          ],
+          "sha256": "4144895470e5e343f64865d6c0aafaf28b3773a27f50d31c94f56ceb51718d1e",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-ciipher",
+          "page": "https://commons.wikimedia.org/wiki/File:Ciipher_210406.png",
+          "localSHA": "8f0e26f0d4bbdbb842c848d9bf2628bdd283f0a543f154e72d3d64ea9312fa61",
+          "verdict": "unclear",
+          "reason": "成员眼鼻细纹大幅软化、头发成块，背景砖纹也软糊。",
+          "dimensions": [
+            963,
+            572
+          ],
+          "sha256": "8f0e26f0d4bbdbb842c848d9bf2628bdd283f0a543f154e72d3d64ea9312fa61",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-cix",
+          "page": "https://commons.wikimedia.org/wiki/File:190724_CIX_Debut_Showcase_%28cropped%29.png",
+          "localSHA": "14394031750eda76829ad5d89c7212693144749a15d2b7f55367a40b5b5debb4",
+          "verdict": "unclear",
+          "reason": "现场脸部细节明显欠缺、灯光导致褪白且压缩色块，不能仅凭尺寸通过。",
+          "dimensions": [
+            842,
+            735
+          ],
+          "sha256": "14394031750eda76829ad5d89c7212693144749a15d2b7f55367a40b5b5debb4",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-classy",
+          "page": "https://www.dvidshub.net/image/7839464/2023-katusa-us-soldier-friendship-week",
+          "localSHA": "e70c21f7e25b7197b51dd1e110260f8a59399ddb56d0a506fcd083a525d0ca0e",
+          "verdict": "clear",
+          "reason": "多人舞台眼缘、发丝与服装可见；现场远场细节有限但非明显失焦。",
+          "dimensions": [
+            1000,
+            667
+          ],
+          "sha256": "e70c21f7e25b7197b51dd1e110260f8a59399ddb56d0a506fcd083a525d0ca0e",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-100percent-chanyong",
+          "page": "https://commons.wikimedia.org/wiki/File:161030_%EC%B0%AC%EC%9A%A9_01.jpg",
+          "localSHA": "03b75feb0a924f6d5e22a9a5f32889c035a6b2a34aaa9849b0d553cf3342c7bf",
+          "verdict": "unclear",
+          "reason": "6000×4000原图人脸100%中眼缘及眉毛明显软化、细发丝不足；不是证实AI或虚假放大。",
+          "dimensions": [
+            6000,
+            4000
+          ],
+          "sha256": "03b75feb0a924f6d5e22a9a5f32889c035a6b2a34aaa9849b0d553cf3342c7bf",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-2ne1-bom",
+          "page": "https://commons.wikimedia.org/wiki/File:Park_Bom_at_2010_Melon_Music_Awards_2.jpg",
+          "localSHA": "d79068943269077ec428aabd74e50eb2db9de329d9d6e9a769160e51ec2c489f",
+          "verdict": "clear",
+          "reason": "眼睫、刘海细发及毛皮织纹清楚，主体对焦良好。",
+          "dimensions": [
+            916,
+            1200
+          ],
+          "sha256": "d79068943269077ec428aabd74e50eb2db9de329d9d6e9a769160e51ec2c489f",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-2pm-chansung",
+          "page": "https://commons.wikimedia.org/wiki/File:Hwang_Chansung.jpg",
+          "localSHA": "ebdc5cac6b4ce2a4c253f9f82ab3478b43fa799c116355eb4af51119c4166611",
+          "verdict": "clear",
+          "reason": "原图虽小且暖光强，面部眼缘、束发及耳饰边界清楚；边侧印刷人脸不作人物判断，另有衣肩残片。",
+          "dimensions": [
+            440,
+            876
+          ],
+          "sha256": "ebdc5cac6b4ce2a4c253f9f82ab3478b43fa799c116355eb4af51119c4166611",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-a2o-lite-aijing",
+          "page": "https://commons.wikimedia.org/wiki/File:A2O_LITE_-_AIJING_0903.jpg",
+          "localSHA": "6721dbe73a04caee8267069c806b3988e420e9916abbea38dc15bb4c1df9f4d1",
+          "verdict": "unclear",
+          "reason": "面部眼缘和发丝明显软化、抹平，较大像素不能弥补，非确认AI。",
+          "dimensions": [
+            856,
+            1170
+          ],
+          "sha256": "6721dbe73a04caee8267069c806b3988e420e9916abbea38dc15bb4c1df9f4d1",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-a2o-lite-oa",
+          "page": "https://commons.wikimedia.org/wiki/File:A2O_LITE_-_OA_0900.jpg",
+          "localSHA": "ba7accf4e58836e99d4cedb46e162a4caecdcb66a64baa9404645b54aa9aa347",
+          "verdict": "unclear",
+          "reason": "眉睫、发丝纹理不清且视频式块状软化；左侧可见他人局部肩臂，应核情境图分类。",
+          "dimensions": [
+            706,
+            1170
+          ],
+          "sha256": "ba7accf4e58836e99d4cedb46e162a4caecdcb66a64baa9404645b54aa9aa347",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-ab6ix-donghyun",
+          "page": "https://commons.wikimedia.org/wiki/File:Kim_Dong_Hyun_(AB6IX)_210515.png",
+          "localSHA": "4fd3c27cb32e8ff9fe03f6a216e878617863a2add59f0006ba37d5f62d14b9e0",
+          "verdict": "unclear",
+          "reason": "眼眉边缘与短发软化，耳机比人物更清楚，原像素人物未达严格高清。",
+          "dimensions": [
+            1401,
+            1551
+          ],
+          "sha256": "4fd3c27cb32e8ff9fe03f6a216e878617863a2add59f0006ba37d5f62d14b9e0",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-ab6ix-woong",
+          "page": "https://commons.wikimedia.org/wiki/File:Jeon_Woong_(AB6IX)_220604.png",
+          "localSHA": "e1ada3360849138e2432c6cd65965062ea20f270ec9ab27f4b257317c0777c99",
+          "verdict": "unclear",
+          "reason": "眼眉与发丝明显软边，耳机硬边比主体清楚，视频式低细节。",
+          "dimensions": [
+            948,
+            1012
+          ],
+          "sha256": "e1ada3360849138e2432c6cd65965062ea20f270ec9ab27f4b257317c0777c99",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-aespa-karina",
+          "page": "https://commons.wikimedia.org/wiki/File:KARINA_-_AESPA_-_2025.01.28.jpg",
+          "localSHA": "9560c8b988a7c996fc5926d7c08592b00cc675ead89e5e8cbc6d8952aa6d8118",
+          "verdict": "clear",
+          "reason": "眼睫、发丝、夹饰和耳返纹理清楚，舞台布光仍可辨真实细节。",
+          "dimensions": [
+            666,
+            960
+          ],
+          "sha256": "9560c8b988a7c996fc5926d7c08592b00cc675ead89e5e8cbc6d8952aa6d8118",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-aespa-winter",
+          "page": "https://commons.wikimedia.org/wiki/File:WINTER_-_AESPA_-_2025.01.28.jpg",
+          "localSHA": "9f49a2ac266b027743a3162d8d602d8cc058adb9f8836b15aff84d37ab2edc6c",
+          "verdict": "clear",
+          "reason": "眼边睫毛、眉毛与耳饰清楚；右侧大片另一表演者头发同框，需另核情境图，不作为严格独立个人图库计数。",
+          "dimensions": [
+            660,
+            960
+          ],
+          "sha256": "9f49a2ac266b027743a3162d8d602d8cc058adb9f8836b15aff84d37ab2edc6c",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-after-school-e-young",
+          "page": "https://commons.wikimedia.org/wiki/File:E-Young_at_Samantha_Thavasa_event_2012.jpg",
+          "localSHA": "1ff73b3d30b66138d3effde2c825bc1e92d78938ab9229d99ee9a0b6b30e0f6c",
+          "verdict": "unclear",
+          "reason": "原像素面部与眼睫明显柔化；左侧另一人肩臂入镜，需另核活动情境分类。",
+          "dimensions": [
+            718,
+            1293
+          ],
+          "sha256": "1ff73b3d30b66138d3effde2c825bc1e92d78938ab9229d99ee9a0b6b30e0f6c",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-after-school-kahi",
+          "page": "https://commons.wikimedia.org/wiki/File:Kahi_in_2011_Seoul_Fashion_Week.jpg",
+          "localSHA": "0d05ece09e3c8f3102b68fef14f17cf91302e04cdf452d4a7100c24685ab3fd7",
+          "verdict": "unclear",
+          "reason": "暖光人脸失焦，眼鼻眉边明显软、衣物高亮泛白。",
+          "dimensions": [
+            1277,
+            1920
+          ],
+          "sha256": "0d05ece09e3c8f3102b68fef14f17cf91302e04cdf452d4a7100c24685ab3fd7",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-after-school-nana",
+          "page": "https://commons.wikimedia.org/wiki/File:Nana_at_Dalba_Photo_Call,_January_13,_2025.png",
+          "localSHA": "0c8a49b99c4673f0a4e24c6b44c15607eecaf79d7431bd25bc9e5767234d4ced",
+          "verdict": "unclear",
+          "reason": "较大脸部眼眉及发丝纹理呈块状与涂抹，严格清晰不通过。",
+          "dimensions": [
+            1360,
+            1701
+          ],
+          "sha256": "0c8a49b99c4673f0a4e24c6b44c15607eecaf79d7431bd25bc9e5767234d4ced",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-akmu-suhyun",
+          "page": "https://commons.wikimedia.org/wiki/File:Suhyun_at_Ipselenti_Korea_University_Campus_Festival_in_2016_02.jpg",
+          "localSHA": "f40a0f005bc34fe230b9267d3ac2a233b41b2fb55fe2b35bdc8c8ef84142a0e0",
+          "verdict": "clear",
+          "reason": "眼睫、发丝、麦克风边缘及红衣纹理可辨，背景支架自然虚化。",
+          "dimensions": [
+            733,
+            488
+          ],
+          "sha256": "f40a0f005bc34fe230b9267d3ac2a233b41b2fb55fe2b35bdc8c8ef84142a0e0",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-allday-project-annie",
+          "page": "https://commons.wikimedia.org/wiki/File:AllDay_Project_Annie_250902.jpg",
+          "localSHA": "74005e00e4404337db9603ddaac62fe714c3cc8b46ad61038c4096b48462ed80",
+          "verdict": "unclear",
+          "reason": "眉眼与发丝边缘明显软化；全图边缘见其他人的肩臂，需校对个人/团体情境。",
+          "dimensions": [
+            672,
+            1080
+          ],
+          "sha256": "74005e00e4404337db9603ddaac62fe714c3cc8b46ad61038c4096b48462ed80",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-allday-project-youngseo",
+          "page": "https://commons.wikimedia.org/wiki/File:AllDay_Project_Youngseo_250902.jpg",
+          "localSHA": "af30b8a2ad007cffd1bbd59ce9bfbeeaca34b3b99f884ee160f3b8d18725f026",
+          "verdict": "clear",
+          "reason": "眉睫、虹膜与头发轮廓仍可见，但全图两侧见其他成员肩臂，需按历史情境/裁切来源核查严格个人分类。",
+          "dimensions": [
+            673,
+            1080
+          ],
+          "sha256": "af30b8a2ad007cffd1bbd59ce9bfbeeaca34b3b99f884ee160f3b8d18725f026",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-aoa-choa",
+          "page": "https://commons.wikimedia.org/wiki/File:Park_Cho-a,_2016_(cropped).jpg",
+          "localSHA": "9a904cdb3b010cbb731a590b19efe5b6be022df655ad58213bee8c444d35ed90",
+          "verdict": "clear",
+          "reason": "眼睫和细刘海、皮肤纹理可辨，背景虚化不算主体缺陷。",
+          "dimensions": [
+            707,
+            1000
+          ],
+          "sha256": "9a904cdb3b010cbb731a590b19efe5b6be022df655ad58213bee8c444d35ed90",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-aoa-hyejeong",
+          "page": "https://commons.wikimedia.org/wiki/File:Shin_Hye-jeong_at_the_2018_Winter_Olympics_Cheer_Concert%2C_in_September_2016.jpg",
+          "localSHA": "0bcc8ed91a5701bdd99c744a2e0a1dd73709340bbc77d0065f1062de11d063bf",
+          "verdict": "unclear",
+          "reason": "舞台图片噪声和锐化粗颗粒明显，眼眉边缘与发丝真实细节不足。",
+          "dimensions": [
+            940,
+            1400
+          ],
+          "sha256": "0bcc8ed91a5701bdd99c744a2e0a1dd73709340bbc77d0065f1062de11d063bf",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-aoa-mina",
+          "page": "https://commons.wikimedia.org/wiki/File:16.10.01_%ED%95%9C%EB%8F%88%EB%8D%B0%EC%9D%B4_AOA_%EB%AF%BC%EC%95%84_(1).jpg",
+          "localSHA": "6cdca6c809338b636127b10c5e228c66906def8fe57a2a754e59503ab7835a68",
+          "verdict": "clear",
+          "reason": "眼睫、发丝、麦克风网格清楚；背后有另一个表演者手臂与身体，需核活动情境分类。",
+          "dimensions": [
+            1000,
+            1500
+          ],
+          "sha256": "6cdca6c809338b636127b10c5e228c66906def8fe57a2a754e59503ab7835a68",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-apink-bomi",
+          "page": "https://commons.wikimedia.org/wiki/File:20140917_%EC%97%90%EC%9D%B4%ED%95%91%ED%81%AC%28Apink%29_%EC%84%9C%EC%9A%B8%EB%8C%80_%EA%B3%B5%EB%8C%80_%EC%B6%95%EC%A0%9C_%28Yoon_Bo-mi%29.jpg",
+          "localSHA": "e8997b8c4e26dfd4127acc43197398147997390710d09ad622e555389ecdbeb4",
+          "verdict": "clear",
+          "reason": "眼睫、眉毛及细发丝能辨认，背景及边缘局部另有表演者肩体，非纯背景肖像。",
+          "dimensions": [
+            789,
+            1329
+          ],
+          "sha256": "e8997b8c4e26dfd4127acc43197398147997390710d09ad622e555389ecdbeb4",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-apink-eunji",
+          "page": "https://commons.wikimedia.org/wiki/File:20141027-Apink-%EA%B2%BD%ED%9D%AC%EB%8C%80-%EA%B5%AD%EC%A0%9C%EC%BA%A0-%EC%B6%95%EC%A0%9C_%28Jung_Eun-ji%29.jpg",
+          "localSHA": "9d674be0577d8324ebc45dfc25141434b44a3a6a47e81f00ddb8bbac5c111e58",
+          "verdict": "clear",
+          "reason": "人脸眼缘、发丝和牙齿边缘清楚，手部运动不掩盖主要脸部。",
+          "dimensions": [
+            767,
+            1200
+          ],
+          "sha256": "9d674be0577d8324ebc45dfc25141434b44a3a6a47e81f00ddb8bbac5c111e58",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-apink-naeun",
+          "page": "https://commons.wikimedia.org/wiki/File:180721_Sangam_Mini_Fan_Meet_Naeun.jpg",
+          "localSHA": "62b8ec0116e1843fc0e9247e1ea853cf92c072a193740c283d8d2407bdd66f1c",
+          "verdict": "clear",
+          "reason": "皮肤纹理、眼眉及细发丝清楚，强光未造成主体整体过曝。",
+          "dimensions": [
+            756,
+            1000
+          ],
+          "sha256": "62b8ec0116e1843fc0e9247e1ea853cf92c072a193740c283d8d2407bdd66f1c",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-apink-yookyung",
+          "page": "https://commons.wikimedia.org/wiki/File:Hong_Yoo-Kyung.jpg",
+          "localSHA": "1148a4d6290bbe1c51bcc75c8502e1c9ed7aae5538c040a355c187788d42ee9f",
+          "verdict": "unclear",
+          "reason": "原像素人脸明显失焦、眉眼发丝柔化，而后方体育场线条较清楚。",
+          "dimensions": [
+            1277,
+            1920
+          ],
+          "sha256": "1148a4d6290bbe1c51bcc75c8502e1c9ed7aae5538c040a355c187788d42ee9f",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-april-rachel",
+          "page": "https://commons.wikimedia.org/wiki/File:180517_%EC%9A%B8%EC%82%B0%ED%8F%B4%EB%A6%AC%ED%85%8D%EC%B6%95%EC%A0%9C_%EC%97%90%EC%9D%B4%ED%94%84%EB%A6%B4_%EB%82%98%EC%9D%80_%EB%A0%88%EC%9D%B4%EC%B2%BC_(24).jpg",
+          "localSHA": "2d810ae0091767ec178c8e13ab43abdc1e443da086e46a852002249bbbf992dc",
+          "verdict": "clear",
+          "reason": "眼睫、细发丝及饰品细节真实可辨，明亮舞台仍有清晰焦点。",
+          "dimensions": [
+            1750,
+            1250
+          ],
+          "sha256": "2d810ae0091767ec178c8e13ab43abdc1e443da086e46a852002249bbbf992dc",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-ateez-jongho",
+          "page": "https://commons.wikimedia.org/wiki/File:240803_Jongho_of_Ateez.jpeg",
+          "localSHA": "3b8ade8a4655c8c6efd5a127988e68591973e1f0bee9029585c6dacb63e23353",
+          "verdict": "clear",
+          "reason": "眼缘、耳返及细发丝纹理可辨；全景背景清楚另有人脸（失焦且不为同一主体），需核情境分类。",
+          "dimensions": [
+            872,
+            1200
+          ],
+          "sha256": "3b8ade8a4655c8c6efd5a127988e68591973e1f0bee9029585c6dacb63e23353",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-ateez-san",
+          "page": "https://ateez.kqent.com/en/contents/686de710d2736611d16d4347",
+          "localSHA": "ea3b331512fe42f2b851de395181ff0e6c94f4e6f58e95d27a4b8e3b5780868e",
+          "verdict": "clear",
+          "reason": "眼睫、皮肤细纹、前发及眼内反光均可辨。",
+          "dimensions": [
+            1080,
+            1080
+          ],
+          "sha256": "ea3b331512fe42f2b851de395181ff0e6c94f4e6f58e95d27a4b8e3b5780868e",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-ateez-wooyoung",
+          "page": "https://commons.wikimedia.org/wiki/File:Jung_Woo_Young_at_Paris_Fashion_Week.jpg",
+          "localSHA": "1e19e928fcba6abc835458aaeacbdce1dd6a390394939f463920c9ec443c8466",
+          "verdict": "unclear",
+          "reason": "视频ON AIR标记可见，脸部眼眉软化，发丝与轮廓不够细；非严格原照高清。",
+          "dimensions": [
+            571,
+            873
+          ],
+          "sha256": "1e19e928fcba6abc835458aaeacbdce1dd6a390394939f463920c9ec443c8466",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-ateez-yunho",
+          "page": "https://commons.wikimedia.org/wiki/File:Yunho_%28Ateez%29_in_June_2025.png",
+          "localSHA": "f14fcdd467556ed49977e38f772bbddd85fbd779d6b7a21df6f1f09b02a67a29",
+          "verdict": "clear",
+          "reason": "眼睫、短发及脸部细纹可辨；舞台低光呈颗粒质感，未吞没主要细节。",
+          "dimensions": [
+            829,
+            1171
+          ],
+          "sha256": "f14fcdd467556ed49977e38f772bbddd85fbd779d6b7a21df6f1f09b02a67a29",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-atheart-aurora",
+          "page": "https://commons.wikimedia.org/wiki/File:Aurora_in_3!4!_Concept.png",
+          "localSHA": "008b530d53d14dc914707dfecc7aa57d13831216e73de810db52ecb6f0bf1676",
+          "verdict": "clear",
+          "reason": "眼睛与眉睫、发丝层次清楚，风格化颗粒纹理不妨碍实际眼部细节。",
+          "dimensions": [
+            1080,
+            1080
+          ],
+          "sha256": "008b530d53d14dc914707dfecc7aa57d13831216e73de810db52ecb6f0bf1676",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-atheart-katelyn",
+          "page": "https://commons.wikimedia.org/wiki/File:Katelyn_in_3!4!_Concept.png",
+          "localSHA": "fd8b6bf6799b0d5cc48368b33091c50b780f1622eaf3a35a5fc494a889ee3819",
+          "verdict": "unclear",
+          "reason": "颗粒与柔化较重，眼睫、眉毛及脸部边缘细节低，画幅大小不代表真实品质。",
+          "dimensions": [
+            1080,
+            1080
+          ],
+          "sha256": "fd8b6bf6799b0d5cc48368b33091c50b780f1622eaf3a35a5fc494a889ee3819",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-atheart-nahyun",
+          "page": "https://commons.wikimedia.org/wiki/File:Nahyun_in_3!4!_Concept.png",
+          "localSHA": "6256d9cd9f57065dcaf48e25986f6e4d06962618f211831d35cd2a795593cd82",
+          "verdict": "unclear",
+          "reason": "颗粒和色彩处理较重，眼部边界软化、眉毛发丝细节不足；未证实AI。",
+          "dimensions": [
+            1080,
+            1080
+          ],
+          "sha256": "6256d9cd9f57065dcaf48e25986f6e4d06962618f211831d35cd2a795593cd82",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-b1a4-baro",
+          "page": "https://commons.wikimedia.org/wiki/File:Baro_at_WFMF_concert_in_September_2016.jpg",
+          "localSHA": "7214dba2cf24a905e7a777a4e883d415f6944e3f87d3746b47d19db95ab95929",
+          "verdict": "clear",
+          "reason": "眼缘、服装条纹与麦克风清楚，现场舞台照小有效人脸仍清晰。",
+          "dimensions": [
+            1298,
+            1920
+          ],
+          "sha256": "7214dba2cf24a905e7a777a4e883d415f6944e3f87d3746b47d19db95ab95929",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-b1a4-gongchan",
+          "page": "https://commons.wikimedia.org/wiki/File:Gongchan_at_the_Yongsan_I-Park_Mall_on_November_2013_02.jpg",
+          "localSHA": "1fa982e8dbc228f83ae15b1c8f838a767b4e1c666351383b6bc713e308c9367c",
+          "verdict": "clear",
+          "reason": "卷发纹理、眉眼及唇纹清楚，背景虚化；后方隐约头发，需情境分类。",
+          "dimensions": [
+            693,
+            841
+          ],
+          "sha256": "1fa982e8dbc228f83ae15b1c8f838a767b4e1c666351383b6bc713e308c9367c",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-b1a4-sandeul",
+          "page": "https://commons.wikimedia.org/wiki/File:Sandeul_at_the_Yongsan_I-Park_Mall_on_November_2013.jpg",
+          "localSHA": "b5e0ee84430255cbb3d56e23ad43c96b06e8453b84d943daf982e8275a759c1c",
+          "verdict": "clear",
+          "reason": "眼缘、发丝与麦克边缘清楚；全景左侧后方另一表演者脸部可辨，应归情境图，不计严格单人。",
+          "dimensions": [
+            972,
+            1406
+          ],
+          "sha256": "b5e0ee84430255cbb3d56e23ad43c96b06e8453b84d943daf982e8275a759c1c",
+          "contextOnly": true,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-baby-dont-cry-yihyun",
+          "page": "https://commons.wikimedia.org/wiki/File:Baby_DONT_Cry_Yihyun.jpg",
+          "localSHA": "22583c0afb9e8fb36a319fb4a7dfb01e923a51809b6716140b70e5a0ed4bb506",
+          "verdict": "unclear",
+          "reason": "大画幅眼部出现块状与抹平、发丝色团，视频式低清；不据此判断AI。",
+          "dimensions": [
+            1080,
+            1637
+          ],
+          "sha256": "22583c0afb9e8fb36a319fb4a7dfb01e923a51809b6716140b70e5a0ed4bb506",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-babymonster-rora",
+          "page": "https://commons.wikimedia.org/wiki/File:Rora_at_Babymonster_World_Tour_in_Jakarta_2026.jpg",
+          "localSHA": "ac5ec23611b5060313d79ed04b0e64d1b01742ab672193c1dff1362edfeee2bf",
+          "verdict": "clear",
+          "reason": "眼睫、发丝、耳环及衣物边缘真实清晰。",
+          "dimensions": [
+            640,
+            1400
+          ],
+          "sha256": "ac5ec23611b5060313d79ed04b0e64d1b01742ab672193c1dff1362edfeee2bf",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-bap-yongguk",
+          "page": "https://commons.wikimedia.org/wiki/File:20171014_B.A.P_%EB%B0%A9%EC%9A%A9%EA%B5%AD_@%EA%B5%AC%EB%AF%B8_LG%EB%93%9C%EB%A6%BC%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C.jpg",
+          "localSHA": "f75e317149b1559167565b27f5d24b125171f1807a8beadae0951a9a7e4873b0",
+          "verdict": "clear",
+          "reason": "侧脸细发丝、眼缘与耳返纹理清楚，现场蓝光背景未影响有效焦点。",
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "sha256": "f75e317149b1559167565b27f5d24b125171f1807a8beadae0951a9a7e4873b0",
+          "contextOnly": false,
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-code-kunst",
+          "page": "https://commons.wikimedia.org/wiki/File:CODE_KUNST.jpg",
+          "localSHA": "e6aee60140eabd52c2988d05659f12a924196b4e717bc0307d4a96bac59d0a56",
+          "verdict": "clear",
+          "reason": "单色棚拍眼部反光、细发丝和衣料纤维可辨，胶片颗粒不吞没主体。",
+          "contextOnly": false,
+          "dimensions": [
+            1509,
+            1920
+          ],
+          "sha256": "e6aee60140eabd52c2988d05659f12a924196b4e717bc0307d4a96bac59d0a56",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-gwsn",
+          "page": "https://commons.wikimedia.org/wiki/File:180914_GWSN_arrvial_at_KBS_Music_Bank.png",
+          "localSHA": "08c2f337bfc939aeca73c3c38efa668d3a7b7568e548684ae40e812e293399e9",
+          "verdict": "unclear",
+          "reason": "多人远景人脸眼眉与发丝偏软、压缩色块明显。",
+          "contextOnly": false,
+          "dimensions": [
+            800,
+            419
+          ],
+          "sha256": "08c2f337bfc939aeca73c3c38efa668d3a7b7568e548684ae40e812e293399e9",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-izone",
+          "page": "https://commons.wikimedia.org/wiki/File:190106_33%ED%9A%8C_%EA%B3%A8%EB%93%A0%EB%94%94%EC%8A%A4%ED%81%AC_%EC%8B%9C%EC%83%81%EC%8B%9D_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB_%EC%95%84%EC%9D%B4%EC%A6%88%EC%9B%90_02.png",
+          "localSHA": "3b8f119fbf2916a97bbbe16d0c6637277a3a65e685ecf0e45eee3af62c155ec1",
+          "verdict": "unclear",
+          "reason": "高画幅下多人眼鼻细节合并、视频式软糊，背板字不作为清晰依据。",
+          "contextOnly": false,
+          "dimensions": [
+            1566,
+            696
+          ],
+          "sha256": "3b8f119fbf2916a97bbbe16d0c6637277a3a65e685ecf0e45eee3af62c155ec1",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-justb",
+          "page": "https://commons.wikimedia.org/wiki/File:20211108%E2%80%94JUST_B_%EC%A0%80%EC%8A%A4%ED%8A%B8%EB%B9%84_interview,_Marie_Claire_Korea_screenshot.jpg",
+          "localSHA": "9e0a9c68bfe311ab71cc104a827c78906bb440bec5276287f63573e84a0b3463",
+          "verdict": "clear",
+          "reason": "中央成员眼缘、发丝及领口边界清楚，构图人物真实可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            782
+          ],
+          "sha256": "9e0a9c68bfe311ab71cc104a827c78906bb440bec5276287f63573e84a0b3463",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-kep1er",
+          "page": "https://commons.wikimedia.org/wiki/File:220620_%EC%BC%80%ED%94%8C%EB%9F%AC_Kep1er.jpg",
+          "localSHA": "5239610b2333377df925cfaf87a8f18e48610a9206cd260547cffbdc5e6fc7e9",
+          "verdict": "unclear",
+          "reason": "多人远场脸部细节不足，眼眉与发丝合并、LED网纹比人脸清晰。",
+          "contextOnly": false,
+          "dimensions": [
+            1340,
+            667
+          ],
+          "sha256": "5239610b2333377df925cfaf87a8f18e48610a9206cd260547cffbdc5e6fc7e9",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-lightsum",
+          "page": "https://commons.wikimedia.org/wiki/File:Lightsum_Music_Bank_20240822.png",
+          "localSHA": "336c21daba132a71082a1b3eb50534f9d60b5203cc2ac5cd47013166149cc3b1",
+          "verdict": "clear",
+          "reason": "多人眼部边缘、发丝与衣服纹理可辨，背景路人不计。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1259
+          ],
+          "sha256": "336c21daba132a71082a1b3eb50534f9d60b5203cc2ac5cd47013166149cc3b1",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-luminous",
+          "page": "https://commons.wikimedia.org/wiki/File:LUMINOUS_(%EB%A3%A8%EB%AF%B8%EB%84%88%EC%8A%A4)_220819.png",
+          "localSHA": "6bfa69c9cf96ebc175432aebb653b50b8b0e85e64bb20db0e1f33e9f81b52bdc",
+          "verdict": "clear",
+          "reason": "眼部轮廓、细发丝及衣物细节可见，背景自然景深。",
+          "contextOnly": false,
+          "dimensions": [
+            1909,
+            1147
+          ],
+          "sha256": "6bfa69c9cf96ebc175432aebb653b50b8b0e85e64bb20db0e1f33e9f81b52bdc",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-mimiirose",
+          "page": "https://commons.wikimedia.org/wiki/File:Mimiirose_in_2024.png",
+          "localSHA": "43fa5181802e1af0858146dfc8d1b54ba1fb49dc06cca344bb232415257c8a8f",
+          "verdict": "unclear",
+          "reason": "成员脸部高光泛白、眼眉与发丝软化较重，细节不够。",
+          "contextOnly": false,
+          "dimensions": [
+            1672,
+            963
+          ],
+          "sha256": "43fa5181802e1af0858146dfc8d1b54ba1fb49dc06cca344bb232415257c8a8f",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-mirae",
+          "page": "https://commons.wikimedia.org/wiki/File:MIRAE_210723.png",
+          "localSHA": "521be09d14a510748e80c960e404d9a47a16a3de67c119e605c6397a677d9d3e",
+          "verdict": "unclear",
+          "reason": "多张脸眼眉和发丝涂抹，明显视频式低细节。",
+          "contextOnly": false,
+          "dimensions": [
+            1263,
+            891
+          ],
+          "sha256": "521be09d14a510748e80c960e404d9a47a16a3de67c119e605c6397a677d9d3e",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-purple-kiss",
+          "page": "https://commons.wikimedia.org/wiki/File:PURPLE_KISS_211001.jpg",
+          "localSHA": "eabacf399747db063a1a7b96421949f9f816d5ce7bd430f05f7865c840582268",
+          "verdict": "unclear",
+          "reason": "远景人物脸部眼眉及发丝柔化，木墙边缘更清楚。",
+          "contextOnly": false,
+          "dimensions": [
+            1600,
+            946
+          ],
+          "sha256": "eabacf399747db063a1a7b96421949f9f816d5ce7bd430f05f7865c840582268",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-tri-be",
+          "page": "https://commons.wikimedia.org/wiki/File:TRI.BE_(%ED%8A%B8%EB%9D%BC%EC%9D%B4%EB%B9%84)_220902.jpg",
+          "localSHA": "bdf4b78410970a393c9deceb21580bb9b3370a91e76abe776e711c4031a38e2b",
+          "verdict": "clear",
+          "reason": "成员眉眼、发丝与衣饰细节可见，原像素人物细节清楚。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1081
+          ],
+          "sha256": "bdf4b78410970a393c9deceb21580bb9b3370a91e76abe776e711c4031a38e2b",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-wayv",
+          "page": "https://commons.wikimedia.org/wiki/File:WayV_during_fanmeeting_in_December_2019_01.jpg",
+          "localSHA": "e63cb8ecc31cc0a5d40b2cfce8f3f0f13fedea0fbe1c7d2f9972d296aee518c6",
+          "verdict": "unclear",
+          "reason": "多张脸平滑涂抹、眉睫和发丝细节不足，视频式压缩。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "sha256": "e63cb8ecc31cc0a5d40b2cfce8f3f0f13fedea0fbe1c7d2f9972d296aee518c6",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-younite",
+          "page": "https://commons.wikimedia.org/wiki/File:YOUNITE_2200413.png",
+          "localSHA": "5f4ef1f9836a1f71d75863b02f8a4b8d3ac44238f236e5770e731b9749d47886",
+          "verdict": "unclear",
+          "reason": "整图多人眼眉、脸部与发丝明显柔化、色团。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            757
+          ],
+          "sha256": "5f4ef1f9836a1f71d75863b02f8a4b8d3ac44238f236e5770e731b9749d47886",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-babymonster",
+          "page": "https://commons.wikimedia.org/wiki/File:BABYMONSTER_in_Seattle.jpg",
+          "localSHA": "21a1fc67557662d916ae2c767ab958278ebbed77c8f3682996b2222017b7b7a4",
+          "verdict": "clear",
+          "reason": "人脸轮廓、发丝与演出衣服细节清楚，舞台灯光未吞没主体。",
+          "contextOnly": false,
+          "dimensions": [
+            1400,
+            787
+          ],
+          "sha256": "21a1fc67557662d916ae2c767ab958278ebbed77c8f3682996b2222017b7b7a4",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-cravity",
+          "page": "https://commons.wikimedia.org/wiki/File:Cravity_at_Ara_Serie_in_May_2020.png",
+          "localSHA": "5da631540cedfbd0eb2e767ccb2e7483f2202bbb14acb17b22eee44057aa5169",
+          "verdict": "unclear",
+          "reason": "多位成员脸部、眼缘和发丝涂抹，视频块状细节。",
+          "contextOnly": false,
+          "dimensions": [
+            1582,
+            852
+          ],
+          "sha256": "5da631540cedfbd0eb2e767ccb2e7483f2202bbb14acb17b22eee44057aa5169",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-csr",
+          "page": "https://commons.wikimedia.org/wiki/File:220729_%EC%B2%AB%EC%82%AC%EB%9E%91_CSR.jpg",
+          "localSHA": "6c6a44b0e8e10dff0b3faa4cb1c43e3dbee0afe9f85aecd6a805a01fb1a3a16b",
+          "verdict": "unclear",
+          "reason": "多人脸部软化且高光泛白，背景汽车边硬清不替代人物。",
+          "contextOnly": false,
+          "dimensions": [
+            1600,
+            720
+          ],
+          "sha256": "6c6a44b0e8e10dff0b3faa4cb1c43e3dbee0afe9f85aecd6a805a01fb1a3a16b",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-weeekly",
+          "page": "https://commons.wikimedia.org/wiki/File:%EC%9C%84%ED%81%B4%EB%A6%AC_%EB%8B%A8%EC%B2%B4.jpg",
+          "localSHA": "9829f25189da80642c94163908046dbf95b87a8d0ed1926962ec905d7ace7a6e",
+          "verdict": "clear",
+          "reason": "成员眉眼轮廓、发丝及制服领边、扣饰可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            785
+          ],
+          "sha256": "9829f25189da80642c94163908046dbf95b87a8d0ed1926962ec905d7ace7a6e",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-wooah",
+          "page": "https://commons.wikimedia.org/wiki/File:200513_%EC%9A%B0%EC%95%84!.jpg",
+          "localSHA": "1f473f9da32108ca944c5cfb37719d7330e21ddf62078ed4889d15b058ed2850",
+          "verdict": "clear",
+          "reason": "多人脸部轮廓、发丝和服装图案清楚，小原图也能辨有效细节。",
+          "contextOnly": false,
+          "dimensions": [
+            800,
+            386
+          ],
+          "sha256": "1f473f9da32108ca944c5cfb37719d7330e21ddf62078ed4889d15b058ed2850",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-xdinary-heroes",
+          "page": "https://commons.wikimedia.org/wiki/File:Xdinary_Heroes_230105.jpg",
+          "localSHA": "698acb1809185ba1679bd2770bfdd1490123f398913b590ccbc26b4d8d8d4d42",
+          "verdict": "unclear",
+          "reason": "多人脸部眼眉、发丝细节呈柔化色块，锐度不足。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            955
+          ],
+          "sha256": "698acb1809185ba1679bd2770bfdd1490123f398913b590ccbc26b4d8d8d4d42",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-akmu",
+          "page": "https://commons.wikimedia.org/wiki/File:160505_%EC%95%85%EB%8F%99%EB%AE%A4%EC%A7%80%EC%85%98_1.jpg",
+          "localSHA": "000e3c019ce0f1587b31b748a0779eb7045486b84b5de1ca12141836d77ce015",
+          "verdict": "unclear",
+          "reason": "校正原像素取样后见主体眼眉软化、发丝低细节，背景LED格外清不代表主体。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1336
+          ],
+          "sha256": "000e3c019ce0f1587b31b748a0779eb7045486b84b5de1ca12141836d77ce015",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-alice",
+          "page": "https://www.dvidshub.net/image/7267986/2022-katusa-us-soldier-friendship-week-k-pop-concert",
+          "localSHA": "585e1a45d12aa3248501a5948ca28c3ea014ad97e4836e88fea786b18ee29395",
+          "verdict": "unclear",
+          "reason": "舞台低光及高感颗粒使多人面部发丝细节不足，非大像素高清。",
+          "contextOnly": false,
+          "dimensions": [
+            2000,
+            1350
+          ],
+          "sha256": "585e1a45d12aa3248501a5948ca28c3ea014ad97e4836e88fea786b18ee29395",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-april",
+          "page": "https://commons.wikimedia.org/wiki/File:170115_%EB%AA%A9%EB%8F%99_APRIL_%ED%8C%AC%EC%8B%B8%EC%9D%B8%ED%9A%8C_%EC%97%90%EC%9D%B4%ED%94%84%EB%A6%B4_2Pic_%281%29.jpg",
+          "localSHA": "1120d0009f8851af123ecbe6239067c8b7d7c45e11e65fc2941c8c880e53d93f",
+          "verdict": "clear",
+          "reason": "眼缘、发丝及蓝衣纹饰可辨，印刷背景人物不计。",
+          "contextOnly": false,
+          "dimensions": [
+            1400,
+            752
+          ],
+          "sha256": "1120d0009f8851af123ecbe6239067c8b7d7c45e11e65fc2941c8c880e53d93f",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-cnblue",
+          "page": "https://commons.wikimedia.org/wiki/File:CNBLUE_in_2026.png",
+          "localSHA": "d47a207dc4ffb13acfe0bf955c8bd00cf79b9e8d1c2367ff6b37805cfd71edc0",
+          "verdict": "unclear",
+          "reason": "多人眉眼与发丝显著软化，背景相对平滑，视频式质感。",
+          "contextOnly": false,
+          "dimensions": [
+            1835,
+            1080
+          ],
+          "sha256": "d47a207dc4ffb13acfe0bf955c8bd00cf79b9e8d1c2367ff6b37805cfd71edc0",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-crush",
+          "page": "https://commons.wikimedia.org/wiki/File:20170708_Liiv_%EB%A6%AC%EB%B8%8C%EC%BD%98%EC%84%9C%ED%8A%B8_%ED%81%AC%EB%9F%AC%EC%89%AC_2.jpg",
+          "localSHA": "7dd8102baf56e6910026dff0e8a443ecc8b8e837439f327609e4fb4564628d03",
+          "verdict": "clear",
+          "reason": "舞台眼部轮廓与短发、衣服纹理尚清楚，蓝光不影响焦点；话筒遮挡部分五官。",
+          "contextOnly": false,
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "7dd8102baf56e6910026dff0e8a443ecc8b8e837439f327609e4fb4564628d03",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-enhypen",
+          "page": "https://commons.wikimedia.org/wiki/File:Enhypen%2C_June_2026.jpg",
+          "localSHA": "a9564a106a5d753f155acab4863eae16b1ca1d46ea7fbf16e82754a6810dd153",
+          "verdict": "clear",
+          "reason": "多人眼眉、发丝和服装轮廓可辨，背景景深自然。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            675
+          ],
+          "sha256": "a9564a106a5d753f155acab4863eae16b1ca1d46ea7fbf16e82754a6810dd153",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-h1key",
+          "page": "https://commons.wikimedia.org/wiki/File:H1-Key_in_2026.jpg",
+          "localSHA": "18f6cb1d6757322381d0872bc130e984a39582dd9ac114db90ebcfbb537a67b2",
+          "verdict": "clear",
+          "reason": "眼部反光、单根发丝和配饰纹理清楚，强闪光不吞没主体。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "18f6cb1d6757322381d0872bc130e984a39582dd9ac114db90ebcfbb537a67b2",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-oneus",
+          "page": "https://commons.wikimedia.org/wiki/File:Oneus_at_the_HallyuPopFest_London_2022_event.jpg",
+          "localSHA": "28523d0731c69c4ef5fbd7a4766089508b62725e707773cef9312e59ebb2140a",
+          "verdict": "clear",
+          "reason": "多人眼部轮廓、发丝和服装边缘清晰，原像素保留有效主体细节。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "28523d0731c69c4ef5fbd7a4766089508b62725e707773cef9312e59ebb2140a",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-p1harmony",
+          "page": "https://commons.wikimedia.org/wiki/File:P1Harmony_the_HallyuPopFest_London_2022_event.jpg",
+          "localSHA": "c63aabf45bb6d95be8c70a0e02ed3a13cfef80c25214100b22dee7716052f661",
+          "verdict": "clear",
+          "reason": "多人脸部轮廓、发丝、衣服纹理可见，非高精单人脸照。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            800
+          ],
+          "sha256": "c63aabf45bb6d95be8c70a0e02ed3a13cfef80c25214100b22dee7716052f661",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-rocket-punch",
+          "page": "https://commons.wikimedia.org/wiki/File:Rocket_Punch_BRAND_CUSTOMER_LOYALTY_AWARDS_May_2024.jpg",
+          "localSHA": "90276eabc6283a038112c086371e7201743f5f7a669c193ff90bf443f04b2dd4",
+          "verdict": "unclear",
+          "reason": "人脸、发丝和眼缘呈涂抹软化，背景印刷线条更锐。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            974
+          ],
+          "sha256": "90276eabc6283a038112c086371e7201743f5f7a669c193ff90bf443f04b2dd4",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-treasure",
+          "page": "https://commons.wikimedia.org/wiki/File:TREASURE.jpg",
+          "localSHA": "12c7d3516f71acbb80063a7b5aa3ce84697d691196cfe8adfe718fc62650fa7f",
+          "verdict": "clear",
+          "reason": "舞台成员眼眉、发丝、衣物与麦克风轮廓可辨，灯光虽强仍有细节。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            949
+          ],
+          "sha256": "12c7d3516f71acbb80063a7b5aa3ce84697d691196cfe8adfe718fc62650fa7f",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-txt",
+          "page": "https://www.flickr.com/photos/185871258@N06/49174581907/",
+          "localSHA": "bab9a371b77e5e1a93d493a398ac7a422e0a480f67042a37010e449f0c5524a0",
+          "verdict": "unclear",
+          "reason": "远景真实人脸有效像素太低、眼眉软糊，屏幕投影及背景灯不能替代。",
+          "contextOnly": false,
+          "dimensions": [
+            1024,
+            768
+          ],
+          "sha256": "bab9a371b77e5e1a93d493a398ac7a422e0a480f67042a37010e449f0c5524a0",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-vanner",
+          "page": "https://commons.wikimedia.org/wiki/File:20230827_VANNER_(%EB%B0%B0%EB%84%88).jpg",
+          "localSHA": "b1043095160ffdb49cd2a3c2d4f3a36c105ee6ab9638a07e7b8e993746819285",
+          "verdict": "clear",
+          "reason": "眼眉轮廓、发丝、耳饰及话筒边缘清楚。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "sha256": "b1043095160ffdb49cd2a3c2d4f3a36c105ee6ab9638a07e7b8e993746819285",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-a-c-e",
+          "page": "https://commons.wikimedia.org/wiki/File:180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_%EC%97%90%EC%9D%B4%EC%8A%A4_1.jpg",
+          "localSHA": "5bfab6f8f35410385470c7610cd18897e1d0b0ea2d7ae87c45fd379c47e25449",
+          "verdict": "unclear",
+          "reason": "舞台中央脸部偏软并有视频噪声压缩，背景LED细格不证明人清晰。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            960
+          ],
+          "sha256": "5bfab6f8f35410385470c7610cd18897e1d0b0ea2d7ae87c45fd379c47e25449",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-cortis",
+          "page": "https://commons.wikimedia.org/wiki/File:Cortis,_August_2026.jpg",
+          "localSHA": "b8f15ea3b5be3c16bebdf8a9613083ca8439f1b1ec553549d68947f4a122afec",
+          "verdict": "clear",
+          "reason": "中央成员眼眉、发丝轮廓与饰品可辨，红毯团照非单人超高清。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "sha256": "b8f15ea3b5be3c16bebdf8a9613083ca8439f1b1ec553549d68947f4a122afec",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-bi",
+          "page": "https://commons.wikimedia.org/wiki/File:B.I_on_the_red_carpet_of_the_2019_Golden_Disc_Awards.jpg",
+          "localSHA": "586ce7f6ce9000c9db41d1c7784a4c6f0fbc232d609d438281947e3d4deaa216",
+          "verdict": "clear",
+          "reason": "眼睫、眉毛及额前细发、肌理均清楚。",
+          "contextOnly": false,
+          "dimensions": [
+            758,
+            1030
+          ],
+          "sha256": "586ce7f6ce9000c9db41d1c7784a4c6f0fbc232d609d438281947e3d4deaa216",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "artist-btob",
+          "page": "https://www.flickr.com/photos/koreanet/12986777595/",
+          "localSHA": "b45136a95763fee6293f3fbf2eac5b5028970c0d3acc5d1c407c34a2a34cc814",
+          "verdict": "clear",
+          "reason": "舞台成员人物脸部轮廓、发丝与白衣褶皱可辨，场景较暗但非主体失焦。",
+          "contextOnly": false,
+          "dimensions": [
+            1024,
+            648
+          ],
+          "sha256": "b45136a95763fee6293f3fbf2eac5b5028970c0d3acc5d1c407c34a2a34cc814",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-bigbang-daesung",
+          "page": "https://commons.wikimedia.org/wiki/File:Big_Bang_Daesung.JPG",
+          "localSHA": "3177bfad93d882e728a4a0c9e476df605a1781124140d1f677fa3637bfca70e8",
+          "verdict": "clear",
+          "reason": "历史小图眼缘、发丝及衣服格纹清楚，处理色彩不代表模糊。",
+          "contextOnly": false,
+          "dimensions": [
+            546,
+            335
+          ],
+          "sha256": "3177bfad93d882e728a4a0c9e476df605a1781124140d1f677fa3637bfca70e8",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-boynextdoor-leehan",
+          "page": "https://commons.wikimedia.org/wiki/File:2026-01-16_BOYNEXTDOOR_at_Golden_Disc_Awards_10_(Leehan).png",
+          "localSHA": "9fa7455fcf3dacbba4f52c790ea6f5f630ec2ad15a601a9201132c54414f6373",
+          "verdict": "unclear",
+          "reason": "脸部眉眼、发丝边缘软化；左侧另有成员肩体，团照裁片应归情境。",
+          "contextOnly": true,
+          "dimensions": [
+            900,
+            1100
+          ],
+          "sha256": "9fa7455fcf3dacbba4f52c790ea6f5f630ec2ad15a601a9201132c54414f6373",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-boynextdoor-sungho",
+          "page": "https://commons.wikimedia.org/wiki/File:2026-01-16_BOYNEXTDOOR_at_Golden_Disc_Awards_07_(Sungho).png",
+          "localSHA": "ed39472b996c9340d0f110884191f0373e6c75385fb3219f04986c4e3b706302",
+          "verdict": "unclear",
+          "reason": "眼眉、发丝细节偏软；右侧另有成员肩体，团体活动裁片应归情境。",
+          "contextOnly": true,
+          "dimensions": [
+            900,
+            1100
+          ],
+          "sha256": "ed39472b996c9340d0f110884191f0373e6c75385fb3219f04986c4e3b706302",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-brown-eyed-girls-jea",
+          "page": "https://commons.wikimedia.org/wiki/File:JeA_at_the_Expo_2012_Yeosu.jpg",
+          "localSHA": "dfb91d70b7e5d5e73b65c0cca7417fecfc329ef7163622a41fe9bcfc6fe1a192",
+          "verdict": "clear",
+          "reason": "眼睫、细发丝及唇边仍清楚，背景暗但主体不失焦。",
+          "contextOnly": false,
+          "dimensions": [
+            700,
+            1050
+          ],
+          "sha256": "dfb91d70b7e5d5e73b65c0cca7417fecfc329ef7163622a41fe9bcfc6fe1a192",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-btob-ilhoon",
+          "page": "https://commons.wikimedia.org/wiki/File:Jung_Il-hoon_at_an_fansign_in_November_2016.jpg",
+          "localSHA": "0f9efe9f172921a964186a50257f2cceda353e1ab26f6d291f8756d866b565fd",
+          "verdict": "clear",
+          "reason": "校正人脸位置后可见眉睫、眼内反光及饰品边缘；皮肤柔光仍有细节。",
+          "contextOnly": false,
+          "dimensions": [
+            1375,
+            1920
+          ],
+          "sha256": "0f9efe9f172921a964186a50257f2cceda353e1ab26f6d291f8756d866b565fd",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-chakra-hwangbo",
+          "page": "https://commons.wikimedia.org/wiki/File:Hwangbo_in_Philippines.jpg",
+          "localSHA": "871109fd0ad174656c33a971ce817c929822573e89752e2bcb8a1fddbf1ddbd3",
+          "verdict": "unclear",
+          "reason": "脸部眼眉、鼻唇轮廓偏糊且低光噪声；背景另有人脸，保留活动情境，不计严格独照。",
+          "contextOnly": true,
+          "dimensions": [
+            905,
+            1206
+          ],
+          "sha256": "871109fd0ad174656c33a971ce817c929822573e89752e2bcb8a1fddbf1ddbd3",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-cherry-bullet-haeyoon",
+          "page": "https://commons.wikimedia.org/wiki/File:Park_Hae-yoon_at_ICN_Airport_on_August_26,_2018.jpg",
+          "localSHA": "f1fc8ce62a79e46b90d63893be12be282446e5e8074459dd6902a5f910a66538",
+          "verdict": "clear",
+          "reason": "校正眼部局部，眼睫、虹膜反光及细发丝清楚，强光肤色未吞没眼部细节。",
+          "contextOnly": false,
+          "dimensions": [
+            1214,
+            1820
+          ],
+          "sha256": "f1fc8ce62a79e46b90d63893be12be282446e5e8074459dd6902a5f910a66538",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-chocolat-tia",
+          "page": "https://media-cdn.dvidshub.net/pubs/pdf_11359.pdf#page=8",
+          "localSHA": "cf14b5876ff93e1fb0c9614568ffc06db9ccdf5e94a5eda34df112f3dac93618",
+          "verdict": "unclear",
+          "reason": "历史小图眼眉与发丝严重软糊；左边另有肩臂同框，保留情境。",
+          "contextOnly": true,
+          "dimensions": [
+            453,
+            341
+          ],
+          "sha256": "cf14b5876ff93e1fb0c9614568ffc06db9ccdf5e94a5eda34df112f3dac93618",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-clc-seungyeon",
+          "page": "https://commons.wikimedia.org/wiki/File:CLC_Seungyeon,_March_2016.jpg",
+          "localSHA": "7722faf75d6616c6bad4ffa97cd4f19c0433b1de45a7f5eff1b41effff8063de",
+          "verdict": "clear",
+          "reason": "眉眼、发丝及指甲轮廓可辨；背景他人局部躯体，需归活动情境。",
+          "contextOnly": true,
+          "dimensions": [
+            631,
+            850
+          ],
+          "sha256": "7722faf75d6616c6bad4ffa97cd4f19c0433b1de45a7f5eff1b41effff8063de",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-clon-koo-jun-yup",
+          "page": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7911836",
+          "localSHA": "e8c92047076b10868ef2ee3e0feb8fc3c729ace27fe614d5c9b366a2df46238f",
+          "verdict": "unclear",
+          "reason": "现场距离远、人物眼部遮挡且细纹不足，白衣曝光过强。",
+          "contextOnly": false,
+          "dimensions": [
+            705,
+            470
+          ],
+          "sha256": "e8c92047076b10868ef2ee3e0feb8fc3c729ace27fe614d5c9b366a2df46238f",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-cortis-keonho",
+          "page": "https://commons.wikimedia.org/wiki/File:Cortis_Keonho_at_TikTok_Awards_Korea.jpg",
+          "localSHA": "4cd5e8a745ce6178a446ad207fcf1f47c18c26e98e76901c7bd462609f9e6eda",
+          "verdict": "clear",
+          "reason": "眼缘、眉毛及细发丝清楚，红毯个人焦点明确。",
+          "contextOnly": false,
+          "dimensions": [
+            674,
+            1080
+          ],
+          "sha256": "4cd5e8a745ce6178a446ad207fcf1f47c18c26e98e76901c7bd462609f9e6eda",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-cravity-hyeongjun",
+          "page": "https://commons.wikimedia.org/wiki/File:Hyeong_Jun_220402_SBS_Radio.png",
+          "localSHA": "f94a84c6a44e30fbfa3137af64efb035a131e2228eb36b696297d1358a543db8",
+          "verdict": "unclear",
+          "reason": "眼眉、发丝明显软化，耳机边缘比脸清楚，视频式低细节。",
+          "contextOnly": false,
+          "dimensions": [
+            1413,
+            1696
+          ],
+          "sha256": "f94a84c6a44e30fbfa3137af64efb035a131e2228eb36b696297d1358a543db8",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-cravity-minhee",
+          "page": "https://commons.wikimedia.org/wiki/File:230311_Kang_Min-hee.jpg",
+          "localSHA": "757493283f560fd68ae0a527629d7daaf156ad6056c75cad336e271cb72a01f3",
+          "verdict": "clear",
+          "reason": "眼睫和眉边、发丝及耳机纹理可辨，商业柔光不掩盖主体。",
+          "contextOnly": false,
+          "dimensions": [
+            1535,
+            1920
+          ],
+          "sha256": "757493283f560fd68ae0a527629d7daaf156ad6056c75cad336e271cb72a01f3",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-cravity-wonjin",
+          "page": "https://commons.wikimedia.org/wiki/File:220708_Ham_Won-jin.jpg",
+          "localSHA": "3f9df6f62df37dad5ff45ffea7eaae19f089f129dfb103271e3ae2e543b24203",
+          "verdict": "clear",
+          "reason": "眼缘和细发丝清楚，暗光自然；全景左侧仅不明物件/肩部局部，需另查而不推定同框。",
+          "contextOnly": false,
+          "dimensions": [
+            1357,
+            1697
+          ],
+          "sha256": "3f9df6f62df37dad5ff45ffea7eaae19f089f129dfb103271e3ae2e543b24203",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-enhypen-jay",
+          "page": "https://commons.wikimedia.org/wiki/File:JAY_(ENHYPEN)_220624.jpg",
+          "localSHA": "6dcce6c0f3407dea50570b6c3a9fbcab321192554cdeb2260504538ea0f85227",
+          "verdict": "clear",
+          "reason": "眉睫、发丝与衣领细部可辨，图边另一名人士少量服装残片，应作情境核查。",
+          "contextOnly": true,
+          "dimensions": [
+            1533,
+            1920
+          ],
+          "sha256": "6dcce6c0f3407dea50570b6c3a9fbcab321192554cdeb2260504538ea0f85227",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-enhypen-ni-ki",
+          "page": "https://commons.wikimedia.org/wiki/File:NI-KI_(ENHYPEN)_220624.jpg",
+          "localSHA": "2228a4495a275c1f49fe09478b529d0661989370e1ebabb404409ea33a9d3aa0",
+          "verdict": "clear",
+          "reason": "眉眼与眼前细发丝可辨，但全景左、右都有其他成员肩臂，同框裁片归情境。",
+          "contextOnly": true,
+          "dimensions": [
+            1637,
+            1920
+          ],
+          "sha256": "2228a4495a275c1f49fe09478b529d0661989370e1ebabb404409ea33a9d3aa0",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-enhypen-sunoo",
+          "page": "https://commons.wikimedia.org/wiki/File:SUNOO_(ENHYPEN)_220624.jpg",
+          "localSHA": "cfdbf668f4d66701adb61b74eb049a48a9242ee8f9acf42df24aa399921b2a93",
+          "verdict": "clear",
+          "reason": "眼眉、发丝及唇纹细节清楚，手部运动虚化不影响脸。",
+          "contextOnly": false,
+          "dimensions": [
+            1508,
+            1920
+          ],
+          "sha256": "cfdbf668f4d66701adb61b74eb049a48a9242ee8f9acf42df24aa399921b2a93",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-fiestar-cao-lu",
+          "page": "https://commons.wikimedia.org/wiki/File:160423_%EC%B0%A8%EC%98%A4%EB%A3%A8.jpg",
+          "localSHA": "f9f6b476095c2c69cfcff606e23295b19f3d2cb3ddaf15123a629a86a3c5a86c",
+          "verdict": "clear",
+          "reason": "眼睫、发丝与衣袖边缘可辨，背景过亮不吞没主体。",
+          "contextOnly": false,
+          "dimensions": [
+            1278,
+            1920
+          ],
+          "sha256": "f9f6b476095c2c69cfcff606e23295b19f3d2cb3ddaf15123a629a86a3c5a86c",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-fifty-fifty-chanelle",
+          "page": "https://www.dvidshub.net/image/9329457/gyeryong-ground-forces-festival-2025",
+          "localSHA": "d96c2752207ec46b7a5df234120421fd8fb3ddf26962660ebb9ae82a78b736de",
+          "verdict": "clear",
+          "reason": "脸部眼眉、牙齿及发丝清晰；全景边缘见其他表演者手臂和衣物，归舞台情境。",
+          "contextOnly": true,
+          "dimensions": [
+            1000,
+            1500
+          ],
+          "sha256": "d96c2752207ec46b7a5df234120421fd8fb3ddf26962660ebb9ae82a78b736de",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-hype-princess-coco",
+          "page": "https://prtimes.com/main/html/rd/p/000003204.000064643.html",
+          "localSHA": "c0508ffbf47de66d32da5bcd16a31a3e8164c92de3934d296233d36c4444b3ea",
+          "verdict": "clear",
+          "reason": "眼部、发饰、发丝和玩偶布料细部可辨；但源记录标明新闻稿©Chapter-I无再授权，需权限复查，清晰不证明可公开。",
+          "contextOnly": false,
+          "dimensions": [
+            1500,
+            1000
+          ],
+          "sha256": "c0508ffbf47de66d32da5bcd16a31a3e8164c92de3934d296233d36c4444b3ea",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-i-dle-soojin",
+          "page": "https://commons.wikimedia.org/wiki/File:Seo_Soo-jin_of_(G)I-DLE_in_2020_01.png",
+          "localSHA": "fb707397e404afbabc28e6a6b15ecfeb653f70183b656cf67f81bd8e19ba0389",
+          "verdict": "clear",
+          "reason": "原像素虹膜纹理、反光与分离眼睫清楚，主体焦点可见。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1691
+          ],
+          "sha256": "fb707397e404afbabc28e6a6b15ecfeb653f70183b656cf67f81bd8e19ba0389",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-izone-nako",
+          "page": "https://commons.wikimedia.org/wiki/File:Nako_Yabuki_at_Music_Bank_on_April_19,_2019.png",
+          "localSHA": "8eeed4b38044f6cfe14b61c4f90fd9d16b048b9445b3424d2dfcc4bfcf5e01c7",
+          "verdict": "unclear",
+          "reason": "眼眉和头发轮廓软化、视频式块状模糊；边缘有别人肩体，归活动情境。",
+          "contextOnly": true,
+          "dimensions": [
+            921,
+            1494
+          ],
+          "sha256": "8eeed4b38044f6cfe14b61c4f90fd9d16b048b9445b3424d2dfcc4bfcf5e01c7",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-lightsum-hina",
+          "page": "https://commons.wikimedia.org/wiki/File:HINA_2021.png",
+          "localSHA": "185ccb465daa2b3ab4b5ac9f9c9aa6a3418af53b905dd5cbf32dc56365ffbbe6",
+          "verdict": "unclear",
+          "reason": "眼缘及头发边界软化，两侧视角可见同团成员上身和手臂，归团体采访情境。",
+          "contextOnly": true,
+          "dimensions": [
+            1078,
+            1078
+          ],
+          "sha256": "185ccb465daa2b3ab4b5ac9f9c9aa6a3418af53b905dd5cbf32dc56365ffbbe6",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-lightsum-jian",
+          "page": "https://commons.wikimedia.org/wiki/File:JIAN_2021.png",
+          "localSHA": "36c8977028b2007ea2f4949dc1b80094a1e3cc51b54703078445474fa487fb0f",
+          "verdict": "unclear",
+          "reason": "脸部眼眉、发丝明显软化；前景其他成员头部同框，归团体采访情境。",
+          "contextOnly": true,
+          "dimensions": [
+            1078,
+            1078
+          ],
+          "sha256": "36c8977028b2007ea2f4949dc1b80094a1e3cc51b54703078445474fa487fb0f",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-lightsum-nayoung",
+          "page": "https://commons.wikimedia.org/wiki/File:NAYOUNG_2021.png",
+          "localSHA": "8496931bdc9a4c1c54f5864c0408754821d42ab5bfc8c57c198507fb638a9418",
+          "verdict": "unclear",
+          "reason": "眉眼及细发丝平滑涂抹，后方别的成员手臂/身体同框，归采访情境。",
+          "contextOnly": true,
+          "dimensions": [
+            1078,
+            1079
+          ],
+          "sha256": "8496931bdc9a4c1c54f5864c0408754821d42ab5bfc8c57c198507fb638a9418",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-lightsum-yujeong",
+          "page": "https://commons.wikimedia.org/wiki/File:YUJEONG_2021.png",
+          "localSHA": "32e50b137b4854a0181ed8b046dd1126a2a386b54a3e5e949974cb5669795336",
+          "verdict": "unclear",
+          "reason": "眼眉、脸颊与发丝明显失去细纹，有视频式柔化，非严格原生清晰。",
+          "contextOnly": false,
+          "dimensions": [
+            1078,
+            1078
+          ],
+          "sha256": "32e50b137b4854a0181ed8b046dd1126a2a386b54a3e5e949974cb5669795336",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-lucy-sangyeop",
+          "page": "https://commons.wikimedia.org/wiki/File:Choi_Sang-yeop_211008.png",
+          "localSHA": "fb87d2fb8885dddcb03077590331c7b55d20c5283406b1ad30810cf8c14e37d0",
+          "verdict": "unclear",
+          "reason": "眼缘、发丝与脸部明显视频压缩柔化；左侧有其他人肩体，归采访演奏情境。",
+          "contextOnly": true,
+          "dimensions": [
+            963,
+            1044
+          ],
+          "sha256": "fb87d2fb8885dddcb03077590331c7b55d20c5283406b1ad30810cf8c14e37d0",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-nct-yangyang",
+          "page": "https://commons.wikimedia.org/wiki/File:Liu_Yangyang_during_fanmeeting_in_December_2019_01.jpg",
+          "localSHA": "a064dbafcb514e896d546dcb8c1ccbee74705fb05b31d230aceeceb4652629b5",
+          "verdict": "clear",
+          "reason": "眼睫及毛发、眉毛细纹可辨，面部润饰不等同失焦。",
+          "contextOnly": false,
+          "dimensions": [
+            1279,
+            1920
+          ],
+          "sha256": "a064dbafcb514e896d546dcb8c1ccbee74705fb05b31d230aceeceb4652629b5",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-nmixx-jinni",
+          "page": "https://commons.wikimedia.org/wiki/File:221013_Jinni_(NMIXX)_Airport_Departure.jpg",
+          "localSHA": "52ec60faf54b1ae68e869e8b942ed47f01b45da04ee700cca817a276cc6ac9e1",
+          "verdict": "clear",
+          "reason": "眼部和唇纹及细发丝可辨；全图另有他人脸部、头发和手势明显同框，归机场情境而不计独照。",
+          "contextOnly": true,
+          "dimensions": [
+            900,
+            1400
+          ],
+          "sha256": "52ec60faf54b1ae68e869e8b942ed47f01b45da04ee700cca817a276cc6ac9e1",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-nuest-aron",
+          "page": "https://commons.wikimedia.org/wiki/File:120424_%EB%B0%95%EC%A4%80%ED%98%95%EC%9D%98_%ED%95%B4%ED%94%BC%ED%83%80%EC%9E%84_%ED%8F%89%ED%83%9D%EC%97%AD_%EA%B3%B5%EA%B0%9C%EB%B0%A9%EC%86%A1_%EB%89%B4%EC%9D%B4%EC%8A%A4%ED%8A%B8_%EC%95%84%EB%A1%A0_%EC%A7%81%EC%B0%8D_02.jpg",
+          "localSHA": "2df2fcd785df7e74323a308b98669120c682fbb831189ca5d8514e9c25d998fb",
+          "verdict": "clear",
+          "reason": "眼眉、短发、耳饰边缘可辨；全景左后另有其他成员头部，应归舞台情境。",
+          "contextOnly": true,
+          "dimensions": [
+            900,
+            1350
+          ],
+          "sha256": "2df2fcd785df7e74323a308b98669120c682fbb831189ca5d8514e9c25d998fb",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-purple-kiss-goeun",
+          "page": "https://commons.wikimedia.org/wiki/File:20231028_Na_Go-eun_(PURPLE_KISS).jpg",
+          "localSHA": "75e4130c2adb9c3b695fda6586c49e78a724b89f007e78aeb1dd85e600c5107e",
+          "verdict": "clear",
+          "reason": "眼睫、单根发丝和耳机细节明确，人物清晰。",
+          "contextOnly": false,
+          "dimensions": [
+            990,
+            1180
+          ],
+          "sha256": "75e4130c2adb9c3b695fda6586c49e78a724b89f007e78aeb1dd85e600c5107e",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-rocket-punch-juri",
+          "page": "https://commons.wikimedia.org/wiki/File:Juri_at_Rocket_Punch_Debut_Showcase_on_August_7,_2019.png",
+          "localSHA": "3f7c797c93138c1b87cbeacab0416977b5a99f25f575e575703f7f45f38fddc8",
+          "verdict": "unclear",
+          "reason": "眼睫、眉缘与发丝明显软化，背景LED网纹不能代表主体。",
+          "contextOnly": false,
+          "dimensions": [
+            906,
+            1326
+          ],
+          "sha256": "3f7c797c93138c1b87cbeacab0416977b5a99f25f575e575703f7f45f38fddc8",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-sf9-chani",
+          "page": "https://commons.wikimedia.org/wiki/File:180208_Kang_Chan-hee_Hanlim_graduation_2.png",
+          "localSHA": "d84819725762375d07e975978696d988d90c1a64a70aa2893fa8043ad3897186",
+          "verdict": "unclear",
+          "reason": "人脸与发丝呈粗色块、视频压缩明显；左上边有他人头部局部，归情境核查。",
+          "contextOnly": true,
+          "dimensions": [
+            704,
+            1006
+          ],
+          "sha256": "d84819725762375d07e975978696d988d90c1a64a70aa2893fa8043ad3897186",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-stayc-isa",
+          "page": "https://commons.wikimedia.org/wiki/File:ISA_(STAYC)_220430.jpg",
+          "localSHA": "e4cfb67001b2bee1c741760929a79fac90a5ffe1ae7ceb7006acf6b7092238bd",
+          "verdict": "clear",
+          "reason": "眉毛、眼睫及虹膜反光清楚，商业润饰但仍可辨真实细部。",
+          "contextOnly": false,
+          "dimensions": [
+            1676,
+            1920
+          ],
+          "sha256": "e4cfb67001b2bee1c741760929a79fac90a5ffe1ae7ceb7006acf6b7092238bd",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-stayc-seeun",
+          "page": "https://commons.wikimedia.org/wiki/File:SEEUN_(STAYC)_220430.jpg",
+          "localSHA": "a03c502667ae61735435bb4557e9058887210752867f148cb9c994c6ddc05c67",
+          "verdict": "clear",
+          "reason": "眼部轮廓、眉毛和唇附近肤质可辨，主体清晰。",
+          "contextOnly": false,
+          "dimensions": [
+            1624,
+            1920
+          ],
+          "sha256": "a03c502667ae61735435bb4557e9058887210752867f148cb9c994c6ddc05c67",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        },
+        {
+          "id": "member-stayc-sumin",
+          "page": "https://commons.wikimedia.org/wiki/File:SUMIN_(STAYC)_220430.jpg",
+          "localSHA": "db79eb0de7eda6fa830c12316837d2fd6559c0a11a7db0816368e190c71f5582",
+          "verdict": "clear",
+          "reason": "眼睫、细发丝及眼部反光可见，柔光肤色不等同失焦。",
+          "contextOnly": false,
+          "dimensions": [
+            1552,
+            1920
+          ],
+          "sha256": "db79eb0de7eda6fa830c12316837d2fd6559c0a11a7db0816368e190c71f5582",
+          "checkedAt": "2026-12-28T18:28:24+08:00"
+        }
+      ]
+    },
+    {
+      "counts": {
+        "reviewed": 72,
+        "unclear": 38,
+        "strict_unclear": 35,
+        "clear": 34,
+        "strict_clear": 26,
+        "contextMoves": 11
+      },
+      "reviews": [
+        {
+          "id": "artist-aoa",
+          "page": "https://commons.wikimedia.org/wiki/File:AOA_from_acrofan.JPG",
+          "localSHA": "bec6e0157cbb7a8e1f10d3c1687ebd9ddf8d44500a84b24cf0c1b86d3315a228",
+          "verdict": "unclear",
+          "reason": "远景舞台有效人物脸小，眼眉发丝无法分辨，台背字清晰不代表主体。",
+          "contextOnly": false,
+          "dimensions": [
+            600,
+            360
+          ],
+          "sha256": "bec6e0157cbb7a8e1f10d3c1687ebd9ddf8d44500a84b24cf0c1b86d3315a228",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-ailee",
+          "page": "https://commons.wikimedia.org/wiki/File:Ailee_at_Korea_Expo_Los_Angeles_2026-1.jpg",
+          "localSHA": "ad624973a1b3f2e7dd4a92d7051858a6d8a9133a314a270e408b0335b837e3df",
+          "verdict": "clear",
+          "reason": "眼睫、虹膜反光、细发丝及唇纹可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            720,
+            960
+          ],
+          "sha256": "ad624973a1b3f2e7dd4a92d7051858a6d8a9133a314a270e408b0335b837e3df",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-blackpink",
+          "page": "https://commons.wikimedia.org/wiki/File:171206_%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC_BLACKPINK_@%EB%B8%94%ED%95%91%ED%95%98%EC%9A%B0%EC%8A%A4_%EA%B2%8C%EB%A6%B4%EB%9D%BC_%ED%8C%AC%EB%AF%B8%ED%8C%85_%ED%92%80%EB%B2%84%EC%A0%84_4K_%EC%A7%81%EC%BA%A0_by_DaftTaengk_(5).png",
+          "localSHA": "cf8d2612215688931a4c70a0025430564c51fd4d0bc04ab1f694f7dfc9f2ac40",
+          "verdict": "unclear",
+          "reason": "夜景多人眼鼻与发丝软糊，压缩有色团。",
+          "contextOnly": false,
+          "dimensions": [
+            800,
+            423
+          ],
+          "sha256": "cf8d2612215688931a4c70a0025430564c51fd4d0bc04ab1f694f7dfc9f2ac40",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-itzy",
+          "page": "https://commons.wikimedia.org/wiki/File:ITZY_at_SBS_Radio_in_July_2022.jpg",
+          "localSHA": "23a9b4661876c4bc77e9a10429a9f02edc146f0f9396276d994105c0b9aef3fd",
+          "verdict": "unclear",
+          "reason": "多人眼眉发丝明显视频式柔化和压缩。",
+          "contextOnly": false,
+          "dimensions": [
+            1872,
+            864
+          ],
+          "sha256": "23a9b4661876c4bc77e9a10429a9f02edc146f0f9396276d994105c0b9aef3fd",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-le-sserafim",
+          "page": "https://commons.wikimedia.org/wiki/File:Le_Sserafim_in_Tacoma.jpg",
+          "localSHA": "7070a5227c11fdd45ab1bd4d1366095d56b89f4fe2ba7aa85f2302307707f2fd",
+          "verdict": "clear",
+          "reason": "舞台人脸眼缘和发丝、衣服刺绣细节可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            902
+          ],
+          "sha256": "7070a5227c11fdd45ab1bd4d1366095d56b89f4fe2ba7aa85f2302307707f2fd",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-viviz",
+          "page": "https://commons.wikimedia.org/wiki/File:Viviz_240827.jpg",
+          "localSHA": "f515c19cac65eb393d2ecc43c24866d38c6d95cf1d6f718123c392c5930842a4",
+          "verdict": "clear",
+          "reason": "人脸眼睫与发丝可清楚分辨。",
+          "contextOnly": false,
+          "dimensions": [
+            1400,
+            702
+          ],
+          "sha256": "f515c19cac65eb393d2ecc43c24866d38c6d95cf1d6f718123c392c5930842a4",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-i-dle",
+          "page": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=7563526",
+          "localSHA": "26491fe63b5689c8509eca7b2bd41dea3669080845dbe28d241a162b278f7566",
+          "verdict": "unclear",
+          "reason": "人脸眼眉被小尺寸压缩糊化，衣服边缘尚在。",
+          "contextOnly": false,
+          "dimensions": [
+            705,
+            470
+          ],
+          "sha256": "26491fe63b5689c8509eca7b2bd41dea3669080845dbe28d241a162b278f7566",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-stayc",
+          "page": "https://commons.wikimedia.org/wiki/File:STAYC_in_2020.png",
+          "localSHA": "2dfc063835a1601e3f9454d253bf9e209564e5f314eb2c0587778baf566e70dd",
+          "verdict": "unclear",
+          "reason": "脸部明显模拟平滑、发丝和眼部细节缺失，视频放大。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            756
+          ],
+          "sha256": "2dfc063835a1601e3f9454d253bf9e209564e5f314eb2c0587778baf566e70dd",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-aoa-cream",
+          "page": "https://commons.wikimedia.org/wiki/File:AOA_Cream_at_a_mini_fan_meeting_in_February_2016_03.jpg",
+          "localSHA": "1e47f178712164907671120e37566af045da71cf723c59756872fa9df67d9d2d",
+          "verdict": "clear",
+          "reason": "眼睫、眉缘、细发丝及手部边缘可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            1701,
+            1136
+          ],
+          "sha256": "1e47f178712164907671120e37566af045da71cf723c59756872fa9df67d9d2d",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-epex",
+          "page": "https://commons.wikimedia.org/wiki/File:EPEX_2022_(3).jpg",
+          "localSHA": "71b85c82abc1a8180e18fc9d4c75fbd4ca01bd249068aecc4e9c907fafa420de",
+          "verdict": "clear",
+          "reason": "多位成员眼缘、发丝与面部轮廓清晰。",
+          "contextOnly": false,
+          "dimensions": [
+            1400,
+            933
+          ],
+          "sha256": "71b85c82abc1a8180e18fc9d4c75fbd4ca01bd249068aecc4e9c907fafa420de",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-everglow",
+          "page": "https://commons.wikimedia.org/wiki/File:Everglow_Zombie_Showcase_240610.jpg",
+          "localSHA": "9508f19241d752ae43badc6e88967d743edf0408ea7976c7c61e2bed9e12162f",
+          "verdict": "clear",
+          "reason": "眼眉、发丝及衣物轮廓保留，个别柔照非全图失焦。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            839
+          ],
+          "sha256": "9508f19241d752ae43badc6e88967d743edf0408ea7976c7c61e2bed9e12162f",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-fifty-fifty",
+          "page": "https://commons.wikimedia.org/wiki/File:20240920_FIFTY_FIFTY_Showcase_Love_Tune.jpg",
+          "localSHA": "c1f5ba711bc22a780b856a35dc8de41260004834d27f640eca736bb75efe720f",
+          "verdict": "clear",
+          "reason": "人物眼缘、发丝及服装纹理可辨，LED网格不作为依据。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            600
+          ],
+          "sha256": "c1f5ba711bc22a780b856a35dc8de41260004834d27f640eca736bb75efe720f",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-ive",
+          "page": "https://commons.wikimedia.org/wiki/File:IVE_in_2023.jpg",
+          "localSHA": "986ff2c532e6a98f7adc40eb95df4f845e24257ada24d9bf439da3b2bd2853d0",
+          "verdict": "unclear",
+          "reason": "面部眼缘发丝显著软糊，压缩视频样。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            577
+          ],
+          "sha256": "986ff2c532e6a98f7adc40eb95df4f845e24257ada24d9bf439da3b2bd2853d0",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-stray-kids",
+          "page": "https://commons.wikimedia.org/wiki/File:180128_Stray_Kids_COEX_Live_Plaza_Fan_Signing.png",
+          "localSHA": "3990b583850a103abf0dad1804f302e80d0c00a04fcd2ada6938af03224dac1f",
+          "verdict": "unclear",
+          "reason": "远景成员眼部和发丝不分离，人物细部不足。",
+          "contextOnly": false,
+          "dimensions": [
+            800,
+            433
+          ],
+          "sha256": "3990b583850a103abf0dad1804f302e80d0c00a04fcd2ada6938af03224dac1f",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-astro",
+          "page": "https://www.flickr.com/photos/mduangdara/28689086324/",
+          "localSHA": "38b21b41ca574635b33b7dfe6cacd9db8d8c9c48480f090f2626365e7c4ff564",
+          "verdict": "unclear",
+          "reason": "舞台全景人脸眼眉少有效像素，远距离主体软。",
+          "contextOnly": false,
+          "dimensions": [
+            1024,
+            683
+          ],
+          "sha256": "38b21b41ca574635b33b7dfe6cacd9db8d8c9c48480f090f2626365e7c4ff564",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-bts",
+          "page": "https://www.flickr.com/photos/koreanet/12986917913/",
+          "localSHA": "fa6f9eb9b5b0ad1ea455e38c05035fb04bd3edd70075312cbb7741d525c522d5",
+          "verdict": "unclear",
+          "reason": "低照度远景眼眉不清，LED字形与网格不作为依据。",
+          "contextOnly": false,
+          "dimensions": [
+            1024,
+            606
+          ],
+          "sha256": "fa6f9eb9b5b0ad1ea455e38c05035fb04bd3edd70075312cbb7741d525c522d5",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-nmixx",
+          "page": "https://commons.wikimedia.org/wiki/File:Nmixx_in_2023.jpg",
+          "localSHA": "2560029f4b2ba383f8e1b2ff9c1a0c7c2b148343b67a47078c5b1bbaf262507e",
+          "verdict": "unclear",
+          "reason": "多人眼眉发丝视频式糊化，背景设备边比人物锐。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            722
+          ],
+          "sha256": "2560029f4b2ba383f8e1b2ff9c1a0c7c2b148343b67a47078c5b1bbaf262507e",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-chuu",
+          "page": "https://commons.wikimedia.org/wiki/File:CHUU_-_SBS_RADIO_-_2024.06.30_-_P1.png",
+          "localSHA": "fcd072e751c364ee9f8e0370ed5ec1610a9c782c2143f62a13629dbea25606d5",
+          "verdict": "clear",
+          "reason": "眼眉、额前细发及耳机轮廓可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            619,
+            960
+          ],
+          "sha256": "fcd072e751c364ee9f8e0370ed5ec1610a9c782c2143f62a13629dbea25606d5",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-ab6ix",
+          "page": "https://commons.wikimedia.org/wiki/File:AB6IX_220117.png",
+          "localSHA": "2fa47c7bc6863092952153a637834a81a142277fa97cb6fc8883e60159f409e3",
+          "verdict": "clear",
+          "reason": "校正取样，黑白人物眼缘、发丝和针织衣纹可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1156
+          ],
+          "sha256": "2fa47c7bc6863092952153a637834a81a142277fa97cb6fc8883e60159f409e3",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-baby-dont-cry",
+          "page": "https://www.taichung.gov.tw/3053404/post",
+          "localSHA": "348d2df9b38b40322849ac10c413eae60c5033c99a7cce01ad12d2f503c8f932",
+          "verdict": "clear",
+          "reason": "人脸眼缘眉毛、发丝和纹饰细节可见，另有现场嘉宾。",
+          "contextOnly": false,
+          "dimensions": [
+            2048,
+            1365
+          ],
+          "sha256": "348d2df9b38b40322849ac10c413eae60c5033c99a7cce01ad12d2f503c8f932",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-babyvox",
+          "page": "https://commons.wikimedia.org/wiki/File:Baby_B.O.X._in_2009.jpg",
+          "localSHA": "20dfbe40161cd86fd3814f817c9dd3458233ea8cd5a1626e1c9884225abd2ad2",
+          "verdict": "unclear",
+          "reason": "暗光下人脸及发丝无足够细节，噪声与软化明显。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            798
+          ],
+          "sha256": "20dfbe40161cd86fd3814f817c9dd3458233ea8cd5a1626e1c9884225abd2ad2",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-bae173",
+          "page": "https://commons.wikimedia.org/wiki/File:BAE173_in_2021.png",
+          "localSHA": "25114755f626fb00aae9c249612b6d21ab54dc5fc838970eaee9bf1d67b018fc",
+          "verdict": "unclear",
+          "reason": "脸部、发丝和眼部呈平滑视频质感，纹理不足。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "sha256": "25114755f626fb00aae9c249612b6d21ab54dc5fc838970eaee9bf1d67b018fc",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-block-b",
+          "page": "https://commons.wikimedia.org/wiki/File:Block_B_at_KCON_2015_in_Los_Angeles_-_2.jpg",
+          "localSHA": "97cf48538aa474ff15c623528300fe33ba19cdcb3c81965ed46fe5eb2109e52a",
+          "verdict": "unclear",
+          "reason": "人物面部低照度压缩，眼眉发丝合并。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            800
+          ],
+          "sha256": "97cf48538aa474ff15c623528300fe33ba19cdcb3c81965ed46fe5eb2109e52a",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-chocolat",
+          "page": "https://media-cdn.dvidshub.net/pubs/pdf_11359.pdf#page=8",
+          "localSHA": "e2a69ac4e5be558419d4cbee1b47fb4d637f0fe5401f9a8b87821fab2529da03",
+          "verdict": "unclear",
+          "reason": "人物脸小，眼缘发丝不足，压缩和偏软。",
+          "contextOnly": false,
+          "dimensions": [
+            701,
+            518
+          ],
+          "sha256": "e2a69ac4e5be558419d4cbee1b47fb4d637f0fe5401f9a8b87821fab2529da03",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-cravity",
+          "page": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=19538",
+          "localSHA": "4a7fc733d7e314c8a6312cbe760fb0eb6a46139dce704dca29efa8a6170303bc",
+          "verdict": "unclear",
+          "reason": "夜景多人眉眼及发丝显著压缩，背景标志不作依据。",
+          "contextOnly": false,
+          "dimensions": [
+            1372,
+            772
+          ],
+          "sha256": "4a7fc733d7e314c8a6312cbe760fb0eb6a46139dce704dca29efa8a6170303bc",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-csr",
+          "page": "https://commons.wikimedia.org/wiki/File:CSR_(%EC%B2%AB%EC%82%AC%EB%9E%91)_Music_Bank_220812.jpg",
+          "localSHA": "e34dfd96c828f3faed77c05ad0ddc9e6ebd7ac7fb8327e7205cc23f271d87f51",
+          "verdict": "unclear",
+          "reason": "多人面部发丝明显软化，曝光导致面部细部损失。",
+          "contextOnly": false,
+          "dimensions": [
+            1239,
+            749
+          ],
+          "sha256": "e34dfd96c828f3faed77c05ad0ddc9e6ebd7ac7fb8327e7205cc23f271d87f51",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-weeekly",
+          "page": "https://commons.wikimedia.org/wiki/File:Weeekly_Bliss_showcase_240709.jpg",
+          "localSHA": "8ebedd68702cb55db0ed67f3e7487e13a33537a10d39a6d2ec61700ee91973ad",
+          "verdict": "clear",
+          "reason": "眼睫、发丝及饰品边缘清楚。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1005
+          ],
+          "sha256": "8ebedd68702cb55db0ed67f3e7487e13a33537a10d39a6d2ec61700ee91973ad",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-wooah",
+          "page": "https://commons.wikimedia.org/wiki/File:Woo!ah!_210813.png",
+          "localSHA": "4ea20efd2966d92283416af671a6961551892f435ab921414c79f4aa9662e97e",
+          "verdict": "unclear",
+          "reason": "视频式画面平滑，脸与头发纹理明显不足。",
+          "contextOnly": false,
+          "dimensions": [
+            1777,
+            912
+          ],
+          "sha256": "4ea20efd2966d92283416af671a6961551892f435ab921414c79f4aa9662e97e",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-xdinary-heroes",
+          "page": "https://commons.wikimedia.org/wiki/File:2025-05-27_Xdinary_Heroes_at_Gimpo_International_Airport_02.jpg",
+          "localSHA": "37e1f2b6fc151d65c0194a5b48ee7d3a6f410970d5b75cbbbbc1896c625c3fc3",
+          "verdict": "clear",
+          "reason": "校正取样见眼缘、发丝和牛仔衣缝线可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "sha256": "37e1f2b6fc151d65c0194a5b48ee7d3a6f410970d5b75cbbbbc1896c625c3fc3",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-a-c-e",
+          "page": "https://commons.wikimedia.org/wiki/File:171027_%EC%97%90%EC%9D%B4%EC%8A%A4.jpg",
+          "localSHA": "24a3ad66cc92baa6976a847f8e30cdc8a503963c7438b4f7f55571c3c52a33f6",
+          "verdict": "unclear",
+          "reason": "校正人脸区域见眉眼发丝成色块，远景视频压缩。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            900
+          ],
+          "sha256": "24a3ad66cc92baa6976a847f8e30cdc8a503963c7438b4f7f55571c3c52a33f6",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-after-school",
+          "page": "https://commons.wikimedia.org/wiki/File:After_School_from_acrofan.jpg",
+          "localSHA": "ab61708b5cb3454502b2cde0764adc18d9d305f304e53686fde86563bb087f28",
+          "verdict": "clear",
+          "reason": "小原图脸部轮廓发丝、衣物边界可辨，非超高清。",
+          "contextOnly": false,
+          "dimensions": [
+            598,
+            448
+          ],
+          "sha256": "ab61708b5cb3454502b2cde0764adc18d9d305f304e53686fde86563bb087f28",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-and2ble",
+          "page": "https://commons.wikimedia.org/wiki/File:2026-05-26_And2ble_debut_showcase_02.jpg",
+          "localSHA": "d22cb4c4e0d52b3f8d372e28213297919977efc66baeed75349a6aeea2bb2ab6",
+          "verdict": "unclear",
+          "reason": "表演中眼眉发丝呈明显柔化合并，背景高亮不能替代。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "sha256": "d22cb4c4e0d52b3f8d372e28213297919977efc66baeed75349a6aeea2bb2ab6",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-b1a4",
+          "page": "https://commons.wikimedia.org/wiki/File:240112_B1A4.jpg",
+          "localSHA": "541d35ccc525604ca704d2e01950f538b10b98ccb3c7cb69e063dcfb881d4e05",
+          "verdict": "clear",
+          "reason": "面部眼缘及发丝、羽绒衣缝线可辨，细皮肤非高清。",
+          "contextOnly": false,
+          "dimensions": [
+            1182,
+            714
+          ],
+          "sha256": "541d35ccc525604ca704d2e01950f538b10b98ccb3c7cb69e063dcfb881d4e05",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-billlie",
+          "page": "https://commons.wikimedia.org/wiki/File:230404_Billlie_at_SBS_Radio_in_April_2023_01.png",
+          "localSHA": "a055a05f636b4abf015675658d8cac7994b0d7260a49e6187e5b8f621ba17dd8",
+          "verdict": "unclear",
+          "reason": "眼缘发丝软糊，木墙边线比人物更锐。",
+          "contextOnly": false,
+          "dimensions": [
+            1400,
+            727
+          ],
+          "sha256": "a055a05f636b4abf015675658d8cac7994b0d7260a49e6187e5b8f621ba17dd8",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-brown-eyed-girls",
+          "page": "https://commons.wikimedia.org/wiki/File:Brown_Eyed_Girls_at_the_Expo_2012_Yeosu2.jpg",
+          "localSHA": "381b12e72c04cf27485bc5a479ca13d0b43e51ae90f12ac1465284468fb57e21",
+          "verdict": "clear",
+          "reason": "人物轮廓、眼缘及发丝、服装边可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            700,
+            466
+          ],
+          "sha256": "381b12e72c04cf27485bc5a479ca13d0b43e51ae90f12ac1465284468fb57e21",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "artist-cnblue",
+          "page": "https://commons.wikimedia.org/wiki/File:KCON_2014_Eric_Nam%2C_CNBLUE.jpg",
+          "localSHA": "6e54642a904bce3ada5d68d5c93ef93aaa9d4a9f5202d1ff1ba961b69f7cdd0a",
+          "verdict": "unclear",
+          "reason": "远景低照度细部不足，面部与发丝成色团。",
+          "contextOnly": false,
+          "dimensions": [
+            1024,
+            768
+          ],
+          "sha256": "6e54642a904bce3ada5d68d5c93ef93aaa9d4a9f5202d1ff1ba961b69f7cdd0a",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-treasure-haruto",
+          "page": "https://commons.wikimedia.org/wiki/File:230707_TREASURE(%ED%8A%B8%EB%A0%88%EC%A0%80)_Haruto_in_Incheon_Airport.jpg",
+          "localSHA": "c3f5a24a2b100c502daf46f3583a089ff5c3c16fd997cbd287adc8b0c8358b16",
+          "verdict": "unclear",
+          "reason": "眼镜架锐而眼眉与细发丝模糊；两侧他人躯体归情境。",
+          "contextOnly": true,
+          "dimensions": [
+            1431,
+            1907
+          ],
+          "sha256": "c3f5a24a2b100c502daf46f3583a089ff5c3c16fd997cbd287adc8b0c8358b16",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-treasure-yoshi",
+          "page": "https://commons.wikimedia.org/wiki/File:230428_TREASURE(%ED%8A%B8%EB%A0%88%EC%A0%80)_Yoshi_ICN.jpg",
+          "localSHA": "1773130269ab2d9fabec752a310fbdd203b30e28f67b7eb011bb52dc3c9ea30e",
+          "verdict": "unclear",
+          "reason": "眉眼、细发丝呈暗部视频软糊；右侧他人身体同框。",
+          "contextOnly": true,
+          "dimensions": [
+            771,
+            1028
+          ],
+          "sha256": "1773130269ab2d9fabec752a310fbdd203b30e28f67b7eb011bb52dc3c9ea30e",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-weeekly-jaehee",
+          "page": "https://commons.wikimedia.org/wiki/File:%EC%9C%84%ED%81%B4%EB%A6%AC_%EC%9D%B4%EC%9E%AC%ED%9D%AC.jpg",
+          "localSHA": "449a3b7ab6a629130114712f6c09a08ac1eac1c733fd65cd7f5719a06a63fc6f",
+          "verdict": "clear",
+          "reason": "眼睫、反光、细发丝可辨，柔光非失焦。",
+          "contextOnly": false,
+          "dimensions": [
+            866,
+            1018
+          ],
+          "sha256": "449a3b7ab6a629130114712f6c09a08ac1eac1c733fd65cd7f5719a06a63fc6f",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-weeekly-jiyoon",
+          "page": "https://commons.wikimedia.org/wiki/File:%EC%8B%A0%EC%A7%80%EC%9C%A4_%EA%B0%80%EC%88%98.jpg",
+          "localSHA": "ee1e470ffa6c8f9ab75eea6a54291beefec8f60989359a41c1ecb290d8597427",
+          "verdict": "clear",
+          "reason": "校正眼睛可见睫毛、反光和额前细发，肤色润饰仍有细节。",
+          "contextOnly": false,
+          "dimensions": [
+            1622,
+            1920
+          ],
+          "sha256": "ee1e470ffa6c8f9ab75eea6a54291beefec8f60989359a41c1ecb290d8597427",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-weeekly-soeun",
+          "page": "https://commons.wikimedia.org/wiki/File:%EC%9C%84%ED%81%B4%EB%A6%AC_%EB%B0%95%EC%86%8C%EC%9D%80.jpg",
+          "localSHA": "41eb57de0c6a1ca9eb592d521ca5a6918088a0b875dcb11d7711e5f9b419e473",
+          "verdict": "clear",
+          "reason": "眼缘睫毛、细发丝及耳饰清楚。",
+          "contextOnly": false,
+          "dimensions": [
+            935,
+            1059
+          ],
+          "sha256": "41eb57de0c6a1ca9eb592d521ca5a6918088a0b875dcb11d7711e5f9b419e473",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-xdinary-heroes-gaon",
+          "page": "https://commons.wikimedia.org/wiki/File:Gaon_Xdinary_Heroes.jpg",
+          "localSHA": "94096167f136505059eb3a30f3fa6b2027056485008369264358bd9572122aee",
+          "verdict": "unclear",
+          "reason": "眉眼发丝边缘被视频压缩平滑，细部不足。",
+          "contextOnly": false,
+          "dimensions": [
+            600,
+            750
+          ],
+          "sha256": "94096167f136505059eb3a30f3fa6b2027056485008369264358bd9572122aee",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-xdinary-heroes-jooyeon",
+          "page": "https://commons.wikimedia.org/wiki/File:Jooyeon_Xdinary_Heroes.jpg",
+          "localSHA": "0dc68402f058b5c41c49a101e2262e2e61d05c4dd987157bbc3dbdf7f76a277e",
+          "verdict": "unclear",
+          "reason": "脸眉眼与发丝细纹柔化，视频截帧质感。",
+          "contextOnly": false,
+          "dimensions": [
+            600,
+            750
+          ],
+          "sha256": "0dc68402f058b5c41c49a101e2262e2e61d05c4dd987157bbc3dbdf7f76a277e",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-xdinary-heroes-jungsu",
+          "page": "https://commons.wikimedia.org/wiki/File:Jungsu_Xdinary_Heroes.jpg",
+          "localSHA": "46888c05b2fb228de559c557aa7fc3f7a0e6edda3677d1713e2be7e1645006ee",
+          "verdict": "unclear",
+          "reason": "眼缘眉毛和发丝软化，肤色细部不足。",
+          "contextOnly": false,
+          "dimensions": [
+            600,
+            750
+          ],
+          "sha256": "46888c05b2fb228de559c557aa7fc3f7a0e6edda3677d1713e2be7e1645006ee",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-bap-himchan",
+          "page": "https://commons.wikimedia.org/wiki/File:20171014_B.A.P_%ED%9E%98%EC%B0%AC_@%EA%B5%AC%EB%AF%B8_LG%EB%93%9C%EB%A6%BC%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_09.jpg",
+          "localSHA": "90b6937612ea319caa87dd2b8ac30335ec72e2def74c775589457e84ee5a2649",
+          "verdict": "clear",
+          "reason": "侧面眼睫、发丝、肌肤汗珠清楚，舞台噪声不吞主体。",
+          "contextOnly": false,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "90b6937612ea319caa87dd2b8ac30335ec72e2def74c775589457e84ee5a2649",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-block-b-zico",
+          "page": "https://commons.wikimedia.org/wiki/File:Block_B_at_KCON_2015_in_Los_Angeles_-_10.jpg",
+          "localSHA": "3e8f36d1c0acb6fdd995036cb9483c46024255cfc0abb38110ddb195d83a64a3",
+          "verdict": "unclear",
+          "reason": "远景舞台脸小，眼纹和发丝软糊，高噪声。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            800
+          ],
+          "sha256": "3e8f36d1c0acb6fdd995036cb9483c46024255cfc0abb38110ddb195d83a64a3",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-boynextdoor-woonhak",
+          "page": "https://commons.wikimedia.org/wiki/File:Woonhak_of_BoyNextDoor_at_MMA_Awards,_2023_(20231202).jpg",
+          "localSHA": "fdcb7213693425d71b082e74562cc8255380a159112a7ecb0c7c2f55b3e98502",
+          "verdict": "unclear",
+          "reason": "校正人脸可见眉眼、唇边和发丝明显软化；左侧其他成员半身同框。",
+          "contextOnly": true,
+          "dimensions": [
+            1438,
+            1920
+          ],
+          "sha256": "fdcb7213693425d71b082e74562cc8255380a159112a7ecb0c7c2f55b3e98502",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-brown-eyed-girls-narsha",
+          "page": "https://commons.wikimedia.org/wiki/File:Narsha_at_the_Expo_2012_Yeosu.jpg",
+          "localSHA": "22b19e9658f603a458da0e1a81ae382486d9bf2611868b5307c8a1994c8ab708",
+          "verdict": "clear",
+          "reason": "脸部眼睫、反光及发丝、麦克风细节可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            700,
+            1050
+          ],
+          "sha256": "22b19e9658f603a458da0e1a81ae382486d9bf2611868b5307c8a1994c8ab708",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-cnblue-kang-min-hyuk",
+          "page": "https://commons.wikimedia.org/wiki/File:Kang_Min-hyuk_-_Can%27t_Stop_fan_sign_event_at_the_Airforce_Club.jpg",
+          "localSHA": "7380f510e211d998a7178d59911e8e76a76f9ef9e89be9fb655db12b0aa219a1",
+          "verdict": "clear",
+          "reason": "眼缘、发丝和衣领边可辨；左侧其他人躯体明显同框。",
+          "contextOnly": true,
+          "dimensions": [
+            1280,
+            853
+          ],
+          "sha256": "7380f510e211d998a7178d59911e8e76a76f9ef9e89be9fb655db12b0aa219a1",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-cnblue-lee-jung-shin",
+          "page": "https://commons.wikimedia.org/wiki/File:Lee_Jung-shin_(%EC%9D%B4%EC%A0%95%EC%8B%A0)_-_7%EC%9D%B8%EC%9D%98_%EB%B6%80%ED%99%9C_2024_(cropped).png",
+          "localSHA": "c7b77a63eb943776815fec7369f3a56b0889ac1b61dd8faf3c2dcebe73db13d9",
+          "verdict": "unclear",
+          "reason": "眉眼近景也软化，嘴唇及发丝细部不足。",
+          "contextOnly": false,
+          "dimensions": [
+            750,
+            1127
+          ],
+          "sha256": "c7b77a63eb943776815fec7369f3a56b0889ac1b61dd8faf3c2dcebe73db13d9",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-fifty-fifty-keena",
+          "page": "https://www.dvidshub.net/image/9800172/freedom-fest-250",
+          "localSHA": "a1d5c800bc7ce7f1e2ab13f0f6d5291e3791f7c51ecd4288db490d24034e5995",
+          "verdict": "unclear",
+          "reason": "舞台暗光人物眼缘软，发丝和面部细部不足。",
+          "contextOnly": false,
+          "dimensions": [
+            1000,
+            667
+          ],
+          "sha256": "a1d5c800bc7ce7f1e2ab13f0f6d5291e3791f7c51ecd4288db490d24034e5995",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-hearts2hearts-a-na",
+          "page": "https://www.flickr.com/photos/200274192@N05/55655022727/",
+          "localSHA": "7d35c58dea89e521226bb338a23996516e0dbeec03e2bae5559bd16698f66282",
+          "verdict": "clear",
+          "reason": "眼睫、虹膜反光及细发丝清楚；右边另一成员身体明显同框。",
+          "contextOnly": true,
+          "dimensions": [
+            630,
+            1024
+          ],
+          "sha256": "7d35c58dea89e521226bb338a23996516e0dbeec03e2bae5559bd16698f66282",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-ikon-bobby",
+          "page": "https://commons.wikimedia.org/wiki/File:180128_%EC%95%84%EC%9D%B4%EC%BD%98_%EC%9E%A0%EC%8B%A4_%ED%8C%AC%EC%8B%B8%EC%9D%B8%ED%9A%8C_%EB%B0%94%EB%B9%84_4.jpg",
+          "localSHA": "2be30aaa0a868162e7b60449630e16430d527d72b3d9cb4cfa67805a2bebfb6d",
+          "verdict": "unclear",
+          "reason": "眼眉及手部纹理软化，人脸焦点不足。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            800
+          ],
+          "sha256": "2be30aaa0a868162e7b60449630e16430d527d72b3d9cb4cfa67805a2bebfb6d",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-riize-anton",
+          "page": "https://commons.wikimedia.org/wiki/File:20231124_Anton_Lee_(Riize).jpg",
+          "localSHA": "3e6acdedb6df22aac3fc1986271105d0ea1ab255eaab93fe576e95517ad220d8",
+          "verdict": "clear",
+          "reason": "眼睫、细发丝与皮肤纹理可分辨。",
+          "contextOnly": false,
+          "dimensions": [
+            1020,
+            1280
+          ],
+          "sha256": "3e6acdedb6df22aac3fc1986271105d0ea1ab255eaab93fe576e95517ad220d8",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-treasure-choi-hyun-suk",
+          "page": "https://commons.wikimedia.org/wiki/File:TREASURE_CHOI_HYUNSUK2.jpg",
+          "localSHA": "8308b2ac315df4e4e06defefc6d5eafdc5d135454a74bc3e2350941cf6ba3276",
+          "verdict": "clear",
+          "reason": "眼缘、肌肤汗珠装饰与发丝清楚。",
+          "contextOnly": false,
+          "dimensions": [
+            1200,
+            1800
+          ],
+          "sha256": "8308b2ac315df4e4e06defefc6d5eafdc5d135454a74bc3e2350941cf6ba3276",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-wooah-lucy",
+          "page": "https://commons.wikimedia.org/wiki/File:WOOAH_Lucy_240425.jpg",
+          "localSHA": "8916406ab4185c22b564091290028d471d28ed689d7d0f0278def60561cd781f",
+          "verdict": "clear",
+          "reason": "眼缘、染色发丝纹理可见；右侧另有人脸/身体，归情境。",
+          "contextOnly": true,
+          "dimensions": [
+            802,
+            1070
+          ],
+          "sha256": "8916406ab4185c22b564091290028d471d28ed689d7d0f0278def60561cd781f",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-wooah-sora",
+          "page": "https://commons.wikimedia.org/wiki/File:WOOAH_Sora_240425.jpg",
+          "localSHA": "4aed2006098c5661664e656d4dc0dde8088f567d7d18ea9d6b75da6ff5f08213",
+          "verdict": "clear",
+          "reason": "眼缘发丝、耳饰光边可辨，背景有他人面部，归活动情境。",
+          "contextOnly": true,
+          "dimensions": [
+            841,
+            1121
+          ],
+          "sha256": "4aed2006098c5661664e656d4dc0dde8088f567d7d18ea9d6b75da6ff5f08213",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-april-chaewon",
+          "page": "https://commons.wikimedia.org/wiki/File:170122_%EC%A4%91%EA%B5%AC_APRIL_%ED%8C%AC%EC%8B%B8%EC%9D%B8%ED%9A%8C_%EC%B1%84%EC%9B%90_8Pic_(2).jpg",
+          "localSHA": "8a7e118dad3cee9601eada45f3adfd74d83603d6c6ce741f91216230b09cdcf4",
+          "verdict": "clear",
+          "reason": "睫毛、眉毛、肌肤细纹清楚；主体后面另一人躯体，归情境。",
+          "contextOnly": true,
+          "dimensions": [
+            1581,
+            1920
+          ],
+          "sha256": "8a7e118dad3cee9601eada45f3adfd74d83603d6c6ce741f91216230b09cdcf4",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-bestie-dahye",
+          "page": "https://commons.wikimedia.org/wiki/File:Dahye_at_Youth_Festival,_14_November_2014.jpg",
+          "localSHA": "8f2a49b40c1e0dc1ffd84dbbd43807946c8a9da194ef30f77d3af6654b104221",
+          "verdict": "clear",
+          "reason": "眼睫、发丝与麦克风网纹可辨，后方另有人脸与身体，归情境。",
+          "contextOnly": true,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "sha256": "8f2a49b40c1e0dc1ffd84dbbd43807946c8a9da194ef30f77d3af6654b104221",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-bigbang-seungri",
+          "page": "https://commons.wikimedia.org/wiki/File:Seungri_2012.jpg",
+          "localSHA": "840a1b7f7832c858dabafe6f46880c44f6f8cdc067821c365f473d925f31ee7e",
+          "verdict": "unclear",
+          "reason": "远景脸部细节柔化，眼眉发丝低分辨，白衣高光过曝。",
+          "contextOnly": false,
+          "dimensions": [
+            1286,
+            1827
+          ],
+          "sha256": "840a1b7f7832c858dabafe6f46880c44f6f8cdc067821c365f473d925f31ee7e",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-bigbang-top",
+          "page": "https://commons.wikimedia.org/wiki/File:T.O.P_2012_5.jpg",
+          "localSHA": "71d580c6d27c200a55f6d31e6ef701b924c086719eba2601493089d9b755ef89",
+          "verdict": "clear",
+          "reason": "眼缘、眼镜和衣服纹理清楚，舞台背景观众非成员主体。",
+          "contextOnly": false,
+          "dimensions": [
+            1979,
+            1155
+          ],
+          "sha256": "71d580c6d27c200a55f6d31e6ef701b924c086719eba2601493089d9b755ef89",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-btob-eunkwang",
+          "page": "https://commons.wikimedia.org/wiki/File:150110_BTOB_Seo_Eunkwang_(2).jpg",
+          "localSHA": "477f27714213935c781fcabab27840dafafe6e165ab111b80fb6469918b95763",
+          "verdict": "clear",
+          "reason": "眼缘发丝、麦克风纹理清晰；全景另有人体肩部、面孔，归情境。",
+          "contextOnly": true,
+          "dimensions": [
+            710,
+            1065
+          ],
+          "sha256": "477f27714213935c781fcabab27840dafafe6e165ab111b80fb6469918b95763",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-cravity-serim",
+          "page": "https://commons.wikimedia.org/wiki/File:Se_Rim_210220_SBS_Radio.png",
+          "localSHA": "4769b9b6498c829a27d93e037c1b853b2cba6e8885ce8d5ca316eb11b652ceee",
+          "verdict": "clear",
+          "reason": "眼部反光、眉缘与头发丝可辨。",
+          "contextOnly": false,
+          "dimensions": [
+            1398,
+            1573
+          ],
+          "sha256": "4769b9b6498c829a27d93e037c1b853b2cba6e8885ce8d5ca316eb11b652ceee",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-enhypen-heeseung",
+          "page": "https://commons.wikimedia.org/wiki/File:Heeseung_of_Enhypen_at_Prada_Beauty_event_Sept_11_2024.png",
+          "localSHA": "fd9f7e7a7d21b4211f7b1a2c23b8b07f78b2e3980c38b991114eac846867ef1e",
+          "verdict": "unclear",
+          "reason": "眼缘及发丝明显视频式软化，额发边也有块状压缩。",
+          "contextOnly": false,
+          "dimensions": [
+            1389,
+            1852
+          ],
+          "sha256": "fd9f7e7a7d21b4211f7b1a2c23b8b07f78b2e3980c38b991114eac846867ef1e",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-everglow-eu",
+          "page": "https://commons.wikimedia.org/wiki/File:20240127_Everglow_Amsterdam_concert_048_EU.jpg",
+          "localSHA": "5c4211c02b753331def40c46c13aff1a724349123caba84f6dc75b53c719a20d",
+          "verdict": "unclear",
+          "reason": "眼眉与发丝呈块状明显软糊，紫灯进一步削弱细部。",
+          "contextOnly": false,
+          "dimensions": [
+            1753,
+            1920
+          ],
+          "sha256": "5c4211c02b753331def40c46c13aff1a724349123caba84f6dc75b53c719a20d",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-everglow-onda",
+          "page": "https://commons.wikimedia.org/wiki/File:20240127_Everglow_Amsterdam_concert_013_Onda.jpg",
+          "localSHA": "4ddd88bcc2e4d7b62b44b419796889ee13052cac650b9978231be008279bc2ed",
+          "verdict": "unclear",
+          "reason": "眼眉发丝明显低细节、舞台粉色泛光令主体软。",
+          "contextOnly": false,
+          "dimensions": [
+            1383,
+            1920
+          ],
+          "sha256": "4ddd88bcc2e4d7b62b44b419796889ee13052cac650b9978231be008279bc2ed",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-exo-chen",
+          "page": "https://commons.wikimedia.org/wiki/File:Chen_at_Lotte_Family_Festival_in_October_2016.jpg",
+          "localSHA": "783108ba7439fb09732184d4a1a6839d466a2dae68cc83ed051f22ce5c7f147d",
+          "verdict": "clear",
+          "reason": "眼睫、细发丝与肤质可辨，舞台强光仍保留有效细部。",
+          "contextOnly": false,
+          "dimensions": [
+            1024,
+            1400
+          ],
+          "sha256": "783108ba7439fb09732184d4a1a6839d466a2dae68cc83ed051f22ce5c7f147d",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-ftisland-jong-hoon",
+          "page": "https://www.flickr.com/photos/xiaolongimnida/16125128889/",
+          "localSHA": "33d20efb0710c71e6749df0daa558e16d540883bef5456fb8234c00f0c2a8d95",
+          "verdict": "unclear",
+          "reason": "人物脸部暗及手部运动柔糊，眼眉不足。",
+          "contextOnly": false,
+          "dimensions": [
+            1024,
+            683
+          ],
+          "sha256": "33d20efb0710c71e6749df0daa558e16d540883bef5456fb8234c00f0c2a8d95",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-izone-hyewon",
+          "page": "https://commons.wikimedia.org/wiki/File:Kang_Hye-won_May2019.jpg",
+          "localSHA": "529fdd0663dc0402ed1049c6546ddaead7c49c8fe9f247a143f878f7c7821d48",
+          "verdict": "clear",
+          "reason": "校正取样眼缘、发丝、衣物纹理可辨；右侧另一表演者同框。",
+          "contextOnly": true,
+          "dimensions": [
+            1016,
+            1884
+          ],
+          "sha256": "529fdd0663dc0402ed1049c6546ddaead7c49c8fe9f247a143f878f7c7821d48",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-jannabi-choi-jung-hoon",
+          "page": "https://commons.wikimedia.org/wiki/File:2018_%EC%9D%B8%EB%94%94%EC%8A%A4%EB%95%85%EC%8A%A4_%ED%8C%8C%EC%9D%B4%EB%84%90_%EC%BD%98%EC%84%9C%ED%8A%B8_%EC%9E%94%EB%82%98%EB%B9%84_%EC%B5%9C%EC%A0%95%ED%9B%88_2.jpg",
+          "localSHA": "e922e7e5eaa5c045f841c078cf61ab3d9c415b45c99fbc6dc5b5174b4f4ab78b",
+          "verdict": "unclear",
+          "reason": "低照度及色块噪声明显，眼眉发丝呈粗团。",
+          "contextOnly": false,
+          "dimensions": [
+            900,
+            1200
+          ],
+          "sha256": "e922e7e5eaa5c045f841c078cf61ab3d9c415b45c99fbc6dc5b5174b4f4ab78b",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-nct-hendery",
+          "page": "https://commons.wikimedia.org/wiki/File:Hendery_Wong_during_fanmeeting_in_December_2019.jpg",
+          "localSHA": "20887c10f4af0e5e0fad771bf0e1ac8be661a7533fcff55ec947768e638ef1c5",
+          "verdict": "clear",
+          "reason": "虹膜反光、眼睫及眉毛清楚。",
+          "contextOnly": false,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "sha256": "20887c10f4af0e5e0fad771bf0e1ac8be661a7533fcff55ec947768e638ef1c5",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        },
+        {
+          "id": "member-stray-kids-woojin",
+          "page": "https://commons.wikimedia.org/wiki/File:KimWoojin-230903-SBSRadio.jpg",
+          "localSHA": "df9092e97609d055c5593725ca89f6504ee4dac0dcdfee0a536de22239ec76fc",
+          "verdict": "unclear",
+          "reason": "脸部眼眉及发丝明显视频放大软糊。",
+          "contextOnly": false,
+          "dimensions": [
+            1101,
+            1467
+          ],
+          "sha256": "df9092e97609d055c5593725ca89f6504ee4dac0dcdfee0a536de22239ec76fc",
+          "checkedAt": "2026-12-28T18:34:24+08:00"
+        }
+      ]
+    }
+  ],
+  "duplicateAliasMerges": [
+    {
+      "owner": "member-aespa-winter",
+      "path": "assets/artist-photos/member-aespa-winter-flickr-2026-10-09-55602057073.jpg",
+      "sha256": "388aa710ad403e7d697ad501675358bfdf8b1d3d48c61f7a157bb8f17b0c8680",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-apink-bomi",
+      "path": "assets/artist-photos/member-apink-bomi-217c67890f0941.webp",
+      "sha256": "217c67890f0941e2f271221c7a129d1bfbadfaa537e655901e07d4b04cd8ea2a",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-bestie-dahye",
+      "path": "assets/artist-photos/member-bestie-dahye-tl27-38689750-4d906d98.webp",
+      "sha256": "4d906d9817f117f930a672bdebae6106776fecabc2510fb2b1a15d3dd4b24311",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-hearts2hearts-a-na",
+      "path": "assets/artist-photos/member-hearts2hearts-a-na-tl28-165641749-b2d75d04.webp",
+      "sha256": "b2d75d045b455d5c594c3962175f9b26ca4c7297bb256bc0324c92978ea45cbf",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-wooah-sora",
+      "path": "assets/artist-photos/member-wooah-sora-tl28-117784824-092ca5c0.webp",
+      "sha256": "092ca5c0c6a432db2e8ed97e63b0fd0bdebb66b70e09a7570bd6e42eb6019839",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-wooah-lucy",
+      "path": "assets/artist-photos/member-wooah-lucy-tl28-117784506-3afaf7f3.webp",
+      "sha256": "3afaf7f3eda8c3359c9b78efc8c0e920defd7f7c7196c207d25719b17458e5b5",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-btob-minhyuk",
+      "path": "assets/artist-photos/member-btob-minhyuk-tl28-57828061-5f70fa99.webp",
+      "sha256": "5f70fa996db1d21adc1d945ee8d6eb789738b89843d835d99052dbc5bd9d52df",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-btob-sungjae",
+      "path": "assets/artist-photos/member-btob-sungjae-tl27-155164006-f9d283f1.webp",
+      "sha256": "f9d283f1f31efd7c0212ab82450ff41c1943b3ae843630a61b07072ced3e12c4",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-cnblue-kang-min-hyuk",
+      "path": "assets/artist-photos/member-cnblue-kang-min-hyuk-tl27-98522522-2c673843.webp",
+      "sha256": "2c673843d42e32f61e5d8aa742aaf593fab6f12430bd413e63dd4f4d2e9da6d3",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-after-school-kaeun",
+      "path": "assets/artist-photos/member-after-school-kaeun-commons-2013-06-29-79656fbd.jpg",
+      "sha256": "79656fbd0c5565206b0ad85ff3cc7c2008ce36f3e1f48b0e8d65ffebfadbc2df",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-babymonster-ahyeon",
+      "path": "assets/artist-photos/member-babymonster-ahyeon-tl28-197805974-288c3054.webp",
+      "sha256": "288c30540f48ab032625d25fb35e1c9f9833068ca43793d261df4947e1ac191e",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-boynextdoor-taesan",
+      "path": "assets/artist-photos/member-boynextdoor-taesan-tl27-185458729-d12b4be1.webp",
+      "sha256": "d12b4be1e48c3cac29d00b1689bc5277d608c52f10f8b6a4b7991ee71f4b1f52",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-boynextdoor-woonhak",
+      "path": "assets/artist-photos/member-boynextdoor-woonhak-tl27-185458822-fae90d1c.webp",
+      "sha256": "fae90d1cf9280f6c37334a920ba633429465d039c89e56d044809177378137a8",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-izone-hyewon",
+      "path": "assets/artist-photos/member-izone-hyewon-tl27-73595333-1f84c6eb.webp",
+      "sha256": "1f84c6eb1b6e34eaf012d1ee8063c4d535097d85c7a50438b00950a89ad9fdcb",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    },
+    {
+      "owner": "member-aoa-mina",
+      "path": "assets/artist-photos/member-aoa-mina-tl28-68464152-3943f63e.webp",
+      "sha256": "3943f63e58369a5b21316214938774ffc7f58742b067ec5fb3fdb888ae4120eb",
+      "dedupe": "合并同一SHA主图/图库引用，原图及来源完全保留。"
+    }
+  ],
+  "newEligiblePhotos": 0,
+  "sourceSearchNotes": [
+    "公开政府、媒体、Wikimedia、Flickr、DVIDS等原许可路径实查；同日拒绝或限流不重复。DVIDS请夏候选实际取得但多人伴舞入镜，拒绝计严格单人。没有合格新增许可原图，不虚填。"
+  ],
+  "galleryVerification": "原文件及出处不删，重复主图引用合并。",
+  "galleryAudit": {
+    "refs": 3447,
+    "owners": 997,
+    "decodeUniquePaths": 3235,
+    "unavailableLocalRefs": 0,
+    "shaMismatches": 0,
+    "strictWithinGalleryDuplicates": 0,
+    "perceptualOrSourceCandidates": 215,
+    "crossOwnerExactSharedPhotos": 14,
+    "releaseCoverVariantCount": 179,
+    "sameCoverReferencesWithinVariantList": 0
+  },
+  "galleryAuditNotes": "全库实际解码文件及SHA、严格图库重复通过；215旧感知或同源候选与14旧跨档共享不冒称不同图片或新错误，留下一轮逐图核实。"
+}

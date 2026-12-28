@@ -691,7 +691,24 @@
       "routeId": "e9bd4c74ef1a6b38cb211",
       "catalogCount": 6,
       "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80560466",
-      "editionNote": "指定发行实际音频曲数及位置与原版来源吻合；不代表全生涯。"
+      "editionNote": "指定发行实际音频曲数及位置与原版来源吻合；不代表全生涯。",
+      "cover": {
+        "provider": "Genie",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/560/466/80560466_1428660532733_1_600x600.JPG",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80560466",
+        "title": "나하고 놀자",
+        "w": 600,
+        "h": 600,
+        "sha256": "08fb526e4801ba01f4025d5e80ef56a5331de6a9e3fe47667bd2ccb180eb1090",
+        "method": "原Genie发行ID官方页，发行日期及完整顺序曲目数核实；同产品元数据原封面。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "08fb526e4801ba01f4025d5e80ef56a5331de6a9e3fe47667bd2ccb180eb1090",
+          "verdict": "clear",
+          "reason": "人像发丝、皮衣表面折痕及饰件细节清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
+      }
     },
     {
       "albumId": 1445309955,
@@ -1454,16 +1471,35 @@
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fa/0d/e0/fa0de042-0b56-f8f5-47fd-986c629ac48f/00600406369628.rgb.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fa/0d/e0/fa0de042-0b56-f8f5-47fd-986c629ac48f/00600406369628.rgb.jpg/600x600bb.jpg",
         "provider": "Apple Music",
         "source": "https://music.apple.com/jp/album/page-of-love-korean-ver-single/1445155560",
-        "w": 100,
-        "h": 100,
-        "title": "Page of Love (Korean Ver.)"
+        "w": 600,
+        "h": 600,
+        "title": "Page of Love (Korean Ver.)",
+        "sha256": "8684108fa3840fc72b4d18bd026b8fa46ba15a5694c3f624ce488bc33b03f38b",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8684108fa3840fc72b4d18bd026b8fa46ba15a5694c3f624ce488bc33b03f38b",
+          "verdict": "clear",
+          "reason": "人物发丝、脸部细节及拉丁书写字体边缘清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "routeId": "ed2712045009b7dbbae7c",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/jp/album/page-of-love-korean-ver-single/1445155560?uo=4"
+      "catalogCountSource": "https://music.apple.com/jp/album/page-of-love-korean-ver-single/1445155560?uo=4",
+      "previousCovers": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fa/0d/e0/fa0de042-0b56-f8f5-47fd-986c629ac48f/00600406369628.rgb.jpg/100x100bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/jp/album/page-of-love-korean-ver-single/1445155560",
+          "w": 100,
+          "h": 100,
+          "title": "Page of Love (Korean Ver.)"
+        }
+      ]
     },
     {
       "title": "My Love Song",

@@ -1606,15 +1606,34 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/0f/e5/ba0fe561-6e8d-3143-744c-0930686c2b7d/cover_KM0018035_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/0f/e5/ba0fe561-6e8d-3143-744c-0930686c2b7d/cover_KM0018035_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/live-classic-single/1701950847",
-        "w": 100,
-        "h": 100,
-        "title": "LIVE CLASSIC"
+        "w": 600,
+        "h": 600,
+        "title": "LIVE CLASSIC",
+        "sha256": "930a85bc9819ebbe2c1bf2706559f5473438aed62012ba3002c6c4a745731e0f",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "930a85bc9819ebbe2c1bf2706559f5473438aed62012ba3002c6c4a745731e0f",
+          "verdict": "clear",
+          "reason": "黑色细字及白底轮廓和人物剪影边缘清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "routeId": "e6ce40af9d8ead1687fa8",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/live-classic-single/1701950847?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/live-classic-single/1701950847?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/0f/e5/ba0fe561-6e8d-3143-744c-0930686c2b7d/cover_KM0018035_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/live-classic-single/1701950847",
+          "w": 100,
+          "h": 100,
+          "title": "LIVE CLASSIC"
+        }
+      ]
     },
     {
       "title": "Prankstar",

@@ -47,10 +47,21 @@
         {
           "title": "Best For Me",
           "credit": "KANG YUCHAN",
-          "url": "https://music.amazon.com/tracks/B0FWQB327F",
+          "url": "https://open.spotify.com/track/1JzAAkBHIOxJbeN4KMJWhg",
           "number": 5,
           "disc": 1,
-          "routeId": "teb48f9fa9ce5002ba895"
+          "routeId": "teb48f9fa9ce5002ba895",
+          "alternateSources": [
+            "https://music.amazon.com/tracks/B0FWQB327F"
+          ],
+          "previousTrackUrl": "https://music.amazon.com/tracks/B0FWQB327F",
+          "sourceLinkScope": "track",
+          "trackLinkEvidence": {
+            "source": "https://open.spotify.com/album/7rwh5uToXwmuCJbMDh2lI3",
+            "sourceTrackTitle": "Best For Me",
+            "sourceCredit": "KANG YUCHAN ",
+            "note": "Spotify官方公开album metadata实际HTTP200：同发行ID、日期、全曲数、碟/轨序、题名及原署名匹配；保留旧URL。"
+          }
         }
       ],
       "alternateSources": [

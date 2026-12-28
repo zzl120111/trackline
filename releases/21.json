@@ -386,7 +386,15 @@
         "w": 640,
         "h": 640,
         "title": "I'm now..",
-        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "a0b5fe6f7f1fba9332f5d27e80ea38597db484d84fd9f1018c1318debb6a0aa6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a0b5fe6f7f1fba9332f5d27e80ea38597db484d84fd9f1018c1318debb6a0aa6",
+          "verdict": "clear",
+          "reason": "逆光剪影边界、单根飞散发丝及衣服轮廓可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/3sYgLzgHASkg1wrZRq95Sz",
       "spotify_catalog_title": "I'm now..",
@@ -569,7 +577,15 @@
         "w": 640,
         "h": 640,
         "title": "It's okay even if you get lost",
-        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "b53472778d12555c6318c11b1da538b766e445ee1578045ded84ff48a01f85f8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b53472778d12555c6318c11b1da538b766e445ee1578045ded84ff48a01f85f8",
+          "verdict": "clear",
+          "reason": "细小星点、树枝线条和书写字形边界清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/71vvy6Myrk45o0smBJFcJO",
       "spotify_catalog_title": "It's okay even if you get lost",
@@ -1747,15 +1763,24 @@
       "catalogCountSource": "https://genie.co.kr/detail/albumInfo?axnm=84424421",
       "participation": true,
       "fullEditionLink": {
-        "artist": "source-edition-5e9c4ee96bf15d",
-        "routeId": "eaf1a2e6facf6f658b835",
-        "title": "SingAgain3 - Battle of the Unknown, Ep.1 (From the JTBC TV Show)",
-        "source": "https://open.spotify.com/album/2DuwewP1VLETXDVeONTzqY",
+        "artist": "source-edition-bugs-4092442",
+        "routeId": "e8ecc3c71a8499bb91ca4",
+        "title": "싱어게인3 - 무명가수전 Episode.1",
+        "source": "https://music.bugs.co.kr/album/4092442",
         "catalogCount": 6
       },
       "editionEquivalenceEvidence": [
         "https://genie.co.kr/detail/albumInfo?axnm=84424421",
         "https://open.spotify.com/album/2DuwewP1VLETXDVeONTzqY"
+      ],
+      "previousFullEditionLinks": [
+        {
+          "artist": "source-edition-5e9c4ee96bf15d",
+          "routeId": "eaf1a2e6facf6f658b835",
+          "title": "SingAgain3 - Battle of the Unknown, Ep.1 (From the JTBC TV Show)",
+          "source": "https://open.spotify.com/album/2DuwewP1VLETXDVeONTzqY",
+          "catalogCount": 6
+        }
       ]
     }
   ],

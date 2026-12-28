@@ -756,13 +756,33 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0272e9ee1969cac0562860f6ed",
+        "url": "https://i.scdn.co/image/ab67616d0000b27372e9ee1969cac0562860f6ed",
         "title": "White Lullaby",
         "source": "https://open.spotify.com/album/4ldQArnbGV5ywULvbTipYC",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
-      }
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。",
+        "sha256": "195fae4851414a2b13e93449e8ff9d2669487aeccf85981da50c0fb8f1bbe209",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "195fae4851414a2b13e93449e8ff9d2669487aeccf85981da50c0fb8f1bbe209",
+          "verdict": "clear",
+          "reason": "红色绣线纤维、白布织纹与文字边缘细致",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0272e9ee1969cac0562860f6ed",
+          "title": "White Lullaby",
+          "source": "https://open.spotify.com/album/4ldQArnbGV5ywULvbTipYC",
+          "w": 300,
+          "h": 300,
+          "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        }
+      ]
     },
     {
       "title": "SAME SAME DIFFERENT (JP Ver.)",
@@ -792,7 +812,15 @@
         "w": 640,
         "h": 640,
         "title": "SAME SAME DIFFERENT (JP Ver.)",
-        "note": "对应Spotify独立单曲页面实际原封面解码；不是后续专辑封面。"
+        "note": "对应Spotify独立单曲页面实际原封面解码；不是后续专辑封面。",
+        "sha256": "dfb32de90ea6421ef0864d6e6f86a6d60a972f8a45c9c05e051ae45d719e0c15",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "dfb32de90ea6421ef0864d6e6f86a6d60a972f8a45c9c05e051ae45d719e0c15",
+          "verdict": "clear",
+          "reason": "人像发丝、小饰件及服装材料边缘清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "routeId": "ebe9d63100b6d135652dc"
     }

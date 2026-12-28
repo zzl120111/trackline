@@ -6129,14 +6129,33 @@
       "routeId": "e451ef35325abab7a4fef",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/43/79/c44379df-31f3-c7db-4e39-55dd3bbc4725/ANTCD-76472.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/43/79/c44379df-31f3-c7db-4e39-55dd3bbc4725/ANTCD-76472.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%E6%AD%A9%E5%B9%85-ep/6825726060?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "歩幅"
+        "w": 600,
+        "h": 600,
+        "title": "歩幅",
+        "sha256": "f64b63803162b23c0da15a0debce84863ba4a9f16913eed4d3a631ee45ce9d68",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f64b63803162b23c0da15a0debce84863ba4a9f16913eed4d3a631ee45ce9d68",
+          "verdict": "clear",
+          "reason": "细发丝、眼睫、指部轮廓和针织纹理清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/%E6%AD%A9%E5%B9%85-ep/6825726060?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/%E6%AD%A9%E5%B9%85-ep/6825726060?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/43/79/c44379df-31f3-c7db-4e39-55dd3bbc4725/ANTCD-76472.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/%E6%AD%A9%E5%B9%85-ep/6825726060?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "歩幅"
+        }
+      ]
     },
     {
       "title": "Shout It Out",
@@ -9421,13 +9440,33 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e4b7453582e355145ed7444d",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e4b7453582e355145ed7444d",
         "title": "Crazier - The 11th Album",
         "source": "https://open.spotify.com/album/7oHYGWTIBkoJLcg0ybZcbj",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
-      }
+        "w": 640,
+        "h": 640,
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。",
+        "sha256": "944a470b8dc8079a84ef5a1243cb8e0a168fa24df00d80796ee4ab3a98ecf4aa",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "944a470b8dc8079a84ef5a1243cb8e0a168fa24df00d80796ee4ab3a98ecf4aa",
+          "verdict": "clear",
+          "reason": "草地叶片、服装图案细节、鞋袜条纹与字边清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
+      },
+      "previousCovers": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e4b7453582e355145ed7444d",
+          "title": "Crazier - The 11th Album",
+          "source": "https://open.spotify.com/album/7oHYGWTIBkoJLcg0ybZcbj",
+          "w": 300,
+          "h": 300,
+          "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        }
+      ]
     },
     {
       "title": "Forgive Me - The 3rd Mini Album",
@@ -9523,7 +9562,15 @@
         "source": "https://open.spotify.com/album/0vufEpmNpfB9NUPLkbIBN7",
         "w": 640,
         "h": 640,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。 同精确官方专辑页OG大封面实际解码；分辨率不计作独立版本。"
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。 同精确官方专辑页OG大封面实际解码；分辨率不计作独立版本。",
+        "sha256": "8bf850a5d386ee2a2e8387da62db7edd034eaf5441c7830f5c25cf8afc640166",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8bf850a5d386ee2a2e8387da62db7edd034eaf5441c7830f5c25cf8afc640166",
+          "verdict": "clear",
+          "reason": "插画网纹细线、粗笔字迹和线画边缘清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       }
     },
     {

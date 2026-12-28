@@ -528,15 +528,34 @@
       "routeId": "e3ca952412465789467d4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/cf/67/d0cf677e-ef6b-cfb5-0eb2-f43882f6ecd0/cover-.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/cf/67/d0cf677e-ef6b-cfb5-0eb2-f43882f6ecd0/cover-.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/love-emotion-ep/993065892",
         "title": "Love Emotion",
-        "w": 100,
-        "h": 100,
-        "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        "w": 600,
+        "h": 600,
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "sha256": "3e6012f41cc51cad67306e17a23b6f78d949c148a4e4f293e85a72a3cb0d2415",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3e6012f41cc51cad67306e17a23b6f78d949c148a4e4f293e85a72a3cb0d2415",
+          "verdict": "clear",
+          "reason": "人物衣服小图案、细发丝与背景插画线条清楚",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.bugs.co.kr/album/501945"
+      "catalogCountSource": "https://music.bugs.co.kr/album/501945",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/cf/67/d0cf677e-ef6b-cfb5-0eb2-f43882f6ecd0/cover-.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/love-emotion-ep/993065892",
+          "title": "Love Emotion",
+          "w": 100,
+          "h": 100,
+          "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。"
+        }
+      ]
     },
     {
       "title": "Mini Album Repackage",

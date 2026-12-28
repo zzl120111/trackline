@@ -82,7 +82,15 @@
         "w": 640,
         "h": 640,
         "title": "Spring Up",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "33de5922387764fc180969464be18af4491b1c08564969e519d8a48a02dd7ca3",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "33de5922387764fc180969464be18af4491b1c08564969e519d8a48a02dd7ca3",
+          "verdict": "clear",
+          "reason": "Logo边界、纸面颗粒及字形细线可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/7HsoLfFrm68WbCNTKSfBkb",
       "spotify_catalog_title": "Spring Up",
@@ -161,7 +169,15 @@
         "w": 640,
         "h": 640,
         "title": "Summer Vibes",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "dd8714eb3270d33fd106ee68e052b68442552369f007150b0caccb550eca1b34",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "dd8714eb3270d33fd106ee68e052b68442552369f007150b0caccb550eca1b34",
+          "verdict": "clear",
+          "reason": "纸面细颗粒、白色徽标边形和字迹清晰",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/0iXJE0m1mheAsFgolX1qPR",
       "spotify_catalog_title": "Summer Vibes",
@@ -1430,14 +1446,33 @@
       "routeId": "e122a99c5906821cfbe4d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/9e/d3/949ed32e-b9f4-c442-8f0f-12334ab1a36c/1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/9e/d3/949ed32e-b9f4-c442-8f0f-12334ab1a36c/1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/we-still-be-with-u-single/1546982314?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "We Still (Be With U) - Single"
+        "w": 600,
+        "h": 600,
+        "title": "We Still (Be With U) - Single",
+        "sha256": "95868c7bb6f121a74e73590957b62cd2c2b5e6ef867a127ba2339f3db42ef2bc",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "95868c7bb6f121a74e73590957b62cd2c2b5e6ef867a127ba2339f3db42ef2bc",
+          "verdict": "clear",
+          "reason": "插画砖纹、百叶窗细条、雪点及锐利图形边可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/we-still-be-with-u-single/1546982314?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/we-still-be-with-u-single/1546982314?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/9e/d3/949ed32e-b9f4-c442-8f0f-12334ab1a36c/1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/we-still-be-with-u-single/1546982314?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "We Still (Be With U) - Single"
+        }
+      ]
     },
     {
       "title": "All Yours",

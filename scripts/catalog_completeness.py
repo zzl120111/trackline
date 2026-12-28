@@ -68,6 +68,8 @@ def build(root,cover_valid,photo_counts,scope):
   if isinstance(row,list) and len(row)>=5 and https(row[2]):intro_rows.setdefault((row[0],intro_norm(row[1])),row)
 
  ages=json.loads((root/'artists/ages.json').read_text()).get('people',{})
+ name_path=root/'artists/member-chinese-names.json'
+ official_names=json.loads(name_path.read_text()).get('records',{}) if name_path.is_file() else {}
  catalog_by_id={}
  for i in profiles:
   if i.startswith('member-'):key=member_index.get(i,i)
@@ -176,7 +178,7 @@ def build(root,cover_valid,photo_counts,scope):
    static_field=lambda name: any('<a ' in v and not re.search('待核|未知|未公开|未确认|无明确|不明确',re.sub('<[^>]*>','',v)) for v in re.findall(r'<dt>\s*(?:'+name+r')\s*</dt>\s*<dd>(.*?)</dd>',s,re.S))
    categories=[('profileAgency',r'经纪公司|个人经纪公司|团体经纪公司|经纪业务|运营公司'),('profileLabel',r'发行厂牌|录音厂牌|运营厂牌|厂牌'),('profileOfficialName',r'官方中文名|官方艺名|官方姓名|原文写法|其他写法／本名'),('profileAlias',r'花名|其他写法|别名|别称')]
    for name,rx in categories:
-    if static_field(rx) or any(field_ok(v) and re.search(rx,v[0]) for v in fields):c[name]+=1
+    if static_field(rx) or any(field_ok(v) and re.search(rx,v[0]) for v in fields) or name=='profileOfficialName' and official_names.get(i,{}).get('name') and https(official_names[i].get('source')):c[name]+=1
    # Fan/light-stick and emblems are mainly group/artist entries, not required of every group member.
    if not i.startswith('member-'):
     c['rootProfiles']+=1

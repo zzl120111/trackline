@@ -348,14 +348,33 @@
       "routeId": "e08ab4224a92aac3a2af4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/16/67/f9166735-11fd-0451-be20-36794f8592f8/196872362640.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/16/67/f9166735-11fd-0451-be20-36794f8592f8/196872362640.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/summer-single-addd-single/1761106676?uo=4",
         "title": "SUMMER SINGLE 'ADDD'",
-        "w": 100,
-        "h": 100
+        "w": 600,
+        "h": 600,
+        "sha256": "3d31c44ea6592cc4fda2c5a9ab0dbcc9dca3bee8282ac46955255a714058e1d9",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3d31c44ea6592cc4fda2c5a9ab0dbcc9dca3bee8282ac46955255a714058e1d9",
+          "verdict": "clear",
+          "reason": "图案太阳细边、纸面细纹及红色字边可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/summer-single-addd-single/1761106676?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/summer-single-addd-single/1761106676?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/16/67/f9166735-11fd-0451-be20-36794f8592f8/196872362640.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/summer-single-addd-single/1761106676?uo=4",
+          "title": "SUMMER SINGLE 'ADDD'",
+          "w": 100,
+          "h": 100
+        }
+      ]
     },
     {
       "title": "Devil Youth Club",
@@ -427,7 +446,15 @@
         "w": 640,
         "h": 640,
         "title": "Devil Youth Club",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "cc16b103fa41360d2d09f670000660119844caa265337ae3804fbee6d8485e04",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cc16b103fa41360d2d09f670000660119844caa265337ae3804fbee6d8485e04",
+          "verdict": "clear",
+          "reason": "人物服饰细字、网纹、发丝和原胶片颗粒清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/3EFsELCo7nVKdQj1SInCBM",

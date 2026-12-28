@@ -5,7 +5,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 }
 (async()=>{
 const a=JSON.parse(fs.readFileSync('releases/nmixx.json')), n=a.releases.findIndex(x=>x.title==='AD MARE'), j=a.releases[n].tracks.findIndex(x=>x.title==='O.O');
-await check('release','?artist=nmixx&id='+a.releases[n].routeId,'',a,['<h2>简介','出道单曲专辑','原始发行资料','O.O (Inst.)']);
+await check('release','?artist=nmixx&id='+a.releases[n].routeId,'',a,['<h2>简介','出道单曲辑','https://nmixx.jype.com/discography/514qe3en','原始发行资料','O.O (Inst.)']);
 await check('release','?artist=nmixx&id='+a.releases[n].routeId+'&track='+a.releases[n].tracks[j].routeId,'',a,['巴西 baile funk','原曲目页面','AD MARE']);
 const unknown={kind:'song',title:'<b>T</b>',artist:'Test',ranks:[{platform:'Bugs',period:'2026-12-21',rank:12}],albums:{}};
 const x=await check('entity','?id=abcdabcdabcdabcdabcd','song',unknown,['简介','第 12 名','&lt;b&gt;T&lt;/b&gt;','榜单记录']);

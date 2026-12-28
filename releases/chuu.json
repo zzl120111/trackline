@@ -2158,14 +2158,41 @@
           "credit": "CHUU",
           "number": 6,
           "disc": 1,
-          "url": "https://music.bugs.co.kr/album/4126908",
-          "routeId": "tb95cbb483bf762005a9c"
+          "url": "https://music.bugs.co.kr/track/6342234",
+          "routeId": "tb95cbb483bf762005a9c",
+          "alternateSources": [
+            "https://music.bugs.co.kr/album/4126908"
+          ],
+          "sourceLinkScope": "track",
+          "alternateTrackEvidence": {
+            "url": "https://music.apple.com/us/album/star/1836099597?i=1836099903&uo=4",
+            "source": "https://music.apple.com/us/album/my-girlfriend-is-the-man-original-soundtrack-special/1836099597",
+            "sameEditionVerified": false,
+            "note": "Apple US同日期#6 Star署名CHUU，原Bugs同版曲目直链已核。"
+          },
+          "isCover": true,
+          "originalTitle": "별",
+          "originalArtist": "유미 (Youme)",
+          "originalSource": "https://www.melon.com/album/detail.htm?albumId=12044021"
         }
       ],
       "routeId": "e4e34041371e651c5e92c",
       "catalogCount": 64,
       "catalogCountSource": "https://music.bugs.co.kr/album/4126908?wl_ref=list_ab_03_ar",
-      "editionNote": "已核实指定版共64首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。"
+      "editionNote": "已核实指定版共64首音频，该艺人目录仅保存实际1个所属曲位；非全生涯。",
+      "alternateFullEditionEvidence": {
+        "artist": "source-edition-apple-1836099597",
+        "routeId": "edf1b9a1a00f960681565",
+        "title": "My Girlfriend is the Man (Original Soundtrack) Special",
+        "source": "https://music.apple.com/us/album/my-girlfriend-is-the-man-original-soundtrack-special/1836099597",
+        "catalogCount": 64,
+        "sameEditionVerified": false,
+        "additionalSources": [
+          "https://music.amazon.com.au/albums/B0FP266KKS",
+          "https://itunes.apple.com/lookup?id=1836099597&country=us&entity=song&limit=200"
+        ],
+        "note": "Apple US实际64/64完整曲序及全64条直接曲目链接；Amazon同日同版权及64曲题名完全对应；已知Bugs 64曲、曲位#6《별》即CHUU《Star》，Bugs原同ID曲序未能全量独立核实，因此不计严格原版完整率。"
+      }
     }
   ],
   "routeHistory": [

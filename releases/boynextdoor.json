@@ -593,7 +593,15 @@
         "w": 640,
         "h": 640,
         "title": "19.99",
-        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。"
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "fe20bf179630dff31f0e9bc6e07a5ebf6c76edf8d439e5d22cf7d7a7fe822855",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fe20bf179630dff31f0e9bc6e07a5ebf6c76edf8d439e5d22cf7d7a7fe822855",
+          "verdict": "clear",
+          "reason": "金属饰件边缘、彩色数字珠和布料纹理可辨",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
       }
     },
     {
@@ -1494,7 +1502,9 @@
         "h": 3000,
         "sha256": "3f83653a9b5d6c75425d6ae36371de0918089fb1ef1cbe81e7494ff844ffe1c5",
         "note": "发行方日本官网明确2026-06-08、货号HYBJ-09048及全9曲（第9曲CD Only）；封面原图实际解码3000×3000；仅网页展示引用，版权归原权利方。"
-      }
+      },
+      "intro": "首张正规专辑回顾团体从练习生到正式舞台的成长，从代表起点邮编的《06070》到家人、粉丝等题材。实体CD九曲，最后一首《I Wonder, Always》承接粉丝歌曲《I Wonder》的情绪。",
+      "introSource": "https://music.bugs.co.kr/album/4147223"
     },
     {
       "title": "HOME (Digital)",
@@ -1660,7 +1670,26 @@
       ],
       "routeId": "e94d7d01b73464bd00231",
       "catalogCount": 8,
-      "catalogCountSource": "https://music.apple.com/us/album/home/1896255247"
+      "catalogCountSource": "https://music.apple.com/us/album/home/1896255247",
+      "intro": "首张正规专辑从练习生时期的起点回望现实生活与情感变化，歌单涵盖梦想、告别、爱情、家人及粉丝。此数字版为八曲，实体CD额外收录《I Wonder, Always》。",
+      "introSource": "https://music.bugs.co.kr/album/4147223",
+      "cover": {
+        "provider": "BOYNEXTDOOR Japan official",
+        "url": "https://image.weversejapan.com/official/live/boynextdoor/contents/Discography/f3f2b0bc2f2948e5914cdf905e1c9e96.jpg",
+        "source": "https://boynextdoor-official.jp/Discography/2ff48946df6e",
+        "title": "HOME (Digital)",
+        "w": 3000,
+        "h": 3000,
+        "sha256": "3f83653a9b5d6c75425d6ae36371de0918089fb1ef1cbe81e7494ff844ffe1c5",
+        "method": "官方产品页标题HOME、发行日期、全部曲序和该产品封面对应。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3f83653a9b5d6c75425d6ae36371de0918089fb1ef1cbe81e7494ff844ffe1c5",
+          "verdict": "clear",
+          "reason": "3000原图中心实际石面砂粒纹理和裂痕细部清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        }
+      }
     },
     {
       "title": "Boom Boom Boom",
@@ -1907,7 +1936,9 @@
           "h": 100,
           "title": "HOME: DELUXE"
         }
-      ]
+      ],
+      "intro": "首张正规专辑再版，以此前的经历为基础扩大音乐视野，新作《ANIMAL》《CLICHE》及韩语版《Count To Love》等加入原专辑。此数字版为十三曲，实体CD版另保留第11位CD专属歌曲。",
+      "introSource": "https://music.bugs.co.kr/album/4155748"
     },
     {
       "title": "Fadeaway (From \"GARBAGE TIME\")",
@@ -2748,6 +2779,150 @@
           "title": "VIRAL (AiNA THE END Remix)"
         }
       ]
+    },
+    {
+      "title": "HOME: DELUXE（韩国实体CD版）",
+      "date": "2026-09-28",
+      "type": "repackage",
+      "credit": "BOYNEXTDOOR",
+      "source": "https://music.bugs.co.kr/album/4155748",
+      "typeSource": "https://music.bugs.co.kr/album/4155748",
+      "full": true,
+      "catalogCount": 14,
+      "catalogCountSource": "https://music.bugs.co.kr/album/4155748",
+      "tracks": [
+        {
+          "title": "ANIMAL",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/3U7iIHygNSOcjcL98KwHQg",
+          "routeId": "tfac553ae7b8e3855759c"
+        },
+        {
+          "title": "CLICHE",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/1vG9es5fzG2tcvwzayH6c7",
+          "routeId": "tcebc2eca32bff1481f35"
+        },
+        {
+          "title": "06070",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0TrEB91rIFPgYr7ieD77jC",
+          "routeId": "t04062c7ff2e75e942eff"
+        },
+        {
+          "title": "VIRAL",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/3R36jhrynIt22NPTtNTHUD",
+          "routeId": "t9b7b0a85c36b11f4cdda"
+        },
+        {
+          "title": "ddok ddok ddok",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/3SVbe5uSKWBmbrkeqDCHi1",
+          "routeId": "tfc1c9f3488e090d15fa8"
+        },
+        {
+          "title": "ADIOS!",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 6,
+          "url": "https://open.spotify.com/track/5v4QYifzRRJSpyJz9uAjYm",
+          "routeId": "tf787ed5eaa7afcf6c8f3"
+        },
+        {
+          "title": "Upside Down",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 7,
+          "url": "https://open.spotify.com/track/6Gx0SCa2XKh44q8ptMwEjz",
+          "routeId": "t4eb97165fe7ab28f2f46"
+        },
+        {
+          "title": "DIVE",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 8,
+          "url": "https://open.spotify.com/track/26v23dytyy89LA2TSjEIde",
+          "routeId": "t5f3de77e0417e9449720"
+        },
+        {
+          "title": "Forever You",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 9,
+          "url": "https://open.spotify.com/track/7vVVr6TYvLqTC2C3Tjyn2h",
+          "routeId": "t64ec5d2708e6a3f3277f"
+        },
+        {
+          "title": "I Wonder",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 10,
+          "url": "https://open.spotify.com/track/1LZci4UHjsNEsfKxv7ROzf",
+          "routeId": "te8bbf362aa0e57d100f6"
+        },
+        {
+          "title": "I Wonder, Always (CD Only)",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 11,
+          "url": "https://music.bugs.co.kr/track/6509579",
+          "availabilityNote": "仅CD录音，Bugs元数据可查，不支持播放或下载。",
+          "routeId": "t792dea2ad9cbbbb7a760"
+        },
+        {
+          "title": "Count To Love (Korean Ver.)",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 12,
+          "url": "https://open.spotify.com/track/0rYC9C03Wcfpf9w54Fvp7x",
+          "routeId": "t9fb05618bbbf78ae19ee"
+        },
+        {
+          "title": "400 Years",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 13,
+          "url": "https://open.spotify.com/track/1AqsQrRknKfWQRitFyVCwr",
+          "routeId": "ta999a83e20e616ff7349"
+        },
+        {
+          "title": "Boom Boom Boom",
+          "credit": "BOYNEXTDOOR",
+          "disc": 1,
+          "number": 14,
+          "url": "https://open.spotify.com/track/6LFouNL3xlYOqXJ3xznJBn",
+          "routeId": "t83baa316ef555452c887"
+        }
+      ],
+      "editionNote": "发行方KOZ官方轨序14曲（第11位CD限定）及韩国Bugs/Melon 14位一致；与日本官网仅列13个可数字发行位置的已有版区别，不覆盖原13曲。",
+      "intro": "首张正规专辑再版，承接出道至今的经历并尝试更广阔的音乐表达。新增《ANIMAL》《CLICHE》、韩语版《Count To Love》等；实体CD保留第11曲专属粉丝作品，形成十四曲音频顺序。",
+      "introSource": "https://music.bugs.co.kr/album/4155748",
+      "alternateSources": [
+        {
+          "url": "https://www.melon.com/album/detail.htm?albumId=14593412",
+          "note": "14曲完整位置"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=c9Wro8wTMkk",
+          "note": "KOZ官方公布曲目次序，未下载音视频"
+        },
+        {
+          "url": "https://music.apple.com/us/album/home-deluxe/6806965442",
+          "note": "数字版13曲"
+        }
+      ],
+      "routeId": "ea4cfd0c7541ecf0ee437"
     }
   ],
   "routeHistory": [

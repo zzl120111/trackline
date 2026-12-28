@@ -157,14 +157,33 @@
       "routeId": "e4e29bab607a1a5e43235",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ba/ea/c7/baeac782-a3fe-50dd-7e74-981f506b5fa0/8809784758402.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ba/ea/c7/baeac782-a3fe-50dd-7e74-981f506b5fa0/8809784758402.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/v/1551296746?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "V"
+        "w": 600,
+        "h": 600,
+        "title": "V",
+        "sha256": "345b6d6282129d45fb646a0eb8e2ff435b354b588a56b797aa16b8406d1b60df",
+        "method": "同一已核发行ID既有封面文件标识；平台大图；官方原封面实际解码、原尺寸局部目视核验清晰。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "345b6d6282129d45fb646a0eb8e2ff435b354b588a56b797aa16b8406d1b60df",
+          "verdict": "clear",
+          "reason": "绿色图案、细字体、照片边界和服装纹理可辨",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "catalogCount": 13,
-      "catalogCountSource": "https://music.apple.com/us/album/v/1551296746?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/v/1551296746?uo=4",
+      "previousCovers": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ba/ea/c7/baeac782-a3fe-50dd-7e74-981f506b5fa0/8809784758402.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/v/1551296746?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "V"
+        }
+      ]
     },
     {
       "title": "5cean : V",
