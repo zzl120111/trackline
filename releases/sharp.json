@@ -894,7 +894,20 @@
         "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
       },
       "catalogCount": 12,
-      "catalogCountSource": "https://music.apple.com/us/album/4ever-feel-so-good-none/1618872508?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/4ever-feel-so-good-none/1618872508?uo=4",
+      "alternateFullEditionLinks": [
+        {
+          "artist": "sharp",
+          "routeId": "e9b010e046a21497b0e7c",
+          "title": "4ever Feel So Good",
+          "source": "https://music.bugs.co.kr/album/5352?wl_ref=list_ab_03_likeab",
+          "catalogCount": 14,
+          "date": "2001-02-20",
+          "sameEditionVerified": false,
+          "sourceRelation": "related-provider-count-discrepancy",
+          "note": "Apple美国和韩国同ID 1618872508 均实际HTTP200，页明确12首且曲位2至13，未列第1及14。原Bugs完整14首目录的2至13逐序吻合，仅链接其相关独立发行版（日期不同；Intro/Outro仅列于Bugs，不冒认Apple版包含）。保留原Apple曲位及声明，不计严格同源修复。"
+        }
+      ]
     },
     {
       "title": "Flat [♭]",
