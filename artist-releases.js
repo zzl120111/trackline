@@ -8,20 +8,26 @@ const label=x=>window.TracklineReleaseTypes?.[x]??'类型待核';
 const type=w=>Object.prototype.hasOwnProperty.call(window.TracklineReleaseTypes??{},w.type)?w.type:'unknown';
 const year=w=>/^\d{4}(?:-|$)/.test(w.date??'')?w.date.slice(0,4):'unknown';
 // Normalize once for each catalog item and once per query, not once per keystroke per alias.
-const indexed=parts=>parts.map(n).filter(Boolean).map(text=>({text,clean:loose(text)}));
+const indexed=(parts,cache)=>{const result=[];for(const raw of parts){
+ const key=String(raw??'');
+ let item=cache?.get(key);
+ if(item===undefined){ const text=n(key);item=text?{text,clean:loose(text)}:null;cache?.set(key,item); }
+ if(item)result.push(item);
+ }return result;};
 const searchQuery=q=>{const text=n(q);return {text,clean:loose(text),tokens:text.split(/\s+/)}};
 const matches=(parts,q)=>!q.text||parts.some(s=>s.text.includes(q.text)||(q.clean.length>1&&s.clean.includes(q.clean)))||q.tokens.every(t=>parts.some(s=>s.text.includes(t)));
 const extra=x=>(x?.fields??[]).filter(([k])=>/别名|中文名|原名|其他写法|译名|异名|原曲/.test(k)).flatMap(([,v])=>array(v));
 function prepare(releases,metadata=[],name=''){
- const aliases=new Map();
+ const aliases=new Map(),normalizedParts=new Map();
  for(const row of metadata){
   if(!Array.isArray(row)||row[0]!==name)continue;
   aliases.set(n(row[1])+'\0'+n(row[2]),extra(row[3]));
  }
  return releases.map((w,i)=>{
-  const parts=[w.title,w.credit,...array(w.aliases),...array(w.altTitles),...array(w.zhTitle),...aliases.get(n(w.title)+'\0')??[]];
-  const tracks=(w.tracks??[]).map((t,j)=>({t,j,parts:[t.title,t.credit,...array(t.aliases),...array(t.altTitles),...array(t.zhTitle),...aliases.get(n(w.title)+'\0'+n(t.title))??[]]})).sort((a,b)=>(Number(a.t.disc)||1)-(Number(b.t.disc)||1)||(Number(a.t.number)||a.j+1)-(Number(b.t.number)||b.j+1)||a.j-b.j);
-  return {w,i,parts,search:indexed(parts),tracks:tracks.map(t=>({...t,search:indexed(t.parts)})),type:type(w),year:year(w)};
+  const releaseKey=n(w.title)+'\0';
+  const parts=[w.title,w.credit,...array(w.aliases),...array(w.altTitles),...array(w.zhTitle),...aliases.get(releaseKey)??[]];
+  const tracks=(w.tracks??[]).map((t,j)=>({t,j,parts:[t.title,t.credit,...array(t.aliases),...array(t.altTitles),...array(t.zhTitle),...aliases.get(releaseKey+n(t.title))??[]]})).sort((a,b)=>(Number(a.t.disc)||1)-(Number(b.t.disc)||1)||(Number(a.t.number)||a.j+1)-(Number(b.t.number)||b.j+1)||a.j-b.j);
+  return {w,i,parts,search:indexed(parts,normalizedParts),tracks:tracks.map(t=>({...t,search:indexed(t.parts,normalizedParts)})),type:type(w),year:year(w)};
  }).filter(r=>!r.w.identityExcluded);
 }
 function filter(rows,{q='',scope='all',kind='',y=''}={}){
