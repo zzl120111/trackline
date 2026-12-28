@@ -30,7 +30,15 @@
         "w": 640,
         "h": 640,
         "title": "Magic Hour",
-        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。",
+        "sha256": "b23a53be1642bef5a8c7f888b2ae74c39a6ff29735ca7debbaeb192c7e7b9194",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b23a53be1642bef5a8c7f888b2ae74c39a6ff29735ca7debbaeb192c7e7b9194",
+          "verdict": "clear",
+          "reason": "亲自核看实际原图完整画面和中心1:1像素细节；足够辨别图形边缘、实际文字、服饰或设计材质，无明显软糊插值。原设计渐变、颗粒或柔光不作清晰度推断。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-1313be2637b6b2",
@@ -124,6 +132,69 @@
         "title": "LEGEND",
         "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
       }
+    },
+    {
+      "title": "<FLY-UP>（日本CD Kep1ian XIAOTING ver.）",
+      "date": "2022-09-07",
+      "type": "single-album",
+      "typeSource": "https://www.sonymusic.co.jp/artist/Kep1er/info/543106",
+      "credit": "Kep1er",
+      "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+      "catalogCountSource": "https://www.sonymusic.co.jp/artist/Kep1er/info/543106",
+      "catalogCount": 4,
+      "cover": {
+        "provider": "Kep1er Japan Official",
+        "url": "https://kep1er.jp/wp-content/uploads/2026/02/flyupxia.png",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian XIAOTING ver.）",
+        "w": 904,
+        "h": 902,
+        "sha256": "9e4188b7234de67b2b08cb9a8d720914b568bef39fb2f23e18c106036c19626d",
+        "method": "官方单成员版商品名及SKU，2022.09.07日期，1–4曲完整顺序确认；官方明确第4曲O.O.O为各成员独立ver.。；原图实际解码，原始像素局部目视。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9e4188b7234de67b2b08cb9a8d720914b568bef39fb2f23e18c106036c19626d",
+          "verdict": "clear",
+          "reason": "面部细雀斑、眼睫及红色发丝清楚",
+          "checkedAt": "2026-12-28T18:36:14+08:00"
+        },
+        "variantLabel": "Kep1ian盤 (XIAOTING ver.)",
+        "catalogNumber": "BVC8-21"
+      },
+      "full": false,
+      "fullEditionLink": {
+        "artist": "kep1er",
+        "routeId": "ea5b7e6e0fab2e7808cda",
+        "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+        "title": "<FLY-UP>（日本CD Kep1ian XIAOTING ver.）",
+        "catalogCount": 4
+      },
+      "editionNote": "日本限定实体CD的第4曲为官方指定成员版本；保留团体原署名，未额外推断独唱。",
+      "identitySource": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+      "routeId": "eb024145a9d1dae1a10cb",
+      "tracks": [
+        {
+          "title": "O.O.O (Over & Over & Over) (XIAOTING ver.)",
+          "credit": "Kep1er",
+          "disc": 1,
+          "number": 4,
+          "url": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+          "trackSourceEvidence": "https://www.sonymusic.co.jp/artist/Kep1er/info/543106",
+          "sourceLinkNote": "官方公告曲位4为对应成员版本，不将其推断为个人独唱或单独发行。",
+          "routeId": "tee33c6a8b8928ed73687",
+          "participationSource": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+          "verifiedContributors": [
+            {
+              "id": "member-kep1er-xiaoting",
+              "name": "XIAOTING",
+              "role": "实际具名参与",
+              "source": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/",
+              "identitySource": "https://kep1er.jp/discography/fly-up%e3%80%90kep1ian%e7%9b%a4-xiaoting-ver-%e3%80%91/"
+            }
+          ],
+          "participationNote": "日本限定实体CD的第4曲为官方指定成员版本；保留团体原署名，未额外推断独唱。"
+        }
+      ]
     }
   ],
   "routeHistory": []

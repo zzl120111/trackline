@@ -39,7 +39,15 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "Teenage Girl FINAL"
+        "title": "Teenage Girl FINAL",
+        "sha256": "63f31eb125bb4ed523870d466eb1d749ea15dbf1266dee1646a920dac3ef5baa",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "63f31eb125bb4ed523870d466eb1d749ea15dbf1266dee1646a920dac3ef5baa",
+          "verdict": "clear",
+          "reason": "亲自核看实际原图完整画面和中心1:1像素细节；足够辨别图形边缘、实际文字、服饰或设计材质，无明显软糊插值。原设计渐变、颗粒或柔光不作清晰度推断。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
       },
       "routeId": "ef06f582d8abe1d1af6f1",
       "fullEditionLink": {
@@ -97,19 +105,20 @@
       "title": "RE:BOOT [AFTER TEARS]",
       "date": "2026-06-23",
       "type": "ep",
-      "source": "https://www.melon.com/musicstory/informView.htm?mstorySeq=17029",
+      "source": "https://www.melon.com/album/detail.htm?albumId=13753025",
       "catalogCount": 9,
-      "catalogCountSource": "https://music.bugs.co.kr/album/20820128?wl_ref=list_tr_07_mab",
+      "catalogCountSource": "https://www.melon.com/album/detail.htm?albumId=13753025",
       "credit": "CLASSy",
       "rights": "",
       "full": false,
-      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
+      "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。 Melon正式专辑实际九曲，原个人Solo曲位和题名与正式目录吻合，原杂志链接保留。",
       "sourceMotherEdition": true,
       "positionEvidence": "https://www.melon.com/musicstory/informView.htm?mstorySeq=17029",
       "fullEditionLink": {
         "artist": "classy",
         "routeId": "e6a6a79252beeda2e4eb2",
-        "source": "https://www.melon.com/musicstory/informView.htm?mstorySeq=17029",
+        "source": "https://www.melon.com/album/detail.htm?albumId=13753025",
+        "title": "RE:BOOT [AFTER TEARS]",
         "catalogCount": 9
       },
       "routeId": "e50499f033b2a6719032a",
@@ -145,6 +154,9 @@
           "sourceRelation": "alternate-provider-catalogue",
           "note": "Melon实际专辑页13753025 HTTP200，日期2026-06-23、9曲连续，逐位题名及solo／客席参与和原musicstory编辑介绍一致，原始实际曲ID来自页面录音资料链接。原musicstory不是专辑ID，保留原来源及原参与曲位；此完整实际目录仅作替代，不计严格同源补全。"
         }
+      ],
+      "alternateSources": [
+        "https://www.melon.com/musicstory/informView.htm?mstorySeq=17029"
       ]
     }
   ],

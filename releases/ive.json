@@ -275,7 +275,15 @@
         "w": 600,
         "h": 600,
         "title": "REVIVE+",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "e14b620d83465f5af630a85556febe1e9ffd950ee28f28bc8c0c9182b39a914f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e14b620d83465f5af630a85556febe1e9ffd950ee28f28bc8c0c9182b39a914f",
+          "verdict": "clear",
+          "reason": "亲自核看实际原图完整画面和中心1:1像素细节；足够辨别图形边缘、实际文字、服饰或设计材质，无明显软糊插值。原设计渐变、颗粒或柔光不作清晰度推断。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
       }
     },
     {
@@ -687,7 +695,9 @@
       "catalogCountSource": "https://music.apple.com/us/album/1709569466",
       "alternateSources": [
         "https://music.apple.com/us/album/ive-mine-ep/1709569466?uo=4"
-      ]
+      ],
+      "intro": "首张迷你专辑并置三首主打，从不同视角讨论自我认同。",
+      "introSource": "https://music.bugs.co.kr/album/4091551"
     },
     {
       "title": "IVE SWITCH",
@@ -709,7 +719,9 @@
             "code": "co-title",
             "source": "https://music.bugs.co.kr/album/4100623?wl_ref=list_tr_07_mab",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "intro": "主打借用与太阳有关的民俗故事，进一步发展组合的叙事。",
+          "introSource": "https://music.bugs.co.kr/album/4100623"
         },
         {
           "title": "Accendio",
@@ -722,7 +734,9 @@
             "code": "co-title",
             "source": "https://music.bugs.co.kr/album/4100623?wl_ref=list_tr_07_mab",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "intro": "双主打之一，以奇幻转变及爱情中的紧张感形成歌曲主题。",
+          "introSource": "https://music.bugs.co.kr/album/4100623"
         },
         {
           "title": "Blue Heart",
@@ -748,7 +762,9 @@
             "code": "b-side",
             "source": "https://music.bugs.co.kr/album/4100623?wl_ref=list_tr_07_mab",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "intro": "合成器琶音构成冷静、神秘的氛围。",
+          "introSource": "https://music.bugs.co.kr/album/4100623"
         },
         {
           "title": "WOW",
@@ -761,7 +777,9 @@
             "code": "b-side",
             "source": "https://music.bugs.co.kr/album/4100623?wl_ref=list_tr_07_mab",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "intro": "鲜明节奏为成员不同音色提供明亮背景。",
+          "introSource": "https://music.bugs.co.kr/album/4100623"
         },
         {
           "title": "RESET",
@@ -774,7 +792,9 @@
             "code": "b-side",
             "source": "https://music.bugs.co.kr/album/4100623?wl_ref=list_tr_07_mab",
             "note": "发行方官方完整曲单及主打说明相符。"
-          }
+          },
+          "intro": "人声切片配合Afro律动营造连续的节奏感。",
+          "introSource": "https://music.bugs.co.kr/album/4100623"
         }
       ],
       "rights": {
@@ -794,7 +814,9 @@
         "w": 600,
         "h": 600,
         "title": "IVE SWITCH"
-      }
+      },
+      "intro": "第二张迷你专辑延续自我探索主题，从传说与变身故事寻找新的形象，并以双主打呈现不同面向。",
+      "introSource": "https://music.bugs.co.kr/album/4100623"
     },
     {
       "title": "IVE EMPATHY",
@@ -844,7 +866,9 @@
             "code": "b-side",
             "source": "https://music.bugs.co.kr/album/4113098",
             "note": "发行方发行介绍或完整曲序明确标注本版本主打安排；非主打曲仅标为该发行收录。"
-          }
+          },
+          "intro": "重新诠释Whitney Houston的I Wanna Dance with Somebody，融合鼓组、合成器及木吉他。",
+          "introSource": "https://music.bugs.co.kr/album/4113098"
         },
         {
           "title": "Thank U",
@@ -909,7 +933,9 @@
       "catalogCountSource": "https://music.apple.com/us/album/1789740675",
       "alternateSources": [
         "https://music.apple.com/us/album/ive-empathy-ep/1789740675?uo=4"
-      ]
+      ],
+      "intro": "第三张迷你专辑在自我认同以外探讨彼此共感。",
+      "introSource": "https://music.bugs.co.kr/album/4113098"
     },
     {
       "title": "IVE SECRET",

@@ -325,7 +325,15 @@
         "w": 600,
         "h": 600,
         "title": "REVIVE+",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "e14b620d83465f5af630a85556febe1e9ffd950ee28f28bc8c0c9182b39a914f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e14b620d83465f5af630a85556febe1e9ffd950ee28f28bc8c0c9182b39a914f",
+          "verdict": "clear",
+          "reason": "亲自核看实际原图完整画面和中心1:1像素细节；足够辨别图形边缘、实际文字、服饰或设计材质，无明显软糊插值。原设计渐变、颗粒或柔光不作清晰度推断。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
       },
       "routeId": "e1012e4b0fdca393df390",
       "catalogCount": 12,
@@ -404,7 +412,15 @@
         "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
         "source": "https://music.apple.com/us/album/rockn-rouge-single/1876883370",
         "title": "Rock'n Rouge",
-        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。",
+        "sha256": "0d16c7d0d0e2487c47838ddc9d10e23aae3db1aaaebe3b07e02a9d69e177d753",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0d16c7d0d0e2487c47838ddc9d10e23aae3db1aaaebe3b07e02a9d69e177d753",
+          "verdict": "clear",
+          "reason": "亲自核看实际原图完整画面和中心1:1像素细节；足够辨别图形边缘、实际文字、服饰或设计材质，无明显软糊插值。原设计渐变、颗粒或柔光不作清晰度推断。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
       }
     },
     {
@@ -499,7 +515,15 @@
         "w": 640,
         "h": 640,
         "title": "Spooky in Love (Original Soundtrack)",
-        "method": "实时Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。"
+        "method": "实时Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "b1f545a948e1315e2e0b709c9a00259c14c212d333450cda06bd5a3981b941c1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b1f545a948e1315e2e0b709c9a00259c14c212d333450cda06bd5a3981b941c1",
+          "verdict": "clear",
+          "reason": "亲自核看实际原图完整画面和中心1:1像素细节；足够辨别图形边缘、实际文字、服饰或设计材质，无明显软糊插值。原设计渐变、颗粒或柔光不作清晰度推断。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
       }
     }
   ],

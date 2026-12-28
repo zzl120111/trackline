@@ -200,7 +200,11 @@ def build(root,cover_valid,photo_counts,scope):
      if key=='birthday' and ages.get(i,{}).get('birth') and https(ages[i].get('source')) or f and '<a ' in f[1] and not re.search('待核|未知|未公开|未确认|无明确|不明确',re.sub('<[^>]*>','',f[1])):c[key]+=1
    f=re.search(r'<h2>\s*(?:个人简介|艺人简介|团体简介|简介)\s*</h2>(.*?)</section>',s,re.S)
    fields=contexts.get(i,{}).get('fields',[])+md.get('artists',{}).get(i,{}).get('fields',[]);field_ok=lambda v:isinstance(v,list) and len(v)>=3 and https(v[2]) and isinstance(v[1],str) and not re.fullmatch(r'待核|未公开|无明确|未知',v[1])
-   if f and '<a ' in f[1] and len(re.sub('<[^>]*>','',f[1]).strip())>=25 or any(field_ok(v) and re.search(r'简介|个人经历|独立经历|团外|职业生涯|个人活动经历',v[0]) for v in fields):c['profileIntroSource']+=1
+   # Existing member biography records are actually rendered in the profile definition list.
+   # Count a substantive sourced paragraph there as well, not sidecar-only evidence or placeholders.
+   static_bios=re.findall(r'<dt>\s*(?:个人经历(?:（补充）)?|个人简介|独立经历|团外经历|职业生涯|个人活动经历)\s*</dt>\s*<dd>(.*?)</dd>',s,re.S)
+   sourced_bio=any(re.search(r'<a\b[^>]*href=["\']https://',v) and len(re.sub('<[^>]*>','',v).strip())>=25 and not re.match(r'\s*(?:暂无|待核|尚无|未公开)',re.sub('<[^>]*>','',v)) for v in static_bios)
+   if sourced_bio or f and '<a ' in f[1] and len(re.sub('<[^>]*>','',f[1]).strip())>=25 or any(field_ok(v) and re.search(r'简介|个人经历|独立经历|团外|职业生涯|个人活动经历',v[0]) for v in fields):c['profileIntroSource']+=1
    # Sourced archive entries; distinguish management from release label instead of assuming one from the other.
    static_field=lambda name: any('<a ' in v and not re.search('待核|未知|未公开|未确认|无明确|不明确',re.sub('<[^>]*>','',v)) for v in re.findall(r'<dt>\s*(?:'+name+r')\s*</dt>\s*<dd>(.*?)</dd>',s,re.S))
    categories=[('profileAgency',r'经纪公司|个人经纪公司|团体经纪公司|经纪业务|运营公司'),('profileLabel',r'发行厂牌|录音厂牌|运营厂牌|厂牌'),('profileOfficialName',r'官方中文名|官方艺名|官方姓名|原文写法|其他写法／本名'),('profileAlias',r'花名|其他写法|别名|别称')]

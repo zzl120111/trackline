@@ -22,7 +22,8 @@ for(const filename of fs.readdirSync('releases').filter(x=>x.endsWith('.json')))
     assert.ok(html.includes(esc(cover.source)),cover.variantLabel+' source');
     if(cover.localPath){
      assert.ok(fs.existsSync(cover.localPath),'missing '+cover.localPath);
-     assert.ok(html.includes(esc(cover.localPath)),'local cover not rendered');
+     const q=cover.clarityReview, rejected=cover.qualityExcluded===true||cover.nonOriginalDerivative===true||(q?.method==='visual-original'&&q?.verdict==='unclear'&&q?.reason&&[cover.sha256,cover.localSha256].includes(q.sha256));
+     assert.equal(html.includes(esc(cover.localPath)),!rejected,'local cover visibility must follow the exact original quality verdict');
     }
    }
    pages++;
@@ -45,3 +46,16 @@ const historic=meta.release(key,release.title,null,{
 });
 assert.equal(variants(historic),0,'replacement provenance is not an asserted artwork variant');
 console.log('PASS: '+editions+' editions, '+artworks+' alternate artworks, '+pages+' release/track views; exact duplicate, invalid provider and historic artwork guards.');
+// Exact new official source-image pairs only: do not enable arbitrary sibling assets or mismatched product sources.
+for(const key of ['txt','cravity','stayc']){
+ const book=JSON.parse(fs.readFileSync('releases/'+key+'.json','utf8'));
+ for(const release of book.releases.filter(r=>['TXT Japan Official','High Up Entertainment official'].includes(r.cover?.provider)||(key==='cravity'&&r.cover?.provider==='Victor Entertainment Japan'&&r.title.includes('日本实体初回限定')))){
+  const html=meta.release(key,release.title,null,{release,ambiguous:true});
+  assert.ok(html.includes(esc(release.cover.url)),release.title+' source-backed original cover');
+  if(['TXT Japan Official','High Up Entertainment official'].includes(release.cover.provider)){
+   const bad={...release,cover:{...release.cover,source:release.cover.source+'-unverified'}};
+   const badHtml=meta.release(key,release.title,null,{release:bad,ambiguous:true});
+   assert.ok(!badHtml.includes('src="'+esc(release.cover.url)+'"'),'unverified exact source pair must not render');
+  }
+ }
+}

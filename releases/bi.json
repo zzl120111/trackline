@@ -185,12 +185,12 @@
       "typeSource": "https://ygex.jp/en/ikon/news/detail.php?id=1036744",
       "identitySource": "https://ygex.jp/en/ikon/news/detail.php?id=1036744",
       "full": false,
-      "editionNote": "Spotify READY 18/18；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。",
+      "editionNote": "Spotify READY 18/18；实际署名与来源核验。这里仅列艺人参与曲位；不将全体专辑当个人完整发行。 原Spotify参与第4、6位的录音ID、标题与04:10实核的同一Spotify完整18曲母版一致；旧Apple完整母版另列保留。",
       "fullEditionLink": {
-        "artist": "ikon",
-        "routeId": "ed89f2df4904b4f121802",
+        "artist": "source-edition-f94eb1b8526359",
+        "routeId": "e91381be0b51d9629664f",
+        "source": "https://open.spotify.com/album/4Cst21B3XpPcNqhaomRVG1",
         "title": "2016 iKON iKONCERT SHOWTIME TOUR IN SEOUL LIVE",
-        "source": "https://music.apple.com/us/album/2016-ikon-ikoncert-showtime-tour-in-seoul-live/1316396036?uo=4",
         "catalogCount": 18
       },
       "routeId": "e1cca44eaae9e706d74b2",
@@ -222,7 +222,18 @@
         "h": 100,
         "title": "2016 iKON iKONCERT SHOWTIME TOUR IN SEOUL LIVE",
         "note": "已核完整母版同来源、曲数、参与曲位，复用真实同版封面。"
-      }
+      },
+      "alternateFullEditionLinks": [
+        {
+          "artist": "ikon",
+          "routeId": "ed89f2df4904b4f121802",
+          "title": "2016 iKON iKONCERT SHOWTIME TOUR IN SEOUL LIVE",
+          "source": "https://music.apple.com/us/album/2016-ikon-ikoncert-showtime-tour-in-seoul-live/1316396036?uo=4",
+          "catalogCount": 18,
+          "sameEditionVerified": false,
+          "sourceRelation": "alternate-provider-catalogue"
+        }
+      ]
     },
     {
       "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN (Live)",

@@ -5795,17 +5795,28 @@
         }
       ],
       "typeSource": "https://music.bugs.co.kr/album/460830",
-      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。",
+      "editionNote": "已核实本版本总曲位；本页仅收录该艺人相关或已核实曲位，非完整版本。 Bugs同发行完整13曲及本人第3曲署名与录音URL准确对应；旧Spotify母版作为跨平台另版。",
       "routeId": "e8b318199512c4ee44499",
       "catalogCount": 13,
-      "catalogCountSource": "https://open.spotify.com/album/4JCq967rN8Lz3m00yWLu1l?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=510e5b05-f927-4321-9c78-895cacfc6eba",
+      "catalogCountSource": "https://music.bugs.co.kr/album/460830",
       "fullEditionLink": {
-        "artist": "source-edition-4833b3c44a19fa",
-        "routeId": "eef239a62cd45b441c0c6",
-        "title": "MISS ME OR DISS ME",
-        "catalogCount": 13,
-        "source": "https://open.spotify.com/album/4JCq967rN8Lz3m00yWLu1l"
-      }
+        "artist": "source-edition-bugs-460830",
+        "routeId": "e822699b752d05c63c880",
+        "source": "https://music.bugs.co.kr/album/460830",
+        "title": "Miss Me Or Diss Me",
+        "catalogCount": 13
+      },
+      "alternateFullEditionLinks": [
+        {
+          "artist": "source-edition-4833b3c44a19fa",
+          "routeId": "eef239a62cd45b441c0c6",
+          "title": "MISS ME OR DISS ME",
+          "catalogCount": 13,
+          "source": "https://open.spotify.com/album/4JCq967rN8Lz3m00yWLu1l",
+          "sameEditionVerified": false,
+          "sourceRelation": "alternate-provider-catalogue"
+        }
+      ]
     },
     {
       "title": "2000won 1st Mini Album",

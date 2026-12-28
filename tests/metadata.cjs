@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('nod
 let inserted='';
 const c=vm.createContext({URL,fetch:()=>Promise.resolve({ok:false}),location:{pathname:'/trackline/artists/artist-ive.html'},window:{},document:{querySelector:()=>({querySelector:()=>({insertAdjacentHTML:(where,s)=>inserted=s})})}});
 for(const p of ['metadata-data.js','metadata.js'])vm.runInContext(fs.readFileSync(p,'utf8'),c);
-for(const v of ['官方粉丝名','DIVE','爱芙','应援棒花名','아이해봉','CC BY 3.0','../song.html?id=ive-all-night'])assert.ok(inserted.includes(v),v);
+for(const v of ['官方粉丝名','DIVE','爱芙','应援棒花名','아이해봉','../song.html?id=ive-all-night'])assert.ok(inserted.includes(v),v);
 const meta=c.window.TracklineMeta;
 assert.ok(meta.entity('song','3d3f94d9b5516b292fbc').includes('tuki.'));
 assert.ok(meta.entity('song','9e2d417c6503ab8a4929').includes('KARA'));
@@ -19,6 +19,8 @@ console.log('Passed: field provenance, original artist, title variants, artwork 
 const data=c.window.TracklineMetaData;
 const rejected=p=>p?.qualityExcluded===true||p?.nonOriginalDerivative===true||p?.clarityReview?.method==='visual-original'&&p.clarityReview.verdict==='unclear'&&Boolean(p.clarityReview.sha256)&&[p.localSha256,p.sha256].includes(p.clarityReview.sha256);
 assert.equal(inserted.includes('../assets/artist-photos/artist-ive.jpg'),!rejected(data.artists['artist-ive'].photo));
+assert.equal(data.artists['artist-ive'].photo.license,'CC BY 3.0');
+if(!rejected(data.artists['artist-ive'].photo))assert.ok(inserted.includes('CC BY 3.0'));
 for (const v of Object.values(data.artists)) for(const [key,value] of v.fields??[]) {
   if (key==='应援棒名称'||key==='应援棒花名') assert.ok(!/^(?:[A-Z0-9 ()-]*official (?:light ?stick|fanlight)|[^·]*官方应援棒)/i.test(value),value);
 }
@@ -62,7 +64,7 @@ assert.ok(!dupView.includes('<dt>母团</dt>'));assert.ok(dupView.includes('历�
 // Temporary mock gallery exceeds the former cap. Does not alter metadata-data.js.
 let openGallery='';
 const galleryCtx=vm.createContext({URL,fetch:()=>Promise.resolve({ok:false}),location:{pathname:'/trackline/artists/artist-fixture.html'},window:{},document:{querySelector:()=>({querySelector:()=>({insertAdjacentHTML:(_,html)=>openGallery=html})})}});
-const fixture=Array.from({length:17},(_,i)=>({...data.artists['artist-ive'].photo,localPath:'assets/artist-photos/artist-fixture-'+i+'.jpg',localSha256:'fixture-'+i,date:'2024-01-'+String(17-i).padStart(2,'0')}));
+const fixture=Array.from({length:17},(_,i)=>({...data.artists['artist-ive'].photo,localPath:'assets/artist-photos/artist-fixture-'+i+'.jpg',localSha256:'fixture-'+i,clarityReview:undefined,qualityExcluded:false,nonOriginalDerivative:false,date:'2024-01-'+String(17-i).padStart(2,'0')}));
 galleryCtx.window.TracklineMetaData={artists:{'artist-fixture':{photo:fixture[0],photos:[...fixture,...fixture.slice(0,2)]}}};
 vm.runInContext(fs.readFileSync('metadata.js','utf8'),galleryCtx);
 assert.ok(openGallery.includes('艺人照片 · 17 张'));
