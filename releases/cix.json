@@ -1706,7 +1706,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://music.apple.com/jp/song/1500557797",
-          "routeId": "te337f911b0d0be1ca496"
+          "routeId": "te337f911b0d0be1ca496",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://music.apple.com/jp/song/1500557797",
+            "note": "Apple Music 曲目编号、专辑编号、曲名、艺人及碟序曲序一致。按厂牌发行的语言版本标注，未判断逐句用语。"
+          }
         },
         {
           "title": "Revival (Instrumental)",
@@ -1779,7 +1787,15 @@
           "disc": 1,
           "number": 2,
           "url": "https://open.spotify.com/track/4IJix8mW39DhbdJZqsqOXB",
-          "routeId": "t8a9c37b2e2d4c2371e4f"
+          "routeId": "t8a9c37b2e2d4c2371e4f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/4IJix8mW39DhbdJZqsqOXB",
+            "note": "Spotify 官方录音页核对曲目编号、曲名及署名。按发行语言版本标注，不表示仅包含此语种。"
+          }
         },
         {
           "title": "All For You (Instrumental)",
@@ -1795,7 +1811,13 @@
           "disc": 1,
           "number": 4,
           "url": "https://open.spotify.com/track/2ctuwCLrqJvGfj7KmTFtOg",
-          "routeId": "t68054ed205486648e470"
+          "routeId": "t68054ed205486648e470",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2ctuwCLrqJvGfj7KmTFtOg",
+            "note": "Spotify 官方录音页核对曲目编号、曲名及署名。曲名明确标明伴奏。"
+          }
         }
       ],
       "editionNote": "Warner Music Japan正式通常B盘WPCL-13233，四曲；A盘收With you，B盘收Cinema日语版及相应伴奏；Spotify合集六曲的对应位置已核READY，不复制音频。",
