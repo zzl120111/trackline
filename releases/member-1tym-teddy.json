@@ -23,12 +23,29 @@
       "editionNote": "母版中标题明确TEDDY个人间奏；并非个人整张发行。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/20/a0/05/20a005c8-a93e-43c3-9132-f0bf6f888237/8806197904556.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/once-n-4-all/1336400079?uo=4",
-        "w": 600,
-        "h": 600,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/20/a0/05/20a005c8-a93e-43c3-9132-f0bf6f888237/8806197904556.jpg/1600x1600bb.jpg",
+        "w": 1400,
+        "h": 1400,
+        "localPath": "assets/release-covers/1tym-yg-aed11778da7ed6e4.jpg",
+        "localSha256": "aed11778da7ed6e4039ad215fa6b2eb13dfaf36cab79d19460235a3ed5de4609",
         "title": "Once N 4 All",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "editionSource": "https://music.apple.com/us/album/once-n-4-all/1336400079",
+        "credit": "YG Entertainment",
+        "license": "YG Entertainment · CC BY 2.0",
+        "licenseCode": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "permissionSource": "https://commons.wikimedia.org/wiki/Category:Album_covers_by_YG_Entertainment",
+        "permissionTicket": "2013102510001373",
+        "method": "发行平台归档图。核对 YG Entertainment 在授权日以前发行的唱片、版次编号、曲数、图案和原图尺寸。原文件未裁切。",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "aed11778da7ed6e4039ad215fa6b2eb13dfaf36cab79d19460235a3ed5de4609",
+          "verdict": "clear",
+          "checkedAt": "2026-12-29T18:11:01+08:00",
+          "reason": "原尺寸复核。绿黑底的横向纹理、上方字标及斜线边缘可分辨。"
+        }
       },
       "catalogCount": 13,
       "catalogCountSource": "https://music.apple.com/us/album/once-n-4-all/1336400079?uo=4",
@@ -39,6 +56,15 @@
         "title": "Once N 4 All",
         "source": "https://music.apple.com/us/album/once-n-4-all/1336400079",
         "catalogCount": 13
+      },
+      "previousCover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/20/a0/05/20a005c8-a93e-43c3-9132-f0bf6f888237/8806197904556.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/once-n-4-all/1336400079?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Once N 4 All",
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
       }
     },
     {
@@ -419,7 +445,36 @@
         "h": 600,
         "title": "Heartbreaker",
         "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
-      }
+      },
+      "coverVariants": [
+        {
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/G-Dragon_Heartbreaker_Reissue.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:G-Dragon_Heartbreaker_Reissue.jpg",
+          "credit": "YG Entertainment",
+          "license": "YG Entertainment · CC BY 2.0",
+          "licenseCode": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "localPath": "assets/release-covers/member-bigbang-g-dragon-commons-e55b6a445d63eb.jpg",
+          "w": 1197,
+          "h": 1198,
+          "sourceSha1": "2e8be37cf3253004a63e5f7dc8d1cec11242b3d6",
+          "localSha256": "e55b6a445d63eb2ab837c531793dcbf66a617f6fb40aa8578d6efca5ca6f2f20",
+          "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
+          "title": "Heartbreaker",
+          "editionSource": "https://music.apple.com/us/album/1337476494",
+          "versionEvidence": "https://commons.wikimedia.org/wiki/File:G-Dragon_Heartbreaker_Reissue.jpg",
+          "variantLabel": "再版 · 红衣人像",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "clear",
+            "sha256": "e55b6a445d63eb2ab837c531793dcbf66a617f6fb40aa8578d6efca5ca6f2f20",
+            "reason": "原图 100% 检查，插画细线、红衣轮廓及标题均可分辨。",
+            "checkedAt": "2026-12-29T13:10:41+08:00"
+          },
+          "strictHd": true
+        }
+      ]
     },
     {
       "title": "Shine A Light (Live)",

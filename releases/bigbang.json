@@ -4935,12 +4935,29 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/ba/3d/c1ba3d9e-fc05-75fa-a424-a8cb73b2ce26/2012_BIGBANG_Live_Concert_-_Alive_Tour_In_Seoul.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/2012-bigbang-live-concert-alive-tour-in-seoul/1346540789",
-        "w": 600,
-        "h": 600,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/ba/3d/c1ba3d9e-fc05-75fa-a424-a8cb73b2ce26/2012_BIGBANG_Live_Concert_-_Alive_Tour_In_Seoul.jpg/1600x1600bb.jpg",
+        "w": 1600,
+        "h": 1600,
+        "localPath": "assets/release-covers/bigbang-yg-e8bad45afd4b08c0.jpg",
+        "localSha256": "e8bad45afd4b08c04b701489bbbce7a53455e00f900bcc20ccd7b56e4fb5e6b4",
         "title": "2012 BIGBANG Live Concert: Alive Tour in Seoul",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "editionSource": "https://music.apple.com/us/album/2012-bigbang-live-concert-alive-tour-in-seoul/1346540789",
+        "credit": "YG Entertainment",
+        "license": "YG Entertainment · CC BY 2.0",
+        "licenseCode": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "permissionSource": "https://commons.wikimedia.org/wiki/Category:Album_covers_by_YG_Entertainment",
+        "permissionTicket": "2013102510001373",
+        "method": "发行平台归档图。核对 YG Entertainment 在授权日以前发行的唱片、版次编号、曲数、图案和原图尺寸。原文件未裁切。",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e8bad45afd4b08c04b701489bbbce7a53455e00f900bcc20ccd7b56e4fb5e6b4",
+          "verdict": "clear",
+          "checkedAt": "2026-12-29T18:11:01+08:00",
+          "reason": "原尺寸复核。蓝色多面体棱线及白色字标清晰。"
+        }
       },
       "routeId": "e3caa218b43399c1838a0",
       "catalogCount": 12,
@@ -4954,7 +4971,16 @@
           "h": 100,
           "title": "2012 BIGBANG Live Concert: Alive Tour in Seoul"
         }
-      ]
+      ],
+      "previousCover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/ba/3d/c1ba3d9e-fc05-75fa-a424-a8cb73b2ce26/2012_BIGBANG_Live_Concert_-_Alive_Tour_In_Seoul.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/2012-bigbang-live-concert-alive-tour-in-seoul/1346540789",
+        "w": 600,
+        "h": 600,
+        "title": "2012 BIGBANG Live Concert: Alive Tour in Seoul",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+      }
     },
     {
       "title": "2014 BIGBANG +α IN SEOUL (Live)",
