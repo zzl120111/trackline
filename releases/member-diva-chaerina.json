@@ -42,7 +42,17 @@
         "title": "1999 대한민국",
         "url": "https://image.bugsm.co.kr/album/images/1200/5/507.jpg",
         "w": 1200,
-        "h": 1149
+        "h": 1149,
+        "sha256": "3081b8991290e98519594d16e7823b7c1157065b70fb95a717b0de31558c864c",
+        "pixelSha256": "b55dd2c340d9c64532d5b852e441fb732080d0b16c8c70b83589e89cc0392630",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "3081b8991290e98519594d16e7823b7c1157065b70fb95a717b0de31558c864c",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "fullEditionLink": {
         "artist": "source-edition-514d885f939178",

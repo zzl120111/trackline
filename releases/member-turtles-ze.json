@@ -60,7 +60,17 @@
         "w": 600,
         "h": 600,
         "title": "I Love Christmas + Dance + Hiphop",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "1c116f6f50fff04b431e2f636952f84298985e6171802990d6283f795458447e",
+        "pixelSha256": "cbfde432db00bdd278b464096d3d764dd07f13793d045b4671e84650e0e2e08e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "1c116f6f50fff04b431e2f636952f84298985e6171802990d6283f795458447e",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1547425832",

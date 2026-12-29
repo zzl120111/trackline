@@ -1327,7 +1327,17 @@
         "w": 600,
         "h": 596,
         "title": "2nd Live Concert",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "5af6425a89d676b8b4bb44e4b01c7700b480861610f6ec846ac1294d7bdc1543",
+        "pixelSha256": "c6b791265701d631559460714d49e350053c2dfdadeeef76e1623f1087e4a34d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "5af6425a89d676b8b4bb44e4b01c7700b480861610f6ec846ac1294d7bdc1543",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "catalogCount": 23,
       "catalogCountSource": "https://music.apple.com/us/album/2nd-live-concert/1060522176?uo=4",
@@ -1367,7 +1377,17 @@
         "w": 600,
         "h": 535,
         "title": "First Mythology - 2001 1st LIVE CONCERT",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "043ea36b63172e98992d09db77236a4938449200447cff8aa54ccf3306afc29e",
+        "pixelSha256": "6018f0754b0a1e299704574379a5fd2343148dfbc02ef84d9c8af33c527b1218",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "043ea36b63172e98992d09db77236a4938449200447cff8aa54ccf3306afc29e",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "catalogCount": 25,
       "catalogCountSource": "https://music.apple.com/us/album/first-mythology-2001-1st-live-concert/1060519440?uo=4",

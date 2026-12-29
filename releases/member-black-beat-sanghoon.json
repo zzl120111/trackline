@@ -35,7 +35,17 @@
         "title": "2003 Summer Vacation In SMTown.com",
         "w": 1200,
         "h": 1200,
-        "note": "同版次经来源、日期、曲名/曲位核对的较清晰图源；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
+        "note": "同版次经来源、日期、曲名/曲位核对的较清晰图源；图片真实解码及同版来源核验，仅来源引用，非本地存档。",
+        "sha256": "38f3fa3f407dd93d13bfa034d252fca2940f416aeb33e75ccc3f7a678fc255bf",
+        "pixelSha256": "cd33fb3567a4d2b39d74ac0ece2fcda26ec06f2b6883607fbeec9ef32185ac16",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "38f3fa3f407dd93d13bfa034d252fca2940f416aeb33e75ccc3f7a678fc255bf",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "fullEditionLink": {
         "artist": "source-edition-bugs-31809",

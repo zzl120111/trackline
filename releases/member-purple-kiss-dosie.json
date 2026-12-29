@@ -105,7 +105,17 @@
         "w": 640,
         "h": 640,
         "title": "Hurts More Now",
-        "note": "精确发行ID原始封面实际解码；保留官方来源引用。"
+        "note": "精确发行ID原始封面实际解码；保留官方来源引用。",
+        "sha256": "493aba2663daf4e130e56d88c085f26b749e624cf4cef1dfbae2ccf9180afb96",
+        "pixelSha256": "af2f6d2d6723dabd58654f3e2c86015afbb0e926d625ef447fe4530d711cdf2d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "493aba2663daf4e130e56d88c085f26b749e624cf4cef1dfbae2ccf9180afb96",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     }
   ],

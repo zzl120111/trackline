@@ -277,7 +277,17 @@
         "source": "https://music.bugs.co.kr/album/31809",
         "w": 1200,
         "h": 1200,
-        "title": "2003 Summer Vacation In SMTown.com"
+        "title": "2003 Summer Vacation In SMTown.com",
+        "sha256": "38f3fa3f407dd93d13bfa034d252fca2940f416aeb33e75ccc3f7a678fc255bf",
+        "pixelSha256": "cd33fb3567a4d2b39d74ac0ece2fcda26ec06f2b6883607fbeec9ef32185ac16",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "38f3fa3f407dd93d13bfa034d252fca2940f416aeb33e75ccc3f7a678fc255bf",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "catalogCount": 18,
       "catalogCountSource": "https://music.bugs.co.kr/album/31809",
@@ -477,7 +487,17 @@
         "source": "https://music.bugs.co.kr/album/337866",
         "w": 1200,
         "h": 1200,
-        "title": "SM Best Album 3"
+        "title": "SM Best Album 3",
+        "sha256": "3d3fd34778f7b831ebb79eee7b3086431ab04e3eb59875a78f28d57617d159bb",
+        "pixelSha256": "ac8a54ceae99b851307708dacd6abbb0189887076fab4ab917d7ef7f12da6abc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "3d3fd34778f7b831ebb79eee7b3086431ab04e3eb59875a78f28d57617d159bb",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 89,
       "catalogCountSource": "https://music.bugs.co.kr/album/337866",

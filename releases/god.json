@@ -256,7 +256,17 @@
         "title": "Chapter 2",
         "w": 640,
         "h": 630,
-        "note": "Spotify同一发行ID官方oEmbed原封面；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
+        "note": "Spotify同一发行ID官方oEmbed原封面；图片真实解码及同版来源核验，仅来源引用，非本地存档。",
+        "sha256": "8bbbcf25bade331959d6600b409fbc1244c795958b7bf9027ef7e9455f9a0929",
+        "pixelSha256": "b27c1f0e8dcdecb05d354a4c5b0ca893b656298490baab6c92a4e0f66c4f582b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "8bbbcf25bade331959d6600b409fbc1244c795958b7bf9027ef7e9455f9a0929",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "catalogCount": 11,
       "catalogCountSource": "https://music.apple.com/us/album/chapter-2/1671478992?uo=4"
@@ -1648,7 +1658,17 @@
         "w": 640,
         "h": 640,
         "title": "The Lone Duckling",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "b928e1aa40f80004bb8d1fb8c2b513e185941bb34cfe2791649870057cb3e4e6",
+        "pixelSha256": "410a026b70479ce65de0f645be4805aceb6664865a96aec645f0fa877905d605",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "b928e1aa40f80004bb8d1fb8c2b513e185941bb34cfe2791649870057cb3e4e6",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/the-lone-duckling-single/1435064525"
@@ -1881,7 +1901,17 @@
         "w": 640,
         "h": 640,
         "title": "Thanks Edition 'Wind'",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "b6ff5215e1c40b8dfe3efa145fdaf3cec70f514cc733ccc581475b0a060947f2",
+        "pixelSha256": "c961382acca843f0eb5710e6e271659d40b7a21e7404bdcf03824dbfd58b5d83",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "b6ff5215e1c40b8dfe3efa145fdaf3cec70f514cc733ccc581475b0a060947f2",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/thanks-edition-wind-single/1467800151"
@@ -2041,7 +2071,17 @@
         "w": 640,
         "h": 640,
         "title": "god Single Album",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "93e212c1668e3cb0ec41c2e8cd2c995d3a64c9d86cb8a4d6c1476d080d28d62c",
+        "pixelSha256": "b77a69bf4a24ac98b2124e105463971ce8f83049b785ba7c936ff6bbe51e51d8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "93e212c1668e3cb0ec41c2e8cd2c995d3a64c9d86cb8a4d6c1476d080d28d62c",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/god-ep/1460213479"
@@ -2221,7 +2261,17 @@
         "w": 640,
         "h": 640,
         "title": "THEN & NOW",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "8eb1db128353f03d4f64c662c17aa992c0c0d78b5eab613f294c0b39aa2faf90",
+        "pixelSha256": "b5ef0bf156eb57951fe96ebc321b21223dca4722e6c0072010c091f259f74164",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "8eb1db128353f03d4f64c662c17aa992c0c0d78b5eab613f294c0b39aa2faf90",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "alternateSources": [
         "https://music.apple.com/us/album/then-now/1449128414"
@@ -2284,7 +2334,17 @@
         "w": 640,
         "h": 640,
         "title": "Do You Like Brahms? (Original Television Soundtrack) Pt. 2",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "65a6f8f60f453190479b4a3612cc22d500ebf31c365b704159ffdb4730b9c6a7",
+        "pixelSha256": "778f0a0b8bfa1c0a2c949b0fe27bfda8c16cf18bb903b8d6f6507b9dcf5a5205",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "65a6f8f60f453190479b4a3612cc22d500ebf31c365b704159ffdb4730b9c6a7",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "alternateSources": [
         "https://music.apple.com/us/album/do-you-like-brahms-original-television-soundtrack-pt/1811516291"

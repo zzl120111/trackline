@@ -50,7 +50,17 @@
         "w": 640,
         "h": 640,
         "title": "My Fair Lady (Original Television Soundtrack)",
-        "note": "精确Spotify发行ID对应官方原图，实际解码，发行题名一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应官方原图，实际解码，发行题名一致。浏览器展示引用。",
+        "sha256": "098777ac3683172351739dab8e557b33501f2991c5d9349dffcfbd0955a5dd97",
+        "pixelSha256": "12513b60c55ce0840b9817f8e2fd5a9f1bd46ee967185357a0d51c7c1a06cf38",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "098777ac3683172351739dab8e557b33501f2991c5d9349dffcfbd0955a5dd97",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "fullEditionLink": {
         "artist": "source-edition-47c4747b4837b1",

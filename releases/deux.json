@@ -1493,7 +1493,17 @@
         "w": 600,
         "h": 600,
         "title": "Forever",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "c1c8a3aa0e853f84f56f35751c5fc6209d7b7562c6d2267f33d2572fac318cfc",
+        "pixelSha256": "5520d51cb87f8031d918213674410b08df20cc77a4698a11a18206f30d71ad36",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "c1c8a3aa0e853f84f56f35751c5fc6209d7b7562c6d2267f33d2572fac318cfc",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "routeId": "e46f19390e2c09f5fbf29",
       "catalogCount": 27,

@@ -882,7 +882,16 @@
         "h": 600,
         "title": "2013 hot Summer Cool Music - EP",
         "sha256": "870a94bea6b6dc40bfb1a0adf6a692dbd515038a47551abd6fb111251748b343",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved",
+        "pixelSha256": "5f0f3f867e79dbc9f83b931935da7b99b473a4de61c94c3bbae8844c6d556547",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "870a94bea6b6dc40bfb1a0adf6a692dbd515038a47551abd6fb111251748b343",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {

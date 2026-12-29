@@ -54,7 +54,17 @@
         "w": 640,
         "h": 640,
         "title": "Just Starting…",
-        "note": "同版原封面经解码，合规展示引用（非本地图）"
+        "note": "同版原封面经解码，合规展示引用（非本地图）",
+        "sha256": "0fe786e8ed611ef44cad7cf661200b527f552fc98368abf922ef2ed8f895f9a6",
+        "pixelSha256": "3d92076b9466d257624021a09f8e1f3acc4e99bb8005249a0588519165d7491a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "0fe786e8ed611ef44cad7cf661200b527f552fc98368abf922ef2ed8f895f9a6",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "routeId": "e934534b338cd22e808c9",
       "fullEditionLink": {
@@ -124,6 +134,37 @@
         "note": "同一发行完整母版；仅列实际参与曲位。"
       },
       "routeId": "ee4ec8b086a82bcbba995"
+    },
+    {
+      "title": "New Story Part.4",
+      "date": "2012-07-06",
+      "type": "single",
+      "source": "https://music.bugs.co.kr/album/334380",
+      "typeSource": "https://music.bugs.co.kr/album/334380",
+      "full": false,
+      "catalogCount": 2,
+      "catalogCountSource": "https://music.bugs.co.kr/album/334380",
+      "credit": "Wu Yeon Seok",
+      "routeId": "ee04c98362faf01dd6cf6",
+      "editionNote": "已核原始发行母版中的个人明确演唱／合作曲位；仅展示实际个人参与，不等同完整母版或全部独立生涯。",
+      "identitySource": "https://music.bugs.co.kr/album/334380",
+      "fullEditionLink": {
+        "artist": "source-edition-e61201aff143c7",
+        "routeId": "e29bc1d3c393894f8b6a3",
+        "title": "New Story Part.4",
+        "source": "https://music.bugs.co.kr/album/334380",
+        "catalogCount": 2
+      },
+      "tracks": [
+        {
+          "title": "시간이 멈춘것 같아 (With 메간리)",
+          "credit": "우연석(Jason), 혁성",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.bugs.co.kr/track/2700969",
+          "routeId": "tb4f050da4004aa994970"
+        }
+      ]
     }
   ],
   "routeHistory": []

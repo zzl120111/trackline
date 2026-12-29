@@ -602,7 +602,17 @@
         "w": 600,
         "h": 599,
         "title": "Unforgettable - The 1st Live Concert Album",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "5a56a4dded16136be75bbb3d2c8d472fa3bce1de33d373798556ee12adf7a983",
+        "pixelSha256": "f23e6f84b4bcfe8358449a5723c85814cc6700bfdfb98d0dc20f8bad655ae1a7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "5a56a4dded16136be75bbb3d2c8d472fa3bce1de33d373798556ee12adf7a983",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "catalogCount": 22,
       "catalogCountSource": "https://music.apple.com/us/album/unforgettable-the-1st-live-concert-album/1060985291?uo=4",

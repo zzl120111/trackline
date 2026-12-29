@@ -42,7 +42,17 @@
         "w": 1200,
         "h": 1200,
         "title": "Sweet Lips",
-        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。"
+        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。",
+        "sha256": "6c4d8b0ccfdf6231a0c53d65622332b273022737d898b535b650ace78bc5d04d",
+        "pixelSha256": "bebb13aac79f1e8c72e8e346ac54dcb3845dd073ba129dd8bccc592bc6209052",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "6c4d8b0ccfdf6231a0c53d65622332b273022737d898b535b650ace78bc5d04d",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       }
     },
     {

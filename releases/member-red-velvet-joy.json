@@ -1150,7 +1150,17 @@
         "w": 640,
         "h": 640,
         "title": "Hello - Special Album",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "5b4f633e1a8b2b4f5eceb065fa5177310dd38df3caf9dd1edd81528eeb2abeec",
+        "pixelSha256": "420be87d20101a36db1759d78e7a1ea1d337d71f6daefaa5c6442432eb37b46a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "5b4f633e1a8b2b4f5eceb065fa5177310dd38df3caf9dd1edd81528eeb2abeec",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "routeId": "ec4a57059f73a87dcb964",
       "catalogCount": 6,

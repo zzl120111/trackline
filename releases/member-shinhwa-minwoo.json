@@ -768,7 +768,17 @@
         "w": 640,
         "h": 640,
         "title": "M+TEN",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。"
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。",
+        "sha256": "5307c5db8ba2a3a4e6913a3f04937c85576bda0ba2a3afc8755b1490280bd31b",
+        "pixelSha256": "b67af0b28827812b4d9525f4e0b2bb51a429d1d0b06820d2d1c40348852cb6fa",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "5307c5db8ba2a3a4e6913a3f04937c85576bda0ba2a3afc8755b1490280bd31b",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {
@@ -1024,7 +1034,17 @@
         "w": 640,
         "h": 640,
         "title": "If You..",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。"
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。",
+        "sha256": "155a1f65a16bc21f3b294c5c3587ae820e008c39f5176d1f337df61c15bb652e",
+        "pixelSha256": "e6c7347771090736bc104e429e5362fca7800621c08f820b2f3d509de82dc178",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "155a1f65a16bc21f3b294c5c3587ae820e008c39f5176d1f337df61c15bb652e",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       }
     },
     {
@@ -1110,7 +1130,17 @@
         "w": 600,
         "h": 535,
         "title": "First Mythology - 2001 1st LIVE CONCERT",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "043ea36b63172e98992d09db77236a4938449200447cff8aa54ccf3306afc29e",
+        "pixelSha256": "6018f0754b0a1e299704574379a5fd2343148dfbc02ef84d9c8af33c527b1218",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "043ea36b63172e98992d09db77236a4938449200447cff8aa54ccf3306afc29e",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "catalogCount": 25,
       "catalogCountSource": "https://music.apple.com/us/album/first-mythology-2001-1st-live-concert/1060519440?uo=4",
@@ -1524,6 +1554,38 @@
       "intro": "神话成员 M 个人2026年单曲。",
       "introSource": "https://news.sbs.co.kr/news/endPagePrintPopup.do?news_id=N1008503989",
       "routeId": "e29366c03a910a907ff2d"
+    },
+    {
+      "title": "논스톱 5 (MBC 시트콤)",
+      "date": "2005-09-23",
+      "type": "ost",
+      "source": "https://music.bugs.co.kr/album/9500216",
+      "catalogCount": 17,
+      "catalogCountSource": "https://music.bugs.co.kr/album/9500216",
+      "full": false,
+      "typeSource": "https://music.bugs.co.kr/album/9500216",
+      "credit": "Lee Min Woo (M) & GERAGIDA",
+      "routeId": "e4766035f3213a85ddb33",
+      "editionNote": "已核原始发行母版中的个人明确演唱／合作曲位；仅展示实际个人参与，不等同完整母版或全部独立生涯。",
+      "identitySource": "https://music.bugs.co.kr/album/9500216",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-9500216",
+        "routeId": "e3c2523e18955877e4383",
+        "title": "논스톱 5 (MBC 시트콤)",
+        "source": "https://music.bugs.co.kr/album/9500216",
+        "catalogCount": 17
+      },
+      "tracks": [
+        {
+          "title": "Un-Touch-Able (논스톱 5)",
+          "credit": "이민우 (M)",
+          "disc": 1,
+          "number": 8,
+          "url": "https://music.bugs.co.kr/track/9502427",
+          "sourceAvailability": "Bugs标注无播放权；仅收录公开曲目资料",
+          "routeId": "t8b852f0a4288f7ca7dfa"
+        }
+      ]
     }
   ],
   "routeHistory": []

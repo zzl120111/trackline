@@ -552,7 +552,17 @@
         "w": 600,
         "h": 600,
         "title": "G",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "c4e8396ca1cc9b0e7960cf23d2fdf4d5eab8a25e5717778d37dbaf2f68f215ef",
+        "pixelSha256": "ed6800ace2fef6aacdc9d34ea8f091c89378bcb0039cfe868bb31380a69f6012",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "c4e8396ca1cc9b0e7960cf23d2fdf4d5eab8a25e5717778d37dbaf2f68f215ef",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 7,
       "catalogCountSource": "https://open.spotify.com/album/3uDj5SmjNoIf1iETA9tu08",
@@ -946,7 +956,17 @@
         "title": "Drunken Tiger X: Rebirth of Tiger Jk",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "4ebc975bc7849699584c8f02a6d4ae988a003c3f6ac7548cd469cc4c36a71e31",
+        "pixelSha256": "c57b5ee6ed768c2e5ba3ffada80c64c712c76259b1b1bfe50d75d2709d507347",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "4ebc975bc7849699584c8f02a6d4ae988a003c3f6ac7548cd469cc4c36a71e31",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {

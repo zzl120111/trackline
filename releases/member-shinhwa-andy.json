@@ -330,7 +330,17 @@
         "w": 600,
         "h": 596,
         "title": "2nd Live Concert",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "5af6425a89d676b8b4bb44e4b01c7700b480861610f6ec846ac1294d7bdc1543",
+        "pixelSha256": "c6b791265701d631559460714d49e350053c2dfdadeeef76e1623f1087e4a34d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "5af6425a89d676b8b4bb44e4b01c7700b480861610f6ec846ac1294d7bdc1543",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "catalogCount": 23,
       "catalogCountSource": "https://music.apple.com/us/album/2nd-live-concert/1060522176?uo=4",
@@ -380,7 +390,17 @@
         "w": 600,
         "h": 535,
         "title": "First Mythology - 2001 1st LIVE CONCERT",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "043ea36b63172e98992d09db77236a4938449200447cff8aa54ccf3306afc29e",
+        "pixelSha256": "6018f0754b0a1e299704574379a5fd2343148dfbc02ef84d9c8af33c527b1218",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "043ea36b63172e98992d09db77236a4938449200447cff8aa54ccf3306afc29e",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "catalogCount": 25,
       "catalogCountSource": "https://music.apple.com/us/album/first-mythology-2001-1st-live-concert/1060519440?uo=4",
@@ -567,7 +587,17 @@
         "w": 640,
         "h": 640,
         "title": "엉뚱한 상상",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。"
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。",
+        "sha256": "23777fc2910ebd87cc12d72744cc087dd666368a104c73695ffe0a1beded61ba",
+        "pixelSha256": "916dc4bcda291d05800eb7cb62dbb434e696eaf80e9958d80dff13827bd44be4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "23777fc2910ebd87cc12d72744cc087dd666368a104c73695ffe0a1beded61ba",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {
@@ -960,7 +990,17 @@
         "w": 640,
         "h": 640,
         "title": "사랑 하나 (네게 배운 말...)",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。"
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。",
+        "sha256": "2804892b175315207105184fecc30e421d08badce1764af478c49613d6ce0797",
+        "pixelSha256": "36d7f0bfe02ab8df04dcea8a30846f9ff837617635b9287c63da7257f9c6aa93",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "2804892b175315207105184fecc30e421d08badce1764af478c49613d6ce0797",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       }
     },
     {
@@ -1014,7 +1054,17 @@
         "w": 640,
         "h": 640,
         "title": "You And Me (feat. Rockhyun, Minwoo)",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。"
+        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。",
+        "sha256": "e7df97be77a62789cad33b18883605dcc772b468585a6c0aafc79809de4349aa",
+        "pixelSha256": "96d381f36616f9d91e0eee9b3e099ae1159a72c8904690eaab27e8da19fd33b6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "e7df97be77a62789cad33b18883605dcc772b468585a6c0aafc79809de4349aa",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {

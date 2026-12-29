@@ -109,7 +109,17 @@
         "w": 640,
         "h": 640,
         "title": "Get Up",
-        "note": "精确发行ID原始封面实际解码；保留官方来源引用。"
+        "note": "精确发行ID原始封面实际解码；保留官方来源引用。",
+        "sha256": "64ad23dadef0e88790085c85ca078078ab2f26aca7a4409f5385bc1f453a8c0f",
+        "pixelSha256": "54d6edb3370bd89f3c6fbde2496a6c458222d9abdfb007cdd0f483debf5c8027",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "64ad23dadef0e88790085c85ca078078ab2f26aca7a4409f5385bc1f453a8c0f",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     }
   ],

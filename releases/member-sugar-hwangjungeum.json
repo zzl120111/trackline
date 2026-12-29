@@ -69,7 +69,17 @@
         "title": "우리 결혼했어요 (김용준 With 황정음)",
         "w": 640,
         "h": 620,
-        "note": "同版次经来源、日期、曲名/曲位核对的较清晰图源；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
+        "note": "同版次经来源、日期、曲名/曲位核对的较清晰图源；图片真实解码及同版来源核验，仅来源引用，非本地存档。",
+        "sha256": "4ed44cc822063190b45b56dc31978f2adaa44e455208912e55e692e7fadb2cce",
+        "pixelSha256": "bf809d0301ec444a12556f165c2ed416fe82e4dfa6cd1a1f61fa42dbcb950612",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "4ed44cc822063190b45b56dc31978f2adaa44e455208912e55e692e7fadb2cce",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {
@@ -109,7 +119,17 @@
         "title": "N-Time",
         "w": 640,
         "h": 640,
-        "note": "Spotify同版发售日期、署名及全部曲序已核；官网图像实测尺寸，仅来源引用。"
+        "note": "Spotify同版发售日期、署名及全部曲序已核；官网图像实测尺寸，仅来源引用。",
+        "sha256": "973fe6317c9c543dd0c77c357c5f18d25b046cbe185cb6a9e310a9bbdc6ae03f",
+        "pixelSha256": "4d84b8cd94d9aa3022d80448988e9098bb541fd2b6b0f918f4a50f5c8d784e13",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "973fe6317c9c543dd0c77c357c5f18d25b046cbe185cb6a9e310a9bbdc6ae03f",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       }
     },
     {

@@ -1255,7 +1255,17 @@
         "title": "Blue Note",
         "w": 640,
         "h": 640,
-        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。平台日期表记差异保留原刊期，封面身份按同一精确发行及全录音ID判定。 此Spotify数字版日期 2000-05-30；现资料历史日期 2000-05-31，本图仅对应数字版，非声称为原实体封面。"
+        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。平台日期表记差异保留原刊期，封面身份按同一精确发行及全录音ID判定。 此Spotify数字版日期 2000-05-30；现资料历史日期 2000-05-31，本图仅对应数字版，非声称为原实体封面。",
+        "sha256": "3dc0a41ddaec869271c27fe265671b74e922f14536bdc8dec0027cc401eba9c5",
+        "pixelSha256": "c5225a2f44ea0a4df4fe6e2c28cd5d43ddfa16921e940b9eacb859bc93870cb2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "3dc0a41ddaec869271c27fe265671b74e922f14536bdc8dec0027cc401eba9c5",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "catalogCount": 12,
       "catalogCountSource": "https://open.spotify.com/album/3ui4GnonuPReeNKPYGRKMD"
@@ -1831,7 +1841,17 @@
         "w": 640,
         "h": 640,
         "title": "ALL FOR YOU",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "5b104df665cd4de2b1f74fa08f3a6d6a801eac06bf2dbe720d9d22fc9634e66d",
+        "pixelSha256": "592bfe0c9afe9224425e571b480f06004aae90fa023bf3106277de1abfe164ce",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "5b104df665cd4de2b1f74fa08f3a6d6a801eac06bf2dbe720d9d22fc9634e66d",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "alternateSources": [
         "https://music.apple.com/us/album/all-for-you/1495944224"

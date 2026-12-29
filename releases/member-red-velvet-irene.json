@@ -31,7 +31,17 @@
         "w": 640,
         "h": 640,
         "title": "The Only (feat. IRENE of Red Velvet)",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。",
+        "sha256": "ba3a4d59e34bda69481e4f64a4be950cbedb8a307f16d6e49f92bc87f0d566ad",
+        "pixelSha256": "4f02393abb352dfbf9d776e52bdd5c213ae785e855d3593c62944cbee6792ee6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "ba3a4d59e34bda69481e4f64a4be950cbedb8a307f16d6e49f92bc87f0d566ad",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {
@@ -335,11 +345,87 @@
         "w": 640,
         "h": 640,
         "title": "Biggest Fan - The 1st Album",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "b655b892537f5633ce184550da4279e72064dfb4464bd226838effe9056bcd15",
+        "pixelSha256": "c7d65ae7dc735666ec6bc7a4f2f3e2642470b52508b87a82e23066a7e4761805",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "b655b892537f5633ce184550da4279e72064dfb4464bd226838effe9056bcd15",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "routeId": "e38a275d602c00f7dda54",
       "catalogCount": 10,
       "catalogCountSource": "https://music.bugs.co.kr/album/4144290"
+    },
+    {
+      "title": "Monster - The 1st Mini Album",
+      "date": "2020-07-06",
+      "source": "https://open.spotify.com/album/4DFheSBXhfewjz7SSe4Kyc",
+      "type": "ep",
+      "typeSource": "https://open.spotify.com/album/4DFheSBXhfewjz7SSe4Kyc",
+      "full": false,
+      "catalogCount": 5,
+      "catalogCountSource": "https://open.spotify.com/album/4DFheSBXhfewjz7SSe4Kyc",
+      "coverNote": "完整母版音轨已核，原封面待确认。",
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "credit": "IRENE",
+      "routeId": "ea5b9240053a6c394ef47",
+      "editionNote": "已核原始发行母版中的个人明确演唱／合作曲位；仅展示实际个人参与，不等同完整母版或全部独立生涯。",
+      "identitySource": "https://open.spotify.com/album/4DFheSBXhfewjz7SSe4Kyc",
+      "fullEditionLink": {
+        "artist": "source-edition-6ea3e2b7b086fe",
+        "routeId": "ec58873620cec81c8293c",
+        "title": "Monster - The 1st Mini Album",
+        "source": "https://open.spotify.com/album/4DFheSBXhfewjz7SSe4Kyc",
+        "catalogCount": 5
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f919108974e4213d86b83805",
+        "source": "https://open.spotify.com/album/4DFheSBXhfewjz7SSe4Kyc",
+        "w": 640,
+        "h": 640,
+        "title": "Monster - The 1st Mini Album",
+        "note": "同Spotify发行页面直接提供的Artwork，已真实解码。浏览器展示引用。"
+      },
+      "tracks": [
+        {
+          "title": "Monster",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/6c1QaQHdDhtFMfUkhueuXK",
+          "routeId": "t4b2939a360b176c9b69c"
+        },
+        {
+          "title": "Diamond",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/41vPeGMYDN84rC9FSv4BTl",
+          "routeId": "t95f31306fe10bcee51e6"
+        },
+        {
+          "title": "Feel Good",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/59yaVNyPDsHYGnsDTJSH67",
+          "routeId": "te892508bb76bd4ee421e"
+        },
+        {
+          "title": "Jelly",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/6mu2cymBOKqnp4QP0966fW",
+          "routeId": "tcbbbf1399aae16612dc5"
+        }
+      ]
     }
   ],
   "routeHistory": []

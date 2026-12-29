@@ -369,7 +369,17 @@
         "title": "Season's Greetings",
         "w": 640,
         "h": 640,
-        "note": "独立Spotify官方原版：同发行日期及曲数、逐曲位名称别名/罗马字或相同曲名核对，保留既有第三方版次来源；高清封面原图实解码，浏览器展示引用（非本地图）。"
+        "note": "独立Spotify官方原版：同发行日期及曲数、逐曲位名称别名/罗马字或相同曲名核对，保留既有第三方版次来源；高清封面原图实解码，浏览器展示引用（非本地图）。",
+        "sha256": "d830637b8f58a0cbe2c8d30c59fd4da9f87ce566679d0d70c5e3cddb2a8423f2",
+        "pixelSha256": "c56ddafd46692edebb58ec095371e3fca131cac345cabfd573178ce1742de009",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "d830637b8f58a0cbe2c8d30c59fd4da9f87ce566679d0d70c5e3cddb2a8423f2",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       }
     },
     {
@@ -1987,7 +1997,17 @@
         "title": "20세기",
         "w": 640,
         "h": 640,
-        "note": "独立Spotify官方原版：同发行日期及曲数、逐曲位名称别名/罗马字或相同曲名核对，保留既有第三方版次来源；高清封面原图实解码，浏览器展示引用（非本地图）。"
+        "note": "独立Spotify官方原版：同发行日期及曲数、逐曲位名称别名/罗马字或相同曲名核对，保留既有第三方版次来源；高清封面原图实解码，浏览器展示引用（非本地图）。",
+        "sha256": "becfbbf432f938b06c8cb5f0973a178df50a114b4f5b9fe0e23da13ad9ece7ea",
+        "pixelSha256": "c584ef2a2fbf359dd6dc897af3bedeeb8154480f79ecc24a6b6f504dec8fd3ed",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "becfbbf432f938b06c8cb5f0973a178df50a114b4f5b9fe0e23da13ad9ece7ea",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {
@@ -2097,7 +2117,17 @@
         "provider": "Spotify",
         "title": "통화중",
         "w": 640,
-        "h": 640
+        "h": 640,
+        "sha256": "c132f2535db0bfebde2ab5eb4744593b58941b8b2cd2c4df530317e829f0b083",
+        "pixelSha256": "ae134f0811eb33e09e27327644c5a8006d1a5c8f85f1a9cdc70c067ac35797dc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "c132f2535db0bfebde2ab5eb4744593b58941b8b2cd2c4df530317e829f0b083",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "routeId": "e36e46646c9f399e3fed2",
       "alternateSources": [

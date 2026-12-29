@@ -129,7 +129,17 @@
         "title": "BamBiNun",
         "w": 640,
         "h": 640,
-        "note": "Spotify同一发行ID官方oEmbed原封面；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
+        "note": "Spotify同一发行ID官方oEmbed原封面；图片真实解码及同版来源核验，仅来源引用，非本地存档。",
+        "sha256": "87791462f23b6e44d47994779ce7235098543dc2fc252be140b092f568c0f93a",
+        "pixelSha256": "d1eb58adddcc8307415245f09913096b2b58fc1b54be34eeb3e60ce98f15fda7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "87791462f23b6e44d47994779ce7235098543dc2fc252be140b092f568c0f93a",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     }
   ],

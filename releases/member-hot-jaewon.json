@@ -386,7 +386,17 @@
         "w": 640,
         "h": 640,
         "title": "ONCE AGAIN",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "note": "精确发行ID对应原图实际解码；保留来源引用。",
+        "sha256": "aabfb80ced5f4a7e1284287342474706d9e51a783a29124decbd1d35988451f5",
+        "pixelSha256": "2ee4e7e7d437bb082b64c2787749dd26867f63c722705d56bc1c21b279d6ff96",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "aabfb80ced5f4a7e1284287342474706d9e51a783a29124decbd1d35988451f5",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {

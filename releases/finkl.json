@@ -637,7 +637,17 @@
         "w": 640,
         "h": 640,
         "title": "Special",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "69c1e89751042d91ae53b76c0c5e38d2248214fab6f739161a9511a440e1113b",
+        "pixelSha256": "3ae47f45768f2d159f5669f0034710c98507a53e3108d6fcea7301ae9726e76d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "69c1e89751042d91ae53b76c0c5e38d2248214fab6f739161a9511a440e1113b",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "alternateSources": [
         "https://music.apple.com/us/album/special/1456219039"

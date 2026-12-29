@@ -101,7 +101,17 @@
         "w": 640,
         "h": 640,
         "title": "콩닥콩닥",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "229c08ebd7ce23257b4e4f9a638bb7a29bb304c12d756dc8b592a6da7ea0826e",
+        "pixelSha256": "289767291f385ace73d90099f58c496353f0c8bbe684be08219ecc9e49b76cd6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "229c08ebd7ce23257b4e4f9a638bb7a29bb304c12d756dc8b592a6da7ea0826e",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       }
     },
     {
@@ -152,7 +162,17 @@
         "title": "콩닥콩닥 (2023 Version)",
         "w": 640,
         "h": 640,
-        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。"
+        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。",
+        "sha256": "fbb489978ff08a91f6ca358b475df839e0514c8e2f201f8eef7db23c16a75220",
+        "pixelSha256": "71375aa29d2198912caa2d89a5c0666a3b5b785236d3c06c8ff3636107c25e2a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "fbb489978ff08a91f6ca358b475df839e0514c8e2f201f8eef7db23c16a75220",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {

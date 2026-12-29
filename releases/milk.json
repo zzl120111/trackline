@@ -31,7 +31,17 @@
         "source": "https://music.bugs.co.kr/album/8000388",
         "w": 1200,
         "h": 1200,
-        "title": "Winter Vacation In SMTown.com - Angel Eyes"
+        "title": "Winter Vacation In SMTown.com - Angel Eyes",
+        "sha256": "49fe4e57005423d082c265838e7c644cf672ad591c25c429387ba3ca875b8b76",
+        "pixelSha256": "eef1a8ece49e18dc9a4a529f4c3b60fdb0a80079cabdd5ab39338ec53496c281",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台图直接解码，原像素细节检查发现主体轮廓或字体像素化、软糊或原图质感不能达到清晰显示要求；保留原数据，停止当前低清前台展示。",
+          "sha256": "49fe4e57005423d082c265838e7c644cf672ad591c25c429387ba3ca875b8b76",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": false
       },
       "routeId": "e3e54cbb79f6fdaa04c45",
       "catalogCount": 16,
@@ -330,7 +340,17 @@
         "source": "https://music.bugs.co.kr/album/337866",
         "w": 1200,
         "h": 1200,
-        "title": "SM Best Album 3"
+        "title": "SM Best Album 3",
+        "sha256": "3d3fd34778f7b831ebb79eee7b3086431ab04e3eb59875a78f28d57617d159bb",
+        "pixelSha256": "ac8a54ceae99b851307708dacd6abbb0189887076fab4ab917d7ef7f12da6abc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "3d3fd34778f7b831ebb79eee7b3086431ab04e3eb59875a78f28d57617d159bb",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "routeId": "e275e1fdf7a59948c4378",
       "catalogCount": 89,

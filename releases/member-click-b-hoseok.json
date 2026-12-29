@@ -631,7 +631,17 @@
         "w": 600,
         "h": 600,
         "title": "봄이었나봐, 그때",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "e976d8f2e241d3e8928ccd16a05b4969a5b14afcd19ddab7ac199a9a5908b982",
+        "pixelSha256": "0251572f98c2022b4c703d94a2c54907ad27b11e65682c0155fc29f5f47457e9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。",
+          "sha256": "e976d8f2e241d3e8928ccd16a05b4969a5b14afcd19ddab7ac199a9a5908b982",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/%EB%B4%84%EC%9D%B4%EC%97%88%EB%82%98%EB%B4%90-%EA%B7%B8%EB%95%8C-single/1266257461?uo=4"
