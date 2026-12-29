@@ -472,8 +472,17 @@
         "source": "https://open.spotify.com/album/5rhnjVYLfFU2JswAqPW0WC",
         "w": 640,
         "h": 640,
-        "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "NOISE"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "title": "NOISE",
+        "sha256": "a67b40669e9a820258c1f59fc4a8387f250fe4a02381ea8a5513383d45cc030e",
+        "pixelSha256": "8c3eef1e307695391a1e41bc6f2ebabaae3b6d1fb189101d57f9f91627f95105",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "a67b40669e9a820258c1f59fc4a8387f250fe4a02381ea8a5513383d45cc030e",
+          "checkedAt": "2026-12-30"
+        }
       },
       "routeId": "e98f207ccd6de474d892f"
     }

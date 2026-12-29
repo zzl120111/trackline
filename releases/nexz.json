@@ -1256,7 +1256,15 @@
         "w": 640,
         "h": 640,
         "sha256": "f85c74dd4d193e81701dc04bd78a04abc41a632971eacdacf97e4bcf7e68a75e",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "8c67c80c8cd67552b1fa8186333e332453d1be302eb2fa846ab2fa8b1485074a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "f85c74dd4d193e81701dc04bd78a04abc41a632971eacdacf97e4bcf7e68a75e",
+          "checkedAt": "2026-12-30"
+        }
       },
       "rights": {
         "name": "℗ 2026 JYP Entertainment",

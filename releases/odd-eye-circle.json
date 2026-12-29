@@ -60,7 +60,16 @@
         "w": 640,
         "h": 640,
         "title": "Mix & Match",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "7725adbc5182aeb6eb1f806a362c479fd02419779e3a2ed4506a13bece3615e9",
+        "pixelSha256": "a94433be5ed5cff779c803626cee53a0e016b8151ac2e2b0c827e1ec5e989852",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "7725adbc5182aeb6eb1f806a362c479fd02419779e3a2ed4506a13bece3615e9",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/101aQcx5iWqw7vjO9Djmdf",

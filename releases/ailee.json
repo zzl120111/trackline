@@ -951,7 +951,16 @@
         "w": 640,
         "h": 640,
         "title": "Magazine",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "02e2e72671b2fad93ed21fa618b0a18840fd9caf4040331ef0f4321d8be46279",
+        "pixelSha256": "22721702331090baa2fd38e6b44cda56ef72e3e93a9dc4ce0614a67e91965ac0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "02e2e72671b2fad93ed21fa618b0a18840fd9caf4040331ef0f4321d8be46279",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
