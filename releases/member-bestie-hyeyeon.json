@@ -1394,7 +1394,15 @@
         "w": 640,
         "h": 640,
         "title": "Queen of Diva 3 Preliminary Round – Witch Hunt, Part 2",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。"
+        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。",
+        "sha256": "739f0ca2434abe3f7fd92cead712a1b403a667db99a14095005f7cbad34ef54b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "739f0ca2434abe3f7fd92cead712a1b403a667db99a14095005f7cbad34ef54b",
+          "checkedAt": "2026-12-29"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-5d5dd41a79ff00",
@@ -1646,7 +1654,14 @@
         "sha256": "9556026376c6e6cd39984932001e8839b22c72039b88aa7b5a56a306dbfdf783",
         "title": "MISS TROT2 Death match PART1",
         "variantLabel": "Spotify 正式数字版",
-        "note": "平台发行ID已存在；正式发行名称、发行日期 2021-01-15、总曲数 14 一致；实解码 640×640。只使用平台封面链接。"
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2021-01-15、总曲数 14 一致；实解码 640×640。只使用平台封面链接。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "立体文字转角锋利；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "9556026376c6e6cd39984932001e8839b22c72039b88aa7b5a56a306dbfdf783",
+          "checkedAt": "2026-12-29"
+        }
       }
     }
   ],

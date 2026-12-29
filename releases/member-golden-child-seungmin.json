@@ -34,7 +34,18 @@
         "w": 600,
         "h": 600,
         "title": "Golden Child 1st Album [Re-boot]",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "b8d4c1c8d126984faefe31def7606f8a8e35d0d8e417599f334efab7b727fc4e",
+        "pixelSha256": "219121254dd262271d4ffbd3ba4a891f7f940e257cc958fd6901bfde3ea24093",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+          "sha256": "b8d4c1c8d126984faefe31def7606f8a8e35d0d8e417599f334efab7b727fc4e",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 12,
       "catalogCountSource": "https://music.apple.com/us/album/golden-child-1st-album-re-boot/1488300042?uo=4",
@@ -178,7 +189,17 @@
         "w": 600,
         "h": 600,
         "title": "Golden Child 2nd Album Repackage [DDARA]",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "d5db623590f5782333167f45cdb37f88eb6eec62d4c1e2b9d6fe56e7c4238074",
+        "pixelSha256": "9a6750bdfe705e8d884b720bccddbbb2b7ca38010ee248934be83182dddb662f",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘",
+          "sha256": "d5db623590f5782333167f45cdb37f88eb6eec62d4c1e2b9d6fe56e7c4238074",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 13,
       "catalogCountSource": "https://music.apple.com/us/album/golden-child-2nd-album-repackage-ddara/1588024852?uo=4",
@@ -241,7 +262,17 @@
         "source": "https://music.apple.com/us/album/best-mistake-2-original-television-soundtrack-single/1579736094?uo=4",
         "w": 600,
         "h": 600,
-        "title": "Best Mistake 2 (Original Television Soundtrack) - Single"
+        "title": "Best Mistake 2 (Original Television Soundtrack) - Single",
+        "sha256": "a506b29799eed80190dd6a683b1873cf1744c3351a07b6f9da2edec74af1b77d",
+        "pixelSha256": "de755cc2637d633c2160d9bb3dcb4db2579ae0d873dbc59fd1df47ff6f6e20e4",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘",
+          "sha256": "a506b29799eed80190dd6a683b1873cf1744c3351a07b6f9da2edec74af1b77d",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/best-mistake-2-original-television-soundtrack-single/1579736094?uo=4"

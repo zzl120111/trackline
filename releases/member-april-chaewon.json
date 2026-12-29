@@ -441,7 +441,15 @@
         "w": 640,
         "h": 640,
         "title": "Forever & Forever",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。"
+        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。",
+        "sha256": "5e8ec83f9f7f9bfb458d0b21a0bf0480c885091945e58cee7fb6a8941e8b7bfa",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台640像素，但原像素局部主体或轮廓模糊，不达到严格清晰要求；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "5e8ec83f9f7f9bfb458d0b21a0bf0480c885091945e58cee7fb6a8941e8b7bfa",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {

@@ -390,7 +390,15 @@
         "w": 640,
         "h": 640,
         "title": "Monster - The 1st Mini Album",
-        "note": "同Spotify发行页面直接提供的Artwork，已真实解码。浏览器展示引用。"
+        "note": "同Spotify发行页面直接提供的Artwork，已真实解码。浏览器展示引用。",
+        "sha256": "5c03bdb5449ebe44255963bd44c4883354d35390dbcfb7acf1bb2d4c58fabd17",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5c03bdb5449ebe44255963bd44c4883354d35390dbcfb7acf1bb2d4c58fabd17",
+          "verdict": "clear",
+          "reason": "实际解码原图，逐张观察完整画面与中心原像素1:1截面；人物、服饰、物体轮廓及原图局部纹理可辨，无明显扩大插值或整体模糊。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "checkedAt": "2026-12-29T04:18:00+08:00"
+        }
       },
       "tracks": [
         {
@@ -426,6 +434,246 @@
           "routeId": "tcbbbf1399aae16612dc5"
         }
       ]
+    },
+    {
+      "title": "TILT - The 2nd Mini Album",
+      "date": "2025-05-26",
+      "type": "ep",
+      "credit": "Red Velvet - IRENE & SEULGI",
+      "source": "https://open.spotify.com/album/706xdC5SJBOk85HoJSFJeq",
+      "typeSource": "https://music.bugs.co.kr/album/4120260",
+      "catalogCount": 6,
+      "catalogCountSource": "https://open.spotify.com/album/706xdC5SJBOk85HoJSFJeq",
+      "full": false,
+      "tracks": [
+        {
+          "title": "TILT",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/1etiDVN61JMXErlRMia2oR",
+          "routeId": "t65a9adf98b8695d9f9a5",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4120260"
+          },
+          "genre": "R&B与电子流行舞曲",
+          "genreSource": "https://music.bugs.co.kr/album/4120260",
+          "participationSource": "https://music.bugs.co.kr/album/4120260"
+        },
+        {
+          "title": "What's Your Problem?",
+          "credit": "Red Velvet - IRENE & SEULGI, JULIE",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/1XxFQxfrLSdcXfPnSULjZ2",
+          "routeId": "t17de5eb0eb38ad6c76ed",
+          "intro": "成员以从容唱腔回应外界评价，KISS OF LIFE成员JULIE参与说唱。",
+          "introSource": "https://music.bugs.co.kr/album/4120260",
+          "participationSource": "https://music.bugs.co.kr/album/4120260"
+        },
+        {
+          "title": "Irresistible",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/5JlhaMnTzUXqeSreaJtbwQ",
+          "routeId": "t3995222c283c5ac97c92",
+          "genre": "R&B流行舞曲",
+          "genreSource": "https://music.bugs.co.kr/album/4120260",
+          "participationSource": "https://music.bugs.co.kr/album/4120260"
+        },
+        {
+          "title": "Girl Next Door",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/7jG9ZbkvHVu4VqgvdwPz1f",
+          "routeId": "t1949742258542faa50b7",
+          "participationSource": "https://music.bugs.co.kr/album/4120260"
+        },
+        {
+          "title": "Trampoline",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/1tIAnSnnD3gpQ3fTu1cX70",
+          "routeId": "tdd02ace3909186d9410b",
+          "participationSource": "https://music.bugs.co.kr/album/4120260"
+        },
+        {
+          "title": "Heaven",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 6,
+          "url": "https://open.spotify.com/track/5NQpRUfFQh3jB0guBAkYWu",
+          "routeId": "t3d62fde69570c864487e",
+          "participationSource": "https://music.bugs.co.kr/album/4120260"
+        }
+      ],
+      "routeId": "e4e1dba910be96f6c111b",
+      "additionalSource": "https://music.bugs.co.kr/album/4120260",
+      "intro": "两人第二张迷你专辑，围绕不受既定平衡限制的关系与共同成长，设置六首不同风格歌曲。",
+      "introSource": "https://music.bugs.co.kr/album/4120260",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2735503eeb8dc15639de719dd03",
+        "source": "https://open.spotify.com/album/706xdC5SJBOk85HoJSFJeq",
+        "title": "TILT - The 2nd Mini Album",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify 官方发行同ID、版名、音频曲数及已有每曲Track ID 核实。引用授权平台封面。",
+        "sha256": "e729269ceca09e9d61c47f65cf0d88368d6ab8b0c9850af21eb87f7a3af91a19",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e729269ceca09e9d61c47f65cf0d88368d6ab8b0c9850af21eb87f7a3af91a19",
+          "verdict": "clear",
+          "reason": "完整封面及中心1:1原像素截面共同实审，图形与文字边缘、服饰或场景实际纹理可辨；无明显软糊插值。设计本身柔光、颗粒及抽象渐变不作清晰度降级。",
+          "checkedAt": "2026-12-29T04:21:00+08:00"
+        }
+      },
+      "editionNote": "该成员为该发行列明的实际演唱参与者；仅收录来源可证明的参与曲位，母版保留完整曲序。非个人完整发行。",
+      "identitySource": "https://music.bugs.co.kr/album/4120260",
+      "fullEditionLink": {
+        "artist": "red-velvet-irene-seulgi",
+        "routeId": "edf815e44877c56e02605",
+        "title": "TILT - The 2nd Mini Album",
+        "source": "https://open.spotify.com/album/706xdC5SJBOk85HoJSFJeq",
+        "catalogCount": 6
+      }
+    },
+    {
+      "title": "Cheetah",
+      "date": "2026-09-14",
+      "type": "ep",
+      "credit": "Red Velvet - IRENE & SEULGI",
+      "source": "https://open.spotify.com/album/79QCLzy3lALy8GU6GO2OcW",
+      "typeSource": "https://music.bugs.co.kr/album/4154939",
+      "catalogCount": 5,
+      "catalogCountSource": "https://open.spotify.com/album/79QCLzy3lALy8GU6GO2OcW",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Cheetah",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0WMhpKFwel1RuR4wF7wuHa",
+          "routeId": "t646e320f76c13f796b4c",
+          "trackRole": {
+            "code": "title",
+            "source": "https://music.bugs.co.kr/album/4154939"
+          },
+          "participationSource": "https://music.bugs.co.kr/album/4154939"
+        },
+        {
+          "title": "Fall 4 U",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/17QYkIHNaVpzUJs1vGaFw0",
+          "routeId": "t6fd78f9dfd8543095d71",
+          "participationSource": "https://music.bugs.co.kr/album/4154939"
+        },
+        {
+          "title": "Love Anxiety",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/5CQ9lSfkFurZ9ftmg838ZI",
+          "routeId": "t7540051af934670599a6",
+          "participationSource": "https://music.bugs.co.kr/album/4154939"
+        },
+        {
+          "title": "Wave",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 4,
+          "url": "https://open.spotify.com/track/3mpHysJ77dWsl7v1gv6QNu",
+          "routeId": "t74d2c4993deb95a26adf",
+          "participationSource": "https://music.bugs.co.kr/album/4154939"
+        },
+        {
+          "title": "Free",
+          "credit": "Red Velvet - IRENE & SEULGI",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/1IfjXmNlgNYFrTU9CTeHWD",
+          "routeId": "tfdd24498ea3739a6c5ad",
+          "participationSource": "https://music.bugs.co.kr/album/4154939"
+        }
+      ],
+      "routeId": "ef88ad121da3507c07401",
+      "additionalSource": "https://music.bugs.co.kr/album/4154939",
+      "intro": "分队首张日本原创迷你专辑，五首作品从轻快主打延伸到成熟R&B表达，并配合日本巡演。",
+      "introSource": "https://music.bugs.co.kr/album/4154939",
+      "editionNote": "该成员为该发行列明的实际演唱参与者；仅收录来源可证明的参与曲位，母版保留完整曲序。非个人完整发行。",
+      "identitySource": "https://music.bugs.co.kr/album/4154939",
+      "fullEditionLink": {
+        "artist": "red-velvet-irene-seulgi",
+        "routeId": "e3ca6bf9f7e5f8a77381d",
+        "title": "Cheetah",
+        "source": "https://open.spotify.com/album/79QCLzy3lALy8GU6GO2OcW",
+        "catalogCount": 5
+      }
+    },
+    {
+      "title": "iScreaM Vol.3 : Naughty Remix",
+      "date": "2020-07-31",
+      "type": "remix",
+      "credit": "Red Velvet - IRENE & SEULGI, Demicat",
+      "source": "https://open.spotify.com/album/5LU3bwPyZz69FfMR7e71SU",
+      "typeSource": "https://music.bugs.co.kr/album/20341172",
+      "catalogCount": 1,
+      "catalogCountSource": "https://open.spotify.com/album/5LU3bwPyZz69FfMR7e71SU",
+      "full": false,
+      "tracks": [
+        {
+          "title": "Naughty - Demicat Remix",
+          "credit": "Red Velvet - IRENE & SEULGI, Demicat",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/45g8e6lIciCHoaEDNbY7nA",
+          "routeId": "tc8c0c59334a23c73336c",
+          "genre": "Nu-disco、Bass Music、Breakbeat、Jersey Club",
+          "genreSource": "https://music.bugs.co.kr/album/20341172",
+          "trackRole": {
+            "code": "remix",
+            "source": "https://music.bugs.co.kr/album/20341172"
+          },
+          "participationSource": "https://music.bugs.co.kr/album/20341172"
+        }
+      ],
+      "routeId": "eb0fd98db0dbff9905112",
+      "additionalSource": "https://music.bugs.co.kr/album/20341172",
+      "intro": "SM旗下ScreaM Records的第三个混音企划，DJ Demicat以Nu-disco、Bass Music、Breakbeat及Jersey Club节奏重构原曲。",
+      "introSource": "https://music.bugs.co.kr/album/20341172",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2730c356e34acbf8318b5a0a124",
+        "source": "https://open.spotify.com/album/5LU3bwPyZz69FfMR7e71SU",
+        "title": "iScreaM Vol.3 : Naughty Remix",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify 官方发行同ID、版名、音频曲数及已有每曲Track ID 核实。引用授权平台封面。",
+        "sha256": "419c4a0c19c122fe6fc1b7a67c2458e8748ef008035c9943891287f7158711cb",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "419c4a0c19c122fe6fc1b7a67c2458e8748ef008035c9943891287f7158711cb",
+          "verdict": "clear",
+          "reason": "完整封面及中心1:1原像素截面共同实审，图形与文字边缘、服饰或场景实际纹理可辨；无明显软糊插值。设计本身柔光、颗粒及抽象渐变不作清晰度降级。",
+          "checkedAt": "2026-12-29T04:21:00+08:00"
+        }
+      },
+      "editionNote": "该成员为该发行列明的实际演唱参与者；仅收录来源可证明的参与曲位，母版保留完整曲序。非个人完整发行。",
+      "identitySource": "https://music.bugs.co.kr/album/20341172",
+      "fullEditionLink": {
+        "artist": "red-velvet-irene-seulgi",
+        "routeId": "e04b6b41bb9f6edd2c07a",
+        "title": "iScreaM Vol.3 : Naughty Remix",
+        "source": "https://open.spotify.com/album/5LU3bwPyZz69FfMR7e71SU",
+        "catalogCount": 1
+      }
     }
   ],
   "routeHistory": []

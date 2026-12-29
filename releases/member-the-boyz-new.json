@@ -153,7 +153,18 @@
         "w": 640,
         "h": 640,
         "title": "A Business Proposal OST",
-        "note": "Spotify原始封面，实际解码640×640；合法来源展示引用，非本地图库。"
+        "note": "Spotify原始封面，实际解码640×640；合法来源展示引用，非本地图库。",
+        "sha256": "1a940cf399f861dcc576c5bc90f3abeb7a74c9336b2cafbe2d98cfa3c0f63592",
+        "pixelSha256": "4fa8baa64b24019522f98c8c477141fab7d05e26618af9e01a51a3a6d811a143",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+          "sha256": "1a940cf399f861dcc576c5bc90f3abeb7a74c9336b2cafbe2d98cfa3c0f63592",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     },
     {

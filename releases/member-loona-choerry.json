@@ -38,7 +38,18 @@
         "w": 640,
         "h": 640,
         "title": "Choerry",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "32071a70a4007b6fbcdf3b028689e2a9106bf1bc7dbff8e01b7d4301a8725575",
+        "pixelSha256": "9d5625f65d11b51c1b54936540cfdcb708b7fb4127cf810f5a32221a6f8d0289",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+          "sha256": "32071a70a4007b6fbcdf3b028689e2a9106bf1bc7dbff8e01b7d4301a8725575",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -160,7 +171,17 @@
         "w": 640,
         "h": 640,
         "title": "Yum-Yum",
-        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。",
+        "sha256": "babccb9c8497635ac1c1e8e1733bb36190e84dc592a9106f8e06f7c4f6b2e19f",
+        "pixelSha256": "5f619cd622010d480bbb8c82617ff5cac4ff2cfed97dbc46eb12f116c6b11d2b",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘",
+          "sha256": "babccb9c8497635ac1c1e8e1733bb36190e84dc592a9106f8e06f7c4f6b2e19f",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -217,7 +238,17 @@
         "w": 640,
         "h": 640,
         "title": "Yummy-Yummy",
-        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。",
+        "sha256": "78de1e02a20729e93a355619d1c01108f161a2081f1e6d1954b410a045d15f83",
+        "pixelSha256": "ecbfad00ad0a6de5aed1a8df3a048fa9a535e7718d3a3656995f28b9e43d5080",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘",
+          "sha256": "78de1e02a20729e93a355619d1c01108f161a2081f1e6d1954b410a045d15f83",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {

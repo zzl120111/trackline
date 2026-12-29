@@ -244,7 +244,18 @@
         "w": 600,
         "h": 600,
         "title": "Timeless",
-        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。",
+        "sha256": "ad556d2c54083f332df3ded536d5944ab5b7059aa50c59a22cbe946184ab9eb6",
+        "pixelSha256": "30b6ff66a817cfa13a5cad18633cdb0119edd649994027a68ed53ef9cdfce730",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+          "sha256": "ad556d2c54083f332df3ded536d5944ab5b7059aa50c59a22cbe946184ab9eb6",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "fullEditionLink": {
         "artist": "nct-u",

@@ -51,7 +51,18 @@
         "w": 640,
         "h": 640,
         "title": "DokGoBin is Updating (Original Web Drama Soundtrack, Pt.1)",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。",
+        "sha256": "85aa8e5dd6d94cf579d25ed136efba00af0b381b6c429ec137365a009c12bba5",
+        "pixelSha256": "ab7c0ba6451d17400d51b5f301f8a8837d3cceab2c6cb74ed3c85ac0a0e20471",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+          "sha256": "85aa8e5dd6d94cf579d25ed136efba00af0b381b6c429ec137365a009c12bba5",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -618,7 +629,17 @@
         "w": 640,
         "h": 640,
         "title": "Watcha Original <DOUBLE TROUBLE> EPISODE.1 Black Swan",
-        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。"
+        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。",
+        "sha256": "2a1d37885b17689e57a0f7626f787aa061c62dac4dc3253cdc925ea81795355d",
+        "pixelSha256": "a55382adc0e88cb936e872147ddef281e9edfdd8d9f3615b5e456c098d4d2462",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘",
+          "sha256": "2a1d37885b17689e57a0f7626f787aa061c62dac4dc3253cdc925ea81795355d",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {

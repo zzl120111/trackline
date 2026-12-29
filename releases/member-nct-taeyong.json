@@ -1296,7 +1296,15 @@
         "w": 600,
         "h": 600,
         "title": "New Chapter #2 : The Truth of Love - 15th Anniversary Special Album",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "1f2d53b5efe41782e72a50bca079692033d37b2d776451f8f13a019d0440a596",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "黑字字形与摄影构图清楚；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "1f2d53b5efe41782e72a50bca079692033d37b2d776451f8f13a019d0440a596",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/new-chapter-2-the-truth-of-love-15th-anniversary/1447653739?uo=4",
@@ -1355,7 +1363,15 @@
         "w": 640,
         "h": 640,
         "title": "Eyes On You - The 4th Album",
-        "note": "精确Spotify发行ID对应官方原图，实际解码，发行题名一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应官方原图，实际解码，发行题名一致。浏览器展示引用。",
+        "sha256": "65ddcfa95f4101b38ce43b16a90216a51a59feff93aaee8a6823e9878f6e7d9d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "65ddcfa95f4101b38ce43b16a90216a51a59feff93aaee8a6823e9878f6e7d9d",
+          "checkedAt": "2026-12-29"
+        }
       },
       "identitySource": "https://open.spotify.com/album/4CFsmLIXA8NRSmcV4eyDcc",
       "participationSource": "https://open.spotify.com/album/4CFsmLIXA8NRSmcV4eyDcc",

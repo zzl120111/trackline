@@ -410,7 +410,15 @@
         "w": 640,
         "h": 640,
         "title": "Sing For You (Original Television Soundtrack)",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。"
+        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。",
+        "sha256": "7909f9ce3f3abacbd5ff1f225d6a0520ce6c0101a6a85337179d55c594e0fe01",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "7909f9ce3f3abacbd5ff1f225d6a0520ce6c0101a6a85337179d55c594e0fe01",
+          "checkedAt": "2026-12-29"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-d7fa8ab58a15f2",
@@ -699,7 +707,17 @@
         "w": 640,
         "h": 640,
         "title": "Watcha Original <DOUBLE TROUBLE> EPISODE.1 Black Swan",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。"
+        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。",
+        "sha256": "2a1d37885b17689e57a0f7626f787aa061c62dac4dc3253cdc925ea81795355d",
+        "pixelSha256": "a55382adc0e88cb936e872147ddef281e9edfdd8d9f3615b5e456c098d4d2462",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘",
+          "sha256": "2a1d37885b17689e57a0f7626f787aa061c62dac4dc3253cdc925ea81795355d",
+          "checkedAt": "2026-12-29"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-ed9d64ceafd2d4",

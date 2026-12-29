@@ -554,7 +554,17 @@
         "w": 640,
         "h": 640,
         "title": "Stage of the 70`s",
-        "note": "精确发行ID原始封面实际解码；保留官方来源引用。"
+        "note": "精确发行ID原始封面实际解码；保留官方来源引用。",
+        "sha256": "ab02bb9ea8217459172a65a4722bc1eed328bf38a10a9b89e98bf3c0efc315a7",
+        "pixelSha256": "70c8279e58d143c7e67041ce16ac410b4ed26fcc9800d1dd23f61fd30106cd8d",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘",
+          "sha256": "ab02bb9ea8217459172a65a4722bc1eed328bf38a10a9b89e98bf3c0efc315a7",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -1080,7 +1090,17 @@
         "w": 600,
         "h": 600,
         "title": "Full Moon - EP",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "8f482e11a12e0b5a78c8fb94543bef53a3650d50c36af825194f79111e2b0c71",
+        "pixelSha256": "c00be4c840fcdc0b00d123d979d304f28879a29eeda9c8fc5b467b158d2975f8",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘",
+          "sha256": "8f482e11a12e0b5a78c8fb94543bef53a3650d50c36af825194f79111e2b0c71",
+          "checkedAt": "2026-12-29"
+        }
       },
       "routeId": "e679267cde4e5efc4d01e",
       "catalogCount": 6,
@@ -4412,7 +4432,15 @@
         "w": 640,
         "h": 640,
         "title": "Sweet Stranger and Me (Original Soundtrack)",
-        "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。"
+        "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。",
+        "sha256": "3352e89c9cb156872d355f036aeb775e3fcc59e668411c473c831845fdbd8fb2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "3352e89c9cb156872d355f036aeb775e3fcc59e668411c473c831845fdbd8fb2",
+          "checkedAt": "2026-12-29"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-6ffba38fb45058",

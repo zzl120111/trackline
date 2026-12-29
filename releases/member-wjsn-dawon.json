@@ -141,7 +141,17 @@
         "w": 600,
         "h": 600,
         "title": "아이돌보컬리그-걸스피릿 EPISODE 04 - Single",
-        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。",
+        "sha256": "03640ccb114c895882a6f848043caf1589d763f7e7728040baf4c816916fd144",
+        "pixelSha256": "c3e2fd9ddafd574c1c1a83c81249dbffb59408ea5b3eb8e89e1dff601a78f678",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘",
+          "sha256": "03640ccb114c895882a6f848043caf1589d763f7e7728040baf4c816916fd144",
+          "checkedAt": "2026-12-29"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1267758783",
@@ -247,7 +257,15 @@
         "w": 640,
         "h": 640,
         "title": "Sweet Stranger and Me (Original Soundtrack)",
-        "note": "Spotify原始封面，实际解码640×640；合法来源展示引用，非本地图库。"
+        "note": "Spotify原始封面，实际解码640×640；合法来源展示引用，非本地图库。",
+        "sha256": "3352e89c9cb156872d355f036aeb775e3fcc59e668411c473c831845fdbd8fb2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "3352e89c9cb156872d355f036aeb775e3fcc59e668411c473c831845fdbd8fb2",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {

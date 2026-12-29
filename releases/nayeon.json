@@ -79,7 +79,15 @@
         "w": 600,
         "h": 600,
         "title": "투유 프로젝트 슈가맨, Pt. 11 - 당돌한 여자",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "c537986fd5c7f6a1e4cae5a8912cef64860827c1ec4c288b7ef8d23e2021135d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "画框文字和人物服饰细节清楚；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "c537986fd5c7f6a1e4cae5a8912cef64860827c1ec4c288b7ef8d23e2021135d",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -110,7 +118,15 @@
         "w": 640,
         "h": 640,
         "title": "ALL OUT",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "d5f7d71ae5a129374fbb2f256512e10ec62c71ffeb284f352cf80c9422845cc3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "服装纹理和字形锐利；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "d5f7d71ae5a129374fbb2f256512e10ec62c71ffeb284f352cf80c9422845cc3",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/26IdRjba8f8DNa7c0FwfQb",
@@ -929,7 +945,15 @@
         "w": 600,
         "h": 600,
         "title": "<THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE",
-        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。"
+        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。",
+        "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "小字与人物原像素明显软化；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 26,
       "catalogCountSource": "https://music.apple.com/us/album/this-is-for-world-tour-finale-in-seoul-live/6812503580",
@@ -1076,6 +1100,46 @@
           "reason": "人物面部、袖口小花图形、裤子纹理和树皮细节可辨",
           "checkedAt": "2026-12-28T16:25:00+08:00"
         }
+      }
+    },
+    {
+      "title": "Formula of Love: O+T=<3（首发实体CD版）",
+      "date": "2021-11-12",
+      "type": "album",
+      "credit": "TWICE",
+      "source": "https://www.udiscovermusic.com/news/twice-formula-of-love-album-release/",
+      "typeSource": "https://www.udiscovermusic.com/news/twice-formula-of-love-album-release/",
+      "full": false,
+      "catalogCount": 15,
+      "catalogCountSource": "https://www.udiscovermusic.com/news/twice-formula-of-love-album-release/",
+      "editionNote": "该成员为该发行列明的实际演唱参与者；仅收录来源可证明的参与曲位，母版保留完整曲序。非个人完整发行。",
+      "tracks": [
+        {
+          "title": "HELLO",
+          "credit": "NAYEON, MOMO, CHAEYOUNG",
+          "disc": 1,
+          "number": 12,
+          "url": "https://www.udiscovermusic.com/news/twice-formula-of-love-album-release/",
+          "alternateSources": [
+            "https://music.apple.com/us/song/1591510035"
+          ],
+          "intro": "娜琏、MOMO、彩瑛三人合作的分队曲。",
+          "introSource": "https://www.udiscovermusic.com/news/twice-formula-of-love-album-release/",
+          "routeId": "t10262d83d8a101714fca",
+          "participationSource": "https://www.udiscovermusic.com/news/twice-formula-of-love-album-release/"
+        }
+      ],
+      "intro": "第三张正规专辑以爱情方程式为概念，包含三首正式小分队合作曲及献给粉丝的CANDY。",
+      "introSource": "https://www.udiscovermusic.com/news/twice-formula-of-love-album-release/",
+      "additionalSource": "https://twice.jype.com/discography/oj4hhlps",
+      "routeId": "e8839c32fb82d1fed2899",
+      "identitySource": "https://www.udiscovermusic.com/news/twice-formula-of-love-album-release/",
+      "fullEditionLink": {
+        "artist": "twice",
+        "routeId": "ec767e146cbbe710ecb3d",
+        "title": "Formula of Love: O+T=<3（首发实体CD版）",
+        "source": "https://www.udiscovermusic.com/news/twice-formula-of-love-album-release/",
+        "catalogCount": 15
       }
     }
   ],
