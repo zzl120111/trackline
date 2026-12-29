@@ -642,7 +642,15 @@
         "w": 600,
         "h": 600,
         "title": "Shine A Light (Live)",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "369b76d67ae6c9097d13b86e5ecd912cb9587d964048d48bac4eb90b94d51365",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "369b76d67ae6c9097d13b86e5ecd912cb9587d964048d48bac4eb90b94d51365",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "routeId": "eb3b17415bfdcd7c2583a",
       "catalogCount": 21,
@@ -2168,7 +2176,15 @@
         "title": "BIGBANG JAPAN DOME TOUR 2013~2014",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "9a68bde759c0afb6a9c3ee4c61931e1508cd4a1412fafdf582a78035c527eaa8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9a68bde759c0afb6a9c3ee4c61931e1508cd4a1412fafdf582a78035c527eaa8",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       },
       "alternateFullEditionEvidence": {
         "artist": "bigbang",
@@ -2501,11 +2517,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，22 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/68/94/16/68941663-f6f2-940e-89ec-43f1f139d3a5/AVBY-58591.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/68/94/16/68941663-f6f2-940e-89ec-43f1f139d3a5/AVBY-58591.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1339563137",
-        "w": 100,
-        "h": 100,
-        "title": "G-DRAGON 2017 WORLD TOUR <ACT III, M.O.T.T.E> IN JAPAN (Live)"
+        "w": 600,
+        "h": 600,
+        "title": "G-DRAGON 2017 WORLD TOUR <ACT III, M.O.T.T.E> IN JAPAN (Live)",
+        "sha256": "28a55aa62edbdf300945be7e9d71a9df2e0b7058091252244eb17b3416aa2a73",
+        "note": "；同Apple发行图标识原生大图替换，已核原始图像细节；原引用：https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/68/94/16/68941663-f6f2-940e-89ec-43f1f139d3a5/AVBY-58591.jpg/100x100bb.jpg",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "28a55aa62edbdf300945be7e9d71a9df2e0b7058091252244eb17b3416aa2a73",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "routeId": "e41c62cc551bddf88e41c",
       "catalogCount": 22,
@@ -2764,7 +2789,15 @@
         "w": 600,
         "h": 600,
         "title": "BIGBANG JAPAN DOME TOUR 2014~2015 \"X\"",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。",
+        "sha256": "35ccb35c39e99510c662c1ea40ff2854ff608f3ebb5e1f908153fe730725f9e4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "35ccb35c39e99510c662c1ea40ff2854ff608f3ebb5e1f908153fe730725f9e4",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "full": false,
       "tracks": [
@@ -2889,7 +2922,15 @@
         "w": 600,
         "h": 600,
         "title": "BIGBANG ALIVE TOUR 2012 IN JAPAN SPECIAL FINAL IN DOME -TOKYO DOME 2012.12.05-",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。",
+        "sha256": "333b95cd746639947da8d3763b5ac020fc9c0618c414b3855cd36ae83a430cc0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "333b95cd746639947da8d3763b5ac020fc9c0618c414b3855cd36ae83a430cc0",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "full": false,
       "tracks": [
@@ -3111,7 +3152,15 @@
         "w": 600,
         "h": 600,
         "title": "2015 BIGBANG WORLD TOUR [MADE] IN SEOUL",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "7e32a003946444a6dd419bb895ccc650feecf32972a95036daec53d539bb66de",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7e32a003946444a6dd419bb895ccc650feecf32972a95036daec53d539bb66de",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2016 AVEX MUSIC CREATIVE INC.",

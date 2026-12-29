@@ -700,7 +700,14 @@
         "sha256": "546f868744761fcbb6af7cacc4a4786fa5fc15d937a3e0d95e961059e4c3748e",
         "title": "Block B THE BEST",
         "variantLabel": "Spotify 正式数字版",
-        "note": "平台发行ID已存在；正式发行名称、发行日期 2018-06-20、总曲数 20 一致；实解码 640×575。只使用平台封面链接。"
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2018-06-20、总曲数 20 一致；实解码 640×575。只使用平台封面链接。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "546f868744761fcbb6af7cacc4a4786fa5fc15d937a3e0d95e961059e4c3748e",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       }
     },
     {

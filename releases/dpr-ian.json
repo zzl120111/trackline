@@ -108,10 +108,19 @@
       "cover": {
         "provider": "Spotify",
         "source": "https://open.spotify.com/album/1qpS7W0whJPG7b8PlhSgGw",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0235028642fcc7d80a4e96f31b",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27335028642fcc7d80a4e96f31b",
         "title": "DPR ARCHIVES",
-        "w": 300,
-        "h": 300
+        "w": 640,
+        "h": 640,
+        "sha256": "261e0c6088697afdbb3a4e7881bda2896049804bdf2c2e4ef90feff21a7d2c58",
+        "note": "；同Spotify封面标识原生大图替换，已核原始图像细节；原引用：https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0235028642fcc7d80a4e96f31b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "261e0c6088697afdbb3a4e7881bda2896049804bdf2c2e4ef90feff21a7d2c58",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       },
       "routeId": "e8ac07ff09d0f3ac9eb19",
       "catalogCount": 11,

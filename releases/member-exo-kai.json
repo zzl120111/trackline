@@ -434,7 +434,15 @@
         "w": 640,
         "h": 640,
         "title": "2022 Winter SMTOWN : SMCU PALACE",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "97bd5ae6b51a3432ab3a275b2674de035340bc27d69b4bb12b29905e1afb88b7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "建筑插图窗棂、装饰线及标题的小字清楚。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "97bd5ae6b51a3432ab3a275b2674de035340bc27d69b4bb12b29905e1afb88b7",
+          "checkedAt": "2026-12-29"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-faa1a19752e858",
@@ -847,7 +855,24 @@
         "source": "https://music.apple.com/us/album/i-know-the-1st-album/1848086035",
         "catalogCount": 10
       },
-      "routeId": "eef058048d35702383953"
+      "routeId": "eef058048d35702383953",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/i-know-the-1st-album/1848086035",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/bc/89/efbc8945-e7f4-dc5a-ad43-a795d58ccc70/888735953996.png/600x600bb.jpg",
+        "title": "I-KNOW - The 1st Album",
+        "w": 600,
+        "h": 600,
+        "sha256": "cc30a382ae91221fece553e0b520bda9790022830d21e8617c034f05f963c8cc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "多图拼贴边缘、器物细节和印刷点阵可辨。；同原平台发行ID、标题、日期、母版曲数完全一致的既有图证，共享原始图片SHA。",
+          "sha256": "cc30a382ae91221fece553e0b520bda9790022830d21e8617c034f05f963c8cc",
+          "checkedAt": "2026-12-28"
+        },
+        "note": "Apple官方固定发行ID日期2025-11-05、总曲数10、完整曲序一致；多图拼贴边缘、器物细节和印刷点阵可辨。；平台源公开显示链接，未复制版权图到库。"
+      }
     }
   ],
   "routeHistory": []

@@ -103,7 +103,15 @@
         "w": 640,
         "h": 640,
         "title": "庚心",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "0ad973fe9fea13876f42222a694be3fb5290fde54d4331e2aef5ffc0e3fc7837",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0ad973fe9fea13876f42222a694be3fb5290fde54d4331e2aef5ffc0e3fc7837",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       }
     },
     {
@@ -207,7 +215,15 @@
         "title": "寒更",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "5ce8ce5219d9fdd856b7bb68031c1d8619784b0b8ff97aaae9286e3d89fafbd2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5ce8ce5219d9fdd856b7bb68031c1d8619784b0b8ff97aaae9286e3d89fafbd2",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       }
     },
     {

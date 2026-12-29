@@ -392,7 +392,15 @@
         "w": 600,
         "h": 600,
         "title": "2021 Now N New - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "edb3818dacac864965da015e24488bb9ff6cf9cbe61db59827eae96fadf37429",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "edb3818dacac864965da015e24488bb9ff6cf9cbe61db59827eae96fadf37429",
+          "verdict": "clear",
+          "reason": "亲自核看实际原图完整画面和中心1:1像素细节；足够辨别图形边缘、实际文字、服饰或设计材质，无明显软糊插值。原设计渐变、颗粒或柔光不作清晰度推断。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
       },
       "routeId": "e5c742f53b2da53a087f9",
       "fullEditionLink": {
@@ -443,7 +451,15 @@
         "source": "https://music.apple.com/us/album/1893529282",
         "w": 600,
         "h": 600,
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "5545a1299e7737ac02f798802fc83efb78b83b6907ceedde3172833055405b45",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5545a1299e7737ac02f798802fc83efb78b83b6907ceedde3172833055405b45",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       }
     },
     {

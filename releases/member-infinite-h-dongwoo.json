@@ -237,6 +237,104 @@
         "h": 600,
         "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
       }
+    },
+    {
+      "title": "Season 2",
+      "date": "2014-05-21",
+      "type": "album",
+      "credit": "INFINITE",
+      "source": "https://open.spotify.com/album/3L1VzNr0EvblM4IXKOBVf1",
+      "typeSource": "https://music.bugs.co.kr/album/431084",
+      "full": false,
+      "additionalSource": "https://music.bugs.co.kr/album/431084",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731b3abfcc57911b3bfebcae8b",
+        "source": "https://open.spotify.com/album/3L1VzNr0EvblM4IXKOBVf1",
+        "w": 640,
+        "h": 640,
+        "title": "Season 2",
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unknown",
+          "reason": "原生纵版短边不足590，需更大规格，不按高清计。",
+          "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
+          "checkedAt": "2026-12-29"
+        }
+      },
+      "catalogCount": 13,
+      "catalogCountSource": "https://music.apple.com/us/album/season-2/1476385551?uo=4",
+      "catalogCountNote": "Apple美国区准确CollectionID，逐曲位置/标题一致。",
+      "routeId": "e0f06ac090bbb3a9562e5",
+      "tracks": [
+        {
+          "title": "Alone (Infinite H)",
+          "credit": "INFINITE H",
+          "disc": 1,
+          "number": 7,
+          "url": "https://open.spotify.com/track/4j5UCHPtGEGKjUrP1boJTg",
+          "routeId": "t24f81961de944e1d91f6",
+          "trackSource": "https://open.spotify.com/album/3L1VzNr0EvblM4IXKOBVf1",
+          "creditSource": "https://music.bugs.co.kr/album/431084"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "infinite",
+        "routeId": "e30a65285f2ca9b3b6cdb",
+        "title": "Season 2",
+        "catalogCount": 13,
+        "source": "https://open.spotify.com/album/3L1VzNr0EvblM4IXKOBVf1"
+      },
+      "identitySource": "https://music.bugs.co.kr/album/467071",
+      "editionNote": "母版正式曲目注明Infinite H限定分队演唱（H：Dongwoo、Hoya；F：Sungyeol、L、Sungjong）。此成员视图仅收录其一首分队演唱，不将母团全版或重新包装发行计为个人独立发行；曲位出处：https://music.bugs.co.kr/album/431084；分队名单出处：https://music.bugs.co.kr/album/467071"
+    },
+    {
+      "title": "Be Back",
+      "date": "2014-07-22",
+      "type": "album",
+      "credit": "INFINITE",
+      "source": "https://music.apple.com/us/album/be-back/1476387699",
+      "typeSource": "https://music.apple.com/us/album/be-back/1476387699",
+      "full": false,
+      "rights": {
+        "name": "℗ 2014 에스엠컬처앤콘텐츠레이블울림(SM Culture & Contents Label Woollim),under license to Kakao M Corp.",
+        "source": "https://music.apple.com/us/album/be-back/1476387699"
+      },
+      "catalogCount": 15,
+      "catalogCountSource": "https://music.apple.com/us/album/be-back/1476387699",
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/86/28/6d/86286dc3-ce3a-548e-5360-f7a889a16a24/cover-_2.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/be-back/1476387699",
+        "w": 600,
+        "h": 600,
+        "title": "Be Back",
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+      },
+      "routeId": "eb59cca6e8fe164901a67",
+      "tracks": [
+        {
+          "title": "Alone (Infinite H)",
+          "credit": "INFINITE",
+          "url": "https://music.apple.com/us/song/1476387808",
+          "disc": 1,
+          "number": 9,
+          "trackId": 1476387808,
+          "routeId": "t84b9473fca77db97e286",
+          "creditSource": "https://music.bugs.co.kr/album/441187"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "infinite",
+        "routeId": "e6d66b925904f29432402",
+        "title": "Be Back",
+        "catalogCount": 15,
+        "source": "https://music.apple.com/us/album/be-back/1476387699"
+      },
+      "identitySource": "https://music.bugs.co.kr/album/467071",
+      "editionNote": "母版正式曲目注明Infinite H限定分队演唱（H：Dongwoo、Hoya；F：Sungyeol、L、Sungjong）。此成员视图仅收录其一首分队演唱，不将母团全版或重新包装发行计为个人独立发行；曲位出处：https://music.bugs.co.kr/album/441187；分队名单出处：https://music.bugs.co.kr/album/467071"
     }
   ],
   "routeHistory": []

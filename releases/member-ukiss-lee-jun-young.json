@@ -105,7 +105,15 @@
         "title": "LINK",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "c9091bc739a7e786a4cd3e926daa0d72e0bde2332f598f070246bcc287bf3be8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c9091bc739a7e786a4cd3e926daa0d72e0bde2332f598f070246bcc287bf3be8",
+          "verdict": "unclear",
+          "reason": "实际1:1原图局部显示轮廓或文字/人物明显软化、压缩或像素细节丢失，不作高清展示。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       },
       "alternateFullEditionEvidence": {
         "artist": "ukiss",
@@ -598,7 +606,15 @@
         "source": "https://music.apple.com/us/album/u-kiss-premium-live-kevins-graduation/1257653481?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "4f9b814d2da34cd63090e20a5db678a3022c14f9776faad302fe1b7b23630003",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4f9b814d2da34cd63090e20a5db678a3022c14f9776faad302fe1b7b23630003",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2017 AVEX ENTERTAINMENT INC.",

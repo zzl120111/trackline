@@ -292,7 +292,15 @@
         "source": "https://music.apple.com/us/album/unlock-my-world/1689139194?uo=4",
         "w": 600,
         "h": 600,
-        "title": "Unlock My World"
+        "title": "Unlock My World",
+        "sha256": "9ac4dea342f92cee8ad0891c1816d4645e3ce3c6ed46b3658ad0ecb943dcd395",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9ac4dea342f92cee8ad0891c1816d4645e3ce3c6ed46b3658ad0ecb943dcd395",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/unlock-my-world/1689721013"
@@ -307,6 +315,99 @@
         "catalogCount": 10,
         "source": "https://music.apple.com/us/album/unlock-my-world/1689139194?uo=4"
       }
+    },
+    {
+      "title": "From.9 - Single",
+      "date": "2018-10-10",
+      "type": "single-album",
+      "source": "https://music.apple.com/us/album/from-9-single/1569905890?uo=4",
+      "typeSource": "https://music.apple.com/us/album/from-9-single/1569905890?uo=4",
+      "credit": "fromis_9",
+      "full": false,
+      "rights": {
+        "name": "℗ 2018 Off The Record Entertainment, STONE MUSIC",
+        "source": "https://music.apple.com/us/album/from-9-single/1569905890?uo=4"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/78/50/47/785047a8-d5ae-c337-d647-d567932088d4/8809603546494_Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/from-9-single/1569905890?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "From.9 - Single"
+      },
+      "catalogCount": 3,
+      "catalogCountSource": "https://music.apple.com/us/album/from-9-single/1569905890?uo=4",
+      "routeId": "e1916d518a5aaab4f7f50",
+      "tracks": [
+        {
+          "title": "Coloring",
+          "disc": 1,
+          "number": 3,
+          "credit": "fromis_9",
+          "url": "https://music.apple.com/us/album/coloring/1569905890?i=1569905903&uo=4",
+          "routeId": "t5a528754e6f98e85eba8",
+          "creditSource": "https://music.bugs.co.kr/album/20198815"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "fromis-9",
+        "routeId": "e896e228c9c6d46f26ade",
+        "title": "From.9 - Single",
+        "catalogCount": 3,
+        "source": "https://music.apple.com/us/album/from-9-single/1569905890?uo=4"
+      },
+      "editionNote": "不同发行载体保留原平台真实曲数；该成员只收录经发行方Bugs专辑介绍确证的分组曲《Coloring》，参加成员：SONG HAYOUNG、PARK JIWON、LEE SEOYEON、LEE NAGYUNG；不算个人独立发行或全团曲目。出处：https://music.bugs.co.kr/album/20198815",
+      "identitySource": "https://music.bugs.co.kr/album/20198815"
+    },
+    {
+      "title": "Midnight Guest - EP",
+      "date": "2022-01-17",
+      "type": "ep",
+      "source": "https://music.apple.com/us/album/midnight-guest-ep/1604496144?uo=4",
+      "typeSource": "https://music.apple.com/us/album/midnight-guest-ep/1604496144?uo=4",
+      "credit": "fromis_9",
+      "full": false,
+      "rights": {
+        "name": "℗ 2022 PLEDIS Entertainment",
+        "source": "https://music.apple.com/us/album/midnight-guest-ep/1604496144?uo=4"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/1e/6a/f71e6a37-19e9-8d33-baa2-7d71c76d440f/192641683183_Cover.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/midnight-guest-ep/1604496144?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "Midnight Guest - EP"
+      },
+      "alternateSources": [
+        "https://music.apple.com/jp/album/midnight-guest-ep/1605093205"
+      ],
+      "catalogCount": 5,
+      "catalogCountSource": "https://music.apple.com/us/album/midnight-guest-ep/1604496144?uo=4",
+      "routeId": "e74beddfa261f12b44cdf",
+      "tracks": [
+        {
+          "title": "Hush Hush",
+          "disc": 1,
+          "number": 4,
+          "credit": "fromis_9",
+          "url": "https://music.apple.com/us/album/hush-hush/1604496144?i=1604496386&uo=4",
+          "routeId": "t0f0c1c0dc279ef9d5ee9",
+          "creditSource": "https://music.bugs.co.kr/album/4070232",
+          "genre": "极简浩室（Minimal House）",
+          "genreSource": "https://music.bugs.co.kr/album/4070232"
+        }
+      ],
+      "fullEditionLink": {
+        "artist": "fromis-9",
+        "routeId": "eaa9ea65a1912007366e3",
+        "title": "Midnight Guest - EP",
+        "catalogCount": 5,
+        "source": "https://music.apple.com/us/album/midnight-guest-ep/1604496144?uo=4"
+      },
+      "editionNote": "不同发行载体保留原平台真实曲数；该成员只收录经发行方Bugs专辑介绍确证的分组曲《Hush Hush》，参加成员：PARK JIWON、ROH JISUN、LEE SEOYEON、LEE NAGYUNG、BAEK JIHEON；不算个人独立发行或全团曲目。出处：https://music.bugs.co.kr/album/4070232",
+      "identitySource": "https://music.bugs.co.kr/album/4070232"
     }
   ],
   "routeHistory": []

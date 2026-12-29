@@ -67,7 +67,15 @@
         "w": 600,
         "h": 600,
         "title": "2PM Member's Selection",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "72b7272423295cbe838bdfbdf704e7a986b50f68f7d6704c297cc0e9e2f9ecef",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "72b7272423295cbe838bdfbdf704e7a986b50f68f7d6704c297cc0e9e2f9ecef",
+          "verdict": "unclear",
+          "reason": "实际1:1原图局部显示轮廓或文字/人物明显软化、压缩或像素细节丢失，不作高清展示。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "catalogCount": 18,
       "catalogCountSource": "https://music.apple.com/us/album/2pm-members-selection/1695489836?uo=4",
@@ -234,7 +242,15 @@
         "w": 600,
         "h": 600,
         "title": "GROWN (Grand Edition)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "0aebcf44a38949ffaa07fc791d769cf8a80811e73416c3ef49e24278caf6517f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0aebcf44a38949ffaa07fc791d769cf8a80811e73416c3ef49e24278caf6517f",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "catalogCount": 22,
       "catalogCountSource": "https://music.apple.com/us/album/grown-grand-edition/1728145839?uo=4",

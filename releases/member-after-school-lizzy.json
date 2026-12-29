@@ -209,12 +209,21 @@
       ],
       "cover": {
         "title": "VIRGIN",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dacc10e0d0c58d9483ac3e61",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273dacc10e0d0c58d9483ac3e61",
         "source": "https://open.spotify.com/album/1fgyOFuEGFnWRTT1SwWH0V",
-        "w": 300,
-        "h": 300,
+        "w": 445,
+        "h": 640,
         "provider": "Spotify",
-        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1fgyOFuEGFnWRTT1SwWH0V"
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F1fgyOFuEGFnWRTT1SwWH0V",
+        "sha256": "ddaec3530a3abb5ef99ca63b94263b0dcb6734f4650738fc1ebd7dcdffa4c6d6",
+        "note": "；同Spotify封面标识原生大图替换，已核原始图像细节；原引用：https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dacc10e0d0c58d9483ac3e61",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ddaec3530a3abb5ef99ca63b94263b0dcb6734f4650738fc1ebd7dcdffa4c6d6",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       },
       "catalogCount": 13,
       "catalogCountSource": "https://open.spotify.com/album/1fgyOFuEGFnWRTT1SwWH0V",

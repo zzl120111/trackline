@@ -726,7 +726,15 @@
         "source": "https://music.apple.com/us/album/1439328418",
         "w": 600,
         "h": 600,
-        "title": "NAMANANA - The 3rd Album"
+        "title": "NAMANANA - The 3rd Album",
+        "sha256": "aa40e75f7c9e01fbf5773fe7c615517f6f0309acb27bcb4d29ad23a85ec5ff05",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "aa40e75f7c9e01fbf5773fe7c615517f6f0309acb27bcb4d29ad23a85ec5ff05",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。",
+          "checkedAt": "2026-12-29T08:19:31+08:00"
+        }
       },
       "routeId": "e79ffa9116d8cc208fc01",
       "catalogCount": 22,
@@ -2999,7 +3007,15 @@
         "w": 600,
         "h": 600,
         "title": "Today's Us",
-        "note": "本轮已实际解码同一官方原始封面资源（完整资产路径/原图标识一致）；当前版次原封面来源保持，高清引用非本地图。"
+        "note": "本轮已实际解码同一官方原始封面资源（完整资产路径/原图标识一致）；当前版次原封面来源保持，高清引用非本地图。",
+        "sha256": "ce8382f523474a7e2799e034df42b5f5a558930b3779a3124bf8c897f4fbc926",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ce8382f523474a7e2799e034df42b5f5a558930b3779a3124bf8c897f4fbc926",
+          "verdict": "clear",
+          "reason": "树叶和文字边缘可辨；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "checkedAt": "2026-12-29T06:21:41+08:00"
+        }
       },
       "routeId": "e02b4f2924c3ba4146704",
       "catalogCount": 1,
