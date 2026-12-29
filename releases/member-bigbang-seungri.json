@@ -212,12 +212,29 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，7 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/71/42/07/71420797-af0b-d65e-faf6-7761406b52ad/8806384554625.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1340925385",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/71/42/07/71420797-af0b-d65e-faf6-7761406b52ad/8806384554625.jpg/600x600bb.jpg",
         "w": 600,
         "h": 600,
+        "localPath": "assets/release-covers/member-bigbang-seungri-yg-a542a4777db1fc42.jpg",
+        "localSha256": "a542a4777db1fc42ba07258b84d33537bd00691854e0bce3048f849747828b9c",
         "title": "V.V.I.P",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "editionSource": "https://music.apple.com/us/album/1340925385",
+        "credit": "YG Entertainment",
+        "license": "YG Entertainment · CC BY 2.0",
+        "licenseCode": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "permissionSource": "https://commons.wikimedia.org/wiki/Category:Album_covers_by_YG_Entertainment",
+        "permissionTicket": "2013102510001373",
+        "method": "发行平台归档图。核对 YG Entertainment 在授权日以前发行的唱片、版次编号、曲数、图案和原图尺寸。原文件未裁切。",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a542a4777db1fc42ba07258b84d33537bd00691854e0bce3048f849747828b9c",
+          "verdict": "clear",
+          "checkedAt": "2026-12-29T18:15:54+08:00",
+          "reason": "原尺寸复核。红色亮片纹与金色 V 字分层清楚。"
+        }
       },
       "routeId": "e88998f6b465054aa1a1b",
       "catalogCount": 7,
@@ -249,7 +266,16 @@
           },
           "strictHd": false
         }
-      ]
+      ],
+      "previousCover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/71/42/07/71420797-af0b-d65e-faf6-7761406b52ad/8806384554625.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/1340925385",
+        "w": 600,
+        "h": 600,
+        "title": "V.V.I.P",
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+      }
     },
     {
       "title": "BIGBANG Special Edition",
