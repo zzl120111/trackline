@@ -122,6 +122,19 @@ def build(root,cover_valid,photo_counts,scope):
     tags={e.tag.split('}')[-1] for e in xml.iter()}
     return xml.tag.split('}')[-1]=='svg' and bool(tags&{'path','rect','circle','ellipse','polygon','polyline','line','text','use'}) and not tags&{'image','foreignObject','script'} and not any(k.endswith('href') and not v.startswith('#') for e in xml.iter() for k,v in e.attrib.items())
    except (OSError,ValueError,ET.ParseError):return False
+  def official_hd_raster(v):
+   if not isinstance(v,dict) or v.get('officialNativeRaster') is not True or v.get('officialNativeRasterHD') is not True or not https(v.get('officialNativeSource')) or not v.get('license') or not v.get('credit') or not https(v.get('licenseUrl')) or not https(v.get('permissionSource')) or verified_quality(v)!='clear':return False
+   if v.get('sourceSha256')!=v.get('sha256') or v.get('localSha256')!=v.get('sha256'):return False
+   p=v.get('localPath','')
+   if not re.fullmatch(r'assets/(?:artist|group)-logos/[a-z0-9-]+\.(?:png|jpg|jpeg|webp)',p):return False
+   try:
+    from PIL import Image
+    b=(root/p).read_bytes()
+    if hashlib.sha256(b).hexdigest()!=v.get('sha256'):return False
+    with Image.open(root/p) as im:
+     im.load()
+     return im.size==(v.get('w'),v.get('h')) and max(im.size)>=700 and min(im.size)>=150 and im.format==v.get('nativeFormat')
+   except (OSError,ValueError):return False
   def add_asset(c):
    if not usable(c):return None
    k=asset(c);assets.add(k)
@@ -245,6 +258,11 @@ def build(root,cover_valid,photo_counts,scope):
      c['rootGroupEmblemOfficialNativeVector']+=any(vector(im) and im.get('officialNativeVector') is True and https(im.get('officialNativeSource')) for v in marks for im in v.get('images',[]))
      c['rootGroupEmblemOfficialNativeSvg']+=any(vector(im) and im.get('officialNativeVector') is True and https(im.get('officialNativeSource')) and im.get('officialNativeVectorFormat')!='PDF-path-conversion' for v in marks for im in v.get('images',[]))
      c['rootGroupEmblemOfficialNativePdf']+=any(vector(im) and im.get('officialNativeVector') is True and https(im.get('officialNativeSource')) and im.get('officialNativeVectorFormat')=='PDF-path-conversion' for v in marks for im in v.get('images',[]))
+     native=any(vector(im) and im.get('officialNativeVector') is True and https(im.get('officialNativeSource')) for v in marks for im in v.get('images',[]))
+     raster=any(official_hd_raster(im) for v in marks for im in v.get('images',[]))
+     c['rootGroupEmblemOfficialNativeRaster']+=raster
+     c['rootGroupEmblemHighQuality']+=native or raster
+     c['rootGroupEmblemHighQualityMissing']+=not (native or raster)
     elif not is_solo:c['rootGroupClassificationUnknown']+=1
 
     for name,rx in [('rootFandom',r'粉丝名|粉丝昵称'),('rootLightstick',r'应援棒名称|应援棒名字|应援棒寓意'),('rootEmblem',r'团标|团徽|官方标志')]:

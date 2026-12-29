@@ -577,12 +577,21 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02956e5ad1d9ae34dd548aaa62",
+        "url": "https://i.scdn.co/image/ab67616d0000b273956e5ad1d9ae34dd548aaa62",
         "source": "https://open.spotify.com/album/4wvtBBEkkjPHfyWXPkwmF6",
         "title": "C",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。",
+        "sha256": "7629cb306de852171dacc2e5a4a941b258e5bb2e1da6a99c6943133e5b3d26a3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "7629cb306de852171dacc2e5a4a941b258e5bb2e1da6a99c6943133e5b3d26a3",
+          "reason": "同canonical官方专辑C，2019-10-23、9曲，同图ID；前次实际目视皮肤与衣襟清楚。",
+          "checkedAt": "2026-12-30"
+        },
+        "pixelSha256": "96133cfffadc62f1364745b6a6bd844007749c02e81451f3d4c13a84b18d572d"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/c/1592043116"

@@ -1870,7 +1870,16 @@
           "h": 1400,
           "note": "FNC官方发行详情，精确对应UID的封面图，实际原图解码；仅显示来源引用。",
           "variant": "READY Ver.",
-          "variantLabel": "READY Ver."
+          "variantLabel": "READY Ver.",
+          "sha256": "535c894b34b293e1bec8696b1c3f14c480bfcd063d33488840e912267f3d0ebe",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "clear",
+            "sha256": "535c894b34b293e1bec8696b1c3f14c480bfcd063d33488840e912267f3d0ebe",
+            "reason": "上一轮同精确URL和SHA的真实原图清晰证据复用。",
+            "checkedAt": "2026-12-30"
+          },
+          "pixelSha256": "53927c68a60873f5f7299aedb7a55a3f445016c3f2e289d47e23805e944bdb5a"
         },
         {
           "provider": "FNC Entertainment official",
@@ -1881,7 +1890,16 @@
           "h": 1400,
           "note": "FNC官方同日同一EP PLAY Ver. 发行页及六曲清单对应；独立实体封面，原图已解码。",
           "variant": "PLAY Ver.",
-          "variantLabel": "PLAY Ver."
+          "variantLabel": "PLAY Ver.",
+          "sha256": "beae0a59c79d28b5ee4759095314ee8b0ce68091ea9711930152d9dafa02840e",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "clear",
+            "sha256": "beae0a59c79d28b5ee4759095314ee8b0ce68091ea9711930152d9dafa02840e",
+            "reason": "原图人物衣纹及边缘清晰。",
+            "checkedAt": "2026-12-30"
+          },
+          "pixelSha256": "b859d82abb6a2e451ad0dc4599b4224544a427649b826cd5f75f260337d7190e"
         }
       ]
     },
