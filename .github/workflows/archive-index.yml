@@ -1,0 +1,49 @@
+name: Build Trackline SQLite archive
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/archive-index.yml'
+      - 'scripts/build-archive-index.py'
+      - 'artists/catalog.js'
+      - 'artists/member-search.js'
+      - 'artists/member-catalogs.json'
+      - 'metadata-data.js'
+      - 'releases/*.json'
+permissions:
+  contents: write
+concurrency:
+  group: trackline-archive-index
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/build-archive-index.py
+            /metadata-data.js
+            /artists/catalog.js
+            /artists/member-search.js
+            /artists/member-catalogs.json
+            /releases/*.json
+      - name: Build and check the public catalog
+        run: python3 scripts/build-archive-index.py
+      - name: Publish verified files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=trackline-catalog-v1
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "$RUNNER_TEMP/trackline.sqlite" "$RUNNER_TEMP/trackline.json" --clobber
+          else
+            gh release create "$tag" "$RUNNER_TEMP/trackline.sqlite" "$RUNNER_TEMP/trackline.json" --target "$GITHUB_SHA" --title '音序资料库 · SQLite' --notes '艺人、发行版本、曲位、语言与图片索引。数据版本、记录数和 SHA-256 见 trackline.json。图片由对应提交的仓库路径引用。' --prerelease
+          fi
+          gh release view "$tag" --json assets --jq '.assets[] | [.name,.size,.digest]'
