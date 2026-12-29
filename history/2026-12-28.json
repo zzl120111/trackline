@@ -10284,7 +10284,7 @@
       "name": "Spotify KR",
       "kind": "playlist",
       "source": "https://open.spotify.com/playlist/37i9dQZEVXbNxXF4SkHj9F",
-      "period": "2026-12-28 · Spotify KR 历史参考窗口：23:05 SGT前后韩国29日零点后实采，来源同地区当前公开榜，非28自然日正式结算；不得作为正式日榜升降或综合评分。",
+      "period": "2026-12-28 · 暂定实际（参考快照）· Spotify韩国官方Top50完整50名，2026-12-28 23:05 SGT实采。距28日韩国自然日结束已满24小时，正式日榜仍未核实；保留原同地区观察，非Spotify Charts自然日结算，不计算正式升降或综合评分，获正式数据再修正。",
       "sourceObservedCount": 50,
       "sourceObservedAt": "2026-12-28 23:05 SGT",
       "referenceOnly": true,
@@ -10891,13 +10891,15 @@
           "sid": "a96e79a761a2cb1d61ae",
           "cid": "a2c1b8b80328858ef5a0"
         }
-      ]
+      ],
+      "provisionalActual": true,
+      "provisionalSince": "2026-12-29T23:00:00+08:00"
     },
     {
       "name": "Apple Music KR",
       "kind": "snapshot",
       "source": "https://rss.marketingtools.apple.com/api/v2/kr/music/most-played/100/songs.json",
-      "period": "2026-12-28 · Apple Music KR 历史参考窗口：23:05 SGT前后韩国29日零点后实采，来源同地区当前公开榜，非28自然日正式结算；不得作为正式日榜升降或综合评分。",
+      "period": "2026-12-28 · 暂定实际（参考快照）· Apple Music韩国官方RSS完整100名，2026-12-28 23:05 SGT实采。距28日韩国自然日结束已满24小时，正式日榜仍未核实；保留原同地区观察，非Apple官方自然日结算，不计算正式升降或综合评分，获正式数据再修正。",
       "sourceObservedCount": 100,
       "officialUpdatedAt": "Mon, 28 Dec 2026 15:05:43 +0000",
       "sourceObservedAt": "2026-12-28 23:05 SGT",
@@ -12005,7 +12007,9 @@
           "sid": "d01f141c6720846a4bee",
           "cid": "8a5bd37a1c2c9bd6a066"
         }
-      ]
+      ],
+      "provisionalActual": true,
+      "provisionalSince": "2026-12-29T23:00:00+08:00"
     }
   ],
   "news": [
@@ -16978,9 +16982,9 @@
   ],
   "chartCoverage": {
     "formalRows": 700,
-    "provisionalActualRows": 0,
-    "pureReferenceRows": 150,
-    "effectiveActualRows": 700,
+    "provisionalActualRows": 150,
+    "pureReferenceRows": 0,
+    "effectiveActualRows": 850,
     "totalUniquePositions": 850
   },
   "mv_observation": {
