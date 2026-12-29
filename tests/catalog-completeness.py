@@ -32,3 +32,13 @@ with tempfile.TemporaryDirectory() as tmp:
  assert r['recordingsWithCover']==1 and r['recordingsMultipleCoverAssetKeys']==1
  assert r['uniqueCoverAssetKeys']==2 and r['coverRenditions']==3 and r['withoutDirectRecordingId']==1
  print('PASS one same-ID recording, two source artwork identities, three actual rendition URLs; unresolved ID remains separate')
+ # Valid visible portrait crops and contexts are not complete native HD photo coverage.
+ hashes=['1'*64,'2'*64,'3'*64,'4'*64]
+ def ph(h,**extra):
+  out={'localSha256':h,'localW':800,'localH':900,'clarityReview':{'method':'visual-original','verdict':'clear','sha256':h,'reason':'fixture clear'}}
+  out.update(extra);return out
+ js(root/'metadata-data.js',{'artists':{'artist-test':{'photos':[ph(hashes[0],sourceOriginalFullFrame=False,nativePixelPortraitCrop=True,strictHd=False),ph(hashes[1],localW=400),ph(hashes[2],contextOnly=True),ph(hashes[3])]}},'releases':[]})
+ r=build(root,lambda c,root:bool(c),{'artist-test':hashes},{'roots':['artist-test'],'members':[]})['batch']
+ assert r['photoUniqueClearVerified']==4 and r['photoClearPortraitCropAssociations']==1
+ assert r['photoHDAtLeastOne']==1 and r['photoHDAtLeastTwo']==0
+ print('PASS clear crop, 400px original, context and full native HD remain distinct')

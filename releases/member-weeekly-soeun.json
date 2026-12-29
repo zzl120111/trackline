@@ -101,7 +101,16 @@
         "w": 600,
         "h": 600,
         "title": "Dailee",
-        "note": "同一发行来源ID及日期、曲数、标题一致；实际原图解码核验。浏览器缓存。"
+        "note": "同一发行来源ID及日期、曲数、标题一致；实际原图解码核验。浏览器缓存。 原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。",
+        "sha256": "3695de7dccbed1ed3c83996335ff7080da5204be45d4b8b647f780ce3a6292b7",
+        "pixelSha256": "eff012d1e3d256de49d2a1ed238598274d4184a2f8c7df2c7ad86c8ed2d13315",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "全图照片的多人轮廓已模糊，缺真实细节。",
+          "sha256": "3695de7dccbed1ed3c83996335ff7080da5204be45d4b8b647f780ce3a6292b7",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -191,7 +200,15 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。",
-        "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 2"
+        "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 2",
+        "sha256": "b7fe0a099ce27458a68f0fe97af352c3914c80f05a18ff91ba8a3b3a7f50f9e0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原始640px图片文字边缘及图案细节目视清晰。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "b7fe0a099ce27458a68f0fe97af352c3914c80f05a18ff91ba8a3b3a7f50f9e0",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {

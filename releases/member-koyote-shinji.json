@@ -110,7 +110,16 @@
         "title": "1st Album",
         "w": 640,
         "h": 640,
-        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。"
+        "note": "同一官方Spotify发行ID、曲数及全曲目顺序逐录音ID一致（官方完整专辑接口独立核实）；高清封面原图实解码，浏览器引用，非本地图。 原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。",
+        "sha256": "101cf9d405e7eedbc04897c8835a4f7bd2215cf5e126e41b6e31080999f154c3",
+        "pixelSha256": "4e451d4dae7a4536b53e7d4c5d0ef63f7488a2f01ded0147e129e115f7cc283b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "面部和织物轮廓有明显软糊。",
+          "sha256": "101cf9d405e7eedbc04897c8835a4f7bd2215cf5e126e41b6e31080999f154c3",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 10,
       "catalogCountSource": "https://open.spotify.com/album/5Q1t0fN8OmP6xnJ6J3gmKT",

@@ -86,7 +86,16 @@
         "w": 600,
         "h": 600,
         "title": "FOCUS - EP",
-        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。 原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。",
+        "sha256": "c79ce1e5b02b20f8f559f2f8e1c38f6cc600455b508ee04a797053dde12181f0",
+        "pixelSha256": "bbf685551e82a65e4b615fc574a2dc10bb9f41d30c13afde4f4550f2e3e6653b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "字体轮廓、纹理及小型图案边缘清楚。",
+          "sha256": "c79ce1e5b02b20f8f559f2f8e1c38f6cc600455b508ee04a797053dde12181f0",
+          "checkedAt": "2026-12-29"
+        }
       },
       "identitySource": "https://music.bugs.co.kr/artist/80328135",
       "additionalSource": "https://music.bugs.co.kr/album/20234507",
@@ -217,7 +226,16 @@
         "w": 600,
         "h": 600,
         "title": "FOCUS -Japan Edition-",
-        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。 原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。",
+        "sha256": "3049082e18fabafcbc6b86eb9e8f8290b20a3754ed360a6ca90dc70f76928bb6",
+        "pixelSha256": "7599ed9bdb183b4021023b6f9b88f4665a75db48d6e86799e2f166145434d7ec",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原图人物面部大幅柔焦，五官细节不足。",
+          "sha256": "3049082e18fabafcbc6b86eb9e8f8290b20a3754ed360a6ca90dc70f76928bb6",
+          "checkedAt": "2026-12-29"
+        }
       },
       "identitySource": "https://music.bugs.co.kr/artist/80328135",
       "additionalSource": "https://music.apple.com/us/album/1538126608"
@@ -283,6 +301,250 @@
       "additionalSource": "https://music.bugs.co.kr/album/20240618",
       "intro": "为电视剧《会读心术的那小子》录制的第一支OST，采用复古感编曲，突出两位成员的歌唱配合。",
       "introSource": "https://music.bugs.co.kr/album/20240618"
+    },
+    {
+      "title": "FOCUS -Japan Edition-（日本实体初回限定CD+DVD · ESCL-5223/4）",
+      "date": "2019-04-10",
+      "type": "ep",
+      "credit": "Jus2",
+      "routeId": "e0532d46e7a0330912804",
+      "source": "https://www.cdjapan.co.jp/product/ESCL-5223",
+      "typeSource": "https://www.sonymusic.co.jp/artist/got7/info/503978",
+      "full": true,
+      "catalogCount": 7,
+      "catalogCountSource": "https://www.cdjapan.co.jp/product/ESCL-5223",
+      "catalogNumber": "ESCL-5223/4",
+      "catalogNumberSource": "https://www.sonymusic.co.jp/artist/got7/info/503978",
+      "editionLabel": "日本实体初回限定CD+DVD",
+      "editionNote": "索尼官方公告及授权零售商具体商品编号对应完整CD曲序；限定7曲（日本独家曲位），通常6曲；DVD不纳入音频目录。",
+      "intro": "日本实体初回限定CD+DVD，商品编号ESCL-5223/4；CD收录7曲。",
+      "introSource": "https://www.sonymusic.co.jp/artist/got7/info/503978",
+      "tracks": [
+        {
+          "title": "FOCUS ON ME -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5223",
+          "routeId": "t15a4f0bd54cd547ff735",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5223",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "DRUNK ON YOU -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5223",
+          "routeId": "tc539d0a2d5b8ec0159f6",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5223",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "TOUCH -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 3,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5223",
+          "routeId": "t3e03c378856f2eabfb61",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5223",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "SENSES -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 4,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5223",
+          "routeId": "t93323fadb417d48a31dc",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5223",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "LOVE TALK -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 5,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5223",
+          "routeId": "ta75f461856ce4c6e9f0e",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5223",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "LONG BLACK -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 6,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5223",
+          "routeId": "ta7977e8209db55ecf234",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5223",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "吐息 (Japan Original Bonus Track)",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 7,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5223",
+          "routeId": "t84bd28964091bd454049",
+          "trackRole": {
+            "code": "bonus",
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5223"
+          }
+        }
+      ]
+    },
+    {
+      "title": "FOCUS -Japan Edition-（日本实体通常盘CD · ESCL-5225）",
+      "date": "2019-04-10",
+      "type": "ep",
+      "credit": "Jus2",
+      "routeId": "e1420b8e33f76f7c1b6b6",
+      "source": "https://www.cdjapan.co.jp/product/ESCL-5225",
+      "typeSource": "https://www.sonymusic.co.jp/artist/got7/info/503978",
+      "full": true,
+      "catalogCount": 6,
+      "catalogCountSource": "https://www.cdjapan.co.jp/product/ESCL-5225",
+      "catalogNumber": "ESCL-5225",
+      "catalogNumberSource": "https://www.sonymusic.co.jp/artist/got7/info/503978",
+      "editionLabel": "日本实体通常盘CD",
+      "editionNote": "索尼官方公告及授权零售商具体商品编号对应完整CD曲序；限定7曲（日本独家曲位），通常6曲；DVD不纳入音频目录。",
+      "intro": "日本实体通常盘CD，商品编号ESCL-5225；CD收录6曲。",
+      "introSource": "https://www.sonymusic.co.jp/artist/got7/info/503978",
+      "tracks": [
+        {
+          "title": "FOCUS ON ME -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 1,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5225",
+          "routeId": "t0e378ef004ca0cf4f9c8",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5225",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "DRUNK ON YOU -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 2,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5225",
+          "routeId": "td46d862a3eb93e40c94f",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5225",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "TOUCH -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 3,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5225",
+          "routeId": "tb5974e7f421d1c92d5ef",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5225",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "SENSES -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 4,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5225",
+          "routeId": "tb6e754f15c5e7fab3aa8",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5225",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "LOVE TALK -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 5,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5225",
+          "routeId": "tac3aa92a9199b7aa95cf",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5225",
+            "note": "发行版曲目明示日语版本。"
+          }
+        },
+        {
+          "title": "LONG BLACK -Japanese ver.-",
+          "credit": "Jus2",
+          "disc": 1,
+          "number": 6,
+          "url": "https://www.cdjapan.co.jp/product/ESCL-5225",
+          "routeId": "t5bba1263b8bad0686be6",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://www.cdjapan.co.jp/product/ESCL-5225",
+            "note": "发行版曲目明示日语版本。"
+          }
+        }
+      ]
     }
   ],
   "routeHistory": []

@@ -320,7 +320,15 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "THE ONE YOU WANTED"
+        "title": "THE ONE YOU WANTED",
+        "sha256": "c7cc0126dff239fc632bd188b67d8ed1b7ef86771f53e39b4335f4b6719d2d5a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c7cc0126dff239fc632bd188b67d8ed1b7ef86771f53e39b4335f4b6719d2d5a",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       },
       "routeId": "ea6083c79fa31237633e3",
       "fullEditionLink": {

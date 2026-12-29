@@ -217,7 +217,16 @@
         "w": 600,
         "h": 600,
         "title": "Dailee",
-        "note": "同一发行来源ID及日期、曲数、标题一致；实际原图解码核验。浏览器缓存。"
+        "note": "同一发行来源ID及日期、曲数、标题一致；实际原图解码核验。浏览器缓存。 原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。",
+        "sha256": "3695de7dccbed1ed3c83996335ff7080da5204be45d4b8b647f780ce3a6292b7",
+        "pixelSha256": "eff012d1e3d256de49d2a1ed238598274d4184a2f8c7df2c7ad86c8ed2d13315",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "全图照片的多人轮廓已模糊，缺真实细节。",
+          "sha256": "3695de7dccbed1ed3c83996335ff7080da5204be45d4b8b647f780ce3a6292b7",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {

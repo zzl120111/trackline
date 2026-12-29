@@ -191,17 +191,20 @@ def build(root,cover_valid,photo_counts,scope):
   c['profiles']=len(people)
   for i in people:
    eligible=set(photo_counts.get(i,[]));count=len(eligible);all_photo_sha.update(eligible);c['photoZero']+=count==0;c['photoOne']+=count==1;c['photoTwoToFour']+=2<=count<5;c['photoFiveToFifteen']+=5<=count<=15;c['photoOverFifteen']+=count>15;c['photoAtLeastTwo']+=count>=2;c['photoAtLeastFive']+=count>=5;c['photoAtLeastFifteen']+=count>=15;c['photoAssociations']+=count
-   pi=md.get('artists',{}).get(i,{}); clear_photos=set();unclear_photos=set()
+   pi=md.get('artists',{}).get(i,{}); clear_photos=set();unclear_photos=set();hd_photos=set();clear_crops=set()
    for ph in [pi.get('photo',{}),*(pi.get('photos') or [])]:
     if isinstance(ph,dict) and ph.get('nonOriginalDerivative') is True:c['excludedNonOriginalPhotos']+=1;continue
     if not isinstance(ph,dict) or not ph.get('localSha256') or (i.startswith('member-') and (ph.get('contextOnly') or ph.get('fullGroupPortrait') or ph.get('personalPortrait') is False)):continue
     q=ph.get('clarityReview',{}); h=ph.get('localSha256')
     if h not in eligible:continue
     if isinstance(q,dict) and q.get('method') in ('visual-original','visual-source-rendition') and q.get('reason') and q.get('sha256')==h:
-     if q.get('verdict')=='clear' and q.get('method')=='visual-original' and not ph.get('qualityExcluded'):clear_photos.add(h)
+     if q.get('verdict')=='clear' and q.get('method')=='visual-original' and not ph.get('qualityExcluded'):
+      clear_photos.add(h)
+      if ph.get('nativePixelPortraitCrop') is True or ph.get('sourceOriginalFullFrame') is False:clear_crops.add(h)
+      if ph.get('strictHd') is not False and ph.get('sourceOriginalFullFrame') is not False and ph.get('contextOnly') is not True and min(ph.get('localW',0),ph.get('localH',0))>=500:hd_photos.add(h)
      elif q.get('verdict')=='unclear' or ph.get('qualityExclusionReason','').startswith('同一原像素SHA'):unclear_photos.add(h)
    clear_photo_sha.update(clear_photos);unclear_photo_sha.update(unclear_photos);c['photoClearVerifiedAssociations']+=len(clear_photos-unclear_photos);c['photoUnclearVerifiedAssociations']+=len(unclear_photos);
-   hc=len(clear_photos-unclear_photos);c['photoHDAtLeastOne']+=hc>=1;c['photoHDAtLeastTwo']+=hc>=2;c['photoHDAtLeastFive']+=hc>=5;c['photoHDAtLeastFifteen']+=hc>=15;c['photoVisibleAssociations']+=len(eligible-unclear_photos)
+   c['photoClearPortraitCropAssociations']+=len(clear_crops-unclear_photos);hc=len(hd_photos-unclear_photos);c['photoHDAtLeastOne']+=hc>=1;c['photoHDAtLeastTwo']+=hc>=2;c['photoHDAtLeastFive']+=hc>=5;c['photoHDAtLeastFifteen']+=hc>=15;c['photoVisibleAssociations']+=len(eligible-unclear_photos)
    if any(is_audio(r) for r in catalogs.get(catalog_by_id.get(i),{}).get('releases',[])):c['profilesWithAudio']+=1
    p=root/'artists'/f'{i}.html';s=p.read_text() if p.exists() else ''
    if i.startswith('member-'):

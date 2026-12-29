@@ -320,11 +320,21 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c8/96/88/c896889e-1484-3cc3-261e-a72868ebbf8f/8809868445617_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c8/96/88/c896889e-1484-3cc3-261e-a72868ebbf8f/8809868445617_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1639462448",
-        "w": 100,
-        "h": 100,
-        "title": "LUMINOUS in WONDERLAND"
+        "w": 600,
+        "h": 600,
+        "title": "LUMINOUS in WONDERLAND",
+        "sha256": "2b8fcdd425041d76cd11ac4c57c022aa40f68587fcfb05b2e53794c6a65c0f69",
+        "pixelSha256": "e4e9f2ba282560cd1f7de64ad08a8a2832e08719e4f8e66b558213236ccd9dff",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "人像细节与背景枝叶模糊。",
+          "sha256": "2b8fcdd425041d76cd11ac4c57c022aa40f68587fcfb05b2e53794c6a65c0f69",
+          "checkedAt": "2026-12-29"
+        },
+        "note": "原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。"
       },
       "routeId": "edfa4e8b278c013672350",
       "catalogCount": 10,
