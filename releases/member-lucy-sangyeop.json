@@ -166,7 +166,16 @@
         "h": 600,
         "title": "듀엣가요제 6회 - Single",
         "sha256": "1a75b3d76a9c3a39ddbb063890d0c70f0e1f9df76c18170174b6bce98ffdbf7b",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved",
+        "pixelSha256": "b953a6f0c0113d5c2e077030a86d34ae60430c9104b0d7edaa939c7b64d84a67",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方现有来源图实际解码，整体与原生中心像素目视对照，文字、轮廓或材质细节清晰，非截图或人为放大。",
+          "sha256": "1a75b3d76a9c3a39ddbb063890d0c70f0e1f9df76c18170174b6bce98ffdbf7b",
+          "checkedAt": "2026-12-29"
+        }
       },
       "routeId": "e2d81d1e46a273d8c7c3c",
       "fullEditionLink": {

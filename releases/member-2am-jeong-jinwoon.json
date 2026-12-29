@@ -217,7 +217,17 @@
         "w": 600,
         "h": 600,
         "title": "Let's Talk",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "8cf6014a24789a9f0bc3b3cef3682070b6a304ed4d1575872abb84607e3c4b0b",
+        "pixelSha256": "a0034b5b48ca055c958c8c41cda4d67e9cf51112887a6561b8eb335d5fceec92",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方现有来源图实际解码，整体与原生中心像素目视对照，文字、轮廓或材质细节清晰，非截图或人为放大。",
+          "sha256": "8cf6014a24789a9f0bc3b3cef3682070b6a304ed4d1575872abb84607e3c4b0b",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 13,
       "catalogCountSource": "https://music.apple.com/us/album/lets-talk/1695504250?uo=4",

@@ -102,7 +102,17 @@
         "w": 600,
         "h": 600,
         "title": "Let's Talk",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "8cf6014a24789a9f0bc3b3cef3682070b6a304ed4d1575872abb84607e3c4b0b",
+        "pixelSha256": "a0034b5b48ca055c958c8c41cda4d67e9cf51112887a6561b8eb335d5fceec92",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方现有来源图实际解码，整体与原生中心像素目视对照，文字、轮廓或材质细节清晰，非截图或人为放大。",
+          "sha256": "8cf6014a24789a9f0bc3b3cef3682070b6a304ed4d1575872abb84607e3c4b0b",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 13,
       "catalogCountSource": "https://music.apple.com/us/album/lets-talk/1695504250?uo=4",
@@ -1159,7 +1169,15 @@
         "w": 640,
         "h": 640,
         "title": "Watcha Original <DOUBLE TROUBLE> EPISODE.1 Black Swan",
-        "note": "同平台发行ID、发行日期与来源曲数吻合；复用已记录、可溯源的同一来源封面。"
+        "note": "同平台发行ID、发行日期与来源曲数吻合；复用已记录、可溯源的同一来源封面。",
+        "sha256": "2a1d37885b17689e57a0f7626f787aa061c62dac4dc3253cdc925ea81795355d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原像素核验：清晰的细节及边缘；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "2a1d37885b17689e57a0f7626f787aa061c62dac4dc3253cdc925ea81795355d",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -1295,7 +1313,17 @@
         "w": 640,
         "h": 640,
         "title": "Watcha Original <DOUBLE TROUBLE> > EPISODE.5 History – ‘Again & Again’",
-        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。"
+        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。",
+        "sha256": "2eba55a9c68fa6f96ce3e5a2cdc9bca5d24c27d43c4b3c6c07dc3d3c17026238",
+        "pixelSha256": "d802d84d4cb8827cb1c0807318133d742a9c1e8b7f60f3db4d23ad8ad2ca0419",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方现有来源图实际解码，整体与原生中心像素目视对照，文字、轮廓或材质细节清晰，非截图或人为放大。",
+          "sha256": "2eba55a9c68fa6f96ce3e5a2cdc9bca5d24c27d43c4b3c6c07dc3d3c17026238",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {

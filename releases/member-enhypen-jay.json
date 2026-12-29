@@ -173,7 +173,18 @@
         "source": "https://music.apple.com/us/album/1661920097",
         "w": 600,
         "h": 600,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "sha256": "bf5aca32b4913b0c20c06355273ca5ec22751b11d672382d2850a4f3740bfad4",
+        "pixelSha256": "a843ed2b14e722864d71f637e9594f2478be65c5a479ae4b16fd96e7c11f13d4",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "bf5aca32b4913b0c20c06355273ca5ec22751b11d672382d2850a4f3740bfad4",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1661920097",

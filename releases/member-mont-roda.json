@@ -30,7 +30,18 @@
         "w": 600,
         "h": 600,
         "title": "Aquatape - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "891778f8fb754c6024207d210671091f1c8b8adb8ebdbf649a8a4030b7a8d70a",
+        "pixelSha256": "1da3a6ca48a8bec14e5ddd5f1ac565d58b31550d25ebfdaa97ffa704d5546752",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "891778f8fb754c6024207d210671091f1c8b8adb8ebdbf649a8a4030b7a8d70a",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "fullEditionLink": {
         "artist": "mont",
