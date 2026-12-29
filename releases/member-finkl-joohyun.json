@@ -121,7 +121,16 @@
         "w": 600,
         "h": 600,
         "title": "Nan",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "44337b199ca1daf09518cc8be40f43f5709195ce75255a6c3d9f111ab908b40f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "44337b199ca1daf09518cc8be40f43f5709195ce75255a6c3d9f111ab908b40f",
+          "verdict": "unclear",
+          "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
+          "checkedAt": "2026-12-29T16:19:25.650964+00:00"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 12,
       "catalogCountSource": "https://music.apple.com/us/album/nan/1463773935?uo=4"

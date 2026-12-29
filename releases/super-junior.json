@@ -6347,7 +6347,15 @@
         "h": 600,
         "title": "Hero",
         "source": "https://music.apple.com/us/album/672082831",
-        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。",
+        "sha256": "91b63ac3728eefb1fa7b0ae5f67cfb93d99fcdb71c36f18ca9c6a9494593fae1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "91b63ac3728eefb1fa7b0ae5f67cfb93d99fcdb71c36f18ca9c6a9494593fae1",
+          "verdict": "clear",
+          "reason": "现有精确来源原图实际获取及解码，以整体及原生像素局部目视检查；细节、边缘及字形辨识，未见截图或人为放大迹象。",
+          "checkedAt": "2026-12-29T16:19:25.650868+00:00"
+        }
       },
       "catalogCount": 13,
       "catalogCountSource": "https://music.apple.com/us/album/hero/672082831?uo=4"

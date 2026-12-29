@@ -334,7 +334,15 @@
         "w": 600,
         "h": 600,
         "title": "K",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "8b47cfd301995d7763615b51ece73913431d71d79220ca47870b0fabf0917dad",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8b47cfd301995d7763615b51ece73913431d71d79220ca47870b0fabf0917dad",
+          "verdict": "clear",
+          "reason": "现有精确来源原图实际获取及解码，以整体及原生像素局部目视检查；细节、边缘及字形辨识，未见截图或人为放大迹象。",
+          "checkedAt": "2026-12-29T16:19:25.650707+00:00"
+        }
       }
     },
     {
@@ -1499,6 +1507,41 @@
           "routeId": "t2f5ae9452f8bc07b3f92"
         }
       ]
+    },
+    {
+      "title": "DISCOGRAPHY～SHINHWA PREMIUM CD BOX～（日本14CD限定套装）",
+      "date": "2009-04-15",
+      "type": "compilation",
+      "credit": "SHINHWA",
+      "catalogNumber": "PCCA-02881",
+      "source": "https://www.oricon.co.jp/prof/272498/products/807355/1/",
+      "catalogCount": 152,
+      "catalogCountSource": "https://product.rakuten.co.jp/product/-/c1f617d7bc2d21fb717c82548da2fec4/",
+      "typeSource": "https://www.oricon.co.jp/prof/272498/products/807355/1/",
+      "full": false,
+      "routeId": "e5d94fccb291c57ade821",
+      "editionNote": "ORICON按14盘展示，Rakuten产品数据明确14枚CD及152音频位置；套装包含旧专辑的再版，不当作152首全新歌曲。第10盘7个DJ曲位标非歌曲，第11盘有个人署名按同原专辑Spotify对应曲位证据保留。",
+      "releaseLabel": "Pony Canyon",
+      "tracks": [
+        {
+          "title": "二階家の少女",
+          "credit": "KIM DONG WAN",
+          "disc": 11,
+          "number": 4,
+          "url": "https://www.oricon.co.jp/prof/272498/products/807355/1/",
+          "trackSourceEvidence": "https://open.spotify.com/album/3sV0Y025nDwMje8sElDv9E",
+          "routeId": "tf207ff6a4b2cd2f79c2a",
+          "participationSource": "https://open.spotify.com/album/3sV0Y025nDwMje8sElDv9E"
+        }
+      ],
+      "scopeNote": "原14CD套装中的第11盘位置与原专辑Spotify明确个人署名曲位相符。本页仅列该成员明确个人参与的一曲，其余151个曲位不推定参与。",
+      "fullEditionLink": {
+        "routeId": "ed8b894087e01b6329fe1",
+        "title": "DISCOGRAPHY～SHINHWA PREMIUM CD BOX～（日本14CD限定套装）",
+        "source": "https://www.oricon.co.jp/prof/272498/products/807355/1/",
+        "catalogCount": 152,
+        "artist": "shinhwa"
+      }
     }
   ],
   "routeHistory": []

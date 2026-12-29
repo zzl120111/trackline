@@ -626,7 +626,16 @@
         "w": 600,
         "h": 600,
         "title": "Millennium",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "183cce2bb8c7f3f3bcbe4489ab294186b2fb4ed2fc34f4607283c9b3f4fc8a32",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "183cce2bb8c7f3f3bcbe4489ab294186b2fb4ed2fc34f4607283c9b3f4fc8a32",
+          "verdict": "unclear",
+          "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
+          "checkedAt": "2026-12-29T16:19:25.650892+00:00"
+        },
+        "qualityExcluded": true
       },
       "routeId": "ed7cf0303d770563ffd44",
       "catalogCount": 12,

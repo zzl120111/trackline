@@ -1528,7 +1528,16 @@
         "w": 600,
         "h": 600,
         "title": "Click-B 1st",
-        "note": "同一发行、同一原始封面资源；更大原图实解码，图像一致性及细节残差验证；浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；更大原图实解码，图像一致性及细节残差验证；浏览器展示引用。",
+        "sha256": "e947fcc4a6a3e2c920f9ec010b19d827bd3b16ae6d4b62fc4046841c2417242d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e947fcc4a6a3e2c920f9ec010b19d827bd3b16ae6d4b62fc4046841c2417242d",
+          "verdict": "unclear",
+          "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
+          "checkedAt": "2026-12-29T16:19:25.650903+00:00"
+        },
+        "qualityExcluded": true
       },
       "routeId": "eefa9d67e0267bf7dd875",
       "catalogCount": 12,

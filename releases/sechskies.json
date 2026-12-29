@@ -122,7 +122,15 @@
         "w": 600,
         "h": 600,
         "method": "公开 iTunes Lookup 精确发行 ID，核对名称或艺人日期曲数，原艺术封面实测。非截图、仅浏览器临时缓存。",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "bb496596d97e3d33e1a5047363b5bae32fc06bee64c678ec89462528a473d8d7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bb496596d97e3d33e1a5047363b5bae32fc06bee64c678ec89462528a473d8d7",
+          "verdict": "clear",
+          "reason": "现有精确来源原图实际获取及解码，以整体及原生像素局部目视检查；细节、边缘及字形辨识，未见截图或人为放大迹象。",
+          "checkedAt": "2026-12-29T16:19:25.650885+00:00"
+        }
       },
       "catalogCount": 12,
       "catalogCountSource": "https://music.apple.com/us/album/school-byeolgok/1463773583?uo=4"
@@ -1421,7 +1429,15 @@
         "w": 640,
         "h": 640,
         "title": "2016 Re-ALBUM",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "833445dd1aa7656ef09b1cb03fcda70721debfc213f8a43e1fbb69ad9edabb68",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "833445dd1aa7656ef09b1cb03fcda70721debfc213f8a43e1fbb69ad9edabb68",
+          "verdict": "clear",
+          "reason": "现有精确来源原图实际获取及解码，以整体及原生像素局部目视检查；细节、边缘及字形辨识，未见截图或人为放大迹象。",
+          "checkedAt": "2026-12-29T16:23:07.896431+00:00"
+        }
       },
       "catalogCount": 10,
       "catalogCountSource": "https://open.spotify.com/embed/album/3RLZMnWVAtvQPy0G4FvRGs"
@@ -2020,7 +2036,16 @@
         "w": 600,
         "h": 600,
         "title": "Alibaba and the 40 Thieves (Original Soundtrack)",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "760fce4e62ffcc435bbfe0b927ce530341962a7971472a743adc7fea5dc56e77",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "760fce4e62ffcc435bbfe0b927ce530341962a7971472a743adc7fea5dc56e77",
+          "verdict": "unclear",
+          "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
+          "checkedAt": "2026-12-29T16:19:25.650610+00:00"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e177e2ada44e999d2be9e",
       "catalogCount": 13,
@@ -2161,6 +2186,286 @@
       "routeId": "edfe71677f104a3643c0f",
       "catalogCount": 11,
       "catalogCountSource": "https://music.apple.com/jp/album/the-20th-anniversary-japan-edition/1829379720?uo=4"
+    },
+    {
+      "title": "THE 20TH ANNIVERSARY -Japan Edition-（日本 CD+DVD 版）",
+      "type": "album",
+      "date": "2017-07-19",
+      "catalogNumber": "AVCY-58496/B",
+      "source": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+      "typeSource": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+      "catalogCountSource": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+      "credit": "SECHSKIES",
+      "catalogCount": 11,
+      "full": true,
+      "tracks": [
+        {
+          "title": "BE WELL -Japanese Version-",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 1,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t6ad66fac8464b476ca21",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+            "note": "日本官方厂牌明确为Japanese Version。"
+          }
+        },
+        {
+          "title": "SAD SONG -Japanese Version-",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 2,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "tc6ec3f616658268739ff",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+            "note": "日本官方厂牌明确为Japanese Version。"
+          }
+        },
+        {
+          "title": "THREE WORDS -Japanese Version-",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 3,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t4ed7c3b6a1b1febf9713",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+            "note": "日本官方厂牌明确为Japanese Version。"
+          }
+        },
+        {
+          "title": "HEARTBREAK",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 4,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t4a42a37b04b1116b179b"
+        },
+        {
+          "title": "RECKLESS LOVE",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 5,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "ta28094cf3ca1eaeb2118"
+        },
+        {
+          "title": "SAY",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 6,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t5703846f106ed728bda9"
+        },
+        {
+          "title": "FAREWELL",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 7,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t7b528c1d02dea61c3adf"
+        },
+        {
+          "title": "COME TO ME BABY",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 8,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t9fd4adc4e0024043d5d2"
+        },
+        {
+          "title": "BAD GIRL",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 9,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t8c396de815e6b468094f"
+        },
+        {
+          "title": "DEAR LOVE",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 10,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t71d4c5b8427c4a1df102"
+        },
+        {
+          "title": "TOGETHER FOREVER",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 11,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "tfa1c30cc3fed71306d77"
+        }
+      ],
+      "routeId": "e32790697cf974a700bee",
+      "editionNote": "YGEX日本官方发行页明确两个实体SKU拥有相同11首CD录音；CD+DVD版3支MV不计入音频曲数。独立于已收录日本数字版。",
+      "releaseLabel": "YGEX"
+    },
+    {
+      "title": "THE 20TH ANNIVERSARY -Japan Edition-（日本普通 CD 版）",
+      "type": "album",
+      "date": "2017-07-19",
+      "catalogNumber": "AVCY-58497",
+      "source": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+      "typeSource": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+      "catalogCountSource": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+      "credit": "SECHSKIES",
+      "catalogCount": 11,
+      "full": true,
+      "tracks": [
+        {
+          "title": "BE WELL -Japanese Version-",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 1,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t2e9be11ec6e33c1f65f1",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+            "note": "日本官方厂牌明确为Japanese Version。"
+          }
+        },
+        {
+          "title": "SAD SONG -Japanese Version-",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 2,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t4b95b1277d9db62a7e92",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+            "note": "日本官方厂牌明确为Japanese Version。"
+          }
+        },
+        {
+          "title": "THREE WORDS -Japanese Version-",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 3,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t60803c935b14060b1159",
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+            "note": "日本官方厂牌明确为Japanese Version。"
+          }
+        },
+        {
+          "title": "HEARTBREAK",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 4,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t3feda77cbbbebee2fb2c"
+        },
+        {
+          "title": "RECKLESS LOVE",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 5,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t8761f9a1fbbe9cf3e8c3"
+        },
+        {
+          "title": "SAY",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 6,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t8d9e31cc77950dc2f68e"
+        },
+        {
+          "title": "FAREWELL",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 7,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t563a97fc64c1b8013986"
+        },
+        {
+          "title": "COME TO ME BABY",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 8,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "tfc3084d0067eb7b15da5"
+        },
+        {
+          "title": "BAD GIRL",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 9,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "te83a526469a2d041f6c2"
+        },
+        {
+          "title": "DEAR LOVE",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 10,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "t0944cfcc3b5760534f30"
+        },
+        {
+          "title": "TOGETHER FOREVER",
+          "credit": "SECHSKIES",
+          "disc": 1,
+          "number": 11,
+          "url": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "trackSourceEvidence": "https://ygex.jp/sechskies/discography/detail.php?id=1014975",
+          "routeId": "tb04e347b3ffb974d0be4"
+        }
+      ],
+      "routeId": "e984d4f1675cd0f232fb0",
+      "editionNote": "YGEX日本官方发行页明确两个实体SKU拥有相同11首CD录音；CD+DVD版3支MV不计入音频曲数。独立于已收录日本数字版。",
+      "releaseLabel": "YGEX"
     }
   ],
   "routeHistory": [

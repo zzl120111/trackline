@@ -540,7 +540,16 @@
         "title": "Delight Sweet Life",
         "w": 640,
         "h": 640,
-        "note": "同一官方封面资源较大原版，已检验实际图像细节；图片真实解码及同版来源核验，仅来源引用，非本地存档。"
+        "note": "同一官方封面资源较大原版，已检验实际图像细节；图片真实解码及同版来源核验，仅来源引用，非本地存档。",
+        "sha256": "f2f8822a690abef7b5ea69cfa4deaa414bfef45fb16a808ba031f8c25fd2cb18",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f2f8822a690abef7b5ea69cfa4deaa414bfef45fb16a808ba031f8c25fd2cb18",
+          "verdict": "unclear",
+          "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
+          "checkedAt": "2026-12-29T16:23:07.901891+00:00"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 7,
       "catalogCountSource": "https://open.spotify.com/album/1fJ3MkYK5XGngESz7N0MwN",
@@ -1145,7 +1154,15 @@
         "w": 640,
         "h": 640,
         "title": "Sophisticated",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "ef732ad482ee8741a04dae9ec6707f5e44f7a518069f41bc9b5dd12cf3033dbf",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ef732ad482ee8741a04dae9ec6707f5e44f7a518069f41bc9b5dd12cf3033dbf",
+          "verdict": "clear",
+          "reason": "现有精确来源原图实际获取及解码，以整体及原生像素局部目视检查；细节、边缘及字形辨识，未见截图或人为放大迹象。",
+          "checkedAt": "2026-12-29T16:23:07.896517+00:00"
+        }
       },
       "catalogCount": 9,
       "catalogCountSource": "https://open.spotify.com/album/5fsPsDl2PaFrr26PmMAMsl"
@@ -1853,7 +1870,16 @@
         "w": 526,
         "h": 600,
         "title": "Again",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "5b52cebc921a79c8d79c7539b818627744b3616cbece733a1a3bcd5987289f56",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5b52cebc921a79c8d79c7539b818627744b3616cbece733a1a3bcd5987289f56",
+          "verdict": "unclear",
+          "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
+          "checkedAt": "2026-12-29T16:19:25.650875+00:00"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e30c21339dab186b984dc",
       "catalogCount": 12,

@@ -753,7 +753,16 @@
         "title": "Unforgettable (1st Live Concert)",
         "url": "https://image.bugsm.co.kr/album/images/1200/80002/8000221.jpg",
         "w": 1200,
-        "h": 1200
+        "h": 1200,
+        "sha256": "bcd3af40dcae6be3606ccd8b0d163654c76746f6fa7f8f481d0581af2d475e0f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bcd3af40dcae6be3606ccd8b0d163654c76746f6fa7f8f481d0581af2d475e0f",
+          "verdict": "unclear",
+          "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
+          "checkedAt": "2026-12-29T16:19:25.649365+00:00"
+        },
+        "qualityExcluded": true
       },
       "full": false,
       "routeId": "e421622bb79dd4d2b02e7",
@@ -810,6 +819,41 @@
         "https://wiki.d-addicts.com/Brian_Joo"
       ],
       "routeId": "e7629b75516e3783a86d8"
+    },
+    {
+      "title": "Unforgettable 永志难忘演唱会全纪录（台湾 2CD 版）",
+      "date": "2004-06-09",
+      "type": "live",
+      "credit": "FLY TO THE SKY",
+      "catalogNumber": "AVKCD80151/2",
+      "source": "https://www.avex.com.tw/Artist/artist_disco_songlist.asp?CatalogNo=AVKCD80151%2F2",
+      "catalogCount": 22,
+      "catalogCountSource": "https://www.avex.com.tw/Artist/artist_disco_songlist.asp?CatalogNo=AVKCD80151%2F2",
+      "typeSource": "https://www.avex.com.tw/Artist/artist_disco_songlist.asp?CatalogNo=AVKCD80151%2F2",
+      "full": false,
+      "editionNote": "台湾厂牌目录列2CD22个音频曲位，3段现场讲话保留但不计歌曲，组曲保留原曲位，不虚增歌曲数。官方商城另标 2004-06-11，沿目录日2004-06-09。",
+      "routeId": "e3d2ed9c561a281cec3ee",
+      "releaseLabel": "Avex Taiwan",
+      "tracks": [
+        {
+          "title": "親愛的…(Brian)",
+          "credit": "Brian",
+          "number": 3,
+          "disc": 2,
+          "url": "https://www.avex.com.tw/Artist/artist_disco_songlist.asp?CatalogNo=AVKCD80151%2F2",
+          "trackSourceEvidence": "https://www.avex.com.tw/Artist/artist_disco_songlist.asp?CatalogNo=AVKCD80151%2F2",
+          "routeId": "t34ceff28e7515516fa6a",
+          "participationSource": "https://www.avex.com.tw/Artist/artist_disco_songlist.asp?CatalogNo=AVKCD80151%2F2"
+        }
+      ],
+      "scopeNote": "台湾发行厂牌明确记载该成员独唱/合唱及原始盘序；仅呈现这一个真实参与曲位。",
+      "fullEditionLink": {
+        "routeId": "e1d09f8b1d52c929cf22f",
+        "title": "Unforgettable 永志难忘演唱会全纪录（台湾 2CD 版）",
+        "source": "https://www.avex.com.tw/Artist/artist_disco_songlist.asp?CatalogNo=AVKCD80151%2F2",
+        "catalogCount": 22,
+        "artist": "fly-to-the-sky"
+      }
     }
   ],
   "routeHistory": []

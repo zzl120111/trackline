@@ -10007,7 +10007,15 @@
         "source": "https://open.spotify.com/album/04gRvDvXy6ctlFxI3G7Wd5",
         "w": 640,
         "h": 640,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。 同精确官方专辑页OG大封面实际解码；分辨率不计作独立版本。"
+        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。 同精确官方专辑页OG大封面实际解码；分辨率不计作独立版本。",
+        "sha256": "a74c8603747c6b3834ac8bd445b4daa61d39e8918701968266594f912c91d9ac",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a74c8603747c6b3834ac8bd445b4daa61d39e8918701968266594f912c91d9ac",
+          "verdict": "clear",
+          "reason": "现有精确来源原图实际获取及解码，以整体及原生像素局部目视检查；细节、边缘及字形辨识，未见截图或人为放大迹象。",
+          "checkedAt": "2026-12-29T16:23:07.901961+00:00"
+        }
       }
     },
     {
@@ -10173,6 +10181,98 @@
           "reason": "发丝、牙齿与唇纹细节清楚",
           "checkedAt": "2026-12-29T07:20:00+08:00"
         }
+      }
+    },
+    {
+      "title": "Winter Vacation In SMTown.com",
+      "type": "album",
+      "date": "2000-12",
+      "source": "https://music.bugs.co.kr/album/8000384",
+      "catalogCountSource": "https://music.bugs.co.kr/album/8000384",
+      "typeSource": "https://music.bugs.co.kr/album/8000384",
+      "credit": "보아 (BoA)",
+      "catalogCount": 14,
+      "full": false,
+      "tracks": [
+        {
+          "title": "Marry Christmas",
+          "credit": "보아 (BoA)",
+          "disc": 1,
+          "number": 6,
+          "url": "https://music.bugs.co.kr/album/8000384",
+          "routeId": "t500e7cde99473e4e5ba2"
+        },
+        {
+          "title": "Christmas Time",
+          "credit": "보아 (BoA)",
+          "disc": 1,
+          "number": 13,
+          "url": "https://music.bugs.co.kr/album/8000384",
+          "routeId": "t7f044d58d7c19c4c6d75"
+        }
+      ],
+      "routeId": "ee4eff824463221dbae8b",
+      "scopeNote": "Bugs所列本发行共14曲，本页仅呈现2个明确署名该艺人的曲位；非完整合集，未推定SMTOWN合唱曲或个人参与。",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-8000384",
+        "routeId": "eeecb3df306d9c6aa30f5",
+        "title": "Winter Vacation In SMTown.com",
+        "source": "https://music.bugs.co.kr/album/8000384",
+        "catalogCount": 14
+      }
+    },
+    {
+      "title": "SM Best Album 2",
+      "type": "compilation",
+      "date": "2001-05",
+      "source": "https://music.bugs.co.kr/album/8000381",
+      "catalogCountSource": "https://music.bugs.co.kr/album/8000381",
+      "typeSource": "https://music.bugs.co.kr/album/8000381",
+      "credit": "보아 (BoA)",
+      "catalogCount": 30,
+      "full": false,
+      "tracks": [
+        {
+          "title": "ID; Peace B",
+          "credit": "보아 (BoA)",
+          "disc": 1,
+          "number": 7,
+          "url": "https://music.bugs.co.kr/album/8000381",
+          "routeId": "t1f211f6adde7224dd24e"
+        },
+        {
+          "title": "Don't Start Now",
+          "credit": "보아 (BoA)",
+          "disc": 1,
+          "number": 15,
+          "url": "https://music.bugs.co.kr/album/8000381",
+          "routeId": "t088b9bf836a24afadf18"
+        },
+        {
+          "title": "차마 (Every Breath You Take)",
+          "credit": "보아 (BoA)",
+          "disc": 2,
+          "number": 7,
+          "url": "https://music.bugs.co.kr/album/8000381",
+          "routeId": "tca3a1ea7ae72140d0697"
+        },
+        {
+          "title": "비밀일기 (I'm Sorry)",
+          "credit": "보아 (BoA)",
+          "disc": 2,
+          "number": 15,
+          "url": "https://music.bugs.co.kr/album/8000381",
+          "routeId": "t8ab6532c9b549fbb4b12"
+        }
+      ],
+      "routeId": "e4cc2dbd25c96c2064d6b",
+      "scopeNote": "Bugs所列本发行共30曲，本页仅呈现4个明确署名该艺人的曲位；非完整合集，未推定SMTOWN合唱曲或个人参与。",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-8000381",
+        "routeId": "e82b75cec69c1b6c7d233",
+        "title": "SM Best Album 2",
+        "source": "https://music.bugs.co.kr/album/8000381",
+        "catalogCount": 30
       }
     }
   ],
