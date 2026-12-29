@@ -55,7 +55,13 @@
           "disc": 1,
           "number": 5,
           "url": "https://open.spotify.com/track/2edLkLroLy4snAxJt8S2Vc",
-          "routeId": "t847428cdc7601a960d6f"
+          "routeId": "t847428cdc7601a960d6f",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2edLkLroLy4snAxJt8S2Vc",
+            "note": "Spotify 官方录音页核对曲目编号、曲名及署名。曲名明确标明伴奏。"
+          }
         },
         {
           "title": "Peanut Butter - Instrumental",
@@ -63,7 +69,13 @@
           "disc": 1,
           "number": 6,
           "url": "https://open.spotify.com/track/2IXbCw4Lu59C9chv5xx6jm",
-          "routeId": "tdd5d60ef5fdd7d29db41"
+          "routeId": "tdd5d60ef5fdd7d29db41",
+          "trackLanguage": {
+            "kind": "instrumental",
+            "codes": [],
+            "source": "https://open.spotify.com/track/2IXbCw4Lu59C9chv5xx6jm",
+            "note": "Spotify 官方录音页核对曲目编号、曲名及署名。曲名明确标明伴奏。"
+          }
         }
       ],
       "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
