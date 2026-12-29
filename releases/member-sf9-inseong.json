@@ -153,7 +153,18 @@
         "w": 600,
         "h": 600,
         "title": "Watcha Original <DOUBLE TROUBLE> EPISODE.3 Sporty \"Energetic\" - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "d928152fcc81076daf5d1a4287c4e966e38b1c0fd3a5f82999a2920fa2b35698",
+        "pixelSha256": "cd6a0b5ac4d8b97189e6a3781929321938e051be9c291b021f627aa53a0852b6",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "主体及衣领轮廓糊化",
+          "sha256": "d928152fcc81076daf5d1a4287c4e966e38b1c0fd3a5f82999a2920fa2b35698",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -609,6 +620,54 @@
         "title": "Watcha Original <DOUBLE TROUBLE> EPISODE.1 Black Swan",
         "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。"
       }
+    },
+    {
+      "title": "The Matchmakers OST",
+      "date": "2023-12-18",
+      "source": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+      "catalogCount": 9,
+      "catalogCountSource": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2736e18abfa288a455713f0db6d",
+        "source": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+        "w": 640,
+        "h": 640,
+        "title": "The Matchmakers OST",
+        "sha256": "7c025613f11073f3dcdf3533d5e19feb1d62e9635d6f70546ec9be3acc42bb1c",
+        "note": "official album OG original art decoded, not persisted",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7c025613f11073f3dcdf3533d5e19feb1d62e9635d6f70546ec9be3acc42bb1c",
+          "verdict": "clear",
+          "reason": "亲自核看实际原图完整画面和中心1:1像素细节；足够辨别图形边缘、实际文字、服饰或设计材质，无明显软糊插值。原设计渐变、颗粒或柔光不作清晰度推断。 同一确切原像素SHA复用，不由相似度推断。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
+      },
+      "full": false,
+      "credit": "In Seong",
+      "routeId": "e6739f84e5ff8b3faf093",
+      "editionNote": "已核母版曲目署名中明确标出的个人演唱或合作曲位；仅展示个人实际参与，不等同完整母版或全部独立生涯。",
+      "identitySource": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+      "fullEditionLink": {
+        "artist": "source-edition-ff2bdd1c889592",
+        "routeId": "ed4377c95abbca0c4c4b7",
+        "title": "The Matchmakers OST",
+        "source": "https://open.spotify.com/album/7b01fYlcN8LC7D4amLiQd0",
+        "catalogCount": 9
+      },
+      "tracks": [
+        {
+          "title": "Say I Love You",
+          "credit": "INSEONG",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/36RJRwBRXikbYojIpwrwnw",
+          "routeId": "t404afebe4aae61e52997"
+        }
+      ]
     }
   ],
   "routeHistory": []

@@ -732,7 +732,18 @@
         "w": 545,
         "h": 600,
         "title": "4minute World",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "55d35c80b06175868da40b04886f11814f5d0cd48d9b92459fb264ede0991738",
+        "pixelSha256": "9719e7ae5b68f12a393990fb89473d5442566a57562982289188092c43494665",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "人物及服装细节模糊",
+          "sha256": "55d35c80b06175868da40b04886f11814f5d0cd48d9b92459fb264ede0991738",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "full": false,
       "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",

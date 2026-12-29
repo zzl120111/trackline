@@ -1117,7 +1117,18 @@
         "w": 600,
         "h": 600,
         "title": "After School The 6th Maxi Single 'First Love'",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "9570c3ccafbe1f8c347c8a57f9e05bc6f59610ef529c928358bc46fcce56a26e",
+        "pixelSha256": "105a83cfd2ffe32ed6ddb532e233f999b285ca2bfd5920b05002d7457a627473",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "面部和衣物整体软化",
+          "sha256": "9570c3ccafbe1f8c347c8a57f9e05bc6f59610ef529c928358bc46fcce56a26e",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/6dIwlMT5nRODXU03vPs1lv",
@@ -1230,6 +1241,38 @@
         "catalogCount": 13
       },
       "routeId": "eaa68bccb12685af5bc63"
+    },
+    {
+      "title": "오! 영심이 OST",
+      "date": "2023-06-20",
+      "source": "https://music.bugs.co.kr/album/20573184",
+      "type": "ost",
+      "typeSource": "https://music.bugs.co.kr/album/20573184",
+      "catalogCount": 22,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20573184",
+      "full": false,
+      "credit": "Raina",
+      "routeId": "e73d45e54facf098de33b",
+      "editionNote": "已核母版曲目署名中明确标出的个人演唱或合作曲位；仅展示个人实际参与，不等同完整母版或全部独立生涯。",
+      "identitySource": "https://music.bugs.co.kr/album/20573184",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20573184",
+        "routeId": "ebe42cfd869300edd0e8a",
+        "title": "오! 영심이 OST",
+        "source": "https://music.bugs.co.kr/album/20573184",
+        "catalogCount": 22
+      },
+      "tracks": [
+        {
+          "title": "그린나래",
+          "credit": "레이나",
+          "disc": 1,
+          "number": 3,
+          "url": "https://music.bugs.co.kr/album/20573184",
+          "routeId": "t2247a57294adca308544",
+          "sourceLinkScope": "edition"
+        }
+      ]
     }
   ],
   "routeHistory": []

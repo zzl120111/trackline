@@ -193,6 +193,7 @@ def build(root,cover_valid,photo_counts,scope):
    eligible=set(photo_counts.get(i,[]));count=len(eligible);all_photo_sha.update(eligible);c['photoZero']+=count==0;c['photoOne']+=count==1;c['photoTwoToFour']+=2<=count<5;c['photoFiveToFifteen']+=5<=count<=15;c['photoOverFifteen']+=count>15;c['photoAtLeastTwo']+=count>=2;c['photoAtLeastFive']+=count>=5;c['photoAtLeastFifteen']+=count>=15;c['photoAssociations']+=count
    pi=md.get('artists',{}).get(i,{}); clear_photos=set();unclear_photos=set();hd_photos=set();clear_crops=set()
    for ph in [pi.get('photo',{}),*(pi.get('photos') or [])]:
+    if isinstance(ph,dict) and ph.get('identityExcluded') is True:c['excludedIdentityPhotos']+=1;continue
     if isinstance(ph,dict) and ph.get('nonOriginalDerivative') is True:c['excludedNonOriginalPhotos']+=1;continue
     if not isinstance(ph,dict) or not ph.get('localSha256') or (i.startswith('member-') and (ph.get('contextOnly') or ph.get('fullGroupPortrait') or ph.get('personalPortrait') is False)):continue
     q=ph.get('clarityReview',{}); h=ph.get('localSha256')

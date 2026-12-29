@@ -247,7 +247,17 @@
         "w": 640,
         "h": 640,
         "title": "PLAY",
-        "note": "Spotify原始封面，实际解码640×640；合法来源展示引用，非本地图库。"
+        "note": "Spotify原始封面，实际解码640×640；合法来源展示引用，非本地图库。",
+        "sha256": "e0e848090b842aad8dd9d386e5323a7eb116a266832c207139d1a2709f23d4a8",
+        "pixelSha256": "75a312460c5a3b8224dcc07f8c4c45acba93653c172c88afeb4314201bc3d617",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "人物面部和发丝细节可辨",
+          "sha256": "e0e848090b842aad8dd9d386e5323a7eb116a266832c207139d1a2709f23d4a8",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -282,7 +292,18 @@
         "w": 600,
         "h": 600,
         "title": "<THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE",
-        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。"
+        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。",
+        "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
+        "pixelSha256": "e4b15bb4a20a8e2afbe1457d5810d0cddb58cbfb0f99323c7c6fb8e078524003",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "小字与人物原像素明显软化",
+          "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 26,
       "catalogCountSource": "https://music.apple.com/us/album/this-is-for-world-tour-finale-in-seoul-live/6812503580?uo=4",

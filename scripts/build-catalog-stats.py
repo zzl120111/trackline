@@ -150,7 +150,7 @@ def counts(root,profile_photo_counts=None):
   rec=md.get('artists',{}).get(k,{})
   paths=set();valid=set()
   for v in [rec.get('photo',{}),*(rec.get('photos') or [])]:
-   if not isinstance(v,dict) or v.get('nonOriginalDerivative') is True:continue
+   if not isinstance(v,dict) or v.get('nonOriginalDerivative') is True or v.get('identityExcluded') is True:continue
    if k.startswith('member-') and (v.get('contextOnly') is True or v.get('sharedGroupPhoto') is True or v.get('fullGroupPortrait') is True or v.get('personalPortrait') is False or re.search(r'非个人肖像|团体合照|成员合照|多人合照',str(v.get('alt','')))):continue
    path=v.get('localPath')
    if not (isinstance(path,str) and re.fullmatch(r'assets/artist-photos/(?:artist|member)-[a-z0-9-]+\.(?:jpg|png|webp)',path) and (root/path).is_file() and v.get('license')):continue

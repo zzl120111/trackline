@@ -9,7 +9,7 @@
  // rendition or a known non-original derivative. A missing review remains unknown,
  // not verified HD. Check the exact reviewed rendition rather than the artist or title.
  const exactReview=v=>Boolean(v?.clarityReview?.method==='visual-original'&&v.clarityReview?.reason&&v.clarityReview?.sha256&&(v.clarityReview.sha256===v.localSha256||v.clarityReview.sha256===v.sha256));
- const qualityRejected=v=>Boolean(v&&(v.qualityExcluded===true||v.nonOriginalDerivative===true||(exactReview(v)&&v.clarityReview.verdict==='unclear')));
+ const qualityRejected=v=>Boolean(v&&(v.qualityExcluded===true||v.identityExcluded===true||v.nonOriginalDerivative===true||(exactReview(v)&&v.clarityReview.verdict==='unclear')));
  const verifiedClear=v=>Boolean(v&&!qualityRejected(v)&&exactReview(v)&&v.clarityReview.verdict==='clear');
 
  function view(x,h){

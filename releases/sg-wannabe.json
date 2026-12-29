@@ -1644,7 +1644,18 @@
         "w": 600,
         "h": 600,
         "title": "Big4 of Voices In My Dream - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "1a9662cf0a930f03777b9d5ab8ef0659bb544d75f3454c64af2c7eb36fa9df80",
+        "pixelSha256": "f0965f56ac54bde7de6365189e028a0b3a6b991d81abe55a9635d64706db4ba8",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "蓝色字体边缘明显重采样锯齿与糊化",
+          "sha256": "1a9662cf0a930f03777b9d5ab8ef0659bb544d75f3454c64af2c7eb36fa9df80",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e17fe37315398236d3f1c",
       "catalogCount": 2,
@@ -2310,7 +2321,18 @@
         "w": 600,
         "h": 600,
         "title": "SG워너비 & 브라운아이드걸스",
-        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
+        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。",
+        "sha256": "e4092319260d6df7dd8544ddc97263cbc337da44f8ededae7ad72d779e38068c",
+        "pixelSha256": "65b5aece37f8f35102f799a20b466e94c6418f4396ef3c833b39d803c7ab8217",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "主体衣物边缘严重糊化",
+          "sha256": "e4092319260d6df7dd8544ddc97263cbc337da44f8ededae7ad72d779e38068c",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e3689318754d608ef03fa",
       "catalogCount": 6,

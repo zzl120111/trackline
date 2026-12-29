@@ -135,7 +135,15 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "Happy Anding (Original Soundtrack)"
+        "title": "Happy Anding (Original Soundtrack)",
+        "sha256": "a5cf14bd60ba828e396d1809660328e96f5973e8144499149323faf4e80d95d7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "a5cf14bd60ba828e396d1809660328e96f5973e8144499149323faf4e80d95d7",
+          "checkedAt": "2026-12-29"
+        }
       },
       "routeId": "e3fe29e7db0e709da7a39",
       "fullEditionLink": {

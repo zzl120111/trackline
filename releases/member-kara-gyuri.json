@@ -476,7 +476,17 @@
         "w": 599,
         "h": 600,
         "title": "In Love",
-        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
+        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。",
+        "sha256": "828306b61ad00725d41d364e50b6b10a9f876a0b7a27476e65a1354b4c9f2b05",
+        "pixelSha256": "43da8caa50b6ffd6d744ea14e426f5d9de37c388a9bd69873d043e219e9172a1",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "中央字形及人物面部细节保留",
+          "sha256": "828306b61ad00725d41d364e50b6b10a9f876a0b7a27476e65a1354b4c9f2b05",
+          "checkedAt": "2026-12-29"
+        }
       },
       "fullEditionLink": {
         "artist": "kara",
@@ -840,6 +850,40 @@
         "title": "시티헌터 (SBS 수목드라마) - Special",
         "catalogCount": 14
       }
+    },
+    {
+      "title": "DSP Special Album 'White Letter'",
+      "date": "2014-12-15",
+      "source": "https://open.spotify.com/album/4CPM8wc2VajhnblqB1nhju",
+      "type": "compilation",
+      "typeSource": "https://music.bugs.co.kr/album/471022",
+      "catalogCount": 8,
+      "catalogCountSource": "https://open.spotify.com/album/4CPM8wc2VajhnblqB1nhju",
+      "alternateSources": [
+        "https://music.bugs.co.kr/album/471022"
+      ],
+      "full": false,
+      "credit": "Gyuri",
+      "routeId": "eb1fe1ebdfe46b8571bd0",
+      "editionNote": "已核母版曲目署名中明确标出的个人演唱或合作曲位；仅展示个人实际参与，不等同完整母版或全部独立生涯。",
+      "identitySource": "https://open.spotify.com/album/4CPM8wc2VajhnblqB1nhju",
+      "fullEditionLink": {
+        "artist": "source-edition-bb8addd807e8a5",
+        "routeId": "eb7e74afdc60171ebebda",
+        "title": "DSP Special Album 'White Letter'",
+        "source": "https://open.spotify.com/album/4CPM8wc2VajhnblqB1nhju",
+        "catalogCount": 8
+      },
+      "tracks": [
+        {
+          "title": "First Love",
+          "credit": "Park Gyu Ri, Han Seung Yeon",
+          "disc": 1,
+          "number": 5,
+          "url": "https://open.spotify.com/track/5qYzCDUbLqywxyb4WnqXDL",
+          "routeId": "tef0f62194b9aca1bba63"
+        }
+      ]
     }
   ],
   "routeHistory": []

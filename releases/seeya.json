@@ -562,7 +562,17 @@
         "w": 600,
         "h": 538,
         "title": "바보",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "8fdba9c7de38e57ff4c912ea23043767772e58f72209776769b293b02796f53c",
+        "pixelSha256": "7d3f8743bc64f27b0a455504645be87bf55778abcb426186aff8aafab2a58eeb",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "插画线条与颗粒细节清晰",
+          "sha256": "8fdba9c7de38e57ff4c912ea23043767772e58f72209776769b293b02796f53c",
+          "checkedAt": "2026-12-29"
+        }
       },
       "previousEditionSource": "https://music.apple.com/us/album/%EB%B0%94%EB%B3%B4-ep/1655112938",
       "sourceAliasEvidence": {
@@ -960,7 +970,18 @@
         "w": 600,
         "h": 600,
         "title": "Wonder Woman - Single",
-        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。",
+        "sha256": "c160940c6165321286e425184b41ca499457cd72b6c0facdc7ad5fb620d24212",
+        "pixelSha256": "f33d0f632befdf9b824b5ee61719e14fcb3821b680d11d9a5f974f7e2794d31d",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "服装及腿部边缘有严重像素失真",
+          "sha256": "c160940c6165321286e425184b41ca499457cd72b6c0facdc7ad5fb620d24212",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     },
     {

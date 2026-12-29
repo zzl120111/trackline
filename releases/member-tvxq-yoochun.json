@@ -592,7 +592,18 @@
         "w": 599,
         "h": 600,
         "title": "Rising Sun - The 1st Live Concert (Live)",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "57481751c4210a72c1cc46c68f12991e551bb6c132b725026939aa7939ebdcd4",
+        "pixelSha256": "962139f67d9674cfcb76be171ef3053a8e5ca53ea94a68d3955159d764a7ab69",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "人物与衣物标志糊化",
+          "sha256": "57481751c4210a72c1cc46c68f12991e551bb6c132b725026939aa7939ebdcd4",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -689,7 +700,18 @@
         "w": 600,
         "h": 600,
         "title": "Runaway / My Girlfriend (YUCHUN from 東方神起)",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。",
+        "sha256": "64a36b0576b14ee712a713e120b924a4f322f8d1efb2643506a82d86e85ba8f6",
+        "pixelSha256": "474d26d71e622a06a6ac84541900308ec5debb24a752394ee84bb2d7d0e15d5a",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素衣物及面部细节软化",
+          "sha256": "64a36b0576b14ee712a713e120b924a4f322f8d1efb2643506a82d86e85ba8f6",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/runaway-my-girlfriend-yuchun-from-%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7-single/273135276?uo=4",

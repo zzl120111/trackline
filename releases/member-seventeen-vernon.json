@@ -108,7 +108,17 @@
         "source": "https://music.apple.com/us/album/attacca/1589497186?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "9a01087db7c2bcff98becadaf617367e5a9c77e5e8eec1f969742836587e5adb",
+        "pixelSha256": "e0a15027ec0f567d559f4bcbcedea703f5c4e0a29daf794f10ab2cbb7d375d72",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "字形与线段均清晰，渐变为设计",
+          "sha256": "9a01087db7c2bcff98becadaf617367e5a9c77e5e8eec1f969742836587e5adb",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 7,
       "catalogCountSource": "https://www.seventeen-17.jp/posts/discography/oamarv",
@@ -408,7 +418,15 @@
         "title": "Drunken Tiger X: Rebirth of Tiger Jk",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "4ebc975bc7849699584c8f02a6d4ae988a003c3f6ac7548cd469cc4c36a71e31",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "4ebc975bc7849699584c8f02a6d4ae988a003c3f6ac7548cd469cc4c36a71e31",
+          "checkedAt": "2026-12-29"
+        }
       }
     }
   ],

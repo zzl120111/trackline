@@ -2726,7 +2726,18 @@
         "w": 600,
         "h": 600,
         "title": "Dream Drip - Single",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "note": "精确发行ID对应原图实际解码；保留来源引用。",
+        "sha256": "088c4ae3cff6b7e9fc41bac5eebb44855ee48607fca296f3e793e4eae19a6324",
+        "pixelSha256": "20930eff118d099fc69e83caa521c378428872fb3b04cefd64cf93d16331512e",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "头发衣物边缘明显软化",
+          "sha256": "088c4ae3cff6b7e9fc41bac5eebb44855ee48607fca296f3e793e4eae19a6324",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/dream-drip-single/6839515243?uo=4"

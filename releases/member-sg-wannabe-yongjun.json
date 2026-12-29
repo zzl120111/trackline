@@ -514,7 +514,17 @@
         "title": "잔혹한 인턴 OST Part.2",
         "w": 640,
         "h": 640,
-        "note": "Spotify同版发售日期、署名及全部曲序已核；官网图像实测尺寸，仅来源引用。"
+        "note": "Spotify同版发售日期、署名及全部曲序已核；官网图像实测尺寸，仅来源引用。",
+        "sha256": "d96381f002a1e7032771295a31234b2beaae83deedc6d5f1874c6c12a92f362b",
+        "pixelSha256": "ab99adfe5d07176475c5ec98a328947c01c6287e6a93e1def2b06c7b8286790d",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "字形与几何图轮廓分明",
+          "sha256": "d96381f002a1e7032771295a31234b2beaae83deedc6d5f1874c6c12a92f362b",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -587,7 +597,15 @@
         "title": "우리 결혼했어요 (김용준 With 황정음)",
         "w": 640,
         "h": 620,
-        "note": "Spotify同版发售日期、署名及全部曲序已核；官网图像实测尺寸，仅来源引用。"
+        "note": "Spotify同版发售日期、署名及全部曲序已核；官网图像实测尺寸，仅来源引用。",
+        "sha256": "4ed44cc822063190b45b56dc31978f2adaa44e455208912e55e692e7fadb2cce",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "4ed44cc822063190b45b56dc31978f2adaa44e455208912e55e692e7fadb2cce",
+          "checkedAt": "2026-12-29"
+        }
       }
     }
   ],

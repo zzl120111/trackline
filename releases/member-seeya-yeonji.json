@@ -2585,7 +2585,17 @@
         "w": 640,
         "h": 640,
         "title": "MISS TROT2 Death match PART1",
-        "note": "同Spotify发行页面直接提供的Artwork，已真实解码。浏览器展示引用。"
+        "note": "同Spotify发行页面直接提供的Artwork，已真实解码。浏览器展示引用。",
+        "sha256": "9556026376c6e6cd39984932001e8839b22c72039b88aa7b5a56a306dbfdf783",
+        "pixelSha256": "58207deba2eb5d34f2ec85b20e54db6c26add743af11d364e829d5f9f1da550a",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "立体文字转角锋利",
+          "sha256": "9556026376c6e6cd39984932001e8839b22c72039b88aa7b5a56a306dbfdf783",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {
@@ -2636,8 +2646,49 @@
         "w": 640,
         "h": 640,
         "title": "When the Camellia Blooms Special (Original Television Soundtrack)",
-        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。",
+        "sha256": "7cf6f0a42109c714ff7f42356a7a80aaa6302af70e1cbb39d5d017924a369c8e",
+        "pixelSha256": "54387934cf8232ae8ef782f6ac1df17b7a91a83ee745d0db8626a6edacec6518",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "花瓣及边缘的插画轮廓清晰",
+          "sha256": "7cf6f0a42109c714ff7f42356a7a80aaa6302af70e1cbb39d5d017924a369c8e",
+          "checkedAt": "2026-12-29"
+        }
       }
+    },
+    {
+      "title": "우리들의 블루스 OST",
+      "date": "2022-05-24",
+      "source": "https://music.bugs.co.kr/album/20469875",
+      "type": "ost",
+      "typeSource": "https://music.bugs.co.kr/album/20469875",
+      "catalogCount": 30,
+      "catalogCountSource": "https://music.bugs.co.kr/album/20469875",
+      "full": false,
+      "credit": "Kim Yeon-ji",
+      "routeId": "e6772fb6b7c5feb5b0d7d",
+      "editionNote": "已核母版曲目署名中明确标出的个人演唱或合作曲位；仅展示个人实际参与，不等同完整母版或全部独立生涯。",
+      "identitySource": "https://music.bugs.co.kr/album/20469875",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-20469875",
+        "routeId": "e69db65d9d4226176f156",
+        "title": "우리들의 블루스 OST",
+        "source": "https://music.bugs.co.kr/album/20469875",
+        "catalogCount": 30
+      },
+      "tracks": [
+        {
+          "title": "Whisky on the Rock",
+          "credit": "김연지",
+          "disc": 1,
+          "number": 1,
+          "url": "https://music.bugs.co.kr/track/32550557",
+          "routeId": "td284509c35a70a85a1ba"
+        }
+      ]
     }
   ],
   "note": "个人发行：Apple Music 美国区实际可核音频曲序及精确版分母；未覆盖其他参与发行与全生涯，持续补核。",

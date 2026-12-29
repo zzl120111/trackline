@@ -318,7 +318,18 @@
         "w": 600,
         "h": 600,
         "title": "<THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE",
-        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。"
+        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。",
+        "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
+        "pixelSha256": "e4b15bb4a20a8e2afbe1457d5810d0cddb58cbfb0f99323c7c6fb8e078524003",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "小字与人物原像素明显软化",
+          "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 26,
       "catalogCountSource": "https://music.apple.com/us/album/this-is-for-world-tour-finale-in-seoul-live/6812503580?uo=4",
@@ -350,7 +361,17 @@
         "w": 600,
         "h": 600,
         "title": "투유 프로젝트 슈가맨, Pt. 11 - 당돌한 여자",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "c537986fd5c7f6a1e4cae5a8912cef64860827c1ec4c288b7ef8d23e2021135d",
+        "pixelSha256": "b22a2a9640180468c70bd8784aa94dae2b9e973133e463b49f7bcc7128871da8",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "画框文字和人物服饰细节清楚",
+          "sha256": "c537986fd5c7f6a1e4cae5a8912cef64860827c1ec4c288b7ef8d23e2021135d",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/jp/album/%ED%88%AC%EC%9C%A0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8A%88%EA%B0%80%EB%A7%A8-pt-11-%EB%8B%B9%EB%8F%8C%ED%95%9C-%EC%97%AC%EC%9E%90-single/1267694092?uo=4",
