@@ -49,8 +49,16 @@
         "w": 600,
         "h": 600,
         "title": "Goal with Pfull - Single",
-        "sha256": "f22901b514baef84468dbd375578264e6c9000aa30dad602ab5bb50ec787f215",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "sha256": "df2c796805e6970abd52f1898d5fc8e84886c36f52a226fbfe5af5e51dd7771d",
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "5cd0a4c9118777c691d9a98490ab1ff5f5c9aa254cfdfc3249e0aa54974a2109",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "df2c796805e6970abd52f1898d5fc8e84886c36f52a226fbfe5af5e51dd7771d",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

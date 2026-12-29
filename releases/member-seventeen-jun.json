@@ -281,8 +281,16 @@
         "w": 600,
         "h": 600,
         "title": "独家童话 网络剧原声带 - EP",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。",
-        "sha256": "8359fa9732acae12c52eacdab53afc6a89632f8f88becabdd0d3e9aa6c26d81f"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "8359fa9732acae12c52eacdab53afc6a89632f8f88becabdd0d3e9aa6c26d81f",
+        "pixelSha256": "2f04d6777c3afbe5d1ddfe5777de0007dbf2102b5347d26508576419a6fb8acd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "8359fa9732acae12c52eacdab53afc6a89632f8f88becabdd0d3e9aa6c26d81f",
+          "checkedAt": "2026-12-30"
+        }
       },
       "routeId": "e3028b5586e4cff731e27",
       "catalogCount": 4,

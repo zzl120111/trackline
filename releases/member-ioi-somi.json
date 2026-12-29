@@ -222,7 +222,16 @@
         "w": 600,
         "h": 600,
         "title": "GAME PLAN - EP",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "19c66ffc036b27b640ed5b74acd6b473a25ccaa9c35155041acda0b7d03bf8f9",
+        "pixelSha256": "498c9bb9aa4464900385e42d8eec39295a61eafe959f8a093d4b8b1cec13c9b3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "19c66ffc036b27b640ed5b74acd6b473a25ccaa9c35155041acda0b7d03bf8f9",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/game-plan-ep/1700536401?uo=4"
@@ -499,7 +508,16 @@
         "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
         "source": "https://music.apple.com/us/album/keep-it-sexy-mommae-2-feat-jeon-somi-single/1815693738",
         "title": "Keep It Sexy (MOMMAE 2) [feat. JEON SOMI]",
-        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。",
+        "sha256": "05f4c241a1ba73b4ddb78f19e5b6e4fce3d8a2fe915b0b83af042e1f3114a07d",
+        "pixelSha256": "aa49ce69a25813bf1bae392b4f48b464843c89f0de6d5ed873db7253feb118ad",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "05f4c241a1ba73b4ddb78f19e5b6e4fce3d8a2fe915b0b83af042e1f3114a07d",
+          "verdict": "clear",
+          "reason": "600桃红霓虹金属艺术字纹理与细唇纹清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e738eda9b01b6fac021fb"
     },
@@ -617,12 +635,21 @@
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/85/39/8e853946-44ad-da9d-3eb0-ff0447bffa87/cover_KM0021680_1.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/85/39/8e853946-44ad-da9d-3eb0-ff0447bffa87/cover_KM0021680_1.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
         "source": "https://music.apple.com/us/album/%EA%BD%83-%EB%B0%94%EB%9E%8C-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EB%84%88-single/1811926759",
-        "title": "꽃, 바람 그리고 너"
+        "title": "꽃, 바람 그리고 너",
+        "sha256": "e6686e35800d12b3dc06896a967d5533a03ee30d474d0ac89c86e14c8a0fa2da",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e6686e35800d12b3dc06896a967d5533a03ee30d474d0ac89c86e14c8a0fa2da",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "routeId": "ef16259eb1606fe387086"
     }

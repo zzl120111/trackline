@@ -2610,7 +2610,25 @@
         "https://www.youtube.com/watch?v=go7UCA6YFzM"
       ],
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。",
-      "routeId": "ed3c359dbdb0ae2356615"
+      "routeId": "ed3c359dbdb0ae2356615",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/galipette-bibi-remix-single/1582215808",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/c7/9e/25c79e7c-eaf3-5072-f6a9-b6cb2b37b10e/886449520626.jpg/632x632bb.webp",
+        "title": "Galipette (BIBI Remix) - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "9705ab5f61f7fcd2f9e9f6e5524bfbd96d2288b255445d6aab5e7b864caa70bc",
+        "pixelSha256": "c4888fd0723b6e7815a73ba5b63a83cc2d4ac6a00edd31e98be10355188e7621",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "9705ab5f61f7fcd2f9e9f6e5524bfbd96d2288b255445d6aab5e7b864caa70bc",
+          "checkedAt": "2026-12-30T02:39:28.673516+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     }
   ],
   "routeHistory": [

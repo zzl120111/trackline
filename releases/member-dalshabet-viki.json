@@ -78,7 +78,17 @@
         "w": 1200,
         "h": 1200,
         "title": "YouaHolic",
-        "note": "同一Bugs专辑ID原始页面OG封面；实际解码核验，浏览器缓存。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "8fa91c2dd93f4216328f6d28c3f6066e1358c770e2c1531e711115c6a9ebf0c9",
+        "pixelSha256": "ffd70a72f76b694689bd91b173c310f95e8ab392ad5ee14b5d9498bdcfeb885d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
+          "sha256": "8fa91c2dd93f4216328f6d28c3f6066e1358c770e2c1531e711115c6a9ebf0c9",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "fullEditionLink": {
         "artist": "source-edition-bugs-341223",

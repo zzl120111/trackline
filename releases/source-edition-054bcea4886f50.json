@@ -75,7 +75,16 @@
         "w": 640,
         "h": 640,
         "title": "Happy",
-        "note": "精确Spotify发行ID对应官方原图，实际解码，发行题名一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应官方原图，实际解码，发行题名一致。浏览器展示引用。",
+        "sha256": "58bbf219c1dfbcdb0d17cef9295de503bdc4c91e7cbe56fdbbaf4fade6f16658",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。；相同公开图片URL及原像素尺寸；引用这一次实际清晰度审核，不重复请求。",
+          "sha256": "58bbf219c1dfbcdb0d17cef9295de503bdc4c91e7cbe56fdbbaf4fade6f16658",
+          "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "656d3acbe45c5d2f8ca76789d79581120a99bd07a1739c5901bf3b1337d360af"
       }
     }
   ],

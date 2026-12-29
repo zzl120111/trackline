@@ -35,7 +35,24 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber"
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27382d803057f151247e5f2f39a",
+        "source": "https://open.spotify.com/album/4ypUc43Xp946ePF1pZTCLE",
+        "w": 640,
+        "h": 640,
+        "title": "UNDER19 FINAL",
+        "note": "精确发行ID原始封面实际解码；保留官方来源引用。",
+        "sha256": "cfd609c981d103663343a63a67912f16deffd9546e9946620fc07f82fa42ccc2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cfd609c981d103663343a63a67912f16deffd9546e9946620fc07f82fa42ccc2",
+          "verdict": "clear",
+          "reason": "亲自核看实际原图完整画面和中心1:1像素细节；足够辨别图形边缘、实际文字、服饰或设计材质，无明显软糊插值。原设计渐变、颗粒或柔光不作清晰度推断。；同平台发行ID、标题、日期、期望曲数及重叠曲位逐项匹配，复用已核原图SHA，不重复查询。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

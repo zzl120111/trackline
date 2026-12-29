@@ -66,11 +66,20 @@
       "routeId": "ecebb8a42b213569e8dc0",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/d2/60/32d260a8-eb44-70db-9a80-149426a2ba4d/cover_cover-_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/d2/60/32d260a8-eb44-70db-9a80-149426a2ba4d/cover_cover-_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/hi/1476393822",
-        "w": 100,
-        "h": 100,
-        "title": "Hi~"
+        "w": 600,
+        "h": 600,
+        "title": "Hi~",
+        "sha256": "13e62785910d753cf0bb7a376b567dbadcb174cb1ec61b49655de59efb6f0cdf",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "sha256": "13e62785910d753cf0bb7a376b567dbadcb174cb1ec61b49655de59efb6f0cdf",
+          "checkedAt": "2026-12-28"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "catalogCount": 11,
       "catalogCountSource": "https://music.apple.com/us/album/hi/1476393822",
@@ -109,11 +118,20 @@
       "routeId": "e43f5d65eb7f6f0969258",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ca/c0/69/cac06977-fed8-cfc7-6070-51718b62682b/cover-_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ca/c0/69/cac06977-fed8-cfc7-6070-51718b62682b/cover-_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/girls-invasion/1476490412",
-        "w": 100,
-        "h": 100,
-        "title": "Girls’ Invasion"
+        "w": 600,
+        "h": 600,
+        "title": "Girls’ Invasion",
+        "sha256": "4c845745ff890937645b47b5cdd04f3b5e196753398e393a8d2622757bf357d6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "sha256": "4c845745ff890937645b47b5cdd04f3b5e196753398e393a8d2622757bf357d6",
+          "checkedAt": "2026-12-28"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "catalogCount": 9,
       "catalogCountSource": "https://music.apple.com/us/album/girls-invasion/1476490412",

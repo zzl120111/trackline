@@ -21,6 +21,8 @@ jobs:
           mkdir public
           git archive HEAD | tar -x -C public
           rm -rf public/.github public/README.md
+          node scripts/assemble-photo-originals.cjs public publish
+          node scripts/prepare-public-photo-archive.cjs public apply
           for page in index.html charts.html news.html artists/index.html calendar.html history/index.html; do
             test -s "public/$page"
           done
@@ -29,6 +31,7 @@ jobs:
           node scripts/build-detail-shards.cjs public
           node --check public/room.js
           node --check public/following.js
+          node scripts/prepare-public-photo-archive.cjs public measure
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

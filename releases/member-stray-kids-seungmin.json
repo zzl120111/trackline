@@ -506,11 +506,20 @@
       "routeId": "e33c394c802d6f7d72351",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/c5/dc/55c5dc38-e128-f296-e26b-b2bbd1b379dd/8809928953267_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/c5/dc/55c5dc38-e128-f296-e26b-b2bbd1b379dd/8809928953267_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1800385825",
-        "w": 100,
-        "h": 100,
-        "title": "Truman (HAN & Felix)"
+        "w": 600,
+        "h": 600,
+        "title": "Truman (HAN & Felix)",
+        "sha256": "7842e9ec79b66893f7b0e6a59ada706c729125269e43583e57cc1c52be2ca22e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7842e9ec79b66893f7b0e6a59ada706c729125269e43583e57cc1c52be2ca22e",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1800385825",

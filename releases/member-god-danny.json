@@ -231,7 +231,16 @@
         "w": 600,
         "h": 600,
         "title": "Chabak- Night of Murder and Romance (Original Soundtrack)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "aa4f1f38818b283e68ee87d95773cc2ba852d262e4f77e92fcbba252a344283c",
+        "pixelSha256": "3953b12e6c8552697831f920acca5d1781071b66d137a82ddbbb0e45207880ec",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "aa4f1f38818b283e68ee87d95773cc2ba852d262e4f77e92fcbba252a344283c",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 27,
       "catalogCountSource": "https://music.apple.com/us/album/chabak-night-of-murder-and-romance-original-soundtrack/1718497771?uo=4",
@@ -475,7 +484,27 @@
           "url": "https://open.spotify.com/track/4kz6erwUT8dQarcFkqqiqR",
           "routeId": "tba4727526f5e42fd9561"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730f1a682e4d8c9dba1124d1f2",
+        "source": "https://open.spotify.com/album/1nxFoHukj3tpTUbnXrlDdE",
+        "w": 640,
+        "h": 640,
+        "title": "더 플레이리스트 Part. 4",
+        "method": "实时同Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "11127a729f7f363c1ad19cc3d17bcab773675249276c1073021d00338f8a0691",
+        "pixelSha256": "576b8b605d2528ddf25dac87b2573f8a1681a3b70d07c2d2a47a31502257587e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "11127a729f7f363c1ad19cc3d17bcab773675249276c1073021d00338f8a0691",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

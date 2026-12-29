@@ -42,7 +42,19 @@
         "w": 640,
         "h": 640,
         "title": "SBS 드라마 천만번 사랑해 OST Part.2",
-        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。",
+        "sha256": "727814df7a74ee11cd301590afdf464d512c1df8fc3b814128c050b2d46449c8",
+        "pixelSha256": "64d10ac1e133833c6a1224d44a68cbe7a4fb95a7ea9b88ef70f4a7b62a5c4ad1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "727814df7a74ee11cd301590afdf464d512c1df8fc3b814128c050b2d46449c8",
+          "verdict": "unclear",
+          "reason": "剧照衣物、人手与字体明显低分辨率块状及虚化。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -234,12 +246,23 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022ef7fcc264777b64005989b2",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732ef7fcc264777b64005989b2",
         "title": "나르시스 Narcissus - SM STATION",
         "source": "https://open.spotify.com/album/2ILPILltUQiB6ONMZcRGqK",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        "w": 640,
+        "h": 640,
+        "note": "同一官方Spotify专辑ID，题名与原图资产后缀一致；官方页面原始640图实际解码及目视，非猜测链接。",
+        "sha256": "26071f03895c558798d2ccf437e52acbc578627928882b668fbbe57a591cb71e",
+        "pixelSha256": "38aac472688aafc6c558690039a9cb95dd052fd6eab1e5fee1fb76425eb5dfd2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "26071f03895c558798d2ccf437e52acbc578627928882b668fbbe57a591cb71e",
+          "verdict": "clear",
+          "reason": "细长白色字形和小字干净。",
+          "checkedAt": "2026-12-30T02:01:02+08:00"
+        },
+        "officialPageTitle": "Listen to 나르시스 Narcissus - SM STATION - Single by Kim Jung Mo | Spotify",
+        "officialPageDescription": "Kim Jung Mo · Single · 2016 · 2 songs"
       }
     },
     {
@@ -500,7 +523,16 @@
         "w": 640,
         "h": 640,
         "title": "Falling Blossoms",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "6bb18dc204413fc5a2183bbb63b1260041ac8a7105024bd03cf5defe8ebc0855",
+        "pixelSha256": "8da57b11a8af6fd589e7197f1daa09e4cad4d2ca4ab91fc8230134123338d079",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6bb18dc204413fc5a2183bbb63b1260041ac8a7105024bd03cf5defe8ebc0855",
+          "verdict": "clear",
+          "reason": "手写字细边、石砖纹理和条纹衣料清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {
@@ -532,7 +564,16 @@
         "title": "Old Movie",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "b735611dc09a04421043bed39c4d1f8f3eeb001191781d96f7d86a5bcce85de1",
+        "pixelSha256": "c57607bee1f3afce08eac5f5575bd136b11696ebd789fb77e2af11a6fe9f22c6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b735611dc09a04421043bed39c4d1f8f3eeb001191781d96f7d86a5bcce85de1",
+          "verdict": "clear",
+          "reason": "格纹大衣线条、木凳和背景边缘清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {

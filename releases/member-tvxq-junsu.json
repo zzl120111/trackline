@@ -382,7 +382,16 @@
         "source": "https://music.apple.com/us/album/tarantallegra/1760997247?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "d34b47ae96774999514805595edf251f63d3a28a60f29f3d840dbd6937eee676",
+        "pixelSha256": "fd00773b46c95595f956f40a4a55ba4c0371ad2821ef3a38d42248c4fbf6a986",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "d34b47ae96774999514805595edf251f63d3a28a60f29f3d840dbd6937eee676",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -513,12 +522,21 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c5/7d/66/c57d66d9-0187-cf92-7eae-880b3fc8da9d/XIA_Tarantallegra.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c5/7d/66/c57d66d9-0187-cf92-7eae-880b3fc8da9d/XIA_Tarantallegra.jpg/612x612bb.webp",
         "source": "https://music.apple.com/us/album/tarantallegra/527193583?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 612,
+        "h": 612,
         "title": "Tarantallegra",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。",
+        "sha256": "d7755cabdd80156848a2734b0eb3973a3c698cfc344f135a5cd283ff83e345e6",
+        "pixelSha256": "409e111c396d81869ba79be391e5e19a22c28721e362955e8b4c5e541d580040",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d7755cabdd80156848a2734b0eb3973a3c698cfc344f135a5cd283ff83e345e6",
+          "verdict": "clear",
+          "reason": "612实际原生黑白蕾丝网孔、眼睫及白色字形锐利",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        }
       }
     },
     {
@@ -599,7 +617,16 @@
         "source": "https://music.apple.com/us/album/uncommitted-ep/1623536233?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "276d7f30dd149298f69cb144669e6354bc61e424543db962211f3e21e111288a",
+        "pixelSha256": "f3dd36b28977b08ef3fac582a00671c923fc0a4278043808ebe1446ab4d0fc4b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "276d7f30dd149298f69cb144669e6354bc61e424543db962211f3e21e111288a",
+          "verdict": "clear",
+          "reason": "600与#497同白西服画作，衣领和白字清晰，保留独立路由不重复计为不同封面设计",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -685,7 +712,16 @@
         "source": "https://music.apple.com/us/album/uncommitte-d-ep/552309641?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "55a396acd0643ca110a998591ff943ccd102fbf59b2cb336d0fa2b32c3bc09ce",
+        "pixelSha256": "fdc407b657c337843948dc4b0169feaa160566dcbba52824f148fa62a5d00fbc",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "55a396acd0643ca110a998591ff943ccd102fbf59b2cb336d0fa2b32c3bc09ce",
+          "verdict": "clear",
+          "reason": "600白色西服线条与字形边界明确",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -742,7 +778,16 @@
         "source": "https://music.apple.com/us/album/thank-u-for-single/591039420?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "92d5a8d1255714ed03cea235219746b4df5f3feddd9ea9187ee74aa6c3f2bf05",
+        "pixelSha256": "dab33ac16b53ed27e0733763e8ae934987262bc1e3edaf0c2065d57dbb9b7133",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "92d5a8d1255714ed03cea235219746b4df5f3feddd9ea9187ee74aa6c3f2bf05",
+          "verdict": "clear",
+          "reason": "600白色针织衣物纤维和彩色手绘字明确",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -808,7 +853,19 @@
         "source": "https://music.apple.com/us/album/mandate-of-heaven-original-television-soundtrack-pt/1805519873?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "7a39a0d5032607dbb23103d1506a83c75af77f97b90e2cb415c59d4607a4ad83",
+        "pixelSha256": "e6327418560c59f402e702317658c450e7d0d6d9a180eaa6b9a12d709601dc1d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7a39a0d5032607dbb23103d1506a83c75af77f97b90e2cb415c59d4607a4ad83",
+          "verdict": "unclear",
+          "reason": "600OST人像背景和衣边整体明显柔糊",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -976,12 +1033,21 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/71/49/6f7149ed-46db-798e-5ad7-6e58b25002ec/8804775050169.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/71/49/6f7149ed-46db-798e-5ad7-6e58b25002ec/8804775050169.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/incredible/1895826156?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 632,
+        "h": 632,
         "title": "INCREDIBLE",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。",
+        "sha256": "5db18a273e78263beb233f58644e537ec96636842b7f05afafd60561a4678e48",
+        "pixelSha256": "b024c3d6d1008de24a2e9d62e5ef807f1f8db881ad5a78798eb60d2cf34b3678",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5db18a273e78263beb233f58644e537ec96636842b7f05afafd60561a4678e48",
+          "verdict": "clear",
+          "reason": "632彩色人像蝴蝶纹理和面部轮廓、色块边缘清楚",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        }
       }
     },
     {
@@ -1168,7 +1234,16 @@
         "w": 600,
         "h": 600,
         "title": "Musical December 2013 With KIMJUNSU - EP",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "746ee4bf6447bc1eb9b11ecad8ab5a5d04fc6853820e6f17b75d555120d65df4",
+        "pixelSha256": "3771b22c96a9021b26487f59d553c2523c5d5defbccb1793bb5d3eab0bf25df6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "746ee4bf6447bc1eb9b11ecad8ab5a5d04fc6853820e6f17b75d555120d65df4",
+          "verdict": "clear",
+          "reason": "衣料针织细纹与唇部边缘清楚。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -1684,12 +1759,21 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3b/b0/93/3bb093fe-8124-125a-55cd-277634e26835/8809795774972.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3b/b0/93/3bb093fe-8124-125a-55cd-277634e26835/8809795774972.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/flower-special-edition/1567846614?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 632,
+        "h": 632,
         "title": "Flower (Special Edition)",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。",
+        "sha256": "37203fe9cb11725751df10064de25df9e147e4e1ee5e2ac185159ccf6f475e6a",
+        "pixelSha256": "687e5438065a6b1a221dd4fe5e6d316221cfb44c01c0defae5f5af67fe1f5f7f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "37203fe9cb11725751df10064de25df9e147e4e1ee5e2ac185159ccf6f475e6a",
+          "verdict": "clear",
+          "reason": "632金色花朵细纹与黑底装饰线、金字边界清楚",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        }
       }
     },
     {
@@ -1973,7 +2057,16 @@
         "source": "https://music.apple.com/us/album/yesterday/1895825669?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "fcbcc5b32784327181aaff9f61dff7579b0fcf6a2c503535ce5749ef021e95d6",
+        "pixelSha256": "bd0d1748deba62248e1042378c4793abd8bda3c4365d1af15a098e2b7979449d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fcbcc5b32784327181aaff9f61dff7579b0fcf6a2c503535ce5749ef021e95d6",
+          "verdict": "clear",
+          "reason": "手写字边缘、小英文字与纸面纹理明确。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -2207,12 +2300,21 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/b0/a4/afb0a4d3-0c89-0074-0b84-c5bc05be4ccb/8804775070877.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/b0/a4/afb0a4d3-0c89-0074-0b84-c5bc05be4ccb/8804775070877.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/xignature/1895826228?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 632,
+        "h": 632,
         "title": "XIGNATURE",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。",
+        "sha256": "1fca96c360b1c226d1cc4feece7c2762a4ed5a9729508792be050ab5210c3493",
+        "pixelSha256": "44f0619efe0b522ca46b6a62b6d814a1c9e871bd699f778fd40698bfe51ea45d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1fca96c360b1c226d1cc4feece7c2762a4ed5a9729508792be050ab5210c3493",
+          "verdict": "clear",
+          "reason": "632涂色几何图案、细文字边线与深浅线条原生清楚",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        }
       }
     },
     {
@@ -2928,7 +3030,16 @@
         "source": "https://music.apple.com/us/album/dimension-ep/1613713464?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "f2daa9694c4da5959fd5a14c712da963c14609c24dc686c1631194eb1284954c",
+        "pixelSha256": "d66f798c967d334cb734e6af32a4ec053fc97bf3425e090e53c1f2a3a351bff8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f2daa9694c4da5959fd5a14c712da963c14609c24dc686c1631194eb1284954c",
+          "verdict": "clear",
+          "reason": "600人像眼眉、链饰与苔藓植被细节清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -3099,7 +3210,16 @@
         "w": 600,
         "h": 600,
         "title": "Behind Every Star (Original Television Soundtrack), Pt.2 - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "4d948cfdbe1878f1c077d60b71c7247634141476a59ba209201a4f41e4c520f8",
+        "pixelSha256": "acf9a82ec04cb0f81b897a4f5b620465182881049363bc64dbfa3153a70192b3",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4d948cfdbe1878f1c077d60b71c7247634141476a59ba209201a4f41e4c520f8",
+          "verdict": "clear",
+          "reason": "600人物眼眉发丝、电话及领带织纹和笔记纸边清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -3275,7 +3395,16 @@
         "source": "https://music.apple.com/us/album/red-diamond-single/1703681934?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "b04ae731ebbb936932870fd323b9c3868e3f26f50de962c4b1733faec13d8cf8",
+        "pixelSha256": "206d467020b6ade97e2c42abf4040c1f3467ffeded3d6c9bf4f48baf2e31697d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b04ae731ebbb936932870fd323b9c3868e3f26f50de962c4b1733faec13d8cf8",
+          "verdict": "clear",
+          "reason": "600黑色织孔及白衬织纹、腕饰、手部线条清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -3818,7 +3947,15 @@
         "h": 600,
         "title": "Lucky Romance (Original Television Soundtrack)",
         "sha256": "7095540b9ca13beb023d292d6e8394fc95706f208dedaf220bcb9e22c5cd02fa",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "61dabc89e13968046cafa8a81a9a4b0c459f5bc4b3ea7d467e00abd77d7142ad",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "7095540b9ca13beb023d292d6e8394fc95706f208dedaf220bcb9e22c5cd02fa",
+          "checkedAt": "2026-12-30"
+        }
       },
       "participation": true,
       "participationSource": "https://music.apple.com/us/song/1134335585",

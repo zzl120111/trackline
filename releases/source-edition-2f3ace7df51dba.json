@@ -191,7 +191,24 @@
       "additionalSource": "https://music.apple.com/us/album/1674946336",
       "editionNote": "官方完整来源版；不是参与成员个人独立发行。",
       "sourceMotherEdition": true,
-      "routeId": "ef2505b2653262091f8a5"
+      "routeId": "ef2505b2653262091f8a5",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731b27b7abd03f5e7c1efae194",
+        "source": "https://open.spotify.com/album/0KZdmLmSzYj1N9zb794i9r",
+        "w": 640,
+        "h": 640,
+        "title": "KPOP (Original Broadway Cast Recording)",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "ee016cf84fdd28243219a9c0a3a8f534535d6c5a6ed3bfb07cc53948723ed77d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "ee016cf84fdd28243219a9c0a3a8f534535d6c5a6ed3bfb07cc53948723ed77d",
+          "checkedAt": "2026-12-29"
+        }
+      }
     }
   ],
   "routeHistory": []

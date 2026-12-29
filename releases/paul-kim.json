@@ -1957,7 +1957,19 @@
         "source": "https://music.apple.com/us/album/summer-re-single/1732910414?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "7ced316e59f4f02657f3fc66cc8f196df9d5b3eca0b1b1bbef4449b217182a78",
+        "pixelSha256": "264aec8e6ef3bd3ecaef2f4fcca1ea42f1c12b7044b32765f1bd2c1e5fdbff13",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7ced316e59f4f02657f3fc66cc8f196df9d5b3eca0b1b1bbef4449b217182a78",
+          "verdict": "unclear",
+          "reason": "600远景人群面部细节不足、海边整体柔糊",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "catalogCount": 3,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1732910414&entity=song&country=us&limit=200"

@@ -404,7 +404,16 @@
         "w": 600,
         "h": 600,
         "title": "Darling U",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "f951ca73dfd66cda29deef1b392a709b2ac063ba4712566adf90637ed03b081a",
+        "pixelSha256": "6bd17f0e92038fcb8904565583bd49e7f9567f6bfd43340aabcfbdb95928d6ad",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f951ca73dfd66cda29deef1b392a709b2ac063ba4712566adf90637ed03b081a",
+          "verdict": "clear",
+          "reason": "600彩色方块拼贴艺术文字与平面色块边缘清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -625,7 +634,16 @@
         "source": "https://music.apple.com/us/album/story/1450485628",
         "w": 600,
         "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。",
+        "sha256": "30829d098215572939c8782005492fdfd7925bc92bd0532015f2747c51d64b84",
+        "pixelSha256": "3b046346087d8c66dbdc2db62bcec7b06a48098835e0b5cb06c528317d58f5df",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "30829d098215572939c8782005492fdfd7925bc92bd0532015f2747c51d64b84",
+          "verdict": "clear",
+          "reason": "眼睛、发丝及针织衣料可辨。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -964,7 +982,19 @@
         "source": "https://music.apple.com/us/album/not-nightmare-christmas-single/1717115866",
         "w": 600,
         "h": 600,
-        "note": "复核原有精确同版发行ID/标题/曲数的已解码小图证据，同一原始封面600档本轮实际解码，仅展示来源链接。"
+        "note": "复核原有精确同版发行ID/标题/曲数的已解码小图证据，同一原始封面600档本轮实际解码，仅展示来源链接。",
+        "sha256": "9b807ba28065e371c0ca3943705de98f482c67ed2d4e20f29b9a8386d0c83079",
+        "pixelSha256": "2c13dc027a472a6d21b081092ddb01b53a741160caf8179a4a69a07993699529",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9b807ba28065e371c0ca3943705de98f482c67ed2d4e20f29b9a8386d0c83079",
+          "verdict": "unclear",
+          "reason": "600暗色柔光人像发丝部分可见但整体图面和标题软糊，严格不计",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -2165,7 +2195,16 @@
         "title": "It's Complicated - The 6th Mini Album",
         "w": 640,
         "h": 640,
-        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。"
+        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。",
+        "sha256": "e0bb4692a59b2aa58159eb49f8df7ea6bb4e518fe84e9bbc609b4f7f5ca8bbb3",
+        "pixelSha256": "3731a0e3c2427877d8dcc3fcf0016eaecffaccb8b54135068558077948d1aee0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e0bb4692a59b2aa58159eb49f8df7ea6bb4e518fe84e9bbc609b4f7f5ca8bbb3",
+          "verdict": "clear",
+          "reason": "服装褶皱与椅面轮廓清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {

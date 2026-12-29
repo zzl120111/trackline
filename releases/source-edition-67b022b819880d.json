@@ -65,7 +65,26 @@
       "additionalSource": "https://music.bugs.co.kr/album/373622",
       "editionNote": "官方完整来源版；不是参与成员个人独立发行。",
       "sourceMotherEdition": true,
-      "routeId": "e7af2e2d4323d10f08745"
+      "routeId": "e7af2e2d4323d10f08745",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27314ca7a6d559f9093563b7a39",
+        "source": "https://open.spotify.com/album/6YhmXFg7YfSosgUWL5yqrG",
+        "title": "A Good Girl",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。",
+        "sha256": "19f8d5bc5686c96240ae10c7605bb10b570f458eb453f41c21a633eb820df3e1",
+        "pixelSha256": "be83a2659b0c71b34b97cf02b44fe5e8b80e04620c966ddd482d14fb7e2aeae2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "19f8d5bc5686c96240ae10c7605bb10b570f458eb453f41c21a633eb820df3e1",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

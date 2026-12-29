@@ -173,8 +173,16 @@
         "w": 600,
         "h": 600,
         "title": "투유 프로젝트 슈가맨, Pt. 6 - Single",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "14888f596459e32a7fd61ae26b68cf3571ebe68bb0a14aa42370fef0dc900685"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "8bced9d4e2bbe2c087b93e59b53369690729820d6edb4cc5d2003897d916ce33",
+        "pixelSha256": "b2c3891bad5b450920bc7a0b52509552e64d530ac334ecf20f74819d5706e854",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "8bced9d4e2bbe2c087b93e59b53369690729820d6edb4cc5d2003897d916ce33",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/%ED%88%AC%EC%9C%A0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8A%88%EA%B0%80%EB%A7%A8-pt-6-single/1267151931?uo=4",
@@ -772,11 +780,24 @@
       "routeId": "e7928edfb995dc417a7eb",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e1/af/e0/e1afe00d-6e95-c1dc-1e6e-77f3b6815c53/6942248336913.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e1/af/e0/e1afe00d-6e95-c1dc-1e6e-77f3b6815c53/6942248336913.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/blue-s/1695491416",
-        "w": 100,
-        "h": 100,
-        "title": "BLUE;S"
+        "w": 632,
+        "h": 632,
+        "title": "BLUE;S",
+        "sha256": "af68c7297550c0146751f0eab10f7d731f338ba8f065b7d7639ad37cfbdefc54",
+        "pixelSha256": "d384ffcb00b68beb7b9cc8fdec66574d9ad9e28b2eae9f90b087e174c21cf8c1",
+        "evidence": "https://music.apple.com/us/album/blue-s/1695491416",
+        "sourceAlbumId": "1695491416",
+        "sourceAlbumTitle": "BLUE;S",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "af68c7297550c0146751f0eab10f7d731f338ba8f065b7d7639ad37cfbdefc54",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/blue-s/1695491416?uo=4",
@@ -1687,8 +1708,16 @@
         "w": 600,
         "h": 600,
         "title": "Gyeongseong Creature S2 (Original Soundtrack) - EP",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "2a1488bb911a0468ae4fd9155dca406517e47a3b86b52f32b3a9d9ca8dfe2de7"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "2a1488bb911a0468ae4fd9155dca406517e47a3b86b52f32b3a9d9ca8dfe2de7",
+        "pixelSha256": "66ea5dcfc2b8ecebe6cfb382a5d2eb1ebcf8742789372ea9c169140b529bd659",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "2a1488bb911a0468ae4fd9155dca406517e47a3b86b52f32b3a9d9ca8dfe2de7",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/gyeongseong-creature-s2-original-soundtrack-ep/1768234415?uo=4",

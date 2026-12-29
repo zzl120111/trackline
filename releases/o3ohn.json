@@ -1346,7 +1346,16 @@
         "w": 600,
         "h": 600,
         "title": "SUBHUMAN",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "9ed90f4200953523d213fe0a487f7f3bba0ba48208006fa9ebdd91a451fe2e87",
+        "pixelSha256": "0a98dcb8b056382d38acd27a591617b92ebf888591e2042ea48916b7ff5a8f09",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "9ed90f4200953523d213fe0a487f7f3bba0ba48208006fa9ebdd91a451fe2e87",
+          "checkedAt": "2026-12-30"
+        }
       },
       "fullEditionLink": {
         "routeId": "e3b0e8b95c72acfab7d49",

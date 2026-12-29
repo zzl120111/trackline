@@ -137,7 +137,19 @@
         "title": "해결사",
         "w": 572,
         "h": 600,
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "6b47277a029b38d7fcd68e230bf5d11a6af79ada3c302693ca4f42e941fa79ea",
+        "pixelSha256": "4aaff8a577c0df2baf1154f1812b94f16b181a3ccaeddbab4c842110e7617405",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6b47277a029b38d7fcd68e230bf5d11a6af79ada3c302693ca4f42e941fa79ea",
+          "verdict": "unclear",
+          "reason": "脸部五官及发丝低清。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "catalogCount": 10,
       "catalogCountSource": "https://music.apple.com/us/album/%ED%95%B4%EA%B2%B0%EC%82%AC-the-1st-album/1060504276?uo=4",
@@ -2427,7 +2439,19 @@
         "w": 600,
         "h": 600,
         "title": "Summer Story 2005",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "8d72d1460f5a257c702b9bb53dd86c8c8a44ff036134fc1a4f9420114cbe5d57",
+        "pixelSha256": "d70ea64776ca2e1fda771fff4a7fc1d81776969200394dda15acfe72e216f036",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8d72d1460f5a257c702b9bb53dd86c8c8a44ff036134fc1a4f9420114cbe5d57",
+          "verdict": "unclear",
+          "reason": "人物五官及发丝低清，手绘边缘亦偏模糊。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/summer-story-2005/403133571?uo=4"
@@ -3907,7 +3931,16 @@
         "w": 640,
         "h": 640,
         "title": "The Classic",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "c960d819ac848ebe5e6af24c64092d6acdf8c31169c79861b61144f94936ad64",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c960d819ac848ebe5e6af24c64092d6acdf8c31169c79861b61144f94936ad64",
+          "verdict": "clear",
+          "reason": "黑色标题字形和米色原生颗粒明确。；相同公开图片URL及原像素尺寸；引用这一次实际清晰度审核，不重复请求。",
+          "checkedAt": "2026-12-30T02:01:02+08:00"
+        },
+        "pixelSha256": "103fe6c17c9496ca055fce0651e1ff88cb99a7d7334c127db268c7b19d12792f"
       }
     },
     {
@@ -4060,7 +4093,16 @@
         "w": 640,
         "h": 640,
         "title": "WE",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "9fd484e689b2dc611ada9328b0000e252d514aae701606cbc4af15c41bec1e80",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9fd484e689b2dc611ada9328b0000e252d514aae701606cbc4af15c41bec1e80",
+          "verdict": "clear",
+          "reason": "人物衣料细褶、发丝及手指可辨；Apple同一画面不算不同艺术图案。；相同公开图片URL及原像素尺寸；引用这一次实际清晰度审核，不重复请求。",
+          "checkedAt": "2026-12-30T02:01:02+08:00"
+        },
+        "pixelSha256": "1f19c5ea56486d42c39c0edce3b16a02835e659878d982b1048c7c318572e1ac"
       }
     },
     {
@@ -4092,7 +4134,16 @@
         "title": "아는 사이",
         "w": 640,
         "h": 640,
-        "note": "独立Spotify官方原版：同发行日期及曲数、逐曲位名称别名/罗马字或相同曲名核对，保留既有第三方版次来源；高清封面原图实解码，浏览器展示引用（非本地图）。"
+        "note": "独立Spotify官方原版：同发行日期及曲数、逐曲位名称别名/罗马字或相同曲名核对，保留既有第三方版次来源；高清封面原图实解码，浏览器展示引用（非本地图）。",
+        "sha256": "f8671786a9337eabe3a435296ee9e04d77a939459ec604a80030feeb81975098",
+        "pixelSha256": "9eadede6083370868df437d4af37de93f3b309c90068957b830abeb39f710ffa",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f8671786a9337eabe3a435296ee9e04d77a939459ec604a80030feeb81975098",
+          "verdict": "clear",
+          "reason": "衣料细格纹、粗体文字及局部发丝清晰。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {
@@ -4351,7 +4402,16 @@
         "w": 640,
         "h": 640,
         "title": "SHINHWA TWENTY GIFT SINGLE ‘All Your Dreams’",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "f12da35e13bae0fffadc93ffa501ee2593edddf5660dee0d3cccffe78426af6f",
+        "pixelSha256": "79e7c9cf1b0057b2388ecf0d199535d1572cb32f1babde02fc669e991fd3cc90",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f12da35e13bae0fffadc93ffa501ee2593edddf5660dee0d3cccffe78426af6f",
+          "verdict": "clear",
+          "reason": "衣物褶皱、靴子和白色标题边缘清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       },
       "alternateSources": [
         "https://music.apple.com/us/album/shinhwa-twenty-gift-single-all-your-dreams-single/1363837908"
@@ -4556,7 +4616,17 @@
         "w": 600,
         "h": 854,
         "title": "2005 Japan Tour (Live)",
-        "note": "官方同一发行ID/日期/全曲数/曲位核对；1000尺寸矩形原图实际解码，与600尺寸图一致且实质细节残差确认，并非简单放大；仅网页来源引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "08d4b3ca0488fd21b820e5b0f9d9f14057ce26f91f9bcd4f719cf063f16511a4",
+        "pixelSha256": "dc662781bde8d375ad01a2b54f9af39b4f236acb97c47ade565b75e898d304d4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
+          "sha256": "08d4b3ca0488fd21b820e5b0f9d9f14057ce26f91f9bcd4f719cf063f16511a4",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e900846873316cbeb2c56",
       "catalogCount": 11,
@@ -4660,7 +4730,16 @@
         "w": 600,
         "h": 600,
         "title": "We",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "cac222759b9d941e4a06432c7056446cae6ee3cec2e39f49617dec44251b0131",
+        "pixelSha256": "b08be48e793712fd3ca728780342368b3af52de0d45e9c79f90f3e351719a04c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cac222759b9d941e4a06432c7056446cae6ee3cec2e39f49617dec44251b0131",
+          "verdict": "clear",
+          "reason": "衣料褶皱、手指和发丝明确。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e4703a3b8808f1c031c64",
       "catalogCount": 10,
@@ -5525,7 +5604,19 @@
         "w": 600,
         "h": 600,
         "title": "우리들의 마음에는 태양이 있어",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "ec6eadbdf82dbaffe834ec68c8451f7423a1277381002f7a7f5a988f6fbc168a",
+        "pixelSha256": "2cd6856d8834d8deaa89e704faab891ccd308f8941758044ba1049cef2786d40",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ec6eadbdf82dbaffe834ec68c8451f7423a1277381002f7a7f5a988f6fbc168a",
+          "verdict": "unclear",
+          "reason": "600黑白老照片人物脸部和头发明显软糊",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "routeId": "e1b43826b870f68f4093f",
       "catalogCount": 4,
@@ -5637,7 +5728,16 @@
         "w": 588,
         "h": 600,
         "title": "SHINHWA 9th",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "f3108db4dbc1b82aac38cc52b66eaf5c3f173f3162176eefcf199ce3f423b430",
+        "pixelSha256": "4e43ddfa6706278f38d0324775e7ff122867a67b920e354a07ac023169ee7e72",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "f3108db4dbc1b82aac38cc52b66eaf5c3f173f3162176eefcf199ce3f423b430",
+          "checkedAt": "2026-12-30"
+        }
       },
       "routeId": "e870440afc7fe4844c84c",
       "catalogCount": 11,
@@ -5741,7 +5841,19 @@
         "w": 600,
         "h": 600,
         "title": "SHINHWA",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。",
+        "sha256": "0701559ee7e6e1d9e33582bb6ab8ba798c5d00ccb98e9792f6dd40d516e0861d",
+        "pixelSha256": "314d814925a88e32cabba75a67721ad495d6bacb243411fe3b656766a96ebd74",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0701559ee7e6e1d9e33582bb6ab8ba798c5d00ccb98e9792f6dd40d516e0861d",
+          "verdict": "unclear",
+          "reason": "人物和印刷小字边缘软糊。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "routeId": "e42949280b8f2f7afcb53",
       "catalogCount": 10,

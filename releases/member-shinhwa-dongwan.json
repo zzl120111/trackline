@@ -94,7 +94,16 @@
         "w": 600,
         "h": 600,
         "title": "D - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "b7ae6e9444332ccfe94e1197e2826fa74b78d0c4c56fd373aae95a77fea187ae",
+        "pixelSha256": "755d929b7c4fdf46efeadd7604b5b1328dcaf20f9dd69744d9325d0687016b75",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b7ae6e9444332ccfe94e1197e2826fa74b78d0c4c56fd373aae95a77fea187ae",
+          "verdict": "clear",
+          "reason": "600橙色鹿角与D字形边界清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -189,7 +198,16 @@
         "w": 600,
         "h": 600,
         "title": "W - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "47838e88e77353d18a203a6f04f7d069c5821fbc92725a7807c6300e3dc2b8bd",
+        "pixelSha256": "1ed80f3a0da2d40167dbab0a8e443345f97c42a19a28f2db1cba622e5e06d93d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "47838e88e77353d18a203a6f04f7d069c5821fbc92725a7807c6300e3dc2b8bd",
+          "verdict": "clear",
+          "reason": "600白底W字标志及橙鹿角图形边界锐利，与D字版本明确不同",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -531,7 +549,19 @@
         "w": 600,
         "h": 600,
         "title": "Trace of Emotion - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "e03a31be24f0e01e2735efc1899f1bf2f8fe15dc9bf2016514a9d48a6092a46c",
+        "pixelSha256": "3edc04eae9ac61ff23f2d925e5d8ab5344d458b06a7a8cfbc2ee522f71745522",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e03a31be24f0e01e2735efc1899f1bf2f8fe15dc9bf2016514a9d48a6092a46c",
+          "verdict": "unclear",
+          "reason": "600黑白人像整体柔焦，眼部和发丝无足够细节",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -615,7 +645,16 @@
         "w": 600,
         "h": 600,
         "title": "…LER - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "5574c8d713609911dee00612d9c13f6590bb5950b2532dc5dbbebd64b90c7f9d",
+        "pixelSha256": "2c8583579294557051e6d551a083dd1a243c8f5c07be70add7427462b633929c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5574c8d713609911dee00612d9c13f6590bb5950b2532dc5dbbebd64b90c7f9d",
+          "verdict": "clear",
+          "reason": "600花枝绿叶纹与针织袖口、唇缘清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -695,7 +734,19 @@
         "w": 600,
         "h": 600,
         "title": "약속 - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "66bf185958dbb01fa4b60fe8524528fc7708a58e6537a289079d3d270baa39ce",
+        "pixelSha256": "5cf7bb57fc163cca4834cd335fd68bb267616aa18cf090079da34331dea1f5b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "66bf185958dbb01fa4b60fe8524528fc7708a58e6537a289079d3d270baa39ce",
+          "verdict": "unclear",
+          "reason": "600暗棕旧图中心无可辨纹理、整体文字和人物细节不足",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -987,7 +1038,16 @@
         "w": 600,
         "h": 600,
         "title": "1집 Kim Dong Wan Is",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "966ca80d85468c8a0fd070432a035e744eb7a8d80d0249309fc176a2a73a3b66",
+        "pixelSha256": "78b24dbdf08eea6a463cf110ba17b1a492d71e24c62a91eb766b9b8fa38d9601",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "966ca80d85468c8a0fd070432a035e744eb7a8d80d0249309fc176a2a73a3b66",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -1305,7 +1365,16 @@
         "w": 600,
         "h": 600,
         "title": "He_Starlight - Single",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "6e1824e39026329311062b3651b51ae8141d639972eda9dd56be2971c75e4344",
+        "pixelSha256": "fc2af22d8da283cc9bfd10785960ad557862d863a0e4aad75e6d7edccb7d3146",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6e1824e39026329311062b3651b51ae8141d639972eda9dd56be2971c75e4344",
+          "verdict": "clear",
+          "reason": "600人像眼睛、眉发和唇纹清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {

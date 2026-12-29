@@ -73,7 +73,16 @@
         "w": 600,
         "h": 537,
         "title": "Solo Special",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "87ddc0224b73572093bfb884bb5071c25dcb710dc15d73d8d6603f64a70a6b5d",
+        "pixelSha256": "7f9276ba8d832eca895645f7d3ae75a861db109e0e2930251cd68d6d848c4ea1",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "87ddc0224b73572093bfb884bb5071c25dcb710dc15d73d8d6603f64a70a6b5d",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/solo-special-ep/1671478494?uo=4"

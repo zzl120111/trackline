@@ -125,7 +125,25 @@
       ],
       "editionNote": "Spotify READY 同一发行编号及全部音频位置，日期与类型由公开源交叉验证。",
       "sourceMotherEdition": true,
-      "routeId": "eb221ba76342bd0e639a0"
+      "routeId": "eb221ba76342bd0e639a0",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b48bac4619af5e8f78ff7b6c",
+        "source": "https://open.spotify.com/album/1zQRrxf71E8Fi5CnfYEWrp",
+        "title": "PAGE 2",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "1c900778fcfb8ef1c88b942ff08867240e4a91737c425869e9b32913ed1e7f54",
+        "pixelSha256": "44a0e6bc817a36392733c29a61629789f3e590e1844ea76d7056e9fb9dfbe010",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1c900778fcfb8ef1c88b942ff08867240e4a91737c425869e9b32913ed1e7f54",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

@@ -114,8 +114,16 @@
         "w": 600,
         "h": 600,
         "title": "Fragile",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "623a6c221c181a86aaf17f8eeb4f742b7148423a813a3fa89e6137e21f3c1758"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "9d4586100a4f3c8aa1c069074e541f81e941b305b5a70a37529d6940d96616a8",
+        "pixelSha256": "ce6e1f5e36c73b469ce7fddc783229b07cdf2d2894ec7d8bbdf5200cddae98d4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "9d4586100a4f3c8aa1c069074e541f81e941b305b5a70a37529d6940d96616a8",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

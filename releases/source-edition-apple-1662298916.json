@@ -186,7 +186,16 @@
         "w": 600,
         "h": 600,
         "sha256": "49035a35e0792bc73707b46dc54dc809a867303b13a09eae8a91600bdc5cca4a",
-        "note": "已核完整母版发行ID、日期、题名、曲位总数；Apple原始Artwork源图尺寸变体实解码，仅源链接展示。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "9bf87d8c77f0c7bd53a58c6f9ec6d1b9f958654c59c916384f435d0f8be2aa67",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "49035a35e0792bc73707b46dc54dc809a867303b13a09eae8a91600bdc5cca4a",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       }
     }
   ],

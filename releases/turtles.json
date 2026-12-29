@@ -1189,7 +1189,19 @@
         "w": 600,
         "h": 600,
         "title": "Christmas Mix - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。",
+        "sha256": "d13d9ab730d5cb67ca89e1d23c072c40f31e93c82f5a5c5746b3e322399b97b5",
+        "pixelSha256": "fca0e30b4233dcb9e29912dd52b4ae85239099535c12723b20c8bf2188bdd53c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d13d9ab730d5cb67ca89e1d23c072c40f31e93c82f5a5c5746b3e322399b97b5",
+          "verdict": "unclear",
+          "reason": "600鲜色旧图字边严重软糊、像素化明显",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -1386,7 +1398,17 @@
         "w": 600,
         "h": 600,
         "title": "개구리 중사 케로로 3기 OST",
-        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。"
+        "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
+        "sha256": "6b0ada26d58d6c8c2299111b1dfa40c2675944b52fe8ed2dfacc5a4e4e868719",
+        "pixelSha256": "e0e9a1561f8bd0a19c38f9345161e7291b6a1b7f62551999b132b52982bd6624",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "6b0ada26d58d6c8c2299111b1dfa40c2675944b52fe8ed2dfacc5a4e4e868719",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。"
       }
     },
     {

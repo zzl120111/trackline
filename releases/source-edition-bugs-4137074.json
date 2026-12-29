@@ -237,7 +237,25 @@
             "note": "Bugs 官方录音页核对曲目编号、曲名及署名。曲名明确标明伴奏。"
           }
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/41370/4137074.jpg",
+        "source": "https://music.bugs.co.kr/album/4137074",
+        "w": 1200,
+        "h": 1200,
+        "title": "현역가왕3 예선전 마녀사냥 PART 2",
+        "sha256": "d6cf7694a6bed181bd98131588cc86d7413f694206185d9f82c145a8dd617413",
+        "pixelSha256": "d76562d78f8915afc61b58602959712687be7112f950a711249047d8f62c4f66",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。；同平台发行ID、标题、日期、期望曲数及重叠曲位逐项匹配，复用已核原图SHA，不重复查询。",
+          "sha256": "d6cf7694a6bed181bd98131588cc86d7413f694206185d9f82c145a8dd617413",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。"
+      }
     }
   ],
   "routeHistory": []

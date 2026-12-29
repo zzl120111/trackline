@@ -74,7 +74,14 @@
         "h": 640,
         "title": "Show Me the Money 6 Episode 3",
         "sha256": "57a8066ae27758af5697e128b98afcda7c4c4244c2848c14f0d99fa9f4d326e2",
-        "note": "official exact source album coverArt decoded; not saved"
+        "note": "official exact source album coverArt decoded; not saved",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。；相同公开图片URL及原像素尺寸；引用这一次实际清晰度审核，不重复请求。",
+          "sha256": "57a8066ae27758af5697e128b98afcda7c4c4244c2848c14f0d99fa9f4d326e2",
+          "checkedAt": "2026-12-29"
+        }
       },
       "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber"
     }

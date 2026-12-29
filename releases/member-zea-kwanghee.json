@@ -287,7 +287,29 @@
           "url": "https://open.spotify.com/track/5JxgWm6SDiZTvCwrsN1jOe",
           "routeId": "t0e02453f0448a2388ebb"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734cb4c139c2298c446baf7035",
+        "source": "https://open.spotify.com/album/56ecc33NMByRpYxPvHJBes",
+        "title": "Infinite Challenge Song Festival Yeongdong Expressway (무한도전 영동고속도로 가요제)",
+        "w": 640,
+        "h": 640,
+        "sha256": "c56c358d0c7f68241d78e359aada7c6b2bf0dbfb2fb8e24ef20041ca4a83c1a3",
+        "pixelSha256": "66a468fc9c91b3f4cb889c38a3469a700c479dd10adb8716d18e4be370ea9abc",
+        "evidence": "https://open.spotify.com/album/56ecc33NMByRpYxPvHJBes",
+        "sourceAlbumId": "56ecc33NMByRpYxPvHJBes",
+        "sourceAlbumTitle": "Infinite Challenge Song Festival Yeongdong Expressway (무한도전 영동고속도로 가요제)",
+        "sourceAlbumTrackCount": 6,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整原图及原生1:1像素局部实际目视审核，图像纹理细节、轮廓、文字清楚。",
+          "sha256": "c56c358d0c7f68241d78e359aada7c6b2bf0dbfb2fb8e24ef20041ca4a83c1a3",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Spotify官方当前同一发行ID页面实际OG原生大图链接，标题及当前源版本核对；下载原像素目视清晰，仅引用官方链接，未永久复制。"
+      }
     },
     {
       "title": "Protect the Boss (Original Soundtrack) Part.5 - Single",
@@ -318,7 +340,25 @@
           "url": "https://music.apple.com/us/song/i-can-only-see-you/1860737348",
           "routeId": "t7cf33adc02b98860fd30"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/protect-the-boss-original-soundtrack-part-5-single/1860737347",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/c8/6d/d1c86d2e-8800-4e46-3786-61017a57201f/191953491332.jpg/632x632bb.webp",
+        "title": "Protect the Boss (Original Soundtrack) Part.5 - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "9f1e984c4d1acb02af82ef88381aa80423706fa6eac03449db6ed4655a514966",
+        "pixelSha256": "e7cc0bba124c5f7b95ba0466750c3efe924fba3b03e92f2924f0eee71dc35d06",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "9f1e984c4d1acb02af82ef88381aa80423706fa6eac03449db6ed4655a514966",
+          "checkedAt": "2026-12-30T02:39:28.669108+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     }
   ],
   "routeHistory": []

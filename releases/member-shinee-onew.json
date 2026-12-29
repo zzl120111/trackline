@@ -888,10 +888,19 @@
         "provider": "Official",
         "url": "https://shinee.jp/discography/images/ONEW_Life%20goes%20on_JK_R.jpg",
         "source": "https://shinee.jp/discography/onewshinee-japan-1st-albumlife-goes-on-2cd.html",
-        "w": 1000,
-        "h": 987,
+        "w": 1431,
+        "h": 1412,
         "title": "Life goes on（日本通常盘 2CD）",
-        "note": "官方发行页核对实体版编号UPCH-20625/6、日期2022-07-06、CD曲数10；该实体版主封面原始图经网页图片工具实际解码；非截图，按原始尺寸比例保留官方展示链接。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "7ce3f47b1ccbb3b585fe5369885c2539d63e87a4978702d4d888ac092cb436c0",
+        "pixelSha256": "2ed84715579dbcec44abfccc814a2bf7e2f702a8678e47e8c1896a2f74c99cce",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "7ce3f47b1ccbb3b585fe5369885c2539d63e87a4978702d4d888ac092cb436c0",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -1615,11 +1624,21 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/75/f0/b675f04d-f38a-997c-9bf7-d4afeca6292e/191953459493.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/75/f0/b675f04d-f38a-997c-9bf7-d4afeca6292e/191953459493.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/1825586883",
-        "w": 100,
-        "h": 100,
-        "title": "PERCENT"
+        "w": 632,
+        "h": 632,
+        "title": "PERCENT",
+        "sha256": "968f215e5aa5f79b6e8519173042b51dea4066361dde594fa049525a664747f3",
+        "pixelSha256": "e5163aa9177cf6cafd594beb3309c8e357d6d6c1f20eabc756ed1d5cdd60a6a6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "968f215e5aa5f79b6e8519173042b51dea4066361dde594fa049525a664747f3",
+          "verdict": "clear",
+          "reason": "632蓝色方格、浅蓝立体方块及白字边界真实锐利",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        },
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。"
       },
       "routeId": "e8fa9e235b1e3c8980654",
       "catalogCount": 11,

@@ -420,7 +420,16 @@
         "w": 600,
         "h": 600,
         "title": "iScreaM Vol. 22 : 28 Reasons / Los Angeles Remixes",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "3eaec42810a3340fdfaebdd721b87281b637f360aa8a6310212b595596926e7e",
+        "pixelSha256": "cb7e793070e7b3053892f09df0776cdd2e557b0a35d820b4f633e8c84be9e873",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3eaec42810a3340fdfaebdd721b87281b637f360aa8a6310212b595596926e7e",
+          "verdict": "clear",
+          "reason": "600深色人像发丝、织物边纹和细颗粒可辨",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e85e08b55a37d5f51f70e",
       "catalogCount": 3,
@@ -867,7 +876,16 @@
         "title": "PAGE 2",
         "w": 640,
         "h": 640,
-        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。"
+        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。",
+        "sha256": "1c900778fcfb8ef1c88b942ff08867240e4a91737c425869e9b32913ed1e7f54",
+        "pixelSha256": "44a0e6bc817a36392733c29a61629789f3e590e1844ea76d7056e9fb9dfbe010",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1c900778fcfb8ef1c88b942ff08867240e4a91737c425869e9b32913ed1e7f54",
+          "verdict": "clear",
+          "reason": "标题柔化属设计效果，背景纤维编织纹理清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {
@@ -1098,7 +1116,16 @@
         "title": "ZZZ",
         "w": 640,
         "h": 640,
-        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。"
+        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。",
+        "sha256": "744528c6b26438eeff5f0bb0c107a4c5a39a78b439ed1e8f9c8bb10a55e22bb1",
+        "pixelSha256": "cac73e593b90f8bf91cc29df771432f7d0763a97e76938bf10b2273d723d90b8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "744528c6b26438eeff5f0bb0c107a4c5a39a78b439ed1e8f9c8bb10a55e22bb1",
+          "verdict": "clear",
+          "reason": "裤料格纹、沙发布面及衣物折痕清晰。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {
@@ -1137,7 +1164,16 @@
         "title": "4colors",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "8818298f1710696f824764ee428b9513034be02ea5d3f3bd61af1d26121a1168",
+        "pixelSha256": "585d695126339c7b6e425efe142316ee16de90d72e1856c49c0a360b50ed077c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8818298f1710696f824764ee428b9513034be02ea5d3f3bd61af1d26121a1168",
+          "verdict": "clear",
+          "reason": "发丝、衣服及中心白字轮廓清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {
@@ -1170,7 +1206,27 @@
           "durationMs": 198173,
           "routeId": "tbd7a82028d1ed3691dc9"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c63ba82c6f124f7de05eec9b",
+        "source": "https://open.spotify.com/album/0vNph2W8Yrv2p3bfzIMUEW",
+        "title": "HWARANG (Music from the Original TV Series)",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "officialPageTitle": "Listen to HWARANG (Music from the Original TV Series) - Compilation by Various Artists | Spotify",
+        "officialPageDescription": "Various Artists · Compilation · 2017 · 41 songs",
+        "sha256": "06f2ba10788ca7c00473f55ba13e1650ef9e5f739c1c6eb5b7a736c1029cbaaf",
+        "pixelSha256": "0dcbcfa78fe87f2ef2e025b0e6499a6a1001f9648344f0a2bd219bad4ea6353d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "06f2ba10788ca7c00473f55ba13e1650ef9e5f739c1c6eb5b7a736c1029cbaaf",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     },
     {
       "title": "Uncontrollably Fond OST Volume 1",
@@ -1202,7 +1258,29 @@
           "durationMs": 198876,
           "routeId": "t12fbded0f5cb6fabdeba"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b61fe673747d0e959488aea1",
+        "source": "https://open.spotify.com/album/0CMAbdUNdeHOqI9mMNgrhS",
+        "title": "Uncontrollably Fond OST Volume 1",
+        "w": 640,
+        "h": 640,
+        "sha256": "659721a618505ca79bcdbd9ae2e6b6ebe4f633da2a872df748692751dbac554c",
+        "pixelSha256": "a68d0bcf9409a30145f73dad5a6b5de36614b8afd0b01bdd9a81ac4a0d623c9e",
+        "evidence": "https://open.spotify.com/album/0CMAbdUNdeHOqI9mMNgrhS",
+        "sourceAlbumId": "0CMAbdUNdeHOqI9mMNgrhS",
+        "sourceAlbumTitle": "Uncontrollably Fond OST Volume 1",
+        "sourceAlbumTrackCount": 19,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整原图及原生1:1像素局部实际目视审核，图像纹理细节、轮廓、文字清楚。",
+          "sha256": "659721a618505ca79bcdbd9ae2e6b6ebe4f633da2a872df748692751dbac554c",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Spotify官方当前同一发行ID页面实际OG原生大图链接，标题及当前源版本核对；下载原像素目视清晰，仅引用官方链接，未永久复制。"
+      }
     },
     {
       "title": "TILT - The 2nd Mini Album",
@@ -1384,6 +1462,24 @@
         "title": "Cheetah",
         "source": "https://open.spotify.com/album/79QCLzy3lALy8GU6GO2OcW",
         "catalogCount": 5
+      },
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734c21a5f51946ef7784c2892e",
+        "source": "https://open.spotify.com/album/79QCLzy3lALy8GU6GO2OcW",
+        "title": "Cheetah",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify精确发行官方页面原始og:image字段640px；发行ID、艺人、曲名、年份和曲数一致，浏览器展示引用。",
+        "sha256": "a84b6d39c6298dc8a1bbc5b03679e5eab6a8c43cd9576a282dad2421a49593f7",
+        "pixelSha256": "e85b070b1b330cd293538c376830a67913c9c759a0f0a52b12fb79c55693b411",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a84b6d39c6298dc8a1bbc5b03679e5eab6a8c43cd9576a282dad2421a49593f7",
+          "verdict": "clear",
+          "reason": "指甲图样、手指轮廓和腕饰细节清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {

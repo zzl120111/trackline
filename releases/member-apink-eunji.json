@@ -43,7 +43,16 @@
         "w": 600,
         "h": 536,
         "title": "'A Cube' For Season # Green - Single",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "b0ae40444dc11f1970b1330ecd1060172f9493dbb51ef6d8881a7830a4ad8232",
+        "pixelSha256": "e33b2d9dd3078b00d025972ee80aa7f2ae4539527b1fce8131de128313b57d66",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "b0ae40444dc11f1970b1330ecd1060172f9493dbb51ef6d8881a7830a4ad8232",
+          "checkedAt": "2026-12-30"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1078503719",
@@ -1053,7 +1062,19 @@
         "w": 600,
         "h": 600,
         "title": "Be with Me (feat. 10cm) - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "ff89c0ff5c3a267348a824e070079daf6d44757b3fe498da634e7f2991afc33b",
+        "pixelSha256": "11bc22ba8aa07fc573bfb3a9ae8035fc8f4cf18e8e27c891f174080a195f87b8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ff89c0ff5c3a267348a824e070079daf6d44757b3fe498da634e7f2991afc33b",
+          "verdict": "unclear",
+          "reason": "600老日光照片过曝且人像眼眉明显柔糊",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -1676,7 +1697,16 @@
         "w": 600,
         "h": 600,
         "title": "log - EP",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "59305978dc270545449de276fa8be07cd41618dff27064f7c9a6885b31d808c9",
+        "pixelSha256": "feee5a749861754519e424a6edcdc98d87d8a744ef1e3674978f947d9e4e4c68",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "59305978dc270545449de276fa8be07cd41618dff27064f7c9a6885b31d808c9",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -2111,7 +2141,16 @@
         "source": "https://music.apple.com/us/album/summer-i/6798093488?uo=4",
         "w": 600,
         "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码。原版日期/署名沿既有版次，未另查。仅展示源图链接。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "ff4f0bec7b2a8beb35638c1787d5c15f92ebaf8c1bacd671bcb03d0f0cf3d2e8",
+        "pixelSha256": "5d171012dc42379dd826c4731fab9fd1643ab2e54a6ac0e480f54573c516e801",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "ff4f0bec7b2a8beb35638c1787d5c15f92ebaf8c1bacd671bcb03d0f0cf3d2e8",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

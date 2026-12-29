@@ -1657,7 +1657,17 @@
         "source": "https://music.bugs.co.kr/album/16445",
         "w": 1192,
         "h": 1200,
-        "note": "对应发行平台封面实际解码，来源引用；不复制版权图像至仓库。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "3b050d31d883c011f0d7631f100f487d94a691033cc2fca844465875295e6ec7",
+        "pixelSha256": "08ea27eb07453c36953c045ff8d6f6f9563841b209aafe8d7ac5354ee8ed8c52",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
+          "sha256": "3b050d31d883c011f0d7631f100f487d94a691033cc2fca844465875295e6ec7",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 21,
       "catalogCountSource": "https://music.bugs.co.kr/album/16445?wl_ref=S_tr_01_04",

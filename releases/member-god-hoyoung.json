@@ -743,7 +743,16 @@
         "w": 548,
         "h": 600,
         "title": "U-Turn",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "7eb93a52b2013d250d1345421946fd9bdf2e3ca8989801adccfd797674009e9f",
+        "pixelSha256": "aa7cb6918a335658075b104553f8f6cfbdd9c5fcea919a26d07d6e5f3efb7023",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "7eb93a52b2013d250d1345421946fd9bdf2e3ca8989801adccfd797674009e9f",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/u-turn-ep/479737795?uo=4"

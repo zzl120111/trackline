@@ -63,7 +63,16 @@
         "w": 600,
         "h": 600,
         "title": "The Reason - The 1st Mini Album - EP",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "bdcbb8b61bc858cfdaedc8a8d4871cbf3ace030ac050368c20b94f747886b240",
+        "pixelSha256": "49d808d715170b07ce11516352f9a3529bccd443ea023ea5dcf96a5f106b7c69",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bdcbb8b61bc858cfdaedc8a8d4871cbf3ace030ac050368c20b94f747886b240",
+          "verdict": "clear",
+          "reason": "600牛仔裤与毛衣纹理、沙发纤维及灯光自然可辨",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -457,7 +466,16 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "Tracer (Original Television Soundtrack) Pt. 5 - Single"
+        "title": "Tracer (Original Television Soundtrack) Pt. 5 - Single",
+        "sha256": "74efefa5507bb3a95452eb3cb8456db5a101be2c105887fcc961ae8bf14d611d",
+        "pixelSha256": "2cfb6d6a661a88a8e1320cbf1d47a52cceca4aa0ca8101d4a103e0647815c929",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "74efefa5507bb3a95452eb3cb8456db5a101be2c105887fcc961ae8bf14d611d",
+          "verdict": "clear",
+          "reason": "侧脸、卷发细线及衣领边缘清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       },
       "routeId": "e91df88d3918477787c41"
     },
@@ -519,7 +537,16 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "Love In Disguise, Pt. 7 (Original Soundtrack) - Single"
+        "title": "Love In Disguise, Pt. 7 (Original Soundtrack) - Single",
+        "sha256": "675c4b370f7220fcfbf956edc0bff1792c0cb65b1bd0f2febf19816dd18eff6e",
+        "pixelSha256": "1280e1ba37551000cf63432610fab58a0fe704eb0e5d473e99800acbbe4c4f15",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "675c4b370f7220fcfbf956edc0bff1792c0cb65b1bd0f2febf19816dd18eff6e",
+          "verdict": "clear",
+          "reason": "牛仔服车缝线、面部轮廓与前景层次清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       },
       "routeId": "e9c3dfbf17e8156d69ba6"
     },
@@ -596,7 +623,25 @@
           "url": "https://open.spotify.com/track/0BMeTCx49Sz1UtBFilNnaA",
           "routeId": "taf22b6ef409df6d99d10"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273042b9c172f7bd9bd576cfac4",
+        "source": "https://open.spotify.com/album/6NoApHjOwhUTLkHJw61neu",
+        "w": 640,
+        "h": 640,
+        "title": "Tracer (Original Television Soundtrack)",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "2a58432e0236c93aea67fc65a9cdd9e4e5cee6e23a2dcb14d114a9fcc3f4df15",
+        "pixelSha256": "b7f134d39eee86700bd92b13e6b75b758a716e41cbd3eadbbbfce198765c347a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "2a58432e0236c93aea67fc65a9cdd9e4e5cee6e23a2dcb14d114a9fcc3f4df15",
+          "checkedAt": "2026-12-30"
+        }
+      }
     }
   ],
   "routeHistory": []

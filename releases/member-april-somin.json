@@ -179,11 +179,20 @@
       "routeId": "e9924886b01e72159d39c",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/4b/bc/8a4bbc49-3b5b-99b5-23bd-65d86eea355b/cover_KM0024950_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/4b/bc/8a4bbc49-3b5b-99b5-23bd-65d86eea355b/cover_KM0024950_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/kard-1st-album-where-to-now-pt-2-nowhere/6791470521?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "KARD 1st Album 'Where To Now? (Pt. 2) : NOWHERE'"
+        "w": 600,
+        "h": 600,
+        "title": "KARD 1st Album 'Where To Now? (Pt. 2) : NOWHERE'",
+        "sha256": "95cbff7cb7288dbd872660473e5bd2e2ad095e39bc4adc6f9399fd57d86030f3",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "95cbff7cb7288dbd872660473e5bd2e2ad095e39bc4adc6f9399fd57d86030f3",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-28T17:20:06+08:00"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "catalogCount": 10,
       "catalogCountSource": "https://music.apple.com/us/album/kard-1st-album-where-to-now-pt-2-nowhere/6791470521?uo=4",

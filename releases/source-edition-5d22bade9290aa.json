@@ -148,7 +148,25 @@
       ],
       "coverNote": "完整母版曲目已核；封面由图像核查另行处理。",
       "dateEvidence": "https://open.spotify.com/album/5cccnbOzBpCLKFlWBUxB1y",
-      "positionEvidence": "https://music.bugs.co.kr/album/20827121?wl_ref=M_contents_01_04"
+      "positionEvidence": "https://music.bugs.co.kr/album/20827121?wl_ref=M_contents_01_04",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ce8b5c780432fc39749c4dcd",
+        "source": "https://open.spotify.com/album/5cccnbOzBpCLKFlWBUxB1y",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "title": "드라마 '공감세포' Original Soundtrack",
+        "sha256": "527baff5b03132a858df028432bd8efde24fe4f9dac7bff76935ebba88907641",
+        "pixelSha256": "1d6d4da21de061f50a7c7fd6a76bb72d009e9c9528f2e4201dc89f21b678c6e6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "527baff5b03132a858df028432bd8efde24fe4f9dac7bff76935ebba88907641",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

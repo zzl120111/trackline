@@ -79,7 +79,19 @@
         "w": 600,
         "h": 600,
         "title": "Twenty - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "7f489fd30abfb13a2bc9f217ee54aaf6ccb31035fa4c1e01266f693076f441fa",
+        "pixelSha256": "b65d2840fcbee548cca77f474102685506269f4ce89bf8a89a4e120998ed4584",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7f489fd30abfb13a2bc9f217ee54aaf6ccb31035fa4c1e01266f693076f441fa",
+          "verdict": "unclear",
+          "reason": "600粉白人像刻意柔焦且面部像素细节不足",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -472,7 +484,15 @@
         "sha256": "cd9af4d3ee860d58a03f7f5106fc858bf6a41e4a441d2138966de18d82712972",
         "title": "My Lovely Boxer (Original Television Soundtrack)",
         "variantLabel": "Spotify 正式数字版",
-        "note": "平台发行ID已存在；正式发行名称、发行日期 2023-09-25、总曲数 23 一致；实解码 640×640。只使用平台封面链接。"
+        "note": "平台发行ID已存在；正式发行名称、发行日期 2023-09-25、总曲数 23 一致；实解码 640×640。只使用平台封面链接。",
+        "pixelSha256": "893f7557f3f99acd948c918078bb3061b5898d5e5dd8401f654532e9a6c12983",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cd9af4d3ee860d58a03f7f5106fc858bf6a41e4a441d2138966de18d82712972",
+          "verdict": "clear",
+          "reason": "插画人物眉眼、衣纹和描线精细可辨。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     }
   ],

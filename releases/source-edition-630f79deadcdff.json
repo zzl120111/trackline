@@ -193,7 +193,25 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal"
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731aadd057cb7e36cba53e91aa",
+        "source": "https://open.spotify.com/album/17C2UA8iXIvBVIyy0knSD3",
+        "w": 640,
+        "h": 640,
+        "title": "The First Shot (Original Motion Picture Soundtrack)",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "f00d7ff70936e9192a24b1742ef4f619bcfd8af00eb96f3cee576ff85d885c20",
+        "pixelSha256": "1884851e059a07dba33b45ea7b0de38c8c7c11ba3b111f6a45e8000321f6573c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f00d7ff70936e9192a24b1742ef4f619bcfd8af00eb96f3cee576ff85d885c20",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

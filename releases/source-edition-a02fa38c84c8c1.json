@@ -46,7 +46,25 @@
       "routeId": "e86df852af42cdda6b39a",
       "coverNote": "完整母版音轨已核，原封面待确认。",
       "typeVerification": "沿用对应来源版次标签；Spotify本次未独立返回发行分类。",
-      "dateSource": "https://music.bugs.co.kr/album/335058"
+      "dateSource": "https://music.bugs.co.kr/album/335058",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27375dd43249105c9492177a8b8",
+        "title": "Do You Know My Heart Pt.2",
+        "source": "https://open.spotify.com/album/7msybWQKuRGmXSTEIE31yC",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "d3b0bdfa3636ebfe54e3b849b1bf3c8b52ef44fc4ce4856a9af20e7e9ef8714d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d3b0bdfa3636ebfe54e3b849b1bf3c8b52ef44fc4ce4856a9af20e7e9ef8714d",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-29T07:20:00+08:00"
+        },
+        "method": "同一Spotify原图资产ID的640px原封面；与旧300px源图缩放像素比对一致，实际原生像素目视核对清楚；保留平台原发行来源。"
+      }
     }
   ],
   "routeHistory": []

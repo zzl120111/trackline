@@ -82,7 +82,26 @@
       ],
       "editionNote": "Spotify READY完整数字曲位；其他发行平台日期与目标合作录音核对。曲序为数字列表顺序，不宣称实体盘号。",
       "sourceMotherEdition": true,
-      "routeId": "e64c2e068d502d526454d"
+      "routeId": "e64c2e068d502d526454d",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ebb129621aee385f412fe74b",
+        "source": "https://open.spotify.com/album/35taXjwOGmbL92CzJBjqek",
+        "w": 640,
+        "h": 640,
+        "title": "Love Sick",
+        "method": "实时Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "d02039c2e6bb242664fa55b07081ffb46689a994a5332e191f56614762822bb8",
+        "pixelSha256": "07f2c4a2a8495b88ad311a9c877e3848cf3cc5e62aa63001fd5d3925b73fdaf2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d02039c2e6bb242664fa55b07081ffb46689a994a5332e191f56614762822bb8",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

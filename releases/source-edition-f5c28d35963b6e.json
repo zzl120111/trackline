@@ -96,7 +96,26 @@
       "routeId": "ec6c758f27e46b4626561",
       "coverNote": "完整母版音轨已核，原封面待确认。",
       "typeVerification": "沿用对应来源版次标签；Spotify本次未独立返回发行分类。",
-      "dateSource": "https://music.bugs.co.kr/album/496389"
+      "dateSource": "https://music.bugs.co.kr/album/496389",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732c2d61122537247818429c8a",
+        "source": "https://open.spotify.com/album/2EV6srJ0m6juDkDcK2JK9n",
+        "title": "oNIELy ‘Spring Love’",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。",
+        "sha256": "bc71fc3ac2a1a6a060f19abe4dbfcc81a8b84d68c8f8c597dc3d13296933c0f6",
+        "pixelSha256": "d2f1c72d89d1eeaabb17186dd955222c573918464139112c273b0e2514e7cc93",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bc71fc3ac2a1a6a060f19abe4dbfcc81a8b84d68c8f8c597dc3d13296933c0f6",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

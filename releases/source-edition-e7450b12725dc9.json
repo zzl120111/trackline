@@ -268,7 +268,24 @@
         }
       ],
       "sourceMotherEdition": true,
-      "routeId": "e9fe907dd8a906651bfd1"
+      "routeId": "e9fe907dd8a906651bfd1",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a038545b495857cf086bd3be",
+        "source": "https://open.spotify.com/album/4YiWn9BnLlnTSjo3PQtMVG",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "title": "Happy Anding (Original Soundtrack)",
+        "sha256": "a5cf14bd60ba828e396d1809660328e96f5973e8144499149323faf4e80d95d7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "a5cf14bd60ba828e396d1809660328e96f5973e8144499149323faf4e80d95d7",
+          "checkedAt": "2026-12-29"
+        }
+      }
     }
   ],
   "routeHistory": []

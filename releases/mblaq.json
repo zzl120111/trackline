@@ -1215,8 +1215,16 @@
         "h": 600,
         "title": "GHOST (Original Television Soundtrack)",
         "sha256": "9504274ed52cafa6bbae2566cd9eb3c44a4c879dd8258e5da5fb30c7e15ed457",
-        "note": "同Apple Music数字发行ID及storefront的官方Artwork来源，实际原图解码尺寸；仅缺图时采用本平台准确底图，不替换更清晰既存图。",
-        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "pixelSha256": "8df8043c14eb295a088ba5debb67eedb655891e3e39490d46fa36e8225656a75",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "9504274ed52cafa6bbae2566cd9eb3c44a4c879dd8258e5da5fb30c7e15ed457",
+          "checkedAt": "2026-12-30"
+        }
       },
       "fullEditionLink": {
         "routeId": "e7b5c47d97073aba6e90e",
@@ -1457,7 +1465,17 @@
         "title": "SEXY BEAT",
         "w": 500,
         "h": 500,
-        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。"
+        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。",
+        "sha256": "5465fe9b7b8153c7a6655de81d4cffa0c3bc47cc09e29c664632a2fe71af9707",
+        "pixelSha256": "784f03cda705681bcd1306b981f6aea22365bbda8a7fc1cb3d9af6b1d8c316fa",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "5465fe9b7b8153c7a6655de81d4cffa0c3bc47cc09e29c664632a2fe71af9707",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/sexy-beat-ep/1004284726"
@@ -1822,7 +1840,16 @@
         "w": 640,
         "h": 640,
         "title": "소녀괴담 (Original Television Soundtrack)",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "2537dbcc1f9d717723ac02628bf19b2cfbd0d2559cd588d6e41f6c4acfcbcb27",
+        "pixelSha256": "c465c8127a9414c83005569ee9424e429a6fed04c224b048f8803f47f9fc6086",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "2537dbcc1f9d717723ac02628bf19b2cfbd0d2559cd588d6e41f6c4acfcbcb27",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/2kw89WHf0cNhX4ZODzRX2b",

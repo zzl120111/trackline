@@ -725,8 +725,17 @@
         "source": "https://music.apple.com/us/album/unbound-ep/6809640225?uo=4",
         "w": 600,
         "h": 600,
-        "note": "对应发行平台封面实际解码，来源引用；不复制版权图像至仓库。",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "f2a71240b26faa1ecc98ca868d906350940ce0e029ac481c6c0fff0fcae371ee",
+        "pixelSha256": "33fb6e7677f6b23e4a95673a02317e6e68910105d6d6e6a64216ad439f734f12",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "f2a71240b26faa1ecc98ca868d906350940ce0e029ac481c6c0fff0fcae371ee",
+          "checkedAt": "2026-12-30"
+        }
       },
       "previousCovers": [
         {

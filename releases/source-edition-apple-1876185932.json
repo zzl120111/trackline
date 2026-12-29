@@ -66,8 +66,16 @@
         "w": 600,
         "h": 600,
         "title": "Change Street Episode 8 - EP",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "e9acb9eaf570bf85c6822b09d761bce52909723cb388c5ce7dfee4b55920598f"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "cc5e1ba619bbee40365c8d5fef15849646348c0b8d7c45860616af95ecea2620",
+        "pixelSha256": "1f205a817e009066ae76617761aca178bed64cca60ff9e57b7c2e21dccb7f0c6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "cc5e1ba619bbee40365c8d5fef15849646348c0b8d7c45860616af95ecea2620",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

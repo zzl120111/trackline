@@ -1049,7 +1049,16 @@
         "w": 600,
         "h": 600,
         "title": "Smoke (Remix) - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "864e233b50f660391912752869a9d5e15dd3720589eb326d73072c96ca22ca95",
+        "pixelSha256": "53459b6218beed760f0da7e7e07a9b78d76c6a95d16ff9166e7acdc7db9ccd8f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "864e233b50f660391912752869a9d5e15dd3720589eb326d73072c96ca22ca95",
+          "verdict": "clear",
+          "reason": "600白红字形及细线锐利",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e5a3aeca62057f37054d5"
     },
@@ -1895,7 +1904,16 @@
         "w": 640,
         "h": 640,
         "title": "Show Me The Money 12 Episode 2",
-        "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。"
+        "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。",
+        "sha256": "075327d31ed9e712b5c5412c30ad05351d3d81876a9607027a0490dc53a7d6dd",
+        "pixelSha256": "1d97a64e56b1799366aad4ba715c0f361f6c56e619e07aa2b0071a7499d55277",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "075327d31ed9e712b5c5412c30ad05351d3d81876a9607027a0490dc53a7d6dd",
+          "verdict": "clear",
+          "reason": "金属文字轮廓、金色高光与纹理清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-96caef46df7894",
@@ -1933,7 +1951,16 @@
         "w": 640,
         "h": 640,
         "title": "SPOT!",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "a11e40c2a037302ded31f29b486521e7eb03057b1c4d3a4485d9ba35a64286f6",
+        "pixelSha256": "2e654143b1b497dea3118fb185e73acf960c5e2eb18ead0721180c5b46b3b5ca",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "a11e40c2a037302ded31f29b486521e7eb03057b1c4d3a4485d9ba35a64286f6",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/3K3C9JjwCGQAzj3Bu7BUaI",

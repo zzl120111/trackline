@@ -36,7 +36,16 @@
         "source": "https://music.apple.com/jp/album/banisuta-c-single/720587842?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "ac56583c03fec8f139dea1be91c437a28ddb9d39bfc82ace98ee61c96d4bf798",
+        "pixelSha256": "5ef0e1da2e249c3eb87a6267f6753cf9fdd733d5d075b709b9182117a03b42ae",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ac56583c03fec8f139dea1be91c437a28ddb9d39bfc82ace98ee61c96d4bf798",
+          "verdict": "clear",
+          "reason": "发丝与闪片衣料可辨。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "t-ara",
@@ -94,7 +103,16 @@
         "w": 500,
         "h": 500,
         "title": "バニスタ! [通常盤 I]",
-        "note": "对应官方商品编号及原图来源，实际图片解码。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "5e8ca29c9e69e01a3635cff3756917d6fa9125bf014ddb3c667e7c55c1b18e6b",
+        "pixelSha256": "d73fefda67ab42a6fae89fdace4c2d9ed4693974fb618dc9f112290c1defadc2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "5e8ca29c9e69e01a3635cff3756917d6fa9125bf014ddb3c667e7c55c1b18e6b",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -312,7 +330,19 @@
         "h": 600,
         "title": "Make Up - EP",
         "source": "https://music.apple.com/us/album/make-up-ep/1804558855?uo=4",
-        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。"
+        "method": "Apple精确数字发行ID、发行题名和署名、完整曲位核实；平台封面缩放资源实际解码为600正方形，仅在无更优同版Spotify图时作为备选。",
+        "sha256": "f485bb842d09f82367d447c94d0e1b42baf6172ab51634e6ee482f2df92305de",
+        "pixelSha256": "7bff4a41a0eafab666a4964e1b48408c5f39d57362305616057c86e07695ee03",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f485bb842d09f82367d447c94d0e1b42baf6172ab51634e6ee482f2df92305de",
+          "verdict": "unclear",
+          "reason": "600主体人像脸部柔焦且字形边缘压缩感明显",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -559,8 +589,16 @@
         "w": 600,
         "h": 600,
         "title": "Mask Singer 162th (Live Version) - Single",
-        "sha256": "fd0715a13d05af86c17b7517056db725e76ea4afc143ad30104de936fe89bbf1",
-        "note": "official same asset decoded; not saved"
+        "sha256": "3eacc748fdb91160a2dcc4765987f9a9f7e08be79d81714d1008acb81f2a85ff",
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "6b1c63885feadc3f4dcad9a6cbaf676fac68ce45b1b9dca10bc71a685320a1ec",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "3eacc748fdb91160a2dcc4765987f9a9f7e08be79d81714d1008acb81f2a85ff",
+          "checkedAt": "2026-12-30"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1411877742",
@@ -663,7 +701,16 @@
         "w": 600,
         "h": 600,
         "title": "MANGO - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "4cb0546bbb2138baa56d6119c88465cbf9adae5518b4317ed18d7301c0730208",
+        "pixelSha256": "b3af8eb76f8e129bd4542b46d521d62d943a10fa8ee19468e2c74be0a272f19e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4cb0546bbb2138baa56d6119c88465cbf9adae5518b4317ed18d7301c0730208",
+          "verdict": "clear",
+          "reason": "600人像睫毛、唇纹与黄色长耳饰织粒清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -737,7 +784,16 @@
         "w": 600,
         "h": 600,
         "title": "U Um U Um - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "16bdd7b29a9064ec6aafeb5669f46f2e255fc495dd43eed9b283d579702696fa",
+        "pixelSha256": "0918737c790fb7eaff3ce03c3848305e040f3d4f7b6f1834854d5e297ba0e05e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "16bdd7b29a9064ec6aafeb5669f46f2e255fc495dd43eed9b283d579702696fa",
+          "verdict": "clear",
+          "reason": "600拼贴红色人像有柔光但发丝与白色手写字边界清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -861,7 +917,16 @@
         "w": 600,
         "h": 600,
         "title": "Allure",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "09bcc13ae59eda0681b0fe76a70445cb62de9ecf43dab1674ba67eba6f4c31c9",
+        "pixelSha256": "f8eb068e34e14f627e93456c987ac84b3390505ba4467eeb471834fbece8fcf7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "09bcc13ae59eda0681b0fe76a70445cb62de9ecf43dab1674ba67eba6f4c31c9",
+          "verdict": "clear",
+          "reason": "耳饰珠串、绒布反光及发丝明确。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {

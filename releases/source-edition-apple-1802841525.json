@@ -114,8 +114,16 @@
         "w": 600,
         "h": 600,
         "title": "Episode1 : Love",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "90a978474a325d7d758a5fb57c793f56e642660dec72f54fd1e39b0ba206e1c0"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "e3016380aab47f2112ada93f424b1e6e89f9cfc1fb3379fd31936a53dedafb30",
+        "pixelSha256": "700fd91aa45b2508fb8eaf687d8ca91283a8813fd6c793ec4bce329bf0d9d9a2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "e3016380aab47f2112ada93f424b1e6e89f9cfc1fb3379fd31936a53dedafb30",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

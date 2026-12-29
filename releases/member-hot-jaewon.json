@@ -121,7 +121,17 @@
         "w": 600,
         "h": 600,
         "title": "No Pain No Gain",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "c233f7b9371438de4103170a5f6045a6a07c123c2537490e7f7828c8270ac520",
+        "pixelSha256": "be67182574630028d90a9cb34b57285624c6e0f19544ea80240328dfff0775a2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "c233f7b9371438de4103170a5f6045a6a07c123c2537490e7f7828c8270ac520",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -334,7 +344,16 @@
         "w": 640,
         "h": 640,
         "title": "Warp",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "bdd8b404a9a9b4a0ad5e4468a6924100a0d545c911d2046a8c175893f6222e25",
+        "pixelSha256": "43342ddc4f5883b92a631a46f11734e4c0e1ba3cb9e2970d8bdbf1f004e048bf",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "bdd8b404a9a9b4a0ad5e4468a6924100a0d545c911d2046a8c175893f6222e25",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {

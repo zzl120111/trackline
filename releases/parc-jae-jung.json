@@ -260,7 +260,16 @@
         "w": 600,
         "h": 600,
         "title": "Lemonade Love",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "51575e659368c7031957c95fbd3ab4c24662568c3446df5e97647f36f7dd0dfc",
+        "pixelSha256": "56478123843d9ade67f082dc1b31e7756d12533d3a78ec623f731a497ed98826",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "51575e659368c7031957c95fbd3ab4c24662568c3446df5e97647f36f7dd0dfc",
+          "verdict": "clear",
+          "reason": "600彩色插画线条与柠檬图案清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1261843055&entity=song&country=us&limit=200"
@@ -334,7 +343,19 @@
         "w": 600,
         "h": 600,
         "title": "Step 1",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "14b76135e1ccf4169f55fb9baee324dfe7a3131f763867939024d24e02c48842",
+        "pixelSha256": "ba0b5690742cff3438624e93433cfaddacbd8ac0a0640c65006ab7fd672a8c46",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "14b76135e1ccf4169f55fb9baee324dfe7a3131f763867939024d24e02c48842",
+          "verdict": "unclear",
+          "reason": "600绿白人像明显柔焦，眼眉发丝不足",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=899909712&entity=song&country=us&limit=200"
@@ -803,7 +824,16 @@
         "source": "https://music.apple.com/us/album/records-a-side/6815064717?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "070090c8c0f20d8e52ebb52c52920a020037878d3e62f3309632e6601853d5e5",
+        "pixelSha256": "c48f5c6acd60ee9c3b8750356b5a84ec674764901d0797918d3b3756024fa5f3",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "070090c8c0f20d8e52ebb52c52920a020037878d3e62f3309632e6601853d5e5",
+          "verdict": "clear",
+          "reason": "原画笔触细线与色块轮廓可辨。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "catalogCount": 7,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=6815064717&entity=song&country=us&limit=200"
@@ -853,7 +883,16 @@
         "source": "https://music.apple.com/us/album/always-single/1876794797?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "08342fe8aa9afbd52e6e74d2dfd8f561442d103f655e1ae6e56df625b682e55d",
+        "pixelSha256": "3d280228dce57433748a042b3fd563f2cdeb271977e1db611c609229de7479fd",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "08342fe8aa9afbd52e6e74d2dfd8f561442d103f655e1ae6e56df625b682e55d",
+          "verdict": "clear",
+          "reason": "600蓝色沙漏玻璃构图原生颗粒与曲线边界清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1876794797&entity=song&country=us&limit=200"

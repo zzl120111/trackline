@@ -1008,11 +1008,24 @@
       "routeId": "e5788e6969baaa73015be",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/04/84/14/mzi.wxjurggo.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/04/84/14/mzi.wxjurggo.jpg/600x600bb.webp",
         "source": "https://music.apple.com/us/album/humanimal/407922666?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Humanimal"
+        "w": 600,
+        "h": 600,
+        "title": "Humanimal",
+        "sha256": "4f1235061794d274b2c8106435ffa6d7aa7aed94467ce9f90dc3a2f254122f80",
+        "pixelSha256": "1d2c416fe88a29b06d9cb5cd8fb8d05652b91f397d568d22c6223402d4cd218b",
+        "evidence": "https://music.apple.com/us/album/humanimal/407922666?uo=4",
+        "sourceAlbumId": "407922666",
+        "sourceAlbumTitle": "Humanimal",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "4f1235061794d274b2c8106435ffa6d7aa7aed94467ce9f90dc3a2f254122f80",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "catalogCount": 15,
       "catalogCountSource": "https://music.apple.com/us/album/humanimal/407922666?uo=4"
@@ -1056,7 +1069,25 @@
           "participationSource": "https://www.allkpop.com/article/2010/02/mc-mong-and-kcms-collaborative-track-released",
           "routeId": "tbbe283965d3842264080"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/color-flower-feat-mc-mong-single/462653103",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ec/0f/99/mzi.mvjnitvd.jpg/632x632bb.webp",
+        "title": "Color Flower (feat. MC MONG) - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "6ba7ad5b740d3471eb54b487e547c55265988c8e8cca4ba5d5347e3b27aaa323",
+        "pixelSha256": "3b2142a6d5ed25af5c8876f1572f31f65e8f495f169b9a30571a5fbca8d1e1ce",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "6ba7ad5b740d3471eb54b487e547c55265988c8e8cca4ba5d5347e3b27aaa323",
+          "checkedAt": "2026-12-30T02:39:28.669050+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "조영수 All Star 2.5",
@@ -1720,11 +1751,21 @@
       "routeId": "e651593a191e5fad43f57",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/dc/b2/81dcb201-2076-b76b-7495-1755656beeae/cover_KM0024801_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/dc/b2/81dcb201-2076-b76b-7495-1755656beeae/cover_KM0024801_1.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/channel-8/6784503501?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "CHANNEL 8"
+        "w": 632,
+        "h": 632,
+        "title": "CHANNEL 8",
+        "sha256": "f2cab08f2c7a47e5c5fcf1ed25beade4b74ce20cee70c41aa3d0cbd715d4b403",
+        "pixelSha256": "8a39d13d9c2dd4d2af52fdde22c339eecfa65df4537d7feef2e5349ad3c3c217",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f2cab08f2c7a47e5c5fcf1ed25beade4b74ce20cee70c41aa3d0cbd715d4b403",
+          "verdict": "clear",
+          "reason": "632黑色粗体及白底细灰色层、人体衣物和鞋轮廓可辨",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        },
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。"
       },
       "catalogCount": 11,
       "catalogCountSource": "https://music.apple.com/us/album/channel-8/6784503501?uo=4"

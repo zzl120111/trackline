@@ -154,8 +154,16 @@
         "w": 600,
         "h": 600,
         "title": "Manic",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "d33959181ab98a588d277f1b4f0adaf0a69d7b2e5860369d2ddc61744867d9af"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "c5307ab5dd8b15795e1621c38b4aefb5d3796349a2a3cad85395582c6a1c57af",
+        "pixelSha256": "9acc467a94442cbc0f080625a990b929b1994602157e2a316834944b6e08a349",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "c5307ab5dd8b15795e1621c38b4aefb5d3796349a2a3cad85395582c6a1c57af",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

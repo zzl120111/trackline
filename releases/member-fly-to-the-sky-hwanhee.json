@@ -92,7 +92,17 @@
         "w": 600,
         "h": 600,
         "title": "H Soul",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "f15005b7445c763ac83196126deded39ddea796262103a64761fa1f5e8f30055",
+        "pixelSha256": "2ea84a87c93202385e1159cfc81149ebce9d05f67b9359592987af890dc204b9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "f15005b7445c763ac83196126deded39ddea796262103a64761fa1f5e8f30055",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/h-soul/1541969782?uo=4"
@@ -1271,7 +1281,16 @@
         "w": 600,
         "h": 600,
         "title": "Into My Playlist Pt. 4",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "a98b85bd9d3aab39f9cacca24dc09d65ce50cbc59bb55a2225ff66597e204322",
+        "pixelSha256": "a3465e97e8988e25c478e80ab7368b23cd71f737e076ca5ff73bec17bc6465bf",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "a98b85bd9d3aab39f9cacca24dc09d65ce50cbc59bb55a2225ff66597e204322",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/into-my-playlist-pt-4-ep/1719950457?uo=4",

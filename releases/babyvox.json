@@ -199,7 +199,17 @@
         "w": 600,
         "h": 600,
         "title": "Ya Ya Ya",
-        "note": "同一发行、同一原始封面资源；更大原图实解码，图像一致性及细节残差验证；浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "7de10152b2ebbc5273d7020b7d0649ae9ee9fed17524f7437eacfff831599186",
+        "pixelSha256": "63fa41604cb6039b5573895086c9b12f13202ff5719e68fbf851b2749942286c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "7de10152b2ebbc5273d7020b7d0649ae9ee9fed17524f7437eacfff831599186",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/ya-ya-ya-ep/1681509901?uo=4"

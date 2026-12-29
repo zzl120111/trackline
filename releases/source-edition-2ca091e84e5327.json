@@ -59,7 +59,26 @@
       ],
       "editionNote": "Spotify READY完整数字曲位；其他发行平台日期与目标合作录音核对。曲序为数字列表顺序，不宣称实体盘号。",
       "sourceMotherEdition": true,
-      "routeId": "e3c18591ac3fcad9c6535"
+      "routeId": "e3c18591ac3fcad9c6535",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27320526fe8a6715d069b377401",
+        "source": "https://open.spotify.com/album/2lQbPnMZGunqlLGmQIzBDA",
+        "w": 640,
+        "h": 640,
+        "title": "RYU: 川",
+        "method": "实时Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "2df823bc91414c27307960ff4ecb2291251287f1f9911c0dc04051636145aa1d",
+        "pixelSha256": "a7cd06bdcc6784923cce1d7b48d8fae3616849fe2e82fbd96aa20044d623f2c4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2df823bc91414c27307960ff4ecb2291251287f1f9911c0dc04051636145aa1d",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

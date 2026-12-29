@@ -130,7 +130,14 @@
         "h": 640,
         "title": "Floral Sense - The 1st Album (Special Version)",
         "sha256": "d3a18c8dd565aa8f7159b5ebe7af2019b19a05dbd9c946e7d0d02cb052ef5ccf",
-        "note": "official album OG original art decoded, not persisted"
+        "note": "official album OG original art decoded, not persisted",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d3a18c8dd565aa8f7159b5ebe7af2019b19a05dbd9c946e7d0d02cb052ef5ccf",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。；相同公开图片URL及原像素尺寸；引用这一次实际清晰度审核，不重复请求。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       }
     }
   ],

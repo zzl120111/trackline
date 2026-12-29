@@ -65,7 +65,19 @@
         "w": 600,
         "h": 600,
         "title": "Gossip Girl",
-        "note": "同版同一原始资源；实解码更大图，已验证真实细节。浏览器展示引用。"
+        "note": "同版同一原始资源；实解码更大图，已验证真实细节。浏览器展示引用。",
+        "sha256": "39574453b26724dc41141db8f853dea1f4f5b2cc4e0313879206e2799f4df4dd",
+        "pixelSha256": "304e534b7b50c99b03331267f80e91f805ca5d5f6c47704ce6cf7c791960f234",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "39574453b26724dc41141db8f853dea1f4f5b2cc4e0313879206e2799f4df4dd",
+          "verdict": "unclear",
+          "reason": "600老图字边染色模糊、人像细节严重不足",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1393943900&entity=song&country=us&limit=200"
@@ -1212,7 +1224,16 @@
         "source": "https://www.universal-music.co.jp/rainbow/products/umck-1411/",
         "w": 500,
         "h": 500,
-        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "77c7fba64de609385a1dd273bcd036b68b2ecba77ef041f06206401fcf745128",
+        "pixelSha256": "e7f3851e61ad7d766828b797ab98bea189fcaecc75499d96fc10d37e4a666cb5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "77c7fba64de609385a1dd273bcd036b68b2ecba77ef041f06206401fcf745128",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogNumber": "UMCK-1411",
       "editionNote": "同一来源明确为日本实体通常盘 UMCK-1411；保留旧发行ID。"
@@ -2034,7 +2055,16 @@
         "w": 640,
         "h": 640,
         "title": "Over the Rainbow",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "b6f7f5d52b39e8294e0234151321ab11f7b4204956ea1c20e14a8a07bccde702",
+        "pixelSha256": "f0fc92e7a609ce837548e36c9f69ecd1d756c3986bcd150fac73cfeadd425b49",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b6f7f5d52b39e8294e0234151321ab11f7b4204956ea1c20e14a8a07bccde702",
+          "verdict": "clear",
+          "reason": "标题字缘和橙色纸质纹理清晰。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://open.spotify.com/album/62L9s6eMVlM4m9AClEbVA7"

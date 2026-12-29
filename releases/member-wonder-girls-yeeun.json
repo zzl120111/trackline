@@ -214,11 +214,21 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bf/15/c6/bf15c6d1-8d95-1a89-58d0-733a44ba1044/8809704414265_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bf/15/c6/bf15c6d1-8d95-1a89-58d0-733a44ba1044/8809704414265_Cover.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/1719/1617774496?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "1719"
+        "w": 632,
+        "h": 632,
+        "title": "1719",
+        "sha256": "549cb4f3d7659270af6467f81c38b59c9c811facc626efd4a5df6999666748b4",
+        "pixelSha256": "5f870237c12b6cfcd5f5d432db7bff894f335a84195c30a36eccba9e8eabfc97",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "549cb4f3d7659270af6467f81c38b59c9c811facc626efd4a5df6999666748b4",
+          "verdict": "clear",
+          "reason": "632原生多彩油画笔触、面部几何绘线与背景纹理清楚",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        },
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。"
       },
       "routeId": "e13a05398c0a665b5104b",
       "catalogCount": 14,
@@ -252,7 +262,19 @@
         "w": 640,
         "h": 640,
         "title": "Hello To Myself (From \"Dream High 2, Pt. 3 (Original Television Soundtrack)\")",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "fcc6d3f3dbff8f2f5ca4f5f9eb2d88e02b811289a4c76e313ed7b3644a6eea1e",
+        "pixelSha256": "05604bf803857acb88f1e95db7e57b754e2bee85a10c0a1a6b8a26c2ad09b865",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fcc6d3f3dbff8f2f5ca4f5f9eb2d88e02b811289a4c76e313ed7b3644a6eea1e",
+          "verdict": "unclear",
+          "reason": "人物面部与发丝边缘偏软糊，不能算严格高清。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -322,7 +344,16 @@
         "w": 640,
         "h": 640,
         "title": "How Do You Know (with HA:TFELT)",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "36755905edeac0ea6abed78dbbc999bdcb6872f74b8d25eb0ce258aeea582b33",
+        "pixelSha256": "4a6a9d29075b617afac754b2ae95fe8a3c70c5d45c520cdda5866ad3f970fadf",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "36755905edeac0ea6abed78dbbc999bdcb6872f74b8d25eb0ce258aeea582b33",
+          "verdict": "clear",
+          "reason": "标题灰色线边和背景像素图案可见。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {
@@ -408,7 +439,16 @@
         "w": 640,
         "h": 640,
         "title": "La Luna",
-        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。"
+        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。",
+        "sha256": "e7ce9c062992691f7b5c38e29a996afa8262fb7c3e154746ecf953969027f7b1",
+        "pixelSha256": "ee32965554f7864f8f2b80b57faf9fba7cc5ca7d1b9e6175e73f380a0742ce80",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e7ce9c062992691f7b5c38e29a996afa8262fb7c3e154746ecf953969027f7b1",
+          "verdict": "clear",
+          "reason": "眼睫、细闪妆容与唇纹可辨。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {
@@ -478,7 +518,16 @@
         "w": 640,
         "h": 640,
         "title": "Deine",
-        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。"
+        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。",
+        "sha256": "c188f0e092dd2f5a453db122ea2441d12e9ae379b9a647789a769da29e39481f",
+        "pixelSha256": "285d185ee5665e3b8101086256abb51186f24ebdbe4f09abfdffa076caaf5904",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c188f0e092dd2f5a453db122ea2441d12e9ae379b9a647789a769da29e39481f",
+          "verdict": "clear",
+          "reason": "藤椅编织纹、草木枝叶和人物饰品边缘清晰。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {
@@ -522,7 +571,16 @@
         "w": 640,
         "h": 640,
         "title": "Summertime",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "f2d3571351b1aaf417c9e11b695af911f6b6945fedcb5e28bf0caecb247ea1ef",
+        "pixelSha256": "65a340e5f838a9fbaddc10a95f2dc91aad275424f05a83b0cc9da1ee3556e38d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f2d3571351b1aaf417c9e11b695af911f6b6945fedcb5e28bf0caecb247ea1ef",
+          "verdict": "clear",
+          "reason": "戒指、金链纹和手指轮廓清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       }
     },
     {

@@ -50,7 +50,19 @@
         "w": 600,
         "h": 600,
         "title": "Umbrella - Single",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "04c42ecdaf0bd3c0467e37b91b34e2fffad42f5855c8cef6b9e1e998503a7c80",
+        "pixelSha256": "c955301865de2b802e545ba161869c3fb250cddee629f1f11ca6fcf807eb3535",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "04c42ecdaf0bd3c0467e37b91b34e2fffad42f5855c8cef6b9e1e998503a7c80",
+          "verdict": "unclear",
+          "reason": "600雨幕滤镜导致人物和衣纹全局模糊，原生像素不足",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -130,7 +142,19 @@
         "w": 600,
         "h": 600,
         "title": "The Star - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "51d4bea9ee5e0060add449b03886fe81cf3f4a75191b4875b969f7f96269aa6d",
+        "pixelSha256": "e33dd7e6d55ceb548da88bce52a99195fc2f96e53d8396d2cc4f991d0172f2dd",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "51d4bea9ee5e0060add449b03886fe81cf3f4a75191b4875b969f7f96269aa6d",
+          "verdict": "unclear",
+          "reason": "600人物与伞被明显柔化，无清晰脸部细节",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {

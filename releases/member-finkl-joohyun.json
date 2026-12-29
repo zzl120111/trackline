@@ -246,7 +246,16 @@
         "w": 600,
         "h": 600,
         "title": "L'Ordeur Original",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "e693196b807df0079589fea96a0c2ce33915e0edcc7d1a344379fde250095b77",
+        "pixelSha256": "b7d71c635fb3fe6879942fdc910bc09bcf8c516a7bdff2a599a4babe77ff1cad",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "e693196b807df0079589fea96a0c2ce33915e0edcc7d1a344379fde250095b77",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 11,
       "catalogCountSource": "https://music.apple.com/us/album/lordeur-original/1462991928?uo=4"
@@ -657,7 +666,16 @@
         "w": 600,
         "h": 600,
         "title": "Reflection",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "943fa2a05a8f15a11276dca43608e3e14ff6f9ee1250d3e487ce2a7c5c6fb6cc",
+        "pixelSha256": "8ef79cb0d3092559f8800f96834c3b1af832bc9d05df203fcf44c4b82d068cb0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "943fa2a05a8f15a11276dca43608e3e14ff6f9ee1250d3e487ce2a7c5c6fb6cc",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/reflection-ep/610188883?uo=4"
@@ -979,7 +997,16 @@
         "w": 600,
         "h": 600,
         "title": "Musical ELISABETH 2018",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "2c4b91c30bd47e9324621c1a7fc544ae05204a2d0532364dfa8bb163162ca468",
+        "pixelSha256": "605c4bbad76e5a2aacd919b23594929591ec7ccfef68ac9a8f6d4f5b36393986",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "2c4b91c30bd47e9324621c1a7fc544ae05204a2d0532364dfa8bb163162ca468",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/musical-elisabeth-2018-single/1674700898?uo=4",
@@ -1274,11 +1301,24 @@
       "editionNote": "仅收录本人具名实际参与的1/14曲位，不把整张他人／团体作品归为个人发行。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/17/7d/f8177dd7-f95c-e821-061c-8977503c278a/3000.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/17/7d/f8177dd7-f95c-e821-061c-8977503c278a/3000.jpg/632x632bf.webp",
         "source": "https://music.apple.com/us/album/the-sentimental-chord/1564223918",
-        "w": 77,
-        "h": 100,
-        "title": "The Sentimental Chord"
+        "w": 632,
+        "h": 632,
+        "title": "The Sentimental Chord",
+        "sha256": "d7f4bfd1a029dac27264cae253acce191463663310a4eb5ebf45677e54f7dbfe",
+        "pixelSha256": "d0de74e323ed450cc9c15ce56d50bb6bd6fed39468b8f3cc3f6c6dab47480304",
+        "evidence": "https://music.apple.com/us/album/the-sentimental-chord/1564223918",
+        "sourceAlbumId": "1564223918",
+        "sourceAlbumTitle": "The Sentimental Chord",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "d7f4bfd1a029dac27264cae253acce191463663310a4eb5ebf45677e54f7dbfe",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "catalogCount": 14,
       "catalogCountSource": "https://music.apple.com/us/album/the-sentimental-chord/1564223918?uo=4",
@@ -1507,7 +1547,25 @@
         "source": "https://music.apple.com/us/album/1575148270",
         "catalogCount": 10
       },
-      "routeId": "eb1e25859e6cbb99a97de"
+      "routeId": "eb1e25859e6cbb99a97de",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/the-last-kiss-%EB%AE%A4%EC%A7%80%EC%BB%AC-%ED%99%A9%ED%83%9C%EC%9E%90-%EB%A3%A8%EB%8F%8C%ED%94%84-ost-%EC%A4%91-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8A%B8-original/1575148270",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/38/03/9a/38039a5f-fd8b-fcf3-b9cb-918bf1d5581b/8809717500597.jpg/632x632bb.webp",
+        "title": "THE LAST KISS (뮤지컬 황태자 루돌프 OST 중 하이라이트) [Original Musical Soundtrack]",
+        "w": 632,
+        "h": 632,
+        "sha256": "1a487d8979784d3dcc6bc8b6ab3f1d6dfa4b07be76e1160b20ef9a8de8bced62",
+        "pixelSha256": "a23d43d5b827604ee1ac508047f939d4e1009e3dd4db6d6bd740fde665b238a5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "1a487d8979784d3dcc6bc8b6ab3f1d6dfa4b07be76e1160b20ef9a8de8bced62",
+          "checkedAt": "2026-12-30T02:39:28.666633+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "Mask Singer 126th - Single",
@@ -1591,7 +1649,25 @@
         "source": "https://music.apple.com/us/album/1262964648",
         "catalogCount": 2
       },
-      "routeId": "e86fdb83ccc153ae6dfdc"
+      "routeId": "e86fdb83ccc153ae6dfdc",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/shin-hye-sung-once-again-4-single/1262964648",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/97/60/1f/97601f64-d00c-6aa1-268a-7d359d1d1d08/8809435811654.jpg/632x632bb.webp",
+        "title": "SHIN HYE SUNG - Once Again #4 - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "1a187c39a93a60714ce95fec922f9ea3f01621a9e7042563160f04ce8dad510b",
+        "pixelSha256": "6257825696e75c0c827a2de03e787b4eddf90fdb676a887f3440205631b5c141",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "1a187c39a93a60714ce95fec922f9ea3f01621a9e7042563160f04ce8dad510b",
+          "checkedAt": "2026-12-30T02:39:28.670691+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     }
   ],
   "routeHistory": []

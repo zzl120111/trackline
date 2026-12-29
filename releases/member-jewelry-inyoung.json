@@ -527,7 +527,16 @@
         "w": 640,
         "h": 640,
         "title": "Love Me",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "8f4213dee6aa8d93b53cec60e850114ed9b7bdee73385d3dea4a74f2914c728f",
+        "pixelSha256": "27cd2809c4dab3a05faf85da27a57c10f74253ec64f3513d03468b7f539615f8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "8f4213dee6aa8d93b53cec60e850114ed9b7bdee73385d3dea4a74f2914c728f",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -1266,7 +1275,17 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/3662/366208.jpg",
         "w": 1200,
         "h": 1200,
-        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验封面。"
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验封面。",
+        "sha256": "daa6c7ad9710f7feaf2ad01bb746f098ee079a3b973d6961e924041157d027ba",
+        "pixelSha256": "9fb2b3b4be7f81e1c797c517359ee614dd9c77097155fad9cfee86042e691bf3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "daa6c7ad9710f7feaf2ad01bb746f098ee079a3b973d6961e924041157d027ba",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。"
       }
     }
   ],

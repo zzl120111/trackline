@@ -73,7 +73,25 @@
           "routeId": "t340706034caa460d448c"
         }
       ],
-      "routeId": "e4104c9feccd6c2919c1d"
+      "routeId": "e4104c9feccd6c2919c1d",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273dfcc586ec3e22036e005a0c1",
+        "source": "https://open.spotify.com/album/1h68ClpWp0bS59PAZuLk4X",
+        "title": "ZZZ",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "744528c6b26438eeff5f0bb0c107a4c5a39a78b439ed1e8f9c8bb10a55e22bb1",
+        "pixelSha256": "cac73e593b90f8bf91cc29df771432f7d0763a97e76938bf10b2273d723d90b8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "744528c6b26438eeff5f0bb0c107a4c5a39a78b439ed1e8f9c8bb10a55e22bb1",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

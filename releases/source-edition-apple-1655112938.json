@@ -72,7 +72,15 @@
         "h": 538,
         "title": "바보 - EP",
         "sha256": "8fdba9c7de38e57ff4c912ea23043767772e58f72209776769b293b02796f53c",
-        "note": "同Apple Music数字发行ID及storefront的官方Artwork来源，实际原图解码尺寸；仅缺图时采用本平台准确底图，不替换更清晰既存图。"
+        "note": "同Apple Music数字发行ID及storefront的官方Artwork来源，实际原图解码尺寸；仅缺图时采用本平台准确底图，不替换更清晰既存图。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "插画线条与颗粒细节清晰；相同公开图片URL及原像素尺寸；引用这一次实际清晰度审核，不重复请求。",
+          "sha256": "8fdba9c7de38e57ff4c912ea23043767772e58f72209776769b293b02796f53c",
+          "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "7d3f8743bc64f27b0a455504645be87bf55778abcb426186aff8aafab2a58eeb"
       }
     }
   ],

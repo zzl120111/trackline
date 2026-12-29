@@ -87,11 +87,20 @@
       "routeId": "e9b8e66b5c869e731bd30",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/28/63/8b/28638b69-76e9-fb16-e418-af3262640f8c/8809388746577_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/28/63/8b/28638b69-76e9-fb16-e418-af3262640f8c/8809388746577_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/hello-ep/1610526815",
-        "w": 100,
-        "h": 100,
-        "title": "Hello"
+        "w": 600,
+        "h": 600,
+        "title": "Hello",
+        "sha256": "7dfea093f45a0883433ebe52cd06f24e7c4753eb94948636cc179f3d3c1f1751",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "sha256": "7dfea093f45a0883433ebe52cd06f24e7c4753eb94948636cc179f3d3c1f1751",
+          "checkedAt": "2026-12-28"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/hello-ep/1610526815?uo=4",
@@ -342,11 +351,24 @@
       "routeId": "e5f37df5e1b8e20065b77",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/53/01/ad/5301ada5-1529-9c87-0cc4-be17434f385b/cover_KM0006618_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/53/01/ad/5301ada5-1529-9c87-0cc4-be17434f385b/cover_KM0006618_1.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/yellow-flower/1676209346",
-        "w": 100,
-        "h": 100,
-        "title": "Yellow Flower"
+        "w": 632,
+        "h": 632,
+        "title": "Yellow Flower",
+        "sha256": "116fdab92f7cbf273d75b4bd84bfcc675c6ba2c581c9f28de8065900a6fdb15c",
+        "pixelSha256": "750ee4b0c8e7f6b00ccead4623520f10be89117fa8b2f034b2b630bcf06c98cd",
+        "evidence": "https://music.apple.com/us/album/yellow-flower/1676209346",
+        "sourceAlbumId": "1676209346",
+        "sourceAlbumTitle": "Yellow Flower",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "116fdab92f7cbf273d75b4bd84bfcc675c6ba2c581c9f28de8065900a6fdb15c",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/yellow-flower/1676209346?uo=4",

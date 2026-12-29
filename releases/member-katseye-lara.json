@@ -92,7 +92,16 @@
         "w": 640,
         "h": 640,
         "title": "Vari Vari (Unna Kaadhaliche) [remix]",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "bb7339f7bb03aecef02409cdb35da25d2d2fcd36f83e918a0096e51f9cdeb328",
+        "pixelSha256": "f2194a65a398b1b6063a9006e9c423ad73e9e8d56664d8970824c00e8a8eb4c5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "bb7339f7bb03aecef02409cdb35da25d2d2fcd36f83e918a0096e51f9cdeb328",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

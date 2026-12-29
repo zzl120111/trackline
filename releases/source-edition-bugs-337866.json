@@ -729,7 +729,26 @@
           "url": "https://music.bugs.co.kr/track/2730087",
           "routeId": "t5f5d196292123b0b3b46"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Bugs",
+        "url": "https://image.bugsm.co.kr/album/images/1200/3378/337866.jpg",
+        "source": "https://music.bugs.co.kr/album/337866",
+        "w": 1200,
+        "h": 1200,
+        "title": "SM Best Album 3",
+        "sha256": "3d3fd34778f7b831ebb79eee7b3086431ab04e3eb59875a78f28d57617d159bb",
+        "pixelSha256": "ac8a54ceae99b851307708dacd6abbb0189887076fab4ab917d7ef7f12da6abc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原平台图直接解码、全图与中央原像素裁取目视检查，图案纹理、主体边缘或文字细节清楚，非放大生成。；相同Bugs专辑ID、发行日、标题、全版曲数与实际重叠曲位一致，精确继承此前已审图片，不再获取。",
+          "sha256": "3d3fd34778f7b831ebb79eee7b3086431ab04e3eb59875a78f28d57617d159bb",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true,
+        "note": "同源同版经核实实际原图及SHA复用，不计新原图目视审核。"
+      }
     }
   ],
   "routeHistory": []

@@ -232,7 +232,15 @@
         "h": 600,
         "title": "GHOST (Original Television Soundtrack)",
         "sha256": "9504274ed52cafa6bbae2566cd9eb3c44a4c879dd8258e5da5fb30c7e15ed457",
-        "note": "同Apple Music数字发行ID及storefront的官方Artwork来源，实际原图解码尺寸；仅缺图时采用本平台准确底图，不替换更清晰既存图。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "8df8043c14eb295a088ba5debb67eedb655891e3e39490d46fa36e8225656a75",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "9504274ed52cafa6bbae2566cd9eb3c44a4c879dd8258e5da5fb30c7e15ed457",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

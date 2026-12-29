@@ -98,7 +98,26 @@
           "routeId": "t5b6a9daaca4adca610c0"
         }
       ],
-      "coverNote": "原封面候选独立图源保留，实际解码待媒体核对。"
+      "coverNote": "原封面候选独立图源保留，实际解码待媒体核对。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4OviNx5CqaeGhARVtHYtDL",
+        "url": "https://i.scdn.co/image/ab67616d0000b27392f5e29cb9907109cb60f3ed",
+        "w": 600,
+        "h": 600,
+        "title": "CRUSH",
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "f9bbae34cc9975de55f1c20c2117cc95e578525892f3b3a2cf2c127cc9cf1f6f",
+        "pixelSha256": "852ccfea0dd55ba36538d0be81148ef35bc1852830e496f2417c3a304d99f0c8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f9bbae34cc9975de55f1c20c2117cc95e578525892f3b3a2cf2c127cc9cf1f6f",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

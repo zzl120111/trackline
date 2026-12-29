@@ -478,7 +478,16 @@
         "w": 640,
         "h": 640,
         "sha256": "e75b1dd51fa3334a3487fab079efe325e70f1774f97f736a7feefc0c3809e8c1",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "48efe32745e6312b92d161a428b041f52907ef56bb00474cc702e413214061dc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "e75b1dd51fa3334a3487fab079efe325e70f1774f97f736a7feefc0c3809e8c1",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "rights": {
         "name": "℗ 2026 글로리웨이브사운드, under license to Sound Republica, Inc.",

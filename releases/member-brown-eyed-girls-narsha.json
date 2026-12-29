@@ -426,7 +426,16 @@
         "source": "https://music.apple.com/us/album/433594611",
         "w": 600,
         "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码。原版日期/署名沿既有版次，未另查。仅展示源图链接。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "cb7e9c6d26703134097f12b53a7e0c31437966fd0ee2bc1e2a5a63ab8ff4b88a",
+        "pixelSha256": "f09a7293cb990efd67f226e5c15944cea6845c68407f5aa3e78bf7713a6a65d9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "cb7e9c6d26703134097f12b53a7e0c31437966fd0ee2bc1e2a5a63ab8ff4b88a",
+          "checkedAt": "2026-12-30"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-433594611",

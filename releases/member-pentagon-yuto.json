@@ -116,7 +116,19 @@
         "w": 600,
         "h": 600,
         "title": "Dat Girl - EP",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "a8e5b73cfe0a5ad9e494c911d0feeccaee59693270ef145296c5a4e25e889ed3",
+        "pixelSha256": "5309f13ba00976bb209fbf48e6e7c8361b19c8173d26e283e2a10dc6fa1b2a99",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a8e5b73cfe0a5ad9e494c911d0feeccaee59693270ef145296c5a4e25e889ed3",
+          "verdict": "unclear",
+          "reason": "600低色温人物照片脸部眼眉和链饰高度软糊",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -180,7 +192,16 @@
         "w": 600,
         "h": 600,
         "title": "Blue Spring - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "d0796be197c5081f1ee04e0b57fca5175646feb2e4cfd126c494efc3e0906bd1",
+        "pixelSha256": "fbd5f0d084457227bd6efd40ca308998f4fc45fbd958b8f729f3180fce912370",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d0796be197c5081f1ee04e0b57fca5175646feb2e4cfd126c494efc3e0906bd1",
+          "verdict": "clear",
+          "reason": "600手工缝线、相片轮廓及小图发丝细节清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {

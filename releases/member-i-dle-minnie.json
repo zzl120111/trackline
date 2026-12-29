@@ -942,11 +942,20 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/1f/53/b81f534c-3160-5ada-7e22-97af0928749a/810236330426.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/1f/53/b81f534c-3160-5ada-7e22-97af0928749a/810236330426.png/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/burn-me-into-the-light-netflix%E5%BD%B1%E9%9B%86-%E5%9B%9E%E9%AD%82%E8%A8%88-single/6818073115",
-        "w": 100,
-        "h": 100,
-        "title": "Burn Me into the Light (Netflix影集《回魂計》)"
+        "w": 600,
+        "h": 600,
+        "title": "Burn Me into the Light (Netflix影集《回魂計》)",
+        "sha256": "bbdcc1641e39565dd5df248027fa68c0a86c57b2e11e01fcb813169f1e07c1bf",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bbdcc1641e39565dd5df248027fa68c0a86c57b2e11e01fcb813169f1e07c1bf",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "routeId": "eca266c88f612d9df12d1",
       "catalogCount": 1,
@@ -1283,12 +1292,20 @@
       "routeId": "e9228fd0b62a717a7ca8d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/0f/b5/d50fb5ae-847b-f2f4-bf78-35484290d194/4896016210887.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/0f/b5/d50fb5ae-847b-f2f4-bf78-35484290d194/4896016210887.jpg/600x600bb.jpg",
         "title": "CARRY YOU",
         "source": "https://music.apple.com/us/album/carry-you-single/1887802598",
-        "w": 100,
-        "h": 100,
-        "note": "与既有bambam.json同一平台精确发行ID、题名、所列曲位/盘号对应；已重新解码原封面，仅引用来源。"
+        "w": 600,
+        "h": 600,
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。",
+        "sha256": "5ad5676838620861dc9d026dc077add49126ae0917f468e3ac9ebf13831beb86",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5ad5676838620861dc9d026dc077add49126ae0917f468e3ac9ebf13831beb86",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       }
     },
     {

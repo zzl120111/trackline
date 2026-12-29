@@ -43,7 +43,25 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal"
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e581a8ada5920d8989944362",
+        "source": "https://open.spotify.com/album/1youS4Jo7aqdvzaxv3F80o",
+        "w": 640,
+        "h": 640,
+        "title": "IDOL: The Coup (Original Television Soundtrack, Pt. 3)",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "34fa5d0d25bda95892715ab1c6639dd6cffee5f6ad6733c3276b899fa7adb183",
+        "pixelSha256": "fb33a104e2c9dc054689e2da6fa9715e10c2a00c6d6e1e83ae6cf1b2feaa84b2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "34fa5d0d25bda95892715ab1c6639dd6cffee5f6ad6733c3276b899fa7adb183",
+          "checkedAt": "2026-12-30"
+        }
+      }
     }
   ],
   "routeHistory": []

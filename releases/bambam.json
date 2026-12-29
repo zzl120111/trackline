@@ -246,11 +246,20 @@
       "routeId": "eadebd8a58e9810d22a49",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/11/d2/01/11d20125-dae7-3dd3-3da3-dee67f80d41f/jacket_EJXX00045B00Z_550.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/11/d2/01/11d20125-dae7-3dd3-3da3-dee67f80d41f/jacket_EJXX00045B00Z_550.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/i-wont-let-you-go-complete-edition/1538126428?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "I WON'T LET YOU GO (Complete Edition)"
+        "w": 600,
+        "h": 600,
+        "title": "I WON'T LET YOU GO (Complete Edition)",
+        "sha256": "0ba6b6a68c4cae4913edc1ba15c7267135dfbc47861a2c30fcabf3b12f40d3c9",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0ba6b6a68c4cae4913edc1ba15c7267135dfbc47861a2c30fcabf3b12f40d3c9",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "catalogCount": 9,
       "catalogCountSource": "https://music.apple.com/us/album/i-wont-let-you-go-complete-edition/1538126428?uo=4",
@@ -1101,7 +1110,17 @@
         "w": 640,
         "h": 640,
         "title": "T2T",
-        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "5829ba7b721f901a4d07ec2bc1b78935ab6bcb823a523591e01357652255d0b0",
+        "pixelSha256": "342d808465f0a4f2bd4c16f6bb083a93bcb3d01ae1529b81e1abab9e41772775",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "5829ba7b721f901a4d07ec2bc1b78935ab6bcb823a523591e01357652255d0b0",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。"
       }
     },
     {

@@ -28,7 +28,26 @@
           "url": "https://open.spotify.com/track/1X68s7nNKmEsZ5VwjFwCQg",
           "routeId": "tbd1b76bec295cf970833"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273997b0f4008b624d7b31dbde9",
+        "source": "https://open.spotify.com/album/35E8cqPdOl66a3GRLTtdcN",
+        "w": 640,
+        "h": 640,
+        "title": "123 MUSIC (feat. BBGIRLS & Firebeatz)",
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "5cfc310cb0afd08d45c95eba60e6dbdcf243e691a4ba6ddc686448c09c130725",
+        "pixelSha256": "15136bb525967023a368ab30d0fbecf717b0fcd859c6b66f8d71f02c505d4f32",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "5cfc310cb0afd08d45c95eba60e6dbdcf243e691a4ba6ddc686448c09c130725",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

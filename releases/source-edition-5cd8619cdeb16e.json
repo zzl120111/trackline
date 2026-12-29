@@ -299,7 +299,25 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal"
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27322b0ce5f4a0f1c1eb4a8c787",
+        "source": "https://open.spotify.com/album/10qCYwx3o9mVR3k6ntkI9J",
+        "w": 640,
+        "h": 640,
+        "title": "Family by Choice (Original Television Soundtrack)",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "3d0d1c152c6759fedce50d82992f630c91e1e487a7bea97f081c2c106cc1cd14",
+        "pixelSha256": "8d78ea2fff69a35b4c67a556bc2ea3c51dac5ade0583f80295f631b67a3e4230",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "3d0d1c152c6759fedce50d82992f630c91e1e487a7bea97f081c2c106cc1cd14",
+          "checkedAt": "2026-12-30"
+        }
+      }
     }
   ],
   "routeHistory": []

@@ -50,8 +50,16 @@
         "w": 600,
         "h": 600,
         "title": "Rock-Scissors-Paper - Single",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "ce8481440113a7099b34d84e49e1c7987042fe86fc1dbc010f6215269af7beee"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "3500ec5aaf255efd1f438c0b692ab59c698db7ec7075fdf521277709eb4844a0",
+        "pixelSha256": "15b0dbb45e536405d6a31767025373a5c2aa912b4c9469e57c2a8cbbf1ae0777",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "3500ec5aaf255efd1f438c0b692ab59c698db7ec7075fdf521277709eb4844a0",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

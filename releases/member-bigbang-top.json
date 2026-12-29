@@ -1076,12 +1076,22 @@
       "editionNote": "既存完整母版对应题名明确个人演唱或合作；保留原始署名、曲序、完整母版分母和具体曲URL，不把全团曲目计入个人。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/44/7f/76447f29-c3ee-6957-4e83-a0b01e1f2871/LIVE_CD.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/44/7f/76447f29-c3ee-6957-4e83-a0b01e1f2871/LIVE_CD.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "2014 BIGBANG +α IN SEOUL (Live)",
-        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "sha256": "5d2bcc66915ce4366aa8df14fe3d5b8dd826f8b64d1e28554a0e852b9583f773",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "sha256": "5d2bcc66915ce4366aa8df14fe3d5b8dd826f8b64d1e28554a0e852b9583f773",
+          "checkedAt": "2026-12-29"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。",
+        "pixelSha256": "81fe4238bb8da52009a753d30557ba4e54b9866c9e9ba0d33df227b75ed77e21"
       },
       "catalogCount": 16,
       "catalogCountSource": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793?uo=4",

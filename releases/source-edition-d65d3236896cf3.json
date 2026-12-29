@@ -131,7 +131,29 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber"
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27334756a18f7a2fb691576986a",
+        "source": "https://open.spotify.com/album/70gdmYJboeL0tXQmYOpWVL",
+        "title": "TRUST ME",
+        "w": 640,
+        "h": 640,
+        "sha256": "9a1b16af95b2a2ce61cd4fad021556d2ffb768dba69e4b228c461092430d4633",
+        "pixelSha256": "8193aa98ddbb4460ae9443ede520a98de24d1dee6fcb98c02b3f67ca1896db15",
+        "evidence": "https://open.spotify.com/album/70gdmYJboeL0tXQmYOpWVL",
+        "sourceAlbumId": "70gdmYJboeL0tXQmYOpWVL",
+        "sourceAlbumTitle": "TRUST ME",
+        "sourceAlbumTrackCount": 14,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整原图及原生1:1像素局部实际目视审核，图像纹理细节、轮廓、文字清楚。",
+          "sha256": "9a1b16af95b2a2ce61cd4fad021556d2ffb768dba69e4b228c461092430d4633",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Spotify官方当前同一发行ID页面实际OG原生大图链接，标题及当前源版本核对；下载原像素目视清晰，仅引用官方链接，未永久复制。"
+      }
     }
   ],
   "routeHistory": []

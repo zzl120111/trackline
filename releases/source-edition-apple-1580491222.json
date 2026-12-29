@@ -172,7 +172,15 @@
         "h": 600,
         "title": "Shang-Chi and The Legend of The Ten Rings: The Album",
         "sha256": "811436bf143c7fc7dbfc2c2fa98ff916d60022b0af97bf96eec5959063810f95",
-        "note": "同Apple Music数字发行ID及storefront的官方Artwork来源，实际原图解码尺寸；仅缺图时采用本平台准确底图，不替换更清晰既存图。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "dcdc8b7621ccae6606e4c8887c662331968f8fae95bbcf72e32b0815112f80e3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "811436bf143c7fc7dbfc2c2fa98ff916d60022b0af97bf96eec5959063810f95",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

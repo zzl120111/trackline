@@ -107,7 +107,16 @@
         "w": 600,
         "h": 600,
         "title": "Mask Singer 160th (Live Version) - Single",
-        "note": "同源UUID和文件名的官方600px原图，已逐图解码核验；来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "a9e46b513311b223635fa2b8266fcba1a86961ae2e05d48b9c8e3d4d5f28f0b3",
+        "pixelSha256": "8f20300729da72a5479312cd54e8b9f911ad29c048266ef5bf25d930d41c8d78",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "a9e46b513311b223635fa2b8266fcba1a86961ae2e05d48b9c8e3d4d5f28f0b3",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -745,7 +754,16 @@
         "w": 600,
         "h": 600,
         "title": "LOVE OR DIE - EP",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "06b95b209dd6850a46b3a35145ab5ef4d0f6498534360c7dbae640e0b6ffdefa",
+        "pixelSha256": "772f3175266adf2032344e2a7ddb8b4abe470bbdfa8085cdac15512645270bd7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "06b95b209dd6850a46b3a35145ab5ef4d0f6498534360c7dbae640e0b6ffdefa",
+          "verdict": "clear",
+          "reason": "600红色数字屏幕效果，实际字边与原生点阵明晰",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {

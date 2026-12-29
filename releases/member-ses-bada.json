@@ -733,7 +733,19 @@
         "w": 600,
         "h": 600,
         "title": "Start",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "60d65414f5aa767572b55297bfdfe2cf6dc1618cd50922e0b8634c3c743e2191",
+        "pixelSha256": "2c943067096b94c65e0ba6fe7abdbdeb0f44d68c6363522cce40ab77c33f68e1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "60d65414f5aa767572b55297bfdfe2cf6dc1618cd50922e0b8634c3c743e2191",
+          "verdict": "unclear",
+          "reason": "600书法艺术字和照片均严重插值像素化，真实低清",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "routeId": "e47cb417adc65b84d8a3d",
       "catalogCount": 4,
@@ -790,7 +802,16 @@
         "w": 600,
         "h": 600,
         "title": "Queen",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "bddc1ebaf27afa4a3f27504db0faa1c6923c875bfb92c08a36aec4d0b494d0d2",
+        "pixelSha256": "52dc576c38fbb06621394756fbea41994d6f2296bb1cbbc60790169f85cffb2d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bddc1ebaf27afa4a3f27504db0faa1c6923c875bfb92c08a36aec4d0b494d0d2",
+          "verdict": "clear",
+          "reason": "600舞台LED艺术字点阵的每个圆灯边界清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e10c34868a3eff6e011f4",
       "catalogCount": 3,
@@ -1171,7 +1192,16 @@
         "w": 600,
         "h": 600,
         "title": "Flower",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "a2b6c3293e4a78d4819dbb2b34efa3e50afbdeeadb6423e20a545d26bdcbf40f",
+        "pixelSha256": "b319a645aac72dbf9ea581eca18dc5c8e532d9e8de8b90b858ccff3611024c40",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a2b6c3293e4a78d4819dbb2b34efa3e50afbdeeadb6423e20a545d26bdcbf40f",
+          "verdict": "clear",
+          "reason": "600烟雾艺术摄影中前景蕾丝织纹与发丝真实可辨",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "ea138b27a015d187ccdd3",
       "catalogCount": 4,

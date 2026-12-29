@@ -547,7 +547,16 @@
         "w": 640,
         "h": 640,
         "title": "HYPER LINK : Vol.4",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "78bcc11b89f660d60558f8fa5a4207dd5254d860db64d1d9233652c20294959e",
+        "pixelSha256": "942db7acdc1892fcd4fa3d304acffef5d9a75db189e96cc93778fbae6ef12885",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "78bcc11b89f660d60558f8fa5a4207dd5254d860db64d1d9233652c20294959e",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/hyper-link-vol-4-ep/6825673864?uo=4"
@@ -631,7 +640,16 @@
         "source": "https://music.bugs.co.kr/album/20697195",
         "w": 1200,
         "h": 1200,
-        "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配1/1；原封面已解码，仅来源引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "92729fb1cbd10c388aab78d0fbc3f2e5934e3202778ecf6d5b31597ec369d1b3",
+        "pixelSha256": "276a6224442a14f9d266f04c16873537c6696b13b4613e40a952f29ad8097b59",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "92729fb1cbd10c388aab78d0fbc3f2e5934e3202778ecf6d5b31597ec369d1b3",
+          "checkedAt": "2026-12-30"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-68f330d4f7578e",

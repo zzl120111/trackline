@@ -106,7 +106,15 @@
         "h": 600,
         "title": "Old Memory",
         "sha256": "bcdec1952d99d2836bf0b0c6634fa666f10549412f87460889a0eec4a8396e8c",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "f934e1c07bdcc3cb76a758d530b98a8946d636d2a84c6ff8518d76252d881530",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "bcdec1952d99d2836bf0b0c6634fa666f10549412f87460889a0eec4a8396e8c",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

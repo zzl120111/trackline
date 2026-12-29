@@ -332,12 +332,24 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/a6/a7/20a6a77f-ce41-2f46-c60f-8898179684c7/4589907332132_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/a6/a7/20a6a77f-ce41-2f46-c60f-8898179684c7/4589907332132_cover.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/live-2016-solo-concert-welcome-to-sparkling-night/1528463358?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 632,
+        "h": 632,
         "title": "Live-2016 Solo Concert -Welcome to SPARKLING NIGHT-",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。",
+        "sha256": "24edee8164352b4daf56c7dfb6bdf6412cbab65339e187781071d97c5fbc227a",
+        "pixelSha256": "75ff5a9942d5f00d8dee1c472ea445d104febe58eb0785641fd1719586c6c0c1",
+        "evidence": "https://music.apple.com/us/album/live-2016-solo-concert-welcome-to-sparkling-night/1528463358?uo=4",
+        "sourceAlbumId": "1528463358",
+        "sourceAlbumTitle": "Live-2016 Solo Concert -Welcome to Sparkling Night-",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "24edee8164352b4daf56c7dfb6bdf6412cbab65339e187781071d97c5fbc227a",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -860,7 +872,16 @@
         "source": "https://wmg.jp/discography/17117",
         "w": 640,
         "h": 640,
-        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "bd1cbb5fd7764a2c28956a0a201841b7465f0a4622cad6a7a9e0d057af611111",
+        "pixelSha256": "7990707e8599c74b25a374d7e9c8d17b4a22e24b7f509968aeebaf37f05bc5bf",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "bd1cbb5fd7764a2c28956a0a201841b7465f0a4622cad6a7a9e0d057af611111",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

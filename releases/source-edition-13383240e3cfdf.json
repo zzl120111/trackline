@@ -44,7 +44,26 @@
       "additionalSource": "https://music.bugs.co.kr/album/20035838",
       "editionNote": "官方完整来源版；不是参与成员个人独立发行。",
       "sourceMotherEdition": true,
-      "routeId": "e7a9c66dff1983234a099"
+      "routeId": "e7a9c66dff1983234a099",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f75509e894a2ef6e0c16c86c",
+        "source": "https://open.spotify.com/album/4hSFlbpoQFKVufsfxP9zE0",
+        "title": "Chocolate Kiss",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。",
+        "sha256": "8716c7a0879f8cc88a48d33a0e77da21bd395d41915a957a01cd87a91e760cf8",
+        "pixelSha256": "92db1ecadd050b5791f3e4e4a3b1eac7b373eb1270fb16c460058422e182c93b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "8716c7a0879f8cc88a48d33a0e77da21bd395d41915a957a01cd87a91e760cf8",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

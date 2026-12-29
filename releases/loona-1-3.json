@@ -55,12 +55,26 @@
       "routeId": "e39ac44be755600ddf7f2",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e66ec6bacad5b41f5130386",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734e66ec6bacad5b41f5130386",
         "source": "https://open.spotify.com/album/24xMv1Q8SdNoCrKoKUPQJD",
         "title": "Love & Live",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。",
+        "sha256": "f88d401859a452779ce97db1ea2a262ab9a45b0861d5f9ecc872fafe52dc1c7a",
+        "pixelSha256": "99821823097eb7181bdd15a6accc3a701d0c7240210d139faf63d224af56741c",
+        "evidence": "https://open.spotify.com/album/24xMv1Q8SdNoCrKoKUPQJD",
+        "sourceAlbumId": "24xMv1Q8SdNoCrKoKUPQJD",
+        "sourceAlbumTitle": "Love & Live",
+        "sourceAlbumTrackCount": 5,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整原图及原生1:1像素局部实际目视，纹理细节、轮廓或文字清晰。",
+          "sha256": "f88d401859a452779ce97db1ea2a262ab9a45b0861d5f9ecc872fafe52dc1c7a",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Spotify官方同一发行页原图，同图案原生高清版本；非新封面、未永久复制。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/24xMv1Q8SdNoCrKoKUPQJD",

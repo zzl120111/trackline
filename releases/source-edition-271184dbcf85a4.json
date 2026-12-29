@@ -58,7 +58,25 @@
       ],
       "editionNote": "Spotify READY完整数字曲位；其他发行平台日期与目标合作录音核对。曲序为数字列表顺序，不宣称实体盘号。",
       "sourceMotherEdition": true,
-      "routeId": "e4162b08cdd691547d5ac"
+      "routeId": "e4162b08cdd691547d5ac",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737ff642f5ad47859a0a863369",
+        "source": "https://open.spotify.com/album/2vJackH2YoShJhd6hkQAq7",
+        "w": 640,
+        "h": 640,
+        "title": "jiminxjamie",
+        "method": "实时Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "5b665d7589553f29a7a9f26cc6635ba10d1fcf297d0ed92d151a538087656c22",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "5b665d7589553f29a7a9f26cc6635ba10d1fcf297d0ed92d151a538087656c22",
+          "checkedAt": "2026-12-29"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

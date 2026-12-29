@@ -1948,11 +1948,24 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，8 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/8f/34/ed8f3494-5cd2-5e67-0ba0-e9428649568f/TAEYANG_WHITENIGHT_COVER.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/8f/34/ed8f3494-5cd2-5e67-0ba0-e9428649568f/TAEYANG_WHITENIGHT_COVER.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/1271987373",
-        "w": 100,
-        "h": 100,
-        "title": "WHITE NIGHT"
+        "w": 632,
+        "h": 632,
+        "title": "WHITE NIGHT",
+        "sha256": "6058064e444a3009f95ba4f44209eb3331e38989470c8f05150c177226f92f3a",
+        "pixelSha256": "b5036a1b7c433b0d8bcabcdc44cad10b3d5d4c9ec6be45d53fb15c50cb8b3ed7",
+        "evidence": "https://music.apple.com/us/album/1271987373",
+        "sourceAlbumId": "1271987373",
+        "sourceAlbumTitle": "WHITE NIGHT",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "6058064e444a3009f95ba4f44209eb3331e38989470c8f05150c177226f92f3a",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "routeId": "ec09c0e967dfd34883fdb",
       "catalogCount": 8,
@@ -2309,7 +2322,16 @@
         "w": 600,
         "h": 600,
         "title": "Down to Earth - EP",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "c70cedd040cf76baaca731e6ed0fdfa9e66d0883de33fed50f4c9ffdf848bb04",
+        "pixelSha256": "a99baa1374902ebd2e75376ec8641dda1a64f39802abe2b9482ce5469cc57919",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "c70cedd040cf76baaca731e6ed0fdfa9e66d0883de33fed50f4c9ffdf848bb04",
+          "checkedAt": "2026-12-30"
+        }
       },
       "routeId": "e64413a99f9d0bf208a2b",
       "catalogCount": 6,
@@ -2932,12 +2954,22 @@
       "editionNote": "既存完整母版对应题名明确个人演唱或合作；保留原始署名、曲序、完整母版分母和具体曲URL，不把全团曲目计入个人。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/44/7f/76447f29-c3ee-6957-4e83-a0b01e1f2871/LIVE_CD.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/44/7f/76447f29-c3ee-6957-4e83-a0b01e1f2871/LIVE_CD.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "2014 BIGBANG +α IN SEOUL (Live)",
-        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "sha256": "5d2bcc66915ce4366aa8df14fe3d5b8dd826f8b64d1e28554a0e852b9583f773",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "sha256": "5d2bcc66915ce4366aa8df14fe3d5b8dd826f8b64d1e28554a0e852b9583f773",
+          "checkedAt": "2026-12-29"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。",
+        "pixelSha256": "81fe4238bb8da52009a753d30557ba4e54b9866c9e9ba0d33df227b75ed77e21"
       },
       "catalogCount": 16,
       "catalogCountSource": "https://music.apple.com/us/album/2014-bigbang-%CE%B1-in-seoul-live/1318643793?uo=4",
@@ -3229,7 +3261,29 @@
           "url": "https://open.spotify.com/track/5JxgWm6SDiZTvCwrsN1jOe",
           "routeId": "t69cfda27b5821e57fe5e"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734cb4c139c2298c446baf7035",
+        "source": "https://open.spotify.com/album/56ecc33NMByRpYxPvHJBes",
+        "title": "Infinite Challenge Song Festival Yeongdong Expressway (무한도전 영동고속도로 가요제)",
+        "w": 640,
+        "h": 640,
+        "sha256": "c56c358d0c7f68241d78e359aada7c6b2bf0dbfb2fb8e24ef20041ca4a83c1a3",
+        "pixelSha256": "66a468fc9c91b3f4cb889c38a3469a700c479dd10adb8716d18e4be370ea9abc",
+        "evidence": "https://open.spotify.com/album/56ecc33NMByRpYxPvHJBes",
+        "sourceAlbumId": "56ecc33NMByRpYxPvHJBes",
+        "sourceAlbumTitle": "Infinite Challenge Song Festival Yeongdong Expressway (무한도전 영동고속도로 가요제)",
+        "sourceAlbumTrackCount": 6,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整原图及原生1:1像素局部实际目视审核，图像纹理细节、轮廓、文字清楚。",
+          "sha256": "c56c358d0c7f68241d78e359aada7c6b2bf0dbfb2fb8e24ef20041ca4a83c1a3",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Spotify官方当前同一发行ID页面实际OG原生大图链接，标题及当前源版本核对；下载原像素目视清晰，仅引用官方链接，未永久复制。"
+      }
     }
   ],
   "routeHistory": []

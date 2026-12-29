@@ -106,7 +106,19 @@
         "w": 600,
         "h": 600,
         "title": "From Memory - EP",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "21e73091a243ac0a6770aec1c30688e8bc5ef4e2d5e5b114f3f2187150377a63",
+        "pixelSha256": "d9ab80e6e8f150a5e7340deb54f08d8dc30ef9049c946c2f46299c4ea0fc2fe6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "21e73091a243ac0a6770aec1c30688e8bc5ef4e2d5e5b114f3f2187150377a63",
+          "verdict": "unclear",
+          "reason": "600柔焦局部人像与点阵文字压缩感明显",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -143,7 +155,16 @@
         "w": 600,
         "h": 600,
         "title": "Banisuta B - Single",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "6828bbebf9266d311bd7ac1f69ccccb0b2e73a8940088f9a1518214a5a2aa580",
+        "pixelSha256": "407bac3f1f83ce9d07b9293a964e3f59de1cefa1793d72e119aa1789a7574d4e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6828bbebf9266d311bd7ac1f69ccccb0b2e73a8940088f9a1518214a5a2aa580",
+          "verdict": "clear",
+          "reason": "600蕾丝花纹与背景图形清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "t-ara",
@@ -201,7 +222,16 @@
         "w": 500,
         "h": 500,
         "title": "バニスタ! [通常盤 F]",
-        "note": "对应官方商品编号及原图来源，实际图片解码。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "7e9b651fc1e50809c144e6f8122a3631803a8e450b06b1a6ecf59ce3d936d78e",
+        "pixelSha256": "5875b741dbc286c89694d2ae46592399668108d09ec699c492d32c0d1e3f2686",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "7e9b651fc1e50809c144e6f8122a3631803a8e450b06b1a6ecf59ce3d936d78e",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {

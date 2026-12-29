@@ -361,7 +361,25 @@
       ],
       "sourceMotherEdition": true,
       "editionNote": "Spotify READY 43/43 数字曲位已核；WOODZ 原参与视图仅第3曲，原日期由Apple对应版本的旧记录延用。曲序为数字列表顺序，不宣称实体盘号。",
-      "routeId": "e81e1baf6d4651856e759"
+      "routeId": "e81e1baf6d4651856e759",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27313ec7a1151e17a354726857c",
+        "source": "https://open.spotify.com/album/79oegWoHCJz4TZGw7Eit3V",
+        "w": 640,
+        "h": 640,
+        "title": "The Dream Life of Mr.Kim (Original Television Soundtrack)",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "1808919f0e415703d425fce4b5738fd2ca4412d972e4956cc033e32f1dfcf0a6",
+        "pixelSha256": "a384275e5f3b4de6db04a40330ada499fe51ff7e97fcd5f923dba9c8c72331e4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1808919f0e415703d425fce4b5738fd2ca4412d972e4956cc033e32f1dfcf0a6",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

@@ -114,7 +114,16 @@
         "w": 600,
         "h": 600,
         "title": "SOULBYSEL Compilation 04",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "b88d70b039969a90274f8c954f841c7b127297b07aa2364db18351621a7e31cc",
+        "pixelSha256": "1df740456ad5376abcc4ee19315ba3ecb88e35d4f1aff693db5eeca92c9bb469",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "b88d70b039969a90274f8c954f841c7b127297b07aa2364db18351621a7e31cc",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

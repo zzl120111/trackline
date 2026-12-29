@@ -35,7 +35,26 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber"
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3eg9jvcmafP60bG9YffJn8",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b48470e79dcdbd763c558730",
+        "title": "ViVi",
+        "w": 640,
+        "h": 640,
+        "sha256": "ef92f232503d09570c46e396b22db4f127390d19db654c4feb210bf1df2b2c42",
+        "pixelSha256": "7a5e454d9471ff5ec3c9162617b1a209ebd6f3974ba1216fc84c590daf3f0e24",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "ef92f232503d09570c46e396b22db4f127390d19db654c4feb210bf1df2b2c42",
+          "checkedAt": "2026-12-29"
+        }
+      }
     }
   ],
   "routeHistory": []

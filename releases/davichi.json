@@ -180,7 +180,16 @@
         "w": 600,
         "h": 600,
         "title": "Color Pink - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "ab35abf63b793e53df7500599db3d16b390f7653c077eccd49c6a49fa514a17f",
+        "pixelSha256": "67e61d707e8d2546d7b933a3ff81627051247f24296d664dc34ff8502475b859",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "ab35abf63b793e53df7500599db3d16b390f7653c077eccd49c6a49fa514a17f",
+          "checkedAt": "2026-12-30"
+        }
       },
       "routeId": "e0d3282c220e88e7d459c"
     },
@@ -302,7 +311,18 @@
         "source": "https://music.apple.com/us/album/vivid-summer-edition-1st-amaranth-repackage-album/1804720411",
         "w": 600,
         "h": 600,
-        "title": "Vivid Summer Edition 1st Amaranth Repackage Album"
+        "title": "Vivid Summer Edition 1st Amaranth Repackage Album",
+        "sha256": "eeb95821b637f607572ee093fc6019fdb6152d262faffcd7ae21bddb01b0bdd8",
+        "pixelSha256": "0e7bcf04b23accbd3268155664eb40db4cf37513906504a4daf2324f6afc4b32",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
+          "sha256": "eeb95821b637f607572ee093fc6019fdb6152d262faffcd7ae21bddb01b0bdd8",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "qualityExcluded": true
       },
       "routeId": "e8e77f7225de22cbdc3d0",
       "catalogCount": 12,
@@ -336,7 +356,17 @@
         "w": 600,
         "h": 600,
         "title": "Go to the Hospital",
-        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "5d26840d53511d8d45a7225b5e9ff681405193743b217c70a96ac6d1012d7a6d",
+        "pixelSha256": "0ea0960efb798ce7d6fdba77b12819338b7a8c24c90ee695c50a721cf43f7939",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "5d26840d53511d8d45a7225b5e9ff681405193743b217c70a96ac6d1012d7a6d",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e1dafd299f1c14d08d082",
       "catalogCount": 3,
@@ -452,7 +482,18 @@
         "source": "https://music.apple.com/us/album/davichi-in-wonderland-ep/1804714936",
         "w": 600,
         "h": 600,
-        "title": "Davichi In Wonderland"
+        "title": "Davichi In Wonderland",
+        "sha256": "0e9b4bd98a10b9e7108a2786dded1957e4e5554f8d75e2f94e81979115fe1512",
+        "pixelSha256": "74fc65aa5c02ac8b2cfea01376072c12db9b8973fd6c2687806b7be5d41e6156",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "0e9b4bd98a10b9e7108a2786dded1957e4e5554f8d75e2f94e81979115fe1512",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "qualityExcluded": true
       },
       "routeId": "e97f36aa13bad03171074",
       "catalogCount": 6,
@@ -507,7 +548,17 @@
         "w": 600,
         "h": 600,
         "title": "여성시대 / 영원한 사랑 - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "e1ef1ed041a0698c58060562827eb23d72caacf7c41b86b66b54aea99fcbb820",
+        "pixelSha256": "eadb4fd7c35fe66d42cf2ff3909ac02e54daa02d0b03f2b8081a8439acf28aeb",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "e1ef1ed041a0698c58060562827eb23d72caacf7c41b86b66b54aea99fcbb820",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e1f97a06e0ea17f8f5d68"
     },
@@ -1367,7 +1418,17 @@
         "source": "https://music.apple.com/us/album/mystic-ballad-pt-2/1804874253",
         "w": 600,
         "h": 600,
-        "title": "MYSTIC BALLAD Pt. 2"
+        "title": "MYSTIC BALLAD Pt. 2",
+        "sha256": "3559727f648abfe58a1e92c002f055e4b495ce38379f8a2201ed72423fae2e1a",
+        "pixelSha256": "7d762bc963577cb56f95d3ddbc73d23c28a1e3bb3286cda48a8f9c4028626fb7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "3559727f648abfe58a1e92c002f055e4b495ce38379f8a2201ed72423fae2e1a",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。"
       },
       "routeId": "e67b70811009a66ec81f3",
       "catalogCount": 12,
@@ -1802,7 +1863,17 @@
         "source": "https://music.apple.com/us/album/davichi-hug-ep/1618175299",
         "w": 600,
         "h": 600,
-        "title": "Davichi Hug"
+        "title": "Davichi Hug",
+        "sha256": "d5cdf296cc16e87e2baaec6ec6864af149c79b2ee31230cdb8f4c3c58a7bfde4",
+        "pixelSha256": "17b899338ac48d8c1f685c462dd2b53e2e765756bdd57c468100050bb39f4f45",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "d5cdf296cc16e87e2baaec6ec6864af149c79b2ee31230cdb8f4c3c58a7bfde4",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。"
       },
       "routeId": "e39be0629bd56a85766f3",
       "catalogCount": 5,
@@ -1900,7 +1971,16 @@
         "source": "https://music.apple.com/us/album/white-from-d-make-feat-jay-park-single/1614198001",
         "w": 600,
         "h": 600,
-        "title": "WHITE (From \"D-MAKE\") [feat. Jay Park]"
+        "title": "WHITE (From \"D-MAKE\") [feat. Jay Park]",
+        "sha256": "d599dc1b4ebada82efbf33577c8e95d8eac6a69d7c3631498d061f8773027414",
+        "pixelSha256": "b3c25511d75f18ad12da81e4056bbc83cdfa6c8e1aeea5affa68d8f8f96c665c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d599dc1b4ebada82efbf33577c8e95d8eac6a69d7c3631498d061f8773027414",
+          "verdict": "clear",
+          "reason": "600两位人像眼眉发丝、戒指金属细节清晰",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e0f7a1828cfdab6919dd5",
       "catalogCount": 1,
@@ -2163,7 +2243,17 @@
         "source": "https://music.apple.com/us/album/50-x-half-ep/1612382770",
         "w": 600,
         "h": 600,
-        "title": "50 X HALF"
+        "title": "50 X HALF",
+        "sha256": "b5fa0025d30005f0e4cf0ad34258e103af6d53faee9b000f21cd0304078e5800",
+        "pixelSha256": "adc2ca208d9b3ffc93f90a0d0e8045b677a4a0267d32fa7c126c9c0983fad147",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "b5fa0025d30005f0e4cf0ad34258e103af6d53faee9b000f21cd0304078e5800",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。"
       },
       "routeId": "e9e5d558fafcee9914399",
       "catalogCount": 6,
@@ -2206,7 +2296,17 @@
         "title": "달의 연인 - 보보경심 려 (SBS 월화드라마) OST",
         "url": "https://image.bugsm.co.kr/album/images/1200/200627/20062742.jpg",
         "w": 1200,
-        "h": 1200
+        "h": 1200,
+        "sha256": "cbcae92ea7748395bcd1ef1f74e2dcfcadad6c677f17dec38006c15bfba6ca55",
+        "pixelSha256": "8e9e4c14276521e90a95a9f5e68f41dbf2c3f471dbad20554c9dd83d77e7ec6d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "cbcae92ea7748395bcd1ef1f74e2dcfcadad6c677f17dec38006c15bfba6ca55",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。"
       },
       "fullEditionLink": {
         "artist": "source-edition-bugs-20062742",
@@ -3438,7 +3538,17 @@
         "source": "https://music.apple.com/us/album/season-note/1624015413",
         "w": 600,
         "h": 600,
-        "title": "Season Note"
+        "title": "Season Note",
+        "sha256": "ae3ed20d48078c1076947cfa429dd4de6ee2e807cef0ce1bbbad9f1d23e3771f",
+        "pixelSha256": "aed59cc7413ea899e00c9f54d4eecc42bd846bf7cc569bb60aebecac0286a1e4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "ae3ed20d48078c1076947cfa429dd4de6ee2e807cef0ce1bbbad9f1d23e3771f",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。"
       },
       "routeId": "eb788a4e4e803e431d496",
       "catalogCount": 8,

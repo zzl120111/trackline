@@ -107,7 +107,25 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber"
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739d551a160ed54277f5f2fa8a",
+        "source": "https://open.spotify.com/album/29SrVDrCE4AYNAxcy7TjaB",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "title": "Roommates of Poongduck 304 (Original Television Soundtrack)",
+        "sha256": "3587bf98c47461ef8f216c6a6b68f034629e1b3fd39c7317d4a78389b02c4cd5",
+        "pixelSha256": "13b0361bb766f89a6238a95376b523cf14db3bdc3425726f22a9953bb2a13e58",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3587bf98c47461ef8f216c6a6b68f034629e1b3fd39c7317d4a78389b02c4cd5",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

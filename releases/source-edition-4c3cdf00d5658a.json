@@ -187,7 +187,30 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber"
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730c6e9e7dd47faecc1f7a7c9c",
+        "source": "https://open.spotify.com/album/46aBZaei2H1Zr02fANkUSr",
+        "title": "Glory Jane (Original Television Soundtrack)",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify精确发行官方页面原始og:image字段640px；发行ID、艺人、标题、年份和曲数一致，浏览器展示引用。",
+        "officialPageTitle": "Listen to Glory Jane (Original Television Soundtrack) - Compilation by Various Artists | Spotify",
+        "officialPageDescription": "Various Artists · Compilation · 2011 · 21 songs",
+        "sha256": "66f52fa33e8334ffc5f728c47be48e45d7b3c56009406127088bf1c7536f0770",
+        "pixelSha256": "4c1db2628d19d56f899705050e9c6cba1d44caa4122f143899ae2774e8c344f8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "66f52fa33e8334ffc5f728c47be48e45d7b3c56009406127088bf1c7536f0770",
+          "verdict": "unclear",
+          "reason": "人物细节明显模糊，标题边缘也软糊。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+      }
     }
   ],
   "routeHistory": []

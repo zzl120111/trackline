@@ -187,7 +187,17 @@
         "w": 600,
         "h": 600,
         "title": "New Song & Special",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "dff8044b1b7aa0e609f83689c5d1c757169cbce281a6ef4faa161eba27d1e5f6",
+        "pixelSha256": "5fbf739f7d1462c1cc3b5766c4c98243734b41be477a019b323c47a4eeb1b03e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "dff8044b1b7aa0e609f83689c5d1c757169cbce281a6ef4faa161eba27d1e5f6",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       }
     }
   ],

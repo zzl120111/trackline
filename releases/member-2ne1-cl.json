@@ -188,7 +188,16 @@
         "w": 600,
         "h": 600,
         "title": "CRUSH",
-        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "f9bbae34cc9975de55f1c20c2117cc95e578525892f3b3a2cf2c127cc9cf1f6f",
+        "pixelSha256": "852ccfea0dd55ba36538d0be81148ef35bc1852830e496f2417c3a304d99f0c8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f9bbae34cc9975de55f1c20c2117cc95e578525892f3b3a2cf2c127cc9cf1f6f",
+          "verdict": "clear",
+          "reason": "实际解码600×600，白色标志和细灰几何线条锐利。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       },
       "alternateFullEditionEvidence": {
         "artist": "2ne1",
@@ -241,7 +250,16 @@
         "w": 640,
         "h": 640,
         "title": "2014 2NE1 WORLD TOUR 〜ALL OR NOTHING〜 in JAPAN",
-        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "5356e80dff16527e79f825e2c03b6935421b60f1e36b4472c21f7cf277dd2355",
+        "pixelSha256": "966e154b2eb6fa11ef40f072898593e00c5ebb268349ce0d2f88c427f63566bc",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5356e80dff16527e79f825e2c03b6935421b60f1e36b4472c21f7cf277dd2355",
+          "verdict": "clear",
+          "reason": "1:1原生图标题细线、眼妆、发丝轮廓清楚；局部光晕是画面设计。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       },
       "alternateFullEditionEvidence": {
         "artist": "2ne1",
@@ -756,11 +774,21 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，11 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/84/ee/30/84ee3019-8251-4f59-5a46-d5188df5b730/196292535815.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/84/ee/30/84ee3019-8251-4f59-5a46-d5188df5b730/196292535815.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/alpha/1589161539",
-        "w": 100,
-        "h": 100,
-        "title": "ALPHA"
+        "w": 632,
+        "h": 632,
+        "title": "ALPHA",
+        "sha256": "34ef1a77ebd08e94ac59d436dab0aa8f86f362cb0ef0671f4c9ecef0fd42fc6e",
+        "pixelSha256": "70b3167ee625d40b3d24f99e4fbbcea335d7b96d01a5e4ad0cfd93732453863c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "34ef1a77ebd08e94ac59d436dab0aa8f86f362cb0ef0671f4c9ecef0fd42fc6e",
+          "verdict": "clear",
+          "reason": "632银色网饰珠链细节、人物眼线与金属字形清楚",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        },
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。"
       },
       "routeId": "ef82d658c8b62e2313053",
       "catalogCount": 11,
@@ -1032,7 +1060,16 @@
         "w": 600,
         "h": 600,
         "title": "2014 2NE1 WORLD TOUR ~ALL OR NOTHING~ in JAPAN (Live)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "f73dbbc11558e8a34413adf5b13745a46750461aed6149d445e1438c5e0ab627",
+        "pixelSha256": "e8da4a8c700c0029f2f30e2d783989038271550f47f95c39865163c124240391",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "f73dbbc11558e8a34413adf5b13745a46750461aed6149d445e1438c5e0ab627",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

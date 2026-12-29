@@ -31,7 +31,19 @@
         "w": 640,
         "h": 640,
         "title": "마이 프린세스 OST PART.1",
-        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。",
+        "sha256": "5dc5c02588d3c83e76313a1f5d8a1190760c89873173995aef863c479b2688af",
+        "pixelSha256": "9b21ac1b1a8efa61abc9e1d853e1cdea7784ee0c4a67274b49cae16d30dc6c4b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5dc5c02588d3c83e76313a1f5d8a1190760c89873173995aef863c479b2688af",
+          "verdict": "unclear",
+          "reason": "人物衣服及细字出现明显低分辨率锯齿与方块。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "fullEditionLink": {
         "artist": "source-edition-6972f4d6243bd8",

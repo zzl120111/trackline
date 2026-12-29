@@ -346,7 +346,25 @@
         }
       ],
       "sourceMotherEdition": true,
-      "routeId": "e58a6769f9fde9284708b"
+      "routeId": "e58a6769f9fde9284708b",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27367b069941dc9320bba43825d",
+        "source": "https://open.spotify.com/album/4gdlmHR6kw9LFL3UcK9ODQ",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "title": "Sold Out On You (Original Soundtrack)",
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "sha256": "b0927502a5f227e618b9f27b8868659b2de8e45a2dfda242f12b92c9b4ea9084",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b0927502a5f227e618b9f27b8868659b2de8e45a2dfda242f12b92c9b4ea9084",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

@@ -1100,7 +1100,16 @@
         "w": 640,
         "h": 640,
         "title": "Again",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "6a7fa8ad23d90b293f490d0a3c97df91cd5ffd6df799fab66e5cfeb654aa3175",
+        "pixelSha256": "30d436a55299a8e2272cfa4fd65eb4736542b3e703e6f5d157cd61788c5b8d57",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "6a7fa8ad23d90b293f490d0a3c97df91cd5ffd6df799fab66e5cfeb654aa3175",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -1498,7 +1507,25 @@
         "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03991766645642440"
       ],
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。",
-      "routeId": "ef90fd98a01b251bdd364"
+      "routeId": "ef90fd98a01b251bdd364",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/home-in-love-single/6825655617",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/bc/ec/e7bcec26-6ca3-ecd2-4168-924b13c3b4d1/823375554172_Cover.jpg/632x632bb.webp",
+        "title": "Home In Love - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "945c68a048aefbc969f7bc82aa3d5644923e2c3ec2dd5eb9dc53f513f3da2cb4",
+        "pixelSha256": "a7c2216bcc1a1cd5cea528700ac6c99517ff4f953c4c03ad3ad6dea99c4ccb72",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "945c68a048aefbc969f7bc82aa3d5644923e2c3ec2dd5eb9dc53f513f3da2cb4",
+          "checkedAt": "2026-12-30T02:39:28.670962+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "WONDER U - Single",
@@ -1553,7 +1580,25 @@
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。",
       "intro": "神话成员 M 个人2026年单曲。",
       "introSource": "https://news.sbs.co.kr/news/endPagePrintPopup.do?news_id=N1008503989",
-      "routeId": "e29366c03a910a907ff2d"
+      "routeId": "e29366c03a910a907ff2d",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/wonder-u-single/1887228346",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/1e/bc/7a1ebc67-7ef8-2c7f-2c73-c2db3455f915/823375076193_Cover.jpg/632x632bb.webp",
+        "title": "WONDER U - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "d6775a82f613c3229b3aae028d900a7d3911ccfaf78537c4d0973814490af9c3",
+        "pixelSha256": "8f17abbd8c793ff9acfa6217a2d640b7afaa640cd8c5180eb4053dbe0460ebbd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "d6775a82f613c3229b3aae028d900a7d3911ccfaf78537c4d0973814490af9c3",
+          "checkedAt": "2026-12-30T02:39:28.670974+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "논스톱 5 (MBC 시트콤)",

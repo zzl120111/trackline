@@ -41,7 +41,27 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal"
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732ef7fcc264777b64005989b2",
+        "title": "나르시스 Narcissus - SM STATION",
+        "source": "https://open.spotify.com/album/2ILPILltUQiB6ONMZcRGqK",
+        "w": 640,
+        "h": 640,
+        "note": "同一官方Spotify专辑ID，题名与原图资产后缀一致；官方页面原始640图实际解码及目视，非猜测链接。",
+        "sha256": "26071f03895c558798d2ccf437e52acbc578627928882b668fbbe57a591cb71e",
+        "pixelSha256": "38aac472688aafc6c558690039a9cb95dd052fd6eab1e5fee1fb76425eb5dfd2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "26071f03895c558798d2ccf437e52acbc578627928882b668fbbe57a591cb71e",
+          "verdict": "clear",
+          "reason": "细长白色字形和小字干净。；同平台发行ID、标题、日期、期望曲数及重叠曲位逐项匹配，复用已核原图SHA，不重复查询。",
+          "checkedAt": "2026-12-30T02:01:02+08:00"
+        },
+        "officialPageTitle": "Listen to 나르시스 Narcissus - SM STATION - Single by Kim Jung Mo | Spotify",
+        "officialPageDescription": "Kim Jung Mo · Single · 2016 · 2 songs"
+      }
     }
   ],
   "routeHistory": []

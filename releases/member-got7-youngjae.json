@@ -1125,11 +1125,24 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/96/04/8a960425-7408-c0d7-0c79-99685171f4cd/cover_KM0018884_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/96/04/8a960425-7408-c0d7-0c79-99685171f4cd/cover_KM0018884_1.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/do-it/1714223210?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Do It"
+        "w": 632,
+        "h": 632,
+        "title": "Do It",
+        "sha256": "ab5805e41803d123c979cab387eaea9cb98c2e303e7df3405901f101eeb0e93f",
+        "pixelSha256": "74ec60a897980f7686e1e99d5e75f0c11d6155670b0f112712c5d2abab9c9d24",
+        "evidence": "https://music.apple.com/us/album/do-it/1714223210?uo=4",
+        "sourceAlbumId": "1714223210",
+        "sourceAlbumTitle": "Do It",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "ab5805e41803d123c979cab387eaea9cb98c2e303e7df3405901f101eeb0e93f",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "routeId": "ed0bfec96722d1ba013de",
       "catalogCount": 10,

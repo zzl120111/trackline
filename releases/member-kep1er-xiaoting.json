@@ -130,7 +130,16 @@
         "w": 640,
         "h": 640,
         "title": "LEGEND",
-        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "aa2d4a8fcfc13e4b2b9f1658aae77629d50d19e42223d5b39f005281915ea594",
+        "pixelSha256": "7e3c2f67714baadbefc7992cba4b5ccdcc1c1ad3086fda895217930bb58d4b6f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "aa2d4a8fcfc13e4b2b9f1658aae77629d50d19e42223d5b39f005281915ea594",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -210,7 +219,17 @@
         "source": "https://music.apple.com/us/album/6784193762",
         "w": 600,
         "h": 600,
-        "title": "I Stay (From \"Ne Zha 2\")"
+        "title": "I Stay (From \"Ne Zha 2\")",
+        "sha256": "5e03892c203c55b1d74b083c3053294c91c4dc031314206b62955bd72c8967fa",
+        "pixelSha256": "06a218a2a73dba3b568f1bcd89a33cc5f49ea35aefafa5238e48d17f322f795f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "5e03892c203c55b1d74b083c3053294c91c4dc031314206b62955bd72c8967fa",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。"
       },
       "typeSource": "https://music.apple.com/us/album/6784193762",
       "full": false,

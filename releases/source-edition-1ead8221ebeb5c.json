@@ -215,7 +215,25 @@
           "routeId": "tcb506d0dc6283f177487"
         }
       ],
-      "routeId": "e540636404db5c5e12246"
+      "routeId": "e540636404db5c5e12246",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273bf3ce76314a5200af0221d4d",
+        "source": "https://open.spotify.com/album/6T8lan4Wcy2dGatKs5D9MM",
+        "w": 640,
+        "h": 640,
+        "title": "My Dangerous Wife (Original Television Soundtrack)",
+        "method": "实时Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "de4b0459cbaabe21405db2ff202b558463e194972939815980f419b812237643",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "de4b0459cbaabe21405db2ff202b558463e194972939815980f419b812237643",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

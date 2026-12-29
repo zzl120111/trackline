@@ -130,7 +130,16 @@
         "w": 640,
         "h": 640,
         "title": "Peppermint Chocolate",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "04d2d5bf9b88a0bbe71347e9cc3561e7826044ac5dd5bf02d054f1245dc66916",
+        "pixelSha256": "bef338366dba3915b692b308c5d292560b19e7f9f217138ff7fc6f7e1dce7115",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "04d2d5bf9b88a0bbe71347e9cc3561e7826044ac5dd5bf02d054f1245dc66916",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/603zKLzBdkfENDfsjdV8XV"
@@ -655,7 +664,16 @@
         "w": 640,
         "h": 640,
         "title": "Piano Man",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "4b11e520af7e5e8cd5437597c25986eb365bfe533f7384c91b23ef5478be962a",
+        "pixelSha256": "3d3ac6a3e9f7245f4fc8dd2e47baed786d32d620d10fd76f8dbeb2ef6e3b0a50",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "4b11e520af7e5e8cd5437597c25986eb365bfe533f7384c91b23ef5478be962a",
+          "checkedAt": "2026-12-30"
+        }
       },
       "additionalSources": [
         "https://mamamoo.jp/discography/"
@@ -1023,7 +1041,16 @@
         "w": 640,
         "h": 640,
         "title": "Innisia Nest OST",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "bb3054a190494d6990a3a10c04d3278b34cb86661396f50d9e5ab7de008c1ac8",
+        "pixelSha256": "5e04172eb43fa221b3de966c1f2fbd5770e04929c914cd72723638dfb6d61912",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "bb3054a190494d6990a3a10c04d3278b34cb86661396f50d9e5ab7de008c1ac8",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/5ddbGZH3l2U6L8uSWvO1cr"
@@ -1306,10 +1333,23 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/11/49/77114954-6631-3c4e-1ae5-7308ad65be21/20023279.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/11/49/77114954-6631-3c4e-1ae5-7308ad65be21/20023279.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/melting/1579991271?uo=4",
-        "w": 100,
-        "h": 100
+        "w": 632,
+        "h": 632,
+        "sha256": "22e925df129dfd8ca9cc3d59b46fb0993be4b37601daaae23f6e0fc4d6005e06",
+        "pixelSha256": "ffb134013e74580a9b7c44b8c7595396113407c6bd5a50216e0150ce819f2bcf",
+        "evidence": "https://music.apple.com/us/album/melting/1579991271?uo=4",
+        "sourceAlbumId": "1579991271",
+        "sourceAlbumTitle": "Melting",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "22e925df129dfd8ca9cc3d59b46fb0993be4b37601daaae23f6e0fc4d6005e06",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "routeId": "e63258187b6d67bc66fdc",
       "catalogCount": 12,
@@ -1597,7 +1637,16 @@
         "w": 640,
         "h": 640,
         "title": "NEW YORK",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "40f4a833cdbed6c4184c5a1ca1e520293dec29d6de1389294ff4f2a66e3b6139",
+        "pixelSha256": "33e5d5c7b44fff76506bd33e9539d804e3d1d255ab9d11c0c4a25482aa0be8df",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "40f4a833cdbed6c4184c5a1ca1e520293dec29d6de1389294ff4f2a66e3b6139",
+          "checkedAt": "2026-12-30"
+        }
       },
       "rights": {
         "name": "℗ 2016 RBW, Inc",
@@ -2499,11 +2548,24 @@
       "routeId": "eb06c7a4d6338919e7912",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/53/01/ad/5301ada5-1529-9c87-0cc4-be17434f385b/cover_KM0006618_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/53/01/ad/5301ada5-1529-9c87-0cc4-be17434f385b/cover_KM0006618_1.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/yellow-flower/1676209346",
-        "w": 100,
-        "h": 100,
-        "title": "Yellow Flower"
+        "w": 632,
+        "h": 632,
+        "title": "Yellow Flower",
+        "sha256": "116fdab92f7cbf273d75b4bd84bfcc675c6ba2c581c9f28de8065900a6fdb15c",
+        "pixelSha256": "750ee4b0c8e7f6b00ccead4623520f10be89117fa8b2f034b2b630bcf06c98cd",
+        "evidence": "https://music.apple.com/us/album/yellow-flower/1676209346",
+        "sourceAlbumId": "1676209346",
+        "sourceAlbumTitle": "Yellow Flower",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "116fdab92f7cbf273d75b4bd84bfcc675c6ba2c581c9f28de8065900a6fdb15c",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/yellow-flower/1676209346?uo=4"
@@ -3192,11 +3254,24 @@
       "routeId": "eeb407614877008e48c11",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e1/af/e0/e1afe00d-6e95-c1dc-1e6e-77f3b6815c53/6942248336913.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e1/af/e0/e1afe00d-6e95-c1dc-1e6e-77f3b6815c53/6942248336913.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/blue-s/1695491416",
-        "w": 100,
-        "h": 100,
-        "title": "BLUE;S"
+        "w": 632,
+        "h": 632,
+        "title": "BLUE;S",
+        "sha256": "af68c7297550c0146751f0eab10f7d731f338ba8f065b7d7639ad37cfbdefc54",
+        "pixelSha256": "d384ffcb00b68beb7b9cc8fdec66574d9ad9e28b2eae9f90b087e174c21cf8c1",
+        "evidence": "https://music.apple.com/us/album/blue-s/1695491416",
+        "sourceAlbumId": "1695491416",
+        "sourceAlbumTitle": "BLUE;S",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "af68c7297550c0146751f0eab10f7d731f338ba8f065b7d7639ad37cfbdefc54",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/blue-s/1695491416?uo=4"
@@ -4936,11 +5011,24 @@
       "routeId": "e2146e7526a7e0753fde8",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f7/14/c9/f714c9cc-373f-4ed5-cc93-c05efbd78abe/cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f7/14/c9/f714c9cc-373f-4ed5-cc93-c05efbd78abe/cover.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/i-say-mamamoo-the-best/1585079676",
-        "w": 100,
-        "h": 100,
-        "title": "I SAY MAMAMOO : THE BEST"
+        "w": 632,
+        "h": 632,
+        "title": "I SAY MAMAMOO : THE BEST",
+        "sha256": "95accc1f63e2373b931c4f9c38edf9067e4b17e588b29fc0b34fbe5743313242",
+        "pixelSha256": "aa3894a9fdeb9798a18573d02fc50e555fb482e6965702e0419763d6a238073f",
+        "evidence": "https://music.apple.com/us/album/i-say-mamamoo-the-best/1585079676",
+        "sourceAlbumId": "1585079676",
+        "sourceAlbumTitle": "I SAY MAMAMOO : THE BEST",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "95accc1f63e2373b931c4f9c38edf9067e4b17e588b29fc0b34fbe5743313242",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "catalogCount": 23,
       "catalogCountSource": "https://music.apple.com/us/album/i-say-mamamoo-the-best/1585079676?uo=4"
@@ -5371,7 +5459,16 @@
         "w": 600,
         "h": 600,
         "title": "Red Moon - EP",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "56e4b0d3dbde59752912b7bcd792ec7a5b5abc975fc9602def21ccd5d81d6dd0",
+        "pixelSha256": "9e47341a984b144d251cedc2803c73d90dc5481ec21f4e39ef66458e6f354040",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "56e4b0d3dbde59752912b7bcd792ec7a5b5abc975fc9602def21ccd5d81d6dd0",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -5995,7 +6092,15 @@
         "w": 800,
         "h": 800,
         "sha256": "3e76615f8afc2dcda2b92728a50aae3f6690e9116661f615bad2ceffd7c759b8",
-        "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "pixelSha256": "982ab546ca2b328e91c8ee632dfa6d3385c79ad9a556a03a924198036ca9a11d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "3e76615f8afc2dcda2b92728a50aae3f6690e9116661f615bad2ceffd7c759b8",
+          "checkedAt": "2026-12-30"
+        }
       },
       "coverVariants": [
         {
@@ -6132,7 +6237,15 @@
         "w": 800,
         "h": 800,
         "sha256": "958f21f605ae1939dcfb56e90cecd63dd8097976ed88f5e9768dce53e46caacf",
-        "note": "日本发行方官方对应独立实体版，CD完整曲序与本版一致；DVD内容不计音频，原图实际解码，网页展示引用，版权归权利方。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "pixelSha256": "1c63c8eca691957e070a8ab3a6a61cbb75b44321257ac95953636acbfe15ff5b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "958f21f605ae1939dcfb56e90cecd63dd8097976ed88f5e9768dce53e46caacf",
+          "checkedAt": "2026-12-30"
+        }
       },
       "coverVariants": [
         {

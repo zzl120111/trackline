@@ -116,7 +116,25 @@
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
       "dateEvidence": "existing same Spotify source ID date + exact full counterpart",
-      "positionEvidence": "https://music.apple.com/us/album/reboot/1698940016?uo=4"
+      "positionEvidence": "https://music.apple.com/us/album/reboot/1698940016?uo=4",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273af44773914c32c0327509e57",
+        "source": "https://open.spotify.com/album/3in3RzViPTp3fZo51rmJoB",
+        "w": 640,
+        "h": 640,
+        "title": "REBOOT",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "6aac965ef8ddc3e13fd04a2f07a0df13634b6013a8aef2e092f9c7a2bd2c424b",
+        "pixelSha256": "c4ac0e33d92e86957e0c3285f245279b46341c4c1e2bf6c899ac9c30858762b3",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6aac965ef8ddc3e13fd04a2f07a0df13634b6013a8aef2e092f9c7a2bd2c424b",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

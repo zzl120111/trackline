@@ -122,8 +122,16 @@
         "w": 600,
         "h": 600,
         "title": "PSY 9th",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "d848753224d01587ddc515bb0e68e7bdba66b3dc45318afe52b81dc1a44acc49"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "699cd3cc7a606e5d33e79f68a4905e9f7010d14c0bc52de26f944fc26f72ca3c",
+        "pixelSha256": "fcbf6af2c584e558502acc1aef85f07b40e6a5ef246460a7a7a812f583fa90b7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "699cd3cc7a606e5d33e79f68a4905e9f7010d14c0bc52de26f944fc26f72ca3c",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

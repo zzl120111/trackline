@@ -891,7 +891,16 @@
         "w": 640,
         "h": 640,
         "title": "Again",
-        "note": "同一发行平台精确页面及题名相符，OG原封面实际解码；展示引用，不计本地图片。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "6a7fa8ad23d90b293f490d0a3c97df91cd5ffd6df799fab66e5cfeb654aa3175",
+        "pixelSha256": "30d436a55299a8e2272cfa4fd65eb4736542b3e703e6f5d157cd61788c5b8d57",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "6a7fa8ad23d90b293f490d0a3c97df91cd5ffd6df799fab66e5cfeb654aa3175",
+          "checkedAt": "2026-12-30"
+        }
       },
       "identitySource": "https://open.spotify.com/album/7lTyQoAwRz7VI0v3aH6wkp",
       "participationSource": "https://open.spotify.com/album/7lTyQoAwRz7VI0v3aH6wkp",

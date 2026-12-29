@@ -66,7 +66,15 @@
         "h": 600,
         "title": "The Winning - EP",
         "sha256": "edac5241703640df7f445199144d6545c40b022df2a41c9474a1bb87a1e63053",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "c2b42181348d6742eb355008791547e71b0a5281c5fc2434bacd74bde38a3860",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "edac5241703640df7f445199144d6545c40b022df2a41c9474a1bb87a1e63053",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

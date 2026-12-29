@@ -1013,11 +1013,21 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/fd/82/a3fd8231-66e1-7276-9672-29c0103f8d5d/ANTCD-A0000018098.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/fd/82/a3fd8231-66e1-7276-9672-29c0103f8d5d/ANTCD-A0000018098.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/dawn/1845991157",
-        "w": 100,
-        "h": 100,
-        "title": "DAWN"
+        "w": 632,
+        "h": 632,
+        "title": "DAWN",
+        "sha256": "745693f25dcb86d06cec7ad67131ac03b181c574aa69d1a7922ec221a29eae6c",
+        "pixelSha256": "02229a52f2631b63eee7635d56aa45f3082c3df0a34405b8fd2eb55c523f09d3",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "745693f25dcb86d06cec7ad67131ac03b181c574aa69d1a7922ec221a29eae6c",
+          "verdict": "clear",
+          "reason": "632人物黑色细条纹西服、领带编织纹和字边清楚",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        },
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。"
       },
       "routeId": "e4b1d69d2206b2f4d6f2a",
       "catalogCount": 12,

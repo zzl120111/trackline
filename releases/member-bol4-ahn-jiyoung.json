@@ -833,12 +833,20 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/09/d5/2109d56a-ee00-e619-5401-ef1a06cc7c22/FrontCoverImage_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/09/d5/2109d56a-ee00-e619-5401-ef1a06cc7c22/FrontCoverImage_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/october-archive-ep/6824466622?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "October Archive - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。",
+        "sha256": "aed346c175a576258cbeace31ec143f17cd53f80256e7301da389c11c9081f94",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "aed346c175a576258cbeace31ec143f17cd53f80256e7301da389c11c9081f94",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-28T18:24:42+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "bol4",
@@ -992,7 +1000,17 @@
         "source": "https://music.apple.com/us/album/1738411214",
         "w": 600,
         "h": 600,
-        "title": "Psycho, Loveholic [THE SEASONS: Red Carpet with Lee Hyo Ri] - EP"
+        "title": "Psycho, Loveholic [THE SEASONS: Red Carpet with Lee Hyo Ri] - EP",
+        "sha256": "b61ac93d719d102189c12987a8f0d929a68bf74ea50b147e255bb2690cf32eed",
+        "pixelSha256": "dc417724c14907e7c7f0695df87a89aa68e81c13808e3bf7f58ddaefae2d8687",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "b61ac93d719d102189c12987a8f0d929a68bf74ea50b147e255bb2690cf32eed",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。"
       },
       "fullEditionLink": {
         "artist": "bol4",

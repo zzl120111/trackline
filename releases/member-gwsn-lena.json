@@ -201,11 +201,24 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/d4/80/dbd48004-1e44-647c-d752-eeaf2dc60a1c/886449312849.jpg/300x300bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/d4/80/dbd48004-1e44-647c-d752-eeaf2dc60a1c/886449312849.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/the-other-side-of-the-moon-ep/1568655539?uo=4",
-        "w": 300,
-        "h": 300,
-        "title": "THE OTHER SIDE OF THE MOON - EP"
+        "w": 632,
+        "h": 632,
+        "title": "THE OTHER SIDE OF THE MOON - EP",
+        "sha256": "11c940b8016785f63c4258dedd9f2e3e0ac5716b951dd1a7407c08a2f962f4f3",
+        "pixelSha256": "cc9e6af78b0d015be632e2b165e3bd071bd0e64e45a0148f3a133cd3eef523ae",
+        "evidence": "https://music.apple.com/us/album/the-other-side-of-the-moon-ep/1568655539?uo=4",
+        "sourceAlbumId": "1568655539",
+        "sourceAlbumTitle": "THE OTHER SIDE OF THE MOON - EP",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "11c940b8016785f63c4258dedd9f2e3e0ac5716b951dd1a7407c08a2f962f4f3",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "routeId": "e805ce30898a3f8a9fa96",
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",

@@ -225,7 +225,19 @@
         "w": 600,
         "h": 600,
         "title": "Be there",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "c85fd008cf0ec3130401894208706af7b830147b2476a1df4d34106ae2f9fb4f",
+        "pixelSha256": "6de9051470d580c57d561667ebc0acdd15cc667a4f5f81ef87fdf1ced0014483",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c85fd008cf0ec3130401894208706af7b830147b2476a1df4d34106ae2f9fb4f",
+          "verdict": "unclear",
+          "reason": "600黑白双人发丝与眉眼柔化、标题边缘也不清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {

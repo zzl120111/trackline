@@ -224,12 +224,20 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/45/74/89/45748934-bc8a-ba0b-3673-70d938b7e2d1/iKONCERT-LIVECD_COVER.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/45/74/89/45748934-bc8a-ba0b-3673-70d938b7e2d1/iKONCERT-LIVECD_COVER.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/2016-ikon-ikoncert-showtime-tour-in-seoul-live/1316396036?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "2016 iKON iKONCERT SHOWTIME TOUR IN SEOUL LIVE",
-        "note": "已核完整母版同来源、曲数、参与曲位，复用真实同版封面。"
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。",
+        "sha256": "a24fea2e09348f870485361aac918be847f137af8b06937836699b14aec0c006",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a24fea2e09348f870485361aac918be847f137af8b06937836699b14aec0c006",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        }
       },
       "alternateFullEditionLinks": [
         {
@@ -303,7 +311,27 @@
           "source": "https://music.apple.com/jp/album/ikoncert-2016-showtime-tour-in-japan-live/1121906236",
           "catalogCount": 25
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a1059ed9938479f7a32897c8",
+        "source": "https://open.spotify.com/album/7ouScG271oaf5vim9vpb2w",
+        "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN (Live)",
+        "w": 600,
+        "h": 600,
+        "note": "Spotify精确发行官方页面原始og:image字段640px；发行ID、艺人、标题、年份和曲数一致，浏览器展示引用。",
+        "officialPageTitle": "Listen to iKONCERT 2016 SHOWTIME TOUR IN JAPAN - Album by iKON | Spotify",
+        "officialPageDescription": "iKON · Album · 2016 · 25 songs",
+        "sha256": "b9136fe39cdf54c4f3320fce8d88f3a2714ebd98f89ecc6f4d67d6c408ee2730",
+        "pixelSha256": "918904304261ad86e23428d8826c1aa2b21afae42cde8ddd5cf08751b35aaeba",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b9136fe39cdf54c4f3320fce8d88f3a2714ebd98f89ecc6f4d67d6c408ee2730",
+          "verdict": "clear",
+          "reason": "尖锐红色线条、黑色小字边界可辨。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     },
     {
       "title": "iKON JAPAN TOUR 2016 (Live)",
@@ -347,7 +375,27 @@
           "source": "https://music.apple.com/us/album/ikon-japan-tour-2016-live/1196133092?uo=4",
           "catalogCount": 22
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27305075170cf23963c8c7bbde8",
+        "source": "https://open.spotify.com/album/0gPm3ZwLVYjLipsIT5p6jP",
+        "title": "iKON JAPAN TOUR 2016 (Live)",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify精确发行官方页面原始og:image字段640px；发行ID、艺人、标题、年份和曲数一致，浏览器展示引用。",
+        "officialPageTitle": "Listen to iKON JAPAN TOUR 2016 - Album by iKON | Spotify",
+        "officialPageDescription": "iKON · Album · 2017 · 22 songs",
+        "sha256": "fa4c36e5523b975946a005573b109e163e7a04dac636b65cceb498a0724a47e7",
+        "pixelSha256": "40f3bd1d5fa4eda546844ea1a0b0bfb2ece81e6d9956dc12e11c3540789a0135",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fa4c36e5523b975946a005573b109e163e7a04dac636b65cceb498a0724a47e7",
+          "verdict": "clear",
+          "reason": "圆环金属曲线边界清晰。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
+      }
     },
     {
       "title": "iKON JAPAN DOME TOUR 2017",
@@ -874,7 +922,17 @@
         "title": "Midnight Blue (LOVE STREAMING)",
         "w": 500,
         "h": 500,
-        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。"
+        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。",
+        "sha256": "72c0f77b5ce5e623f294e246e17ee6915f90fcbd50356685c515a0bc319ed27a",
+        "pixelSha256": "2d6093918f1b524be910d0f33be4a9a2d5f11136ba9674b7c3e4b8d0dac2e4b4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "72c0f77b5ce5e623f294e246e17ee6915f90fcbd50356685c515a0bc319ed27a",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/midnight-blue-love-streaming-single/1558961432"
@@ -1981,7 +2039,17 @@
         "w": 600,
         "h": 600,
         "title": "Love or Loved Pt. 2",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。",
+        "sha256": "c29d72ace74894e9ac26571348fb7ec7b01afbcf81796dd36d3989c183700363",
+        "pixelSha256": "1b70efcd7bc2c3d8e80c65db4a702e2830dab592252da55e717af3feefb3a65a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "c29d72ace74894e9ac26571348fb7ec7b01afbcf81796dd36d3989c183700363",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。"
       },
       "routeId": "ee3bbe396f617f5839151",
       "catalogCount": 5,

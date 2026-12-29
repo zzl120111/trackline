@@ -248,7 +248,24 @@
       "routeId": "e9fe9fe16b9a4192af108",
       "additionalSource": "https://music.bugs.co.kr/album/4017454",
       "editionNote": "公开平台完整母版；位置署名按Spotify集合；不另计艺人身份。",
-      "sourceMotherEdition": true
+      "sourceMotherEdition": true,
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273683529147b4e4110495c0c2f",
+        "source": "https://open.spotify.com/album/6KOpe5bi9yKejK0DOC9Aqa",
+        "title": "PO~MYGIRL BANHANA for Chistmas",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "531b8085e26af6b1ef1464ab1983ed0eaf592dd1914a79f149eacac74780fd27",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "531b8085e26af6b1ef1464ab1983ed0eaf592dd1914a79f149eacac74780fd27",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-29T04:21:00+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

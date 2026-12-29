@@ -74,7 +74,26 @@
       ],
       "editionNote": "Spotify READY完整数字曲位；其他发行平台日期与目标合作录音核对。曲序为数字列表顺序，不宣称实体盘号。",
       "sourceMotherEdition": true,
-      "routeId": "ebc94f81e7ad6ea6e6aeb"
+      "routeId": "ebc94f81e7ad6ea6e6aeb",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d5f1b769171df5e8995c9530",
+        "source": "https://open.spotify.com/album/2MtahpVuDLgTyh1gZr2zeO",
+        "w": 640,
+        "h": 640,
+        "title": "ONE",
+        "method": "实时Spotify原版专辑ID、发行日、曲数及本视图各曲位逐项核对，原封面实际解码。",
+        "sha256": "b91ed199e6e5a93d33adfbf87b8bfdfd7ca0fad849780fe353cc5e60e56f226d",
+        "pixelSha256": "e96282f9a2953f7384d427391f9a28f12287f3fcb9817c6422f3a901d55ab70c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b91ed199e6e5a93d33adfbf87b8bfdfd7ca0fad849780fe353cc5e60e56f226d",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

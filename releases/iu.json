@@ -1978,11 +1978,24 @@
       "routeId": "ee62543b37747eadbb900",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b6/84/fd/b684fdae-92d3-782b-fa89-eb3b9986c2a5/KM0002335-_3_-1008.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b6/84/fd/b684fdae-92d3-782b-fa89-eb3b9986c2a5/KM0002335-_3_-1008.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/modern-times/721958263?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Modern Times"
+        "w": 632,
+        "h": 632,
+        "title": "Modern Times",
+        "sha256": "d15b7e597b9a28986ffeb9653bbdab3a15956c0553b16f5ac85a57102957c3fd",
+        "pixelSha256": "c8304d0e393f5baa216d9ce79cd0f5002de347725cb0c157058d612aa7f4793a",
+        "evidence": "https://music.apple.com/us/album/modern-times/721958263?uo=4",
+        "sourceAlbumId": "721958263",
+        "sourceAlbumTitle": "Modern Times",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "d15b7e597b9a28986ffeb9653bbdab3a15956c0553b16f5ac85a57102957c3fd",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "catalogCount": 13,
       "catalogCountSource": "https://music.apple.com/us/album/modern-times/721958263?uo=4"

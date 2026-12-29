@@ -48,7 +48,30 @@
       "routeId": "e3cf3f86c34ea991b8b1a",
       "coverNote": "完整母版音轨已核，原封面待确认。",
       "typeVerification": "沿用对应来源版次标签；Spotify本次未独立返回发行分类。",
-      "dateSource": "https://music.bugs.co.kr/album/20770918"
+      "dateSource": "https://music.bugs.co.kr/album/20770918",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27310f8e8a451a916ab7e00736c",
+        "source": "https://open.spotify.com/album/6iKATce880GoSVyQdDwZh9",
+        "title": "GRANTED",
+        "w": 640,
+        "h": 640,
+        "note": "Spotify精确发行官方页面原始og:image字段640px；发行ID、艺人、标题、年份和曲数一致，浏览器展示引用。",
+        "officialPageTitle": "Listen to GRANTED - EP by Bryan Chase | Spotify",
+        "officialPageDescription": "Bryan Chase · EP · 2025 · 3 songs",
+        "sha256": "ac61079de7e2c5f976eff2295b3ca5daa4d4808d82e8eb840d46830dba6e598b",
+        "pixelSha256": "3fb62a06fb1f26928bad4dc7ecd246a522e3ed527b5ac6554788577fb1b19d84",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ac61079de7e2c5f976eff2295b3ca5daa4d4808d82e8eb840d46830dba6e598b",
+          "verdict": "unclear",
+          "reason": "人物脸部、手部及发丝明显软糊。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+      }
     }
   ],
   "routeHistory": []

@@ -1983,12 +1983,21 @@
       "routeId": "e0413fa4fa9b9c63df1be",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/4e/6a/ba4e6aef-b532-f3f5-94b9-e18afa244db3/8809519881375_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/4e/6a/ba4e6aef-b532-f3f5-94b9-e18afa244db3/8809519881375_cover.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/psyfive/6769686702",
-        "w": 100,
-        "h": 100,
+        "w": 632,
+        "h": 632,
         "title": "Psyfive",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "Apple官方同专辑ID、艺人、日期、完整曲序、原封面资产一致；官方页面明确提供此静态632px级原图路径并实际解码目视，替换旧小图。未猜测URL，未永久保存封面。",
+        "sha256": "77587087d5fd71a6ea9760b1ac07b3c9bc8db478bc1ff4d348586372af0a6b46",
+        "pixelSha256": "916def353e6289dee7eaeb38f6e64f31179582bd15ba3952761f137aa125a482",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "77587087d5fd71a6ea9760b1ac07b3c9bc8db478bc1ff4d348586372af0a6b46",
+          "verdict": "clear",
+          "reason": "632原生卡通人物黑白绘线、肤色平面和背景粒纹清楚",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        }
       }
     },
     {
@@ -2557,7 +2566,16 @@
         "w": 640,
         "h": 640,
         "title": "Hangover",
-        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。"
+        "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。",
+        "sha256": "b5e5ee0e8102e8452ca5c1eea9cd199eb273d55936ab7792924116e48d844f29",
+        "pixelSha256": "dcd1d55c958404b19703c308b12d40420c977a74de8beaa964cdbaacdd0b59d8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b5e5ee0e8102e8452ca5c1eea9cd199eb273d55936ab7792924116e48d844f29",
+          "verdict": "clear",
+          "reason": "漫画描边、酒瓶反光和衣物线条清晰。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/embed/album/1LZ6fdYr5t1xfCKhrHgTLb",

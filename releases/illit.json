@@ -877,7 +877,16 @@
         "w": 640,
         "h": 640,
         "title": "BREAK EVEN",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "fd870cb0cbbc9e43f8e4e1da27f357857e6834c0f0157632909ec4ae8f7f73bd",
+        "pixelSha256": "96e819dc05579322b87587e986dd9518ab0311af81ec1772618d4d19c7d2fa14",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "fd870cb0cbbc9e43f8e4e1da27f357857e6834c0f0157632909ec4ae8f7f73bd",
+          "checkedAt": "2026-12-30"
+        }
       },
       "rights": {
         "name": "℗ 2026 BELIFT LAB",
@@ -2425,7 +2434,28 @@
           "url": "https://www.universal-music.co.jp/illit/news/2025-07-14/",
           "routeId": "t1d34cddf2adbdad7e209"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Universal Music Japan",
+        "url": "https://content-jp.umgi.net/products/up/UPCH-6044_cYc_extralarge.jpg?30072025011007",
+        "source": "https://www.universal-music.co.jp/illit/products/upch-6044/",
+        "title": "時よ止まれ（日本实体·通常盘 UPCH-6044）",
+        "w": 500,
+        "h": 500,
+        "sha256": "228eba86a14a07750bb2ac1f5c944117d1221a94d09d839f9f987d45cf91e5e0",
+        "pixelSha256": "5c634e7f85eb2d2cce36c82863950431952fb1418a15dbde264dc4f8bdbffecd",
+        "evidence": "https://www.universal-music.co.jp/illit/products/upch-6044/",
+        "sourceEditionIdentifier": "UPCH-6044",
+        "sourceAlbumTitle": "時よ止まれ [通常盤][CD MAXI] - ILLIT - UNIVERSAL MUSIC JAPAN",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方精确发行版本原始封面实际目视；原生1:1像素细节清晰，版式为正方形封面图。",
+          "sha256": "228eba86a14a07750bb2ac1f5c944117d1221a94d09d839f9f987d45cf91e5e0",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "官方精确发行商品页面的产品主图，标题与日期/独立版本匹配。；仅链接来源，未永久存储原图。"
+      }
     },
     {
       "title": "時よ止まれ（日本实体·Unit A封面盘 UPCH-7765）",
@@ -2487,7 +2517,28 @@
           "url": "https://www.universal-music.co.jp/illit/news/2025-07-14/",
           "routeId": "te9156a2126f6ff86d77a"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Universal Music Japan",
+        "url": "https://content-jp.umgi.net/products/up/UPCH-7765_stZ_extralarge.jpg?30072025011007",
+        "source": "https://www.universal-music.co.jp/illit/products/upch-7765/",
+        "title": "時よ止まれ（日本实体·Unit A封面盘 UPCH-7765）",
+        "w": 500,
+        "h": 500,
+        "sha256": "f617990303b6a60a7c63c241f8de9cfd566c5670da6992a99bddc09ee445bc56",
+        "pixelSha256": "106b9132f346efc092324dd7b04f963acc08382c250a047d0776d045507589c2",
+        "evidence": "https://www.universal-music.co.jp/illit/products/upch-7765/",
+        "sourceEditionIdentifier": "UPCH-7765",
+        "sourceAlbumTitle": "時よ止まれ [ユニット盤A][CD MAXI][+フォトカード] - ILLIT - UNIVERSAL MUSIC JAPAN",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方精确发行版本原始封面实际目视；原生1:1像素细节清晰，版式为正方形封面图。",
+          "sha256": "f617990303b6a60a7c63c241f8de9cfd566c5670da6992a99bddc09ee445bc56",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "官方精确发行商品页面的产品主图，标题与日期/独立版本匹配。；仅链接来源，未永久存储原图。"
+      }
     },
     {
       "title": "時よ止まれ（日本实体·Unit B封面盘 UPCH-7766）",
@@ -2549,7 +2600,28 @@
           "url": "https://www.universal-music.co.jp/illit/news/2025-07-14/",
           "routeId": "td4f87ddd1edf36faf19b"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Universal Music Japan",
+        "url": "https://content-jp.umgi.net/products/up/UPCH-7766_klf_extralarge.jpg?30072025011007",
+        "source": "https://www.universal-music.co.jp/illit/products/upch-7766/",
+        "title": "時よ止まれ（日本实体·Unit B封面盘 UPCH-7766）",
+        "w": 500,
+        "h": 500,
+        "sha256": "266ad0a324bab521d7337701671118fbbe88ac0e4a52c760ec3b3417e9652732",
+        "pixelSha256": "3cfe69662f70f4439c9cda9ca0bb4ba656ae6b376321fefec06dd61a25f6e9dd",
+        "evidence": "https://www.universal-music.co.jp/illit/products/upch-7766/",
+        "sourceEditionIdentifier": "UPCH-7766",
+        "sourceAlbumTitle": "時よ止まれ [ユニット盤B][CD MAXI][+フォトカード] - ILLIT - UNIVERSAL MUSIC JAPAN",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方精确发行版本原始封面实际目视；原生1:1像素细节清晰，版式为正方形封面图。",
+          "sha256": "266ad0a324bab521d7337701671118fbbe88ac0e4a52c760ec3b3417e9652732",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "官方精确发行商品页面的产品主图，标题与日期/独立版本匹配。；仅链接来源，未永久存储原图。"
+      }
     },
     {
       "title": "I Got Your Back（日本实体·初回限定盘 UPCH-7842）",

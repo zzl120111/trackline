@@ -41,7 +41,24 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber"
+      "positionEvidence": "official album initialState tracksV2 totalCount/pagingInfo + actual discNumber/trackNumber",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/58sf9Ux7rNStsuoNyKOIZx",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c4783beee9bfc5f6c0653fdd",
+        "w": 640,
+        "h": 640,
+        "title": "Charm of Life - SM STATION",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "81872048f91021cd6b67e8769a383c4d3de1fcf85ddbd714cdfefe8d33c711e4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "81872048f91021cd6b67e8769a383c4d3de1fcf85ddbd714cdfefe8d33c711e4",
+          "checkedAt": "2026-12-29"
+        }
+      }
     }
   ],
   "routeHistory": []

@@ -61,7 +61,19 @@
         "w": 600,
         "h": 600,
         "title": "The Wonder Begins",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
+        "sha256": "0d7f8b8185bac1af5a99579fb1f788f718d8665ff13335a8996b2698f0825a9e",
+        "pixelSha256": "b72e2ca7445ac98713c579b78f6dda976f804e47eb5e777ade9de9a397ada937",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0d7f8b8185bac1af5a99579fb1f788f718d8665ff13335a8996b2698f0825a9e",
+          "verdict": "unclear",
+          "reason": "600老版人物像素化明显，脸部及衣料边缘模糊",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/1698682216",
@@ -363,7 +375,19 @@
         "source": "https://music.apple.com/us/album/so-hot-ep/1698682666?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "fcc8b2f3ee04ddbbe14e3e4e19aed936c1ac4b8c89edea6c4bde0008b85fb75e",
+        "pixelSha256": "766ff2eed5efcdf275e7750894496eff2030a17a8a2fc22511b219b6b40ebcb4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fcc8b2f3ee04ddbbe14e3e4e19aed936c1ac4b8c89edea6c4bde0008b85fb75e",
+          "verdict": "unclear",
+          "reason": "600群像强闪光与柔焦、脸部细节不足，非严格高清",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "routeId": "e9c6e1f762a4286252114",
       "catalogCount": 4,
@@ -517,7 +541,16 @@
         "source": "https://music.apple.com/us/album/the-wonder-years-trilogy/1699171676?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "fb353fa9138cad6de2aba6b66a5d52ceb31a809238b5f468950d16baf7167276",
+        "pixelSha256": "63eb8e6ac6821eb431bd2a7cd19764629089e47725a6d83a20433467282603c3",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fb353fa9138cad6de2aba6b66a5d52ceb31a809238b5f468950d16baf7167276",
+          "verdict": "clear",
+          "reason": "流苏与字形细节明确；65同版画面白边不同，不作图案新变体。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e082bf7567556af11339e",
       "catalogCount": 9,
@@ -660,7 +693,16 @@
         "source": "https://music.apple.com/us/album/nobody-sing-along-version-ep/332984050?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "2a1efb477e0952eb5ab94b571b80fd8efd8900665e8c00d91f5ecd509bd1957f",
+        "pixelSha256": "b973c53da3432713f5d7864ffaf02e5fd212f1888921b5755b10b370b7f940be",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2a1efb477e0952eb5ab94b571b80fd8efd8900665e8c00d91f5ecd509bd1957f",
+          "verdict": "clear",
+          "reason": "600银色亮片及流苏裙和手腕细节锐利",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e9c7e0e121f64f086353d",
       "catalogCount": 3,
@@ -752,7 +794,16 @@
         "w": 600,
         "h": 600,
         "title": "Nobody (The Remix Edition)",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
+        "sha256": "e15ed861072b92278f9e68ec561c555faa2db9f5cfabf65c89fabdbd28ced238",
+        "pixelSha256": "b1014e3736a38aef31de5f4064b67191f74bb4f614b5a1c1af05199c30bff41b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e15ed861072b92278f9e68ec561c555faa2db9f5cfabf65c89fabdbd28ced238",
+          "verdict": "clear",
+          "reason": "600多线紫色字形与星光色彩颗粒清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "ef3fe767fb4f02222b61d",
       "catalogCount": 4,
@@ -869,7 +920,16 @@
         "w": 600,
         "h": 600,
         "title": "Wonder Girls (Chinese Special Edition)",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
+        "sha256": "a475f79156fefe9c0924f091f78e4d6e16ac14e21e1046d5c0cc0188441fe1af",
+        "pixelSha256": "43d12d3f49ee52402b5e6a682547b03560f233e09db77d27f3882956f6afafaf",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a475f79156fefe9c0924f091f78e4d6e16ac14e21e1046d5c0cc0188441fe1af",
+          "verdict": "clear",
+          "reason": "600同银色服饰图但明确黑白褐边Chinese Special Edition，独立设计非分辨率变化",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "ecc55b1add6ff40e52cd9",
       "catalogCount": 3,
@@ -1033,7 +1093,19 @@
         "w": 600,
         "h": 600,
         "title": "2 Different Tears",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
+        "sha256": "974782b39d1a8557879ad50047d6a8cef7c09f97ccc17bfbdb3eb7cfd17c90dd",
+        "pixelSha256": "a7a4a7cdfc841622b9da493286d6482e8bac9f81709205c78b35ae766109cb43",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "974782b39d1a8557879ad50047d6a8cef7c09f97ccc17bfbdb3eb7cfd17c90dd",
+          "verdict": "unclear",
+          "reason": "人物脸部五官、服装印花明显有像素化与软糊。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "routeId": "eebd2ef7a2bf4f6762869",
       "catalogCount": 11,
@@ -1283,7 +1355,16 @@
         "source": "https://music.apple.com/us/album/the-dj-is-mine-single/1698712009?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "4384a192153ec1b384b88066f0334647ac4cbb34d5411cd342e0eee958ecd4bb",
+        "pixelSha256": "1d06b965d1effed6a683073c57f6b757e353e721c0b395bf156eafc7178eb8a0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4384a192153ec1b384b88066f0334647ac4cbb34d5411cd342e0eee958ecd4bb",
+          "verdict": "clear",
+          "reason": "600多色盘形图案、字形和原生背景颗粒清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "ee2ae43d7fa0100817335",
       "catalogCount": 3,
@@ -1360,7 +1441,16 @@
         "source": "https://music.apple.com/us/album/wonder-party-ep/1695501159?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "fd34e7970602a7796c8296edb4b713abbecc7dc0311ee38238aba730a6a2b16c",
+        "pixelSha256": "4f4dd2cd86304a14ff01304a0365c0d34c4aec612f16b321043c52243d7f2667",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fd34e7970602a7796c8296edb4b713abbecc7dc0311ee38238aba730a6a2b16c",
+          "verdict": "clear",
+          "reason": "霓虹线条与人物衣物细节可辨。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "eaf1bf3b037c645ca47fa",
       "catalogCount": 6,
@@ -1638,7 +1728,19 @@
         "w": 600,
         "h": 600,
         "title": "WONDER BEST KOREA/U.S.A/JAPAN 2007-2012",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
+        "sha256": "0a06897e5d2ce279f78730730e3b37793f8041f65cee18adbe67c436c41a99cf",
+        "pixelSha256": "138a1be4d19ad2fe2889dcb799396fcf2288792ac33d8d7558d353c9ddf5b1f4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0a06897e5d2ce279f78730730e3b37793f8041f65cee18adbe67c436c41a99cf",
+          "verdict": "unclear",
+          "reason": "600人像发丝及衣纹粗像素放大、失真明显",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "routeId": "e06b8a4e36c5032ff3412",
       "catalogCount": 4,
@@ -2141,7 +2243,16 @@
         "w": 600,
         "h": 600,
         "title": "REBOOT",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "07ce82ec83307c56048aadae67bb7c35f07241d7a85303c7f82cc6a8164b755b",
+        "pixelSha256": "98c488d42f1ffada92de90f4663fe3c8af8b5e8a047f023ac816187790c23772",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "07ce82ec83307c56048aadae67bb7c35f07241d7a85303c7f82cc6a8164b755b",
+          "checkedAt": "2026-12-30"
+        }
       },
       "routeId": "efa1c7cb0258b34525964",
       "catalogCount": 12,
@@ -2247,7 +2358,19 @@
         "source": "https://music.apple.com/us/album/why-so-lonely-single/1698667522?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "c99ae6a32cc0a5e5b20aa6fd35aec1a07976e8472e0ab20aacf6fc2159d6e261",
+        "pixelSha256": "a32729392a134ea90ec48d10b4b416e7a93abf849ba22411fdea0d4b2a2feeef",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c99ae6a32cc0a5e5b20aa6fd35aec1a07976e8472e0ab20aacf6fc2159d6e261",
+          "verdict": "unclear",
+          "reason": "600老复古照片整体偏软，人物面部细节不够",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "routeId": "ea4af1fc3f33969a05092",
       "catalogCount": 3,
@@ -2521,7 +2644,16 @@
         "source": "https://music.apple.com/jp/album/the-wonder-years-trilogy-korean-version/299804120",
         "w": 600,
         "h": 600,
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
+        "sha256": "3fd4e6268a88a9abefecad8f3e4afb0ef8bdbc7a22aaaa9fcadad330eff1feee",
+        "pixelSha256": "dd5edc209e34de28f2a4268fcc56629c59c4d4e97dab70345dc1a7499f8b9819",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3fd4e6268a88a9abefecad8f3e4afb0ef8bdbc7a22aaaa9fcadad330eff1feee",
+          "verdict": "clear",
+          "reason": "衣服流苏颗粒和金属字轮廓清楚。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {

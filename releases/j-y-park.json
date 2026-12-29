@@ -424,12 +424,20 @@
       "editionNote": "Apple美国区指定数字发行，曲目署名及原位核对；仅本艺人真实参与位置。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a3/f5/71/a3f5718f-2c80-1e3a-b28d-31b85c55f804/station-triple_t.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a3/f5/71/a3f5718f-2c80-1e3a-b28d-31b85c55f804/station-triple_t.jpg/600x600bb.jpg",
         "title": "Born to be Wild (feat.J.Y. Park)",
         "source": "https://music.apple.com/us/album/born-to-be-wild-feat-j-y-park-single/1147431424?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "Apple精确指定发行原图实际解码；仅显示来源。"
+        "w": 600,
+        "h": 600,
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。",
+        "sha256": "45baa3de7da9e2ec6d0332ef457fcb69ed275246ebf4980a199f64d7df89830d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "45baa3de7da9e2ec6d0332ef457fcb69ed275246ebf4980a199f64d7df89830d",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        }
       },
       "artworkEvidenceSha256": "1a2149ad78899df724bb5dfca4f23969510e90894b4aa74f4b7328439b01695c",
       "routeId": "ed06e04a4a96d6e2dd725"
@@ -2056,7 +2064,28 @@
         }
       ],
       "editionNote": "JYP官方发行页曲目逐位核对。",
-      "routeId": "eb912bbd8d67a7850b247"
+      "routeId": "eb912bbd8d67a7850b247",
+      "cover": {
+        "provider": "JYP Entertainment",
+        "url": "https://d1meds70430yck.cloudfront.net/artist/jypark/27944f46d5c24cd2bd686ff703967c6e-When_We_Disco.jpg",
+        "source": "https://jyp.jype.com/discography/zwvrh6aq",
+        "title": "When We Disco",
+        "w": 1000,
+        "h": 1000,
+        "sha256": "21fe06b6deddd3c81acd689e8e8d6a7a12b289fed0ccaa6480c19304ecf0453f",
+        "pixelSha256": "6a550eded39d9aee51f0e2fc1f26dcd317c6df30e30e214d94051f5f3683c7ec",
+        "evidence": "https://jyp.jype.com/discography/zwvrh6aq",
+        "sourceEditionIdentifier": "When We Disco",
+        "sourceAlbumTitle": "J.Y. Park : When We Disco",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方精确发行版本原始封面实际目视；原生1:1像素细节清晰，版式为正方形封面图。",
+          "sha256": "21fe06b6deddd3c81acd689e8e8d6a7a12b289fed0ccaa6480c19304ecf0453f",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "官方商品页，标题及版本/品番、发行日期一致，实际页面标明主图或专辑结构图，不使用社交宣传图。；仅链接来源，未永久存储原图。"
+      }
     },
     {
       "title": "Groove Missing",

@@ -402,8 +402,16 @@
         "w": 600,
         "h": 600,
         "title": "Steps (Soundtrack from the Netflix Film)",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "e31dc72b9c4df41547c9aae7b8e4c97aa80c430783f4ebf2cfd3693193deb177"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "2ae233384085ef83b077a03d1ba836055d09a181c9c660fc42d716c4308eb6a2",
+        "pixelSha256": "b15bd78aa3ee924aa7274d1dcee82f8b21aabe04e3d984c39bc5114deb86a82e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "2ae233384085ef83b077a03d1ba836055d09a181c9c660fc42d716c4308eb6a2",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

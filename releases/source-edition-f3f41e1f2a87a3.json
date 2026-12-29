@@ -76,7 +76,24 @@
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
       "dateEvidence": "existing same Spotify source ID date + exact full counterpart",
-      "positionEvidence": "https://music.apple.com/us/album/veni-vidi-vici/1588219789"
+      "positionEvidence": "https://music.apple.com/us/album/veni-vidi-vici/1588219789",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b490c4977331a3ace04905a3",
+        "source": "https://open.spotify.com/album/3mQBrnm5x439zf6Fa5Zhic",
+        "w": 640,
+        "h": 640,
+        "title": "VENI VIDI VICI",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "a46ad0491357464bd597905e3964e1890ffb2bbe1faacb4271019cc1d7f48927",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a46ad0491357464bd597905e3964e1890ffb2bbe1faacb4271019cc1d7f48927",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

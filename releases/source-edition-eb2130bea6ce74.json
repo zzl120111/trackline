@@ -64,7 +64,24 @@
           "routeId": "ta3abd02d0043959018da"
         }
       ],
-      "routeId": "e89315781b3acf4551e36"
+      "routeId": "e89315781b3acf4551e36",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/6cqrsUYt9rpZ0lvbO1kGjx",
+        "title": "GOOD GIRL FINAL - Single by Various Artists",
+        "url": "https://i.scdn.co/image/ab67616d0000b27310a36c1530bd56fda5708bc0",
+        "sha256": "22734a597d093db9dcb1e1ccf5eecc337bd7c723708f8992b930f7087a530de1",
+        "w": 640,
+        "h": 640,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "22734a597d093db9dcb1e1ccf5eecc337bd7c723708f8992b930f7087a530de1",
+          "checkedAt": "2026-12-29"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

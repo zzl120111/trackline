@@ -670,12 +670,21 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027ee64ea8f72a858f42841062",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737ee64ea8f72a858f42841062",
         "title": "Sing For You (Original Television Soundtrack)",
         "source": "https://open.spotify.com/album/7MPkiUqjpkGf7lSvaLUhEM",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        "w": 640,
+        "h": 640,
+        "note": "精确同一发行及原图资产，采用先前审核通过的大尺寸源图，未永久复制图片。",
+        "sha256": "7909f9ce3f3abacbd5ff1f225d6a0520ce6c0101a6a85337179d55c594e0fe01",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同Spotify album ID及同一图片资源后缀，复用已有原生高清图真实目视审核证据，非重新下载或猜测。",
+          "sha256": "7909f9ce3f3abacbd5ff1f225d6a0520ce6c0101a6a85337179d55c594e0fe01",
+          "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "673ff929862cc9c09ad7fdb414fd3c4bfaa3c086fa46e84cc5e72d19650c6d06"
       }
     },
     {
@@ -754,7 +763,16 @@
         "w": 600,
         "h": 600,
         "title": "투유 프로젝트 슈가맨, Pt. 13",
-        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "0b0b44f4a3df3973d9d23be46dcf193e9475da2fe731aca618e41ffd43845ea2",
+        "pixelSha256": "3c9fcb530dcdf659580b7581a97358084cc9dbec38dd51a87263e2d17243490d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "0b0b44f4a3df3973d9d23be46dcf193e9475da2fe731aca618e41ffd43845ea2",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1267724017&entity=song&country=us&limit=200",

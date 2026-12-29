@@ -238,7 +238,16 @@
         "w": 640,
         "h": 640,
         "title": "NOBODY",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "078c7836952ab8391a36e50fc61a6320ad1ec31dc2d6ca33ccab90067138a13e",
+        "pixelSha256": "c13c974d51585ffe534ba4c8ae180f06f416bbe92653149cd6a8a04ea951c95d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "078c7836952ab8391a36e50fc61a6320ad1ec31dc2d6ca33ccab90067138a13e",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {

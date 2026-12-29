@@ -27,7 +27,26 @@
           "url": "https://open.spotify.com/track/18W2OWFsdGCjG7iA4iYpMw",
           "routeId": "te9591f6c3f0da327dbb8"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2731b851bdf03fe5603f9bf6163",
+        "source": "https://open.spotify.com/album/3WOjr6hvxzvVgzz34cQtE2",
+        "title": "Into the I-LAND",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "3d9498716fc749cca904dbc00ee68967b91a9f25a313cb8b9c1729f49587c5a7",
+        "pixelSha256": "d4a772c63f2f15080c2a3ddcb7877f67e856532eff9bada86cf7b12b218ed7cf",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "3d9498716fc749cca904dbc00ee68967b91a9f25a313cb8b9c1729f49587c5a7",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

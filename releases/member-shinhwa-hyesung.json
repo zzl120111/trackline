@@ -1476,7 +1476,16 @@
         "h": 600,
         "title": "All Star",
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
-        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验封面。"
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验封面。",
+        "sha256": "20522b837f71780eb13cbc2f2aea8761c867f9a2e25ee14ce9ba173cd6c3d4f6",
+        "pixelSha256": "6abf516b8395020a6c5133fc46bce948e1209917571270438697d5ccb892cf4e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "20522b837f71780eb13cbc2f2aea8761c867f9a2e25ee14ce9ba173cd6c3d4f6",
+          "verdict": "clear",
+          "reason": "600细线描画及彩色手绘图形花纹清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -2137,7 +2146,25 @@
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。 2014年 Once Again 系列重新录制、重新编曲；并非旧录音的机械重复。",
       "intro": "申彗星 Once Again 第五期，与 Vanilla Acoustic 的主唱 SUNG A 录制新版。",
       "introSource": "https://music.bugs.co.kr/album/466840",
-      "routeId": "ee1404be29e49fde1a308"
+      "routeId": "ee1404be29e49fde1a308",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/shin-hye-sung-once-again-5-single/1262964986",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/74/24/af/7424af7a-f3e6-91f7-ed9d-cc02e0b9af24/8809435812248.jpg/632x632bb.webp",
+        "title": "SHIN HYE SUNG - Once Again #5 - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "e86d62cefd73e74bb0b18b403d600f7e745ba6f79c958bcd2c3b201945fca7e5",
+        "pixelSha256": "063cf61f1919908d9226aa785785450c57d25971a38e9bccaa96babb58403854",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "e86d62cefd73e74bb0b18b403d600f7e745ba6f79c958bcd2c3b201945fca7e5",
+          "checkedAt": "2026-12-30T02:39:28.670984+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "SHIN HYE SUNG - Once Again #6 - Single",
@@ -2197,7 +2224,25 @@
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。 2014年 Once Again 系列重新录制、重新编曲；并非旧录音的机械重复。",
       "intro": "申彗星 Once Again 第六期，与 Dear Cloud 的歌手 Nine 合作。",
       "introSource": "https://music.bugs.co.kr/album/474319",
-      "routeId": "eb1ecaf2f8f4058832f26"
+      "routeId": "eb1ecaf2f8f4058832f26",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/shin-hye-sung-once-again-6-single/1262972925",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d7/b2/8c/d7b28c7c-9628-96ee-1737-1d0712f0f3c1/8809435812743.jpg/632x632bb.webp",
+        "title": "SHIN HYE SUNG - Once Again #6 - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "b2758cb6311c309896f56e91d6b2e09216ce76194e8e27dd4fd214655ad53c70",
+        "pixelSha256": "f203aadcd7b642dba14f06525593bca3eb4d900af9db31720649b2af2b0f8468",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "b2758cb6311c309896f56e91d6b2e09216ce76194e8e27dd4fd214655ad53c70",
+          "checkedAt": "2026-12-30T02:39:28.670992+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "For You - Single",
@@ -2232,7 +2277,25 @@
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。",
       "intro": "申彗星2019年正式录音单曲，歌名由粉丝参与征集。",
       "introSource": "https://www.youtube.com/watch?v=ZOaU1YnRKXc",
-      "routeId": "e3f63f619cbc84a48ee2b"
+      "routeId": "e3f63f619cbc84a48ee2b",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/for-you-single/1471939322",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a1/e9/0b/a1e90b5d-a204-0912-0659-b88e46d4dd06/8809669788920.jpg/632x632bb.webp",
+        "title": "For You - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "348c4f44766785e5c0ac136411b1fd9543e1586579140ff4384f670a89ef0592",
+        "pixelSha256": "d3605a3eab6aed84de8bf829c5b568e5176d53a8561add1550797b1849109f85",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "348c4f44766785e5c0ac136411b1fd9543e1586579140ff4384f670a89ef0592",
+          "checkedAt": "2026-12-30T02:39:28.672373+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "SHIN HYE SUNG - Once Again #2 - Single",
@@ -2292,7 +2355,25 @@
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。 2014年 Once Again 系列重新录制、重新编曲；并非旧录音的机械重复。",
       "intro": "申彗星 Once Again 第二期，与任昌丁重新演唱2001年的作品。",
       "introSource": "https://music.bugs.co.kr/album/447198",
-      "routeId": "e73d3b04b2f0eb0c5cfcc"
+      "routeId": "e73d3b04b2f0eb0c5cfcc",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/shin-hye-sung-once-again-2-single/1262959940",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/9b/ae/20/9bae20a9-3893-af5c-00d0-69a4fba3d8ac/8809388749271.jpg/632x632bb.webp",
+        "title": "SHIN HYE SUNG - Once Again #2 - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "dcbfd36b3f73d5cd13f6bf5ed0e80611ce57b43812e54c0b8b53ff890c27f5bc",
+        "pixelSha256": "2332c71f0273b5193f3b7a291aaa7bc7ebe204579770ba536c6b3b0359d5b9a9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "dcbfd36b3f73d5cd13f6bf5ed0e80611ce57b43812e54c0b8b53ff890c27f5bc",
+          "checkedAt": "2026-12-30T02:39:28.671002+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "그 남자 이야기",
@@ -2472,7 +2553,25 @@
         "https://music.apple.com/us/artist/shin-hye-sung/394441592"
       ],
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。",
-      "routeId": "efb23a7681c5cca07392b"
+      "routeId": "efb23a7681c5cca07392b",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/color-purple-single/462669000",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/57/4b/bb/mzi.rmpxriwe.jpg/632x632bb.webp",
+        "title": "Color Purple - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "fd7fdbe262f03338e91a444d79cd248b575b37db0457e23bf4426440dcaa4eba",
+        "pixelSha256": "d36df3a2b2fbad611c3d729a7d871a271af740b59c70b59549d545a602e6d61c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "fd7fdbe262f03338e91a444d79cd248b575b37db0457e23bf4426440dcaa4eba",
+          "checkedAt": "2026-12-30T02:39:28.671032+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "SHIN HYE SUNG - Once Again #4 - Single",
@@ -2532,7 +2631,25 @@
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。 2014年 Once Again 系列重新录制、重新编曲；并非旧录音的机械重复。",
       "intro": "申彗星 Once Again 第四期，与玉珠铉共同改编早期合唱作品。",
       "introSource": "https://music.bugs.co.kr/album/460588",
-      "routeId": "eabd2c49afe3284dc1ad1"
+      "routeId": "eabd2c49afe3284dc1ad1",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/shin-hye-sung-once-again-4-single/1262964648",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/97/60/1f/97601f64-d00c-6aa1-268a-7d359d1d1d08/8809435811654.jpg/632x632bb.webp",
+        "title": "SHIN HYE SUNG - Once Again #4 - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "1a187c39a93a60714ce95fec922f9ea3f01621a9e7042563160f04ce8dad510b",
+        "pixelSha256": "6257825696e75c0c827a2de03e787b4eddf90fdb676a887f3440205631b5c141",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "1a187c39a93a60714ce95fec922f9ea3f01621a9e7042563160f04ce8dad510b",
+          "checkedAt": "2026-12-30T02:39:28.670686+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "SHIN HYE SUNG - Once Again #3 - Single",
@@ -2587,7 +2704,25 @@
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。 2014年 Once Again 系列重新录制、重新编曲；并非旧录音的机械重复。",
       "intro": "申彗星 Once Again 第三期，邀请 Snacky Chan 为旧歌重新编排。",
       "introSource": "https://music.bugs.co.kr/album/454298",
-      "routeId": "e75f5f7c01a190d220c01"
+      "routeId": "e75f5f7c01a190d220c01",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/shin-hye-sung-once-again-3-single/1262961322",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/fa/47/7dfa4756-48ea-b823-1942-4da24b053bdd/8809435810312.jpg/632x632bb.webp",
+        "title": "SHIN HYE SUNG - Once Again #3 - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "5934efaadf8846b1dd71baa0421a149bd6898ecfdf2fa422b6ef66c3c284f82d",
+        "pixelSha256": "563f711045517820d576b0128701649671af84137c630cde308f3573eeecd702",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "5934efaadf8846b1dd71baa0421a149bd6898ecfdf2fa422b6ef66c3c284f82d",
+          "checkedAt": "2026-12-30T02:39:28.671045+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "Come Closer - Single",
@@ -2635,7 +2770,25 @@
         "https://music.apple.com/us/artist/shin-hye-sung/394441592"
       ],
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。",
-      "routeId": "eb304dfea35f4a2d6627d"
+      "routeId": "eb304dfea35f4a2d6627d",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/come-closer-single/1268485082",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/28/0a/bc280ad0-d34b-3e7c-8145-b230467ca7c1/8809550033092.jpg/632x632bb.webp",
+        "title": "Come Closer - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "6221831f4569c706a59a5fe67b507ba548b82ffc83c1958e90896bb06600478c",
+        "pixelSha256": "b03ab181af74e026590b51588f2a15bffb6a3f374ca7155676c181bdc4ec7265",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "6221831f4569c706a59a5fe67b507ba548b82ffc83c1958e90896bb06600478c",
+          "checkedAt": "2026-12-30T02:39:28.671054+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "SHIN HYE SUNG - Once Again #1 - Single",
@@ -2695,7 +2848,25 @@
       "editionNote": "Apple Music同一发行ID的公开曲位目录已核实；保留平台原始署名、盘序、曲序及此版曲数。 2014年 Once Again 系列重新录制、重新编曲；并非旧录音的机械重复。",
       "intro": "申彗星 Once Again 十周年企划首个发行，重新演绎2005年个人专辑中的歌曲。",
       "introSource": "https://music.bugs.co.kr/album/440152",
-      "routeId": "eb09e020afec255e945e7"
+      "routeId": "eb09e020afec255e945e7",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/shin-hye-sung-once-again-1-single/1262958363",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/17/a4/00/17a400a3-bd85-bdd0-258f-f2fa0064944c/8809388748298.jpg/632x632bb.webp",
+        "title": "SHIN HYE SUNG - Once Again #1 - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "8ca5c56599447585897683a25fde0df6122c51ed83bd0a9da41eb85fed649b23",
+        "pixelSha256": "c1fd7dec7b4af82407a9aab8ec9802a036867633e784f33f98b578986274bf9a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "8ca5c56599447585897683a25fde0df6122c51ed83bd0a9da41eb85fed649b23",
+          "checkedAt": "2026-12-30T02:39:28.671064+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
+      }
     },
     {
       "title": "Hello and Goodbye - Single",

@@ -50,7 +50,16 @@
         "h": 600,
         "title": "Go to the Hospital - Single",
         "sha256": "5d26840d53511d8d45a7225b5e9ff681405193743b217c70a96ac6d1012d7a6d",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "0ea0960efb798ce7d6fdba77b12819338b7a8c24c90ee695c50a721cf43f7939",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "5d26840d53511d8d45a7225b5e9ff681405193743b217c70a96ac6d1012d7a6d",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       }
     }
   ],

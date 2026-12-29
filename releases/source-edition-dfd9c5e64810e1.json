@@ -46,7 +46,26 @@
       "routeId": "e05864e4adc0697809e83",
       "rights": "2024 Today's Playlist,under license to Kakao Entertainment",
       "sourceMotherEdition": true,
-      "editionNote": "Spotify READY完整曲序；项目来源母版，不计任何成员个人独立发行。"
+      "editionNote": "Spotify READY完整曲序；项目来源母版，不计任何成员个人独立发行。",
+      "cover": {
+        "title": "Endless Love",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732e8ae819eaea40e8d57daa99",
+        "source": "https://open.spotify.com/album/0TEaJqLdqYqle3NkASReMW",
+        "w": 640,
+        "h": 640,
+        "evidence": "https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F0TEaJqLdqYqle3NkASReMW",
+        "sha256": "0561355e1336508d1f3f4af645ef83c9f8b466089d2a79455ba36b052282ffc4",
+        "method": "同一既有已核Spotify专辑ID的原封面CDN路径（同图标识），从既有小图调整至官方640大图，原图实际解码、原生像素目视通过。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0561355e1336508d1f3f4af645ef83c9f8b466089d2a79455ba36b052282ffc4",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-28T17:14:57+08:00"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

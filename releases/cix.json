@@ -64,7 +64,29 @@
         "title": "HELLO Chapter 1: Hello, Stranger",
         "w": 600,
         "h": 600,
-        "method": "Bugs既有发行与 Apple 公开版歌名、日期、艺人身份、全曲序数及位置核为同一发行；原封面实测，非截图，浏览器临时缓存。"
+        "method": "Bugs既有发行与 Apple 公开版歌名、日期、艺人身份、全曲序数及位置核为同一发行；原封面实测，非截图，浏览器临时缓存。",
+        "sha256": "c30cb3de5fb3b4ff69182054774e8208c14f85fef479af5a9cbe7a06ebeaa456",
+        "pixelSha256": "929e4d7b8432f66296f28851fd2312b01c02afd6c56d5a22d9ac15879c516a1d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "c30cb3de5fb3b4ff69182054774e8208c14f85fef479af5a9cbe7a06ebeaa456",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "identityEvidence": {
+          "source": "https://music.apple.com/us/album/1473122684",
+          "albumId": "1473122684",
+          "proof": "同一Apple专辑ID、官方艺人及题名、完整逐曲顺序与原发行、精确日期、官方封面源资产路径一致；不改曲目，仅放行原图清晰度补丁。",
+          "sourceTracks": [
+            "What You Wanted",
+            "Movie Star",
+            "Like It That Way",
+            "Imagine",
+            "The One"
+          ]
+        }
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/hello-chapter-1-hello-stranger-ep/1477848316"
@@ -391,7 +413,17 @@
         "source": "https://music.apple.com/us/album/cix-4th-ep-album-hello-chapter-%C3%B8-hello-strange-dream/1551064588",
         "w": 600,
         "h": 600,
-        "title": "CIX 4th EP Album ‘HELLO’ Chapter Ø. Hello, Strange Dream"
+        "title": "CIX 4th EP Album ‘HELLO’ Chapter Ø. Hello, Strange Dream",
+        "sha256": "7f48b73965cbb256f15006f977b70ebc06d9f09ceafb9c491e4957e45dfcd75c",
+        "pixelSha256": "db89aed61048cfbbfc6a277d3b0ba15d76a30ec8668167dd7e967ed33babad39",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "7f48b73965cbb256f15006f977b70ebc06d9f09ceafb9c491e4957e45dfcd75c",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。"
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/cix-4th-ep-album-hello-chapter-%C3%B8-hello-strange-dream/1550643464"
@@ -1190,7 +1222,16 @@
         "source": "https://wmg.jp/cix/discography/23119",
         "w": 640,
         "h": 640,
-        "note": "精确官方发行详情/商品目录主图，实际原图已解码；仅记录来源引用，无公开转载许可未保存文件。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "63132c726347e6bea9cf0fd63a752ac025b933b1cb607e3d58207aca4cafb596",
+        "pixelSha256": "2932d00e4c49c57d2cf225da6fe9327be2d5b8377af764e2f82c4c2ce0c651c5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "63132c726347e6bea9cf0fd63a752ac025b933b1cb607e3d58207aca4cafb596",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {

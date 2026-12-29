@@ -409,7 +409,17 @@
         "source": "https://music.bugs.co.kr/album/8001237",
         "w": 1052,
         "h": 1200,
-        "note": "对应发行平台封面实际解码，来源引用；不复制版权图像至仓库。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "a34deff7ba12e467d42e5c926990d9aac3196b2de6e95f721043bec896c6feb3",
+        "pixelSha256": "f88a6c22f34eeafffa147296ea38ec203c108d711192087788068909ebc65922",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
+          "sha256": "a34deff7ba12e467d42e5c926990d9aac3196b2de6e95f721043bec896c6feb3",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.bugs.co.kr/album/8001237",
@@ -4550,7 +4560,16 @@
         "w": 600,
         "h": 600,
         "title": "奇蹟 ・ NO.1 - EP",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "b40f2465ac4b463619ff0f885dca82408a0e408aa7b66534974f47e27b029efa",
+        "pixelSha256": "73a214a39492aeefb70314cef5231e41af9436758d27b78765080690eda15973",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "b40f2465ac4b463619ff0f885dca82408a0e408aa7b66534974f47e27b029efa",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/%E5%A5%87%E8%B9%9F-no-1-ep/200754819?uo=4"
@@ -5045,7 +5064,16 @@
         "w": 600,
         "h": 600,
         "title": "Shine We Are! : Earthsong - EP",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "f14bce9b397ac424307784ccf3934acebf15993896adff86122bd51405a6fb54",
+        "pixelSha256": "ad7904385fd5ca1df3d6b714ba90d4c9b6e72338b5099ab2112daa74998ff7b2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "f14bce9b397ac424307784ccf3934acebf15993896adff86122bd51405a6fb54",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/shine-we-are-earthsong-ep/200759760?uo=4"
@@ -5227,7 +5255,16 @@
         "w": 600,
         "h": 600,
         "title": "気持ちはつたわる - EP",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "354b902a5e63cd45bc40985c90a6451578e602ee6a5c93248cd82ff08412d309",
+        "pixelSha256": "ca51b2aa26c6ffa0bcdcf6666dd6457398767104f58fa84845246ba28ca68f23",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "354b902a5e63cd45bc40985c90a6451578e602ee6a5c93248cd82ff08412d309",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/%E6%B0%97%E6%8C%81%E3%81%A1%E3%81%AF%E3%81%A4%E3%81%9F%E3%82%8F%E3%82%8B-ep/200751878?uo=4"
@@ -7082,11 +7119,20 @@
       "routeId": "e0253263f5fd1f4bd4049",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/fb/da/56fbda06-2b39-8ce8-ce20-922cd2eca540/ANTCD-A0000018387.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/fb/da/56fbda06-2b39-8ce8-ce20-922cd2eca540/ANTCD-A0000018387.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%82%92%E3%81%8B%E3%81%9E%E3%81%88%E3%81%A6-single/1844826811?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "あなたをかぞえて"
+        "w": 600,
+        "h": 600,
+        "title": "あなたをかぞえて",
+        "sha256": "30b6a21963145cde05c7178e4c2181b13013213c34603192141177d8c5777204",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "30b6a21963145cde05c7178e4c2181b13013213c34603192141177d8c5777204",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-28T16:25:00+08:00"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%82%92%E3%81%8B%E3%81%9E%E3%81%88%E3%81%A6-single/1844826811?uo=4"

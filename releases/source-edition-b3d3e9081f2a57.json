@@ -27,7 +27,25 @@
           "url": "https://open.spotify.com/track/4D6ot2wZNrpTBdbaIEf3rj",
           "routeId": "tc58c303596007507778d"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d314d564d42bc7642f234787",
+        "source": "https://open.spotify.com/album/1Vd2m7uwj1RoPtr19QXKRQ",
+        "w": 640,
+        "h": 640,
+        "title": "MILLIONAIRE",
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "afb30d163dcbdadf5c314784c01bf1945682488eae80768e13235b4176b0827a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "afb30d163dcbdadf5c314784c01bf1945682488eae80768e13235b4176b0827a",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

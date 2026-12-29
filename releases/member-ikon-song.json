@@ -263,11 +263,20 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c3/99/68/c3996866-632a-8528-acd9-9c3f59080eb7/ANTCD-A0000000698.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c3/99/68/c3996866-632a-8528-acd9-9c3f59080eb7/ANTCD-A0000000698.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "iKON JAPAN TOUR 2019"
+        "w": 600,
+        "h": 600,
+        "title": "iKON JAPAN TOUR 2019",
+        "sha256": "ec40ce2988435ea213d5199c44687e2ab64048253f641c365a2f2221e68b9006",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ec40ce2988435ea213d5199c44687e2ab64048253f641c365a2f2221e68b9006",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "catalogCount": 27,
       "catalogCountSource": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",

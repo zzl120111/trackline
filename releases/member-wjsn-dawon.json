@@ -101,7 +101,16 @@
         "w": 600,
         "h": 600,
         "title": "Lucky Romance (Original Television Soundtrack)",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "7095540b9ca13beb023d292d6e8394fc95706f208dedaf220bcb9e22c5cd02fa",
+        "pixelSha256": "61dabc89e13968046cafa8a81a9a4b0c459f5bc4b3ea7d467e00abd77d7142ad",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "7095540b9ca13beb023d292d6e8394fc95706f208dedaf220bcb9e22c5cd02fa",
+          "checkedAt": "2026-12-30"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1134334337",
@@ -297,7 +306,19 @@
         "w": 600,
         "h": 600,
         "title": "Fire & Ice (From \"the Snow Queen 3: Fire and Ice\") - Single",
-        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。",
+        "sha256": "4e8a42a407ff8f7e43117666863fa81db39145cd0e3369b9e34a473d4ed49ccb",
+        "pixelSha256": "829f87571d22c95f98c1073deba738ae5d3fd1c37b100a45bfc7b7bcc1cef79e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4e8a42a407ff8f7e43117666863fa81db39145cd0e3369b9e34a473d4ed49ccb",
+          "verdict": "unclear",
+          "reason": "600粉白照片整体磨雾柔焦、人物细节丢失",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {
@@ -388,7 +409,16 @@
         "w": 600,
         "h": 600,
         "title": "Revolutionary Love (Original Television Soundtrack)",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "c95968cd613fc821bd272207639dc4eedbe0c817743ff5f12c7c0bc88d22bf1f",
+        "pixelSha256": "3be52a8fbdbaf9a0615342e72f0ad9b681811875b840fdb84b939e5157872035",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "c95968cd613fc821bd272207639dc4eedbe0c817743ff5f12c7c0bc88d22bf1f",
+          "checkedAt": "2026-12-30"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1614225274",

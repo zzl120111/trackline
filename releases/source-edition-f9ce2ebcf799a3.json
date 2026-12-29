@@ -74,7 +74,24 @@
           "routeId": "t6ab3d4d5dc578a9039d4"
         }
       ],
-      "additionalSource": "https://music.bugs.co.kr/album/20493796?wl_ref=list_ab_01_ar"
+      "additionalSource": "https://music.bugs.co.kr/album/20493796?wl_ref=list_ab_01_ar",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27390831ba9ed4aa3b89fd6b81c",
+        "source": "https://open.spotify.com/album/7dwRGP1A80POqE3O9At5Vw",
+        "title": "Street Man Fighter Original Vol.4 (Crew Songs)",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "d1f2ee07b7912d5eda1f3e891b7e4023ba8b1a8e01203ba115ddf2433119782a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d1f2ee07b7912d5eda1f3e891b7e4023ba8b1a8e01203ba115ddf2433119782a",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-29T04:21:00+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

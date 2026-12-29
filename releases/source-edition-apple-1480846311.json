@@ -194,8 +194,16 @@
         "w": 600,
         "h": 600,
         "title": "~How I'm Feeling~",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "5c150f31056d94d376818c9f5ed113422482e31f8aee20ab5309aa83f6909e9e"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "cf793e7551e0776a0ba955706fa9ea05c440803dbc14768f222ac95e04c9b325",
+        "pixelSha256": "c7f67bd1164a6105b446b565abd614518ff391e4a0469efbcb2ffa85246f225f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "cf793e7551e0776a0ba955706fa9ea05c440803dbc14768f222ac95e04c9b325",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

@@ -30,8 +30,16 @@
         "w": 600,
         "h": 600,
         "title": "투유 프로젝트 슈가맨, Pt. 6 - Single",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "14888f596459e32a7fd61ae26b68cf3571ebe68bb0a14aa42370fef0dc900685"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "8bced9d4e2bbe2c087b93e59b53369690729820d6edb4cc5d2003897d916ce33",
+        "pixelSha256": "b2c3891bad5b450920bc7a0b52509552e64d530ac334ecf20f74819d5706e854",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "8bced9d4e2bbe2c087b93e59b53369690729820d6edb4cc5d2003897d916ce33",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/%ED%88%AC%EC%9C%A0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8A%88%EA%B0%80%EB%A7%A8-pt-6-single/1267151931?uo=4",
@@ -417,7 +425,17 @@
         "source": "https://music.bugs.co.kr/album/20306276",
         "w": 1200,
         "h": 1200,
-        "title": "Dark Side of the Moon (韩国版)"
+        "title": "Dark Side of the Moon (韩国版)",
+        "sha256": "d7f56bdf26977784fc82d82db07303afbae775ee8ca2b01bf4177b45c1c77a4a",
+        "pixelSha256": "0e3bb0629becf1ea490ce99d8d08cd46f792efcea5c9f5a6f3bb2c9fb1a572dd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "d7f56bdf26977784fc82d82db07303afbae775ee8ca2b01bf4177b45c1c77a4a",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81360959"
@@ -457,7 +475,18 @@
         "source": "https://music.bugs.co.kr/album/20327689",
         "w": 1200,
         "h": 1200,
-        "title": "Greetings (안부)"
+        "title": "Greetings (안부)",
+        "sha256": "549ff275b199c03c34162b581403b00ad890001e76de5347f564edee3bd862a0",
+        "pixelSha256": "65647b1c69c9b3c83d65aae9e3fdb575a38aa0912b9edf8ad877771de31e224e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
+          "sha256": "549ff275b199c03c34162b581403b00ad890001e76de5347f564edee3bd862a0",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "qualityExcluded": true
       },
       "catalogCount": 2,
       "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=81453612",
@@ -1145,8 +1174,16 @@
         "w": 600,
         "h": 600,
         "title": "〈Second World〉 Episode 3 - Single",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "66c7fec65c8a15cabf46f6266fb6fd25c206112a6a3ea96476047302864c536d"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "d82e3f86ff68d74de92d6809dcf05ca2051bd3cbc373125a211ca504ed255dc2",
+        "pixelSha256": "f1b53fd7d33ad3cb17e09b0cbe66053c6fef783ad26092442162bdbd22af8c50",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "d82e3f86ff68d74de92d6809dcf05ca2051bd3cbc373125a211ca504ed255dc2",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/second-world-episode-3-single/1645224126?uo=4",

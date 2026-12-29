@@ -2070,7 +2070,16 @@
         "w": 600,
         "h": 600,
         "title": "Change Street Episode 3 - EP",
-        "note": "同源UUID和文件名的官方600px原图，已逐图解码核验；来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "fe67aecbc5dfe584cdc520a4322768318562442851d1a73dcd239af573e0f8cb",
+        "pixelSha256": "ae563e56c577a620978ae0b6d44975dae8cc8230fe3432713ff222f72f1e0e0a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "fe67aecbc5dfe584cdc520a4322768318562442851d1a73dcd239af573e0f8cb",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -2336,12 +2345,21 @@
       "editionNote": "Apple Music同一发行ID；iTunes公开Lookup逐曲读取，音频元数据声明与返回数一致。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/85/39/8e853946-44ad-da9d-3eb0-ff0447bffa87/cover_KM0021680_1.jpg/100x100bb.jpg",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/85/39/8e853946-44ad-da9d-3eb0-ff0447bffa87/cover_KM0021680_1.jpg/600x600bb.jpg",
+        "w": 600,
+        "h": 600,
         "method": "iTunes Lookup同一版发行ID的原封面，已实际解码，无截图；仅浏览器临时缓存展示。",
         "source": "https://music.apple.com/us/album/%EA%BD%83-%EB%B0%94%EB%9E%8C-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EB%84%88-single/1811926759",
-        "title": "꽃, 바람 그리고 너"
+        "title": "꽃, 바람 그리고 너",
+        "sha256": "e6686e35800d12b3dc06896a967d5533a03ee30d474d0ac89c86e14c8a0fa2da",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e6686e35800d12b3dc06896a967d5533a03ee30d474d0ac89c86e14c8a0fa2da",
+          "verdict": "clear",
+          "reason": "相同 Apple Music 专辑ID和精确官方图片原始资产路径，仅尺寸不同；复用已实际目视清晰原图证据，并非猜测URL或重新请求。",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        },
+        "note": "同一Apple专辑ID及源图基础路径，使用已有真实高清图原始链接，未保存或重新请求。"
       },
       "routeId": "e3edc4eab3dc5e38c84f6"
     },

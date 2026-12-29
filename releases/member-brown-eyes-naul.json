@@ -255,11 +255,24 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/a6/8f/4ca68fcc-4b7c-fe02-c39f-d7ab6b6e8154/191953416212.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/a6/8f/4ca68fcc-4b7c-fe02-c39f-d7ab6b6e8154/191953416212.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/principle-of-my-soul/1792404191",
-        "w": 100,
-        "h": 100,
-        "title": "Principle Of My Soul"
+        "w": 632,
+        "h": 632,
+        "title": "Principle Of My Soul",
+        "sha256": "1770af6843d746831b178f770da277f813dbbd14832430035959e432cca2ce73",
+        "pixelSha256": "b603656541cb61a038921267d5d7b0e44660e630490749acada5cb10c46bd6d6",
+        "evidence": "https://music.apple.com/us/album/principle-of-my-soul/1792404191",
+        "sourceAlbumId": "1792404191",
+        "sourceAlbumTitle": "Principle Of My Soul",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "1770af6843d746831b178f770da277f813dbbd14832430035959e432cca2ce73",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "routeId": "ede06f93b97e645580bc7",
       "catalogCount": 10,

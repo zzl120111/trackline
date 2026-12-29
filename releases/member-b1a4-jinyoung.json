@@ -90,7 +90,16 @@
         "w": 600,
         "h": 592,
         "title": "IN THE WIND 日本仕様盤",
-        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "4fb0011682581c830fbbda22e210c6ca4b99c413c2904bacc8a2e019018026a9",
+        "pixelSha256": "bda3382feecd79fc3b0ee3a80856d9f99ad1b0e8a6538628a004f5181483bdd8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "4fb0011682581c830fbbda22e210c6ca4b99c413c2904bacc8a2e019018026a9",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -524,7 +533,24 @@
           "url": "https://music.apple.com/us/song/957233705",
           "routeId": "tecd11c4b7677cd06e99b"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/%EC%B9%A0%EC%A0%84%ED%8C%94%EA%B8%B0-%EA%B5%AC%ED%95%B4%EB%9D%BC-original-television-soundtrack-pt-1-single/957233691?uo=4",
+        "title": "칠전팔기 구해라 (Original Television Soundtrack), Pt.1 - Single",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/de/6a/1b/de6a1bbd-e286-fcd6-6d5c-74846b7a466a/2015191658341.jpg/600x600bb.jpg",
+        "sha256": "623280f9842f8dfe02aa975d2f295adcd9c9e426e1b48ddb48592b67e3a6b94c",
+        "w": 600,
+        "h": 600,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "多人物与服装编织纹理、标题边界清楚；相同Apple Music专辑ID、发行日、标题、全版曲数与实际重叠曲位一致，精确继承此前已审图片，不再获取。",
+          "sha256": "623280f9842f8dfe02aa975d2f295adcd9c9e426e1b48ddb48592b67e3a6b94c",
+          "checkedAt": "2026-12-29"
+        },
+        "note": "同源同版经核实实际原图及SHA复用，不计新原图目视审核。"
+      }
     }
   ],
   "routeHistory": []

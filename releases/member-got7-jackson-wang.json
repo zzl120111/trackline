@@ -1597,11 +1597,24 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/dd/df/01dddf29-789f-8a2d-bba2-1d0d0f34f510/199350398049.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/dd/df/01dddf29-789f-8a2d-bba2-1d0d0f34f510/199350398049.jpg/600x600bf-60.jpg",
         "source": "https://music.apple.com/us/album/magicman-2/1809248279?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "MAGICMAN 2"
+        "w": 600,
+        "h": 600,
+        "title": "MAGICMAN 2",
+        "sha256": "41321cb57027804c8edda4078a50cd6152af2a9646688b111a752529cfa15906",
+        "pixelSha256": "66fbde360912160a4748c5588a8693e3ffb3482cdd7cd7927f5a4049afa70c59",
+        "evidence": "https://music.apple.com/us/album/magicman-2/1809248279?uo=4",
+        "sourceAlbumId": "1809248279",
+        "sourceAlbumTitle": "MAGICMAN 2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "41321cb57027804c8edda4078a50cd6152af2a9646688b111a752529cfa15906",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "routeId": "e11be769e0723361bce5e",
       "catalogCount": 11,

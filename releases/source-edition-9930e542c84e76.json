@@ -153,7 +153,26 @@
           "routeId": "t2369dcae7232c2d231a5"
         }
       ],
-      "routeId": "ea5a1a033a0654a2ec8b1"
+      "routeId": "ea5a1a033a0654a2ec8b1",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e739c393e87d49b0c4427ea2",
+        "source": "https://open.spotify.com/album/232T6PgapFXcufLzzRJU8u",
+        "title": "4colors",
+        "w": 640,
+        "h": 640,
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "8818298f1710696f824764ee428b9513034be02ea5d3f3bd61af1d26121a1168",
+        "pixelSha256": "585d695126339c7b6e425efe142316ee16de90d72e1856c49c0a360b50ed077c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8818298f1710696f824764ee428b9513034be02ea5d3f3bd61af1d26121a1168",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。"
+      }
     }
   ],
   "routeHistory": []

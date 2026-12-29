@@ -63,12 +63,26 @@
       "routeId": "e86e0e6eb69569750631e",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025545c6ac0c2b24cda7b6ad50",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735545c6ac0c2b24cda7b6ad50",
         "source": "https://open.spotify.com/album/7e6TOKG4POoaQikpefQwbC",
         "title": "[+ +]",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "w": 640,
+        "h": 640,
+        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。",
+        "sha256": "94e436283e8d54cdeb10092921996eb0be7fd522425a01717a63868de136d587",
+        "pixelSha256": "8a57dc2518b07e2a776f501b96aa7845ca092500ac1d62ea43fde1b2d1ef6387",
+        "evidence": "https://open.spotify.com/album/7e6TOKG4POoaQikpefQwbC",
+        "sourceAlbumId": "7e6TOKG4POoaQikpefQwbC",
+        "sourceAlbumTitle": "[+ +]",
+        "sourceAlbumTrackCount": 6,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整原图及原生1:1像素局部实际目视，纹理细节、轮廓或文字清晰。",
+          "sha256": "94e436283e8d54cdeb10092921996eb0be7fd522425a01717a63868de136d587",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Spotify官方同一发行页原图，同图案原生高清版本；非新封面、未永久复制。"
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/7e6TOKG4POoaQikpefQwbC",

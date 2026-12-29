@@ -357,7 +357,17 @@
         "w": 600,
         "h": 600,
         "title": "He's Story Vol.2 'Cry'",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "6688f944aa2f410ed18801988fd116289ef27900bb4ae4d304331842315f2f34",
+        "pixelSha256": "e6bbee0a356f98a7c54f9b1b478080f28989f21929cff88c696986a67c7a02ef",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "6688f944aa2f410ed18801988fd116289ef27900bb4ae4d304331842315f2f34",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 10,
       "catalogCountSource": "https://music.apple.com/us/album/hes-story-vol-2-cry/1861228585?uo=4"

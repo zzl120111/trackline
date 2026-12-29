@@ -50,7 +50,16 @@
         "w": 600,
         "h": 600,
         "title": "Nativity - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "6b719a7db2e81b11baf39d8938b1b1dfd48f54b465bec075740dc7cb63addc0d",
+        "pixelSha256": "6a21e6eef26d2076a31708ca29bdc1f45fcd62f1d9474ee297ed5737f2f1206f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6b719a7db2e81b11baf39d8938b1b1dfd48f54b465bec075740dc7cb63addc0d",
+          "verdict": "clear",
+          "reason": "600银色标题和网纹背景线条、群像服饰可辨",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -106,7 +115,19 @@
         "h": 600,
         "title": "Leap For Detonation - Single",
         "note": "准确发行源原始封面，实际下载及解码验证；浏览器缓存。",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。",
+        "sha256": "86b6bc305e41fb48bf777d81f78c0538d299afd19c649416f9a1f3024fbfc030",
+        "pixelSha256": "6646e4a4505a7171e938729cb3af5aa708049e5d88e8479b1de14ad4bf7dbffe",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "86b6bc305e41fb48bf777d81f78c0538d299afd19c649416f9a1f3024fbfc030",
+          "verdict": "unclear",
+          "reason": "600老版群像脸部严重过曝模糊，字形边界也有软糊",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "routeId": "e257b2fe33b0282615148"
     },
@@ -335,7 +356,17 @@
         "w": 600,
         "h": 600,
         "title": "Lovability",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "6cbfa42343b59af4f26b3fd9a70e810887d6f7fb1737ae29000da3252d0380a7",
+        "pixelSha256": "e0088d716dd36cf77cd6fd4360c7f61c6bae39355023ee784bf4e16bd65b98f6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
+          "sha256": "6cbfa42343b59af4f26b3fd9a70e810887d6f7fb1737ae29000da3252d0380a7",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -399,7 +430,16 @@
         "w": 600,
         "h": 600,
         "title": "Exciting - EP",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "62ba5d2ebce42e2824968b6833280e16bf7e7c5fc03d73ed0b29daa528473078",
+        "pixelSha256": "86fce252b30941a135721c0f52b9bb4f391bf688eac9299d15b73c818d88a7ae",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "62ba5d2ebce42e2824968b6833280e16bf7e7c5fc03d73ed0b29daa528473078",
+          "verdict": "clear",
+          "reason": "600手写黑色字样、发丝及彩色条纹边线明晰",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -506,7 +546,16 @@
         "source": "https://music.apple.com/us/album/the-kick-original-motion-picture-soundtrack-ep/1648303380?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "f5ba4006dd2555dbf5a826a553a88de640b4733446a9938087940496062d277c",
+        "pixelSha256": "ec9e390313ef42856f5cabd1e5b8e9e7e8b3b0acde54d18c1742db9c7494b551",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f5ba4006dd2555dbf5a826a553a88de640b4733446a9938087940496062d277c",
+          "verdict": "clear",
+          "reason": "立体标题棱边和人物服装线条清楚。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e8f49a6d03a776678abbe"
     },
@@ -596,7 +645,16 @@
         "source": "https://music.apple.com/us/album/daily-daily-ep/1642520148?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "04cfe81912944f98dd3eedbed42e3b4629a42ff5615fd5f81c13b1d898781e14",
+        "pixelSha256": "9cce8c333f2dcdf1486c4a4853623f6a0860c585b3f87d2098a16ab1493b98bc",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "04cfe81912944f98dd3eedbed42e3b4629a42ff5615fd5f81c13b1d898781e14",
+          "verdict": "clear",
+          "reason": "600灰色标志细字及上下衣服轮廓、颜色边缘清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -880,7 +938,16 @@
         "w": 600,
         "h": 600,
         "title": "PHOENIX - EP",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。",
+        "sha256": "2e9f412518fdaafb9afff65265ea4bf00d6965654b047b38aaf96b4c7d7d7b24",
+        "pixelSha256": "16217184512f99345bc0265ee91b6a36c3b6f90fd6e67002a33d3910bc790b16",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2e9f412518fdaafb9afff65265ea4bf00d6965654b047b38aaf96b4c7d7d7b24",
+          "verdict": "clear",
+          "reason": "600银色花纹和烟雾图样边界清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -955,7 +1022,16 @@
         "w": 600,
         "h": 600,
         "title": "PHOENIX - Single",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
+        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。",
+        "sha256": "e42962e15aada6260f7cd99eee1bd5b4e6faa6a15592c8ad7075a9021b0c58aa",
+        "pixelSha256": "230dac5b0aaab49745248bc9291e0362d842d06610813562860b90ff66c21a16",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e42962e15aada6260f7cd99eee1bd5b4e6faa6a15592c8ad7075a9021b0c58aa",
+          "verdict": "clear",
+          "reason": "600多格黑白人像眉眼发丝及银标志边线可辨",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -1113,7 +1189,16 @@
         "source": "https://music.apple.com/us/album/illusion-ep/1642515016?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "c268f20e4f7fd1cacb9b8a6440e6b15f69e45800eeb82088e85c54be5ff1f117",
+        "pixelSha256": "ba4b3c02f7add96f43230e2225bd9e2a0987c48e703450fbc65fb6a49d43d20d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c268f20e4f7fd1cacb9b8a6440e6b15f69e45800eeb82088e85c54be5ff1f117",
+          "verdict": "clear",
+          "reason": "鞋带、金属栏杆与人物衣料边界可辨。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -1179,7 +1264,16 @@
         "source": "https://music.apple.com/us/album/illusion-japanese-version-single/1642523329?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "57a2eae6abd8eccc9bb707f4d7555802b43ccd6a9b1a79fc4b145dc6c5e372f5",
+        "pixelSha256": "409e49d52920a91b259fa178730c1cc4e7e103ce54d58af7e98952879456f96a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "57a2eae6abd8eccc9bb707f4d7555802b43ccd6a9b1a79fc4b145dc6c5e372f5",
+          "verdict": "clear",
+          "reason": "600多色人像格图的发丝、织纹和黑色字边清楚",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e5ac2f033a374660e573e"
     },
@@ -1266,7 +1360,16 @@
         "w": 600,
         "h": 600,
         "title": "FIRST HOMME - EP",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "957422fb5c311674d4bc60d9cafe2dfbbd2a99d933e996f9a0291f3376f81eec",
+        "pixelSha256": "fb762d4618243b77bd58432d72137dca3a7cd0d7e03ed7c420b17bb8f0e4d41e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "957422fb5c311674d4bc60d9cafe2dfbbd2a99d933e996f9a0291f3376f81eec",
+          "verdict": "clear",
+          "reason": "人物衣物细花纹和金属物体边缘清楚。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       }
     },
     {
@@ -2999,7 +3102,16 @@
         "title": "Watch Out !! ~熱愛注意報~ (Type-C)",
         "w": 600,
         "h": 600,
-        "note": "同版次Apple原封面，实际解码尺寸；图源引用，尚未查得更清晰Spotify同版图。"
+        "note": "同版次Apple原封面，实际解码尺寸；图源引用，尚未查得更清晰Spotify同版图。",
+        "sha256": "0e8a5012e7d198ca455846fd6392cd1a7e6ec74be9b4967d64f7c6f6c10ea5d7",
+        "pixelSha256": "1b311ef0935da1da783228c0e2096a549de79858f35af201c2e90a6ffec1fcbe",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0e8a5012e7d198ca455846fd6392cd1a7e6ec74be9b4967d64f7c6f6c10ea5d7",
+          "verdict": "clear",
+          "reason": "人物发丝和衣领边缘清楚。",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        }
       },
       "routeId": "e0055d380ad0a9a7c0158"
     },

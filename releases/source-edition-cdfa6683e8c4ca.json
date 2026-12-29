@@ -67,7 +67,25 @@
         }
       ],
       "coverNote": "完整母版音轨已核，原封面待确认。",
-      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal"
+      "dateEvidence": "Spotify connector ordered collection; source archive date preserved when connector did not publish date; no physical disc claim; digital ordinal",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5eJ58cjTjSRGxOPtVeke2Z",
+        "url": "https://i.scdn.co/image/ab67616d0000b27374216535ac1fbf75fcc2fdb7",
+        "w": 640,
+        "h": 640,
+        "title": "Hola Hola",
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "sha256": "abbda865f82aa9d8a4726de6cd90739f639eb7da5b35ddc321187cc3d6599d00",
+        "pixelSha256": "8e322f2711d497264a3bfa6e91c309ba7362cdac99ed88e25ab4cee2ea86cb20",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "sha256": "abbda865f82aa9d8a4726de6cd90739f639eb7da5b35ddc321187cc3d6599d00",
+          "checkedAt": "2026-12-30"
+        }
+      }
     }
   ],
   "routeHistory": []

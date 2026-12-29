@@ -1124,7 +1124,16 @@
         "w": 600,
         "h": 600,
         "title": "今日から私たちは ~GFRIEND 1st BEST~",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "dd13245a66562d7f35c804912d3b497c7145a26253615562c45697f615693687",
+        "pixelSha256": "ad57c2048750527b6cd5703831c4e5892012c9377e7a6249872f207b9e4b1db0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "dd13245a66562d7f35c804912d3b497c7145a26253615562c45697f615693687",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -1401,7 +1410,16 @@
         "w": 640,
         "h": 640,
         "title": "Whats wrong with secretary kim OST Part.3",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "c1ec033a6773285703d2b1618cc87828d61072b1100aab39abbac4ecbd5d2b41",
+        "pixelSha256": "cb52bd8dc6a901903c6ab34ef6043abdb108d604133170e346bc159ee2e121a6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "c1ec033a6773285703d2b1618cc87828d61072b1100aab39abbac4ecbd5d2b41",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -1714,11 +1732,24 @@
       "routeId": "ee4f870cfe3b8e5ffa79b",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/02/8c/f4028c8b-35fc-1b43-f80e-61cb0f5dcbe1/8804775120398_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/02/8c/f4028c8b-35fc-1b43-f80e-61cb0f5dcbe1/8804775120398_Cover.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/time-for-us/1754045428?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Time for us"
+        "w": 632,
+        "h": 632,
+        "title": "Time for us",
+        "sha256": "c601bbd7eee9f1bae0b821ef402919ab921b21ab01e9e64fe4ae7c389bcd3e3e",
+        "pixelSha256": "f2039a1943c5bcec75e468cb0e8ac9afb3ec241dd998da7864b58e9c565b3457",
+        "evidence": "https://music.apple.com/us/album/time-for-us/1754045428?uo=4",
+        "sourceAlbumId": "1754045428",
+        "sourceAlbumTitle": "Time for us",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "同一Apple发行ID及原始静态Music artwork资产，官方实际大尺寸资源；完整图及原生1:1像素局部目视，细节清楚。",
+          "sha256": "c601bbd7eee9f1bae0b821ef402919ab921b21ab01e9e64fe4ae7c389bcd3e3e",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "Apple Music官方同一精确发行ID，源页实际静态原图尺寸链接，原图资产路径相同，仅提高真实清晰度，不算新封面设计，不永久复制。"
       },
       "catalogCount": 13,
       "catalogCountSource": "https://music.apple.com/us/album/time-for-us/1754045428?uo=4"
@@ -1987,7 +2018,16 @@
         "w": 640,
         "h": 640,
         "title": "Just One Bite 2",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "672b85fa7718c95ce82bdace660d92ab9946db04b5242909d39e52c51db2c1ab",
+        "pixelSha256": "bb44d4d41a183c8680a57d6964397f3bca8fe0e8360b6712ec9ed597190eba5e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "672b85fa7718c95ce82bdace660d92ab9946db04b5242909d39e52c51db2c1ab",
+          "checkedAt": "2026-12-30"
+        }
       },
       "rights": {
         "name": "℗ 2019 PLAYLIST under licence to Genie Music Corporation",
@@ -2552,7 +2592,16 @@
         "source": "https://music.apple.com/us/album/%ED%88%AC%EC%9C%A0%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-sugar-man3-episode-10-ep/1649550070?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "34888846a1ac991c56b0189e4e05edb298b6d5bd741108382efc77fd609795e5",
+        "pixelSha256": "49d95e6988d756e790625bae59bb126fabfa4bf40638632fdc970af3ef9cc4d0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "34888846a1ac991c56b0189e4e05edb298b6d5bd741108382efc77fd609795e5",
+          "checkedAt": "2026-12-30"
+        }
       },
       "routeId": "e7bdbb4441f18a74efb12",
       "tracks": [
@@ -3154,7 +3203,16 @@
         "w": 640,
         "h": 640,
         "title": "Season of Memories",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "8d87fcd83027b298bfba4d542a0da40cdc36c94a70b534c6b31e4dd9ba7d459a",
+        "pixelSha256": "ee0c1f877aaa12d982f4e4b7eb7d75c7d13b13f22245d8e0b23abbde511b0bea",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "8d87fcd83027b298bfba4d542a0da40cdc36c94a70b534c6b31e4dd9ba7d459a",
+          "checkedAt": "2026-12-30"
+        }
       },
       "rights": {
         "name": "℗ 2025 SOURCE MUSIC",
@@ -3203,7 +3261,16 @@
         "w": 640,
         "h": 640,
         "title": "Season of Memories (Special Album)",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "0acda97dfec526207d5a061ac07322fa6e8538576cadb15eec8ebe7aee554c2a",
+        "pixelSha256": "73debf92a227cb2eae2afe38cbb22768784c01d079d444ba90b09c845540546b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "0acda97dfec526207d5a061ac07322fa6e8538576cadb15eec8ebe7aee554c2a",
+          "checkedAt": "2026-12-30"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/3RKQHq3qRjvC1haI9WxOKM"

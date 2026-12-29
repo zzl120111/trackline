@@ -58,8 +58,16 @@
         "w": 600,
         "h": 600,
         "title": "Unpretty Rapstar 3 First Show - EP",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "fee9def9fd0b4d23baea7985aa81b65d21d5c3a02717a8bad12f43dd50a27979"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "fee9def9fd0b4d23baea7985aa81b65d21d5c3a02717a8bad12f43dd50a27979",
+        "pixelSha256": "a493e5311e3c84fc7ab19c6cb11d75517690c2e987c8f94e0002fa3b1a085a1c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "fee9def9fd0b4d23baea7985aa81b65d21d5c3a02717a8bad12f43dd50a27979",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

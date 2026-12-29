@@ -50,8 +50,16 @@
         "w": 600,
         "h": 600,
         "title": "My MusicTeacher, Mingalabar - Single",
-        "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "c73ca31bf5364f49ff548a95aaed536a719423033295c6bedb3c391d72b6c03a"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "c73ca31bf5364f49ff548a95aaed536a719423033295c6bedb3c391d72b6c03a",
+        "pixelSha256": "b9608f29e642af99f5ef6cc18863ef250a55cbb5da8132a88fa4576568eee32c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "c73ca31bf5364f49ff548a95aaed536a719423033295c6bedb3c391d72b6c03a",
+          "checkedAt": "2026-12-30"
+        }
       }
     }
   ],

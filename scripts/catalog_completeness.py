@@ -89,7 +89,7 @@ def build(root,cover_valid,photo_counts,scope):
   if key in catalogs:catalog_by_id[i]=key
  def is_audio(r):return not r.get('identityExcluded') and not r.get('identityPending') and r.get('videoOnly') is not True and r.get('type')!='video-only'
  def cov(keys,people):
-  c=collections.Counter();rec={};assets=set();explicit=set();sha_alias={};clear_assets=set();unclear_assets=set();cover_cache={};renditions=set();clear_renditions=set();unclear_renditions=set();all_photo_sha=set();clear_photo_sha=set();original_clear_sha=set();rendition_clear_sha=set();unclear_photo_sha=set()
+  c=collections.Counter();hd_deficits=[];rec={};assets=set();explicit=set();sha_alias={};clear_assets=set();unclear_assets=set();cover_cache={};renditions=set();clear_renditions=set();unclear_renditions=set();all_photo_sha=set();clear_photo_sha=set();original_clear_sha=set();rendition_clear_sha=set();unclear_photo_sha=set()
   # Map true identical decoded asset bytes to canonical ID, in addition to provider size normalization.
   def asset(cover):
    k=image_id(cover);sha=cover.get('sha256') or cover.get('localSha256')
@@ -208,7 +208,7 @@ def build(root,cover_valid,photo_counts,scope):
        if ph.get('strictHd') is not False and ph.get('sourceOriginalFullFrame') is not False and ph.get('contextOnly') is not True and min(ph.get('localW',0),ph.get('localH',0))>=500:hd_photos.add(h)
      elif q.get('verdict')=='unclear' or ph.get('qualityExclusionReason','').startswith('同一原像素SHA'):unclear_photos.add(h)
    clear_photo_sha.update(clear_photos);original_clear_sha.update(original_clear);rendition_clear_sha.update(rendition_clear);unclear_photo_sha.update(unclear_photos);c['photoClearRenditionOnlyAssociations']+=len(rendition_clear-original_clear-unclear_photos);c['photoClearVerifiedAssociations']+=len(clear_photos-unclear_photos);c['photoUnclearVerifiedAssociations']+=len(unclear_photos);
-   c['photoClearPortraitCropAssociations']+=len(clear_crops-unclear_photos);hc=len(hd_photos-unclear_photos);c['photoHDAtLeastOne']+=hc>=1;c['photoHDAtLeastTwo']+=hc>=2;c['photoHDAtLeastFive']+=hc>=5;c['photoHDAtLeastFifteen']+=hc>=15;c['photoVisibleAssociations']+=len(eligible-unclear_photos)
+   c['photoClearPortraitCropAssociations']+=len(clear_crops-unclear_photos);hc=len(hd_photos-unclear_photos);c['photoHDAtLeastOne']+=hc>=1;c['photoHDAtLeastTwo']+=hc>=2;c['photoHDAtLeastFive']+=hc>=5;c['photoHDAtLeastEleven']+=hc>=11;c['photoHDAtLeastFifteen']+=hc>=15;c['photoHDQuotaDeficit']+=max(0,11-hc);hd_deficits.append(max(0,11-hc));c['photoVisibleAssociations']+=len(eligible-unclear_photos)
    if any(is_audio(r) for r in catalogs.get(catalog_by_id.get(i),{}).get('releases',[])):c['profilesWithAudio']+=1
    p=root/'artists'/f'{i}.html';s=p.read_text() if p.exists() else ''
    if i.startswith('member-'):
@@ -243,6 +243,8 @@ def build(root,cover_valid,photo_counts,scope):
      c['rootGroupEmblemKnown']+=bool(marks)
      c['rootGroupEmblemVector']+=any(vector(im) for v in marks for im in v.get('images',[]))
      c['rootGroupEmblemOfficialNativeVector']+=any(vector(im) and im.get('officialNativeVector') is True and https(im.get('officialNativeSource')) for v in marks for im in v.get('images',[]))
+     c['rootGroupEmblemOfficialNativeSvg']+=any(vector(im) and im.get('officialNativeVector') is True and https(im.get('officialNativeSource')) and im.get('officialNativeVectorFormat')!='PDF-path-conversion' for v in marks for im in v.get('images',[]))
+     c['rootGroupEmblemOfficialNativePdf']+=any(vector(im) and im.get('officialNativeVector') is True and https(im.get('officialNativeSource')) and im.get('officialNativeVectorFormat')=='PDF-path-conversion' for v in marks for im in v.get('images',[]))
     elif not is_solo:c['rootGroupClassificationUnknown']+=1
 
     for name,rx in [('rootFandom',r'粉丝名|粉丝昵称'),('rootLightstick',r'应援棒名称|应援棒名字|应援棒寓意'),('rootEmblem',r'团标|团徽|官方标志')]:
@@ -257,7 +259,7 @@ def build(root,cover_valid,photo_counts,scope):
     if any(isinstance(ph,dict) and ph.get('localPath') and ph.get('license') and (root/ph['localPath']).is_file() for v in pi.get('lightsticks',[]) for ph in v.get('photos',[])):c['rootLightstickImage']+=1
     if any(isinstance(ph,dict) and ph.get('localPath') and ph.get('license') and (root/ph['localPath']).is_file() for v in pi.get('logos',[]) for ph in v.get('images',[])):c['rootEmblemImage']+=1
 
-  c['photoClarityUnknownAssociations']=max(0,c['photoAssociations']-c['photoClearVerifiedAssociations']-c['photoUnclearVerifiedAssociations']);c['photoUniqueEligibleSHA']=len(all_photo_sha);c['photoUniqueClearVerified']=len(clear_photo_sha-unclear_photo_sha);c['photoUniqueClearOriginal']=len(original_clear_sha-unclear_photo_sha);c['photoUniqueClearRenditionOnly']=len(rendition_clear_sha-original_clear_sha-unclear_photo_sha);c['photoUniqueUnclear']=len(unclear_photo_sha);c['photoUniqueUnknown']=len(all_photo_sha-(clear_photo_sha|unclear_photo_sha))
+  c['photoHDQuota98MinMissing']=sum(sorted(hd_deficits)[:(98*len(hd_deficits)+99)//100]);c['photoClarityUnknownAssociations']=max(0,c['photoAssociations']-c['photoClearVerifiedAssociations']-c['photoUnclearVerifiedAssociations']);c['photoUniqueEligibleSHA']=len(all_photo_sha);c['photoUniqueClearVerified']=len(clear_photo_sha-unclear_photo_sha);c['photoUniqueClearOriginal']=len(original_clear_sha-unclear_photo_sha);c['photoUniqueClearRenditionOnly']=len(rendition_clear_sha-original_clear_sha-unclear_photo_sha);c['photoUniqueUnclear']=len(unclear_photo_sha);c['photoUniqueUnknown']=len(all_photo_sha-(clear_photo_sha|unclear_photo_sha))
   return dict(c)
  allkeys=set(catalogs)
  result={'schema':'trackline-completeness.v1','global':cov(sorted(allkeys),profiles)}

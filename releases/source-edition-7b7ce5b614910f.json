@@ -588,7 +588,24 @@
         }
       ],
       "sourceMotherEdition": true,
-      "routeId": "ef069d0c482eb19db0b6b"
+      "routeId": "ef069d0c482eb19db0b6b",
+      "cover": {
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27361b9c0f412a5736e12264361",
+        "source": "https://open.spotify.com/album/3B49SidQaDBPIvH0PfrsIW",
+        "w": 640,
+        "h": 640,
+        "note": "同版同源（Spotify专辑ID、发行日、真实目录数量一致）精确复用已审核高清原封面；不是新一次视觉审核。",
+        "title": "BREWING LOVE (Original Soundtrack)",
+        "sha256": "d3184246606e57b881bace16f71faa81aed50f5e72df751e81b495e410344769",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d3184246606e57b881bace16f71faa81aed50f5e72df751e81b495e410344769",
+          "verdict": "clear",
+          "reason": "相同 Spotify 专辑 ID、发行日及期望曲位数；重叠曲位标题一致。沿用其他已核同版视图唯一原生高清封面SHA、目视证据和精确官方图片URL，未重复请求。",
+          "checkedAt": "2026-12-29T05:13:00+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

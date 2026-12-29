@@ -106,7 +106,16 @@
         "h": 600,
         "title": "Coffee House 감독판 (Original Television Soundtrack)",
         "sha256": "384c49da8846cba5f1fd11e8fb870114ec186eff56fb3daf37de77fa44ad7c06",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "pixelSha256": "0745d15d8034c5930aa9f408f7817708a1cd6bf0699b03d724b28706d6c75003",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "384c49da8846cba5f1fd11e8fb870114ec186eff56fb3daf37de77fa44ad7c06",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       }
     }
   ],

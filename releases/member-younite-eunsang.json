@@ -385,7 +385,19 @@
         "w": 600,
         "h": 600,
         "title": "Beautiful Sunshine",
-        "note": "此既有精确发行暂未发现已核实更清晰的其他平台原图；Apple 同源更大原图实际解码，旧图100×100；封面一致性MAE 5.57，细节差异残差8.82。保留来源，不永久复制。"
+        "note": "此既有精确发行暂未发现已核实更清晰的其他平台原图；Apple 同源更大原图实际解码，旧图100×100；封面一致性MAE 5.57，细节差异残差8.82。保留来源，不永久复制。",
+        "sha256": "65c97e63c0510891844cec2ada05e47a6a16033bcf4f7b27e0b30f1aca39a383",
+        "pixelSha256": "0bb843d133489b90755e5ccdbb223d037588ce6a507ef5566c39d39f5ca30d26",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "65c97e63c0510891844cec2ada05e47a6a16033bcf4f7b27e0b30f1aca39a383",
+          "verdict": "unclear",
+          "reason": "600暖色人物泛白柔焦，细节不足",
+          "checkedAt": "2026-12-30T02:57:32+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1583914812",

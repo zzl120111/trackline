@@ -162,7 +162,19 @@
         "title": "SS501 (Single) 2집",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "3412dfdcf8fea889e3b0355c35fc86f24c920e67cd7db1b25d5fdb87ace6a9b8",
+        "pixelSha256": "46d6eca105b47de4b4e4d66bbc37e28f198b0c72fab450e383ed2911c08198a6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3412dfdcf8fea889e3b0355c35fc86f24c920e67cd7db1b25d5fdb87ace6a9b8",
+          "verdict": "unclear",
+          "reason": "人脸及衣物边缘呈明显低分辨率阶梯与块状像素。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/5r0EVa4QA5EHKSzFQLwFeq",
@@ -1691,7 +1703,17 @@
         "w": 600,
         "h": 600,
         "title": "2008 SBS Hope TV24 'Hold hands' (Original Soundtrack)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "98c4c5ac5ec99dcd2eb58a829f98f9afb6316b1badad8ecddf59992a6c5c0f71",
+        "pixelSha256": "f16ee61c1fc842a08f4f34bc4ec5b6f51b549d8d64953534554cc1290ff2c066",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "98c4c5ac5ec99dcd2eb58a829f98f9afb6316b1badad8ecddf59992a6c5c0f71",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "routeId": "eb423151b54180b4f357e",
       "tracks": [
@@ -2348,7 +2370,16 @@
         "title": "U R Man (Remix Edition)",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "0e0853858e961aaf4f256557118ba25c15582c245861725b2edb7982ae563283",
+        "pixelSha256": "9c1548cc76e3cd861081f543ddd6b3aca78ae7d89e21e8d3e9793efda6cc9a9f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0e0853858e961aaf4f256557118ba25c15582c245861725b2edb7982ae563283",
+          "verdict": "clear",
+          "reason": "黑色字体轮廓与灰色同心圆细线清楚。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/4dx3zqc1Mv5qKkNJdaLNYb",
@@ -2576,7 +2607,19 @@
         "title": "We Can Fly",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "1caa8a2407b7f4b747533152be5f899d29932eb24c7c9925872f412aa4b56435",
+        "pixelSha256": "fd0c6772018a716ce4d1ce92cee5af689b27134b9f9657456822578a04d5d26d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1caa8a2407b7f4b747533152be5f899d29932eb24c7c9925872f412aa4b56435",
+          "verdict": "unclear",
+          "reason": "人物与衣物边缘低分辨率方块、模糊明显。",
+          "checkedAt": "2026-12-30T01:52:29+08:00"
+        },
+        "qualityExcluded": true,
+        "strictHd": false,
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
       }
     },
     {

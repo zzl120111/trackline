@@ -773,7 +773,17 @@
         "w": 600,
         "h": 600,
         "title": "First Island (Live Album)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "5370abf457873ffbad0d449b45914d1da4ccf25d762b660931ebf92f83900db3",
+        "pixelSha256": "e2ad6e63f29a5fc01d9afaa12ffe32c26b1221e9d42bc0aeae3b505756ca1940",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
+          "sha256": "5370abf457873ffbad0d449b45914d1da4ccf25d762b660931ebf92f83900db3",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -1154,7 +1164,16 @@
         "w": 600,
         "h": 600,
         "title": "Cross & Change",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "2baa2f4813246c68152c22d147839d30d32f756711d2b3af12e38099f4aa88a1",
+        "pixelSha256": "ca1c1eaf68e332f6aa3cfbca92ec65ffc098a97e37fe294696edaae3ab261c16",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "2baa2f4813246c68152c22d147839d30d32f756711d2b3af12e38099f4aa88a1",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -1519,7 +1538,17 @@
         "w": 600,
         "h": 600,
         "title": "Japan Special Album Vol.1",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "8a24d681e8236257cb77b2f237bd387164385ae284a5fe958bc2c53e49a723a4",
+        "pixelSha256": "e1553a588bff6429d47888386dcc3dd9f5f35f60a70df2672edfece5d9e7af81",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
+          "sha256": "8a24d681e8236257cb77b2f237bd387164385ae284a5fe958bc2c53e49a723a4",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -2429,12 +2458,25 @@
       ],
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027bf070e81e66aeb895b7dfef",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737bf070e81e66aeb895b7dfef",
         "title": "Heartstrings OST Part.4",
         "source": "https://open.spotify.com/album/2clKcjNdhXUBJnitqiYoz6",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        "w": 640,
+        "h": 640,
+        "note": "Spotify官方同一发行页原图，同图案原生高清版本；非新封面、未永久复制。",
+        "sha256": "53bef6e89a015abde1a3579fb596d7387bd9df5c1ba66e4c2d2bbb7eb67a1112",
+        "pixelSha256": "45d21907156853ab226cb2c6adaa7076f3b706447713e8b7156d9832ab43fc5e",
+        "evidence": "https://open.spotify.com/album/2clKcjNdhXUBJnitqiYoz6",
+        "sourceAlbumId": "2clKcjNdhXUBJnitqiYoz6",
+        "sourceAlbumTitle": "Heartstrings OST Part.4",
+        "sourceAlbumTrackCount": 2,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整原图及原生1:1像素局部实际目视，纹理细节、轮廓或文字清晰。",
+          "sha256": "53bef6e89a015abde1a3579fb596d7387bd9df5c1ba66e4c2d2bbb7eb67a1112",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -3311,7 +3353,16 @@
         "w": 600,
         "h": 600,
         "title": "FIVE TREASURE BOX",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "e4af4bc9ddcb0320021ad4837b98d5534c4e93b247281732ebddd8a663141f90",
+        "pixelSha256": "7ece60f8cdd21ce81ae5e3e594b4c5e0496dd09129691b8c4654dd2e38cdddf7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "e4af4bc9ddcb0320021ad4837b98d5534c4e93b247281732ebddd8a663141f90",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -3708,7 +3759,16 @@
         "w": 600,
         "h": 600,
         "title": "Live-2013 Fmt -Primadonna-",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
+        "sha256": "e9bea8eb61e48448ac7f131701774895d81b8f9bd7ca12d3f6d564545965761a",
+        "pixelSha256": "7b0adef4faa00a2f6cb70605e6a1f3abd5c9f617aecf8f580ec31b81a12ec8d9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "完整封面与原生等比1:1像素中心及上部局部目视核验，文字/设计轮廓或人物细节清楚，未见人为放大低清。",
+          "sha256": "e9bea8eb61e48448ac7f131701774895d81b8f9bd7ca12d3f6d564545965761a",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -4651,7 +4711,16 @@
         "w": 600,
         "h": 600,
         "title": "FTISLAND JAPAN BEST'ALL ABOUT'",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "8a6b167ad046db9c924c1b7e38cc0c2cc329970cf9e02755ff8c92200659d6e5",
+        "pixelSha256": "9c5263e0c94b92efa0cc02ce23937d5f2f44efa89e44cb6a5df62929c4128dea",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "8a6b167ad046db9c924c1b7e38cc0c2cc329970cf9e02755ff8c92200659d6e5",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -7691,7 +7760,16 @@
         "w": 600,
         "h": 600,
         "title": "FTISLAND 6TH MINI ALBUM [WHAT IF]",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "a7584b1b2d3303c802d79073739589bb1f6af3194d643b21ba32126bd0d72bf3",
+        "pixelSha256": "a28b5441c2e3e685e92154705abb27fcf883d54f59899debed608b6ee0399da6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "a7584b1b2d3303c802d79073739589bb1f6af3194d643b21ba32126bd0d72bf3",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -8933,7 +9011,16 @@
         "w": 600,
         "h": 600,
         "title": "Live 2019 FNC Kingdom -Winter Forest Camp-",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "c2a80bc922e4ad39995b8935f26404adecf15792a8a274c6e474255303d82bfc",
+        "pixelSha256": "03eb0645d56351e862e0cac8907f8349db6b600e39653e0b4df21c6f0d818b8b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "c2a80bc922e4ad39995b8935f26404adecf15792a8a274c6e474255303d82bfc",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -9142,7 +9229,16 @@
         "w": 600,
         "h": 600,
         "title": "Live-2011 Special Event -FIVE TREASURE ISLAND-",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "fdf5b584149ab84fe0d2cab380d8a09156351584b091155ffff1302cae819a97",
+        "pixelSha256": "7ee279f7e5d1613a2bcaa01878682f4fe0c0c5f75096f635c35c5c389d37459a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "fdf5b584149ab84fe0d2cab380d8a09156351584b091155ffff1302cae819a97",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -9643,7 +9739,16 @@
         "w": 600,
         "h": 600,
         "title": "Live-2015 Fmt -Romantic School-",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "c21b585aa8189b57675db1db835b27db443419fbafe60a96d1580abd7e82aaca",
+        "pixelSha256": "fc901f54d138b4266a0aded8910ff76aaa1a7a96b69a28e1a04d9b60227c06ef",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "c21b585aa8189b57675db1db835b27db443419fbafe60a96d1580abd7e82aaca",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {
@@ -11204,7 +11309,17 @@
         "title": "F-R-I-E-N-DS",
         "w": 640,
         "h": 640,
-        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。"
+        "method": "Spotify 官方发行页面完整同版曲位及曲目ID、原封面元数据，实际解码；只合规引用。",
+        "sha256": "a793d8fb207476feb989395dccbb7626372b5163efa27d2559c9dc22521ee4e9",
+        "pixelSha256": "601ab151233da1a6ad07e34c5371e542f7e66841bcc7bbc8a293a3ab35f14467",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "a793d8fb207476feb989395dccbb7626372b5163efa27d2559c9dc22521ee4e9",
+          "checkedAt": "2026-12-30"
+        },
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。"
       }
     },
     {
@@ -11564,7 +11679,16 @@
         "w": 600,
         "h": 600,
         "title": "Serious",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "d4f6bccd6114a419daa83e9d7d026876d2dc026c78145ed8028958ecdad45a47",
+        "pixelSha256": "31cd75de668ec134dcc1a035a08022a6120bb4bd095551e0416419cf0cb52949",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "d4f6bccd6114a419daa83e9d7d026876d2dc026c78145ed8028958ecdad45a47",
+          "checkedAt": "2026-12-30"
+        }
       }
     },
     {

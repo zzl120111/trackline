@@ -470,6 +470,24 @@
           }
         ],
         "note": "既存完整母版同平台发行ID、日期、母版曲数一致，并逐本档曲位实际个别曲ID一致；本轮规范化来源，保留原链接证据。不冒称新抓取。"
+      },
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/love-drive-single/1653101761",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2a/49/2f/2a492f67-cc86-e8e9-a457-0e797229dbbf/cover_KAL000115_1.jpg/632x632bb.webp",
+        "title": "Love Drive - Single",
+        "w": 632,
+        "h": 632,
+        "sha256": "bf21b76ef68b4bcb81bf77174520ca829efc3cc7b5c6c28989981490c4b7c519",
+        "pixelSha256": "9d29a7dd0253b82907ed4a4170b868b3c000489898481fe537dabf5e12b4d9c7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。",
+          "sha256": "bf21b76ef68b4bcb81bf77174520ca829efc3cc7b5c6c28989981490c4b7c519",
+          "checkedAt": "2026-12-30T02:39:28.668928+08:00"
+        },
+        "note": "官方专辑页面精确匹配标题、发行日、曲数和专辑ID；页面picture明确同版响应封面，实际解码及目视；不复制受保护图片。"
       }
     },
     {
@@ -964,7 +982,16 @@
         "w": 544,
         "h": 600,
         "title": "With L.O.V.E Brown Eyed Girls",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "006af88754656acf574f28514efd3cf872dd8bfce28b30e78d66db63c7f9ab4e",
+        "pixelSha256": "46f1ae7d833c5d4b7d4de127ee5e9d2ae03ed31fca814d55b37fa1ede3622264",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "006af88754656acf574f28514efd3cf872dd8bfce28b30e78d66db63c7f9ab4e",
+          "checkedAt": "2026-12-30"
+        }
       },
       "routeId": "e777d1b508bbc3c2b2b16",
       "catalogCount": 7,
@@ -999,7 +1026,17 @@
         "w": 600,
         "h": 600,
         "title": "2008 SBS Hope TV24 'Hold hands' (Original Soundtrack) - Single",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "98c4c5ac5ec99dcd2eb58a829f98f9afb6316b1badad8ecddf59992a6c5c0f71",
+        "pixelSha256": "f16ee61c1fc842a08f4f34bc4ec5b6f51b549d8d64953534554cc1290ff2c066",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "98c4c5ac5ec99dcd2eb58a829f98f9afb6316b1badad8ecddf59992a6c5c0f71",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -1090,7 +1127,17 @@
         "w": 600,
         "h": 600,
         "title": "My style",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "0c628ddaa982b6623e06e2a97180cd914631c12ec26a58da500ada8f42f01fdb",
+        "pixelSha256": "3bdff600e0a3ba33b39a66818e5ab01b19222009429f8ee4905d7647b85c191b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "0c628ddaa982b6623e06e2a97180cd914631c12ec26a58da500ada8f42f01fdb",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e77d464b3fecd84bf837c",
       "catalogCount": 6,
@@ -1125,7 +1172,17 @@
         "w": 600,
         "h": 600,
         "title": "Go to the Hospital - Single",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "5d26840d53511d8d45a7225b5e9ff681405193743b217c70a96ac6d1012d7a6d",
+        "pixelSha256": "0ea0960efb798ce7d6fdba77b12819338b7a8c24c90ee695c50a721cf43f7939",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原像素画面明显低清、压缩或模糊，不能认作真实高清。",
+          "sha256": "5d26840d53511d8d45a7225b5e9ff681405193743b217c70a96ac6d1012d7a6d",
+          "checkedAt": "2026-12-30"
+        },
+        "qualityExcluded": true
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1546592900",
@@ -2394,7 +2451,16 @@
         "w": 600,
         "h": 600,
         "title": "Special Moments",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "完整图与原像素局部实际审核，仅保留源平台图片引用；没有永久复制保护封面。",
+        "sha256": "d5d16b9bc0a5b3feafcd319465adf90736eb9c097460ac352722c4819450a95f",
+        "pixelSha256": "6a1da081d35b567643401c30e3c907752edcf93cd22d630375f1efaf543e3fc4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原图整体及原生等比1:1像素中心区域实际目视核验，细节、轮廓及文字等清楚。",
+          "sha256": "d5d16b9bc0a5b3feafcd319465adf90736eb9c097460ac352722c4819450a95f",
+          "checkedAt": "2026-12-30"
+        }
       },
       "routeId": "eca13b749baef5e4f65a1",
       "catalogCount": 5,
