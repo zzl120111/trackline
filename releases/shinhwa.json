@@ -6629,7 +6629,18 @@
         "w": 600,
         "h": 600,
         "title": "Winter Story 2006-2007",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "f8081049ed26690238856983eb9155f0eb2e2c49c50f5cf417fc3cab4f57966c",
+        "pixelSha256": "ede96715c5a292894731de7d80e57f53c9a3388776df81951de8d6389a31d058",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "f8081049ed26690238856983eb9155f0eb2e2c49c50f5cf417fc3cab4f57966c",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     }
   ],

@@ -1683,7 +1683,18 @@
         "source": "https://music.apple.com/us/album/gift-e-c-h-o/1527027510?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "730b526836b222f48ec76cb0d41c4a0fd5b68eb83493d950080ec2f8e7ffe5c2",
+        "pixelSha256": "8e4d0d2f4d381a593cac2232d562005709da42f62eb17ba1a3dd19aa35dbafd8",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "730b526836b222f48ec76cb0d41c4a0fd5b68eb83493d950080ec2f8e7ffe5c2",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 15,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1527027510&entity=song&country=us&limit=200"

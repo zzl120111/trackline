@@ -874,7 +874,17 @@
         "source": "https://music.apple.com/us/album/pieces-pt-1/1610080362?uo=4",
         "w": 600,
         "h": 600,
-        "title": "Pieces, Pt. 1"
+        "title": "Pieces, Pt. 1",
+        "sha256": "247327333c9966b5119a7f7c5a15fd2d84e1ec9160e8ff2a4490ed61afc1c661",
+        "pixelSha256": "a8245e5568f019158db6daefd2680d397d082cd8ac343919afc63ac077ef1f14",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方现有来源图实际解码，整体与原生中心像素目视检查见文字、轮廓或材质细节清晰，非截图或人为放大。",
+          "sha256": "247327333c9966b5119a7f7c5a15fd2d84e1ec9160e8ff2a4490ed61afc1c661",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 18,
       "catalogCountSource": "https://music.apple.com/us/album/pieces-pt-1/1610080362?uo=4"
@@ -2828,7 +2838,17 @@
         "source": "https://music.apple.com/us/album/e-motion/1588883443?uo=4",
         "w": 600,
         "h": 600,
-        "title": "[e]motion"
+        "title": "[e]motion",
+        "sha256": "0f26c98fe89f267545544f5d3d8e663e8c777e90cee7cf780ff4224aaff412a6",
+        "pixelSha256": "fefd07f26babf011ba1800ad17e90d5e7ed1e03ce8627c1ff1884e84fa432be8",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方现有来源图实际解码，整体与原生中心像素目视检查见文字、轮廓或材质细节清晰，非截图或人为放大。",
+          "sha256": "0f26c98fe89f267545544f5d3d8e663e8c777e90cee7cf780ff4224aaff412a6",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 15,
       "catalogCountSource": "https://music.apple.com/us/album/e-motion/1588883443?uo=4"
@@ -4040,7 +4060,7 @@
       "full": false,
       "catalogCount": 5,
       "catalogCountSource": "https://generasia.com/wiki/Primus_Song",
-      "editionNote": "Generasia完整5曲含非Epik High童谣版3首；Bugs确认本团Full version，保留2本人署名版本作为部分视图。",
+      "editionNote": "Generasia历史目录及另一历史作品表列5个曲位，4个Bugs分曲索引可核；原Bugs专辑503，第2曲独立ID未核。保留Epik High本人署名2曲的部分视图与5曲历史分母，暂不算严格补齐。",
       "tracks": [
         {
           "title": "프리머스 송 (에픽하이 Full ver.)",
@@ -4067,6 +4087,15 @@
         "url": "https://image.bugsm.co.kr/album/images/1200/80223/8022363.jpg",
         "w": 1200,
         "h": 1200
+      },
+      "historicalFullEditionEvidence": {
+        "title": "프리머스 송",
+        "source": "https://music.bugs.co.kr/album/8022363",
+        "catalogCount": 5,
+        "date": "2006-10-10",
+        "sameEditionVerified": null,
+        "sourceRelation": "historical-corroborated-tracklist",
+        "note": "历史独立目录及原Bugs分曲索引可互证5曲；实际原专辑503，第2曲未核独立ID；不做当前严格母版入库或完整率抵扣。"
       }
     },
     {

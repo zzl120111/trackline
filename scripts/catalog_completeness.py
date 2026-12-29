@@ -195,7 +195,7 @@ def build(root,cover_valid,photo_counts,scope):
    for ph in [pi.get('photo',{}),*(pi.get('photos') or [])]:
     if isinstance(ph,dict) and ph.get('identityExcluded') is True:c['excludedIdentityPhotos']+=1;continue
     if isinstance(ph,dict) and ph.get('nonOriginalDerivative') is True:c['excludedNonOriginalPhotos']+=1;continue
-    if not isinstance(ph,dict) or not ph.get('localSha256') or (i.startswith('member-') and (ph.get('contextOnly') or ph.get('fullGroupPortrait') or ph.get('personalPortrait') is False)):continue
+    if not isinstance(ph,dict) or not ph.get('localSha256') or (i.startswith('member-') and (ph.get('contextOnly') or ph.get('fullGroupPortrait') or ph.get('personalPortrait') is not True)):continue
     q=ph.get('clarityReview',{}); h=ph.get('localSha256')
     if h not in eligible:continue
     if isinstance(q,dict) and q.get('method') in ('visual-original','visual-source-rendition') and q.get('reason') and q.get('sha256')==h:
@@ -222,6 +222,7 @@ def build(root,cover_valid,photo_counts,scope):
    # Count a substantive sourced paragraph there as well, not sidecar-only evidence or placeholders.
    static_bios=re.findall(r'<dt>\s*(?:个人经历(?:（补充）)?|个人简介|独立经历|团外经历|职业生涯|个人活动经历)\s*</dt>\s*<dd>(.*?)</dd>',s,re.S)
    sourced_bio=any(re.search(r'<a\b[^>]*href=["\']https://',v) and len(re.sub('<[^>]*>','',v).strip())>=25 and not re.match(r'\s*(?:暂无|待核|尚无|未公开)',re.sub('<[^>]*>','',v)) for v in static_bios)
+   if i.startswith('member-') and sourced_bio:c['memberIndependentBioSource']+=1
    if sourced_bio or f and '<a ' in f[1] and len(re.sub('<[^>]*>','',f[1]).strip())>=25 or any(field_ok(v) and re.search(r'简介|个人经历|独立经历|团外|职业生涯|个人活动经历',v[0]) for v in fields):c['profileIntroSource']+=1
    # Sourced archive entries; distinguish management from release label instead of assuming one from the other.
    static_field=lambda name: any('<a ' in v and not re.search('待核|未知|未公开|未确认|无明确|不明确',re.sub('<[^>]*>','',v)) for v in re.findall(r'<dt>\s*(?:'+name+r')\s*</dt>\s*<dd>(.*?)</dd>',s,re.S))

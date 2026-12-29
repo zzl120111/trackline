@@ -75,7 +75,15 @@
         "w": 640,
         "h": 640,
         "title": "ViVi",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。",
+        "sha256": "ef92f232503d09570c46e396b22db4f127390d19db654c4feb210bf1df2b2c42",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "精确Spotify发行ID和题名对应；原生640像素整体及实际局部细节清晰，非截图或放大；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "ef92f232503d09570c46e396b22db4f127390d19db654c4feb210bf1df2b2c42",
+          "checkedAt": "2026-12-29"
+        }
       },
       "routeId": "e303ab6940a5683667352",
       "fullEditionLink": {

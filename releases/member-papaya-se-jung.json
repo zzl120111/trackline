@@ -66,7 +66,7 @@
         }
       ],
       "routeId": "e5ca418d4c85091ac27fc",
-      "editionNote": "母版实际号1–10，平台仅显示9个曲目条目（第8曲当前未显示；原因未证）。本成员仅第6曲，完整母版不冒称已核。",
+      "editionNote": "原Bugs发行资料2019-10-29确为该OST母版；公开索引页面列9条播放曲位（1–7、9、10），原制作人员介绍仍按1–10并明确第8位반의 반。历史十曲目录另列J-Cera演唱第8位，但当前分曲目录无第8位，原录音ID、署名与可用性仍无法独立核实。保留原10曲分母及本成员第6位，独立9曲Spotify版本非原版严格补足。",
       "identitySource": "https://music.bugs.co.kr/artist/8009026",
       "artistParticipationPositions": [
         6
@@ -84,7 +84,27 @@
           "sourceRelation": "alternate-provider-catalogue",
           "note": "Spotify独立实际目录4U7ZLoLl9qpkl63Wuf0x3T READY total_items=9，实返9，无分页或过滤说明；源第5曲官方页2019-10-29发行日期及同一父专辑确认（https://open.spotify.com/track/3kE1EY42Iu6IiKv8GZXCAf）。这9曲按当前Spotify真实目录顺序列，原Bugs20284948声明10且#8缺失；当前原Bugs HTTP503。DramaWiki历史十曲表#8为J-Cera《반의 반》，但当前Part8所列署名不同，不证明原Bugs具体录音ID或可用性。此9曲版不计原Bugs同源补全。"
         }
-      ]
+      ],
+      "catalogCountHistoricalEvidence": {
+        "source": "https://music.bugs.co.kr/album/20284948",
+        "historicalPosition": 8,
+        "historicalTitle": "반의 반",
+        "currentPublishedPositions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10
+        ],
+        "sourceNote": "索引官方专辑页明确第8位制作人员项目但无在售曲目条目。",
+        "additionalSource": "https://wiki.d-addicts.com/Fantasy_Timing_OST",
+        "historicalCredit": "J-Cera",
+        "historicalCreditVerifiedByProvider": false
+      }
     }
   ],
   "routeHistory": []

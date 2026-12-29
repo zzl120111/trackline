@@ -291,7 +291,14 @@
         "h": 600,
         "title": "듀엣가요제 6회 - Single",
         "sha256": "1a75b3d76a9c3a39ddbb063890d0c70f0e1f9df76c18170174b6bce98ffdbf7b",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方现有来源图实际解码，整体与原生中心像素目视对照，文字、轮廓或材质细节清晰，非截图或人为放大。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "1a75b3d76a9c3a39ddbb063890d0c70f0e1f9df76c18170174b6bce98ffdbf7b",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/%EB%93%80%EC%97%A3%EA%B0%80%EC%9A%94%EC%A0%9C-6%ED%9A%8C-single/1653547271?uo=4",

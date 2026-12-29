@@ -942,7 +942,14 @@
         "h": 600,
         "title": "Summer Strike (Original Soundtrack)",
         "sha256": "bf5aca32b4913b0c20c06355273ca5ec22751b11d672382d2850a4f3740bfad4",
-        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved"
+        "note": "same asset UUID and original artwork filename; decoded official 600px source, not saved",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "bf5aca32b4913b0c20c06355273ca5ec22751b11d672382d2850a4f3740bfad4",
+          "checkedAt": "2026-12-29"
+        }
       },
       "participation": true,
       "participationSource": "https://music.apple.com/us/song/1661920110",

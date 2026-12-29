@@ -2355,7 +2355,18 @@
         "title": "No Limitations",
         "url": "https://image.bugsm.co.kr/album/images/1200/80282/8028283.jpg",
         "w": 1196,
-        "h": 1200
+        "h": 1200,
+        "sha256": "20cea7dbae2fc2bf86a024ab7f34b72590e67fa7c78d951a3738983f759f9ded",
+        "pixelSha256": "3f2ca7c22a733d2a3c33f7416f2870ba274342f3e74f52be8932b990e2b2140d",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "20cea7dbae2fc2bf86a024ab7f34b72590e67fa7c78d951a3738983f759f9ded",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     },
     {

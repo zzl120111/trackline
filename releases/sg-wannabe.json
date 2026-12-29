@@ -221,7 +221,18 @@
         "w": 600,
         "h": 600,
         "title": "Classic Odyssey (1978~1993)",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "5eee012e29d8b9711aecd54ffb3c6fd80f305c9dfecce6e3a4f82286e748b108",
+        "pixelSha256": "71cb6297898128501323e298704473750a08924a6bb343badc0fe55d73bc61b8",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "5eee012e29d8b9711aecd54ffb3c6fd80f305c9dfecce6e3a4f82286e748b108",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e7697e4af2c66ab070ada",
       "catalogCount": 16,

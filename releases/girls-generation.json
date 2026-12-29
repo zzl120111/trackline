@@ -3640,7 +3640,18 @@
         "w": 600,
         "h": 600,
         "title": "Baby Baby (Girls' Generation Repackaged)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "3a8cef0e60608edf568bd2cfcffbba60bf5a82de7080f09fd82997cf9890b52f",
+        "pixelSha256": "fbca469ac2b64f1afcb6b166508223854a760dfe9ae717d06d5684332652e003",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "3a8cef0e60608edf568bd2cfcffbba60bf5a82de7080f09fd82997cf9890b52f",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e27a98d1739b32aed7748",
       "catalogCount": 14,

@@ -1315,7 +1315,18 @@
         "w": 600,
         "h": 590,
         "title": "Renaissance",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "16c8001866b0f63a9dfd835500791b8c0ed8ec06e558d6b952703a53276500fc",
+        "pixelSha256": "3efc69562306a50b620e7af71c1b1577140c130f0d9353130a532335df3f1759",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "16c8001866b0f63a9dfd835500791b8c0ed8ec06e558d6b952703a53276500fc",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -1955,7 +1966,17 @@
         "w": 600,
         "h": 596,
         "title": "Renaissance (NONE)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "791ce0d569d82552649a64a111cbade82aafcd0bb2245c3be7ce827729880601",
+        "pixelSha256": "0a942f0f9483814a248312d7ebddd8df3581012bf22c1d568146de53a96755d7",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方现有来源图实际解码，整体与原生中心像素目视检查见文字、轮廓或材质细节清晰，非截图或人为放大。",
+          "sha256": "791ce0d569d82552649a64a111cbade82aafcd0bb2245c3be7ce827729880601",
+          "checkedAt": "2026-12-29"
+        }
       }
     },
     {

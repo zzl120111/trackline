@@ -5,8 +5,9 @@ const source=fs.readFileSync('metadata.js','utf8');
 function render(id,rec){let inserted='';const mock={URL,fetch:()=>Promise.resolve({ok:false}),location:{pathname:'/trackline/artists/'+id+'.html'},window:{TracklineMetaData:{artists:{[id]:rec}}},document:{querySelector:()=>({querySelector:()=>({insertAdjacentHTML:(_,s)=>inserted=s})})}};vm.runInContext(source,vm.createContext(mock));return inserted;}
 const id='member-chakra-ryeowon',rec=md.artists[id],p=[rec.photo,...rec.photos??[]].find(p=>p?.flickrPhotoId==='9134112667');
 assert.ok(p?.localSha256&&fs.existsSync(p.localPath));
-const verdict=v=>({...p,clarityReview:{method:'visual-original',sha256:p.localSha256,verdict:v,reason:'test visual original evidence'}});
+const verdict=v=>({...p,personalPortrait:true,contextOnly:false,qualityExcluded:false,clarityReview:{method:'visual-original',sha256:p.localSha256,verdict:v,reason:'test visual original evidence'}});
 assert.ok(render(id,{photo:verdict('clear')}).includes(p.localPath));
+assert.ok(!render(id,{photo:{...verdict('clear'),personalPortrait:undefined}}).includes(p.localPath),'no verified individual identity, do not render in member gallery');
 assert.ok(!render(id,{photo:verdict('unclear')}).includes(p.localPath));assert.ok(render(id,{photo:verdict('unclear')}).includes('暂无通过当前清晰度要求的照片'));
 assert.ok(render(id,{photo:{...verdict('unclear'),clarityReview:{...verdict('unclear').clarityReview,sha256:'different'}}}).includes(p.localPath),'stale review is unknown not current low');
 const ctx=vm.createContext({URL,fetch:()=>Promise.resolve({ok:false}),location:{pathname:'/trackline/release.html'},window:{TracklineMetaData:md},document:{querySelector:()=>null,createElement:()=>({}),head:{append(){}}}});

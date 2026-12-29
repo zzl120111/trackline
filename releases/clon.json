@@ -760,7 +760,18 @@
         "w": 600,
         "h": 600,
         "title": "The Best Hits of 2002 (The History of 1996-2000)",
-        "note": "同一发行、同一原始封面资源；更大原图实解码，图像一致性及细节残差验证；浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；更大原图实解码，图像一致性及细节残差验证；浏览器展示引用。",
+        "sha256": "26bb511da8c5cce9642b7a535342e9623ad9f320bc8405bb1d925a94729044ba",
+        "pixelSha256": "9dc540335e85200d6e674c5f2ecfa8ff06db6807e60d02d3bbf169132431ae5f",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "26bb511da8c5cce9642b7a535342e9623ad9f320bc8405bb1d925a94729044ba",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "routeId": "e3558747a5341e061b1b5",
       "catalogCount": 48,
@@ -1400,7 +1411,17 @@
         "w": 600,
         "h": 600,
         "title": "Victory",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "21819a4b1f761cd316409b86e1416b58303cadef8cda1d7221a58ff36092cb13",
+        "pixelSha256": "5daded2ac353de762be6fe7324ddacd0259633734c3359269d8d1dfffc003ebc",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "官方现有来源图实际解码，整体与原生中心像素目视检查见文字、轮廓或材质细节清晰，非截图或人为放大。",
+          "sha256": "21819a4b1f761cd316409b86e1416b58303cadef8cda1d7221a58ff36092cb13",
+          "checkedAt": "2026-12-29"
+        }
       },
       "routeId": "ecbe53e567f3859bfc347",
       "catalogCount": 17,

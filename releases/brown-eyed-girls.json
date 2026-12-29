@@ -144,7 +144,18 @@
         "w": 600,
         "h": 600,
         "title": "Your Story",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "f64c1c6878476cfdcf477c270b1943ed82bd37cdc34296d17150966692c04071",
+        "pixelSha256": "d2159404975ef16b1584a14721b3ccf7cb366f36da780f683ff955180cfa6b66",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "f64c1c6878476cfdcf477c270b1943ed82bd37cdc34296d17150966692c04071",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 15,
       "catalogCountSource": "https://music.apple.com/us/album/your-story/1576144305?uo=4"

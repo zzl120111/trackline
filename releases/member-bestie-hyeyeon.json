@@ -80,7 +80,15 @@
         "w": 640,
         "h": 640,
         "title": "THE UNI+ G STEP 1",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。"
+        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。",
+        "sha256": "0f33da0f3c4a5c02dbdf74379d888cfd50452f74f7bfcd84df5abc41716fd0ce",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "0f33da0f3c4a5c02dbdf74379d888cfd50452f74f7bfcd84df5abc41716fd0ce",
+          "checkedAt": "2026-12-29"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-e43ff300274125",
