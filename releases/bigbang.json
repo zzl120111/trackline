@@ -2541,6 +2541,32 @@
       "catalogCount": 9,
       "catalogCountSource": "https://ygfamily.com/en/artists/bigbang/discography/291",
       "cover": {
+        "provider": "Bugs",
+        "source": "https://music.bugs.co.kr/album/331416",
+        "url": "https://image.bugsm.co.kr/album/images/1200/3314/331416.jpg",
+        "w": 1200,
+        "h": 1200,
+        "localPath": "assets/release-covers/bigbang-yg-396370c3804aeec8.jpg",
+        "localSha256": "396370c3804aeec86eca50fef814429d7db23dbf5b56200d4d3bd5d98bf54135",
+        "title": "STILL ALIVE",
+        "editionSource": "https://ygfamily.com/en/artists/bigbang/discography/291",
+        "credit": "YG Entertainment",
+        "license": "YG Entertainment · CC BY 2.0",
+        "licenseCode": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "permissionSource": "https://commons.wikimedia.org/wiki/Category:Album_covers_by_YG_Entertainment",
+        "permissionTicket": "2013102510001373",
+        "method": "核对授权日前的 YG Entertainment 原发行、唱片编号、日期及曲目。采用发行平台提供的原尺寸图片，未裁切。",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "396370c3804aeec86eca50fef814429d7db23dbf5b56200d4d3bd5d98bf54135",
+          "verdict": "clear",
+          "checkedAt": "2026-12-29T23:11:38+08:00",
+          "reason": "原尺寸复核。《STILL ALIVE》九首曲序和日期相符。对照旧档，蓝图定位标、字标和圆弧完整，去除旧图像素锯齿。"
+        }
+      },
+      "previousCover": {
         "provider": "YG Entertainment",
         "credit": "YG Entertainment",
         "source": "https://ygfamily.com/en/artists/bigbang/discography/291",
@@ -2566,15 +2592,17 @@
         },
         "strictHd": false
       },
-      "previousCover": {
-        "provider": "YG Entertainment",
-        "url": "https://ygfamily.com/contents/images/2023/04/bigbang-album-stillalive.jpg",
-        "title": "STILL ALIVE",
-        "source": "https://ygfamily.com/en/artists/bigbang/discography/291",
-        "w": 1000,
-        "h": 1000,
-        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
-      }
+      "previousCovers": [
+        {
+          "provider": "YG Entertainment",
+          "url": "https://ygfamily.com/contents/images/2023/04/bigbang-album-stillalive.jpg",
+          "title": "STILL ALIVE",
+          "source": "https://ygfamily.com/en/artists/bigbang/discography/291",
+          "w": 1000,
+          "h": 1000,
+          "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+        }
+      ]
     },
     {
       "title": "A",
