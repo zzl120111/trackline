@@ -300,7 +300,18 @@
         "w": 640,
         "h": 640,
         "title": "Be Who You Are (Real Magic)",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "b8cd8b19fad18fafd7e77966e96e601fb908eb640258acdc694a78b50bc5b5fc",
+        "pixelSha256": "4701de2ff4bbb43bfe42839119720cab8017df63ebebe8cd44278a678b06055e",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台640像素，但原像素局部主体或轮廓模糊，不达到严格清晰要求",
+          "sha256": "b8cd8b19fad18fafd7e77966e96e601fb908eb640258acdc694a78b50bc5b5fc",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/1Pk1W5xbmAqG6wBNL4sjq5",
@@ -533,7 +544,17 @@
         "w": 640,
         "h": 640,
         "title": "NewJeans 2nd EP 'Get Up'",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "eaffd31dcc9fa0eda540fa653ddeafeef70c5b50e8d9bf3eef1c16200f8690e0",
+        "pixelSha256": "43f9a4424de2aeb7975eb47534d05ea130bb40b597acbdc0b7f85259183958c3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "eaffd31dcc9fa0eda540fa653ddeafeef70c5b50e8d9bf3eef1c16200f8690e0",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/newjeans-2nd-ep-get-up/1695951888?uo=4",
@@ -575,7 +596,17 @@
         "w": 640,
         "h": 640,
         "title": "A Time Called You (Original Soundtrack from the Netflix Series)",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "b4221c617db466f8adcb0ddd1ff46c3bd238133136a2b0d9443fd720e55c2eac",
+        "pixelSha256": "c39269a7af3b1633efa9ff5060be36620baf146af04332aa834e46ae71f13208",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "b4221c617db466f8adcb0ddd1ff46c3bd238133136a2b0d9443fd720e55c2eac",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/5qHH0SHWf5yQxG4yqHnIzY",
@@ -675,7 +706,17 @@
         "w": 640,
         "h": 640,
         "title": "MY DEMON, Pt. 1 (Original Soundtrack)",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "0cc9f3bdc2c79d7b4d09d45cea78762244ef25e1309ad2207c747665d01a0986",
+        "pixelSha256": "ff273f8e057cf6588255f6934c4c4706b6d2bce193e15eb92e77843b24338f57",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "0cc9f3bdc2c79d7b4d09d45cea78762244ef25e1309ad2207c747665d01a0986",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/my-demon-pt-1-original-soundtrack-single/6785338023?uo=4",

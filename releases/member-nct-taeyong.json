@@ -68,7 +68,17 @@
         "w": 640,
         "h": 640,
         "title": "일곱 번째 감각 The 7th Sense",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "8e0b63f837ab6246e5fa52cfc96d444413352f039fef50df77b0908cc469c03f",
+        "pixelSha256": "06b407b5fabfa5b18c8f6a63bff65ba2e21b95f49464c37132d6944fba7ba836",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "8e0b63f837ab6246e5fa52cfc96d444413352f039fef50df77b0908cc469c03f",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/2KqjZihoHmimTaPaC3dNb2",
@@ -1223,7 +1233,17 @@
         "w": 640,
         "h": 640,
         "title": "Be Natural - The 2nd Single",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "95a787ee517ef07a5ab29d9479baff23443b7e16a1f2192c2b1e68ed4cf714fc",
+        "pixelSha256": "540b09cb4204aa447bece2cddd00b41cee022010593e07ac8299677df4cee2f7",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "95a787ee517ef07a5ab29d9479baff23443b7e16a1f2192c2b1e68ed4cf714fc",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/4OeQ9nilS4Sy3efzt0hVFi",
@@ -1348,6 +1368,75 @@
         "note": "同一来源完整母版；只列实际参与曲位。"
       },
       "routeId": "ef4cc085ad1ef74769946"
+    },
+    {
+      "title": "Street Man Fighter Original Vol.4 (Crew Songs)",
+      "date": "2022-09-20",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/7dwRGP1A80POqE3O9At5Vw",
+      "type": "ost",
+      "typeSource": "https://music.bugs.co.kr/album/20493796?wl_ref=list_ab_01_ar",
+      "catalogCount": 7,
+      "catalogCountSource": "https://open.spotify.com/album/7dwRGP1A80POqE3O9At5Vw",
+      "full": false,
+      "routeId": "ec8bf37c886806de14480",
+      "tracks": [
+        {
+          "title": "LIT (Prod. Czaer)",
+          "credit": "TAEYONG, Mark Lee",
+          "disc": 1,
+          "number": 6,
+          "url": "https://open.spotify.com/track/5qaOtskRtNxLiewYb6QM7A",
+          "routeId": "t0b08e43258eda894bd5e",
+          "positionSource": "https://open.spotify.com/track/5qaOtskRtNxLiewYb6QM7A",
+          "identitySource": "https://music.bugs.co.kr/album/20493796"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/album/20493796",
+      "editionNote": "已核存量来源母版的确切发行日期、原始曲位和艺人实际署名；只列其明确参与曲位，其他曲目见完整版。",
+      "positionEvidence": "actual complete source edition with explicit order and credited recording",
+      "fullEditionLink": {
+        "artist": "source-edition-f9ce2ebcf799a3",
+        "routeId": "e9551362ff0d4b47dc116",
+        "source": "https://open.spotify.com/album/7dwRGP1A80POqE3O9At5Vw",
+        "title": "Street Man Fighter Original Vol.4 (Crew Songs)",
+        "catalogCount": 7
+      }
+    },
+    {
+      "title": "Hotel del Luna (Original Television Soundtrack)",
+      "date": "2019-08-31",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/1S3h8ZluVBP3P3RvNbEZsH",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/1S3h8ZluVBP3P3RvNbEZsH",
+      "catalogCount": 13,
+      "catalogCountSource": "https://open.spotify.com/album/1S3h8ZluVBP3P3RvNbEZsH",
+      "full": false,
+      "routeId": "e997892cce3deb73fc771",
+      "tracks": [
+        {
+          "title": "러브 델루나",
+          "credit": "TAEYONG, Punch",
+          "disc": 1,
+          "number": 13,
+          "url": "https://open.spotify.com/track/7A78wjx6EOBD8438pWdjg0",
+          "durationMs": 267742,
+          "routeId": "tbf697f4058d7f1c1a23c",
+          "positionSource": "https://open.spotify.com/track/7A78wjx6EOBD8438pWdjg0",
+          "identitySource": "https://katherinedoeskpop.com/nct-individual-activities-osts/"
+        }
+      ],
+      "identitySource": "https://katherinedoeskpop.com/nct-individual-activities-osts/",
+      "editionNote": "已核存量来源母版的确切发行日期、原始曲位和艺人实际署名；只列其明确参与曲位，其他曲目见完整版。",
+      "positionEvidence": "actual complete source edition with explicit order and credited recording",
+      "fullEditionLink": {
+        "artist": "source-edition-af673a51b1b638",
+        "routeId": "e987d73626cc0db69c162",
+        "source": "https://open.spotify.com/album/1S3h8ZluVBP3P3RvNbEZsH",
+        "title": "Hotel del Luna (Original Television Soundtrack)",
+        "catalogCount": 13
+      }
     }
   ],
   "routeHistory": []

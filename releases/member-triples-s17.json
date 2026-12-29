@@ -37,7 +37,17 @@
         "w": 640,
         "h": 640,
         "title": "NXT <Just Do It>",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。"
+        "note": "精确发行ID对应原图实际解码；保留来源引用。",
+        "sha256": "f281041c8b4bd3b302d4c3d1368a95e541e8431da8b61e600bbec92ec03ccd47",
+        "pixelSha256": "76bc361fe9cf9fb2ac47f19671c31f560c4345bec387fd78508e3deae6259ec7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "f281041c8b4bd3b302d4c3d1368a95e541e8431da8b61e600bbec92ec03ccd47",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "fullEditionLink": {
         "artist": "source-edition-10dfd136226571",

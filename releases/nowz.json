@@ -285,7 +285,18 @@
         "w": 640,
         "h": 640,
         "title": "Fly to the youth (feat. YUQI)",
-        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。",
+        "sha256": "d3fd917c8fabe6a7db53b65380bf813365609a183dd7e37e38817225a662df2e",
+        "pixelSha256": "0700bdf1f73fb9a86ca72a8bd7589920bbc4c7016079b3c9dc7731a4e2081e28",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台640像素，但原像素局部主体或轮廓模糊，不达到严格清晰要求",
+          "sha256": "d3fd917c8fabe6a7db53b65380bf813365609a183dd7e37e38817225a662df2e",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     },
     {
@@ -438,7 +449,16 @@
         "w": 640,
         "h": 640,
         "sha256": "c800695db8db6ff4a5c872639c51ebaef95fc1b00b1004e29d931145a1be2677",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "79e0b376f942f50f2175720044a5859428af80d0e0aaa721b1bac58a47778aed",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "c800695db8db6ff4a5c872639c51ebaef95fc1b00b1004e29d931145a1be2677",
+          "checkedAt": "2026-12-29"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/5jKxRZK8aNZpTKqBF3Qr4q"
     },
@@ -544,7 +564,16 @@
         "w": 640,
         "h": 640,
         "sha256": "fb17e4bde0c8e7c61696dedeefa6726532b6d3f945cfdcc6640e9ce105ca919b",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "d7fbb5feeec7da0daa2ac44933ee8618dd24389fbb811bbb1bd72efa196dc28a",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "fb17e4bde0c8e7c61696dedeefa6726532b6d3f945cfdcc6640e9ce105ca919b",
+          "checkedAt": "2026-12-29"
+        }
       },
       "routeId": "ebbd066a3cd99d1ca0fbb",
       "verified_spotify_album": "https://open.spotify.com/album/06xraIG7LKvqtBQX7jsgo5",
@@ -946,7 +975,16 @@
         "w": 640,
         "h": 640,
         "sha256": "abc549ae5ee3f77898ecaff4446f4cad174d803078451931bdf18f90f79b0353",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "302e6a0189c9f9536130c17df7e0ecd5b9b8f9f518146b3d0d7011d5d7138d30",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "abc549ae5ee3f77898ecaff4446f4cad174d803078451931bdf18f90f79b0353",
+          "checkedAt": "2026-12-29"
+        }
       },
       "routeId": "e43856c5f3b938b62041f",
       "alternateSources": [
@@ -996,7 +1034,17 @@
         "w": 640,
         "h": 640,
         "title": "AMMO (feat. YRD Leo)",
-        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "d785c644c9f288eae39491ece435742e4f07ea1d81a54f7b5a7a2e7e9c610f26",
+        "pixelSha256": "8208dddee1347e43d086aa4a3850e040e52373f01224dc7b614da71fe08c4ccb",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "d785c644c9f288eae39491ece435742e4f07ea1d81a54f7b5a7a2e7e9c610f26",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       }
     },
     {

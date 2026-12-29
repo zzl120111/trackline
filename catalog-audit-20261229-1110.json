@@ -1,0 +1,3322 @@
+{
+  "schema": "trackline-catalog-quality-batch.v1",
+  "checkedAtSGT": "2026-12-29T11:18:32+08:00",
+  "baseCommit": "33a069fc13639a0d8284809a8a98d967b89e8c58",
+  "round": "M–O／第五代",
+  "fixedScope": {
+    "roots": 123,
+    "members": 569,
+    "total": 692
+  },
+  "scope": {
+    "ids": [
+      "artist-82major",
+      "artist-ahof",
+      "artist-allday-project",
+      "artist-and2ble",
+      "artist-baby-dont-cry",
+      "artist-babymonster",
+      "artist-boynextdoor",
+      "artist-cortis",
+      "artist-evnne",
+      "artist-hype-princess",
+      "artist-ifeye",
+      "artist-illit",
+      "artist-izna",
+      "artist-kickflip",
+      "artist-kiiikiii",
+      "artist-kiss-of-life",
+      "artist-mamamoo",
+      "artist-meaningful-stone",
+      "artist-meomuru",
+      "artist-miss-a",
+      "artist-20",
+      "artist-nflying",
+      "artist-nayeon",
+      "artist-nct-127",
+      "artist-nct-dream",
+      "artist-nct-wish",
+      "artist-nerd-connection",
+      "artist-newjeans",
+      "artist-nexz",
+      "artist-nmixx",
+      "artist-nuest",
+      "artist-o3ohn",
+      "artist-oneus",
+      "artist-onf",
+      "artist-ourbirthday",
+      "artist-rescene",
+      "artist-riize",
+      "artist-say-my-name",
+      "artist-tws",
+      "artist-we-go-6",
+      "artist-winkx",
+      "artist-xikers",
+      "artist-young-posse",
+      "artist-zerobaseone",
+      "artist-8turn",
+      "artist-plave",
+      "artist-artms",
+      "artist-odd-eye-circle",
+      "artist-pow",
+      "artist-ns-sign",
+      "artist-one-pact",
+      "artist-dxmon",
+      "artist-el7z-up",
+      "artist-monsta-x",
+      "artist-oh-my-girl",
+      "artist-momoland",
+      "artist-meovv",
+      "artist-unis",
+      "artist-triples",
+      "artist-qwer",
+      "artist-mblaq",
+      "artist-madein",
+      "artist-nct-u",
+      "artist-nct-dojaejung",
+      "artist-triples-kre",
+      "artist-triples-lovelution",
+      "artist-triples-evolution",
+      "artist-nct",
+      "artist-cxm",
+      "artist-nrg",
+      "artist-milk",
+      "artist-naeun-jinsol",
+      "artist-lun8",
+      "artist-maktub",
+      "artist-melomance",
+      "artist-mc-mong",
+      "artist-mc-the-max",
+      "artist-mirae",
+      "artist-mcnd",
+      "artist-myname",
+      "artist-mimiirose",
+      "artist-hearts2hearts",
+      "artist-ampersandone",
+      "artist-the-wind",
+      "artist-primrose",
+      "artist-emp",
+      "artist-idntt",
+      "artist-idntt-unevermet",
+      "artist-idntt-yesweare",
+      "artist-idntt-itsnotover",
+      "artist-triples-visionary-vision",
+      "artist-triples-nxt",
+      "artist-triples-aria",
+      "artist-triples-glow",
+      "artist-triples-hatchi",
+      "artist-triples-acid-eyes",
+      "artist-triples-msnz",
+      "artist-triples-moon",
+      "artist-triples-sun",
+      "artist-triples-neptune",
+      "artist-triples-zenith",
+      "artist-triples-aura",
+      "artist-triples-alphie",
+      "artist-atheart",
+      "artist-mont",
+      "artist-unchild",
+      "artist-uspeer",
+      "artist-tuide",
+      "artist-idid",
+      "artist-alpha-drive-one",
+      "artist-lngshot",
+      "artist-a2o-soul",
+      "artist-lun8wave",
+      "artist-nouera",
+      "artist-nomad",
+      "artist-allhours",
+      "artist-pickus",
+      "artist-nowz",
+      "artist-aen",
+      "artist-badvillain",
+      "artist-candy-shop",
+      "artist-mamamoo-plus",
+      "artist-oh-my-girl-banhana",
+      "member-nmixx-lily",
+      "member-nmixx-haewon",
+      "member-nmixx-sullyoon",
+      "member-nmixx-bae",
+      "member-nmixx-jiwoo",
+      "member-nmixx-kyujin",
+      "member-illit-yunah",
+      "member-illit-minju",
+      "member-illit-moka",
+      "member-illit-wonhee",
+      "member-illit-iroha",
+      "member-kiiikiii-jiyu",
+      "member-kiiikiii-leesol",
+      "member-kiiikiii-sui",
+      "member-kiiikiii-haum",
+      "member-kiiikiii-kya",
+      "member-ahof-steven",
+      "member-ahof-jeongwoo",
+      "member-ahof-woongki",
+      "member-ahof-shuaibo",
+      "member-ahof-han",
+      "member-ahof-jl",
+      "member-ahof-juwon",
+      "member-ahof-chihen",
+      "member-ahof-daisuke",
+      "member-xikers-minjae",
+      "member-xikers-junmin",
+      "member-xikers-sumin",
+      "member-xikers-jinsik",
+      "member-xikers-hyunwoo",
+      "member-xikers-junghoon",
+      "member-xikers-seeun",
+      "member-xikers-yujun",
+      "member-xikers-hunter",
+      "member-xikers-yechan",
+      "member-baby-dont-cry-yihyun",
+      "member-baby-dont-cry-kumi",
+      "member-baby-dont-cry-mia",
+      "member-baby-dont-cry-beni",
+      "member-wjsn-yeoreum",
+      "member-kickflip-kyehoon",
+      "member-kickflip-amaru",
+      "member-kickflip-donghwa",
+      "member-kickflip-juwang",
+      "member-kickflip-minje",
+      "member-kickflip-keiju",
+      "member-kickflip-donghyeon",
+      "member-babymonster-ruka",
+      "member-babymonster-pharita",
+      "member-babymonster-asa",
+      "member-babymonster-ahyeon",
+      "member-babymonster-rami",
+      "member-babymonster-rora",
+      "member-babymonster-chiquita",
+      "member-cortis-martin",
+      "member-cortis-james",
+      "member-cortis-juhoon",
+      "member-cortis-seonghyeon",
+      "member-cortis-keonho",
+      "member-rescene-woni",
+      "member-rescene-liv",
+      "member-rescene-minami",
+      "member-rescene-may",
+      "member-rescene-zena",
+      "member-and2ble-zhang-hao",
+      "member-and2ble-yoo-seungeon",
+      "member-and2ble-ricky",
+      "member-and2ble-kim-gyuvin",
+      "member-and2ble-han-yujin",
+      "member-nmixx-jinni",
+      "member-nct-johnny",
+      "member-nct-taeyong",
+      "member-nct-yuta",
+      "member-nct-doyoung",
+      "member-nct-jaehyun",
+      "member-nct-jungwoo",
+      "member-nct-haechan",
+      "member-nct-mark",
+      "member-nct-renjun",
+      "member-nct-jeno",
+      "member-nct-jaemin",
+      "member-nct-chenle",
+      "member-nct-jisung",
+      "member-nct-sion",
+      "member-nct-riku",
+      "member-nct-yushi",
+      "member-nct-jaehee",
+      "member-nct-ryo",
+      "member-nct-sakuya",
+      "member-nct-ten",
+      "member-triples-s1",
+      "member-triples-s2",
+      "member-triples-s3",
+      "member-triples-s4",
+      "member-triples-s5",
+      "member-triples-s6",
+      "member-triples-s7",
+      "member-triples-s8",
+      "member-triples-s9",
+      "member-triples-s10",
+      "member-triples-s11",
+      "member-triples-s12",
+      "member-triples-s13",
+      "member-triples-s14",
+      "member-triples-s15",
+      "member-triples-s16",
+      "member-triples-s17",
+      "member-triples-s18",
+      "member-triples-s19",
+      "member-triples-s20",
+      "member-triples-s21",
+      "member-triples-s22",
+      "member-triples-s23",
+      "member-triples-s24",
+      "member-allday-project-annie",
+      "member-allday-project-tarzzan",
+      "member-allday-project-bailey",
+      "member-allday-project-woochan",
+      "member-allday-project-youngseo",
+      "member-loona-kim-lip",
+      "member-loona-jinsoul",
+      "member-loona-choerry",
+      "member-boynextdoor-sungho",
+      "member-boynextdoor-riwoo",
+      "member-boynextdoor-jaehyun",
+      "member-boynextdoor-taesan",
+      "member-boynextdoor-leehan",
+      "member-boynextdoor-woonhak",
+      "member-seventeen-scoups",
+      "member-seventeen-mingyu",
+      "member-nrg-sungjin",
+      "member-nrg-myunghoon",
+      "member-nrg-yoomin",
+      "member-ciipher-keita",
+      "member-ciipher-tag",
+      "member-april-naeun",
+      "member-april-jinsol",
+      "member-clc-yeeun",
+      "member-nrg-sunghoon",
+      "member-nrg-hwansung",
+      "member-milk-heebon",
+      "member-milk-bomi",
+      "member-milk-hyunjin",
+      "member-milk-yumi",
+      "member-izone-hitomi",
+      "member-kiss-of-life-julie",
+      "member-kiss-of-life-natty",
+      "member-kiss-of-life-belle",
+      "member-kiss-of-life-haneul",
+      "member-rocket-punch-yeonhee",
+      "member-lun8-jinsu",
+      "member-lun8-chael",
+      "member-lun8-takuma",
+      "member-lun8-junwoo",
+      "member-lun8-dohyun",
+      "member-lun8-ian",
+      "member-lun8-yuma",
+      "member-plave-yejun",
+      "member-plave-noah",
+      "member-plave-bamby",
+      "member-plave-eunho",
+      "member-plave-hamin",
+      "member-8turn-jaeyun",
+      "member-8turn-myungho",
+      "member-8turn-minho",
+      "member-8turn-yoonsung",
+      "member-8turn-haemin",
+      "member-8turn-kyungmin",
+      "member-8turn-yungyu",
+      "member-8turn-seungheon",
+      "member-mcnd-castle-j",
+      "member-mcnd-bic",
+      "member-mcnd-minjae",
+      "member-mcnd-huijun",
+      "member-mcnd-win",
+      "member-mirae-lien",
+      "member-mirae-lee-junhyuk",
+      "member-mirae-yoo-dohyun",
+      "member-mirae-khael",
+      "member-mirae-son-dongpyo",
+      "member-mirae-park-siyoung",
+      "member-mirae-jang-yubin",
+      "member-melomance-kim-min-seok",
+      "member-melomance-jeong-dong-hwan",
+      "member-myname-gunwoo",
+      "member-myname-insoo",
+      "member-myname-seyong",
+      "member-myname-junq",
+      "member-myname-do-iheyon",
+      "member-mimiirose-hyori",
+      "member-mimiirose-yeonjae",
+      "member-mimiirose-yewon",
+      "member-mimiirose-jia",
+      "member-mimiirose-anna",
+      "member-mimiirose-yunju",
+      "member-mimiirose-yerin",
+      "member-hearts2hearts-jiwoo",
+      "member-hearts2hearts-carmen",
+      "member-hearts2hearts-yuha",
+      "member-hearts2hearts-stella",
+      "member-hearts2hearts-juun",
+      "member-hearts2hearts-a-na",
+      "member-hearts2hearts-ian",
+      "member-hearts2hearts-ye-on",
+      "member-ampersandone-kamden",
+      "member-ampersandone-brian",
+      "member-ampersandone-jiho",
+      "member-ampersandone-siyun",
+      "member-ampersandone-kyrell",
+      "member-ampersandone-mackiah",
+      "member-ampersandone-seungmo",
+      "member-the-wind-kim-heesoo",
+      "member-the-wind-thanatorn",
+      "member-the-wind-choi-hanbin",
+      "member-the-wind-park-hayuchan",
+      "member-the-wind-an-chanwon",
+      "member-the-wind-jang-hyounjoon",
+      "member-primrose-rainie",
+      "member-primrose-nahyun",
+      "member-primrose-ruby",
+      "member-primrose-hayun",
+      "member-primrose-yeum",
+      "member-zerobaseone-sung-han-bin",
+      "member-zerobaseone-kim-ji-woong",
+      "member-zerobaseone-seok-matthew",
+      "member-zerobaseone-kim-tae-rae",
+      "member-zerobaseone-park-gun-wook",
+      "member-unis-hyeonju",
+      "member-unis-nana",
+      "member-unis-gehlee",
+      "member-unis-kotoko",
+      "member-unis-bang-yunha",
+      "member-unis-elisia",
+      "member-unis-oh-yoona",
+      "member-unis-lim-seowon",
+      "member-idntt-kim-dohun",
+      "member-idntt-kim-heeju",
+      "member-idntt-choi-taein",
+      "member-idntt-lee-jaeyoung",
+      "member-idntt-nam-jiwoon",
+      "member-idntt-lee-hwanhee",
+      "member-idntt-kim-juho",
+      "member-idntt-lee-cheongmyeong",
+      "member-idntt-towa",
+      "member-idntt-lee-kyuhyuk",
+      "member-idntt-park-nuri",
+      "member-idntt-kim-seongjun",
+      "member-idntt-han-yejoon",
+      "member-idntt-choi-gyeongbeen",
+      "member-idntt-hwang-eunsoo",
+      "member-idntt-kwak-giwoong",
+      "member-idntt-lee-jooheon",
+      "member-idntt-yang-gyungho",
+      "member-idntt-cho-eunchan",
+      "member-idntt-kim-eunsung",
+      "member-idntt-yun-sunjae",
+      "member-idntt-koo-dohyung",
+      "member-idntt-park-gyeongryul",
+      "member-idntt-kim-jihoo",
+      "member-the-wind-jaewon",
+      "member-tws-shinyu",
+      "member-tws-dohoon",
+      "member-tws-youngjae",
+      "member-tws-hanjin",
+      "member-tws-jihoon",
+      "member-tws-kyungmin",
+      "member-winkx-cha-zion",
+      "member-winkx-mir",
+      "member-winkx-sihoo",
+      "member-winkx-leo",
+      "member-we-go-6-siwoo",
+      "member-we-go-6-wooyeon",
+      "member-we-go-6-zero",
+      "member-we-go-6-kuuta",
+      "member-we-go-6-taegang",
+      "member-wooah-nana",
+      "member-young-posse-sunhye",
+      "member-young-posse-yeonjung",
+      "member-young-posse-jiana",
+      "member-young-posse-doeun",
+      "member-young-posse-jieun",
+      "member-nflying-seung-hyub",
+      "member-nflying-hwe-seung",
+      "member-nflying-jae-hyun",
+      "member-nflying-cha-hun",
+      "member-nflying-dong-sung",
+      "member-nflying-kwang-jin",
+      "member-lovelyz-kei",
+      "member-82major-hwang-seong-bin",
+      "member-82major-nam-seong-mo",
+      "member-82major-cho-seong-il",
+      "member-82major-park-seok-joon",
+      "member-82major-yoon-ye-chan",
+      "member-82major-kim-do-gyun",
+      "member-h1key-hwiseo",
+      "member-madein-mashiro",
+      "member-madein-yeseo",
+      "member-madein-miu",
+      "member-madein-serina",
+      "member-madein-nagomi",
+      "member-madein-suhye",
+      "member-madein-gaeun",
+      "member-riize-shotaro",
+      "member-riize-eunseok",
+      "member-riize-sungchan",
+      "member-riize-wonbin",
+      "member-riize-sohee",
+      "member-riize-anton",
+      "member-riize-seunghan",
+      "member-pow-yorch",
+      "member-pow-hyunbin",
+      "member-pow-jungbin",
+      "member-pow-dongyeon",
+      "member-pow-hong",
+      "member-meovv-sooin",
+      "member-meovv-gawon",
+      "member-meovv-anna",
+      "member-meovv-narin",
+      "member-meovv-ella",
+      "member-qwer-chodan",
+      "member-qwer-magenta",
+      "member-qwer-hina",
+      "member-qwer-siyeon",
+      "member-say-my-name-shuie",
+      "member-say-my-name-mei",
+      "member-say-my-name-kanny",
+      "member-say-my-name-soha",
+      "member-say-my-name-dohee",
+      "member-say-my-name-junhwi",
+      "member-say-my-name-seungjoo",
+      "member-izna-mai",
+      "member-izna-bang-jeemin",
+      "member-izna-koko",
+      "member-izna-ryu-sarang",
+      "member-izna-choi-jungeun",
+      "member-izna-jeong-saebi",
+      "member-izna-yoon-jiyoon",
+      "member-mamamoo-hwasa",
+      "member-mamamoo-solar",
+      "member-mamamoo-moonbyul",
+      "member-mamamoo-wheein",
+      "member-dxmon-minjae",
+      "member-dxmon-seita",
+      "member-dxmon-hee",
+      "member-dxmon-tk",
+      "member-dxmon-rex",
+      "member-dxmon-jo",
+      "member-evnne-park-hanbin",
+      "member-evnne-lee-jeonghyeon",
+      "member-evnne-mun-junghyun",
+      "member-evnne-park-jihoo",
+      "member-evnne-ji-yunseo",
+      "member-purple-kiss-yuki",
+      "member-mblaq-seungho",
+      "member-mblaq-go",
+      "member-mblaq-lee-joon",
+      "member-mblaq-thunder",
+      "member-mblaq-mir",
+      "member-miss-a-fei",
+      "member-miss-a-jia",
+      "member-miss-a-min",
+      "member-miss-a-suzy",
+      "member-hype-princess-coco",
+      "member-hype-princess-ysy",
+      "member-hype-princess-yuju",
+      "member-hype-princess-doi",
+      "member-hype-princess-rino",
+      "member-hype-princess-niko",
+      "member-hype-princess-sujin",
+      "member-ifeye-won-hwayeon",
+      "member-ifeye-taerin",
+      "member-ifeye-rahee",
+      "member-ifeye-kasia",
+      "member-ifeye-meu",
+      "member-ifeye-sasha",
+      "member-nuest-jr",
+      "member-nuest-aron",
+      "member-nuest-baekho",
+      "member-nuest-minhyun",
+      "member-nuest-ren",
+      "member-onf-hyojin",
+      "member-onf-etion",
+      "member-onf-seungjun",
+      "member-onf-wyatt",
+      "member-onf-minkyun",
+      "member-onf-yuto",
+      "member-onf-laun",
+      "member-monsta-x-shownu",
+      "member-monsta-x-minhyuk",
+      "member-monsta-x-kihyun",
+      "member-monsta-x-hyungwon",
+      "member-monsta-x-joohoney",
+      "member-monsta-x-im",
+      "member-monsta-x-wonho",
+      "member-oh-my-girl-hyojung",
+      "member-oh-my-girl-mimi",
+      "member-oh-my-girl-yooa",
+      "member-oh-my-girl-seunghee",
+      "member-oh-my-girl-yubin",
+      "member-oh-my-girl-arin",
+      "member-oh-my-girl-jiho",
+      "member-oh-my-girl-jine",
+      "member-momoland-hyebin",
+      "member-momoland-jane",
+      "member-momoland-nayun",
+      "member-momoland-jooe",
+      "member-momoland-ahin",
+      "member-momoland-nancy",
+      "member-momoland-yeonwoo",
+      "member-momoland-taeha",
+      "member-momoland-daisy",
+      "member-newjeans-minji",
+      "member-newjeans-hanni",
+      "member-newjeans-danielle",
+      "member-newjeans-haerin",
+      "member-newjeans-hyein",
+      "member-oneus-seoho",
+      "member-oneus-leedo",
+      "member-oneus-keonhee",
+      "member-oneus-hwanwoong",
+      "member-oneus-xion",
+      "member-oneus-ravn",
+      "member-atheart-michi",
+      "member-atheart-arin",
+      "member-atheart-katelyn",
+      "member-atheart-bome",
+      "member-atheart-seohyeon",
+      "member-atheart-aurora",
+      "member-atheart-nahyun",
+      "member-nexz-tomoya",
+      "member-nexz-yu",
+      "member-nexz-haru",
+      "member-nexz-so-geon",
+      "member-nexz-seita",
+      "member-nexz-hyui",
+      "member-nexz-yuki",
+      "member-ns-sign-kazuta",
+      "member-ns-sign-doha",
+      "member-ns-sign-sungyun",
+      "member-ns-sign-robin",
+      "member-ns-sign-hanjun",
+      "member-ns-sign-laurence",
+      "member-ns-sign-huiwon",
+      "member-ns-sign-hyun",
+      "member-ns-sign-junhyeok",
+      "member-ns-sign-eddie",
+      "member-nerd-connection-seo-youngjoo",
+      "member-nerd-connection-choi-seungwon",
+      "member-nerd-connection-shin-yeontae",
+      "member-nerd-connection-park-jaehyun",
+      "member-one-pact-jongwoo",
+      "member-one-pact-jay-chang",
+      "member-one-pact-seongmin",
+      "member-one-pact-yedam",
+      "member-ourbirthday-kuk-chorok",
+      "member-ourbirthday-shin-hyewon",
+      "member-ourbirthday-cho-hyejin",
+      "member-ourbirthday-u",
+      "member-ourbirthday-baby",
+      "member-ourbirthday-achiraya",
+      "member-ourbirthday-kilala",
+      "member-mont-narachan",
+      "member-mont-bitsaeon",
+      "member-mont-roda",
+      "member-unchild-yeeun",
+      "member-unchild-heekie",
+      "member-unchild-tina",
+      "member-unchild-ako",
+      "member-unchild-evon",
+      "member-unchild-haeun",
+      "member-uspeer-sian",
+      "member-uspeer-soee",
+      "member-uspeer-seoyu",
+      "member-uspeer-daon",
+      "member-uspeer-chaena",
+      "member-uspeer-roa",
+      "member-uspeer-yeowon",
+      "member-tuide-seohee",
+      "member-tuide-seoyeon",
+      "member-tuide-elena",
+      "member-tuide-jia",
+      "member-tuide-saki",
+      "member-tuide-seah",
+      "member-tuide-yi-hani",
+      "member-idid-jang-yonghoon",
+      "member-idid-kim-minjae",
+      "member-idid-park-wonbin",
+      "member-idid-chu-yoochan",
+      "member-idid-park-seonghyeon",
+      "member-idid-baek-junhyuk",
+      "member-idid-jeong-semin",
+      "member-alpha-drive-one-leo",
+      "member-alpha-drive-one-junseo",
+      "member-alpha-drive-one-arno",
+      "member-alpha-drive-one-geonwoo",
+      "member-alpha-drive-one-sangwon",
+      "member-alpha-drive-one-xinlong",
+      "member-alpha-drive-one-anxin",
+      "member-alpha-drive-one-sanghyeon",
+      "member-lngshot-ohyul",
+      "member-lngshot-ryul",
+      "member-lngshot-woojin",
+      "member-lngshot-louis",
+      "member-a2o-soul-moon",
+      "member-a2o-soul-tai",
+      "member-a2o-soul-gaku",
+      "member-a2o-soul-see-one",
+      "member-a2o-soul-seoha",
+      "member-a2o-soul-sono",
+      "member-a2o-soul-lucien",
+      "member-a2o-soul-zai",
+      "member-a2o-soul-ayden",
+      "member-a2o-soul-alure",
+      "member-a2o-soul-zet",
+      "member-a2o-soul-sora",
+      "member-a2o-soul-teo",
+      "member-a2o-soul-june",
+      "member-a2o-soul-hansung",
+      "member-lun8-jieunho",
+      "member-lun8-eunseop",
+      "member-nouera-gihyeon",
+      "member-nouera-junpyo",
+      "member-nouera-hyunjun",
+      "member-nouera-yuseop",
+      "member-nouera-lin",
+      "member-nouera-fan",
+      "member-nouera-miraku",
+      "member-nomad-sangha",
+      "member-nomad-doy",
+      "member-nomad-one",
+      "member-nomad-rivr",
+      "member-nomad-junho",
+      "member-allhours-kunho",
+      "member-allhours-youmin",
+      "member-allhours-xayden",
+      "member-allhours-minje",
+      "member-allhours-masami",
+      "member-allhours-hyunbin",
+      "member-allhours-on-n",
+      "member-pickus-ricky",
+      "member-pickus-mingeun",
+      "member-pickus-kotaro",
+      "member-pickus-hyeonseung",
+      "member-pickus-yura",
+      "member-pickus-nam-son",
+      "member-nowz-hyeonbin",
+      "member-nowz-yoon",
+      "member-nowz-yeonwoo",
+      "member-nowz-jinhyuk",
+      "member-nowz-siyun",
+      "member-aen-jiyong",
+      "member-aen-bomin",
+      "member-aen-kyuhyun",
+      "member-aen-haru",
+      "member-aen-haruto",
+      "member-aen-junseo",
+      "member-aen-kaira",
+      "member-badvillain-emma",
+      "member-badvillain-chloe-young",
+      "member-badvillain-hue",
+      "member-badvillain-ina",
+      "member-badvillain-yunseo",
+      "member-badvillain-vin",
+      "member-badvillain-kelly",
+      "member-candy-shop-soram",
+      "member-candy-shop-sui",
+      "member-candy-shop-sarang",
+      "member-candy-shop-julia",
+      "member-candy-shop-yuina"
+    ]
+  },
+  "identityExpansion": 0,
+  "merged": {
+    "strict": 8,
+    "audioMothers": 1,
+    "audio": 48,
+    "bioVisible": 38,
+    "rolesVisible": 4,
+    "groupRoleStatic": 4,
+    "visibleFields": 4,
+    "calendarBirth": 1,
+    "rootFields": 15,
+    "photo": 3,
+    "existingPhotoReview": 10,
+    "media": 210,
+    "exactPairs": 16,
+    "photoPairs": 1,
+    "genre": 7
+  },
+  "editions": [
+    {
+      "file": "releases/member-nct-taeyong.json",
+      "id": "ec8bf37c886806de14480",
+      "count": 1,
+      "full": false
+    },
+    {
+      "file": "releases/member-nct-mark.json",
+      "id": "e4f32e6d103a646a6f028",
+      "count": 1,
+      "full": false
+    },
+    {
+      "file": "releases/member-nct-mark.json",
+      "id": "e52ec81e78d2414ab316e",
+      "count": 1,
+      "full": false
+    },
+    {
+      "file": "releases/member-nct-mark.json",
+      "id": "ec6df37d42b03495f5b21",
+      "count": 1,
+      "full": false
+    },
+    {
+      "file": "releases/member-nct-taeyong.json",
+      "id": "e997892cce3deb73fc771",
+      "count": 1,
+      "full": false
+    },
+    {
+      "file": "releases/member-nct-doyoung.json",
+      "id": "ef88b3551842831067207",
+      "count": 1,
+      "full": false
+    },
+    {
+      "file": "releases/member-nct-doyoung.json",
+      "id": "e47057dde331c5508efe0",
+      "count": 2,
+      "full": false
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e878f99b2f2734bf3f9d0",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e9a190e24fa98d43ac333",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e1c737de017e7d8774f9b",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e992cd38c45bd1487ae41",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "ef6d78209c07450f4ef03",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e4787653a1bc1f4cf56e9",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "edb064ae50604da01b03c",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "eed24f6702e175bbbf1f1",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e6dfead0a29fba0c6bb80",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e19ab6994c0e209cbe301",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e6b4d2178d3c0c1a89029",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e07211c2d16d70789acc6",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e8e97178676513114fb7e",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e5e5c6503e3bddfa11498",
+      "count": 2,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e21c85f94880da5480d41",
+      "count": 13,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "ed24793053a0c88264bd5",
+      "count": 13,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "ea411c0e00a8adedfc8ad",
+      "count": 13,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e7be26f8de4c00e3a1964",
+      "count": 13,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "ee19f38b48d35880e9973",
+      "count": 13,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e52f50ecfff1710c3b41a",
+      "count": 13,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "eac337f4eddf0e9567820",
+      "count": 13,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "ec0d289d2d42a03817c6d",
+      "count": 13,
+      "full": true
+    },
+    {
+      "file": "releases/nct-wish.json",
+      "id": "e490ecd465f000db6b9f7",
+      "count": 13,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e0046b80d2a250e494340",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "ea9653935415ca8f0a95a",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e9b18cc2615fe67092533",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e2800b69cba7d791960db",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e03cde9d61125e7a5159f",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "ef5287c75a636981bb75d",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e6c6b0afc79515c6fbbef",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e4a36188ded75a6966b5d",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e160124314b1b23201072",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "eb3e01ddc23ff968a480d",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e6bb696bc2987f8e0ecb0",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e5d140ead54ca9951980b",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e158c0f369fea4144f74d",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "ea468f11c5704fe33bbd1",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e993136e24fbdf5024ed9",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "e4a6052200450533c54ef",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "eafaf9a4c82d9132503d4",
+      "count": 3,
+      "full": true
+    },
+    {
+      "file": "releases/tws.json",
+      "id": "ef03337236dd8e5871f44",
+      "count": 3,
+      "full": true
+    }
+  ],
+  "newMemberCatalogs": [
+    {
+      "id": "member-hearts2hearts-ye-on",
+      "releases": 1,
+      "positions": 1
+    }
+  ],
+  "sourceMothers": [
+    {
+      "file": "source-edition-melon-13816361",
+      "positions": 6
+    }
+  ],
+  "photos": [
+    {
+      "id": "artist-miss-a",
+      "method": "visual-original",
+      "localPath": "assets/artist-photos/artist-miss-a-flickr-2013-10-20-d19334f8.jpg"
+    },
+    {
+      "id": "member-mamamoo-moonbyul",
+      "method": "visual-original",
+      "localPath": "assets/artist-photos/member-mamamoo-moonbyul-20260830-95cb83ad.jpg"
+    },
+    {
+      "id": "member-babymonster-ruka",
+      "method": "visual-original",
+      "localPath": "assets/artist-photos/member-babymonster-ruka-20260830-87336553.jpg"
+    }
+  ],
+  "existingPhotoReview": [
+    {
+      "id": "artist-babymonster",
+      "sha": "063ce14f26718059e8661ef44c5224d6ca523e32b0e85dad481df63a2b837495",
+      "verdict": "unclear",
+      "method": "visual-original"
+    },
+    {
+      "id": "artist-babymonster",
+      "sha": "cd32f1149b55e6676002d10328cc8523b1fd15d28fff89d2ad1618c7ae11d1b3",
+      "verdict": "clear",
+      "method": "visual-original"
+    },
+    {
+      "id": "artist-babymonster",
+      "sha": "f199873e32fda880b08740927531d6fd48898e130a127e61477cb8f58b2e84d8",
+      "verdict": "clear",
+      "method": "visual-original"
+    },
+    {
+      "id": "artist-boynextdoor",
+      "sha": "96f2f0e7934eafb71a2757a04b3e2db6d01fdab8a6c4b6303fcef0f630bcab7c",
+      "verdict": "unclear",
+      "method": "visual-original"
+    },
+    {
+      "id": "artist-nayeon",
+      "sha": "846801e633b0b2da0dc267f99f1a0eb1c10d0b2bfed6b230443170dcc5fd1f26",
+      "verdict": "clear",
+      "method": "visual-original"
+    },
+    {
+      "id": "artist-xikers",
+      "sha": "c411b6714a72bc70c90c35c5533c5012e7df9bf03e4941e077d52a354cfbc167",
+      "verdict": "clear",
+      "method": "visual-original"
+    },
+    {
+      "id": "artist-xikers",
+      "sha": "dafd86a4dee0722a57b33fe9fd2665f65664e2fe2a2f070ec3298d24a3e4edc9",
+      "verdict": "clear",
+      "method": "visual-original"
+    },
+    {
+      "id": "artist-unis",
+      "sha": "ba114e6dcef91c47848243c4e88ba7baa283106685bf62e8a15f304c9e33ba0f",
+      "verdict": "clear",
+      "method": "visual-source-rendition"
+    },
+    {
+      "id": "artist-allhours",
+      "sha": "51a613b6075533296c0c38e462b2d504ffbf59606df334d2f4329cb64535b01e",
+      "verdict": "unclear",
+      "method": "visual-original"
+    },
+    {
+      "id": "artist-allhours",
+      "sha": "f85f3a8f05a1e45c6a201c0e5031454afb5dad8b716001ce7d24e60d03f0102e",
+      "verdict": "unclear",
+      "method": "visual-original"
+    }
+  ],
+  "coverFieldReview": [
+    {
+      "field": "cover",
+      "artistId": "artist-one-pact",
+      "releaseId": "e6ef0694b0910d80695b4",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-one-pact-yedam",
+      "releaseId": "e3b442fd72c059d8103c0",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-one-pact-seongmin",
+      "releaseId": "eab28453ffd5ab9ff2b15",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-one-pact-jongwoo",
+      "releaseId": "e7bc7973a0aafd52b1f1a",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-one-pact-jay-chang",
+      "releaseId": "e64d1dc7c4afd1943221f",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-ciipher-tag",
+      "releaseId": "e0291f9de6a61455bece7",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nct-u",
+      "releaseId": "ec7a56de3fffa4c6ac471",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nct-ten",
+      "releaseId": "ef1560f1dda63624113fb",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nct-taeyong",
+      "releaseId": "e3274254a5c923dd70ba0",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nct-mark",
+      "releaseId": "ec092ab823eac0b95abbb",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nct-jaehyun",
+      "releaseId": "edd1ccdb988380c3309c3",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nct-doyoung",
+      "releaseId": "e4fba616291bbb01a781e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-mamamoo-wheein",
+      "releaseId": "e59eba0cec1da14a5d1d8",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-mamamoo-solar",
+      "releaseId": "e0b7cca0c58d506791fae",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-mamamoo-moonbyul",
+      "releaseId": "ef98af608a55b0fbbb021",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-mamamoo-hwasa",
+      "releaseId": "e616236ab4bcba3033a86",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo",
+      "releaseId": "ea041fae0275bb25da721",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-ren",
+      "releaseId": "ecccabd8f437153eb5d46",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-jr",
+      "releaseId": "e66fe38a6a3c662e80fc0",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-baekho",
+      "releaseId": "e8d3566c8d0493a95a452",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-aron",
+      "releaseId": "edc5f8f9efa3b6bdd4141",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-ren",
+      "releaseId": "e709afd5295bfa767bd9e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-jr",
+      "releaseId": "e35b8222fb61fd6797591",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-baekho",
+      "releaseId": "ed4d0af0d1f1b9786c307",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-aron",
+      "releaseId": "ea722d7eeee2318c4d71e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nrg-yoomin",
+      "releaseId": "ec0e65c28cf5c5ca17560",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nrg-sunghoon",
+      "releaseId": "ebe806dcf13f4ee39087c",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nrg-myunghoon",
+      "releaseId": "ec9af75ed4b087894aec5",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-triples-s19",
+      "releaseId": "e1d7264f8a2f107e6743a",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-triples-s18",
+      "releaseId": "e8e8e085030bae2d43c2e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-triples-s17",
+      "releaseId": "ed0c120b4b07086b2bd80",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nuest",
+      "releaseId": "eb144596b3843084a158e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-minhyun",
+      "releaseId": "e9e171c512a32e3d33f3d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nuest-jr",
+      "releaseId": "e7b2beeec55bcf77f1ccf",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-naeun",
+      "releaseId": "e034ec99f235a37739b27",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-jinsol",
+      "releaseId": "e7e73fa1c98a0cd6f2376",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-monsta-x-shownu",
+      "releaseId": "e2e39de191a108f1aa246",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-monsta-x-hyungwon",
+      "releaseId": "e302c896f83f2b78267e0",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-triples",
+      "releaseId": "ed72b5c51b224d6b6251b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-triples-hatchi",
+      "releaseId": "ef7a87eb30481da4d102b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-naeun",
+      "releaseId": "e3cee02ac8a78c8315dd0",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-jinsol",
+      "releaseId": "e2a7da87fe29e79429b9b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-monsta-x-kihyun",
+      "releaseId": "e76721242c7eaa8aed479",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-jinsol",
+      "releaseId": "e9aee6c6d2e37067484d1",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-naeun",
+      "releaseId": "e2ca54de89c92c093e16f",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-jinsol",
+      "releaseId": "eca4052f4416294ff1883",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-pow",
+      "releaseId": "ee1b6aedec9c7b66a03f0",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-unis",
+      "releaseId": "ecdc79559f5c220e06204",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-artms",
+      "releaseId": "ebd14685dc5a74254cf1d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nflying",
+      "releaseId": "e390eeb55bc194b07d707",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "e95355c854e82480ec03e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nct-127",
+      "releaseId": "e3ade5f7145fdc9a05ef6",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-newjeans",
+      "releaseId": "eb1135242e99543dd27c1",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nexz",
+      "releaseId": "e6914012592d241450f14",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nct-127",
+      "releaseId": "ea36ea1d352566fd57fa2",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-naeun",
+      "releaseId": "ef22188db44b59eae571a",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nuest",
+      "releaseId": "e19dd9572a1943c7ba30f",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "eed3b19785ce40131a84c",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-unis",
+      "releaseId": "ea334088b1010bdac14fe",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-lun8",
+      "releaseId": "e2a5520ba76aaa78ec11d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-uspeer",
+      "releaseId": "eeb9994ab2b9acdeea29c",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-miss-a-fei",
+      "releaseId": "e7ae8fabc0689dd9b95db",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-izna",
+      "releaseId": "e7ff71e5098d04380bd7f",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nexz",
+      "releaseId": "e7f13200d3fa4159f772b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-dxmon",
+      "releaseId": "e8d44c3b84182a3f924c6",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "e57b1df4140357badf86f",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-tws-youngjae",
+      "releaseId": "edc18a1bac18fce0ecb26",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "e4bfbe4649cbe6230f1e8",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-20",
+      "releaseId": "ed3336cc8248d02ca973c",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "e5efe6b27e91df9a7d773",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nexz",
+      "releaseId": "e5d3b19657cc9eead7acc",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mc-the-max",
+      "releaseId": "e0fb351d653dfe8a0bbe3",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-say-my-name",
+      "releaseId": "e17d9716114953a66d0e5",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-newjeans",
+      "releaseId": "ea17c005c695200220cfb",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nct-127",
+      "releaseId": "e4f02b334d4f5caf843cc",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nuest",
+      "releaseId": "e99ec30cd70fdd4bbd38e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-primrose",
+      "releaseId": "ebd5c8ca6ceafe18f5af0",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nowz",
+      "releaseId": "eca52bb4f9f31d8cc2f99",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-we-go-6",
+      "releaseId": "e55d99d810b473ef4e4ef",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "e8faae136b269d39258fe",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo",
+      "releaseId": "ec22f88366980fd5a2123",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-qwer",
+      "releaseId": "ecc71b49304b5e73ce7a2",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-unis",
+      "releaseId": "eadaa34ca0cc917c2a1fd",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo",
+      "releaseId": "e1cc52fb5548880095cf5",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nuest",
+      "releaseId": "e753817b0cbd2f2c74b6b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-jinsol",
+      "releaseId": "e8fb782c7e28da4258bca",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "e22f1bdbb2aa15f629969",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-miss-a",
+      "releaseId": "e89a3a553567166611995",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-20",
+      "releaseId": "e69f918803c2bc4651afd",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nayeon",
+      "releaseId": "e67e68898927c57e78bed",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nowz",
+      "releaseId": "e9d105145179335714cb1",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-meomuru",
+      "releaseId": "e1f066be1ad0ff732fda7",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nexz",
+      "releaseId": "ebd44cb4a4c0e083e5e66",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nuest",
+      "releaseId": "ed0feb1c85b53b1d5c461",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nmixx",
+      "releaseId": "eda1a2e41deba450d3fbc",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nmixx",
+      "releaseId": "eb885b42a049d5e6e2c39",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-monsta-x-shownu",
+      "releaseId": "e5631c8655d6950c74b8e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nflying",
+      "releaseId": "e6b50b6bd2dae025ea2ae",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nflying",
+      "releaseId": "e11db4700672efb684120",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-allday-project",
+      "releaseId": "e1775a6c7f4d039eead34",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "e37e702e14d9b075f7fa5",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "e03615f65d1740a1e616b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo",
+      "releaseId": "eb99ca66b5c1f4399d18e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-and2ble-zhang-hao",
+      "releaseId": "e90c5fab7a2a8225e0044",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-meomuru",
+      "releaseId": "e5c68a676ebeec2aa3f1a",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mblaq",
+      "releaseId": "e0af048df651036445351",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-young-posse",
+      "releaseId": "e9c312f1272785e2d4fdd",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nayeon",
+      "releaseId": "e059575290f47ab79861d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-dxmon",
+      "releaseId": "e23970ea0c0dc4a71beb0",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-plave",
+      "releaseId": "ec6b3d264e59c9cf92bf1",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-kiss-of-life-natty",
+      "releaseId": "edcbd07f2d4c950cfb0c0",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo",
+      "releaseId": "e5a517b5a6fb67149b69d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-dxmon",
+      "releaseId": "e0f79bf69c2786351f864",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-meomuru",
+      "releaseId": "e3946e92266fa023b215d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nmixx",
+      "releaseId": "edb736d28272f3c1e582b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "e9f7cc5363bbcc1b6e192",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nmixx",
+      "releaseId": "ee8574bdb85b35a16ffb9",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-pow",
+      "releaseId": "ec2b208a3cde7dd0be193",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-rescene-zena",
+      "releaseId": "e782d1f57a4a6a0724896",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-allday-project-woochan",
+      "releaseId": "efcca49ee28401a7418fc",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mc-the-max",
+      "releaseId": "e7581d5a05597b896082b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "e07d84856095ce2005b7c",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-pow",
+      "releaseId": "e8a2c716a9744c164cd95",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nct-127",
+      "releaseId": "e31ed7fcb6fd538b998fe",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nmixx",
+      "releaseId": "e1f1f5b46488d2a0f669b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-madein-nagomi",
+      "releaseId": "e7d0111287bd4322fb001",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nct-127",
+      "releaseId": "ef6b9b50c9732cc3981fa",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nmixx",
+      "releaseId": "e9e53e935e4505cd88f68",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nmixx",
+      "releaseId": "e9396b7580508c5f75ae2",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-meovv",
+      "releaseId": "e96244be419be3df16fea",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-primrose",
+      "releaseId": "e47e69172d2c3854388d1",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo",
+      "releaseId": "e1de2113da184320ba0f9",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-riize-sohee",
+      "releaseId": "e51a09e77af4c0ff43724",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-triples-s10",
+      "releaseId": "e899ce06b0a670ed38262",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-pow",
+      "releaseId": "e21bfd328e05bf5536114",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-and2ble-yoo-seungeon",
+      "releaseId": "e5e89a90ee18c2da75a89",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "e00294dc8980155777015",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-artms",
+      "releaseId": "e1ab35392ed28e684dc01",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "e2e175467f2949c24bf67",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nowz",
+      "releaseId": "e5c38777056f1794d91cc",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-and2ble-yoo-seungeon",
+      "releaseId": "ebbef54c99962e66ac03e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "e0e732567b7cab9f4d1fb",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nowz",
+      "releaseId": "ebbd066a3cd99d1ca0fbb",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-hearts2hearts",
+      "releaseId": "e0588f5f8c6c5281210b3",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nuest",
+      "releaseId": "e805822b47c4442deb392",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nflying-seung-hyub",
+      "releaseId": "e1d3e880ee57ff8dd2703",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-nct-taeyong",
+      "releaseId": "e55cb15951bd7589f6eec",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo",
+      "releaseId": "e8b6322a704f18a4d3010",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "ea6dd7c120da6b92b3780",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-h1key-hwiseo",
+      "releaseId": "e4b448f27df74b6e7841c",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-dxmon",
+      "releaseId": "e694296510804a77b049c",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "ef1bc8a480e9464bb5e8e",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "e368e9a38ac5a1099bae4",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-tws",
+      "releaseId": "e69c1781c5feb5a2b9b3d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-20",
+      "releaseId": "e2749ce2524f9671a1ebc",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nct-dojaejung",
+      "releaseId": "e0201fa690bbc3b02cd35",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nct-127",
+      "releaseId": "e62796fe5aaf2dcd0ec5c",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nowz",
+      "releaseId": "e43856c5f3b938b62041f",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-rescene",
+      "releaseId": "ecd2b68f97183da82e4fa",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-lun8",
+      "releaseId": "ecc09b45877cfc4286a4a",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-xikers",
+      "releaseId": "e02e28026115a1ebdf6a1",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-newjeans",
+      "releaseId": "efd9d0483976d90a5b145",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-oneus-ravn",
+      "releaseId": "e8bb6285ee7263b62ae29",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-madein",
+      "releaseId": "ef9d5befa558434ac4a17",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nmixx",
+      "releaseId": "e5582c9f779bda18aa51b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-qwer",
+      "releaseId": "e34982b823c296d902eff",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-kiss-of-life-haneul",
+      "releaseId": "ed8a20c09c68e2bbdb975",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nmixx",
+      "releaseId": "e38fb0dbe147e9a2db9c6",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-pow",
+      "releaseId": "ea8d32fab72e7bebb95e8",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-unis",
+      "releaseId": "eec19d085f3bc8f6b84e1",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-unis-elisia",
+      "releaseId": "e3bc68191c3b562851968",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-triples-s10",
+      "releaseId": "e5d14ce831bd9cddc82e7",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-plave",
+      "releaseId": "e04fa38d1cce0e43c3530",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-allday-project-woochan",
+      "releaseId": "e0baf7e74e4fc173de61b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-atheart",
+      "releaseId": "eb1fc7a3b4e259fc507b5",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-monsta-x-shownu",
+      "releaseId": "e8b6880491f1acf62cc07",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-unchild",
+      "releaseId": "e1259c4a75e895e242bde",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-and2ble-zhang-hao",
+      "releaseId": "ebaecd7b40ee7e48bf4ee",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-plave",
+      "releaseId": "ead46a051b3e0a90f1a4a",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "e21e5e5cab98ea49df187",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "e91b6fb190da1f33e0fd1",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-artms",
+      "releaseId": "ebc5722f6787739062dec",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-qwer",
+      "releaseId": "ee1c72fee5eb2bd0469e9",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nexz",
+      "releaseId": "ef5a661caf6ca60a6f33d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-monsta-x-kihyun",
+      "releaseId": "ee850fe9b50d3bfb24e01",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-pow",
+      "releaseId": "e6dabb4b11e703bc39ec1",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-newjeans",
+      "releaseId": "eb1b59db5cf5485af0586",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-maktub",
+      "releaseId": "ee763a9c13f33d57932f9",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-riize",
+      "releaseId": "eeff769df3b70bcaf0ca9",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mblaq",
+      "releaseId": "ee3c4d6adb88527aa7117",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo",
+      "releaseId": "eaa36aa90103ff7705ba5",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nct-dream",
+      "releaseId": "e7df7988b9202806addcd",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-nflying",
+      "releaseId": "e7e7e73a9a705436610c9",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-april-jinsol",
+      "releaseId": "edd8a68961df6e8d61e7b",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-monsta-x-kihyun",
+      "releaseId": "eaa53210c3e0a9d5748e4",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-pow",
+      "releaseId": "e22932f9e32a0a930a0bf",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-hype-princess-ysy",
+      "releaseId": "ee31b57b34f544c5b0767",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-miss-a",
+      "releaseId": "e7dc4d77d4f1c70261f0f",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-pow",
+      "releaseId": "e28fddf341e0918cac7e3",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo",
+      "releaseId": "e31c62c6abb7e9133c98d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-xikers-yechan",
+      "releaseId": "e02be831898a19dd966f4",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-riize-sungchan",
+      "releaseId": "e6a9aea2e9206d77b6331",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-one-pact-jongwoo",
+      "releaseId": "e2513f6fa982e143ad276",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-one-pact-jay-chang",
+      "releaseId": "e95741437e9a40231e938",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-loona-jinsoul",
+      "releaseId": "ec75ae166efedf22c72ca",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "member-loona-jinsoul",
+      "releaseId": "e93f84f61509e7ae1997c",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mc-the-max",
+      "releaseId": "ef115434c3e1c80579809",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo-plus",
+      "releaseId": "e2fdbb8b6bb9786f72523",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-mamamoo-plus",
+      "releaseId": "ea21b8bf5e4a5047ee57d",
+      "trackId": null
+    },
+    {
+      "field": "cover",
+      "artistId": "artist-20",
+      "releaseId": "e6addc23996051d19e3d3",
+      "trackId": null
+    }
+  ],
+  "genreTrackIds": [
+    "t94184201cc39a16b511c",
+    "ta38cb283bf6ca196d8a0",
+    "t5ea4ef9fc8d9b372282d",
+    "t06912e98e3706a676c86",
+    "t5f666eea62ddbbb18861",
+    "t49c93970495711616765",
+    "t45f444e091ccf7d8418e"
+  ],
+  "newMediaProviderExactPairs": [
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39307/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39307_Ots_extralarge.jpg?22052025072652",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39308/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39308_Ots_extralarge.jpg?22052025072652",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39309/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39309_Yyv_extralarge.jpg?22052025072652",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39310/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39310_Yyv_extralarge.jpg?22052025072652",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39311/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39311_Yyv_extralarge.jpg?22052025072653",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39312/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39312_Yyv_extralarge.jpg?22052025072653",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39336/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39336_ezn_extralarge.jpg?08062026090013",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39337/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39337_wKM_extralarge.jpg?08062026090013",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39338/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39338_wKM_extralarge.jpg?08062026090013",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39339/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39339_wKM_extralarge.jpg?08062026090013",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39340/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39340_ovM_extralarge.jpg?08062026090013",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39341/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39341_ovM_extralarge.jpg?08062026090013",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39305/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39305_Ots_extralarge.jpg?22052025072652",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-39306/",
+      "https://content-jp.umgi.net/products/ty/TYCT-39306_Ots_extralarge.jpg?22052025072652",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/pdcv-5086/",
+      "https://content-jp.umgi.net/products/pd/PDCV-5086_wIS_extralarge.jpg?22052025072652",
+      500,
+      500
+    ],
+    [
+      "Universal Music Japan",
+      "https://www.universal-music.co.jp/tws/products/tyct-30159/",
+      "https://content-jp.umgi.net/products/ty/TYCT-30159_Ots_extralarge.jpg?22052025072652",
+      500,
+      500
+    ]
+  ],
+  "newPhotoEvidence": [
+    {
+      "id": "member-mamamoo-moonbyul",
+      "targetField": "photos",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Mamamoo_%2855536295404%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mamamoo_%2855536295404%29.jpg",
+        "credit": "David Lee",
+        "date": "2026-08-30",
+        "w": 2201,
+        "h": 3302,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceSha1": "368d1f4622b7e47f82b18d9aea91d907eec022ec",
+        "sourceSha256": "95cb83ad3d02138465490ac80537cfdb7f0c6efe7d3e555abd788fde9baffd79",
+        "localW": 2201,
+        "localH": 3302,
+        "localSha256": "95cb83ad3d02138465490ac80537cfdb7f0c6efe7d3e555abd788fde9baffd79",
+        "alt": "mamamoo-moonbyul 2026-08-30 现场照片",
+        "permissionSource": "https://commons.wikimedia.org/wiki/File:Mamamoo_%2855536295404%29.jpg",
+        "localPath": "assets/artist-photos/member-mamamoo-moonbyul-20260830-95cb83ad.jpg",
+        "localNote": "原始整幅原图，不作缩放、裁切或AI增强",
+        "visualVerified": true,
+        "contextOnly": false,
+        "fullGroupPortrait": false,
+        "personalPortrait": true,
+        "strictHd": true,
+        "sourceOriginalFullFrame": true,
+        "nativePixelPortraitCrop": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "95cb83ad3d02138465490ac80537cfdb7f0c6efe7d3e555abd788fde9baffd79",
+          "verdict": "clear",
+          "reason": "原图2201×3302及未放大原生主体细部实查，发丝、眼睫、麦克风文字与衣料清晰，单人现场摄影。",
+          "checkedAt": "2026-12-29"
+        },
+        "creatorSource": "https://www.flickr.com/photos/davidjlee/55536295404/"
+      }
+    },
+    {
+      "id": "member-babymonster-ruka",
+      "targetField": "photos",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ruka_30082026.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ruka_30082026.jpg",
+        "credit": "Asalover2004",
+        "date": "2026-08-30",
+        "w": 4640,
+        "h": 6960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceSha1": "c2e4ec90733a1b6f7a44d4c0e3bd0713f86433a4",
+        "sourceSha256": "bb2a8a60e4679848360032e364d3721014e190e4979abf85adc51af2dbd5dbeb",
+        "localW": 2340,
+        "localH": 2670,
+        "localSha256": "87336553a9a73761d6cb5683f4fa5f814fdcb4e622730c63ed00da65566654a0",
+        "alt": "babymonster-ruka 2026-08-30 现场照片",
+        "permissionSource": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ruka_30082026.jpg",
+        "localPath": "assets/artist-photos/member-babymonster-ruka-20260830-87336553.jpg",
+        "localNote": "作者许可 CC BY-SA 4.0，原始现场照按原生像素裁取独立肖像；按同许可证发布，无AI、无缩放。",
+        "visualVerified": true,
+        "contextOnly": false,
+        "fullGroupPortrait": false,
+        "personalPortrait": true,
+        "strictHd": false,
+        "sourceOriginalFullFrame": false,
+        "nativePixelPortraitCrop": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "87336553a9a73761d6cb5683f4fa5f814fdcb4e622730c63ed00da65566654a0",
+          "verdict": "clear",
+          "reason": "原生清晰局部实查，发丝、虹膜及眼睫均可辨，裁取作者题注中的主角；完整母图有其他成员故不计严格原图。",
+          "checkedAt": "2026-12-29"
+        },
+        "sourceCropBox": [
+          1160,
+          1880,
+          3500,
+          4550
+        ],
+        "cropCoordinateSystem": "EXIF转正后的原生像素",
+        "sourceOriginalDimensions": [
+          4640,
+          6960
+        ],
+        "sourceParentSha256": "bb2a8a60e4679848360032e364d3721014e190e4979abf85adc51af2dbd5dbeb",
+        "sourceParentUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ruka_30082026.jpg"
+      }
+    },
+    {
+      "id": "artist-miss-a",
+      "targetField": "photo",
+      "photo": {
+        "url": "https://live.staticflickr.com/3697/11040012933_420c766b45_b.jpg",
+        "page": "https://www.flickr.com/photos/koreanet/11040012933/",
+        "credit": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+        "date": "2013-10-20",
+        "w": 1024,
+        "h": 669,
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "permissionSource": "https://www.flickr.com/photos/koreanet/11040012933/",
+        "alt": "miss A四名成员于2013 K-POP World Festival长原活动历史团体合影",
+        "sourceSha1": "ca5fef18ae111f4270d0ab6ebbe05f1b89b73f13",
+        "sourceSha256": "d19334f80b8a8d5ef3a8dceda2e8266c33294d4304e190a0407f5f93565dd2d9",
+        "localW": 1024,
+        "localH": 669,
+        "localSha256": "d19334f80b8a8d5ef3a8dceda2e8266c33294d4304e190a0407f5f93565dd2d9",
+        "localPath": "assets/artist-photos/artist-miss-a-flickr-2013-10-20-d19334f8.jpg",
+        "localNote": "Korea.net官方原始摄影师Flickr明示CC BY-SA 2.0；保存来源直接提供的1024×669 JPEG原字节，未放大、未裁切、未截图。Commons文件页确证miss A四人历史团照（https://commons.wikimedia.org/wiki/File:Miss_A_at_the_Korea_KPOP_World_Festival_2013.jpg）。",
+        "visualVerified": true,
+        "contextOnly": false,
+        "fullGroupPortrait": true,
+        "personalPortrait": false,
+        "identitySource": "https://commons.wikimedia.org/wiki/File:Miss_A_at_the_Korea_KPOP_World_Festival_2013.jpg",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d19334f80b8a8d5ef3a8dceda2e8266c33294d4304e190a0407f5f93565dd2d9",
+          "verdict": "clear",
+          "reason": "实际原始摄影者公开JPEG原字节（该页最大可用发布版本），在1024×669原生分辨率可清楚辨识四名成员面部眼部五官及发丝与衣纹；无可见插值、人为放大或屏幕截图。",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    }
+  ],
+  "coverReviewEvidence": {
+    "clear": {
+      "fields": 189,
+      "url": 156,
+      "byteSHA": 156,
+      "pixelSHA": 156
+    },
+    "unclear": {
+      "fields": 17,
+      "url": 17,
+      "byteSHA": 17,
+      "pixelSHA": 17
+    },
+    "missingRestores": 6,
+    "concreteGenres": 7,
+    "testedUniqueURLs": 327,
+    "timeout": 146,
+    "notClassified": 8
+  },
+  "twsOfficialCoverReview": {
+    "newAllowlist": [
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39305/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39305_Ots_extralarge.jpg?22052025072652",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39306/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39306_Ots_extralarge.jpg?22052025072652",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/pdcv-5086/",
+        "https://content-jp.umgi.net/products/pd/PDCV-5086_wIS_extralarge.jpg?22052025072652",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39307/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39307_Ots_extralarge.jpg?22052025072652",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39308/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39308_Ots_extralarge.jpg?22052025072652",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39309/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39309_Yyv_extralarge.jpg?22052025072652",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39310/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39310_Yyv_extralarge.jpg?22052025072652",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39311/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39311_Yyv_extralarge.jpg?22052025072653",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39312/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39312_Yyv_extralarge.jpg?22052025072653",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39336/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39336_ezn_extralarge.jpg?08062026090013",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39337/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39337_wKM_extralarge.jpg?08062026090013",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39338/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39338_wKM_extralarge.jpg?08062026090013",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39339/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39339_wKM_extralarge.jpg?08062026090013",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39340/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39340_ovM_extralarge.jpg?08062026090013",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-39341/",
+        "https://content-jp.umgi.net/products/ty/TYCT-39341_ovM_extralarge.jpg?08062026090013",
+        500,
+        500
+      ],
+      [
+        "Universal Music Japan",
+        "https://www.universal-music.co.jp/tws/products/tyct-30159/",
+        "https://content-jp.umgi.net/products/ty/TYCT-30159_Ots_extralarge.jpg?22052025072652",
+        500,
+        500
+      ]
+    ],
+    "records": [
+      {
+        "catalogNumber": "TYCT-39305",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39305_Ots_extralarge.jpg?22052025072652",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39305/",
+        "title": "はじめまして [初回限定盤A][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "6145a1f7a713f613027c5b1f1686fc1d2719267e52fddd445f6a00ddce4e5173",
+        "pixelSha256": "f4e0a53fc60bb931432e55ee4c293ddc9f41117dcf02909d4805feb56c019a37",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": false,
+        "reason": "原生500方图目视文字和设计清晰，左右白边导致有效封面短边368；不计真高清。"
+      },
+      {
+        "catalogNumber": "TYCT-39306",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39306_Ots_extralarge.jpg?22052025072652",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39306/",
+        "title": "はじめまして [初回限定盤B][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "00148a7963457782c1bdacd88672e730015a95a3f2c9b283499965b9434401a7",
+        "pixelSha256": "27823fbbd6400db5af44e1607d1c64d393eb7f69c9ce57ec633faaecdb0c1767",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": false,
+        "reason": "原生500方图目视文字和设计清晰，左右白边导致有效封面短边368；不计真高清。"
+      },
+      {
+        "catalogNumber": "PDCV-5086",
+        "url": "https://content-jp.umgi.net/products/pd/PDCV-5086_wIS_extralarge.jpg?22052025072652",
+        "source": "https://www.universal-music.co.jp/tws/products/pdcv-5086/",
+        "title": "はじめまして [UNIVERSAL MUSIC STORE限定盤][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "85060c652cf23880205f7fbb79c0c7151067df14b57b91789e9b85d6ec6de208",
+        "pixelSha256": "71b46c7d86c2886ce4cf2fe186f92a392e36f5906207a3ede6680670f69f5fcc",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "PROV-5044",
+        "failure": "HTTP Error 404: Not Found",
+        "verdict": "unknown",
+        "approvedCover": false,
+        "reason": "官方独立商品页404，未重复请求。"
+      },
+      {
+        "catalogNumber": "TYCT-39334",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39334_Tuk_extralarge.jpg?08062026090013",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39334/",
+        "title": "SODA SODA [初回限定盤A][CD MAXI][+フォトブック] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "97d0e6a12ac9904226030c688984dbe68c726185bac0b2f6bc7f74861b1d07ce",
+        "pixelSha256": "be9ff76d87f754150bc45832b4d8d9990b82ec6ab10ce900fd0a1c2364040f2f",
+        "verdict": "unknown",
+        "approvedCover": false,
+        "reason": "实际目视为独立外包装/营销框内商品配置展示，非单独封面图；排除。"
+      },
+      {
+        "catalogNumber": "TYCT-39335",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39335_ezn_extralarge.jpg?08062026090013",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39335/",
+        "title": "SODA SODA [初回限定盤B][CD MAXI][+フォトブック] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "66f4993f6c7aef236c2847947c87114f3cec07c123b3b63a4425a99e300148ec",
+        "pixelSha256": "6d1a81244ae6b622869893ab2999f0421304db4e84c39e0ee4c440054154db7a",
+        "verdict": "unknown",
+        "approvedCover": false,
+        "reason": "实际目视为独立外包装/营销框内商品配置展示，非单独封面图；排除。"
+      },
+      {
+        "catalogNumber": "TYCT-39307",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39307_Ots_extralarge.jpg?22052025072652",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39307/",
+        "title": "はじめまして [メンバーソロジャケット盤（SHINYU）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "c0289b98a372fda752ecfa5299ca80cd80034c652898b98e2a52b0b84b8e8227",
+        "pixelSha256": "7dd0b4ff5c65ce05aec57e071300b3beb90620addb8a73fce551344730b6f9db",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39308",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39308_Ots_extralarge.jpg?22052025072652",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39308/",
+        "title": "はじめまして [メンバーソロジャケット盤（DOHOON）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "dde42b7095751973a20eeb396222d0f04cdd44f0493483710cef1627825c6e88",
+        "pixelSha256": "da59d9d6c79027566d7972d798359cf1301f1c853d29c643c0e270930584b3f5",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39309",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39309_Yyv_extralarge.jpg?22052025072652",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39309/",
+        "title": "はじめまして [メンバーソロジャケット盤（YOUNGJAE）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "9f8b647da3c3be9bbedbca944a17db93929ee59694d0ceba927ec51b07cf4679",
+        "pixelSha256": "7c5e6879e2104b18cfe60d7b66a5efec0367fb39bca95e33ff4b4484220eb5f2",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39310",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39310_Yyv_extralarge.jpg?22052025072652",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39310/",
+        "title": "はじめまして [メンバーソロジャケット盤（HANJIN）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "9710755a22e86e2b2d786c39663a04a1369597c69aede1fa13e7943564d938e4",
+        "pixelSha256": "8c190d93c8eeed2b56ea1c2ae4da9c596346b89a82e87cfe9fd68acc8e7d8294",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39311",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39311_Yyv_extralarge.jpg?22052025072653",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39311/",
+        "title": "はじめまして [メンバーソロジャケット盤（JIHOON）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "d3fa252716ecf3dcc940835b5f0bbf879b5739baa299892c0a963c47f129fb42",
+        "pixelSha256": "d79ded3e503e77432b5790b32c50e64bbb8c628e0dc29a12c1326776dc7052b1",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39312",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39312_Yyv_extralarge.jpg?22052025072653",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39312/",
+        "title": "はじめまして [メンバーソロジャケット盤（KYUNGMIN）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "c56ec3c5cb8e503210251b94b76d5ddbe2352cfa251d2bde262223ee6ae8c18d",
+        "pixelSha256": "af9dbece85c44a280ea20560ff636e0ea0d69a0040966ebd5e37cd8d020aecc5",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39336",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39336_ezn_extralarge.jpg?08062026090013",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39336/",
+        "title": "SODA SODA [メンバーソロジャケット盤（SHINYU）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "09014231ef30b3685df7330db62c5e90eaa9d4f28fd7d64b03db721dcd71b3b9",
+        "pixelSha256": "7f7a17fc37f7fb2879e8e6f8d8762d9c89ee75b43a1f339659ad28cea24608ef",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39337",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39337_wKM_extralarge.jpg?08062026090013",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39337/",
+        "title": "SODA SODA [メンバーソロジャケット盤（DOHOON）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "fdd4557b0be6383466ee6a4143f76185c41d540c2c70828d65159be29fc5b86e",
+        "pixelSha256": "9df39207da4af0599826332d4220b7f51b2482233337731d8216d64373c59437",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39338",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39338_wKM_extralarge.jpg?08062026090013",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39338/",
+        "title": "SODA SODA [メンバーソロジャケット盤（YOUNGJAE）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "b2e8561466041f565a3938789e57be4bed0f05770c39cd7da8095939ac068e0d",
+        "pixelSha256": "801c39a34612d6edb570f5a6a74913002fce8cd33c5dc99a069d2c2913a26438",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39339",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39339_wKM_extralarge.jpg?08062026090013",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39339/",
+        "title": "SODA SODA [メンバーソロジャケット盤（HANJIN）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "99201249bf8ef12aa6ed6f8c4c6685714ffcf72200d54ee306883df465f7cd36",
+        "pixelSha256": "4185d3c3f7e67a2406d3b3f54dda87aa6dcc8a9f86dd83325a59248e68ce28dc",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39340",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39340_ovM_extralarge.jpg?08062026090013",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39340/",
+        "title": "SODA SODA [メンバーソロジャケット盤（JIHOON）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "41a86dc0bf076f7c57ef8d8a4ad20a95877b47d4242897c93ebc75e8c83e65e4",
+        "pixelSha256": "5f8c76c3653323d4b177eaeaead03ce10997e82069385dfd724268cf36f1044c",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-39341",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39341_ovM_extralarge.jpg?08062026090013",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39341/",
+        "title": "SODA SODA [メンバーソロジャケット盤（KYUNGMIN）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "a667ee87cf4fdb8e15d61d4a96327b335bc08bfa9716616984c4877bbf895fc3",
+        "pixelSha256": "7875708ef0e1a3c98f42e33b5d43e70abc694fc037bf6662f6d990c3c2b8ac9c",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-30159",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-30159_Ots_extralarge.jpg?22052025072652",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-30159/",
+        "title": "はじめまして [通常盤][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "995218769d0cb0aa53d7e83d28a79d3b0cee8f0a29ebfaa94213fa710560aabf",
+        "pixelSha256": "77f686f7e0396effb1e6ee5ccea9268a2690e50419f18fdeedbdb848bb4220fc",
+        "approvedCover": true,
+        "provider": "Universal Music Japan",
+        "verdict": "clear",
+        "strictHd": true,
+        "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。"
+      },
+      {
+        "catalogNumber": "TYCT-30167",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-30167_Tuk_extralarge.jpg?08062026090013",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-30167/",
+        "title": "SODA SODA [通常盤][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "w": 500,
+        "h": 500,
+        "sha256": "be7f15cb63eff2a37528da1b665bcefe126b48b9a51763e0d4e02a6b258c8c24",
+        "pixelSha256": "6d63368de83b5c398a07167882b480e4da68d25bf76e4d35024fe24169ad010f",
+        "verdict": "unknown",
+        "approvedCover": false,
+        "reason": "实际目视为独立外包装/营销框内商品配置展示，非单独封面图；排除。"
+      }
+    ],
+    "coverOps": 15,
+    "newHd": 13
+  },
+  "remainingStrict": {
+    "strictBefore": 11,
+    "strictResolved": 0,
+    "remaining": [
+      {
+        "catalog": "unb",
+        "routeId": "eb98f3a4792292777b0e6",
+        "source": "https://music.apple.com/us/album/sugar-man-2-pt-17-single/1383667477?uo=4",
+        "reason": "新加坡Apple同ID公开2声明仅第1；既有Spotify独立2曲。"
+      },
+      {
+        "catalog": "sharp",
+        "routeId": "e9a70c37c1c5d8da273ff",
+        "source": "https://music.apple.com/us/album/4ever-feel-so-good-none/1618872508?uo=4",
+        "reason": "新加坡Apple可见原2–13与12声明；Bugs历史14独立。"
+      },
+      {
+        "catalog": "member-spica-bohyung",
+        "routeId": "ea961232773925210bf4d",
+        "source": "https://music.apple.com/us/album/1267768621",
+        "reason": "新加坡Apple声明3、公开2/3；Bugs三曲替代已存。"
+      },
+      {
+        "catalog": "member-papaya-se-jung",
+        "routeId": "e5ca418d4c85091ac27fc",
+        "source": "https://music.bugs.co.kr/album/20284948",
+        "reason": "Bugs同版索引完整显示当前9曲及原介绍10编号，原#8题名반의 반已核、现无直接演唱署名；独立Part8女性版민선e及#10男性版不构成#8合集确证；不计严格。"
+      },
+      {
+        "catalog": "member-mamamoo-solar",
+        "routeId": "ea69b8c3edfe286978f6a",
+        "source": "https://music.apple.com/us/album/1775575059",
+        "reason": "新加坡Apple声明2仅第2可见；Bugs独立2已存。"
+      },
+      {
+        "catalog": "member-finkl-hyori",
+        "routeId": "e7e2d547f069dc6203e20",
+        "source": "https://music.apple.com/us/album/1389706026",
+        "reason": "新加坡Apple声明7，公开2、3、8、9、10、12、13；Bugs原始14独立。"
+      },
+      {
+        "catalog": "member-2ne1-dara",
+        "routeId": "efaa188e915bb2164a310",
+        "source": "https://music.apple.com/us/album/sandara/204526145",
+        "reason": "新加坡Apple声明3，公开1、2、6；2004-07另版5首不合并。"
+      },
+      {
+        "catalog": "koyote",
+        "routeId": "e94c021deb1446311edf8",
+        "source": "https://music.apple.com/us/album/1999-ep/804455526?uo=4",
+        "reason": "新加坡Apple声明4，公开1、2、3、6；原Bugs6独立。"
+      },
+      {
+        "catalog": "k-will",
+        "routeId": "e3e74fc92a3c3b7c5bd8c",
+        "source": "https://music.apple.com/us/album/missing-you/439857792?uo=4",
+        "reason": "新加坡Apple声明15、原序缺10、14、16；可链接Bugs18独立。"
+      },
+      {
+        "catalog": "hyolyn",
+        "routeId": "e3a8232f7c07dda9d8414",
+        "source": "https://music.apple.com/us/album/691016457",
+        "reason": "新加坡Apple声明9仅8公开，缺第4；可链接Spotify8独立。"
+      },
+      {
+        "catalog": "epik-high",
+        "routeId": "e2a40547eade8e24acebc",
+        "source": "https://music.bugs.co.kr/album/8022363",
+        "reason": "Bugs独立曲页已核儿童合唱团Full及30秒 ver1/2、Epik High Full等，但同一母版所有原编号和完整2号曲缺独立直接确证，不计严格。"
+      }
+    ],
+    "note": "27 same-collection iTunes AU/CA/US checks returned gaps or original positions not sequential; Bugs503 then stopped. Epik High alternate source insufficient for exact same mother; no false claims."
+  },
+  "historicalBirthdayAdded": "dxmon-jo",
+  "after": {
+    "schema": "trackline-completeness.v1",
+    "global": {
+      "editions": 21686,
+      "positions": 84278,
+      "editionExact": 17753,
+      "editionSource": 21686,
+      "editionDay": 21601,
+      "editionType": 18625,
+      "editionCover": 19050,
+      "editionHDCover": 3922,
+      "editionVisibleCover": 18674,
+      "editionLargeCover": 13862,
+      "trackCover": 69366,
+      "trackHDCover": 16666,
+      "trackVisibleCover": 66530,
+      "trackLargeCover": 52891,
+      "directTrackPositions": 72461,
+      "trackGenreAny": 53164,
+      "trackGenreSpecific": 5119,
+      "trackRole": 9525,
+      "trackLanguage": 10622,
+      "withoutDirectRecordingId": 11817,
+      "trackLyricsSource": 262,
+      "editionIntro": 1922,
+      "editionIntroShared": 1468,
+      "trackIntro": 3819,
+      "trackIntroShared": 2891,
+      "editionMother": 3922,
+      "editionIntroStored": 494,
+      "editionIntroExact": 454,
+      "editionWithExplicitVariants": 79,
+      "editionVariantPositions": 183,
+      "editionWithMultipleCoverAssets": 66,
+      "trackIntroExact": 928,
+      "pendingIdentityEditions": 2,
+      "uniqueCoverAssetKeys": 15573,
+      "coverRenditions": 15645,
+      "coverRenderClear": 2360,
+      "coverRenderUnclear": 269,
+      "coverRenderUnknown": 13016,
+      "coverClearVerifiedAssets": 2337,
+      "coverUnclearVerifiedAssets": 269,
+      "coverClarityUnknownAssets": 12967,
+      "uniqueExplicitVariantAssetKeys": 180,
+      "recordingsByProviderId": 66349,
+      "recordingsWithCover": 59401,
+      "recordingsAllPositionsCover": 58580,
+      "recordingsMultipleCoverAssetKeys": 254,
+      "profiles": 2018,
+      "photoZero": 1111,
+      "photoOne": 341,
+      "photoTwoToFour": 348,
+      "photoFiveToFifteen": 209,
+      "photoOverFifteen": 9,
+      "photoAtLeastTwo": 566,
+      "photoAtLeastFive": 218,
+      "photoAtLeastFifteen": 12,
+      "photoAssociations": 2888,
+      "photoClearVerifiedAssociations": 1269,
+      "photoUnclearVerifiedAssociations": 1606,
+      "photoClearPortraitCropAssociations": 7,
+      "photoHDAtLeastOne": 583,
+      "photoHDAtLeastTwo": 275,
+      "photoHDAtLeastFive": 47,
+      "photoHDAtLeastFifteen": 2,
+      "photoVisibleAssociations": 1282,
+      "profilesWithAudio": 1622,
+      "members": 1633,
+      "birthday": 1604,
+      "nationality": 1601,
+      "profileIntroSource": 1692,
+      "profileAgency": 729,
+      "rootProfiles": 385,
+      "rootGroupProfiles": 328,
+      "rootGroupEmblemKnown": 73,
+      "rootGroupEmblemVector": 25,
+      "rootGroupEmblemOfficialNativeVector": 5,
+      "rootFandomInherited": 23,
+      "rootFandom": 252,
+      "profileLabel": 354,
+      "memberPosition": 1574,
+      "memberPositionConcrete": 1582,
+      "profileOfficialName": 326,
+      "profileAlias": 1152,
+      "rootEmblem": 73,
+      "rootLightstickProduct": 64,
+      "rootEmblemImage": 34,
+      "rootLightstick": 48,
+      "rootGroupClassificationUnknown": 5,
+      "excludedNonOriginalPhotos": 5,
+      "photoClarityUnknownAssociations": 13,
+      "photoUniqueEligibleSHA": 2876,
+      "photoUniqueClearVerified": 1267,
+      "photoUniqueUnclear": 1596,
+      "photoUniqueUnknown": 13
+    },
+    "batch": {
+      "editions": 3743,
+      "positions": 11037,
+      "editionExact": 2886,
+      "editionSource": 3743,
+      "editionDay": 3740,
+      "editionType": 2735,
+      "editionIntro": 253,
+      "editionIntroShared": 147,
+      "editionCover": 3379,
+      "editionVisibleCover": 3321,
+      "trackCover": 10006,
+      "trackVisibleCover": 9773,
+      "directTrackPositions": 9675,
+      "trackGenreAny": 8064,
+      "editionLargeCover": 2446,
+      "trackLargeCover": 6868,
+      "trackRole": 1664,
+      "trackLanguage": 1643,
+      "editionHDCover": 1158,
+      "trackHDCover": 3214,
+      "editionMother": 856,
+      "trackGenreSpecific": 1700,
+      "trackIntro": 419,
+      "trackIntroShared": 149,
+      "withoutDirectRecordingId": 1362,
+      "editionWithExplicitVariants": 5,
+      "editionVariantPositions": 8,
+      "editionWithMultipleCoverAssets": 5,
+      "trackLyricsSource": 36,
+      "editionIntroStored": 107,
+      "editionIntroExact": 106,
+      "trackIntroExact": 270,
+      "uniqueCoverAssetKeys": 2793,
+      "coverRenditions": 2803,
+      "coverRenderClear": 747,
+      "coverRenderUnclear": 37,
+      "coverRenderUnknown": 2019,
+      "coverClearVerifiedAssets": 742,
+      "coverUnclearVerifiedAssets": 37,
+      "coverClarityUnknownAssets": 2014,
+      "uniqueExplicitVariantAssetKeys": 8,
+      "recordingsByProviderId": 8866,
+      "recordingsWithCover": 8637,
+      "recordingsAllPositionsCover": 8624,
+      "recordingsMultipleCoverAssetKeys": 23,
+      "profiles": 692,
+      "photoZero": 477,
+      "photoOne": 92,
+      "photoTwoToFour": 86,
+      "photoFiveToFifteen": 37,
+      "photoOverFifteen": 0,
+      "photoAtLeastTwo": 123,
+      "photoAtLeastFive": 37,
+      "photoAtLeastFifteen": 1,
+      "photoAssociations": 587,
+      "photoClearVerifiedAssociations": 235,
+      "photoUnclearVerifiedAssociations": 347,
+      "photoClearPortraitCropAssociations": 1,
+      "photoHDAtLeastOne": 132,
+      "photoHDAtLeastTwo": 52,
+      "photoHDAtLeastFive": 5,
+      "photoHDAtLeastFifteen": 0,
+      "photoVisibleAssociations": 240,
+      "profilesWithAudio": 457,
+      "members": 569,
+      "birthday": 553,
+      "nationality": 552,
+      "memberPosition": 542,
+      "memberPositionConcrete": 555,
+      "profileIntroSource": 600,
+      "profileAlias": 373,
+      "profileOfficialName": 117,
+      "profileAgency": 307,
+      "profileLabel": 150,
+      "rootProfiles": 123,
+      "rootGroupProfiles": 114,
+      "rootGroupEmblemKnown": 30,
+      "rootGroupEmblemVector": 11,
+      "rootGroupEmblemOfficialNativeVector": 3,
+      "rootFandomInherited": 5,
+      "rootFandom": 81,
+      "rootEmblem": 30,
+      "rootLightstickProduct": 21,
+      "rootEmblemImage": 15,
+      "rootLightstick": 11,
+      "rootGroupClassificationUnknown": 4,
+      "excludedNonOriginalPhotos": 2,
+      "photoClarityUnknownAssociations": 5,
+      "photoUniqueEligibleSHA": 587,
+      "photoUniqueClearVerified": 235,
+      "photoUniqueUnclear": 347,
+      "photoUniqueUnknown": 5
+    },
+    "notes": [
+      "音频发行视图和曲位分母排除身份待核／排除及纯视频，完整版次与成员实际参与视图分开，源母版单独保留。",
+      "覆盖率以当前已收录范围为分母；生涯发行总量和未发现的封面版本未知，不能宣称全生涯或准确率已达标。简介含此前已有源稿的共享题名说明，另列逐版逐曲位来源；自动标题／日期占位不计入。",
+      "仅按可核同平台录音ID合并，不凭曲名合并不同录音/平台；同一ID不同封面不增加歌曲数，同图分辨率归一。来源图标识不能证明视觉设计完全不同；历史替换图不算新版本。",
+      "清晰度仅承认原图目视锐度及SHA绑定的证据；大图尺寸、正常解码或已确认身份都不等于清晰。未测独立列示；最终目标100%，99.98%仅阶段线，不以未知冒充达标。已确认不清晰的原图停止展示但保留原始证据，历史原图覆盖与实际可展示覆盖分列。官方标识的合法归档矢量仅计已核团体/分队且有本地SVG、SHA一致、不含嵌入位图；另列有确证官方母图来源的原生矢量；尚未能判定团体类型独立列示。"
+    ]
+  },
+  "verification": {
+    "oldWorkRoutes": 107379,
+    "newWorkRoutes": 107643,
+    "lostOldRoutes": 0,
+    "duplicateRoutes": 0,
+    "sourceParity": "48 existing catalog editions 207 positions + 1 true YE-ON view 1 position + 1 exact full mother 6 positions; existing changes only 210 cover fields, 8 SKU fields+edition notes and 6 NFC titles, no lost IDs",
+    "testStatus": "Source regression passes; generated work index exact route comparison passes; actual deployment verification follows"
+  }
+}

@@ -76,7 +76,16 @@
         "w": 640,
         "h": 640,
         "sha256": "9454d38c2affbaaf5fd8ac717ed6cb5b96149d3b6a10acf6d7f6e95dc82ddfbb",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "7deb15641926dfc1f69d74d7886dc1f29c0d7e187baf533d204c94f1567c409c",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "9454d38c2affbaaf5fd8ac717ed6cb5b96149d3b6a10acf6d7f6e95dc82ddfbb",
+          "checkedAt": "2026-12-29"
+        }
       },
       "rights": {
         "name": "℗ 2026 글로리웨이브사운드 under licence to Vlending Corporation",
@@ -211,7 +220,17 @@
         "w": 640,
         "h": 640,
         "sha256": "7deb58b0f87bcc2e6aed4529374979701dd8572862e0b53b53162277cec823b1",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "c59e5c21639c92b4f9208f8bd8098308684b7879abc876c35f9e0c57723ae6ec",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台640像素，但原像素局部主体或轮廓模糊，不达到严格清晰要求",
+          "sha256": "7deb58b0f87bcc2e6aed4529374979701dd8572862e0b53b53162277cec823b1",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "rights": {
         "name": "℗ 2026 2026 글로리웨이브 사운드 under licence to Vlending Corporation",
@@ -324,7 +343,17 @@
         "w": 640,
         "h": 640,
         "sha256": "5077bd34cc3ae1e3671dfa1d6d5df4e9077260dd80ed3d63f086d102eb3b0465",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个录音ID一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "e393f960af3c584f9f18411c7d446e0c190d7debbf5a5887248adaa8e36a7060",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台640像素，但原像素局部主体或轮廓模糊，不达到严格清晰要求",
+          "sha256": "5077bd34cc3ae1e3671dfa1d6d5df4e9077260dd80ed3d63f086d102eb3b0465",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "rights": {
         "name": "℗ 2026 글로리웨이브 사운드 under licence to Vlending Corporation",

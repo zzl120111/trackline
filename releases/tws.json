@@ -413,7 +413,16 @@
         "w": 640,
         "h": 640,
         "sha256": "cc26de95471308911857c6013e8a4a66b482d278d76affe8815bbcc85f321cf1",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "3ce1d08ac73640bf24ec334ad255a5fbd6e48201452a03ff2877893f2fc562ab",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "cc26de95471308911857c6013e8a4a66b482d278d76affe8815bbcc85f321cf1",
+          "checkedAt": "2026-12-29"
+        }
       },
       "catalogCount": 3,
       "catalogCountSource": "https://music.apple.com/us/album/last-bell/1779150243?uo=4",
@@ -764,7 +773,10 @@
         "w": 750,
         "h": 750,
         "note": "日本官方唱片详情的独立原图，匹配发布日期、完整曲序和曲数；TYCT-30159；实际解码，版权保留，仅来源引用。"
-      }
+      },
+      "catalogNumber": "TYCT-30159",
+      "editionNote": "日本官方通常实体版；同发行各实体版本CD均为3首共同曲序。",
+      "catalogNumberSource": "https://tws-official.jp/news/fb93883e0dcb"
     },
     {
       "title": "Kiss Kiss Shy Shy (Korean Ver.)",
@@ -1253,7 +1265,10 @@
         "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
       },
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/soda-soda-single/6793458528?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/soda-soda-single/6793458528?uo=4",
+      "catalogNumber": "TYCT-30167",
+      "editionNote": "日本官方通常实体版；同发行各实体版本CD均为3首共同曲序。",
+      "catalogNumberSource": "https://tws-official.jp/news/7f6cb82040d4"
     },
     {
       "title": "hey! hey! (Chinese ver.)",
@@ -1375,6 +1390,1469 @@
       },
       "catalogCount": 3,
       "catalogCountSource": "https://music.apple.com/us/album/to-us-single/6818392534?uo=4"
+    },
+    {
+      "title": "はじめまして（日本实体·SHINYU个人封面版 TYCT-39307）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39307",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "routeId": "tafc6c36321a642d0dc0a"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "routeId": "tc20bcd68955ba7e18a79"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "t52edf9b9ec5c1f964ffa"
+        }
+      ],
+      "routeId": "e0046b80d2a250e494340",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39307/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39307_Ots_extralarge.jpg?22052025072652",
+        "w": 500,
+        "h": 500,
+        "title": "はじめまして [メンバーソロジャケット盤（SHINYU）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "c0289b98a372fda752ecfa5299ca80cd80034c652898b98e2a52b0b84b8e8227",
+        "pixelSha256": "7dd0b4ff5c65ce05aec57e071300b3beb90620addb8a73fce551344730b6f9db",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "c0289b98a372fda752ecfa5299ca80cd80034c652898b98e2a52b0b84b8e8227",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "はじめまして（日本实体·DOHOON个人封面版 TYCT-39308）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39308",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "routeId": "t212dda09be10489dc217"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "routeId": "t97a22369932cd9792278"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "t3f4ab2e5a88b9e56c619"
+        }
+      ],
+      "routeId": "ea9653935415ca8f0a95a",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39308/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39308_Ots_extralarge.jpg?22052025072652",
+        "w": 500,
+        "h": 500,
+        "title": "はじめまして [メンバーソロジャケット盤（DOHOON）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "dde42b7095751973a20eeb396222d0f04cdd44f0493483710cef1627825c6e88",
+        "pixelSha256": "da59d9d6c79027566d7972d798359cf1301f1c853d29c643c0e270930584b3f5",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "dde42b7095751973a20eeb396222d0f04cdd44f0493483710cef1627825c6e88",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "はじめまして（日本实体·YOUNGJAE个人封面版 TYCT-39309）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39309",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "routeId": "t5268f9cef509f0793e9a"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "routeId": "t20cc0ad09a9659c2c89b"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "t5cd582ec6791f597ddfe"
+        }
+      ],
+      "routeId": "e9b18cc2615fe67092533",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39309/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39309_Yyv_extralarge.jpg?22052025072652",
+        "w": 500,
+        "h": 500,
+        "title": "はじめまして [メンバーソロジャケット盤（YOUNGJAE）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "9f8b647da3c3be9bbedbca944a17db93929ee59694d0ceba927ec51b07cf4679",
+        "pixelSha256": "7c5e6879e2104b18cfe60d7b66a5efec0367fb39bca95e33ff4b4484220eb5f2",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "9f8b647da3c3be9bbedbca944a17db93929ee59694d0ceba927ec51b07cf4679",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "はじめまして（日本实体·HANJIN个人封面版 TYCT-39310）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39310",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "routeId": "t44f26e79fe0dba1f1c29"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "routeId": "td39299b447f4b70d10b6"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "t0b27553efd95731d75fc"
+        }
+      ],
+      "routeId": "e2800b69cba7d791960db",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39310/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39310_Yyv_extralarge.jpg?22052025072652",
+        "w": 500,
+        "h": 500,
+        "title": "はじめまして [メンバーソロジャケット盤（HANJIN）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "9710755a22e86e2b2d786c39663a04a1369597c69aede1fa13e7943564d938e4",
+        "pixelSha256": "8c190d93c8eeed2b56ea1c2ae4da9c596346b89a82e87cfe9fd68acc8e7d8294",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "9710755a22e86e2b2d786c39663a04a1369597c69aede1fa13e7943564d938e4",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "はじめまして（日本实体·JIHOON个人封面版 TYCT-39311）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39311",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/"
+          ],
+          "routeId": "t0b6aaabbc2bedf969dbb"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/"
+          ],
+          "routeId": "t0e7b0948945f13d4fbff"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "t20f1ecdadb613b77874f"
+        }
+      ],
+      "routeId": "e03cde9d61125e7a5159f",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39311/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39311_Yyv_extralarge.jpg?22052025072653",
+        "w": 500,
+        "h": 500,
+        "title": "はじめまして [メンバーソロジャケット盤（JIHOON）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "d3fa252716ecf3dcc940835b5f0bbf879b5739baa299892c0a963c47f129fb42",
+        "pixelSha256": "d79ded3e503e77432b5790b32c50e64bbb8c628e0dc29a12c1326776dc7052b1",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "d3fa252716ecf3dcc940835b5f0bbf879b5739baa299892c0a963c47f129fb42",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "はじめまして（日本实体·KYUNGMIN个人封面版 TYCT-39312）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39312",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/"
+          ],
+          "routeId": "t5197ca63a6bf4ddb4be2"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/"
+          ],
+          "routeId": "t945f640245fdf155b51a"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/3/"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "tca2773f5643ceb5dd13c"
+        }
+      ],
+      "routeId": "ef5287c75a636981bb75d",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39312/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39312_Yyv_extralarge.jpg?22052025072653",
+        "w": 500,
+        "h": 500,
+        "title": "はじめまして [メンバーソロジャケット盤（KYUNGMIN）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "c56ec3c5cb8e503210251b94b76d5ddbe2352cfa251d2bde262223ee6ae8c18d",
+        "pixelSha256": "af9dbece85c44a280ea20560ff636e0ea0d69a0040966ebd5e37cd8d020aecc5",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "c56ec3c5cb8e503210251b94b76d5ddbe2352cfa251d2bde262223ee6ae8c18d",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "SODA SODA（日本实体·SHINYU个人封面版 TYCT-39336）",
+      "date": "2026-08-04",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "typeSource": "https://tws-official.jp/Discography/7205ad52de1f",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39336",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "SODA SODA",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t563db4e1dd3f672f729a"
+        },
+        {
+          "title": "Palm Tree",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t1d449c23928319e05871"
+        },
+        {
+          "title": "If I'm S, Can You Be My N? -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t4c4072430a605dc87e79"
+        }
+      ],
+      "routeId": "e6c6b0afc79515c6fbbef",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39336/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39336_ezn_extralarge.jpg?08062026090013",
+        "w": 500,
+        "h": 500,
+        "title": "SODA SODA [メンバーソロジャケット盤（SHINYU）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "09014231ef30b3685df7330db62c5e90eaa9d4f28fd7d64b03db721dcd71b3b9",
+        "pixelSha256": "7f7a17fc37f7fb2879e8e6f8d8762d9c89ee75b43a1f339659ad28cea24608ef",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "09014231ef30b3685df7330db62c5e90eaa9d4f28fd7d64b03db721dcd71b3b9",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "SODA SODA（日本实体·DOHOON个人封面版 TYCT-39337）",
+      "date": "2026-08-04",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "typeSource": "https://tws-official.jp/Discography/7205ad52de1f",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39337",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "SODA SODA",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t120b8ba441463eb69380"
+        },
+        {
+          "title": "Palm Tree",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t0bc2dd2b429c4c034ead"
+        },
+        {
+          "title": "If I'm S, Can You Be My N? -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "tf8a33c038960a34f77bb"
+        }
+      ],
+      "routeId": "e4a36188ded75a6966b5d",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39337/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39337_wKM_extralarge.jpg?08062026090013",
+        "w": 500,
+        "h": 500,
+        "title": "SODA SODA [メンバーソロジャケット盤（DOHOON）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "fdd4557b0be6383466ee6a4143f76185c41d540c2c70828d65159be29fc5b86e",
+        "pixelSha256": "9df39207da4af0599826332d4220b7f51b2482233337731d8216d64373c59437",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "fdd4557b0be6383466ee6a4143f76185c41d540c2c70828d65159be29fc5b86e",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "SODA SODA（日本实体·YOUNGJAE个人封面版 TYCT-39338）",
+      "date": "2026-08-04",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "typeSource": "https://tws-official.jp/Discography/7205ad52de1f",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39338",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "SODA SODA",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t33cac5f6e4af286bea64"
+        },
+        {
+          "title": "Palm Tree",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "td3a56e6abc0fa6c52422"
+        },
+        {
+          "title": "If I'm S, Can You Be My N? -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t313562e532b735b80cb5"
+        }
+      ],
+      "routeId": "e160124314b1b23201072",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39338/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39338_wKM_extralarge.jpg?08062026090013",
+        "w": 500,
+        "h": 500,
+        "title": "SODA SODA [メンバーソロジャケット盤（YOUNGJAE）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "b2e8561466041f565a3938789e57be4bed0f05770c39cd7da8095939ac068e0d",
+        "pixelSha256": "801c39a34612d6edb570f5a6a74913002fce8cd33c5dc99a069d2c2913a26438",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "b2e8561466041f565a3938789e57be4bed0f05770c39cd7da8095939ac068e0d",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "SODA SODA（日本实体·HANJIN个人封面版 TYCT-39339）",
+      "date": "2026-08-04",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "typeSource": "https://tws-official.jp/Discography/7205ad52de1f",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39339",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "SODA SODA",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t6c480fd1647631edecd2"
+        },
+        {
+          "title": "Palm Tree",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "td08b6633757c1f7d14ac"
+        },
+        {
+          "title": "If I'm S, Can You Be My N? -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t2e442cc54df18c5af4ce"
+        }
+      ],
+      "routeId": "eb3e01ddc23ff968a480d",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39339/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39339_wKM_extralarge.jpg?08062026090013",
+        "w": 500,
+        "h": 500,
+        "title": "SODA SODA [メンバーソロジャケット盤（HANJIN）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "99201249bf8ef12aa6ed6f8c4c6685714ffcf72200d54ee306883df465f7cd36",
+        "pixelSha256": "4185d3c3f7e67a2406d3b3f54dda87aa6dcc8a9f86dd83325a59248e68ce28dc",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "99201249bf8ef12aa6ed6f8c4c6685714ffcf72200d54ee306883df465f7cd36",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "SODA SODA（日本实体·JIHOON个人封面版 TYCT-39340）",
+      "date": "2026-08-04",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "typeSource": "https://tws-official.jp/Discography/7205ad52de1f",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39340",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "SODA SODA",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "te369ba69e24e3dc2acc5"
+        },
+        {
+          "title": "Palm Tree",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "td79b428cfad0f8617632"
+        },
+        {
+          "title": "If I'm S, Can You Be My N? -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "tc561ec713093996a8bb8"
+        }
+      ],
+      "routeId": "e6bb696bc2987f8e0ecb0",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39340/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39340_ovM_extralarge.jpg?08062026090013",
+        "w": 500,
+        "h": 500,
+        "title": "SODA SODA [メンバーソロジャケット盤（JIHOON）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "41a86dc0bf076f7c57ef8d8a4ad20a95877b47d4242897c93ebc75e8c83e65e4",
+        "pixelSha256": "5f8c76c3653323d4b177eaeaead03ce10997e82069385dfd724268cf36f1044c",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "41a86dc0bf076f7c57ef8d8a4ad20a95877b47d4242897c93ebc75e8c83e65e4",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "SODA SODA（日本实体·KYUNGMIN个人封面版 TYCT-39341）",
+      "date": "2026-08-04",
+      "type": "single-album",
+      "source": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "typeSource": "https://tws-official.jp/Discography/7205ad52de1f",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39341",
+      "catalogNumberSource": "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "editionNote": "环球音乐日本唱片目录列明该个人封面版本及独立品番；艺人官网确认各CD版本共有3首，保留团体录音署名，非成员独唱录音，封面单独核验。",
+      "tracks": [
+        {
+          "title": "SODA SODA",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "t4770dfd3c3bb79cf7ca7"
+        },
+        {
+          "title": "Palm Tree",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "te9eb72275cc95b417143"
+        },
+        {
+          "title": "If I'm S, Can You Be My N? -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4",
+            "https://www.universal-music.co.jp/tws/discography/cat/single/page/2/"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "艺人日本官网明确各实体版本CD共用3首；曲名及原曲序见艺人官方唱片目录。",
+          "routeId": "tf88359c706cbe8e69b00"
+        }
+      ],
+      "routeId": "e5d140ead54ca9951980b",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39341/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39341_ovM_extralarge.jpg?08062026090013",
+        "w": 500,
+        "h": 500,
+        "title": "SODA SODA [メンバーソロジャケット盤（KYUNGMIN）][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "a667ee87cf4fdb8e15d61d4a96327b335bc08bfa9716616984c4877bbf895fc3",
+        "pixelSha256": "7875708ef0e1a3c98f42e33b5d43e70abc694fc037bf6662f6d990c3c2b8ac9c",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "a667ee87cf4fdb8e15d61d4a96327b335bc08bfa9716616984c4877bbf895fc3",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "はじめまして（日本实体·初回限定A TYCT-39305）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://tws-official.jp/news/fb93883e0dcb",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39305",
+      "catalogNumberSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "艺人日本官网确认该独立实体版品番，与其他实体CD共3首相同曲序；版本封面未冒用数字版图片。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "routeId": "t4b4afcc267096ace0c31"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "routeId": "t1f7d747adc7a25580855"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "t223496fca7173991e4a4"
+        }
+      ],
+      "routeId": "e158c0f369fea4144f74d",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39305/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39305_Ots_extralarge.jpg?22052025072652",
+        "w": 500,
+        "h": 500,
+        "title": "はじめまして [初回限定盤A][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "6145a1f7a713f613027c5b1f1686fc1d2719267e52fddd445f6a00ddce4e5173",
+        "pixelSha256": "f4e0a53fc60bb931432e55ee4c293ddc9f41117dcf02909d4805feb56c019a37",
+        "strictHd": false,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图目视文字和设计清晰，左右白边导致有效封面短边368；不计真高清。",
+          "sha256": "6145a1f7a713f613027c5b1f1686fc1d2719267e52fddd445f6a00ddce4e5173",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "はじめまして（日本实体·初回限定B TYCT-39306）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://tws-official.jp/news/fb93883e0dcb",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39306",
+      "catalogNumberSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "艺人日本官网确认该独立实体版品番，与其他实体CD共3首相同曲序；版本封面未冒用数字版图片。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "routeId": "t28e96e16000552275902"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "routeId": "t56eee2619377a9e03781"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "t148e269c1c4e05289521"
+        }
+      ],
+      "routeId": "ea468f11c5704fe33bbd1",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/tyct-39306/",
+        "url": "https://content-jp.umgi.net/products/ty/TYCT-39306_Ots_extralarge.jpg?22052025072652",
+        "w": 500,
+        "h": 500,
+        "title": "はじめまして [初回限定盤B][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "00148a7963457782c1bdacd88672e730015a95a3f2c9b283499965b9434401a7",
+        "pixelSha256": "27823fbbd6400db5af44e1607d1c64d393eb7f69c9ce57ec633faaecdb0c1767",
+        "strictHd": false,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图目视文字和设计清晰，左右白边导致有效封面短边368；不计真高清。",
+          "sha256": "00148a7963457782c1bdacd88672e730015a95a3f2c9b283499965b9434401a7",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "はじめまして（日本实体·UNIVERSAL MUSIC STORE限定 PDCV-5086）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://tws-official.jp/news/fb93883e0dcb",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "PDCV-5086",
+      "catalogNumberSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "艺人日本官网确认该独立实体版品番，与其他实体CD共3首相同曲序；版本封面未冒用数字版图片。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "routeId": "tad7eff68be5cf143c331"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "routeId": "t914c0adad5df34ea41b6"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "t8d01dfe495817683d728"
+        }
+      ],
+      "routeId": "e993136e24fbdf5024ed9",
+      "cover": {
+        "provider": "Universal Music Japan",
+        "source": "https://www.universal-music.co.jp/tws/products/pdcv-5086/",
+        "url": "https://content-jp.umgi.net/products/pd/PDCV-5086_wIS_extralarge.jpg?22052025072652",
+        "w": 500,
+        "h": 500,
+        "title": "はじめまして [UNIVERSAL MUSIC STORE限定盤][CD MAXI] - TWS - UNIVERSAL MUSIC JAPAN",
+        "sha256": "85060c652cf23880205f7fbb79c0c7151067df14b57b91789e9b85d6ec6de208",
+        "pixelSha256": "71b46c7d86c2886ce4cf2fe186f92a392e36f5906207a3ede6680670f69f5fcc",
+        "strictHd": true,
+        "note": "环球音乐日本该SKU商品详情页明确展示独立封面，原图实际解码及人工目视；仅来源链接，未保存或复制版权图片。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原生500方图为该独立版完整封面构图，实际目视标题、边缘、印刷字样或人物发丝细节可辨，非截图、非人工放大。",
+          "sha256": "85060c652cf23880205f7fbb79c0c7151067df14b57b91789e9b85d6ec6de208",
+          "checkedAt": "2026-12-29"
+        }
+      }
+    },
+    {
+      "title": "はじめまして（日本实体·Weverse限定 PROV-5044）",
+      "date": "2025-07-02",
+      "type": "single-album",
+      "source": "https://tws-official.jp/news/fb93883e0dcb",
+      "typeSource": "https://tws-official.jp/Discography/0fc3893f09ce",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "PROV-5044",
+      "catalogNumberSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/fb93883e0dcb",
+      "editionNote": "艺人日本官网确认该独立实体版品番，与其他实体CD共3首相同曲序；版本封面未冒用数字版图片。",
+      "tracks": [
+        {
+          "title": "はじめまして",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://open.spotify.com/track/0o7bRi57o5jUchsIEqsnQJ",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "routeId": "tb067402f29798261de5c"
+        },
+        {
+          "title": "BLOOM (feat. Ayumu Imazu)",
+          "credit": "TWS, Ayumu Imazu",
+          "disc": 1,
+          "number": 2,
+          "url": "https://open.spotify.com/track/3IdSJWLLfdM9dOFW1345Bd",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "routeId": "t0d9e670c1782246af424"
+        },
+        {
+          "title": "plot twist -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+          "trackSourceEvidence": "https://tws-official.jp/news/fb93883e0dcb",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/0fc3893f09ce",
+            "https://tws-official.jp/news/fb93883e0dcb"
+          ],
+          "trackLanguage": {
+            "kind": "vocal",
+            "codes": [
+              "ja"
+            ],
+            "source": "https://open.spotify.com/track/0gpEhXjCUUphGkLkcoaiAX",
+            "note": "Spotify同一录音ID及正式完整版本名一致，明确标示语言版本或伴奏；保留原有署名，不推测整曲唯一语言。"
+          },
+          "routeId": "t2a34828a5322115d1bc6"
+        }
+      ],
+      "routeId": "e4a6052200450533c54ef"
+    },
+    {
+      "title": "SODA SODA（日本实体·初回限定A TYCT-39334）",
+      "date": "2026-08-04",
+      "type": "single-album",
+      "source": "https://tws-official.jp/news/7f6cb82040d4",
+      "typeSource": "https://tws-official.jp/Discography/7205ad52de1f",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39334",
+      "catalogNumberSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "editionNote": "艺人日本官网确认该独立实体版品番，与其他实体CD共3首相同曲序；版本封面未冒用数字版图片。",
+      "tracks": [
+        {
+          "title": "SODA SODA",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "routeId": "t48e5250bc70738f93b04"
+        },
+        {
+          "title": "Palm Tree",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "routeId": "t24dcc1de63612e55d127"
+        },
+        {
+          "title": "If I'm S, Can You Be My N? -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "routeId": "td522ca56826a538fa227"
+        }
+      ],
+      "routeId": "eafaf9a4c82d9132503d4"
+    },
+    {
+      "title": "SODA SODA（日本实体·初回限定B TYCT-39335）",
+      "date": "2026-08-04",
+      "type": "single-album",
+      "source": "https://tws-official.jp/news/7f6cb82040d4",
+      "typeSource": "https://tws-official.jp/Discography/7205ad52de1f",
+      "credit": "TWS",
+      "full": true,
+      "catalogNumber": "TYCT-39335",
+      "catalogNumberSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "catalogCount": 3,
+      "catalogCountSource": "https://tws-official.jp/news/7f6cb82040d4",
+      "editionNote": "艺人日本官网确认该独立实体版品番，与其他实体CD共3首相同曲序；版本封面未冒用数字版图片。",
+      "tracks": [
+        {
+          "title": "SODA SODA",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 1,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "routeId": "te4e3e4c11cd25957bfae"
+        },
+        {
+          "title": "Palm Tree",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 2,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "routeId": "t4d552be054812e7f2694"
+        },
+        {
+          "title": "If I'm S, Can You Be My N? -Japanese ver.-",
+          "credit": "TWS",
+          "disc": 1,
+          "number": 3,
+          "url": "https://tws-official.jp/Discography/7205ad52de1f",
+          "alternateSources": [
+            "https://tws-official.jp/Discography/7205ad52de1f",
+            "https://tws-official.jp/news/7f6cb82040d4"
+          ],
+          "trackSourceEvidence": "https://tws-official.jp/news/7f6cb82040d4",
+          "sourceLinkNote": "日本艺人官网该实体发行商品公告明确全版本CD共用3首曲目；曲名及原曲序见官方唱片目录。",
+          "routeId": "tf9d6ee750aae6c7ca94f"
+        }
+      ],
+      "routeId": "ef03337236dd8e5871f44"
     }
   ],
   "routeHistory": [

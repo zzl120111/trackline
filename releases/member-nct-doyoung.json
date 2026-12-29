@@ -33,7 +33,17 @@
         "w": 640,
         "h": 640,
         "title": "일곱 번째 감각 The 7th Sense",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "8e0b63f837ab6246e5fa52cfc96d444413352f039fef50df77b0908cc469c03f",
+        "pixelSha256": "06b407b5fabfa5b18c8f6a63bff65ba2e21b95f49464c37132d6944fba7ba836",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "8e0b63f837ab6246e5fa52cfc96d444413352f039fef50df77b0908cc469c03f",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/2KqjZihoHmimTaPaC3dNb2",
@@ -2076,6 +2086,86 @@
       "identitySource": "https://music.bugs.co.kr/album/20294367",
       "participationSource": "https://music.bugs.co.kr/album/20294367",
       "routeId": "e3769e3d56383e8d91e1c"
+    },
+    {
+      "title": "Namib (Original Soundtrack)",
+      "date": "2025-01-28",
+      "credit": "Various Artists",
+      "source": "https://open.spotify.com/album/3QsVgeukkp0q0s0h8ZLYTc",
+      "type": "ost",
+      "typeSource": "https://open.spotify.com/album/3QsVgeukkp0q0s0h8ZLYTc",
+      "catalogCount": 42,
+      "catalogCountSource": "https://open.spotify.com/album/3QsVgeukkp0q0s0h8ZLYTc",
+      "full": false,
+      "routeId": "ef88b3551842831067207",
+      "tracks": [
+        {
+          "title": "Smile Again",
+          "credit": "DOYOUNG",
+          "disc": 1,
+          "number": 1,
+          "flatPosition": 1,
+          "url": "https://open.spotify.com/track/6m2p10QqVxVYZI3yUSgb4U",
+          "durationMs": 242733,
+          "routeId": "t69898c66292bfad01869",
+          "positionSource": "https://open.spotify.com/track/6m2p10QqVxVYZI3yUSgb4U",
+          "identitySource": "https://www.youtube.com/watch?v=6I-AxPAwbos"
+        }
+      ],
+      "identitySource": "https://www.youtube.com/watch?v=6I-AxPAwbos",
+      "editionNote": "已核存量来源母版的确切发行日期、原始曲位和艺人实际署名；只列其明确参与曲位，其他曲目见完整版。",
+      "positionEvidence": "actual complete source edition with explicit order and credited recording",
+      "fullEditionLink": {
+        "artist": "source-edition-ca2985e1364723",
+        "routeId": "e1db9521a9f00774e715c",
+        "source": "https://open.spotify.com/album/3QsVgeukkp0q0s0h8ZLYTc",
+        "title": "Namib (Original Soundtrack)",
+        "catalogCount": 42
+      }
+    },
+    {
+      "title": "낭만닥터 김사부 3 Original Sound Track",
+      "date": "2023-06-19",
+      "credit": "Various Artists",
+      "source": "https://music.bugs.co.kr/album/4087885",
+      "type": "ost",
+      "typeSource": "https://music.bugs.co.kr/album/4087885",
+      "catalogCount": 34,
+      "catalogCountSource": "https://music.bugs.co.kr/album/4087885",
+      "full": false,
+      "routeId": "e47057dde331c5508efe0",
+      "tracks": [
+        {
+          "disc": 1,
+          "number": 3,
+          "title": "Beautiful Day",
+          "credit": "도영 (DOYOUNG)",
+          "url": "https://music.bugs.co.kr/track/6203606",
+          "routeId": "tb7a496cfdfc41f2e7cc9",
+          "positionSource": "https://music.bugs.co.kr/track/6203606",
+          "identitySource": "https://music.bugs.co.kr/album/4087885"
+        },
+        {
+          "disc": 2,
+          "number": 3,
+          "title": "Secret Operation",
+          "credit": "안수완",
+          "url": "https://music.bugs.co.kr/track/6203616",
+          "routeId": "t895767b8a950dc0145c7",
+          "positionSource": "https://music.bugs.co.kr/track/6203616",
+          "identitySource": "https://music.bugs.co.kr/album/4087885"
+        }
+      ],
+      "identitySource": "https://music.bugs.co.kr/album/4087885",
+      "editionNote": "已核存量来源母版的确切发行日期、原始曲位和艺人实际署名；只列其明确参与曲位，其他曲目见完整版。",
+      "positionEvidence": "actual complete source edition with explicit order and credited recording",
+      "fullEditionLink": {
+        "artist": "source-edition-bugs-4087885",
+        "routeId": "e556b57f35d931f467384",
+        "source": "https://music.bugs.co.kr/album/4087885",
+        "title": "낭만닥터 김사부 3 Original Sound Track",
+        "catalogCount": 34
+      }
     }
   ],
   "routeHistory": []

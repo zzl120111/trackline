@@ -292,7 +292,18 @@
         "w": 640,
         "h": 640,
         "title": "Flawless",
-        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。",
+        "sha256": "24eb4960651822df534a116d4b8725475e5e8e88a73c38824f16f58e6b1bebff",
+        "pixelSha256": "5da8441c1fc27ad44ad56770761c179125a89cb34efce774629ba663add5cb86",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台640像素，但原像素局部主体或轮廓模糊，不达到严格清晰要求",
+          "sha256": "24eb4960651822df534a116d4b8725475e5e8e88a73c38824f16f58e6b1bebff",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       }
     }
   ],

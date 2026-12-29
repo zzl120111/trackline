@@ -71,7 +71,18 @@
         "w": 640,
         "h": 640,
         "title": "Did You Know?, Pt. 1",
-        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。",
+        "sha256": "e4c335a7455dc60440df45f5b56500334c7aee837a3218984c009aa3c3bc1d86",
+        "pixelSha256": "f6a3284d5d744f35c09eac1aa31191355ecb2f7321d75e1a0076564314d54d3a",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "reason": "原平台640像素，但原像素局部主体或轮廓模糊，不达到严格清晰要求",
+          "sha256": "e4c335a7455dc60440df45f5b56500334c7aee837a3218984c009aa3c3bc1d86",
+          "checkedAt": "2026-12-29"
+        },
+        "qualityExcluded": true
       },
       "fullEditionLink": {
         "artist": "source-edition-83faaeadd7b101",

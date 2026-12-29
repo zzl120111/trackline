@@ -36,7 +36,16 @@
         "w": 640,
         "h": 640,
         "sha256": "75f99c3a87a3d5cdb46db1012c25a43ee1f80f69edd5cc9238902b2fe506fc25",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "52ae7b4cb11b1754b173f2df59bfe2ea7eeb7b84dad5d46cdd5a87b078f29c1c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "75f99c3a87a3d5cdb46db1012c25a43ee1f80f69edd5cc9238902b2fe506fc25",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/monster-single/6813434622?uo=4",

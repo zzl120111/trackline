@@ -527,7 +527,16 @@
         "w": 640,
         "h": 640,
         "sha256": "e025ab3126f2eb5e4ed33d38a5f8e9e7affcb4062dea559115247f70210717b7",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "c58b6d069bc6862e3be7f54fbad5380f314f470dbf2fb52055136c29b549f967",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "核验原平台图像实测原生640像素；整体构图及原像素细节可辨，未放大或截图",
+          "sha256": "e025ab3126f2eb5e4ed33d38a5f8e9e7affcb4062dea559115247f70210717b7",
+          "checkedAt": "2026-12-29"
+        },
+        "strictHd": true
       },
       "verified_spotify_album": "https://open.spotify.com/album/2IcNmYGjDug2nEzCD0LiTp"
     },

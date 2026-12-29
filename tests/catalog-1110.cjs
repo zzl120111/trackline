@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const id='member-hearts2hearts-ye-on',mother='source-edition-melon-13816361';
+const p=fs.readFileSync('artists/'+id+'.html','utf8'),d=read('releases/'+id+'.json'),m=read('releases/'+mother+'.json');
+assert.equal(read('artists/member-catalogs.json').members[id],id);
+assert.ok(p.includes('data-catalog="'+id+'"')&&p.includes('../artist-releases.js')&&p.includes('../release-types.js'));
+assert.equal(d.artistId,id);assert.equal(d.releases.length,1);
+const q=d.releases[0], z=m.releases[0];assert.equal(q.full,false);assert.equal(q.catalogCount,6);assert.equal(q.tracks.length,1);assert.equal(q.tracks[0].title,'My Dream');assert.equal(q.tracks[0].number,1);assert.equal(q.fullEditionLink.artist,mother);assert.equal(q.fullEditionLink.routeId,z.routeId);assert.equal(z.full,true);assert.equal(z.tracks.length,6);assert.ok(z.tracks[3].title.includes('Inst.'));
+const w=read('releases/nct-wish.json').releases.filter(x=>x.title.includes('NFC')&&x.title.includes('Dreamy'));assert.equal(w.length,6);assert.ok(w.every(x=>x.catalogNumber&&x.catalogNumberSource&&x.catalogCount===7&&x.tracks.length===7));
+console.log('PASS genuine existing YE-ON solo participation linked to six-track mother; 6 Dreamy NFC releases corrected without adding tracks');
