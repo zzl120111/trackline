@@ -52,7 +52,15 @@
         "localSha256": "21f90641e1206998e3269b9847b024723d083610b23e7c23b2b2346c0ac7a42d",
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "BigBang First Single",
-        "editionSource": "https://open.spotify.com/album/3nfvdW6RJSRkIGcqy1wJ8K"
+        "editionSource": "https://open.spotify.com/album/3nfvdW6RJSRkIGcqy1wJ8K",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "sha256": "21f90641e1206998e3269b9847b024723d083610b23e7c23b2b2346c0ac7a42d",
+          "reason": "原图 100% 检查，红色小字和弧线有明显像素阶梯与色边。",
+          "checkedAt": "2026-12-29T13:10:41+08:00"
+        },
+        "strictHd": false
       },
       "coverVariants": [
         {
@@ -71,7 +79,15 @@
           "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
           "title": "BigBang First Single",
           "editionSource": "https://open.spotify.com/album/3nfvdW6RJSRkIGcqy1wJ8K",
-          "variantLabel": "光盘与成员版"
+          "variantLabel": "光盘与成员版",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "clear",
+            "sha256": "2a8918856096c6f62c616f5f7b04af899605bb96a1a331026e64e0923ae32121",
+            "reason": "原图 100% 检查，光盘上的细线、网纹和人像轮廓可分辨。",
+            "checkedAt": "2026-12-29T13:10:41+08:00"
+          },
+          "strictHd": true
         }
       ]
     },
@@ -396,7 +412,15 @@
         "localSha256": "a4c8ed33787f805a7dc53bc4e06754b1eb058e67ddea565cbaa62cab04045107",
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "Heartbreaker",
-        "editionSource": "https://music.apple.com/us/album/1337476494"
+        "editionSource": "https://music.apple.com/us/album/1337476494",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "sha256": "a4c8ed33787f805a7dc53bc4e06754b1eb058e67ddea565cbaa62cab04045107",
+          "reason": "原图 100% 检查，白色面部细节模糊，浮雕标题笔画断裂、明显重采样。",
+          "checkedAt": "2026-12-29T13:10:41+08:00"
+        },
+        "strictHd": false
       },
       "routeId": "e2cb2f7aaa0cd4de4f1ee",
       "catalogCount": 10,
@@ -428,7 +452,15 @@
           "title": "Heartbreaker",
           "editionSource": "https://music.apple.com/us/album/1337476494",
           "versionEvidence": "https://commons.wikimedia.org/wiki/File:G-Dragon_Heartbreaker_Reissue.jpg",
-          "variantLabel": "再版 · 红衣人像"
+          "variantLabel": "再版 · 红衣人像",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "clear",
+            "sha256": "e55b6a445d63eb2ab837c531793dcbf66a617f6fb40aa8578d6efca5ca6f2f20",
+            "reason": "原图 100% 检查，插画细线、红衣轮廓及标题均可分辨。",
+            "checkedAt": "2026-12-29T13:10:41+08:00"
+          },
+          "strictHd": true
         }
       ]
     },
@@ -799,7 +831,15 @@
           "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
           "title": "GD&TOP",
           "editionSource": "https://music.apple.com/us/album/1342128207",
-          "variantLabel": "银色兔标版"
+          "variantLabel": "银色兔标版",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "sha256": "01c13fb4e2263d576109625fc67ba57ede926c1c6bc7e31628b31ab715036a79",
+            "reason": "原图 100% 检查，小字和兔标边缘有压缩模糊，点状字母重影。",
+            "checkedAt": "2026-12-29T13:10:41+08:00"
+          },
+          "strictHd": false
         }
       ]
     },
@@ -3712,7 +3752,15 @@
         "localSha256": "e5d2aa512743b0306cdba7c97018758b9ba950757d4063e1e8e5a5c16374cfb6",
         "method": "核对原发行版封面、发行日期与原图说明。站内保存，未裁切。",
         "title": "With U",
-        "editionSource": "https://books.rakuten.co.jp/rb/7414925/"
+        "editionSource": "https://books.rakuten.co.jp/rb/7414925/",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "e5d2aa512743b0306cdba7c97018758b9ba950757d4063e1e8e5a5c16374cfb6",
+          "reason": "原图 100% 检查，旋纹、小字、彩色剪影的边界可分辨。",
+          "checkedAt": "2026-12-29T13:10:41+08:00"
+        },
+        "strictHd": true
       },
       "full": false,
       "routeId": "eeb4d534ecf38212b998f",
