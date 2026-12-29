@@ -375,7 +375,15 @@
         "w": 640,
         "h": 640,
         "title": "WELCOME BACK",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。",
+        "sha256": "10a6d3bb177bfcb485f84dc401952c5699ac86398eb740dfec804e4a58ffc816",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "10a6d3bb177bfcb485f84dc401952c5699ac86398eb740dfec804e4a58ffc816",
+          "verdict": "clear",
+          "reason": "反白标志、细边框和直线边界清楚；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "checkedAt": "2026-12-28T21:23:22+08:00"
+        }
       }
     },
     {
@@ -1368,7 +1376,15 @@
         "w": 640,
         "h": 640,
         "title": "iKON JAPAN TOUR 2019",
-        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。"
+        "verificationNote": "Spotify官方专辑封面原图，版次及真实尺寸经核对；仅使用合规展示来源。",
+        "sha256": "2b35563b98495a6fdcf9b53bdd2c6eee1d1cebab9fe8654c0c532b9e6a433aa6",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2b35563b98495a6fdcf9b53bdd2c6eee1d1cebab9fe8654c0c532b9e6a433aa6",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "alternateFullEditionEvidence": {
         "artist": "ikon",
@@ -1589,11 +1605,20 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/0a/75/6e0a754b-a78d-4d86-f893-ecdd9a0f3a61/BOBBY_LUCKY_MAN.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/0a/75/6e0a754b-a78d-4d86-f893-ecdd9a0f3a61/BOBBY_LUCKY_MAN.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/lucky-man/1550416973",
-        "w": 100,
-        "h": 100,
-        "title": "LUCKY MAN"
+        "w": 600,
+        "h": 600,
+        "title": "LUCKY MAN",
+        "sha256": "ca4a89ac3c5a998cb30d676fe00c4c05a174d90cb04a125cbf6d33c563b9777b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ca4a89ac3c5a998cb30d676fe00c4c05a174d90cb04a125cbf6d33c563b9777b",
+          "verdict": "clear",
+          "reason": "新600像素原来源版本的印刷边缘、字体或纹理细节清楚，与原100像素资产URL文件标识完全一致。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "method": "同一平台原封面资产标识的600x600公开展示尺寸，实际解码并目视原尺寸，不使用截图或放大低清图。"
       },
       "routeId": "eb38d3fa0714704a64cf3"
     },
@@ -2049,11 +2074,20 @@
       "catalogCountSource": "https://music.apple.com/us/album/2016-ikon-ikoncert-showtime-tour-in-seoul-live/1316396036?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/45/74/89/45748934-bc8a-ba0b-3673-70d938b7e2d1/iKONCERT-LIVECD_COVER.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/45/74/89/45748934-bc8a-ba0b-3673-70d938b7e2d1/iKONCERT-LIVECD_COVER.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/2016-ikon-ikoncert-showtime-tour-in-seoul-live/1316396036?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "2016 iKON iKONCERT SHOWTIME TOUR IN SEOUL LIVE"
+        "w": 600,
+        "h": 600,
+        "title": "2016 iKON iKONCERT SHOWTIME TOUR IN SEOUL LIVE",
+        "sha256": "a24fea2e09348f870485361aac918be847f137af8b06937836699b14aec0c006",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a24fea2e09348f870485361aac918be847f137af8b06937836699b14aec0c006",
+          "verdict": "clear",
+          "reason": "新600像素原来源版本的印刷边缘、字体或纹理细节清楚，与原100像素资产URL文件标识完全一致。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "method": "同一平台原封面资产标识的600x600公开展示尺寸，实际解码并目视原尺寸，不使用截图或放大低清图。"
       },
       "full": false,
       "tracks": [
@@ -2102,7 +2136,15 @@
         "w": 600,
         "h": 600,
         "title": "2016 iKONCERT SHOWTIME IN SEOUL LIVE",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "55aa30fb2616f8812fe9b8805ee11334355fbba6e4bd33d1892f3ef600e515b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "55aa30fb2616f8812fe9b8805ee11334355fbba6e4bd33d1892f3ef600e515b0",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "full": false,
       "tracks": [
@@ -2142,7 +2184,15 @@
         "w": 600,
         "h": 600,
         "title": "iKONCERT 2016 SHOWTIME TOUR IN JAPAN (Live)",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "a722208021776662e2ea0b5a0b85a666a03a4333fabca81150156cf85eee1a95",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a722208021776662e2ea0b5a0b85a666a03a4333fabca81150156cf85eee1a95",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "full": false,
       "tracks": [
@@ -2998,7 +3048,15 @@
         "w": 600,
         "h": 600,
         "title": "WELCOME BACK -COMPLETE EDITION-",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "d6bbcdd7b2b10608c1c71155b2aa4f136e18fd708a34a9f35439a35d4ef94cb8",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d6bbcdd7b2b10608c1c71155b2aa4f136e18fd708a34a9f35439a35d4ef94cb8",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2016 AVEX MUSIC CREATIVE INC.",
@@ -3060,7 +3118,15 @@
         "w": 600,
         "h": 600,
         "title": "WELCOME BACK",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "398d09f0085f43d4f1f2e7ec5fa77aa52100be8405cbca5cb66fb982b77be939",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "398d09f0085f43d4f1f2e7ec5fa77aa52100be8405cbca5cb66fb982b77be939",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2016 AVEX MUSIC CREATIVE INC.",
@@ -3193,11 +3259,20 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/38/ba/e2/38bae253-98e1-9686-48c3-9a81f7127373/AVBY-58612.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/38/ba/e2/38bae253-98e1-9686-48c3-9a81f7127373/AVBY-58612.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/ikon-japan-dome-tour-2017-additional-shows-live/1351252132?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)"
+        "w": 600,
+        "h": 600,
+        "title": "iKON JAPAN DOME TOUR 2017 ADDITIONAL SHOWS (Live)",
+        "sha256": "003f9cef9c486e63187d2efc51baac31c7021d9ce9dc7c7f6805543fe22afe1a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "003f9cef9c486e63187d2efc51baac31c7021d9ce9dc7c7f6805543fe22afe1a",
+          "verdict": "clear",
+          "reason": "新600像素原来源版本的印刷边缘、字体或纹理细节清楚，与原100像素资产URL文件标识完全一致。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "method": "同一平台原封面资产标识的600x600公开展示尺寸，实际解码并目视原尺寸，不使用截图或放大低清图。"
       },
       "rights": {
         "name": "℗ 2018 AVEX ENTERTAINMENT INC.",
@@ -3277,7 +3352,15 @@
         "w": 600,
         "h": 600,
         "title": "「iKON JAPAN TOUR 2018」KYOCERA DOME OSAKA SET LIST",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "ff4a47514731fcf7da9f6eb4e5a738f277f41266c8f74245cf6dc6fdd412e07e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ff4a47514731fcf7da9f6eb4e5a738f277f41266c8f74245cf6dc6fdd412e07e",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2018 AVEX ENTERTAINMENT INC.",
@@ -3339,7 +3422,15 @@
         "w": 600,
         "h": 600,
         "title": "iKON JAPAN TOUR 2018",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "983143e63d2e9ca3df3ed3d1fa3a4332fff7f8175e3847d891f7ee3f444e31b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "983143e63d2e9ca3df3ed3d1fa3a4332fff7f8175e3847d891f7ee3f444e31b0",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2019 AVEX ENTERTAINMENT INC.",
@@ -3417,15 +3508,41 @@
               "identitySource": "https://itunes.apple.com/lookup?id=1488716839&entity=song&country=us"
             }
           ]
+        },
+        {
+          "title": "Holup! / Bobby (iKON Japan Tour 2019 at Makuhari Messe 2019.9.8)",
+          "disc": 1,
+          "number": 7,
+          "credit": "iKON",
+          "url": "https://music.apple.com/us/album/holup-bobby-ikon-japan-tour-2019-at-makuhari-messe-2019-9-8/1488716839?i=1488716848&uo=4",
+          "verifiedContributors": [
+            {
+              "id": "member-ikon-bobby",
+              "name": "BOBBY",
+              "role": "实际具名参与",
+              "source": "https://ygex.jp/en/ikon/discography/detail.php?id=1017174",
+              "identitySource": "https://ygex.jp/en/ikon/discography/detail.php?id=1017174"
+            }
+          ],
+          "routeId": "tef4142e27cfb80946e70"
         }
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c3/99/68/c3996866-632a-8528-acd9-9c3f59080eb7/ANTCD-A0000000698.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c3/99/68/c3996866-632a-8528-acd9-9c3f59080eb7/ANTCD-A0000000698.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/ikon-japan-tour-2019/1488716839?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "iKON JAPAN TOUR 2019"
+        "w": 600,
+        "h": 600,
+        "title": "iKON JAPAN TOUR 2019",
+        "sha256": "ec40ce2988435ea213d5199c44687e2ab64048253f641c365a2f2221e68b9006",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ec40ce2988435ea213d5199c44687e2ab64048253f641c365a2f2221e68b9006",
+          "verdict": "clear",
+          "reason": "新600像素原来源版本的印刷边缘、字体或纹理细节清楚，与原100像素资产URL文件标识完全一致。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "method": "同一平台原封面资产标识的600x600公开展示尺寸，实际解码并目视原尺寸，不使用截图或放大低清图。"
       },
       "rights": {
         "name": "℗ 2019 AVEX ENTERTAINMENT INC.",

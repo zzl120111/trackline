@@ -77,7 +77,15 @@
         "w": 600,
         "h": 600,
         "title": "Bounce - EP",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "8a9dae9d6349a8cb630c2c35dc477b7967996de39d91000cc538117099340ad1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "8a9dae9d6349a8cb630c2c35dc477b7967996de39d91000cc538117099340ad1",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "identitySource": "https://music.bugs.co.kr/artist/80126485",
       "additionalSource": "https://music.bugs.co.kr/album/330204",
@@ -180,7 +188,15 @@
         "w": 600,
         "h": 600,
         "title": "Verse 2",
-        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。"
+        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。",
+        "sha256": "1ae84838e6e8a92b099b314d04426b529b35e2d83e7358ca8f87f971a4223ea1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1ae84838e6e8a92b099b314d04426b529b35e2d83e7358ca8f87f971a4223ea1",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "identitySource": "https://music.bugs.co.kr/artist/80126485",
       "additionalSource": "https://music.bugs.co.kr/album/20110928",

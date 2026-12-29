@@ -2253,11 +2253,20 @@
       "routeId": "ef987a98a533fa984f6ca",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/2c/4b/1d2c4b8a-1eda-e405-8efe-64fb17d8b7fa/4589907332309_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/2c/4b/1d2c4b8a-1eda-e405-8efe-64fb17d8b7fa/4589907332309_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/live-2019-concert-brotherhood/1528469283",
-        "w": 100,
-        "h": 100,
-        "title": "Live - 2019 Concert - Brotherhood"
+        "w": 600,
+        "h": 600,
+        "title": "Live - 2019 Concert - Brotherhood",
+        "sha256": "965bc4fb36c237c7d9d78c10a77c52c8cc1df6104840e9f4bdaac72f01d53b38",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "965bc4fb36c237c7d9d78c10a77c52c8cc1df6104840e9f4bdaac72f01d53b38",
+          "verdict": "clear",
+          "reason": "新600像素原来源版本的印刷边缘、字体或纹理细节清楚，与原100像素资产URL文件标识完全一致。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "method": "同一平台原封面资产标识的600x600公开展示尺寸，实际解码并目视原尺寸，不使用截图或放大低清图。"
       },
       "catalogCount": 21,
       "catalogCountSource": "https://music.apple.com/us/album/live-2019-concert-brotherhood/1528469283"

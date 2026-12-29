@@ -1053,7 +1053,15 @@
         "w": 640,
         "h": 640,
         "title": "IDOL: The Coup (Original Television Soundtrack)",
-        "note": "精确发行ID原始封面实际解码；保留官方来源引用。"
+        "note": "精确发行ID原始封面实际解码；保留官方来源引用。",
+        "sha256": "e22e7bd0757b9cb8421a7d740f6954941b34db0986c45a74447f4feb4b926ee5",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e22e7bd0757b9cb8421a7d740f6954941b34db0986c45a74447f4feb4b926ee5",
+          "verdict": "clear",
+          "reason": "原来源图解码，实际1:1两处分辨图中文字/发丝/布料/图形边缘等可辨，未人工放大；以原始字节SHA绑定。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "checkedAt": "2026-12-29T08:16:33+08:00"
+        }
       },
       "full": false,
       "routeId": "e36991e552a307ffa0907",

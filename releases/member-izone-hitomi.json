@@ -128,7 +128,15 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "BLOOM*IZ"
+        "title": "BLOOM*IZ",
+        "sha256": "1264f79454f00fe707c3e689bc0dfe46ca7fecc53b5c63d51b244fad0c920f78",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "场景花叶和服饰边缘清楚，人物发丝和眼眉可辨。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "sha256": "1264f79454f00fe707c3e689bc0dfe46ca7fecc53b5c63d51b244fad0c920f78",
+          "checkedAt": "2026-12-28"
+        }
       },
       "routeId": "ee805f65c663d3c7921dc",
       "fullEditionLink": {
@@ -177,7 +185,15 @@
         "w": 600,
         "h": 600,
         "title": "Twelve (Special Edition)",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "69c3eb1c1f9d82ebf235781f5d41d03b93a20a6627a815104a11b9c1df86baff",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "69c3eb1c1f9d82ebf235781f5d41d03b93a20a6627a815104a11b9c1df86baff",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "izone",
@@ -216,6 +232,24 @@
         "title": "Twelve (Type B)",
         "source": "https://store.universal-music.co.jp/products/upch20562",
         "catalogCount": 11
+      },
+      "cover": {
+        "provider": "Universal Music Japan Store",
+        "source": "https://store.universal-music.co.jp/products/upch20562",
+        "url": "https://store.universal-music.co.jp/cdn/shop/files/UPCH-20562_7a11a6d7-aa1c-4de2-aa97-f9853d1b8c49.jpg?v=1747518219",
+        "w": 500,
+        "h": 500,
+        "sha256": "cd6dc0e2a63d81e958b5299b9c93a4fbfa19ef818db64f076e8508c62d9a79bf",
+        "title": "Twelve (Type B)",
+        "variantLabel": "通常盘 Type B",
+        "note": "精确官方目录或授权零售商品页的原封面图；所示商品编号和版本来自页面标题。浏览器展示引用，仅表示已明确的该版标签。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cd6dc0e2a63d81e958b5299b9c93a4fbfa19ef818db64f076e8508c62d9a79bf",
+          "verdict": "clear",
+          "reason": "商品页原封面实际原尺寸解码并检查100%像素局部，图文、人物和印刷边缘有真实可辨细节。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        }
       }
     },
     {

@@ -916,7 +916,15 @@
         "w": 600,
         "h": 600,
         "title": "ONF: MY NAME",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "027a0757f371bb183059230d5fb59820b56efbdd4580da408407adfb493da439",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "027a0757f371bb183059230d5fb59820b56efbdd4580da408407adfb493da439",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "routeId": "eb041b03e582ef56dd43a",
       "catalogCount": 10,
@@ -1057,7 +1065,15 @@
         "w": 600,
         "h": 600,
         "title": "CITY OF ONF",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "97d3d2e9a092e51969a3a9b539c7fb715f8dfb25dbb8171f16e4bbcb853fd1f0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "97d3d2e9a092e51969a3a9b539c7fb715f8dfb25dbb8171f16e4bbcb853fd1f0",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "catalogCount": 13,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1895235573&entity=song&country=us&limit=200"
@@ -2255,7 +2271,25 @@
           "routeId": "t2171bfba219074baf41c"
         }
       ],
-      "routeId": "ec3512acbafab8edbdef9"
+      "routeId": "ec3512acbafab8edbdef9",
+      "cover": {
+        "provider": "Victor Entertainment Japan",
+        "source": "https://www.jvcmusic.co.jp/-/Discography/A026012/VIZL-1360.html",
+        "url": "https://www.jvcmusic.co.jp/img/jackets/VIZL-1360.jpg?_c=init",
+        "w": 600,
+        "h": 595,
+        "sha256": "489f5e067673d84e3209826e46f5ae901233401bd753e0aed9c91afd060e73a8",
+        "title": "ON/OFF -Japanese Ver.-（日本初回限定CD A／B）",
+        "variantLabel": "初回限定B（同目录A/B记录仅此B封面已核）",
+        "note": "精确官方目录或授权零售商品页的原封面图；所示商品编号和版本来自页面标题。浏览器展示引用，仅表示已明确的该版标签。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "489f5e067673d84e3209826e46f5ae901233401bd753e0aed9c91afd060e73a8",
+          "verdict": "clear",
+          "reason": "商品页原封面实际原尺寸解码并检查100%像素局部，图文、人物和印刷边缘有真实可辨细节。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        }
+      }
     },
     {
       "title": "Complete -Japanese Ver.-（日本初回限定CD A／B）",
@@ -2313,7 +2347,25 @@
           "routeId": "t4efa7a288e35b32fd3ce"
         }
       ],
-      "routeId": "ed40307813b91aeacc4b6"
+      "routeId": "ed40307813b91aeacc4b6",
+      "cover": {
+        "provider": "Victor Entertainment Japan",
+        "source": "https://www.jvcmusic.co.jp/-/Discography/A026012/VIZL-1438.html",
+        "url": "https://www.jvcmusic.co.jp/img/jackets/VIZL-1438.jpg?_c=init",
+        "w": 800,
+        "h": 796,
+        "sha256": "874ab702ac34b37f6cb863348d34840ff26e1dd484fd77859bdbedd98e42f1f8",
+        "title": "Complete -Japanese Ver.-（日本初回限定CD A／B）",
+        "variantLabel": "初回限定A（同目录A/B记录仅此A封面已核）",
+        "note": "精确官方目录或授权零售商品页的原封面图；所示商品编号和版本来自页面标题。浏览器展示引用，仅表示已明确的该版标签。",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "874ab702ac34b37f6cb863348d34840ff26e1dd484fd77859bdbedd98e42f1f8",
+          "verdict": "clear",
+          "reason": "商品页原封面实际原尺寸解码并检查100%像素局部，图文、人物和印刷边缘有真实可辨细节。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        }
+      }
     }
   ],
   "routeHistory": [

@@ -93,6 +93,8 @@ def build(root,cover_valid,photo_counts,scope):
   # Map true identical decoded asset bytes to canonical ID, in addition to provider size normalization.
   def asset(cover):
    k=image_id(cover);sha=cover.get('sha256') or cover.get('localSha256')
+   px=cover.get('pixelSha256');q=cover.get('clarityReview',{})
+   if re.fullmatch('[a-f0-9]{64}',str(px or '')) and isinstance(q,dict) and q.get('method')=='visual-original' and q.get('sha256')==sha and q.get('reason'):k='pixel:'+px
    if sha and re.fullmatch('[a-f0-9]{64}',str(sha)):k=sha_alias.setdefault(sha,k)
    return k
   def usable(raw):
@@ -107,7 +109,7 @@ def build(root,cover_valid,photo_counts,scope):
    if isinstance(q,dict) and q.get('method')=='visual-original' and q.get('reason') and q.get('sha256') and q.get('sha256') in (v.get('sha256'),v.get('localSha256')):
     return q.get('verdict','unknown')
    return 'unknown'
-  def hd(v):return usable(v) and verified_quality(v)=='clear'
+  def hd(v):return usable(v) and verified_quality(v)=='clear' and v.get('strictHd') is not False and min(v.get('w',0),v.get('h',0))>=500
   def visible(v):return usable(v) and verified_quality(v)!='unclear'
   def vector(v):
    if not isinstance(v,dict) or not v.get('license') or not https(v.get('licenseUrl')) or not https(v.get('source')) or not v.get('credit'):return False
@@ -195,8 +197,8 @@ def build(root,cover_valid,photo_counts,scope):
     if not isinstance(ph,dict) or not ph.get('localSha256') or (i.startswith('member-') and (ph.get('contextOnly') or ph.get('fullGroupPortrait') or ph.get('personalPortrait') is False)):continue
     q=ph.get('clarityReview',{}); h=ph.get('localSha256')
     if h not in eligible:continue
-    if isinstance(q,dict) and q.get('method')=='visual-original' and q.get('reason') and q.get('sha256')==h:
-     if q.get('verdict')=='clear' and not ph.get('qualityExcluded'):clear_photos.add(h)
+    if isinstance(q,dict) and q.get('method') in ('visual-original','visual-source-rendition') and q.get('reason') and q.get('sha256')==h:
+     if q.get('verdict')=='clear' and q.get('method')=='visual-original' and not ph.get('qualityExcluded'):clear_photos.add(h)
      elif q.get('verdict')=='unclear' or ph.get('qualityExclusionReason','').startswith('同一原像素SHA'):unclear_photos.add(h)
    clear_photo_sha.update(clear_photos);unclear_photo_sha.update(unclear_photos);c['photoClearVerifiedAssociations']+=len(clear_photos-unclear_photos);c['photoUnclearVerifiedAssociations']+=len(unclear_photos);
    hc=len(clear_photos-unclear_photos);c['photoHDAtLeastOne']+=hc>=1;c['photoHDAtLeastTwo']+=hc>=2;c['photoHDAtLeastFive']+=hc>=5;c['photoHDAtLeastFifteen']+=hc>=15;c['photoVisibleAssociations']+=len(eligible-unclear_photos)

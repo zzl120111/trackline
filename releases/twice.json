@@ -1101,11 +1101,20 @@
       "routeId": "ecf03fb5f4eb4708d43d8",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/de/3e/24de3e0e-e7b0-29a1-1e08-396652a6d0c3/00602508875076_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/de/3e/24de3e0e-e7b0-29a1-1e08-396652a6d0c3/00602508875076_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1555410489",
-        "w": 100,
-        "h": 100,
-        "title": "Merry & Happy"
+        "w": 600,
+        "h": 600,
+        "title": "Merry & Happy",
+        "sha256": "2e2cdc516c9164e7bab0bbcb34bd197ff35f67ce5f67ead0870bec431f3c2228",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2e2cdc516c9164e7bab0bbcb34bd197ff35f67ce5f67ead0870bec431f3c2228",
+          "verdict": "clear",
+          "reason": "新600像素原来源版本的印刷边缘、字体或纹理细节清楚，与原100像素资产URL文件标识完全一致。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "method": "同一平台原封面资产标识的600x600公开展示尺寸，实际解码并目视原尺寸，不使用截图或放大低清图。"
       },
       "catalogCount": 15,
       "catalogCountSource": "https://music.apple.com/us/album/merry-happy/1555410489?uo=4",
@@ -2963,11 +2972,20 @@
       "routeId": "e14d8cd76c1166efe7fd4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/87/f5/e0/87f5e0de-c909-f4e6-9621-123565dfbc80/738676858440_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/87/f5/e0/87f5e0de-c909-f4e6-9621-123565dfbc80/738676858440_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1591509653",
-        "w": 100,
-        "h": 100,
-        "title": "Formula of Love: O+T=<3"
+        "w": 600,
+        "h": 600,
+        "title": "Formula of Love: O+T=<3",
+        "sha256": "68ec28e28503947c9cda29a66d501ded39dce2464095d50cfd38e906f1ed2384",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "68ec28e28503947c9cda29a66d501ded39dce2464095d50cfd38e906f1ed2384",
+          "verdict": "clear",
+          "reason": "新600像素原来源版本的印刷边缘、字体或纹理细节清楚，与原100像素资产URL文件标识完全一致。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "method": "同一平台原封面资产标识的600x600公开展示尺寸，实际解码并目视原尺寸，不使用截图或放大低清图。"
       },
       "catalogCount": 16,
       "catalogCountSource": "https://music.apple.com/us/album/formula-of-love-o-t-3/1591509653?uo=4"
@@ -5064,7 +5082,15 @@
         "w": 600,
         "h": 600,
         "title": "THIS IS FOR",
-        "note": "同一官方专辑ID、题名、发行日期／已核月份、总曲数来源及发行署名一致；两个参与视图重叠曲位无矛盾。复用库内同一精确版次现有高清封面引用，非完整曲目证明、非本地图。"
+        "note": "同一官方专辑ID、题名、发行日期／已核月份、总曲数来源及发行署名一致；两个参与视图重叠曲位无矛盾。复用库内同一精确版次现有高清封面引用，非完整曲目证明、非本地图。",
+        "sha256": "42f6877fbb792f5f9c50b7e765d9da8618ec83def5eb3375a5cc08c0de6c4475",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "42f6877fbb792f5f9c50b7e765d9da8618ec83def5eb3375a5cc08c0de6c4475",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "intro": "第四张正规专辑在团体出道十周年之际推出，由十四首不同风格作品构成，其中包含多组成员分队演唱。主打强调自信及内在力量，整体以音乐给听众鼓舞，也象征团体迈向下一个十年。",
       "introSource": "https://twice.jype.com/discography/7lpxlcye"
@@ -5270,7 +5296,15 @@
         "w": 600,
         "h": 600,
         "title": "TEN: The Story Goes On",
-        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。"
+        "note": "既有同一官方原始封面资源（严格相同完整资产路径或Spotify原图标识），复用已有已解码高清尺寸；当前版次封面来源保持，浏览器引用，非本地图。",
+        "sha256": "070e63163bba36b10693642017b5dd0eabb9f06e32be446ffd7263bf8fdad475",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "070e63163bba36b10693642017b5dd0eabb9f06e32be446ffd7263bf8fdad475",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "catalogCount": 10,
       "catalogCountSource": "https://music.apple.com/us/album/ten-the-story-goes-on/1840284138?uo=4"
@@ -5707,7 +5741,15 @@
         "w": 640,
         "h": 640,
         "title": "THIS IS FOR (DELUXE)",
-        "note": "同一官方专辑ID、题名、发行日期／已核月份、总曲数来源及发行署名一致；两个参与视图重叠曲位无矛盾。复用库内同一精确版次现有高清封面引用，非完整曲目证明、非本地图。"
+        "note": "同一官方专辑ID、题名、发行日期／已核月份、总曲数来源及发行署名一致；两个参与视图重叠曲位无矛盾。复用库内同一精确版次现有高清封面引用，非完整曲目证明、非本地图。",
+        "sha256": "7dbc5fd53ba5b5ce753e31dda316c8f904e715966f34dab92bfb89cf2700c0dd",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7dbc5fd53ba5b5ce753e31dda316c8f904e715966f34dab92bfb89cf2700c0dd",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       }
     },
     {

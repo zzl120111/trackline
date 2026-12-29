@@ -43,7 +43,15 @@
         "w": 600,
         "h": 600,
         "title": "Top Seed",
-        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
+        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。",
+        "sha256": "84938ce0ae9a2bb08361f5766cfb961248d484ee865a3fa06deacb63fc7b6e6a",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "84938ce0ae9a2bb08361f5766cfb961248d484ee865a3fa06deacb63fc7b6e6a",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       }
     },
     {
@@ -311,7 +319,15 @@
         "w": 600,
         "h": 600,
         "title": "Be Back",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "1450a63d19c45eacc0159868c787afc749c0baf10a281adedc955b54fe08e9fa",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1450a63d19c45eacc0159868c787afc749c0baf10a281adedc955b54fe08e9fa",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "routeId": "eb59cca6e8fe164901a67",
       "tracks": [

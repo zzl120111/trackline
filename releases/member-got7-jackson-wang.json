@@ -220,7 +220,15 @@
         "w": 600,
         "h": 600,
         "title": "Present : YOU",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "88d1cafb787e2e659be6a6dee08b27e06f04f07c940856191fb7dcaa77d378fb",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "88d1cafb787e2e659be6a6dee08b27e06f04f07c940856191fb7dcaa77d378fb",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "catalogCount": 16,
       "catalogCountSource": "https://music.apple.com/us/album/present-you/1698316662?uo=4",
@@ -276,6 +284,23 @@
           "url": "https://music.apple.com/us/album/phoenix/1697782627?i=1697783441&uo=4",
           "routeId": "t3f67731926a91809fd7d",
           "participationSource": "https://music.apple.com/us/album/me-edition/1697782627?uo=4"
+        },
+        {
+          "title": "Made It",
+          "disc": 1,
+          "number": 20,
+          "credit": "GOT7",
+          "url": "https://music.apple.com/us/album/made-it/1697782627?i=1697783661&uo=4",
+          "verifiedContributors": [
+            {
+              "id": "member-got7-jackson-wang",
+              "name": "Jackson Wang",
+              "role": "成员独唱",
+              "source": "https://music.bugs.co.kr/album/20212452?wl_ref=list_tr_07_mab",
+              "identitySource": "https://music.bugs.co.kr/album/20212452?wl_ref=list_tr_07_mab"
+            }
+          ],
+          "routeId": "td235d63c085388672bf0"
         }
       ],
       "editionNote": "原发行由团体/合作艺人署名，本页仅为成员已明确署名参与的曲位视图；不是另一个新录音或完整生涯。",
@@ -291,7 +316,15 @@
         "w": 600,
         "h": 600,
         "title": "&ME Edition",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。"
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "7725fdc09bdaea85fe1b01a9b48101ea177a6926a9c838187e59c2ac8bc16cf0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7725fdc09bdaea85fe1b01a9b48101ea177a6926a9c838187e59c2ac8bc16cf0",
+          "verdict": "clear",
+          "reason": "原图全幅及100%像素局部，印刷边线、图形及可辨主体纹理有真实细节；无明显放大低清现象。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "catalogCount": 28,
       "catalogCountSource": "https://music.apple.com/us/album/me-edition/1697782627?uo=4",

@@ -2133,11 +2133,20 @@
       "routeId": "e74ff640325fe52761118",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/7e/c4/63/7ec46341-e1c2-0e22-00a9-b2a11d4b559a/KM0002460-_3_-1220.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/7e/c4/63/7ec46341-e1c2-0e22-00a9-b2a11d4b559a/KM0002460-_3_-1220.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/modern-times-epilogue/786862990?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Modern Times – Epilogue"
+        "w": 600,
+        "h": 600,
+        "title": "Modern Times – Epilogue",
+        "sha256": "e1ae745fbbd874cb08ab7b4a8ca1caf4c7147f9e9fc6be68c974eccdc3142cbc",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e1ae745fbbd874cb08ab7b4a8ca1caf4c7147f9e9fc6be68c974eccdc3142cbc",
+          "verdict": "clear",
+          "reason": "新600像素原来源版本的印刷边缘、字体或纹理细节清楚，与原100像素资产URL文件标识完全一致。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "method": "同一平台原封面资产标识的600x600公开展示尺寸，实际解码并目视原尺寸，不使用截图或放大低清图。"
       },
       "catalogCount": 15,
       "catalogCountSource": "https://music.apple.com/us/album/modern-times-epilogue/786862990?uo=4"

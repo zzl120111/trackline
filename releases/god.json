@@ -651,7 +651,15 @@
         "w": 600,
         "h": 600,
         "title": "2001 God Live Concert",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "e7c9cc909fdfd448f63e8e93a3e6c51c112d2fc89f9f795d9e1329a3388ca375",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e7c9cc909fdfd448f63e8e93a3e6c51c112d2fc89f9f795d9e1329a3388ca375",
+          "verdict": "unclear",
+          "reason": "原像素实查主体轮廓/文字细节明显模糊、颗粒或失真，不作清晰图展示。",
+          "checkedAt": "2026-12-29T09:12:34+08:00"
+        }
       },
       "routeId": "e47684685d0b8885ef741",
       "catalogCount": 27,

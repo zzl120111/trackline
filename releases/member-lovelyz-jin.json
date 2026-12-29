@@ -164,11 +164,20 @@
       "routeId": "e515bb0fedbee690c7050",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4d/c8/9e/4dc89ede-4564-6cb1-9ed9-630f652e88fc/cover-.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4d/c8/9e/4dc89ede-4564-6cb1-9ed9-630f652e88fc/cover-.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/muse-on-music/1435775808",
-        "w": 100,
-        "h": 100,
-        "title": "Muse on Music"
+        "w": 600,
+        "h": 600,
+        "title": "Muse on Music",
+        "sha256": "ba5765f6cba2090449c1a13aadca5be39ec70958bb0fa9c286f0e74b7ca4b249",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ba5765f6cba2090449c1a13aadca5be39ec70958bb0fa9c286f0e74b7ca4b249",
+          "verdict": "clear",
+          "reason": "新600像素原来源版本的印刷边缘、字体或纹理细节清楚，与原100像素资产URL文件标识完全一致。",
+          "checkedAt": "2026-12-29T09:13:37+08:00"
+        },
+        "method": "同一平台原封面资产标识的600x600公开展示尺寸，实际解码并目视原尺寸，不使用截图或放大低清图。"
       },
       "catalogCount": 33,
       "catalogCountSource": "https://music.apple.com/us/album/muse-on-music/1435775808",
