@@ -290,7 +290,16 @@
         "source": "https://music.bugs.co.kr/album/20032859",
         "w": 1200,
         "h": 1200,
-        "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配5/6；原封面已解码，仅来源引用。"
+        "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配5/6；原封面已解码，仅来源引用。",
+        "sha256": "f95ee2fd0e2742064d06576d8cce0772343b0ec175b7c7f8f0d902f19b786b1c",
+        "pixelSha256": "a23dc85baf88d78b3bd848dce1b696e70ab7e4a12d463d2e0aec6f0367bd070c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f95ee2fd0e2742064d06576d8cce0772343b0ec175b7c7f8f0d902f19b786b1c",
+          "verdict": "clear",
+          "reason": "1200原像素局部显示发髻碎发、眼睫、粉裙缝线、花瓣描绘细节，非纯放大。",
+          "checkedAt": "2026-12-30T14:47:47.322137+00:00"
+        }
       }
     },
     {
@@ -454,7 +463,16 @@
         "source": "https://music.bugs.co.kr/album/20099985",
         "w": 1200,
         "h": 1200,
-        "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配3/3；原封面已解码，仅来源引用。"
+        "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配3/3；原封面已解码，仅来源引用。",
+        "sha256": "7be40c5c079da6a6509b3eb60c23f556fd2d984a3426b1750b808c5053f46fcd",
+        "pixelSha256": "fb7e8a4e703a8391d7d99a0a04a4bd94d8c2e9459790a2272bc01d75652ba0e1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7be40c5c079da6a6509b3eb60c23f556fd2d984a3426b1750b808c5053f46fcd",
+          "verdict": "clear",
+          "reason": "1200原像素局部发饰细粒、眉眼及袖口/领口缝线清楚。",
+          "checkedAt": "2026-12-30T14:48:15.248348+00:00"
+        }
       }
     },
     {
@@ -528,7 +546,25 @@
       "routeId": "e7674df6130aa18cd4c9c",
       "catalogCount": 6,
       "catalogCountSource": "https://music.bugs.co.kr/album/20120306",
-      "editionNote": "指定发行实际音频曲数及位置与原版来源吻合；不代表全生涯。"
+      "editionNote": "指定发行实际音频曲数及位置与原版来源吻合；不代表全生涯。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2DEhFCYe4OrGX0FmTq9OCr",
+        "url": "https://i.scdn.co/image/ab67616d0000b273bffb39b01824bb54e8d0b59a",
+        "w": 640,
+        "h": 640,
+        "title": "APRIL 4th Mini Album 'eternity'",
+        "note": "Spotify官网专辑页独立精确匹配艺人、发行年份、完整曲数、READY全部曲序和双语/客席署名；既有发行日期与Bugs来源保持不变，仅补官方封面引用。",
+        "sha256": "37b640dc2f3289664a378f05ee27a5ec4a49147aec57daaf5c4001935a779bf2",
+        "pixelSha256": "dfa5cf01d0d17f9415bfc345c68b720f4397440c01728a70110143d2563c2731",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "37b640dc2f3289664a378f05ee27a5ec4a49147aec57daaf5c4001935a779bf2",
+          "verdict": "clear",
+          "reason": "六人衣料纹理、眼部、头发与背景叶片细线真实清楚。",
+          "checkedAt": "2026-12-30T15:09:33.537577+00:00"
+        }
+      }
     },
     {
       "title": "The Blue",
@@ -612,7 +648,25 @@
       "routeId": "efb642e74702a70e642fc",
       "catalogCount": 6,
       "catalogCountSource": "https://music.bugs.co.kr/album/20152935",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/6peri17gXJDs3LQeeD66ju",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730ed2a3e100bd98416f7e84b2",
+        "w": 640,
+        "h": 640,
+        "title": "APRIL 5th Mini Album 'The Blue'",
+        "note": "Spotify官网专辑页独立精确匹配艺人、发行年份、完整曲数、READY全部曲序和双语/客席署名；既有发行日期与Bugs来源保持不变，仅补官方封面引用。",
+        "sha256": "9308448203350448c7fddd3e3c5fa5d2d1fd4bc64ae08f7f342dafe107958a8a",
+        "pixelSha256": "4a755853667aa811deb56cdd06fc3f05963ae24c1f671b28860d959557bfadca",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9308448203350448c7fddd3e3c5fa5d2d1fd4bc64ae08f7f342dafe107958a8a",
+          "verdict": "clear",
+          "reason": "蓝色装饰植物细线、人物发丝、衣料和文字边缘清楚。",
+          "checkedAt": "2026-12-30T15:09:33.525227+00:00"
+        }
+      }
     },
     {
       "title": "TinkerBell (Japanese digital)",
@@ -856,7 +910,25 @@
       "routeId": "e86c2d6582bb2f09f373d",
       "catalogCount": 5,
       "catalogCountSource": "https://music.bugs.co.kr/album/20200575",
-      "editionNote": "该指定发行的实际音频曲数及曲序已与来源核对；非全生涯。"
+      "editionNote": "该指定发行的实际音频曲数及曲序已与来源核对；非全生涯。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/6UOBloGQtXOHiAMjJm2LD5",
+        "url": "https://i.scdn.co/image/ab67616d0000b27334502019848694081933092d",
+        "w": 640,
+        "h": 640,
+        "title": "APRIL 6th Mini Album 'the Ruby'",
+        "note": "Spotify官网专辑页独立精确匹配艺人、发行年份、完整曲数、READY全部曲序和双语/客席署名；既有发行日期与Bugs来源保持不变，仅补官方封面引用。",
+        "sha256": "cb3cd6b7017d84baf128790b5f87a49779b4365d9ad15babe2ad54fb0770c4bc",
+        "pixelSha256": "3ef5c8f44c4584b919e924527eaa27b037a4018468541d629968eb10a6adf105",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cb3cd6b7017d84baf128790b5f87a49779b4365d9ad15babe2ad54fb0770c4bc",
+          "verdict": "clear",
+          "reason": "粉调设计中人物发丝、格纹织物、金色颗粒及小字独立清楚。",
+          "checkedAt": "2026-12-30T15:11:13.301728+00:00"
+        }
+      }
     },
     {
       "title": "은주의 방 OST Part.1",
@@ -1488,7 +1560,25 @@
       "routeId": "e959fd38439e63895df35",
       "catalogCount": 4,
       "catalogCountSource": "https://open.spotify.com/album/3LxHIjDaVAwzkagYX3dShh?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=97da9b5d-7cde-45c4-aec4-c82076f1c834",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3LxHIjDaVAwzkagYX3dShh",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b8b975519bda62e9c7cf9bb0",
+        "w": 640,
+        "h": 640,
+        "title": "APRIL Summer Special Album ‘Hello Summer’",
+        "note": "Spotify官网专辑页独立精确匹配艺人、发行年份、完整曲数、READY全部曲序和双语/客席署名；既有发行日期与Bugs来源保持不变，仅补官方封面引用。",
+        "sha256": "b338a5b78c3c926bcd0dd3d5281685292654f840f008229c41aab40edd2c369f",
+        "pixelSha256": "520848457d4c9065b4235a3aaf0aa7805f5880e4e4f5f1b0d78fd2eab47aa74f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b338a5b78c3c926bcd0dd3d5281685292654f840f008229c41aab40edd2c369f",
+          "verdict": "clear",
+          "reason": "海水波纹、菠萝叶片、人像衣饰及印刷字形独立清楚。",
+          "checkedAt": "2026-12-30T15:11:13.307986+00:00"
+        }
+      }
     },
     {
       "title": "도도솔솔라라솔 OST Part.12",

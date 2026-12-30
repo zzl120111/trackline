@@ -153,7 +153,16 @@
         "title": "LUCKSMITH VOL.5",
         "url": "https://image.bugsm.co.kr/album/images/1200/41542/4154272.jpg",
         "w": 1200,
-        "h": 1200
+        "h": 1200,
+        "sha256": "7eecb888789753d56c29a0f8ba5afbcac3a491d65ab7762e78a1b2143b1d5fa3",
+        "pixelSha256": "32c8f61733f54c1c2a4de46fc5d321c2bf08f861384da1a5af238c939376db36",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7eecb888789753d56c29a0f8ba5afbcac3a491d65ab7762e78a1b2143b1d5fa3",
+          "verdict": "clear",
+          "reason": "1200原像素局部的蓝纸细纹和黑色曲线、笔刷边界具有真实细节。",
+          "checkedAt": "2026-12-30T14:48:15.247360+00:00"
+        }
       }
     },
     {
@@ -196,7 +205,25 @@
         }
       ],
       "editionNote": "Bugs正式发行介绍明确正花（EXID）首支个人单曲及两曲位。",
-      "routeId": "ea8cc610f39842e01acb8"
+      "routeId": "ea8cc610f39842e01acb8",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7pKIjEZD7Zt9Frk7ay3kv2",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739bac8ad87e3d268bae735425",
+        "w": 640,
+        "h": 640,
+        "title": "sun love",
+        "note": "精确对应Spotify正式完整READY发行，完整曲数、曲位、双语原名和主艺人一致。仅增加准确封面引用，保持Bugs原发行和个人部份/完整状态不动。",
+        "sha256": "172feac51509bd4d7d170767cc121ac3e23aff2f7b00480ff6b10d0e74745265",
+        "pixelSha256": "4503408eee2f64ff967a8a02d1fcb614686f5e98968c34ac49b619a2ba748a51",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "172feac51509bd4d7d170767cc121ac3e23aff2f7b00480ff6b10d0e74745265",
+          "verdict": "clear",
+          "reason": "Spotify官方640单曲原封，林间枝叶、人物发丝、衣裙及花束细部清楚",
+          "checkedAt": "2026-12-30T15:49:43.995736+00:00"
+        }
+      }
     },
     {
       "title": "사회인 OST",

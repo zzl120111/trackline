@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const safeRel=/^assets\/artist-photos\/[A-Za-z0-9_.%+-]+$/;
-const hidden=p=>p && (p.qualityExcluded===true||p.identityExcluded===true||p.nonOriginalDerivative===true);
+const hidden=p=>p && (p.qualityExcluded===true||p.identityExcluded===true||p.rightsExcluded===true||p.nonOriginalDerivative===true);
 const walk=(root,base=root)=>{
  let out=[];
  for(const e of fs.readdirSync(base,{withFileTypes:true})){
@@ -64,6 +64,7 @@ if(require.main===module){
  } else{
   const p=apply(root,{dryRun:cmd==='dry-run'});
   console.log('Explicitly hidden archival photos kept in source only:',p.entries.length,'bytes omitted from public copy:',p.removedBytes);
+  if(cmd==='apply'){const a=require('./prepare-public-audit-archive.cjs').apply(root);console.log('Historical source-only audit files:',a.entries.length,'bytes omitted from Pages duplicate:',a.removedBytes,'references kept:',a.kept.length);}
  }
 }
 module.exports={plan,apply,measure};

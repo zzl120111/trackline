@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),assert=require('node:assert/strict'),{apply}=require('../scripts/prepare-public-audit-archive.cjs');
+const d=fs.mkdtempSync(path.join(os.tmpdir(),'trackline-audit-test-')),p=path.join(d,'public');
+fs.mkdirSync(p);fs.mkdirSync(path.join(p,'releases'));
+for(const n of ['catalog-audit-1.json','catalog-audit-2.json'])fs.writeFileSync(path.join(p,n),JSON.stringify({scope:n}));
+fs.writeFileSync(path.join(p,'releases/a.json'),'{"title":"Keep"}');
+fs.writeFileSync(path.join(p,'index.html'),'<a href="catalog-audit-2.json">Evidence</a>');
+let r=apply(p,{dryRun:true});assert.equal(r.entries.length,1);assert.deepEqual(r.kept,['catalog-audit-2.json']);assert(fs.existsSync(path.join(p,'catalog-audit-1.json')));
+r=apply(p);assert(!fs.existsSync(path.join(p,'catalog-audit-1.json')));assert(fs.existsSync(path.join(p,'catalog-audit-2.json')));assert(fs.existsSync(path.join(p,'releases/a.json')));assert(fs.existsSync(path.join(p,'catalog-evidence-archive.json')));
+fs.writeFileSync(path.join(p,'catalog-audit-3.json'),'{}');fs.writeFileSync(path.join(p,'dynamic.js'),'const audit="catalog-audit-"+Date.now()+".json"');assert.equal(apply(p,{dryRun:true}).entries.length,0);
+assert.throws(()=>apply(d),/isolated/);fs.rmSync(d,{recursive:true,force:true});console.log('PASS isolated build only, all runtime references and dynamic prefixes preserved, release retained');

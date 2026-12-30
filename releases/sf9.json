@@ -306,7 +306,16 @@
         "w": 1200,
         "h": 1200,
         "title": "SF9 2nd Mini Album [Breaking Sensation]",
-        "note": "韩国Bugs同一官方发行详情页，题名日期署名母版曲数均对应，原图实际解码，来源引用。"
+        "note": "韩国Bugs同一官方发行详情页，题名日期署名母版曲数均对应，原图实际解码，来源引用。",
+        "sha256": "b21af13076299a7adc4b3fbf8dcb29b87e68b72b1e3a3f291f98a4d44ff51e95",
+        "pixelSha256": "b8da5079dc9c3a9bad937f2130c23836a354927e59a857e88ce340e177104566",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b21af13076299a7adc4b3fbf8dcb29b87e68b72b1e3a3f291f98a4d44ff51e95",
+          "verdict": "clear",
+          "reason": "1200原像素像素风标题方格为有意的锐利几何边，小型字的细线分离，非模糊插值。",
+          "checkedAt": "2026-12-30T14:48:00.548605+00:00"
+        }
       }
     },
     {
@@ -369,7 +378,25 @@
       ],
       "routeId": "ee7a6efee1fcaaeae2354",
       "catalogCount": 6,
-      "catalogCountSource": "https://music.bugs.co.kr/album/20123226"
+      "catalogCountSource": "https://music.bugs.co.kr/album/20123226",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/6b4IGWfAL7HAeTg4nMXCe0",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737872d3a4c69f9298a00aa97a",
+        "w": 640,
+        "h": 640,
+        "title": "SF9 3rd Mini Album [ Knights of the Sun ]",
+        "note": "Spotify官网专辑页独立精确匹配艺人、发行年份、完整曲数、READY全部曲序和双语/客席署名；既有发行日期与Bugs来源保持不变，仅补官方封面引用。",
+        "sha256": "6a61a784f99f2c76351b8b7d0a65c32d29f96455c91e0767d4eb5b2f3651de69",
+        "pixelSha256": "acf022bb13736ffe830b622bfcfc9471da13e888bc7b925ae0c5d25cb627d479",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6a61a784f99f2c76351b8b7d0a65c32d29f96455c91e0767d4eb5b2f3651de69",
+          "verdict": "clear",
+          "reason": "金色图徽细几何密线、小字与草地/人物轮廓独立清楚，光斑为正式逆光摄影。",
+          "checkedAt": "2026-12-30T15:09:44.787744+00:00"
+        }
+      }
     },
     {
       "title": "SF9 4th Mini Album [ MAMMA MIA! ]",
@@ -603,7 +630,16 @@
         "w": 640,
         "h": 640,
         "title": "SF9 5th Mini Album [ Sensuous ]",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "eeebf0baa8741b8d64a78d928feff0c748501dcc5b57f5656adef1a0bb94aaf3",
+        "pixelSha256": "383e2f34251fd7bb5769bb0a8f8c4acac97ce988d63d435a4a9a5e286d8c1855",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "eeebf0baa8741b8d64a78d928feff0c748501dcc5b57f5656adef1a0bb94aaf3",
+          "verdict": "clear",
+          "reason": "纸片撕开纤维、彩色印刷字边缘及小人名清晰，渐变色系原设计。",
+          "checkedAt": "2026-12-30T14:38:31.698765+00:00"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/sf9-5th-mini-album-sensuous-ep/6809736303?uo=4"
@@ -2318,7 +2354,16 @@
         "w": 640,
         "h": 640,
         "title": "RUMINATION",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "0b8ba6d1a439c0813e55683c95178068211d31db2fc7d34f12fce765197ad4fe",
+        "pixelSha256": "51bdce4676b4bae66a874ae819da2bfcb3de7add27d0faa54bab07a9f5cd31c7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0b8ba6d1a439c0813e55683c95178068211d31db2fc7d34f12fce765197ad4fe",
+          "verdict": "clear",
+          "reason": "青蓝柜子通风孔、桌面纸角、灯罩边缘与字线细节明确。",
+          "checkedAt": "2026-12-30T14:38:18.966601+00:00"
+        }
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/rumination/6809655228?uo=4"
@@ -3899,7 +3944,16 @@
         "title": "Sensational Feeling Nine",
         "w": 640,
         "h": 632,
-        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。"
+        "note": "Spotify同一正式发行ID与专辑名吻合，直接原发行页返回封面，实际解码；不截图。",
+        "sha256": "912b88dac9346a32079b04141eabb52a48d365fe789ef9a3b77800d861c3401b",
+        "pixelSha256": "f7f6e7a5465e141f2f27bba8990784991b1e655a42011721cfeb6df90a3e69ac",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "912b88dac9346a32079b04141eabb52a48d365fe789ef9a3b77800d861c3401b",
+          "verdict": "clear",
+          "reason": "山体纹理、道路颗粒与队员衣服褶皱可辨，黄色字线无放大锯齿。",
+          "checkedAt": "2026-12-30T14:36:37.103615+00:00"
+        }
       }
     },
     {
@@ -4175,7 +4229,16 @@
         "title": "GOLDEN ECHO",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "83e8b04ae051b3b55f465ba5b77cefda1fd0f579bea7daff025f027f35f9cbb1",
+        "pixelSha256": "942e4a2e614fbb64eed1c9787d1d9766528d66b67ccd929a0653c947032ac5ea",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "83e8b04ae051b3b55f465ba5b77cefda1fd0f579bea7daff025f027f35f9cbb1",
+          "verdict": "clear",
+          "reason": "人物衣料褶皱和鞋缘、地面颗粒、金色字标质地及线缘明确。",
+          "checkedAt": "2026-12-30T14:36:49.942895+00:00"
+        }
       }
     },
     {
@@ -4690,7 +4753,16 @@
         "w": 640,
         "h": 640,
         "title": "Live 2019 FNC KINGDOM -WINTER FOREST CAMP-",
-        "note": "Spotify同源发行页原封面，实解码尺寸核实。浏览器可展示引用。"
+        "note": "Spotify同源发行页原封面，实解码尺寸核实。浏览器可展示引用。",
+        "sha256": "ba284f9a6f47280c2a0d1b249271f9aa64b69140b91ca9b6eadc1d5e530c9e6c",
+        "pixelSha256": "fe2f5a35b869badece2c64e05eb50ec781b289c2669928007db91d93c7e852ea",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ba284f9a6f47280c2a0d1b249271f9aa64b69140b91ca9b6eadc1d5e530c9e6c",
+          "verdict": "clear",
+          "reason": "各种叶片微小分叉和绿色字笔锋轮廓明确。",
+          "checkedAt": "2026-12-30T14:38:05.296292+00:00"
+        }
       },
       "routeId": "eab90d0b4b03ab0f052fa"
     },
@@ -5498,7 +5570,16 @@
           "title": "Now or Never（初回限定盤A）",
           "note": "官方对应实体版封面，源图尺寸已解码核对。",
           "variantLabel": "初回限定盤A",
-          "catalogNumber": "WPCL-12962"
+          "catalogNumber": "WPCL-12962",
+          "sha256": "cefec74d0fbdc8183b2c9934cd8f70e6db2ba158fb15f3b1dc5578e921e6f004",
+          "pixelSha256": "5f6c3cb5b450c413aa3f1b776ed93051bc5326a331842d1a056b7e3b04c5a0c9",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "cefec74d0fbdc8183b2c9934cd8f70e6db2ba158fb15f3b1dc5578e921e6f004",
+            "verdict": "clear",
+            "reason": "人物眼眉发丝、白衣接缝及光柱外的细几何字线清楚。",
+            "checkedAt": "2026-12-30T14:50:45.102725+00:00"
+          }
         }
       ],
       "routeId": "e2cdf1dd4603671a16811"
@@ -5596,7 +5677,16 @@
           "title": "Now or Never（通常盤）",
           "note": "官方对应实体版封面，源图尺寸已解码核对。",
           "variantLabel": "通常盤",
-          "catalogNumber": "WPCL-12961"
+          "catalogNumber": "WPCL-12961",
+          "sha256": "92f606b9abc80b0a56d1c9c2c71ad993b1faf9fe2c851a673bb54a6c158a1e14",
+          "pixelSha256": "ffbcd4f3c9ea0585971e883d441d5b434a742b2e6b1b4fff41585a73557ad878",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "92f606b9abc80b0a56d1c9c2c71ad993b1faf9fe2c851a673bb54a6c158a1e14",
+            "verdict": "clear",
+            "reason": "多人发丝、衣服针织纹理与团标/封面细几何字线清楚。",
+            "checkedAt": "2026-12-30T14:50:32.735849+00:00"
+          }
         }
       ],
       "routeId": "e6c9701d60678fec0fcd5"
@@ -6136,7 +6226,16 @@
           "title": "THE BEST ~Dear Fantasy~ （通常盤）",
           "note": "官方对应实体版封面，源图尺寸已解码核对。",
           "variantLabel": "通常盤",
-          "catalogNumber": "WPCL-13396"
+          "catalogNumber": "WPCL-13396",
+          "sha256": "7b3c94a44a6b342f44cb6af2ea7b9c3ab43979d5c36ceb2b533aa1472bc5cb22",
+          "pixelSha256": "0c07625aed4877fa22ad0de6a0373a53d6ae6be6c3008f5a7adad9922ee67296",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "7b3c94a44a6b342f44cb6af2ea7b9c3ab43979d5c36ceb2b533aa1472bc5cb22",
+            "verdict": "clear",
+            "reason": "各成员刺绣领襟、服装纹样、发丝和巨大标题清晰。",
+            "checkedAt": "2026-12-30T14:50:45.103811+00:00"
+          }
         }
       ],
       "routeId": "e968605ad5907c5bd3705"
@@ -6259,7 +6358,25 @@
           "trackSourceEvidence": "https://wmg.jp/sf9/discography/22379"
         }
       ],
-      "routeId": "e690f0cfd20ae1f7d8b34"
+      "routeId": "e690f0cfd20ae1f7d8b34",
+      "cover": {
+        "provider": "Warner Music Japan",
+        "url": "https://prod-v2-assets.wmg.jp/uploads/tsu_7d63470736.jpg",
+        "source": "https://wmg.jp/sf9/discography/22379",
+        "w": 640,
+        "h": 640,
+        "title": "Good Guy(通常盤)",
+        "note": "官方实体产品页面所列主商品图ALT精确含具体盘型，与现有音频版母项一致；封面来自对应真实SKU，只引用源图。",
+        "sha256": "a68bba12bd5e5aeb5b751c7d9e4f01fa25f7ba30472edd929c89e179ece04887",
+        "pixelSha256": "26efaf6275c38b54d1b24f1ee6ac13715332e6544d9e25759f9ee2d364c57928",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a68bba12bd5e5aeb5b751c7d9e4f01fa25f7ba30472edd929c89e179ece04887",
+          "verdict": "clear",
+          "reason": "640原图成员衣纹、发梢、细字体/条码与专辑框清晰；为精确通常盘商品图。",
+          "checkedAt": "2026-12-30T14:50:04.769568+00:00"
+        }
+      }
     },
     {
       "title": "Good Guy（日本初回限定A）",
@@ -6299,7 +6416,25 @@
           "trackSourceEvidence": "https://wmg.jp/sf9/discography/22377"
         }
       ],
-      "routeId": "e9dbcfaf87d11b45678ff"
+      "routeId": "e9dbcfaf87d11b45678ff",
+      "cover": {
+        "provider": "Warner Music Japan",
+        "url": "https://prod-v2-assets.wmg.jp/uploads/a_d595c7dcab.jpg",
+        "source": "https://wmg.jp/sf9/discography/22377",
+        "w": 640,
+        "h": 640,
+        "title": "Good Guy(初回限定盤A)",
+        "note": "官方实体产品页面所列主商品图ALT精确含具体盘型，与现有音频版母项一致；封面来自对应真实SKU，只引用源图。",
+        "sha256": "6826f827c82f4df416854c28449ac39d47a1fc7855a48c1ea004c5acd8cc351b",
+        "pixelSha256": "ff690e2df58b543f75ee638f61d571376d778cf3d3e14dea7a0faa66bd902d8b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6826f827c82f4df416854c28449ac39d47a1fc7855a48c1ea004c5acd8cc351b",
+          "verdict": "clear",
+          "reason": "640原图成员服装、鞋缘、阴影轮廓及白色标题边缘清楚；为精确初回限定A图。",
+          "checkedAt": "2026-12-30T14:50:04.766953+00:00"
+        }
+      }
     },
     {
       "title": "Easy Love（日本初回限定A／B）",
@@ -6339,7 +6474,25 @@
           "trackSourceEvidence": "https://wmg.jp/sf9/discography/18514"
         }
       ],
-      "routeId": "e368dffabdc6943be4794"
+      "routeId": "e368dffabdc6943be4794",
+      "cover": {
+        "provider": "Warner Music Japan",
+        "url": "https://prod-v2-assets.wmg.jp/uploads/wpzl000031345_LLL_dc3ed79e15.jpg",
+        "source": "https://wmg.jp/sf9/discography/18514",
+        "w": 640,
+        "h": 640,
+        "title": "Easy Love(初回限定盤A)",
+        "note": "官方实体产品页面所列主商品图ALT精确含具体盘型，与现有音频版母项一致；封面来自对应真实SKU，只引用源图。",
+        "sha256": "79ccfae25d4ac53db2ba21f53bd082aa9656ff17b86edf7dfb9f43cae3184fb6",
+        "pixelSha256": "3917d05ea8466652e616577148ee1fc3c24c9b170d3b9763c7b0518c751085d0",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "79ccfae25d4ac53db2ba21f53bd082aa9656ff17b86edf7dfb9f43cae3184fb6",
+          "verdict": "clear",
+          "reason": "640原图眼眉、发丝、粉色西装暗纹及白色大字边缘清楚；为精确初回限定A实体图。",
+          "checkedAt": "2026-12-30T14:50:19.431844+00:00"
+        }
+      }
     }
   ],
   "routeHistory": []

@@ -55,6 +55,16 @@ def concrete_role_text(value):
 def exact(r):
  return r.get('full') is True and isinstance(r.get('catalogCount'),int) and r['catalogCount']>0 and len(r.get('tracks',[]))==r['catalogCount'] and https(r.get('catalogCountSource'))
 
+def native_photo_proven(ph):
+ # A local file with a sharp rendition is not proof of its camera-source pixel dimensions.
+ # Accept exact recovered source bytes OR an explicitly verified full-frame format conversion at identical dimensions.
+ if ph.get('sourceOriginalFullFrame') is False or ph.get('strictHd') is False:return False
+ sha=ph.get('localSha256');src=ph.get('sourceSha256')
+ if not re.fullmatch('[a-f0-9]{64}',str(src or '')):return False
+ native_dims=(ph.get('w'),ph.get('h'))==(ph.get('localW'),ph.get('localH'))
+ if not native_dims:return False
+ return src==sha or ph.get('sourceOriginalFullFrame') is True
+
 def build(root,cover_valid,photo_counts,scope):
  catalogs={p.stem:json.loads(p.read_text()) for p in (root/'releases').glob('*.json')}
  md=json.loads((root/'metadata-data.js').read_text().split('=',1)[1].strip().rstrip(';')); maps=collections.defaultdict(list)
@@ -89,7 +99,7 @@ def build(root,cover_valid,photo_counts,scope):
   if key in catalogs:catalog_by_id[i]=key
  def is_audio(r):return not r.get('identityExcluded') and not r.get('identityPending') and r.get('videoOnly') is not True and r.get('type')!='video-only'
  def cov(keys,people):
-  c=collections.Counter();hd_deficits=[];rec={};assets=set();explicit=set();sha_alias={};clear_assets=set();unclear_assets=set();cover_cache={};renditions=set();clear_renditions=set();unclear_renditions=set();all_photo_sha=set();clear_photo_sha=set();original_clear_sha=set();rendition_clear_sha=set();unclear_photo_sha=set()
+  c=collections.Counter();hd_deficits=[];display_deficits=[];rec={};assets=set();explicit=set();sha_alias={};clear_assets=set();unclear_assets=set();cover_cache={};renditions=set();clear_renditions=set();unclear_renditions=set();all_photo_sha=set();clear_photo_sha=set();original_clear_sha=set();rendition_clear_sha=set();unclear_photo_sha=set()
   # Map true identical decoded asset bytes to canonical ID, in addition to provider size normalization.
   def asset(cover):
    k=image_id(cover);sha=cover.get('sha256') or cover.get('localSha256')
@@ -204,13 +214,15 @@ def build(root,cover_valid,photo_counts,scope):
   c['profiles']=len(people)
   for i in people:
    eligible=set(photo_counts.get(i,[]));count=len(eligible);all_photo_sha.update(eligible);c['photoZero']+=count==0;c['photoOne']+=count==1;c['photoTwoToFour']+=2<=count<5;c['photoFiveToFifteen']+=5<=count<=15;c['photoOverFifteen']+=count>15;c['photoAtLeastTwo']+=count>=2;c['photoAtLeastFive']+=count>=5;c['photoAtLeastFifteen']+=count>=15;c['photoAssociations']+=count
-   pi=md.get('artists',{}).get(i,{}); clear_photos=set();original_clear=set();rendition_clear=set();unclear_photos=set();hd_photos=set();clear_crops=set()
+   pi=md.get('artists',{}).get(i,{}); clear_photos=set();original_clear=set();rendition_clear=set();unclear_photos=set();rejected_photos=set();hd_photos=set();clear_crops=set();unproven_native=set()
    for ph in [pi.get('photo',{}),*(pi.get('photos') or [])]:
+    if isinstance(ph,dict) and ph.get('rightsExcluded') is True:c['excludedRightsPhotos']+=1;continue
     if isinstance(ph,dict) and ph.get('identityExcluded') is True:c['excludedIdentityPhotos']+=1;continue
     if isinstance(ph,dict) and ph.get('nonOriginalDerivative') is True:c['excludedNonOriginalPhotos']+=1;continue
     if not isinstance(ph,dict) or not ph.get('localSha256') or (i.startswith('member-') and (ph.get('contextOnly') or ph.get('fullGroupPortrait') or ph.get('personalPortrait') is not True)):continue
     q=ph.get('clarityReview',{}); h=ph.get('localSha256')
     if h not in eligible:continue
+    if ph.get('qualityExcluded') is True:rejected_photos.add(h)
     if isinstance(q,dict) and q.get('method') in ('visual-original','visual-source-rendition') and q.get('reason') and q.get('sha256')==h:
      if q.get('verdict')=='clear' and not ph.get('qualityExcluded'):
       clear_photos.add(h)
@@ -218,10 +230,15 @@ def build(root,cover_valid,photo_counts,scope):
       else:
        original_clear.add(h)
        if ph.get('nativePixelPortraitCrop') is True or ph.get('sourceOriginalFullFrame') is False:clear_crops.add(h)
-       if ph.get('strictHd') is not False and ph.get('sourceOriginalFullFrame') is not False and ph.get('contextOnly') is not True and min(ph.get('localW',0),ph.get('localH',0))>=500:hd_photos.add(h)
+       if ph.get('contextOnly') is not True and min(ph.get('localW',0),ph.get('localH',0))>=500:
+        if native_photo_proven(ph):hd_photos.add(h)
+        else:unproven_native.add(h)
      elif q.get('verdict')=='unclear' or ph.get('qualityExclusionReason','').startswith('同一原像素SHA'):unclear_photos.add(h)
    clear_photo_sha.update(clear_photos);original_clear_sha.update(original_clear);rendition_clear_sha.update(rendition_clear);unclear_photo_sha.update(unclear_photos);c['photoClearRenditionOnlyAssociations']+=len(rendition_clear-original_clear-unclear_photos);c['photoClearVerifiedAssociations']+=len(clear_photos-unclear_photos);c['photoUnclearVerifiedAssociations']+=len(unclear_photos);
-   c['photoClearPortraitCropAssociations']+=len(clear_crops-unclear_photos);hc=len(hd_photos-unclear_photos);c['photoHDAtLeastOne']+=hc>=1;c['photoHDAtLeastTwo']+=hc>=2;c['photoHDAtLeastFive']+=hc>=5;c['photoHDAtLeastEleven']+=hc>=11;c['photoHDAtLeastFifteen']+=hc>=15;c['photoHDQuotaDeficit']+=max(0,11-hc);hd_deficits.append(max(0,11-hc));c['photoVisibleAssociations']+=len(eligible-unclear_photos)
+   c['photoClearPortraitCropAssociations']+=len(clear_crops-unclear_photos);c['photoNativeProofMissingAssociations']+=len(unproven_native-hd_photos-unclear_photos-rejected_photos);hc=len(hd_photos-unclear_photos-rejected_photos);c['photoHDAtLeastOne']+=hc>=1;c['photoHDAtLeastTwo']+=hc>=2;c['photoHDAtLeastFive']+=hc>=5;c['photoHDAtLeastEleven']+=hc>=11;c['photoHDAtLeastFifteen']+=hc>=15;c['photoHDQuotaDeficit']+=max(0,11-hc);hd_deficits.append(max(0,11-hc));visible=eligible-unclear_photos-rejected_photos
+   vc=len(visible);verified_display=len(visible&clear_photos)
+   c['photoVisibleAssociations']+=vc;c['photoDisplayAtLeastTen']+=vc>=10;c['photoDisplayBelowTen']+=vc<10;c['photoDisplayZero']+=vc==0;c['photoDisplayOneToNine']+=1<=vc<10
+   c['photoVerifiedClearAtLeastTen']+=verified_display>=10;c['photoDisplayQuotaDeficit']+=max(0,10-vc);display_deficits.append(max(0,10-vc))
    if any(is_audio(r) for r in catalogs.get(catalog_by_id.get(i),{}).get('releases',[])):c['profilesWithAudio']+=1
    p=root/'artists'/f'{i}.html';s=p.read_text() if p.exists() else ''
    if i.startswith('member-'):
@@ -277,12 +294,13 @@ def build(root,cover_valid,photo_counts,scope):
     if any(isinstance(ph,dict) and ph.get('localPath') and ph.get('license') and (root/ph['localPath']).is_file() for v in pi.get('lightsticks',[]) for ph in v.get('photos',[])):c['rootLightstickImage']+=1
     if any(isinstance(ph,dict) and ph.get('localPath') and ph.get('license') and (root/ph['localPath']).is_file() for v in pi.get('logos',[]) for ph in v.get('images',[])):c['rootEmblemImage']+=1
 
-  c['photoHDQuota98MinMissing']=sum(sorted(hd_deficits)[:(98*len(hd_deficits)+99)//100]);c['photoClarityUnknownAssociations']=max(0,c['photoAssociations']-c['photoClearVerifiedAssociations']-c['photoUnclearVerifiedAssociations']);c['photoUniqueEligibleSHA']=len(all_photo_sha);c['photoUniqueClearVerified']=len(clear_photo_sha-unclear_photo_sha);c['photoUniqueClearOriginal']=len(original_clear_sha-unclear_photo_sha);c['photoUniqueClearRenditionOnly']=len(rendition_clear_sha-original_clear_sha-unclear_photo_sha);c['photoUniqueUnclear']=len(unclear_photo_sha);c['photoUniqueUnknown']=len(all_photo_sha-(clear_photo_sha|unclear_photo_sha))
+  c['photoHDQuota98Target']=(98*len(hd_deficits)+99)//100;c['photoHDQuota98PagesMissing']=max(0,c['photoHDQuota98Target']-c['photoHDAtLeastEleven']);c['photoHDQuota98MinMissing']=sum(sorted(hd_deficits)[:c['photoHDQuota98Target']]);c['photoClarityUnknownAssociations']=max(0,c['photoAssociations']-c['photoClearVerifiedAssociations']-c['photoUnclearVerifiedAssociations']);c['photoUniqueEligibleSHA']=len(all_photo_sha);c['photoUniqueClearVerified']=len(clear_photo_sha-unclear_photo_sha);c['photoUniqueClearOriginal']=len(original_clear_sha-unclear_photo_sha);c['photoUniqueClearRenditionOnly']=len(rendition_clear_sha-original_clear_sha-unclear_photo_sha);c['photoUniqueUnclear']=len(unclear_photo_sha);c['photoUniqueUnknown']=len(all_photo_sha-(clear_photo_sha|unclear_photo_sha))
   return dict(c)
  allkeys=set(catalogs)
  result={'schema':'trackline-completeness.v1','global':cov(sorted(allkeys),profiles)}
  if scope:
-  people=(set(scope.get('roots',[]))|set(scope.get('members',[])))&profiles
+  requested=set(scope.get('roots',[]))|set(scope.get('members',[]));people=requested&profiles
   result['batch']=cov(sorted({catalog_by_id[i] for i in people if i in catalog_by_id}),people)
+  if requested-profiles:raise ValueError('Scope pages disappeared: '+', '.join(sorted(requested-profiles)))
  result['notes']=['音频发行视图和曲位分母排除身份待核／排除及纯视频，完整版次与成员实际参与视图分开，源母版单独保留。','覆盖率以当前已收录范围为分母；生涯发行总量和未发现的封面版本未知，不能宣称全生涯或准确率已达标。简介含此前已有源稿的共享题名说明，另列逐版逐曲位来源；自动标题／日期占位不计入。','仅按可核同平台录音ID合并，不凭曲名合并不同录音/平台；同一ID不同封面不增加歌曲数，同图分辨率归一。来源图标识不能证明视觉设计完全不同；历史替换图不算新版本。','清晰度仅承认原图目视锐度及SHA绑定的证据；大图尺寸、正常解码或已确认身份都不等于清晰。未测独立列示；最终目标100%，99.98%仅阶段线，不以未知冒充达标。已确认不清晰的原图停止展示但保留原始证据，历史原图覆盖与实际可展示覆盖分列。官方标识的合法归档矢量仅计已核团体/分队且有本地SVG、SHA一致、不含嵌入位图；另列有确证官方母图来源的原生矢量；尚未能判定团体类型独立列示。']
  return result

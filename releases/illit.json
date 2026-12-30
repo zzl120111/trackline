@@ -405,7 +405,16 @@
         "w": 640,
         "h": 640,
         "title": "bomb",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "25582ade37734db283c94cb206c340964d23601fad1dfa62728aa4a3b508a0e0",
+        "pixelSha256": "43da803b757fe12b00c35a8e2cf738ee74ee07ef53223b6be51ebccfc22ba0f4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "25582ade37734db283c94cb206c340964d23601fad1dfa62728aa4a3b508a0e0",
+          "verdict": "clear",
+          "reason": "发丝轮廓、制服袖口及领口细线、地砖接缝清楚；白色发光角色及雾光是图像设计。",
+          "checkedAt": "2026-12-30T14:39:40.351511+00:00"
+        }
       },
       "rights": {
         "name": "℗ 2025 BELIFT LAB",
@@ -2372,7 +2381,25 @@
           "url": "https://www.universal-music.co.jp/illit/news/2025-07-14/",
           "routeId": "t525ba83623e2c7c5d40d"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "ILLIT Japan Official",
+        "url": "https://image.weversejapan.com/official/live/illit/contents/news/292/0ca104e5b229403d81ce0ec33f62e587.jpg",
+        "source": "https://illit-official.jp/news/181adfde7fbd",
+        "w": 1354,
+        "h": 1920,
+        "title": "時よ止まれ（日本实体·初回限定盘 UPCH-7764）",
+        "note": "ILLIT Japan官方7月30日正式封面公告，图片位于该明确盘型标题之下；与原发行SKU官方产品页盘型独立吻合，仅引用真实正封面（不把包装图计）。",
+        "sha256": "9eed13b71543a13eaafccff203c14f7969549448ab7b998f27c0241d5899fe68",
+        "pixelSha256": "909e7d75e9c0acf800c9b013252d5e61c3364ac411ac85ba0048524089e136a2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9eed13b71543a13eaafccff203c14f7969549448ab7b998f27c0241d5899fe68",
+          "verdict": "clear",
+          "reason": "官方1354×1920原生竖面独立初回限定盘正封；原像素局部可辨发丝、瞳孔边界、头饰、衣料及真实室内细节，不含白边补齐。",
+          "checkedAt": "2026-12-30T14:56:08.031704+00:00"
+        }
+      }
     },
     {
       "title": "時よ止まれ（日本实体·通常盘 UPCH-6044）",

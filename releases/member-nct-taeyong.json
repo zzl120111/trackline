@@ -135,7 +135,16 @@
         "w": 600,
         "h": 600,
         "title": "AROUND - Single",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "bee4a129628b8f12b04f2cce2cf4e629d634742f4caf03f05ecded673d3546fa",
+        "pixelSha256": "c75c172f1785824d3bb970d1f9e0371cbc54c6d6bb8e874ff085f6b36a0b1f8d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bee4a129628b8f12b04f2cce2cf4e629d634742f4caf03f05ecded673d3546fa",
+          "verdict": "clear",
+          "reason": "复杂原拼贴建筑、字牌及服装装饰细节清楚",
+          "checkedAt": "2026-12-30T15:40:43.884136+00:00"
+        }
       }
     },
     {
@@ -1203,6 +1212,24 @@
         "title": "스트릿 우먼 파이터2(SWF2) 계급미션",
         "source": "https://music.bugs.co.kr/album/20587839",
         "catalogCount": 4
+      },
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3fifgTm6PcVhHE9v72nlCb",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734c0f17fbae890e66fe861b29",
+        "w": 640,
+        "h": 640,
+        "title": "Street Woman Fighter2 (SWF2) Class Mission",
+        "note": "既存确切Bugs母发行完整曲序、双语曲名及Spotify READY完整发行、官方年份与曲数一致。部分平台编译盘统一使用合集艺人名，保留原曲位署名。个人部分视图逐曲URL与母发行匹配，仅继承对应母版封面，不增加团内个人参与或曲目。",
+        "sha256": "b533aa7d0b687108fa2db9a3009c035a60c6a93910488ba07a68131952ade78e",
+        "pixelSha256": "15b965d8bd35285eccba44afad65c034e8f23c370abbab54aee5cb743075d365",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "b533aa7d0b687108fa2db9a3009c035a60c6a93910488ba07a68131952ade78e",
+          "verdict": "clear",
+          "reason": "Spotify官方640原设计金属字和几何高光边锐利",
+          "checkedAt": "2026-12-30T15:46:10.853290+00:00"
+        }
       }
     },
     {

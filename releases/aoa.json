@@ -2166,7 +2166,18 @@
         "source": "https://music.bugs.co.kr/album/539651",
         "w": 1200,
         "h": 1200,
-        "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配2/2；原封面已解码，仅来源引用。"
+        "note": "Bugs同一发行精确来源页，题名证据=True，曲位匹配2/2；原封面已解码，仅来源引用。",
+        "sha256": "c531b631c3aee3c50c4516311f9ec714595828c49a1a2d9efa6e826d9ddd77c2",
+        "pixelSha256": "26e1847b7680cc2669509210bf1befef2d54190bfd4122394f361325362faf65",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c531b631c3aee3c50c4516311f9ec714595828c49a1a2d9efa6e826d9ddd77c2",
+          "verdict": "unclear",
+          "reason": "1200原像素局部的人像腿缘及印刷字边缘出现整体显著插值柔化，非真正高清。",
+          "checkedAt": "2026-12-30T14:48:54.824278+00:00"
+        },
+        "qualityExcluded": true,
+        "qualityExclusionReason": "1200原像素局部的人像腿缘及印刷字边缘出现整体显著插值柔化，非真正高清。"
       },
       "fullEditionLink": {
         "artist": "source-edition-bugs-539651",

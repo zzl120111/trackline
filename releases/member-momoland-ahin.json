@@ -385,7 +385,16 @@
         "w": 600,
         "h": 600,
         "title": "Okay! (The Remixes) [feat. Ahin Of Momoland]",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "bb2fdaaf0bd3d5739a53a322b2eafc01800b6705899f10f22126e58aa98e400e",
+        "pixelSha256": "795d500a1263bc5874c02290c4c2935ed61d44984468ee58cdc5b78793a5e586",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "bb2fdaaf0bd3d5739a53a322b2eafc01800b6705899f10f22126e58aa98e400e",
+          "verdict": "clear",
+          "reason": "人物面部轮廓、衣服条纹及点状背景的独立真实细节清楚。",
+          "checkedAt": "2026-12-30T14:53:08.387542+00:00"
+        }
       }
     },
     {
@@ -428,6 +437,24 @@
         "source": "https://music.bugs.co.kr/album/20154752",
         "catalogCount": 2,
         "title": "위대한 유혹자 (MBC 월화드라마) OST - Part.1"
+      },
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3MxpfwmQ1V40w1EGUetqWo",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738a68ad119cb0950f8475a491",
+        "w": 640,
+        "h": 640,
+        "title": "Tempted OST Part.1",
+        "note": "既存确切Bugs母发行完整曲序、双语曲名、表演团体和Spotify READY完整发行、官方年份与曲数一致。个人部分视图逐曲URL与母发行匹配，仅继承对应母版封面，不增加团内个人参与或曲目。",
+        "sha256": "a554790b21ee0778d7c623691f3b28442aa7ed99838e3bf90fdbfd1fb3ac7ed8",
+        "pixelSha256": "4e907514d44bfdb2e743696a50a21160f9b994d67999790f59cf86d4352ee503",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a554790b21ee0778d7c623691f3b28442aa7ed99838e3bf90fdbfd1fb3ac7ed8",
+          "verdict": "clear",
+          "reason": "Spotify官方640 OST封面，人像发丝、眉眼、外套拉链以及原白字可辨",
+          "checkedAt": "2026-12-30T15:41:30.098801+00:00"
+        }
       }
     }
   ],

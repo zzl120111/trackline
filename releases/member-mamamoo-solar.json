@@ -434,7 +434,16 @@
         "source": "https://music.apple.com/us/album/1680120783",
         "w": 600,
         "h": 600,
-        "note": "同一原始Artwork路径及发行ID、题名、日期、署名、曲数一致；复用现库已实际解码的大图，来源链接。"
+        "note": "同一原始Artwork路径及发行ID、题名、日期、署名、曲数一致；复用现库已实际解码的大图，来源链接。",
+        "sha256": "aabf1252d4163c60e18a672994ed38539dd8b8a77b1f7164b896c5d36525f5c5",
+        "pixelSha256": "b26e7abf470c71def1e3f247ca00e12683e988a2e03d8187d83412fa8a70bf97",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "aabf1252d4163c60e18a672994ed38539dd8b8a77b1f7164b896c5d36525f5c5",
+          "verdict": "clear",
+          "reason": "三份人像中的发丝、眼部、牛仔纹理及独立几何装饰细线清楚。",
+          "checkedAt": "2026-12-30T14:57:38.363058+00:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1680120783"
@@ -648,7 +657,16 @@
         "w": 600,
         "h": 600,
         "title": "Solar Sensitivity, Pt. 6 - EP",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "02b8d8263530d41c7597db89f1c53cbf9ea4c65f7c78bf9e70cf52639f309240",
+        "pixelSha256": "347d23bc1d487fab1eeacebc08968363ca5cfdb359fdbd6f060677b849b0d41d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "02b8d8263530d41c7597db89f1c53cbf9ea4c65f7c78bf9e70cf52639f309240",
+          "verdict": "clear",
+          "reason": "人像线稿、纸面折纹及韩文小字独立清楚。",
+          "checkedAt": "2026-12-30T15:16:17.386867+00:00"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1375950192"
@@ -1347,7 +1365,16 @@
         "w": 600,
         "h": 600,
         "title": "After Love - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "60240d1e11c578ef0aa6709b96c2c5cafa36b19957d84005ac21c3c006869afe",
+        "pixelSha256": "cd3644a98b6130214c0b14391a78ad2ba3124cb0b1424abb114b3a3a67530095",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "60240d1e11c578ef0aa6709b96c2c5cafa36b19957d84005ac21c3c006869afe",
+          "verdict": "clear",
+          "reason": "月夜双人剪影为原构图，树冠独立叶形、倒影和排版小字可辨。",
+          "checkedAt": "2026-12-30T15:20:33.713378+00:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1650752366"
@@ -1844,7 +1871,16 @@
         "source": "https://music.bugs.co.kr/album/4109143",
         "w": 1200,
         "h": 1200,
-        "title": "Solar Gamsung Pt.8 (韩国版)"
+        "title": "Solar Gamsung Pt.8 (韩国版)",
+        "sha256": "11625f5af063edf0eadd7f29a4d4b9d80908cff6385bd6dff2a1e62472e70e0c",
+        "pixelSha256": "cafa3362ebad61420adb04f16a1f3c16984968852c2e6b58431c2e835501f483",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "11625f5af063edf0eadd7f29a4d4b9d80908cff6385bd6dff2a1e62472e70e0c",
+          "verdict": "clear",
+          "reason": "1200原像素局部的画纸细纹、笔尖极细发丝、睫毛与脸部描线分离。",
+          "checkedAt": "2026-12-30T14:48:54.818219+00:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.bugs.co.kr/album/4109143"
@@ -2295,7 +2331,25 @@
         "source": "https://music.bugs.co.kr/album/4069571",
         "catalogCount": 6
       },
-      "routeId": "e8b8a6b565adc112f0fe3"
+      "routeId": "e8b8a6b565adc112f0fe3",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5NybffqVfTXwACqsc1GUT7",
+        "url": "https://i.scdn.co/image/ab67616d0000b27302f84424babd5f61c3cd1024",
+        "w": 640,
+        "h": 640,
+        "title": "20th Anniversary Edition ‘Dark Hole’",
+        "note": "既存确切Bugs母发行完整曲序、双语曲名及Spotify READY完整发行、官方年份与曲数一致。部分平台编译盘统一使用合集艺人名，保留原曲位署名。个人部分视图逐曲URL与母发行匹配，仅继承对应母版封面，不增加团内个人参与或曲目。",
+        "sha256": "a91f5800999b63280ac952db5a74451ca8f2a192100a29d3221d9fa93e98e866",
+        "pixelSha256": "4838780465692b9d001d07051cb95dce93ee8e60de8d3d61fa1d2ec1f6ed12fb",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a91f5800999b63280ac952db5a74451ca8f2a192100a29d3221d9fa93e98e866",
+          "verdict": "clear",
+          "reason": "Spotify官方640独立原设计，细网格几何线、色彩和标题小字清楚",
+          "checkedAt": "2026-12-30T15:47:13.770513+00:00"
+        }
+      }
     }
   ],
   "routeHistory": []

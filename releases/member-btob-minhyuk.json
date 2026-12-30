@@ -804,7 +804,18 @@
         "source": "https://music.apple.com/us/album/1811704055",
         "w": 600,
         "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。",
+        "sha256": "aee9aebe4f5f35975c13436d84e89d2557aedc53a60c8570ec9a84f5fa3c2bbf",
+        "pixelSha256": "3b0c2701557e6636f8a1b86735e2e73980dc6aa7c9bccfde843f2c5a2f666ee7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "aee9aebe4f5f35975c13436d84e89d2557aedc53a60c8570ec9a84f5fa3c2bbf",
+          "verdict": "unclear",
+          "reason": "原图人物五官、发丝、顶部及黄色横条文字均显著糊化，细节像素不足，保留原源隐藏。",
+          "checkedAt": "2026-12-30T15:17:15.270847+00:00"
+        },
+        "qualityExcluded": true,
+        "qualityExclusionReason": "原图人物五官、发丝、顶部及黄色横条文字均显著糊化，细节像素不足，保留原源隐藏。"
       },
       "identitySource": "https://music.apple.com/us/album/1811704055",
       "participationSource": "https://music.apple.com/us/album/1811704055",

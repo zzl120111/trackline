@@ -35,10 +35,34 @@ with tempfile.TemporaryDirectory() as tmp:
  # Valid visible portrait crops and contexts are not complete native HD photo coverage.
  hashes=['1'*64,'2'*64,'3'*64,'4'*64]
  def ph(h,**extra):
-  out={'localSha256':h,'localW':800,'localH':900,'clarityReview':{'method':'visual-original','verdict':'clear','sha256':h,'reason':'fixture clear'}}
+  out={'sourceSha256':h,'localSha256':h,'w':800,'h':900,'localW':800,'localH':900,'clarityReview':{'method':'visual-original','verdict':'clear','sha256':h,'reason':'fixture clear'}}
   out.update(extra);return out
  js(root/'metadata-data.js',{'artists':{'artist-test':{'photos':[ph(hashes[0],sourceOriginalFullFrame=False,nativePixelPortraitCrop=True,strictHd=False),ph(hashes[1],localW=400),ph(hashes[2],contextOnly=True),ph(hashes[3])]}},'releases':[]})
  r=build(root,lambda c,root:bool(c),{'artist-test':hashes},{'roots':['artist-test'],'members':[]})['batch']
  assert r['photoUniqueClearVerified']==4 and r['photoClearPortraitCropAssociations']==1
  assert r['photoHDAtLeastOne']==1 and r['photoHDAtLeastTwo']==0
  print('PASS clear crop, 400px original, context and full native HD remain distinct')
+ # Independent ten-display and eleven-strict thresholds are derived per profile from exact SHA.
+ hs=[f'{x:064x}' for x in range(100,116)]
+ photos=[ph(h) for h in hs[:9]]+[ph(hs[9],strictHd=False,sourceOriginalFullFrame=False),ph(hs[10],qualityExcluded=True),ph(hs[11],clarityReview={'method':'visual-original','verdict':'unclear','sha256':hs[11],'reason':'fixture unclear'})]
+ js(root/'metadata-data.js',{'artists':{'artist-test':{'photos':photos}},'releases':[]})
+ r=build(root,lambda c,root:bool(c),{'artist-test':hs[:12]},{'roots':['artist-test'],'members':[]})['batch']
+ assert r['photoDisplayAtLeastTen']==1 and r['photoDisplayBelowTen']==0 and r['photoVerifiedClearAtLeastTen']==1
+ assert r['photoHDAtLeastEleven']==0 and r['photoHDQuota98Target']==1 and r['photoHDQuota98PagesMissing']==1 and r['photoHDQuota98MinMissing']==2
+ assert r['photoDisplayQuotaDeficit']==0
+ try:
+  build(root,lambda c,root:bool(c),{}, {'roots':['artist-test','artist-absent'],'members':[]})
+  raise AssertionError('Missing fixed page was silently dropped')
+ except ValueError as ex:
+  assert 'artist-absent' in str(ex)
+ print('PASS exact independent ten-display/eleven-HD, excluded photos and fixed missing-page guard')
+
+from catalog_completeness import native_photo_proven
+native={'sourceSha256':'a'*64,'localSha256':'a'*64,'w':800,'h':900,'localW':800,'localH':900}
+assert native_photo_proven(native)
+assert not native_photo_proven(dict(native,sourceSha256=None))
+assert not native_photo_proven(dict(native,w=1600,h=1800))
+assert not native_photo_proven(dict(native,localSha256='b'*64))
+assert native_photo_proven(dict(native,localSha256='b'*64,sourceOriginalFullFrame=True))
+assert not native_photo_proven(dict(native,sourceOriginalFullFrame=False))
+print('PASS native source SHA and dimensions or exact full-frame proof required')

@@ -1939,7 +1939,16 @@
         "w": 600,
         "h": 600,
         "method": "Apple Music精确发行ID，实测解码原始封面，非截图，浏览器临时缓存。",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
+        "sha256": "214b830564b6f3644c847d5dbb3fe734d2d0e358ad3e08687ea17338a55135b1",
+        "pixelSha256": "ae6513c66c94f7b779f2fadfb1fd063033e8b199be1aa160df7d516349fd6d79",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "214b830564b6f3644c847d5dbb3fe734d2d0e358ad3e08687ea17338a55135b1",
+          "verdict": "clear",
+          "reason": "原织物绣花设计针织纹理细部清楚",
+          "checkedAt": "2026-12-30T15:35:53.276555+00:00"
+        }
       },
       "routeId": "ede6157484684402178a2",
       "catalogCount": 1,
@@ -3276,7 +3285,25 @@
           "routeId": "t71b0e70d31d6a3b5d95f"
         }
       ],
-      "routeId": "e2c67dd16b253073d2af6"
+      "routeId": "e2c67dd16b253073d2af6",
+      "cover": {
+        "provider": "Melon",
+        "source": "https://www.melon.com/album/detail.htm?albumId=10997548",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/109/97/548/10997548_20220705121031_500.jpg?a579ae3e8a7e9308ece074ca867369b1",
+        "w": 500,
+        "h": 500,
+        "title": "Sequence",
+        "note": "Melon官方原发行页面公开OG封面图，日期、专辑完整曲数及本视图曲序/曲目ID已核。源图缺省500像素，不人工放大，只引用图片。",
+        "sha256": "c5f422ab41914fa2c820c040bea383156bacb9eb6d0afb328d9b93b31ff4bff2",
+        "pixelSha256": "d3c7b8ae1df85c811515b015e4f97ad4a900815a0cd9bd3c1d6f98ec0cbdd510",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c5f422ab41914fa2c820c040bea383156bacb9eb6d0afb328d9b93b31ff4bff2",
+          "verdict": "clear",
+          "reason": "官方500像素正封，蓝色排版、花朵、衣裙和背景彩色几何细节真实可辨。",
+          "checkedAt": "2026-12-30T15:04:44.671734+00:00"
+        }
+      }
     },
     {
       "title": "Bloom hour",

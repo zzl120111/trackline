@@ -228,7 +228,18 @@
         "w": 640,
         "h": 640,
         "title": "My Way",
-        "note": "精确Spotify发行ID对应官方原图，实际解码，发行题名一致。浏览器展示引用。"
+        "note": "精确Spotify发行ID对应官方原图，实际解码，发行题名一致。浏览器展示引用。",
+        "sha256": "3ca5f1d568a9b53fa3969b2936249c45cfa89ca22cdda57eea939b71f6be46e2",
+        "pixelSha256": "2073f671bf9c2f42acccb793e4ad7afd6b469e193d8bbc69d6949ad3cf3aafa7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3ca5f1d568a9b53fa3969b2936249c45cfa89ca22cdda57eea939b71f6be46e2",
+          "verdict": "unclear",
+          "reason": "边缘明显锯齿块化，非设计的右侧小印刷文字成片模糊不可读，存在低分辨率印刷图输入。",
+          "checkedAt": "2026-12-30T14:37:02.892492+00:00"
+        },
+        "qualityExcluded": true,
+        "qualityExclusionReason": "边缘明显锯齿块化，非设计的右侧小印刷文字成片模糊不可读，存在低分辨率印刷图输入。"
       }
     },
     {
