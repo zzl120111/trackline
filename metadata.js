@@ -234,8 +234,12 @@
    }
    const figures=[];
    for(const im of item.images??[]){
-    if(!/^assets\/(?:artist|group)-logos\/[a-z0-9-]+\.(?:svg|png|jpg|jpeg|webp)$/.test(im.localPath??'')||!im.license||!im.credit||!web(im.source)||!web(im.licenseUrl)||!Number.isInteger(im.w)||!Number.isInteger(im.h)||im.w<=0||im.h<=0||qualityRejected(im))continue;
-    const f=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');f.className='group-logo-image'+(im.backgroundHint==='dark'?' group-logo-dark':'');img.src='../'+im.localPath;img.alt=item.name;img.width=im.w;img.height=im.h;img.loading='lazy';img.decoding='async';cap.textContent=im.credit+' · '+im.license+' · ';
+    // SVG viewBox units can be fractional. Only the HTML layout hints need whole pixels.
+    const vector=typeof im?.localPath==='string'&&im.localPath.endsWith('.svg');
+    const dimension=value=>vector&&Number.isFinite(value)&&value>0?Math.max(1,Math.round(value)):value;
+    const width=dimension(im?.w),height=dimension(im?.h);
+    if(!im||!/^assets\/(?:artist|group)-logos\/[a-z0-9-]+\.(?:svg|png|jpg|jpeg|webp)$/.test(im.localPath??'')||!im.license||!im.credit||!web(im.source)||!web(im.licenseUrl)||!Number.isInteger(width)||!Number.isInteger(height)||width<=0||height<=0||qualityRejected(im))continue;
+    const f=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');f.className='group-logo-image'+(im.backgroundHint==='dark'?' group-logo-dark':'');img.src='../'+im.localPath;img.alt=item.name;img.width=width;img.height=height;img.loading='lazy';img.decoding='async';cap.textContent=im.credit+' · '+im.license+' · ';
     const a=document.createElement('a');a.href=web(im.licenseUrl);a.target='_blank';a.rel='noopener noreferrer';a.textContent='使用许可';cap.append(a);f.append(img,cap);figures.push(f)
    }
    if(figures.length){const grid=document.createElement('div');grid.className='group-logo-grid';grid.append(...figures);section.append(grid)}

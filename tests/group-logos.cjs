@@ -23,3 +23,28 @@ test('Unconfirmed artist identity retains original stable release route with exp
  const search=JSON.parse(fs.readFileSync(path.join(root,'artists/work-index.json'),'utf8'));
  assert.ok(!search.some(r=>r[3]?.includes('artist=secret&id=e6baffb027c2b80501985')));
 });
+
+test('fractional SVG viewBoxes render with integer HTML dimensions, preserving raster and source checks',()=>{
+ const vm=require('node:vm');
+ const source=fs.readFileSync(path.join(root,'metadata.js'),'utf8');
+ const make=tag=>({
+  tagName:tag.toUpperCase(),children:[],classList:{add(){}},append(...nodes){this.children.push(...nodes)},
+  querySelector(){return null},querySelectorAll(){return []},setAttribute(){},remove(){},after(){}
+ });
+ const main=make('main'),card=make('section');
+ main.append(card);main.querySelector=()=>card;
+ card.querySelector=q=>q==='h2'?{textContent:'档案'}:null;
+ const src='https://example.org/mark',original={localPath:'assets/group-logos/test.svg',w:438.1,h:286.11,source:src,credit:'Studio',license:'Test',licenseUrl:src};
+ const images=[original,{...original,w:0.2,h:23.9},{...original,localPath:'assets/group-logos/test.png'},
+  {...original,w:NaN},{...original,h:Infinity},{...original,w:-0.1},{...original,h:'42'},
+  {...original,w:0},{...original,license:''},{...original,qualityExcluded:true}];
+ const mark={name:'Mark',verified:true,source:src,images};
+ const data={artists:{'artist-example':{logos:[mark]}}};
+ const doc={querySelector:()=>main,createElement:make,createTextNode:text=>({textContent:text})};
+ vm.runInNewContext(source,{URL,fetch:()=>Promise.resolve({ok:false}),location:{pathname:'/artists/artist-example.html'},document:doc,window:{TracklineMetaData:data}});
+ const rendered=[];
+ const collect=node=>{if(node.tagName==='IMG')rendered.push([node.src,node.width,node.height]);for(const child of node.children??[])collect(child)};
+ collect(main);
+ assert.deepEqual(rendered,[['../'+original.localPath,438,286],['../'+original.localPath,1,24]]);
+ assert.deepEqual([original.w,original.h],[438.1,286.11]);
+});
