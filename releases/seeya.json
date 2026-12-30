@@ -412,7 +412,17 @@
         "w": 600,
         "h": 600,
         "title": "Lovely Sweet Heart",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "6fcbba1639bc88f5365a093667a663ac7001fb49110e2c227863b6dfcca94057",
+        "pixelSha256": "900e66bc089115ad49b5f6c9f03d9ef09a68a4898eec6833bf4abe3492f1a6bd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "6fcbba1639bc88f5365a093667a663ac7001fb49110e2c227863b6dfcca94057",
+          "reason": "fine clothing textile and jewelry details；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": true
       }
     },
     {
@@ -824,7 +834,19 @@
         "w": 600,
         "h": 600,
         "title": "Brilliant Change",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "6f756638d16d635e047bf37c42f31902d0673cd43136a7ffe226af1af3eb2266",
+        "pixelSha256": "a47658050cf5c98c872443e73ee7bae5bfdb4e784ee927df640525e0c84179ba",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "sha256": "6f756638d16d635e047bf37c42f31902d0673cd43136a7ffe226af1af3eb2266",
+          "reason": "native stage-like artwork visibly pixelated and blurred；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": false,
+        "qualityExcluded": true,
+        "qualityExclusionReason": "原生像素实审低清/模糊，不计高清；留存原始记录和来源。"
       }
     },
     {

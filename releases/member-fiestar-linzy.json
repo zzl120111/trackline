@@ -31,7 +31,17 @@
         "w": 640,
         "h": 640,
         "title": "PotatoStar 2013QR3 OST Part 1",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
+        "sha256": "3af1f90c71132e3dde0a8ed7892bc27951256d60dae658715ffc44bb056e2080",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "checkedAt": "2026-12-30T04:46:42+08:00",
+          "reason": "公开原始封面实际解码，完整图与原生像素1:1局部实际目视；主体细节/线缘/纹理清楚，非虚清晰放大。",
+          "sha256": "3af1f90c71132e3dde0a8ed7892bc27951256d60dae658715ffc44bb056e2080"
+        },
+        "pixelSha256": "1972ae7b53d85a634e7e3a82d457477d97c09206a0bf46b0e79ee5eace1ba740",
+        "strictHd": true
       },
       "fullEditionLink": {
         "artist": "source-edition-e02a161f67c8f5",
@@ -224,7 +234,18 @@
         "w": 640,
         "h": 640,
         "title": "Season in the Sun (Love Each Other)",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
+        "sha256": "a535a8430fb23186a70e00c87466f3e8a80b32b1579cdd03f881c979ce0607b9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "checkedAt": "2026-12-30T04:46:42+08:00",
+          "reason": "原图实际明显模糊/压缩，不能作为清晰封面。",
+          "sha256": "a535a8430fb23186a70e00c87466f3e8a80b32b1579cdd03f881c979ce0607b9"
+        },
+        "pixelSha256": "f8b82ac57860c59d70f5aad04bef4afe76d2e266d97b8096b34771e70b359835",
+        "qualityExcluded": true,
+        "strictHd": false
       }
     }
   ],

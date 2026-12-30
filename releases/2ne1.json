@@ -3230,7 +3230,17 @@
         "w": 600,
         "h": 600,
         "title": "WELCOME BACK",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "b570fc286599566a257f93337bc6641de799541bd7ec0c555d38dd19673ca6f6",
+        "pixelSha256": "b62d973e48c031dbbfbe9527a79dd3e58facf95d69a58cb01d9b3ca89bb4f6cc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "b570fc286599566a257f93337bc6641de799541bd7ec0c555d38dd19673ca6f6",
+          "reason": "sharp pixel graphic and shape geometry；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": true
       },
       "routeId": "e3393553714fd93144862",
       "catalogCount": 15,

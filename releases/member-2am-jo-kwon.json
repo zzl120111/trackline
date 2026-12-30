@@ -119,7 +119,17 @@
         "w": 600,
         "h": 600,
         "title": "Saint O'Clock",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "bffc0ba212911fa536e7495368a7c138e0024564189707e94c08b455d5c20ec9",
+        "pixelSha256": "3082bbeddc0c175b40a21476d77798cefe80d7b245c81f8639b47cf76b8ada37",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "bffc0ba212911fa536e7495368a7c138e0024564189707e94c08b455d5c20ec9",
+          "reason": "fine jacket details and garment edges；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": true
       },
       "catalogCount": 12,
       "catalogCountSource": "https://music.apple.com/us/album/saint-oclock/1696262067?uo=4",

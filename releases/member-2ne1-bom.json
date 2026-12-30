@@ -1200,12 +1200,22 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02619150a04e1ed1741268c505",
+        "url": "https://i.scdn.co/image/ab67616d0000b273619150a04e1ed1741268c505",
         "title": "Queendom < FINAL Comeback >",
         "source": "https://open.spotify.com/album/4s5vClNrHbNQ4ePFKM8Zru",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        "w": 640,
+        "h": 640,
+        "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
+        "sha256": "4048c63a544967e34333eff18671f53cd6896ba7accf430b91f27a22fee4a427",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "checkedAt": "2026-12-30",
+          "reason": "同一Spotify原始资产，保留目标专辑来源与版次，只使用此前真实高清目视证据：完整原图及原生1:1像素局部实际目视审核，图像纹理细节、轮廓、文字清楚。",
+          "sha256": "4048c63a544967e34333eff18671f53cd6896ba7accf430b91f27a22fee4a427"
+        },
+        "pixelSha256": "c7ae450f2b1be5345ef3db3bd7d2e4b543d6eea7d49e979db1bbd022521e1e06",
+        "strictHd": true
       }
     },
     {
@@ -1394,11 +1404,21 @@
       "editionNote": "MC MONG第3曲明确Park Bom；仅列本人实际参与曲位，保留完整母版；不代表个人全部生涯。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/dc/b2/81dcb201-2076-b76b-7495-1755656beeae/cover_KM0024801_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/dc/b2/81dcb201-2076-b76b-7495-1755656beeae/cover_KM0024801_1.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/channel-8/6784503501?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "CHANNEL 8"
+        "w": 632,
+        "h": 632,
+        "title": "CHANNEL 8",
+        "sha256": "f2cab08f2c7a47e5c5fcf1ed25beade4b74ce20cee70c41aa3d0cbd715d4b403",
+        "pixelSha256": "8a39d13d9c2dd4d2af52fdde22c339eecfa65df4537d7feef2e5349ad3c3c217",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f2cab08f2c7a47e5c5fcf1ed25beade4b74ce20cee70c41aa3d0cbd715d4b403",
+          "verdict": "clear",
+          "reason": "632黑色粗体及白底细灰色层、人体衣物和鞋轮廓可辨；官方同一Apple专辑ID和原始图资产路径完全一致，仅升级至已目视高清URL，不重复查询。",
+          "checkedAt": "2026-12-30T02:57:06+08:00"
+        }
       },
       "catalogCount": 11,
       "catalogCountSource": "https://music.apple.com/us/album/channel-8/6784503501?uo=4",

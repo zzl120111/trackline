@@ -722,12 +722,21 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ddc634b9c258974ee8567371",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ddc634b9c258974ee8567371",
         "title": "Sing For You OST",
         "source": "https://open.spotify.com/album/7hPW75mCyHMVvZDk4oOyvM",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        "w": 640,
+        "h": 640,
+        "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
+        "sha256": "e4dfbfe29d845909cf1d4ef7efe00ee62de9f405c6c71c361d9ccc37b8cf973b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "checkedAt": "2026-12-29",
+          "reason": "同一Spotify原始资产，保留目标专辑来源与版次，只使用此前真实高清目视证据：音乐线谱、小字及彩色标题清楚",
+          "sha256": "e4dfbfe29d845909cf1d4ef7efe00ee62de9f405c6c71c361d9ccc37b8cf973b"
+        },
+        "strictHd": true
       }
     },
     {

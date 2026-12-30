@@ -371,7 +371,17 @@
         "title": "Dream",
         "url": "https://image.bugsm.co.kr/album/images/1200/52/5207.jpg",
         "w": 1194,
-        "h": 1200
+        "h": 1200,
+        "sha256": "cbb38b0ed689520ebdbe4320805a2cf293e4bc729f27802106d8f2d9a183e9c9",
+        "pixelSha256": "d6ede81bb1a4b441563b5076fcfd506660e4659443d4248bedd3d8ca93d2c0d5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "cbb38b0ed689520ebdbe4320805a2cf293e4bc729f27802106d8f2d9a183e9c9",
+          "reason": "original archival scan eyelashes and fine hair detail retain native texture；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": true
       }
     },
     {
@@ -1228,7 +1238,17 @@
         "title": "Luxury Diva",
         "w": 500,
         "h": 500,
-        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。"
+        "method": "Melon同一公开专辑ID、发行日期及标题/艺人核对，原封面实测；浏览器临时缓存。",
+        "sha256": "2877d32180d3e36aa3c6bd5accaea70b53b3194dbad449aa9b195a03203ebc36",
+        "pixelSha256": "8056a7348c522af34b049bba7c3923ed2853d357bfcd261665496db6b5da9d0b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "2877d32180d3e36aa3c6bd5accaea70b53b3194dbad449aa9b195a03203ebc36",
+          "reason": "fine dress lace and facial features in original monochrome；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": true
       },
       "catalogCount": 12,
       "catalogCountSource": "https://music.bugs.co.kr/album/16671"
@@ -1953,7 +1973,19 @@
         "title": "때려 (SBS 드라마 스페셜) OST",
         "url": "https://image.bugsm.co.kr/album/images/1200/328/32858.jpg",
         "w": 1200,
-        "h": 1174
+        "h": 1174,
+        "sha256": "9d5a7f5f6d93b497ae87864ea3bf1119dbffb63b50c5e9bde4fc3458a2e89a0c",
+        "pixelSha256": "8a5a6b631ec4eae9a947e254eea1a3f93758546746a3a055bb999d3c3f715d7c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "sha256": "9d5a7f5f6d93b497ae87864ea3bf1119dbffb63b50c5e9bde4fc3458a2e89a0c",
+          "reason": "native archival face and glove visibly pixelated；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": false,
+        "qualityExcluded": true,
+        "qualityExclusionReason": "原生像素实审低清/模糊，不计高清；留存原始记录和来源。"
       },
       "fullEditionLink": {
         "artist": "source-edition-bugs-32858",

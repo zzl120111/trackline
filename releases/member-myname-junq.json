@@ -131,12 +131,21 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0235fef2000353a4d9c24bc7e1",
+        "url": "https://i.scdn.co/image/ab67616d0000b27335fef2000353a4d9c24bc7e1",
         "title": "NAKED",
         "source": "https://open.spotify.com/album/4zayy9POs4JGrvllhoDpq8",
-        "w": 300,
-        "h": 300,
-        "note": "对应Spotify精确album ID官方oEmbed真实原封面；实际解码，非截图。仅合规展示引用。"
+        "w": 640,
+        "h": 640,
+        "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
+        "sha256": "d0119509909df04e163239fb73c4819f0a8fabe1ce47215cb3bd028548968b2c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "checkedAt": "2026-12-29",
+          "reason": "同一Spotify原始资产，保留目标专辑来源与版次，只使用此前真实高清目视证据：人物手指、唇纹、颈部字样与衣料纹理清楚",
+          "sha256": "d0119509909df04e163239fb73c4819f0a8fabe1ce47215cb3bd028548968b2c"
+        },
+        "strictHd": true
       }
     },
     {

@@ -2790,12 +2790,22 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/6a/29/43/6a294391-f2c1-64c8-0d3c-f0004052bc2f/asset.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/6a/29/43/6a294391-f2c1-64c8-0d3c-f0004052bc2f/asset.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/854921919",
         "title": "For You in Full Blossom (Original Television Soundtrack), Pt. 3 - Single",
-        "w": 100,
-        "h": 100,
-        "note": "相同精确来源、发行日期、题名、曲数及参与曲位，复用真实同版封面。"
+        "w": 632,
+        "h": 632,
+        "note": "相同精确来源、发行日期、题名、曲数及参与曲位，复用真实同版封面。",
+        "sha256": "0e0d7ad47b7a062cde1cb7bb03ad19cd569843ca6df1eff9fc6d8fec95f675d1",
+        "pixelSha256": "4fff648e8e2a8284457837899536ab7e89658ba97d87e8f838ccff9937a7db3d",
+        "strictHd": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际专辑封面与原比例1:1局部目视核验，人物或设计及文字边缘清楚；官方当时声明图像尺寸与实际读取相符，非截图。；官方同一Apple专辑ID和原始图资产路径完全一致，仅升级至已目视高清URL，不重复查询。",
+          "sha256": "0e0d7ad47b7a062cde1cb7bb03ad19cd569843ca6df1eff9fc6d8fec95f675d1",
+          "checkedAt": "2026-12-30T02:39:28.670839+08:00"
+        }
       }
     },
     {
@@ -2844,12 +2854,23 @@
       },
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737396028c52b68e45e66681cb",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737396028c52b68e45e66681cb",
         "source": "https://open.spotify.com/album/2rKWBsMfhY7yUd6KczLAod",
         "title": "Star",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "70a0190f9a51e67521be7f4aee23d94af37341a98570426ca145170af6bb2df2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "checkedAt": "2026-12-30T04:46:42+08:00",
+          "reason": "公开原始封面实际解码，完整图与原生像素1:1局部实际目视；主体细节/线缘/纹理清楚，非虚清晰放大。",
+          "sha256": "70a0190f9a51e67521be7f4aee23d94af37341a98570426ca145170af6bb2df2"
+        },
+        "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
+        "pixelSha256": "7570304e71eda64a4429c78ab2dc931a8be3c3654afc24994f9eac27fa1e00bc",
+        "strictHd": true
       }
     },
     {

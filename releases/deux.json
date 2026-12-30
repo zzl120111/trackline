@@ -505,7 +505,17 @@
         "w": 1200,
         "h": 1181,
         "title": "Force Deux",
-        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。"
+        "method": "Bugs官方发行页HTTP200，原发行ID、日期、总曲数及本视图每个精确录音ID或曲位/曲名核对，原封面实际解码。",
+        "sha256": "843e732496e98b921589a63b7a6cc718682d9794d70d61c61cd79381d0594b2a",
+        "pixelSha256": "990f8983f0c02b06b084fe22154e8f23414e8caedf61e51364db92b855ea4618",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "843e732496e98b921589a63b7a6cc718682d9794d70d61c61cd79381d0594b2a",
+          "reason": "fine print grain and sharp geometric Force Deux logo；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": true
       }
     },
     {
@@ -933,7 +943,19 @@
         "w": 600,
         "h": 600,
         "title": "Live 199507151617",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "6ba9dcdb1053d538640db95505ebb1af998aafae0d4df01281e38dfaa86909f3",
+        "pixelSha256": "fc74e441c44dd76bf923278b25351452c4c6232a68e06e28964ba485af275947",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "sha256": "6ba9dcdb1053d538640db95505ebb1af998aafae0d4df01281e38dfaa86909f3",
+          "reason": "native building/scene pixelated soft texture；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": false,
+        "qualityExcluded": true,
+        "qualityExclusionReason": "原生像素实审低清/模糊，不计高清；留存原始记录和来源。"
       },
       "routeId": "e92f3cd54142318de0295",
       "catalogCount": 17,
@@ -1083,7 +1105,17 @@
         "w": 600,
         "h": 600,
         "title": "Best",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "bcf326e58e7b1b52c64c6f717e12bfd7271afcc7a875642bc0a77b0a17f5dd3b",
+        "pixelSha256": "64755b4281e6b1443fba1fd1305622ad1d3ef74b593d9e17143853ec521d9acc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "bcf326e58e7b1b52c64c6f717e12bfd7271afcc7a875642bc0a77b0a17f5dd3b",
+          "reason": "fine original print grain and shape edges；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": true
       },
       "routeId": "e3d0bc20408462851bd80",
       "catalogCount": 14,
@@ -1215,7 +1247,17 @@
         "w": 600,
         "h": 600,
         "title": "Deuxism",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "07c711e30351620e04aeaa8939b63f90bb710cc991a2c4bfcb9f83fd27e9ca96",
+        "pixelSha256": "4c62f265d1ab89733a120e1564bf6be6493887070e21e864b27c1307c7fef28a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "07c711e30351620e04aeaa8939b63f90bb710cc991a2c4bfcb9f83fd27e9ca96",
+          "reason": "fine distressed paper texture and sharp typographic edge；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": true
       },
       "routeId": "e3511decb9d2ae66e7ad8",
       "catalogCount": 13,

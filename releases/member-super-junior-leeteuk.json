@@ -110,7 +110,18 @@
         "w": 640,
         "h": 640,
         "title": "History of a Salaryman OST Part.2 (Soundtrack)",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
+        "sha256": "805477821ae359967a83a699d35a94609cee6adb318cb48627615fea016f5c0c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "checkedAt": "2026-12-30T04:46:42+08:00",
+          "reason": "原图实际明显模糊/压缩，不能作为清晰封面。",
+          "sha256": "805477821ae359967a83a699d35a94609cee6adb318cb48627615fea016f5c0c"
+        },
+        "pixelSha256": "b4d75ac9f882354417786e99cf1cd2da241fce4dfff80e4c87be59b6d495ee27",
+        "qualityExcluded": true,
+        "strictHd": false
       }
     },
     {
@@ -381,12 +392,23 @@
       "routeId": "ecac6f02f5247a6c69167",
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737396028c52b68e45e66681cb",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737396028c52b68e45e66681cb",
         "source": "https://open.spotify.com/album/2rKWBsMfhY7yUd6KczLAod",
         "title": "Star",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "70a0190f9a51e67521be7f4aee23d94af37341a98570426ca145170af6bb2df2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "checkedAt": "2026-12-30T04:46:42+08:00",
+          "reason": "公开原始封面实际解码，完整图与原生像素1:1局部实际目视；主体细节/线缘/纹理清楚，非虚清晰放大。",
+          "sha256": "70a0190f9a51e67521be7f4aee23d94af37341a98570426ca145170af6bb2df2"
+        },
+        "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
+        "pixelSha256": "7570304e71eda64a4429c78ab2dc931a8be3c3654afc24994f9eac27fa1e00bc",
+        "strictHd": true
       },
       "fullEditionLink": {
         "artist": "source-edition-fb8cfcf282c926",

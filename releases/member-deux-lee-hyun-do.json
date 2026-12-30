@@ -307,7 +307,19 @@
         "w": 599,
         "h": 600,
         "title": "이현도 2집(Saga Continues)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "b7329ce5bd7add9d0084833ae0a16ca542a34655213439b68695dd011ae09eee",
+        "pixelSha256": "1dbc502f0c3fc34d66055616cdbe1be50a164cd8c08307dd39592bd495c2c8a4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "sha256": "b7329ce5bd7add9d0084833ae0a16ca542a34655213439b68695dd011ae09eee",
+          "reason": "old portrait visibly soft and smeared native detail；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": false,
+        "qualityExcluded": true,
+        "qualityExclusionReason": "原生像素实审低清/模糊，不计高清；留存原始记录和来源。"
       },
       "routeId": "e20bb81796cb1cb3cae91"
     },
@@ -1256,7 +1268,19 @@
         "w": 600,
         "h": 597,
         "title": "Do It",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "092d46cd1998b4c7bcb468dadb0874523a2e4c58078fd583b11e355cd51f8fa2",
+        "pixelSha256": "3bbbf92c687848aacc3410a247cdca23106633cc894ffca4f5e7cf4416aec92e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "sha256": "092d46cd1998b4c7bcb468dadb0874523a2e4c58078fd583b11e355cd51f8fa2",
+          "reason": "visible original portrait compression and pixelation；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": false,
+        "qualityExcluded": true,
+        "qualityExclusionReason": "原生像素实审低清/模糊，不计高清；留存原始记录和来源。"
       },
       "routeId": "e51e09d6da0709ddb44bf"
     },
@@ -1416,7 +1440,19 @@
         "title": "D.O Funk",
         "url": "https://image.bugsm.co.kr/album/images/1200/46/4669.jpg",
         "w": 1200,
-        "h": 1193
+        "h": 1193,
+        "sha256": "627bb30ad44a0cf54b48c32336cfe6f73964719c3bfad88b6a1404fd82106bf7",
+        "pixelSha256": "5f1a4f851e7cf35c9eec747a82bd8227ef982b295d04bb4644062f5a4a741deb",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "sha256": "627bb30ad44a0cf54b48c32336cfe6f73964719c3bfad88b6a1404fd82106bf7",
+          "reason": "native resampled blurry portrait and jewelry edges；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": false,
+        "qualityExcluded": true,
+        "qualityExclusionReason": "原生像素实审低清/模糊，不计高清；留存原始记录和来源。"
       }
     },
     {

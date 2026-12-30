@@ -2570,8 +2570,17 @@
         "h": 640,
         "source": "https://open.spotify.com/album/223iwdcpZPEO9xnXJtrZMo",
         "title": "Pop",
-        "note": "原平台同一发行ID的完整曲目及位次直接数据；实际高清图解码。展示来源引用。",
-        "sha256": "1624da7a14c3410953de4fe5663b4eb92eed48289f7209ac6854c6c663a6260a"
+        "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
+        "sha256": "1624da7a14c3410953de4fe5663b4eb92eed48289f7209ac6854c6c663a6260a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "checkedAt": "2026-12-30T04:46:42+08:00",
+          "reason": "公开原始封面实际解码，完整图与原生像素1:1局部实际目视；主体细节/线缘/纹理清楚，非虚清晰放大。",
+          "sha256": "1624da7a14c3410953de4fe5663b4eb92eed48289f7209ac6854c6c663a6260a"
+        },
+        "pixelSha256": "3dad026fbb56f4da95b217c6e4faf53392810bb9de0a2b85b8ce681f3c27f9ce",
+        "strictHd": true
       },
       "fullEditionLink": {
         "artist": "source-edition-bba462935b24c8",

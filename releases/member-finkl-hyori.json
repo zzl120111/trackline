@@ -137,7 +137,17 @@
         "w": 600,
         "h": 600,
         "title": "Stylish...",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "b2318b487a77bc531f18106440460ece4b8ab454b4384e2a44bcdcd231f97b77",
+        "pixelSha256": "827b1e9d9b6ba1ee9ad786486a0ea0dc083215be87869180b2af403ac9f91cc8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "b2318b487a77bc531f18106440460ece4b8ab454b4384e2a44bcdcd231f97b77",
+          "reason": "fine skin and hair texture；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": true
       },
       "catalogCount": 14,
       "catalogCountSource": "https://music.apple.com/us/album/stylish/1397154164?uo=4"
@@ -437,7 +447,19 @@
         "w": 600,
         "h": 600,
         "title": "It′s Hyorish",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "af84f798b7e163e07d8398190c4b1e40583a10443910976c0b2235fc56e3b01c",
+        "pixelSha256": "ecafd4a9812f6b7b742995bd5b05a52e6798e4ccd5a10ca50007fddc221f7653",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "unclear",
+          "sha256": "af84f798b7e163e07d8398190c4b1e40583a10443910976c0b2235fc56e3b01c",
+          "reason": "low-detail inset portrait visibly soft；现有官方封面来源专辑ID/版次与发行主源精确一致。实际原图解码及目视，不保存未授权图至公开仓。",
+          "checkedAt": "2026-12-30T04:43:14+08:00"
+        },
+        "strictHd": false,
+        "qualityExcluded": true,
+        "qualityExclusionReason": "原生像素实审低清/模糊，不计高清；留存原始记录和来源。"
       },
       "catalogCount": 13,
       "catalogCountSource": "https://music.apple.com/us/album/it-s-hyorish/1688124060?uo=4"
