@@ -2170,7 +2170,16 @@
         "w": 640,
         "h": 640,
         "title": "UNIQUE Japan Edition (Selected Version)",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "e4ea351c26406d934d31d0aec9659d81f4a93c1d9be28f8a1cebbd4fb537cd6d",
+        "pixelSha256": "1f942b52af124e218d9e876914f495bf4106c8dd8b1b68b5aed18611b626aa0f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e4ea351c26406d934d31d0aec9659d81f4a93c1d9be28f8a1cebbd4fb537cd6d",
+          "verdict": "clear",
+          "reason": "Glow overlay deliberate; clothing and faces still clearly distinct",
+          "checkedAt": "2026-12-30T16:57:28.036735+00:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://open.spotify.com/album/43eVOiBpyNQRJBerGntSsG",
@@ -2403,7 +2412,16 @@
         "w": 640,
         "h": 640,
         "title": "BLOW UP (Remixes)",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "64cb8c157f22dd973a27bfed68c2555fbb18312fe806d7c993e878926c42282a",
+        "pixelSha256": "11f95952793938a62f8cca725d53fb5c2d5f8b7ecbb9befa9fc98b7ec4a18dcb",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "64cb8c157f22dd973a27bfed68c2555fbb18312fe806d7c993e878926c42282a",
+          "verdict": "clear",
+          "reason": "Illustrated silhouette details and screen texture resolved",
+          "checkedAt": "2026-12-30T16:51:41.997293+00:00"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/blow-up-remixes-ep/6831619121?uo=4"
@@ -2569,7 +2587,15 @@
           "title": "UNIQUE Japan Edition (CD)",
           "note": "发行方官方原图，实际解码验证；版权保留，网页显示引用。",
           "variantLabel": "通常盘 WPCL-13786",
-          "sha256": "c0f4f07bab2e430c8035d4b49eeb60b8eea25ce5b8c1f0759905e978c0146348"
+          "sha256": "c0f4f07bab2e430c8035d4b49eeb60b8eea25ce5b8c1f0759905e978c0146348",
+          "pixelSha256": "5088672d2e6f948029d8cda2eed5d18428737c8369b4b6105519f514825acb5c",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "c0f4f07bab2e430c8035d4b49eeb60b8eea25ce5b8c1f0759905e978c0146348",
+            "verdict": "clear",
+            "reason": "Native 640 graphic light streaks deliberate; portraits, clothing and title detail visible",
+            "checkedAt": "2026-12-30T17:01:05.072941+00:00"
+          }
         },
         {
           "provider": "Warner Music Japan",
@@ -2815,7 +2841,26 @@
           "trackSourceEvidence": "https://wmg.jp/p1harmony/discography/33194",
           "routeId": "t89a8ceebb2e071be7e7a"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Warner Music Japan",
+        "source": "https://wmg.jp/p1harmony/discography/33193",
+        "url": "https://prod-v2-assets.wmg.jp/uploads/P1_H_UNIQU_Ejp_syokai_56fdd4c79d.jpg",
+        "w": 640,
+        "h": 640,
+        "title": "UNIQUE Japan Edition（日本实体・初回限定・CD+DVD）",
+        "note": "对应发行原官方厂牌页面主封面，完整曲数及每个曲位顺序与既存发行精确一致。仅引用官网真实原图，不把宣传照或MV缩略图当封面。",
+        "variantLabel": "初回限定盘 · WPZL-32312/3",
+        "sha256": "9f3932a77e67d84104e1905203e60470a9e0a671ef6fe8a9c6001821bb7acaa3",
+        "pixelSha256": "030d80f9d7085eac89d5e0dede731b1b49f31bdda15d548afee4d9f6f87638ab",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9f3932a77e67d84104e1905203e60470a9e0a671ef6fe8a9c6001821bb7acaa3",
+          "verdict": "clear",
+          "reason": "P1Harmony初回限定实体版浅色衣物纹样、成员脸部和标题边线清楚。",
+          "checkedAt": "2026-12-30T16:20:12.436999+00:00"
+        }
+      }
     },
     {
       "routeId": "e42fdcad0f1d21c8f4519",

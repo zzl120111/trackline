@@ -719,7 +719,15 @@
         "w": 640,
         "h": 640,
         "sha256": "475908d9f7695333f16cc0134c4db7cc7dcc328324b9092259c934d7f0a1ba51",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。；刚结束的G–I批次同原URL逐像素已验清，保持已确切源和原字段归属，不重复抓图。",
+        "pixelSha256": "aa80db819b14a7d8c4eedd62a4979280c66e8f0b096cf7147cc602668505b9fe",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "475908d9f7695333f16cc0134c4db7cc7dcc328324b9092259c934d7f0a1ba51",
+          "verdict": "clear",
+          "reason": "两人发丝、头饰细节、衣服边缘及立体字体倒角和圆框边缘明确。",
+          "checkedAt": "2026-12-30T14:43:53.477508+00:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/5KPqkKttvDvX89R6DDIXnj"
     },
@@ -776,7 +784,25 @@
         }
       ],
       "editionNote": "具体发行版本与来源；不代表全生涯。",
-      "routeId": "e5d459962575895bbd984"
+      "routeId": "e5d459962575895bbd984",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4p27GsqUEbfl83iPtt0IcI",
+        "url": "https://i.scdn.co/image/ab67616d0000b27321c941a808e99d4ba69ffc01",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to SEOULITE - EP by LEEHI | Spotify",
+        "note": "独立Spotify官方发行ID、艺人、年份与全曲位顺序精确匹配（保留平台原始不同语言标题及原曲证）。该主封面仅作为准确同发行的Spotify官方引用。",
+        "sha256": "e2ec7e21cfca11c7ebb2a89e706c90b2229e07a258423cc922278085b118cbfe",
+        "pixelSha256": "1b5b47dce1a40f7a4271da67d0657fa35d77b4e9c01a7cf41a198194c90ca93d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e2ec7e21cfca11c7ebb2a89e706c90b2229e07a258423cc922278085b118cbfe",
+          "verdict": "clear",
+          "reason": "Complex city buildings and balloons finely separated",
+          "checkedAt": "2026-12-30T16:35:58.061980+00:00"
+        }
+      }
     },
     {
       "title": "SEOULITE",
@@ -844,14 +870,34 @@
       "routeId": "ed3e106b2377d0c5411ce",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/8c/fc/b18cfc12-7064-7f28-00ec-1baa86aa2e6f/LEEHI_SEOULITE-DS_4000.png/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/seoulite-ep/1315996866?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "SEOULITE"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/8c/fc/b18cfc12-7064-7f28-00ec-1baa86aa2e6f/LEEHI_SEOULITE-DS_4000.png/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "SEOULITE - EP",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "1ccc378181505cac7cf4290cbc1484dd3861be68cc4f5acc718a63db5ac58f37",
+        "pixelSha256": "53fa0e0accf2d208be15f16267509041c7f8f2e22458ebd2834f39e829aa0d5f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1ccc378181505cac7cf4290cbc1484dd3861be68cc4f5acc718a63db5ac58f37",
+          "verdict": "clear",
+          "reason": "城市建筑、烟花与月球插画细节清楚。",
+          "checkedAt": "2026-12-30T16:21:45.849021+00:00"
+        }
       },
       "catalogCount": 6,
-      "catalogCountSource": "https://music.apple.com/us/album/seoulite-ep/1315996866?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/seoulite-ep/1315996866?uo=4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/8c/fc/b18cfc12-7064-7f28-00ec-1baa86aa2e6f/LEEHI_SEOULITE-DS_4000.png/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/seoulite-ep/1315996866?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "SEOULITE"
+        }
+      ]
     },
     {
       "title": "Refrigerator (feat. LeeHi & Verbal Jint)",
@@ -931,14 +977,34 @@
       "routeId": "e355fc31e9472d446431a",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/cf/53/8d/cf538df1-358b-8adf-7c1f-4c0233bdd90e/12687413476878.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/%EB%8B%AC%EC%9D%98-%EC%97%B0%EC%9D%B8-%EB%B3%B4%EB%B3%B4%EA%B2%BD%EC%8B%AC-%EB%A0%A4-original-television-soundtrack-pt-10-single/1160719516?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "달의 연인: 보보경심 려 (Original Television Soundtrack), Pt. 10"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/cf/53/8d/cf538df1-358b-8adf-7c1f-4c0233bdd90e/12687413476878.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Moonlovers: Scarlet Heart Ryeo (Original Television Soundtrack), Pt. 10 - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "c99e5ac07f1b4bcc3b8b1d0a6a6203d35ca064099ab859f48dca743d65a1aeca",
+        "pixelSha256": "e3e35e51e19d736266a9ba8ba0d93a69413b62052a39722215213ee3f46ecf53",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c99e5ac07f1b4bcc3b8b1d0a6a6203d35ca064099ab859f48dca743d65a1aeca",
+          "verdict": "clear",
+          "reason": "Rain, cloak trim, facial contours and titles discernible",
+          "checkedAt": "2026-12-30T16:44:08.468896+00:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/%EB%8B%AC%EC%9D%98-%EC%97%B0%EC%9D%B8-%EB%B3%B4%EB%B3%B4%EA%B2%BD%EC%8B%AC-%EB%A0%A4-original-television-soundtrack-pt-10-single/1160719516?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/%EB%8B%AC%EC%9D%98-%EC%97%B0%EC%9D%B8-%EB%B3%B4%EB%B3%B4%EA%B2%BD%EC%8B%AC-%EB%A0%A4-original-television-soundtrack-pt-10-single/1160719516?uo=4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/cf/53/8d/cf538df1-358b-8adf-7c1f-4c0233bdd90e/12687413476878.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/%EB%8B%AC%EC%9D%98-%EC%97%B0%EC%9D%B8-%EB%B3%B4%EB%B3%B4%EA%B2%BD%EC%8B%AC-%EB%A0%A4-original-television-soundtrack-pt-10-single/1160719516?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "달의 연인: 보보경심 려 (Original Television Soundtrack), Pt. 10"
+        }
+      ]
     },
     {
       "title": "Like (From \"Infinite Challenge Great Heritage\") [feat. LeeHi]",
@@ -1436,14 +1502,34 @@
       "routeId": "e1c0ba519208291da4f94",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f4/c8/19/f4c81919-1af6-f17c-c089-d163bf9361ef/LEEHI_24C_COVER_5000px.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/24-ep/1465212910?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "24℃"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f4/c8/19/f4c81919-1af6-f17c-c089-d163bf9361ef/LEEHI_24C_COVER_5000px.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "24℃ - EP",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "752b2d30f7da43d2f09502a178a265e9d9c897761d2aa624a066b72bc773d4e9",
+        "pixelSha256": "4f639fc4c0dfe41395d10cc7be7a89a8746b5e6055ffd3f8a46fcf5f10109dca",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "752b2d30f7da43d2f09502a178a265e9d9c897761d2aa624a066b72bc773d4e9",
+          "verdict": "clear",
+          "reason": "金色手写字线、红橙渐变及边框清楚。",
+          "checkedAt": "2026-12-30T16:20:37.625357+00:00"
+        }
       },
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/24-ep/1465212910?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/24-ep/1465212910?uo=4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f4/c8/19/f4c81919-1af6-f17c-c089-d163bf9361ef/LEEHI_24C_COVER_5000px.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/24-ep/1465212910?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "24℃"
+        }
+      ]
     },
     {
       "title": "Yours (feat. LeeHi & CHANGMO)",
@@ -1595,14 +1681,34 @@
       "routeId": "e5a73d3bdeae8806e6a9a",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/4b/0a/6b4b0a63-2f2f-688d-e086-31b9e305342d/8809717506797.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/record-of-youth-original-television-soundtrack-pt-7-single/1533783778?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Record of Youth (Original Television Soundtrack), Pt. 7"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/4b/0a/6b4b0a63-2f2f-688d-e086-31b9e305342d/8809717506797.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Record of Youth (Original Television Soundtrack), Pt. 7 - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "10d76ae75f534529e7a2ab7183a07f8a67c6cc310b6121ba9ae8590a76e50b2c",
+        "pixelSha256": "05fb146b9b7516c8a4e45f550b450fd239d6426c002ca5d26c4802f1ef125479",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "10d76ae75f534529e7a2ab7183a07f8a67c6cc310b6121ba9ae8590a76e50b2c",
+          "verdict": "clear",
+          "reason": "Portrait hair, garment seams and fine vertical text intact",
+          "checkedAt": "2026-12-30T16:57:38.628537+00:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/record-of-youth-original-television-soundtrack-pt-7-single/1533783778?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/record-of-youth-original-television-soundtrack-pt-7-single/1533783778?uo=4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/4b/0a/6b4b0a63-2f2f-688d-e086-31b9e305342d/8809717506797.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/record-of-youth-original-television-soundtrack-pt-7-single/1533783778?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Record of Youth (Original Television Soundtrack), Pt. 7"
+        }
+      ]
     },
     {
       "title": "Automatic Remix",
@@ -1768,14 +1874,34 @@
       "routeId": "e61987bae5625fa938050",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/93/19/5f/93195fb6-cb84-38fe-be7d-06a28cdf099d/cover.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/dear-you-romance-101-original-soundtrack-single/1558397976?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Dear You (Romance 101) [Original Soundtrack]"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/93/19/5f/93195fb6-cb84-38fe-be7d-06a28cdf099d/cover.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Dear You (Romance 101) [Original Soundtrack] - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "ea80d15c3e0bc4ff27ebce9787dd03caca02af0a734a958e2ec66c03275fbfb7",
+        "pixelSha256": "cdfa6553a159bd9e681dd877410fceec22b1326418313e4a7eeeff2303f777a7",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ea80d15c3e0bc4ff27ebce9787dd03caca02af0a734a958e2ec66c03275fbfb7",
+          "verdict": "clear",
+          "reason": "Illustrated hair, pattern and linework crisp",
+          "checkedAt": "2026-12-30T16:57:38.632827+00:00"
+        }
       },
       "catalogCount": 2,
-      "catalogCountSource": "https://music.apple.com/us/album/dear-you-romance-101-original-soundtrack-single/1558397976?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/dear-you-romance-101-original-soundtrack-single/1558397976?uo=4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/93/19/5f/93195fb6-cb84-38fe-be7d-06a28cdf099d/cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dear-you-romance-101-original-soundtrack-single/1558397976?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Dear You (Romance 101) [Original Soundtrack]"
+        }
+      ]
     },
     {
       "title": "Bittersweet (feat. LeeHi)",
@@ -2021,7 +2147,15 @@
         "w": 640,
         "h": 640,
         "sha256": "c74890e0cb3a135c098a3a25425d641916116bd5e7219b3c49e21b8bdc85f54d",
-        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。"
+        "note": "Spotify原版精确日期、完整曲序、曲数及每个真实录音ID逐项一致；平台原封面真实解码，网页展示引用。",
+        "pixelSha256": "d58b2d8785fff0f65f6a0f51a0a73604d1276aa796f92807fd511c5f8fb59442",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c74890e0cb3a135c098a3a25425d641916116bd5e7219b3c49e21b8bdc85f54d",
+          "verdict": "clear",
+          "reason": "Portrait eye, hair detail and Spotify print clear",
+          "checkedAt": "2026-12-30T16:58:43.519184+00:00"
+        }
       },
       "verified_spotify_album": "https://open.spotify.com/album/5AVL4k3pesuk0jRkTeCOSm"
     },
@@ -2191,6 +2325,24 @@
         "title": "LOLO",
         "source": "https://open.spotify.com/album/5ZBe80f6DrwaoDt8DT9oB3",
         "catalogCount": 2
+      },
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5ZBe80f6DrwaoDt8DT9oB3",
+        "url": "https://i.scdn.co/image/ab67616d0000b27384abd641c0644af5c43d0def",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to LOLO - Single by YUGYEOM | Spotify",
+        "note": "Spotify官网同一明确专辑ID、READY全曲数及既存精确曲目ID和顺序一致，引用独立官方原封面。部分参与视图仅对应已有曲位，不改变参与范围。",
+        "sha256": "c060bc92760402ec0709e4dea31ab1d728c515a6f8f5cd2600ea9ac57465f32f",
+        "pixelSha256": "8b813b11a4c83459868657e847176762b78f45aa5dfff0286af203d9e187114f",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c060bc92760402ec0709e4dea31ab1d728c515a6f8f5cd2600ea9ac57465f32f",
+          "verdict": "clear",
+          "reason": "侧脸、发丝和下方渐变色条细节可辨，深色是原艺术风格。",
+          "checkedAt": "2026-12-30T16:13:21.260538+00:00"
+        }
       }
     },
     {
@@ -2408,7 +2560,15 @@
         "source": "https://open.spotify.com/album/59wYUBRXUJBC5NxFXqFYLh",
         "title": "Tales of Sensuality",
         "note": "原平台同一发行ID的完整曲目及位次直接数据；实际高清图解码。展示来源引用。",
-        "sha256": "6c33d9aae1cd2e63332ad341451bc7e116f9091cc30c38b4af0899e2ac79f8d2"
+        "sha256": "6c33d9aae1cd2e63332ad341451bc7e116f9091cc30c38b4af0899e2ac79f8d2",
+        "pixelSha256": "e36b7c0ecd34f9cdcd2a49ef9b219778f94c68eb3657aff1524a7f484b46a38b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6c33d9aae1cd2e63332ad341451bc7e116f9091cc30c38b4af0899e2ac79f8d2",
+          "verdict": "clear",
+          "reason": "Individual flowers and stone texture sharply resolved",
+          "checkedAt": "2026-12-30T17:01:01.159531+00:00"
+        }
       }
     },
     {

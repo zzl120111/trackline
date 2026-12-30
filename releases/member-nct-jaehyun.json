@@ -184,24 +184,22 @@
       ],
       "routeId": "e6f39fa43ae4ef55015e1",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7a/d3/c5/7ad3c5c1-541b-f4bc-c005-9fc329430343/STA2-NCT.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/timeless-single/1334494282?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Timeless",
-        "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。",
-        "sha256": "ad556d2c54083f332df3ded536d5944ab5b7059aa50c59a22cbe946184ab9eb6",
-        "pixelSha256": "30b6ff66a817cfa13a5cad18633cdb0119edd649994027a68ed53ef9cdfce730",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/74YQYAzf6Vm2LgIrsKxgHr",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a7b3c5d773c9c1e3c928a20b",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to 텐데... (Timeless) - SM STATION - Single by NCT U | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "4467a59e5468e27a5cb69509f3eeb85132cbbe73707dc229a046739c0fcaf404",
+        "pixelSha256": "330bd0d49f49b5169f109fa07084d4255d6046c96264c8aa8dd9cfd6a199d9e4",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
-          "sha256": "ad556d2c54083f332df3ded536d5944ab5b7059aa50c59a22cbe946184ab9eb6",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
+          "sha256": "4467a59e5468e27a5cb69509f3eeb85132cbbe73707dc229a046739c0fcaf404",
+          "verdict": "clear",
+          "reason": "三人衣物细纹、发丝及绿边白色标志清楚，暖色调为设计。",
+          "checkedAt": "2026-12-30T16:24:15.633524+00:00"
+        }
       },
       "fullEditionLink": {
         "artist": "nct-u",
@@ -209,7 +207,29 @@
         "title": "Timeless",
         "source": "https://music.apple.com/us/album/timeless-single/1334494282",
         "catalogCount": 2
-      }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7a/d3/c5/7ad3c5c1-541b-f4bc-c005-9fc329430343/STA2-NCT.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/timeless-single/1334494282?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Timeless",
+          "note": "同一官方Apple发行ID、日期、曲数及全曲位名称或录音ID核对，官方高清原图解码且与缩略图一致；浏览器展示引用，非本地图。",
+          "sha256": "ad556d2c54083f332df3ded536d5944ab5b7059aa50c59a22cbe946184ab9eb6",
+          "pixelSha256": "30b6ff66a817cfa13a5cad18633cdb0119edd649994027a68ed53ef9cdfce730",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+            "sha256": "ad556d2c54083f332df3ded536d5944ab5b7059aa50c59a22cbe946184ab9eb6",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "When You're On The Blacklist Of Bullies, Pt. 1 (Original Television Soundtrack)",
@@ -855,13 +875,33 @@
       "cover": {
         "provider": "Apple Music",
         "source": "https://music.apple.com/us/album/j-the-1st-album/1761777836?uo=4",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/a7/62/b2a762c6-eef9-6fd8-1c12-6df1e908e598/888735948930_Cover.jpg/100x100bb.jpg",
-        "h": 100,
-        "w": 100,
-        "title": "J - The 1st Album"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/a7/62/b2a762c6-eef9-6fd8-1c12-6df1e908e598/888735948930_Cover.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "J - The 1st Album",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "a29d52929301341cc369678cefec128b9caeb02347ec1a18ccca94f97b284be7",
+        "pixelSha256": "dc4b92338c8760dc8a9c66a786167b5b61a0d6b9b7681f37db50ceb8f12abcac",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a29d52929301341cc369678cefec128b9caeb02347ec1a18ccca94f97b284be7",
+          "verdict": "clear",
+          "reason": "裤子纹理、水滴及浴缸边缘清楚。",
+          "checkedAt": "2026-12-30T16:17:33.773326+00:00"
+        }
       },
       "catalogCount": 8,
-      "catalogCountSource": "https://music.apple.com/us/album/j-the-1st-album/1761777836?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/j-the-1st-album/1761777836?uo=4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/j-the-1st-album/1761777836?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/a7/62/b2a762c6-eef9-6fd8-1c12-6df1e908e598/888735948930_Cover.jpg/100x100bb.jpg",
+          "h": 100,
+          "w": 100,
+          "title": "J - The 1st Album"
+        }
+      ]
     },
     {
       "title": "Unconditional",

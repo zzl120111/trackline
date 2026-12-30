@@ -222,7 +222,15 @@
         "w": 640,
         "h": 640,
         "sha256": "43c9012dea668387760b10174a3b673589d3f3fcf99e5361ae16e70662bb804d",
-        "note": "Spotify原始同版图片实际下载并解码；发行名、日期、艺人、曲序及同一曲目ID完全一致。仅合规展示引用。"
+        "note": "Spotify原始同版图片实际下载并解码；发行名、日期、艺人、曲序及同一曲目ID完全一致。仅合规展示引用。",
+        "pixelSha256": "168e22be42b9c882b0d85027f7048cc9f93413d1db9aaeac1b54ac907eabff00",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "43c9012dea668387760b10174a3b673589d3f3fcf99e5361ae16e70662bb804d",
+          "verdict": "clear",
+          "reason": "Portraits, pixel graphics and lettering defined",
+          "checkedAt": "2026-12-30T16:57:16.124992+00:00"
+        }
       }
     }
   ],

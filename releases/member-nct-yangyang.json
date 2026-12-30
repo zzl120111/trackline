@@ -116,25 +116,45 @@
         "catalogCount": 2
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bb/06/17/bb0617ea-c3dc-81a3-680f-23aaa059166e/cover.jpg/600x600bb.jpg",
-        "title": "Rain Day - SM STATION : NCT LAB - Single",
-        "source": "https://music.apple.com/us/album/rain-day-sm-station-nct-lab-single/1632385429?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
-        "sha256": "21b6cf82b1ca232c05684e612305eecbdf2b8a208ec2271683511ad2cf0da8ba",
-        "pixelSha256": "aa491be5db314e9b13ccc2b3618a3370e838eb88a570632c51d949b39f2bd135",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/58uFef7QCVv7hVQZDur3n0",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a8b30370226e8c1faf872da0",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to Rain Day - SM STATION : NCT LAB - Single by NCT U | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "704525d1f2cfe12df69f3da941030ad08a25e28c32869f65e7a9a1d72310ef31",
+        "pixelSha256": "ae72943631fd1ea1280ddb4eed934c998e5d003c448c5c9edc4cc717891f1d3d",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+          "sha256": "704525d1f2cfe12df69f3da941030ad08a25e28c32869f65e7a9a1d72310ef31",
+          "verdict": "clear",
+          "reason": "雨丝纹与衣物条纹、封面蓝色手写字清楚。",
+          "checkedAt": "2026-12-30T16:18:39.332809+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bb/06/17/bb0617ea-c3dc-81a3-680f-23aaa059166e/cover.jpg/600x600bb.jpg",
+          "title": "Rain Day - SM STATION : NCT LAB - Single",
+          "source": "https://music.apple.com/us/album/rain-day-sm-station-nct-lab-single/1632385429?uo=4",
+          "w": 600,
+          "h": 600,
+          "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
           "sha256": "21b6cf82b1ca232c05684e612305eecbdf2b8a208ec2271683511ad2cf0da8ba",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
-      }
+          "pixelSha256": "aa491be5db314e9b13ccc2b3618a3370e838eb88a570632c51d949b39f2bd135",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+            "sha256": "21b6cf82b1ca232c05684e612305eecbdf2b8a208ec2271683511ad2cf0da8ba",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "Phantom - The 4th Mini Album",

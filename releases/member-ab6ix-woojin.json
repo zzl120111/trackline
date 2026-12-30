@@ -306,7 +306,16 @@
         "w": 640,
         "h": 640,
         "title": "SOLSTICE",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "23bfc1540143e72293792564b3d65f30e6dcd033d826cf6d747c96d1bc0255a7",
+        "pixelSha256": "ba0efcdb0cbe81fa0a37bc79507d0d0619e2f6e640acd5a25c3285c736360b24",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "23bfc1540143e72293792564b3d65f30e6dcd033d826cf6d747c96d1bc0255a7",
+          "verdict": "clear",
+          "reason": "Individual record sleeves, fabric and handwritten title sharp",
+          "checkedAt": "2026-12-30T16:51:51.160127+00:00"
+        }
       }
     },
     {
@@ -610,11 +619,21 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/14/d7/6314d704-ca6f-a463-7fb5-74e8f03991d5/cover_-.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/beautiful-scar-ep/1529855097?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Beautiful Scar"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/14/d7/6314d704-ca6f-a463-7fb5-74e8f03991d5/cover_-.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Beautiful Scar - EP",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "731c898f5912ce43d928d43e993052492c85d29c60340737e54d33b745d0802e",
+        "pixelSha256": "d0df2879510ec04efce4356aeda801c06cc367a8e21db1c2d6b004e8ddafaf66",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "731c898f5912ce43d928d43e993052492c85d29c60340737e54d33b745d0802e",
+          "verdict": "clear",
+          "reason": "金色线框及人物眉眼、衣服钮扣细节清楚。",
+          "checkedAt": "2026-12-30T16:28:55.845957+00:00"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1529855097",
@@ -628,7 +647,17 @@
         "catalogCount": 4,
         "note": "同一发行完整母版；仅列实际参与曲位。"
       },
-      "routeId": "eabdabe2ad40d3d596b93"
+      "routeId": "eabdabe2ad40d3d596b93",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/14/d7/6314d704-ca6f-a463-7fb5-74e8f03991d5/cover_-.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/beautiful-scar-ep/1529855097?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Beautiful Scar"
+        }
+      ]
     },
     {
       "title": "MOMENT",
@@ -665,11 +694,21 @@
       "editionNote": "Kim Jae Hwan第5曲明确PARK WOO JIN客席；仅列本人实际参与曲位，保留完整母版；不代表个人全部生涯。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/34/d0/88/34d0884c-92ce-dc45-c67c-d08786898d26/8809704410656_Cover.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/moment-ep/1638263280?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "MOMENT"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/34/d0/88/34d0884c-92ce-dc45-c67c-d08786898d26/8809704410656_Cover.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "MOMENT - EP",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "ff62ae88458e0843a6ee8c0f8b196e6d4ba8fbf1094d428e70169ad67791ff30",
+        "pixelSha256": "704463d13cb6467a55a5a7d96bf148d0f4f5d38acf171dd8fa50c33ed2f234d3",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ff62ae88458e0843a6ee8c0f8b196e6d4ba8fbf1094d428e70169ad67791ff30",
+          "verdict": "clear",
+          "reason": "人物服饰及栏杆线条、黑边字样清楚。",
+          "checkedAt": "2026-12-30T16:17:33.779840+00:00"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/moment-ep/1638263280?uo=4",
@@ -683,7 +722,17 @@
         "catalogCount": 6,
         "note": "同一发行完整母版；仅列实际参与曲位。"
       },
-      "routeId": "ee7409990a1b9f1eccf9a"
+      "routeId": "ee7409990a1b9f1eccf9a",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/34/d0/88/34d0884c-92ce-dc45-c67c-d08786898d26/8809704410656_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/moment-ep/1638263280?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "MOMENT"
+        }
+      ]
     }
   ],
   "routeHistory": [

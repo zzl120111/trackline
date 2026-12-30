@@ -149,24 +149,22 @@
       "typeSource": "https://music.apple.com/us/album/4minute-world-ep/1344576970",
       "editionNote": "4minute母版不同版次保留。此成员个人页只展示母版明确单独署名或合作演唱的曲位，共5曲母版中的1个署名曲位；不是本人完整独立发行。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/73/c1/77/73c177cc-f53a-b303-b08b-ec444fd23600/cover-4minute_WORLD_new.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/4minute-world-ep/1344576970",
-        "w": 545,
-        "h": 600,
-        "title": "4minute World",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "55d35c80b06175868da40b04886f11814f5d0cd48d9b92459fb264ede0991738",
-        "pixelSha256": "9719e7ae5b68f12a393990fb89473d5442566a57562982289188092c43494665",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3uI4TkXyzJKZEWeKXbB9PG",
+        "url": "https://i.scdn.co/image/ab67616d0000b273101934ecd4735008068f63fa",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to 4minute WORLD - EP by 4Minute | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "5c5a7eb428a0f1bec189850a58f240d108d69aa7d2fd5e9d6a4d91069bfd8f02",
+        "pixelSha256": "6b5caa880126d0a2273d3e03a3b37457af99602626d37d1702c9240662a4a92d",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "人物及服装细节模糊",
-          "sha256": "55d35c80b06175868da40b04886f11814f5d0cd48d9b92459fb264ede0991738",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
+          "sha256": "5c5a7eb428a0f1bec189850a58f240d108d69aa7d2fd5e9d6a4d91069bfd8f02",
+          "verdict": "clear",
+          "reason": "金色装饰线条与人物轮廓、小字和网状图案细节清楚。",
+          "checkedAt": "2026-12-30T16:18:39.336310+00:00"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/4minute-world-ep/1344576970?uo=4",
@@ -177,7 +175,29 @@
         "title": "4minute World",
         "source": "https://music.apple.com/us/album/4minute-world-ep/1344576970",
         "catalogCount": 5
-      }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/73/c1/77/73c177cc-f53a-b303-b08b-ec444fd23600/cover-4minute_WORLD_new.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/4minute-world-ep/1344576970",
+          "w": 545,
+          "h": 600,
+          "title": "4minute World",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+          "sha256": "55d35c80b06175868da40b04886f11814f5d0cd48d9b92459fb264ede0991738",
+          "pixelSha256": "9719e7ae5b68f12a393990fb89473d5442566a57562982289188092c43494665",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "人物及服装细节模糊",
+            "sha256": "55d35c80b06175868da40b04886f11814f5d0cd48d9b92459fb264ede0991738",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "Day and Night",
@@ -214,13 +234,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/f1/23/da/f123da51-cb76-bffc-d72e-544e8e0d3f89/cover-_DS.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/day-and-night-single/1171584969?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Day and Night"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/f1/23/da/f123da51-cb76-bffc-d72e-544e8e0d3f89/cover-_DS.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Day and Night - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "ea8e4b6b95f99973edc94c9c7fab5daf6e65c9522acb8214bbf1d605a4f589d7",
+        "pixelSha256": "f1b9229160d1e68f3d4803a5bfb8e3f520df3db427a587d306d09bb5e6723675",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ea8e4b6b95f99973edc94c9c7fab5daf6e65c9522acb8214bbf1d605a4f589d7",
+          "verdict": "clear",
+          "reason": "Fur and garment edges intact",
+          "checkedAt": "2026-12-30T16:44:32.579882+00:00"
+        }
       },
-      "routeId": "eb93d259466a1ec5251dd"
+      "routeId": "eb93d259466a1ec5251dd",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/f1/23/da/f123da51-cb76-bffc-d72e-544e8e0d3f89/cover-_DS.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/day-and-night-single/1171584969?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Day and Night"
+        }
+      ]
     },
     {
       "title": "Watchman (Original Television Soundtrack), Pt. 4 [feat. Davii]",
@@ -497,13 +537,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ba/61/59/ba615901-7d52-f2c7-27fc-13cf413fba14/8809640912368.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/shower-single/1440720141?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Shower"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ba/61/59/ba615901-7d52-f2c7-27fc-13cf413fba14/8809640912368.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Shower - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "d4fec4d108454d8ed7557508bf3faa01263fcc62592970f83d4b8ff5f2997459",
+        "pixelSha256": "9eaf8cb65defd31fd9957544c1b80f8115789200b9f5bf3bad3f781b93b304b9",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d4fec4d108454d8ed7557508bf3faa01263fcc62592970f83d4b8ff5f2997459",
+          "verdict": "clear",
+          "reason": "Individual marker stroke edges and paper grain resolved",
+          "checkedAt": "2026-12-30T16:50:54.100559+00:00"
+        }
       },
-      "routeId": "e5b0f51862d7c3c2f506a"
+      "routeId": "e5b0f51862d7c3c2f506a",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ba/61/59/ba615901-7d52-f2c7-27fc-13cf413fba14/8809640912368.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/shower-single/1440720141?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Shower"
+        }
+      ]
     },
     {
       "title": "The moment I loved",
@@ -556,13 +616,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/89/0b/a5/890ba590-c059-cc66-92e2-5cbac222eb82/8809658312495_Cover.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/the-moment-i-loved-ep/1691652289?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "The moment I loved"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/89/0b/a5/890ba590-c059-cc66-92e2-5cbac222eb82/8809658312495_Cover.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "The moment I loved - EP",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "64f87f80dd6adc922906f1b7c651ed48ff8a2ffeed9b2f35cb3eb62f770d4f95",
+        "pixelSha256": "412afbafa07f1bb08b5aefd6cc1c7da7cad2b8ed29deb155e0f0389746e67826",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "64f87f80dd6adc922906f1b7c651ed48ff8a2ffeed9b2f35cb3eb62f770d4f95",
+          "verdict": "clear",
+          "reason": "Hair strands, jewellery and garment texture defined",
+          "checkedAt": "2026-12-30T16:39:24.731009+00:00"
+        }
       },
-      "routeId": "e50d208e72eb31386cc58"
+      "routeId": "e50d208e72eb31386cc58",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/89/0b/a5/890ba590-c059-cc66-92e2-5cbac222eb82/8809658312495_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/the-moment-i-loved-ep/1691652289?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "The moment I loved"
+        }
+      ]
     },
     {
       "title": "Hanging On (Original Soundtrack)",
@@ -599,13 +679,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9b/fc/ce/9bfcce6c-ac2f-16cb-710c-48ff165bd655/81509184.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/hanging-on-original-soundtrack-single/1528113248?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Hanging On (Original Soundtrack)"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9b/fc/ce/9bfcce6c-ac2f-16cb-710c-48ff165bd655/81509184.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Hanging On (Original Soundtrack) - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "a882c7755c0ed82e2a86bc137d3af73e3e21dfcba3d9f1f6a41e191a609cf18d",
+        "pixelSha256": "265bb8dee4f0c9c32c2f14a155402b4e8d29ee2117c10c2b2ddace1130c8faa9",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a882c7755c0ed82e2a86bc137d3af73e3e21dfcba3d9f1f6a41e191a609cf18d",
+          "verdict": "clear",
+          "reason": "Sharp photographic cutout edges and illustrated rope",
+          "checkedAt": "2026-12-30T16:58:12.808700+00:00"
+        }
       },
-      "routeId": "e7fb4efe6618150f05b5e"
+      "routeId": "e7fb4efe6618150f05b5e",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9b/fc/ce/9bfcce6c-ac2f-16cb-710c-48ff165bd655/81509184.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/hanging-on-original-soundtrack-single/1528113248?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Hanging On (Original Soundtrack)"
+        }
+      ]
     },
     {
       "title": "BAD",
@@ -642,13 +742,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/29/36/a4/2936a41f-87b3-b134-57fe-7109e9f26290/cover_-_DS.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/bad-single/1528940712?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "BAD"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/29/36/a4/2936a41f-87b3-b134-57fe-7109e9f26290/cover_-_DS.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "BAD - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "9f99d11a3fd2bb89db7e050eaf7e45bcaf49e3f6be931fbcd77e3f840ff5da1f",
+        "pixelSha256": "d8409b50ea1de328a94d029151e627b82c93556d07e3be625d2c31ab33cd218d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "9f99d11a3fd2bb89db7e050eaf7e45bcaf49e3f6be931fbcd77e3f840ff5da1f",
+          "verdict": "clear",
+          "reason": "Intentional projected red lettering; individual hair strands and eyelash detail resolved",
+          "checkedAt": "2026-12-30T16:58:12.812547+00:00"
+        }
       },
-      "routeId": "eea91a90966725ec81ef4"
+      "routeId": "eea91a90966725ec81ef4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/29/36/a4/2936a41f-87b3-b134-57fe-7109e9f26290/cover_-_DS.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/bad-single/1528940712?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "BAD"
+        }
+      ]
     },
     {
       "title": "Soop (feat. 허가윤)",
@@ -828,13 +948,33 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/0b/67/510b67ba-298a-315e-dfcf-42a03833937e/8800334170675.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/dive-single/1867364016?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Dive!"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/0b/67/510b67ba-298a-315e-dfcf-42a03833937e/8800334170675.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Dive! - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "337b58a9cc517b7cd7dde57bca4f0571693e03cfc43bd423552ae505470e040f",
+        "pixelSha256": "a9ff76579bd4f4e66ff4b54d100b41c25338b53dd3878ce1d0d903a5f6f35faf",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "337b58a9cc517b7cd7dde57bca4f0571693e03cfc43bd423552ae505470e040f",
+          "verdict": "clear",
+          "reason": "Illustrated heart and ladder outline, handwritten title distinct",
+          "checkedAt": "2026-12-30T16:44:32.585413+00:00"
+        }
       },
-      "routeId": "e3b7128f8e06bea0e370b"
+      "routeId": "e3b7128f8e06bea0e370b",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/0b/67/510b67ba-298a-315e-dfcf-42a03833937e/8800334170675.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/dive-single/1867364016?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Dive!"
+        }
+      ]
     },
     {
       "title": "Unpretty Rapstar 2 SEMI FINAL, Pt. 1 - EP",

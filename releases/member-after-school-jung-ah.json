@@ -362,24 +362,22 @@
         "https://music.apple.com/us/album/after-school-the-6th-maxi-single-first-love-ep/661530397"
       ],
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/1f/75/5c/1f755c0d-1a19-959c-dad7-7ae50cfec73c/KM0002132-_After_School_-0613.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/after-school-the-6th-maxi-single-first-love-ep/661530397",
-        "w": 600,
-        "h": 600,
-        "title": "After School The 6th Maxi Single 'First Love'",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "9570c3ccafbe1f8c347c8a57f9e05bc6f59610ef529c928358bc46fcce56a26e",
-        "pixelSha256": "105a83cfd2ffe32ed6ddb532e233f999b285ca2bfd5920b05002d7457a627473",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/6dIwlMT5nRODXU03vPs1lv",
+        "url": "https://i.scdn.co/image/ab67616d0000b27368b5609837df4be8924d4922",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to After School The 6th Maxi Single 'First Love' - EP by After School | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "9a67a74aa78eb8d0a546cca409b6e6b12465362f1aa18c6255ebaff00aa6aa53",
+        "pixelSha256": "bcf2b9c6ce5e9b0019533df2b863d4cdd6548c675b3f115baa63dae033e225f4",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "面部和衣物整体软化",
-          "sha256": "9570c3ccafbe1f8c347c8a57f9e05bc6f59610ef529c928358bc46fcce56a26e",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
+          "sha256": "9a67a74aa78eb8d0a546cca409b6e6b12465362f1aa18c6255ebaff00aa6aa53",
+          "verdict": "clear",
+          "reason": "黑白团体人像服饰纹理、砖墙及手写字清楚。",
+          "checkedAt": "2026-12-30T16:24:15.611693+00:00"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/6dIwlMT5nRODXU03vPs1lv",
@@ -391,7 +389,29 @@
         "catalogCount": 6
       },
       "editionNote": "发行方Pledis在Bugs说明第6曲为正雅、Raina二人合唱，Spotify完整母版真实第6曲。只收合唱曲位。",
-      "identitySource": "https://music.bugs.co.kr/album/373270"
+      "identitySource": "https://music.bugs.co.kr/album/373270",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/1f/75/5c/1f755c0d-1a19-959c-dad7-7ae50cfec73c/KM0002132-_After_School_-0613.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/after-school-the-6th-maxi-single-first-love-ep/661530397",
+          "w": 600,
+          "h": 600,
+          "title": "After School The 6th Maxi Single 'First Love'",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+          "sha256": "9570c3ccafbe1f8c347c8a57f9e05bc6f59610ef529c928358bc46fcce56a26e",
+          "pixelSha256": "105a83cfd2ffe32ed6ddb532e233f999b285ca2bfd5920b05002d7457a627473",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "面部和衣物整体软化",
+            "sha256": "9570c3ccafbe1f8c347c8a57f9e05bc6f59610ef529c928358bc46fcce56a26e",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "Afterschool 5th Maxi - EP",

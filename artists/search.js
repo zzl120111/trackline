@@ -118,6 +118,13 @@ window.TracklineArtistSearch=(()=>{
      for(const x of r.pinyin??[]){if(q===x.key)promote(103,'名称拼音',x.term);else if(q.length>=2&&x.key.startsWith(q))promote(75,'拼音片段',x.term);}
     }
    }
+   // Keep exact named-alias ranking. When an exact Chinese fan nickname contains
+   // a separately sourced shorter nickname, show that real associated keyword as
+   // well as the full exact match (e.g. 爻妹 → 爻 / 爻妹). Never infer a new alias.
+   if(score&&exactName&&namedMatch===exactName&&exactName.label==='花名'&&q.length>1&&/^[\p{Script=Han}]+$/u.test(q)){
+    const core=(r.related??[]).filter(x=>x.label==='花名'&&x.key.length<q.length&&q.startsWith(x.key)&&/^[\p{Script=Han}]+$/u.test(x.key)&&/^(?:妹|人|子|粉|团|崽|宝)+$/u.test(q.slice(x.key.length))).sort((a,b)=>b.key.length-a.key.length)[0];
+    if(core)reason={...reason,term:core.term,exactTerm:exactName.term};
+   }
    if(score)output.push([{...r,...(namedMatch?{namedMatch}:{}),matchReason:reason,matchScore:score},score]);
   }
   if(output.length&&output.some(x=>x[1]>=65))return {matches:output.sort((a,b)=>b[1]-a[1]).map(x=>x[0]),suggested:false};

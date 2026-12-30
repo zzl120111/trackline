@@ -64,14 +64,34 @@
       "routeId": "eb34d8ab963ffd7398ade",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/14/d7/6314d704-ca6f-a463-7fb5-74e8f03991d5/cover_-.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/beautiful-scar-ep/1529855097?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "Beautiful Scar"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/14/d7/6314d704-ca6f-a463-7fb5-74e8f03991d5/cover_-.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Beautiful Scar - EP",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "731c898f5912ce43d928d43e993052492c85d29c60340737e54d33b745d0802e",
+        "pixelSha256": "d0df2879510ec04efce4356aeda801c06cc367a8e21db1c2d6b004e8ddafaf66",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "731c898f5912ce43d928d43e993052492c85d29c60340737e54d33b745d0802e",
+          "verdict": "clear",
+          "reason": "金色线框及人物眉眼、衣服钮扣细节清楚。",
+          "checkedAt": "2026-12-30T16:28:55.845957+00:00"
+        }
       },
       "catalogCount": 4,
-      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1529855097"
+      "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1529855097",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/14/d7/6314d704-ca6f-a463-7fb5-74e8f03991d5/cover_-.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/beautiful-scar-ep/1529855097?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Beautiful Scar"
+        }
+      ]
     },
     {
       "title": "Memories",
@@ -379,25 +399,22 @@
       },
       "routeId": "eebece4b4ffb0a93121cd",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5c/b0/c1/5cb0c1b0-75e4-aba1-a09f-48b9c7cb7c7c/cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/beautiful-sunshine-ep/1583914812?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Beautiful Sunshine",
-        "note": "此既有精确发行暂未发现已核实更清晰的其他平台原图；Apple 同源更大原图实际解码，旧图100×100；封面一致性MAE 5.57，细节差异残差8.82。保留来源，不永久复制。",
-        "sha256": "65c97e63c0510891844cec2ada05e47a6a16033bcf4f7b27e0b30f1aca39a383",
-        "pixelSha256": "0bb843d133489b90755e5ccdbb223d037588ce6a507ef5566c39d39f5ca30d26",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2CkaMF14e5e1g02pqXkdts",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733c1c719313a5d1158991f1e5",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to Beautiful Sunshine - EP by Lee Eun Sang | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "11e30076489fd6faa301f8ea8af8f8469017266c84bc9d107f5fa5e42350c0de",
+        "pixelSha256": "b2d67bba9a40d3c59edd41b17d070fc5e4f53e4cc4cd0f6c4ed48054da37d946",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "65c97e63c0510891844cec2ada05e47a6a16033bcf4f7b27e0b30f1aca39a383",
-          "verdict": "unclear",
-          "reason": "600暖色人物泛白柔焦，细节不足",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
-        },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+          "sha256": "11e30076489fd6faa301f8ea8af8f8469017266c84bc9d107f5fa5e42350c0de",
+          "verdict": "clear",
+          "reason": "人物发丝、衣物卷边和黄色手写标题清楚。",
+          "checkedAt": "2026-12-30T16:16:48.844456+00:00"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1583914812",
@@ -409,6 +426,29 @@
           "w": 100,
           "h": 100,
           "title": "Beautiful Sunshine"
+        }
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5c/b0/c1/5cb0c1b0-75e4-aba1-a09f-48b9c7cb7c7c/cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/beautiful-sunshine-ep/1583914812?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Beautiful Sunshine",
+          "note": "此既有精确发行暂未发现已核实更清晰的其他平台原图；Apple 同源更大原图实际解码，旧图100×100；封面一致性MAE 5.57，细节差异残差8.82。保留来源，不永久复制。",
+          "sha256": "65c97e63c0510891844cec2ada05e47a6a16033bcf4f7b27e0b30f1aca39a383",
+          "pixelSha256": "0bb843d133489b90755e5ccdbb223d037588ce6a507ef5566c39d39f5ca30d26",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "65c97e63c0510891844cec2ada05e47a6a16033bcf4f7b27e0b30f1aca39a383",
+            "verdict": "unclear",
+            "reason": "600暖色人物泛白柔焦，细节不足",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
         }
       ]
     },

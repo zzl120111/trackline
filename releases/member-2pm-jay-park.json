@@ -5662,7 +5662,16 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "CIAO"
+        "title": "CIAO",
+        "sha256": "720ac46793e6dbe7bba51f3917ff36d9d10cc902d08b1bda49d9477ebcfa7400",
+        "pixelSha256": "da6d2fe1cd3b1745274c226c004ab4d1dda7ef9e5b5fe22f98bf39cba810edb2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "720ac46793e6dbe7bba51f3917ff36d9d10cc902d08b1bda49d9477ebcfa7400",
+          "verdict": "clear",
+          "reason": "Deliberate movement effect with crisp primary title and featured-artist print",
+          "checkedAt": "2026-12-30T17:00:27.342021+00:00"
+        }
       },
       "routeId": "edfc9ea4353fadf640460"
     },
@@ -6266,11 +6275,21 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/8b/36/298b363c-270f-ac9a-ce3a-15939c13a34e/190296481574.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
-        "w": 100,
-        "h": 100,
-        "title": "SOMO: FUME"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/8b/36/298b363c-270f-ac9a-ce3a-15939c13a34e/190296481574.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "SOMO: FUME - EP",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "0f4ec0386d93820844f0f89b41254c5f5dd626cf7ce0f178a861a5ebe8c0ea17",
+        "pixelSha256": "ad1b7643a1a197da9899e385d7e65bac0e51f4418eb7e18429e8b0ad2165275e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0f4ec0386d93820844f0f89b41254c5f5dd626cf7ce0f178a861a5ebe8c0ea17",
+          "verdict": "clear",
+          "reason": "黑白拼贴的边框、标题及底部微型版权字清楚。",
+          "checkedAt": "2026-12-30T16:17:24.218013+00:00"
+        }
       },
       "full": false,
       "editionNote": "按已核实同一来源母版的实际参与署名，收录此成员相关曲位；保留原发行曲数与原厂牌／团体署名，不是个人独唱或完整生涯。伴奏只表示同一发行版的曲位。",
@@ -6304,6 +6323,16 @@
             "referenceEditionRouteId": "e089838222ad8a29d06df",
             "referenceTrackRouteId": "t4f3d59f1c4baaf3d9f10"
           }
+        }
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/8b/36/298b363c-270f-ac9a-ce3a-15939c13a34e/190296481574.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/somo-fume-ep/1582171017",
+          "w": 100,
+          "h": 100,
+          "title": "SOMO: FUME"
         }
       ]
     },
@@ -7822,7 +7851,25 @@
         "name": "℗ 2024 freekin, under license to YG PLUS",
         "source": "https://music.apple.com/us/album/ok-with-jay-park-single/1728004194?uo=4"
       },
-      "routeId": "e240dbebbb1677ac6da5f"
+      "routeId": "e240dbebbb1677ac6da5f",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/ok-with-jay-park-single/1728004194?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/36/55/ee/3655eef3-e83c-c692-39d5-b186fddd9934/Marv_Ok_with_Jay_Park.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Ok (with Jay Park) - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "f8d163ed553e4d8ce56d18bdba41b9fa4975cc60458a650c9bb61c578a69675a",
+        "pixelSha256": "ad772e432735c2dc646fb00ca3ff3c55c8f3443715642a51b9f67776ef8477df",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f8d163ed553e4d8ce56d18bdba41b9fa4975cc60458a650c9bb61c578a69675a",
+          "verdict": "clear",
+          "reason": "窗面水珠边缘与反光清晰，背景失焦是图像设计。",
+          "checkedAt": "2026-12-30T16:10:23.552107+00:00"
+        }
+      }
     },
     {
       "title": "Give Me the Night (feat. Jay Park)",
@@ -7906,7 +7953,25 @@
         "name": "℗ 2024 MORE VISION,under license to Kakao Entertainment",
         "source": "https://music.apple.com/us/album/jay-park-season-1-single/1742508978?uo=4"
       },
-      "routeId": "e88eabb97ea8c9624444d"
+      "routeId": "e88eabb97ea8c9624444d",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/jay-park-season-1-single/1742508978?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/48/d1/d948d172-f94e-8a87-327d-e106988ac6be/cover_KM0019788_1.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Jay Park Season 1 - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "7cc7cfbf211f7ca8f9d3a7a64aa8a79d9ad013e8a4f308fa9921c00277625aa3",
+        "pixelSha256": "9db66863b711ca52f2db19d8be71dbccc808aef5aeb83bff164de2556a596c58",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "7cc7cfbf211f7ca8f9d3a7a64aa8a79d9ad013e8a4f308fa9921c00277625aa3",
+          "verdict": "clear",
+          "reason": "黑白故意颗粒设计，发丝、眼部及手写标题仍可分辨。",
+          "checkedAt": "2026-12-30T16:10:23.584419+00:00"
+        }
+      }
     },
     {
       "title": "Jay Park Season 2",
@@ -9785,7 +9850,16 @@
         "w": 640,
         "h": 640,
         "note": "同一发行ID、正式题名、官方原图实际解码；浏览器展示引用。",
-        "title": "C.R.E.A.M. (Call of Duty: Modern Warfare 4 Remix)"
+        "title": "C.R.E.A.M. (Call of Duty: Modern Warfare 4 Remix)",
+        "sha256": "5b153723d864a5f0abe224e4987cdcb2cb63e1acec8643fa73162b5b585e9113",
+        "pixelSha256": "a83e036945d871e2884b5ba2073a9e85a199d5a10fc3180dfcbe41d11f3d52f2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "5b153723d864a5f0abe224e4987cdcb2cb63e1acec8643fa73162b5b585e9113",
+          "verdict": "clear",
+          "reason": "Deliberate face motion effect; helmet stitching, garment texture and title print intact",
+          "checkedAt": "2026-12-30T16:58:08.374754+00:00"
+        }
       }
     },
     {

@@ -28,24 +28,22 @@
       "editionNote": "原发行标题及厂牌发布明确该成员独唱或合作演唱，保留平台Golden Child署名和原序号；非个人完整专辑。",
       "routeId": "e936a2e8765d83ee8dadb",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e3/e7/bc/e3e7bc0b-71f7-095a-98c1-f09942192678/cover_-_golden_child.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/golden-child-1st-album-re-boot/1488300042?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Golden Child 1st Album [Re-boot]",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
-        "sha256": "b8d4c1c8d126984faefe31def7606f8a8e35d0d8e417599f334efab7b727fc4e",
-        "pixelSha256": "219121254dd262271d4ffbd3ba4a891f7f940e257cc958fd6901bfde3ea24093",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/49kEUhR606Qzbq585LqKUJ",
+        "url": "https://i.scdn.co/image/ab67616d0000b273542942878d1c4864f435d513",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to Golden Child 1st Album [Re-boot] - Album by Golden Child | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "c57921e607281f4121475cdd78badbb312aa923585a3915efcd20c8b9b1ff1c4",
+        "pixelSha256": "bc1f42a9c644b019c23f573213bf7384e4c2be12961f0dfcb4f28f42e0d42c0a",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
-          "sha256": "b8d4c1c8d126984faefe31def7606f8a8e35d0d8e417599f334efab7b727fc4e",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
+          "sha256": "c57921e607281f4121475cdd78badbb312aa923585a3915efcd20c8b9b1ff1c4",
+          "verdict": "clear",
+          "reason": "成员轮廓、建筑格栅及白色立体标题清楚。",
+          "checkedAt": "2026-12-30T16:18:39.309076+00:00"
+        }
       },
       "catalogCount": 12,
       "catalogCountSource": "https://music.apple.com/us/album/golden-child-1st-album-re-boot/1488300042?uo=4",
@@ -55,7 +53,29 @@
         "title": "Golden Child 1st Album [Re-boot]",
         "catalogCount": 12,
         "source": "https://music.apple.com/us/album/1488300042"
-      }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e3/e7/bc/e3e7bc0b-71f7-095a-98c1-f09942192678/cover_-_golden_child.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/golden-child-1st-album-re-boot/1488300042?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Golden Child 1st Album [Re-boot]",
+          "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+          "sha256": "b8d4c1c8d126984faefe31def7606f8a8e35d0d8e417599f334efab7b727fc4e",
+          "pixelSha256": "219121254dd262271d4ffbd3ba4a891f7f940e257cc958fd6901bfde3ea24093",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+            "sha256": "b8d4c1c8d126984faefe31def7606f8a8e35d0d8e417599f334efab7b727fc4e",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "Golden Child 1st Album Repackage - Without You",

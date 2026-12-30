@@ -48,6 +48,7 @@ function profileProjection(db,profileId,html,aux){
  return {
   ...(Object.keys(profileData).length>1?{profileData}:{}),
   artists:Object.hasOwn(db.artists,profileId)?{[profileId]:db.artists[profileId]}:{},
+  ...(()=>{const r=db.artists[profileId]||{},p={};for(const photo of [r.photo,...(r.photos||[])])if(photo&&Object.hasOwn(db.photoArchiveProofs||{},photo.localSha256??photo.repoDisplay?.sha256))p[photo.localSha256??photo.repoDisplay.sha256]=db.photoArchiveProofs[photo.localSha256??photo.repoDisplay.sha256];return Object.keys(p).length?{photoArchiveProofs:p}:{}})(),
   entities:db.entities, // retain entire small entity map, including shared aliases
   releases:db.releases.filter(row=>Array.isArray(row)&&keys.has(row[0]))
  };

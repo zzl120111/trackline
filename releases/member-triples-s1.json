@@ -84,31 +84,51 @@
         "catalogCount": 1
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/b5/8b/34b58b8d-fcf8-0694-1972-3f64ff11aeee/ticket.imqhsvvi.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/6839515243",
-        "w": 600,
-        "h": 600,
-        "title": "Dream Drip - Single",
-        "note": "精确发行ID对应原图实际解码；保留来源引用。",
-        "sha256": "088c4ae3cff6b7e9fc41bac5eebb44855ee48607fca296f3e793e4eae19a6324",
-        "pixelSha256": "20930eff118d099fc69e83caa521c378428872fb3b04cefd64cf93d16331512e",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4ySCz3joC4845l86mEBkDI",
+        "url": "https://i.scdn.co/image/ab67616d0000b273cd8e0339711b8945ba4e3d64",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to Aura <Dream Drip> - Single by tripleS | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "5dd94e75bfbee226585c2d389f797ee073fd0ef06bea004fea0f787aed020137",
+        "pixelSha256": "b7a551e6204368bf0d21dbd158bdf99f1da5a5e671c6f497e37a0ceea3372d1b",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "头发衣物边缘明显软化",
-          "sha256": "088c4ae3cff6b7e9fc41bac5eebb44855ee48607fca296f3e793e4eae19a6324",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
+          "sha256": "5dd94e75bfbee226585c2d389f797ee073fd0ef06bea004fea0f787aed020137",
+          "verdict": "clear",
+          "reason": "四人眼眉、发丝及针织服饰细节清楚，白边花纹为设计。",
+          "checkedAt": "2026-12-30T16:28:33.254908+00:00"
+        }
       },
       "previousEditionSource": "https://music.apple.com/us/album/dream-drip-single/6839515243",
       "sourceAliasEvidence": {
         "originalSource": "https://music.apple.com/us/album/dream-drip-single/6839515243",
         "canonicalSource": "https://music.apple.com/us/album/dream-drip-single/6839515243?uo=4",
         "note": "同平台同地区发行ID、发行题名、精确日期、完整曲数和原参与曲位直接歌曲ID一致；统一URL差异，保留原始出处。"
-      }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/b5/8b/34b58b8d-fcf8-0694-1972-3f64ff11aeee/ticket.imqhsvvi.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/6839515243",
+          "w": 600,
+          "h": 600,
+          "title": "Dream Drip - Single",
+          "note": "精确发行ID对应原图实际解码；保留来源引用。",
+          "sha256": "088c4ae3cff6b7e9fc41bac5eebb44855ee48607fca296f3e793e4eae19a6324",
+          "pixelSha256": "20930eff118d099fc69e83caa521c378428872fb3b04cefd64cf93d16331512e",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "头发衣物边缘明显软化",
+            "sha256": "088c4ae3cff6b7e9fc41bac5eebb44855ee48607fca296f3e793e4eae19a6324",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "QUEENDOM PUZZLE ALL-ROUNDER BATTLE 2",

@@ -24,24 +24,22 @@
       "participantSource": "https://www.flymusicent.com/roda-1?lang=en",
       "routeId": "eb203e6ebfef8c419043c",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/ae/36/c4ae36e4-415d-5295-1f56-862fb49746fe/8809717496692.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/aquatape-single/1525333110?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Aquatape - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
-        "sha256": "891778f8fb754c6024207d210671091f1c8b8adb8ebdbf649a8a4030b7a8d70a",
-        "pixelSha256": "1da3a6ca48a8bec14e5ddd5f1ac565d58b31550d25ebfdaa97ffa704d5546752",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2A9gHbPotEbAAMJUCKZjkE",
+        "url": "https://i.scdn.co/image/ab67616d0000b27397e307f78cd936b224c3f5a1",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to AQUATAPE - Single by M.O.N.T | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "a94a0e8033488ef4296e39f2195dd83fdcc12e197dc6fa9e88b167e02f88fc2c",
+        "pixelSha256": "c007d5ca0db69092b8d5774d3c75bbfd600732180017ee4b35a7f44b4a3dc20b",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
-          "sha256": "891778f8fb754c6024207d210671091f1c8b8adb8ebdbf649a8a4030b7a8d70a",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
+          "sha256": "a94a0e8033488ef4296e39f2195dd83fdcc12e197dc6fa9e88b167e02f88fc2c",
+          "verdict": "clear",
+          "reason": "水纹、泡泡、贴纸标题和人像发丝清楚。",
+          "checkedAt": "2026-12-30T16:18:39.333638+00:00"
+        }
       },
       "fullEditionLink": {
         "artist": "mont",
@@ -49,7 +47,29 @@
         "title": "Aquatape - Single",
         "source": "https://music.apple.com/us/album/aquatape-single/1525333110?uo=4",
         "catalogCount": 2
-      }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/ae/36/c4ae36e4-415d-5295-1f56-862fb49746fe/8809717496692.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/aquatape-single/1525333110?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Aquatape - Single",
+          "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+          "sha256": "891778f8fb754c6024207d210671091f1c8b8adb8ebdbf649a8a4030b7a8d70a",
+          "pixelSha256": "1da3a6ca48a8bec14e5ddd5f1ac565d58b31550d25ebfdaa97ffa704d5546752",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+            "sha256": "891778f8fb754c6024207d210671091f1c8b8adb8ebdbf649a8a4030b7a8d70a",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "Listen Up! - EP",

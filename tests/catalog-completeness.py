@@ -60,6 +60,7 @@ with tempfile.TemporaryDirectory() as tmp:
 from catalog_completeness import native_photo_proven
 native={'sourceSha256':'a'*64,'localSha256':'a'*64,'w':800,'h':900,'localW':800,'localH':900}
 assert native_photo_proven(native)
+assert not native_photo_proven(dict(native,personalContext=True))
 assert not native_photo_proven(dict(native,sourceSha256=None))
 assert not native_photo_proven(dict(native,w=1600,h=1800))
 assert not native_photo_proven(dict(native,localSha256='b'*64))

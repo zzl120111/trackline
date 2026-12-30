@@ -23,4 +23,4 @@ function build(root){
  console.log('Genre shards: '+shards.size+'; '+Object.keys(db.tracks).length+' track and '+Object.keys(db.songs).length+' song mappings');
  return shards;
 }
-module.exports={build};
+module.exports={build,expandAppleGenreNote};

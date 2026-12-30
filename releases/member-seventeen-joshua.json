@@ -366,21 +366,41 @@
       ],
       "cover": {
         "provider": "Spotify",
-        "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02903d2a67b68319065904e5f5",
         "source": "https://open.spotify.com/album/4MHZnwMTrnhgoSJKe1KSqP",
-        "title": "Dirty Dancing (Dem Jointz Remix)",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify官方oEmbed原始缩略图URL，已解码；未证更大图时保留，引用。",
-        "sha256": "dffcb4d0116512bdf77d8776ec8a74cef24a7a6c9c231ac42baf0d0349f7f3bf",
+        "url": "https://i.scdn.co/image/ab67616d0000b273903d2a67b68319065904e5f5",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to Dirty Dancing (Dem Jointz Remix) - Single by New Kids On The Block | Spotify",
+        "note": "Spotify官网同一明确专辑ID、READY全曲数及既存精确曲目ID和顺序一致，引用独立官方原封面。部分参与视图仅对应已有曲位，不改变参与范围。",
+        "sha256": "24bcf3142400510db6c87e2788a0040509f8fd9f7ba638929ebc2f6c92a635a3",
+        "pixelSha256": "c0d0a0ac930b051cffc3186b799988ab7a9f0cb4aab6f8bf03d282e4cc09f67e",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unknown",
-          "reason": "仅核官方300px oEmbed缩略图；原版大图未证，不计真实清晰。",
-          "sha256": "dffcb4d0116512bdf77d8776ec8a74cef24a7a6c9c231ac42baf0d0349f7f3bf",
-          "checkedAt": "2026-12-29"
+          "sha256": "24bcf3142400510db6c87e2788a0040509f8fd9f7ba638929ebc2f6c92a635a3",
+          "verdict": "clear",
+          "reason": "五人黑白人像眉眼与标题边缘清晰。",
+          "checkedAt": "2026-12-30T16:13:57.424022+00:00"
         }
-      }
+      },
+      "coverHistory": [
+        {
+          "provider": "Spotify",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02903d2a67b68319065904e5f5",
+          "source": "https://open.spotify.com/album/4MHZnwMTrnhgoSJKe1KSqP",
+          "title": "Dirty Dancing (Dem Jointz Remix)",
+          "w": 300,
+          "h": 300,
+          "method": "Spotify官方oEmbed原始缩略图URL，已解码；未证更大图时保留，引用。",
+          "sha256": "dffcb4d0116512bdf77d8776ec8a74cef24a7a6c9c231ac42baf0d0349f7f3bf",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unknown",
+            "reason": "仅核官方300px oEmbed缩略图；原版大图未证，不计真实清晰。",
+            "sha256": "dffcb4d0116512bdf77d8776ec8a74cef24a7a6c9c231ac42baf0d0349f7f3bf",
+            "checkedAt": "2026-12-29"
+          }
+        }
+      ]
     }
   ],
   "routeHistory": []

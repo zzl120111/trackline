@@ -848,13 +848,33 @@
       "routeId": "e4cc7eaebef7222464317",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/9a/61/d39a61b0-e063-0da7-6b9c-4d1984de2a0a/8721416286773.png/100x100bb.jpg",
-        "title": "MINE",
         "source": "https://music.apple.com/us/album/1840622727",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/9a/61/d39a61b0-e063-0da7-6b9c-4d1984de2a0a/8721416286773.png/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "MINE",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "a17824dc64371a17fcd736c7af9430ee3ba14cdb707c640e3342acd729709b2c",
+        "pixelSha256": "84696bb0354cde5bd77c79aafd3241267b0176daee5f041ce42626e4d87aee15",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "a17824dc64371a17fcd736c7af9430ee3ba14cdb707c640e3342acd729709b2c",
+          "verdict": "clear",
+          "reason": "海浪纹理、悬吊人物轮廓及白色标题清楚。",
+          "checkedAt": "2026-12-30T16:18:29.017611+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/9a/61/d39a61b0-e063-0da7-6b9c-4d1984de2a0a/8721416286773.png/100x100bb.jpg",
+          "title": "MINE",
+          "source": "https://music.apple.com/us/album/1840622727",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "若明天是一个好天气",

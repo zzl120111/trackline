@@ -977,14 +977,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/01/f8/a8/01f8a8d3-21a6-2460-2501-1ee1b7d6021b/8809669795300.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/1470189840",
-        "title": "이런 사람 아닌데",
-        "w": 100,
-        "h": 100,
-        "method": "原始图片解码核实，非截图；仅浏览器临时缓存。"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/01/f8/a8/01f8a8d3-21a6-2460-2501-1ee1b7d6021b/8809669795300.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "이런 사람 아닌데 - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "6bc807bd4ed8e89dd9c1d8b2b8a034e54ab8f5bba5e2291eac7cdcc2878bfbab",
+        "pixelSha256": "a0b85208a91b83accb3446390d3b3531d897815eb23e0e1cf0a4e0ac641ac9df",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "6bc807bd4ed8e89dd9c1d8b2b8a034e54ab8f5bba5e2291eac7cdcc2878bfbab",
+          "verdict": "clear",
+          "reason": "Paper, tape, pink drawn hearts and subject details intact",
+          "checkedAt": "2026-12-30T16:50:42.995761+00:00"
+        }
       },
-      "routeId": "e7b938d4e220b9155728e"
+      "routeId": "e7b938d4e220b9155728e",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/01/f8/a8/01f8a8d3-21a6-2460-2501-1ee1b7d6021b/8809669795300.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1470189840",
+          "title": "이런 사람 아닌데",
+          "w": 100,
+          "h": 100,
+          "method": "原始图片解码核实，非截图；仅浏览器临时缓存。"
+        }
+      ]
     },
     {
       "title": "Can I",

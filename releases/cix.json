@@ -1719,7 +1719,16 @@
         "w": 640,
         "h": 640,
         "title": "Pinky Swear",
-        "note": "同发行Spotify官方页面OG原图，页面标题、年份、曲数及稳定album ID已核，实际解码尺寸核验；浏览器展示引用。"
+        "note": "同发行Spotify官方页面OG原图，页面标题、年份、曲数及稳定album ID已核，实际解码尺寸核验；浏览器展示引用。",
+        "sha256": "22ed443e0750810b2343e53a2f2fbed161ea53c5e308d16983b4a53a886f7532",
+        "pixelSha256": "3f30267e82dcc6884eb5cc409aa5bb948c9eaa5551bcc68cc1b87fd0fbbd4f33",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "22ed443e0750810b2343e53a2f2fbed161ea53c5e308d16983b4a53a886f7532",
+          "verdict": "clear",
+          "reason": "Portraits, print and product microtext distinctly resolved",
+          "checkedAt": "2026-12-30T16:58:43.495670+00:00"
+        }
       }
     },
     {
@@ -1960,7 +1969,25 @@
           "note": "官方发布说明2021-04-01 00:00 JST，仅元数据，不获取影像或音乐"
         }
       ],
-      "routeId": "e44382030ae6cd0cc55ef"
+      "routeId": "e44382030ae6cd0cc55ef",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/6lEwwlWUEi8g2u1VbOCvOf",
+        "url": "https://i.scdn.co/image/ab67616d0000b273810cfce40bde587202be1c06",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to All For You - Single by CIX | Spotify",
+        "note": "Spotify官网同一明确专辑ID、READY全曲数及既存精确曲目ID和顺序一致，引用独立官方原封面。部分参与视图仅对应已有曲位，不改变参与范围。",
+        "sha256": "1cf9890e08328db64fa5aaf3e4351fbb1bf36ee7995d74ea2fa339363dbd0cfa",
+        "pixelSha256": "48b4271e767ff0fc2a86ddf49d3ce6306906fc7fde065f8dbdc6a4405e44aa4b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1cf9890e08328db64fa5aaf3e4351fbb1bf36ee7995d74ea2fa339363dbd0cfa",
+          "verdict": "clear",
+          "reason": "日版团体封面标题、家具轮廓和人物服饰细节清楚。",
+          "checkedAt": "2026-12-30T16:09:50.592515+00:00"
+        }
+      }
     },
     {
       "title": "Revival（日本初回限定盘 CD+DVD）",

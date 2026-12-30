@@ -73,26 +73,46 @@
         "source": "https://music.apple.com/us/album/twenty-ep/1694698962?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/7b/1c/247b1cd8-f44d-1a40-7f59-5efa034a0af9/cover_KM0017771_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/twenty-ep/1694698962?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Twenty - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "7f489fd30abfb13a2bc9f217ee54aaf6ccb31035fa4c1e01266f693076f441fa",
-        "pixelSha256": "b65d2840fcbee548cca77f474102685506269f4ce89bf8a89a4e120998ed4584",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0oJZPtZU2ZsUu3IrpO2QGq",
+        "url": "https://i.scdn.co/image/ab67616d0000b27384cf8e04f1281410491f0454",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to Twenty (Prod. Jung Key) - Single by SWAN | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "ac6fa66012aa940f5a25b9b97b766ccdbe61bf718321b96bbad2b6c6d1130ad5",
+        "pixelSha256": "d317571cf96ce89ce67208071a7cdd281a5c0f09284082e1ef73d7a6781b924c",
         "clarityReview": {
           "method": "visual-original",
+          "sha256": "ac6fa66012aa940f5a25b9b97b766ccdbe61bf718321b96bbad2b6c6d1130ad5",
+          "verdict": "clear",
+          "reason": "人物花饰、花束和手写光线字边缘清楚。",
+          "checkedAt": "2026-12-30T16:16:48.842934+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/7b/1c/247b1cd8-f44d-1a40-7f59-5efa034a0af9/cover_KM0017771_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/twenty-ep/1694698962?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Twenty - EP",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
           "sha256": "7f489fd30abfb13a2bc9f217ee54aaf6ccb31035fa4c1e01266f693076f441fa",
-          "verdict": "unclear",
-          "reason": "600粉白人像刻意柔焦且面部像素细节不足",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
-        },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
-      }
+          "pixelSha256": "b65d2840fcbee548cca77f474102685506269f4ce89bf8a89a4e120998ed4584",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "7f489fd30abfb13a2bc9f217ee54aaf6ccb31035fa4c1e01266f693076f441fa",
+            "verdict": "unclear",
+            "reason": "600粉白人像刻意柔焦且面部像素细节不足",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        }
+      ]
     },
     {
       "title": "학교 2021 OST Part.6",

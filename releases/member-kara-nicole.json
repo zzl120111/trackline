@@ -690,13 +690,33 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a3/5d/83/a35d83c5-7ed4-ddaf-f332-a4ff3686d06c/VEATP-34718.jpg/100x100bb.jpg",
-        "title": "Something Special",
         "source": "https://music.apple.com/us/album/1297264883",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
-      }
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a3/5d/83/a35d83c5-7ed4-ddaf-f332-a4ff3686d06c/VEATP-34718.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Something Special - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "4f8a141833f3ba81cf6e06bd36b6f3d8174b2789175616d65949db13b5a765bd",
+        "pixelSha256": "c9236961fdde7c369eb5965709943b356b791320a589f3e244a607349db5fd44",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "4f8a141833f3ba81cf6e06bd36b6f3d8174b2789175616d65949db13b5a765bd",
+          "verdict": "clear",
+          "reason": "Hair strands, eye, metallic title resolved",
+          "checkedAt": "2026-12-30T16:44:32.567617+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a3/5d/83/a35d83c5-7ed4-ddaf-f332-a4ff3686d06c/VEATP-34718.jpg/100x100bb.jpg",
+          "title": "Something Special",
+          "source": "https://music.apple.com/us/album/1297264883",
+          "w": 100,
+          "h": 100,
+          "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        }
+      ]
     },
     {
       "title": "Champions (feat. Tom&Jame)",

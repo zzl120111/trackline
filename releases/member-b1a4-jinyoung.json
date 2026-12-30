@@ -173,25 +173,45 @@
       "editionNote": "同一艺人ID及同一版次曲位核对；含合作/合辑时仅有本人明确署名的音轨。",
       "routeId": "e97904b548bd6f964a225",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/db/c1/c7dbc108-bc1e-ba8f-0f84-e50458556699/191953421445.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/you-are-the-apple-of-my-eye-from-you-are-the-apple/1796792917?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "You Are the Apple of My Eye (From \"You Are the Apple of My Eye\" [Original Television Soundtrack], Pt.2) - Single",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
-        "sha256": "90538a7f5be3787aeb9e49cf2e3804590d62491c91d5e412776c2f5bf7caaaa8",
-        "pixelSha256": "b58c7b8fc0a3d67ff7c2ffe4bec35efbd837bf084fe60940332d2aee86d03d9a",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0QVjQYG5cMiQ0r7LH1E6sm",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e6ce4181358a0c7f77fb9758",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to You Are the Apple of My Eye (From \"You Are the Apple of My Eye\" [Original Television Soundtrack], Pt.2) - Single by Jinyoung | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "125c70097a178ca8345423fcec9e85fded0b35831e34af62a390ebde44181963",
+        "pixelSha256": "dfcbd28bd33dd32309ea96b275e41cf1e6bee3ec6f9c27fb9ebe011f94a431d7",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "原像素人物与衣物边缘软化",
+          "sha256": "125c70097a178ca8345423fcec9e85fded0b35831e34af62a390ebde44181963",
+          "verdict": "clear",
+          "reason": "两名人像发丝、制服边缘及白色韩文标题清楚。",
+          "checkedAt": "2026-12-30T16:28:44.648210+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/db/c1/c7dbc108-bc1e-ba8f-0f84-e50458556699/191953421445.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/you-are-the-apple-of-my-eye-from-you-are-the-apple/1796792917?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "You Are the Apple of My Eye (From \"You Are the Apple of My Eye\" [Original Television Soundtrack], Pt.2) - Single",
+          "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
           "sha256": "90538a7f5be3787aeb9e49cf2e3804590d62491c91d5e412776c2f5bf7caaaa8",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
-      }
+          "pixelSha256": "b58c7b8fc0a3d67ff7c2ffe4bec35efbd837bf084fe60940332d2aee86d03d9a",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "原像素人物与衣物边缘软化",
+            "sha256": "90538a7f5be3787aeb9e49cf2e3804590d62491c91d5e412776c2f5bf7caaaa8",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "A Kiss at Tiffany's (Original Soundtrack), Pt. 2 - Single",

@@ -1148,26 +1148,46 @@
       ],
       "routeId": "e192aff950261486bc736",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/e3/ae/11e3ae8f-c1ec-124b-80a1-df5f26d9b276/057914020228.png/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/timeless-ep/1852396580?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Timeless - EP",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "4f389a01e0241937e0b0fb9cac9caa67554c5eeaa7e2b4fdc4ef32e6c6c28218",
-        "pixelSha256": "46eb74bf74e372cba53534396d465f79e584cd40bfced1f5458578659414ba8e",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4WHoYgRogYNJpCBoOddvuv",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f4942bc35abcd8e1e341bd47",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to Timeless - EP by John-Hoon | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "f11882cf49e5a2def6d23e9c81f533b6eb0af26cfddf4ca0906aa9c15838fc90",
+        "pixelSha256": "82d11c649df2924d48eba4471fca6ba17768b769f4c16f74fbbed1c14fd4101d",
         "clarityReview": {
           "method": "visual-original",
+          "sha256": "f11882cf49e5a2def6d23e9c81f533b6eb0af26cfddf4ca0906aa9c15838fc90",
+          "verdict": "clear",
+          "reason": "黑白人像发丝、衣物细褶与轮廓清晰。",
+          "checkedAt": "2026-12-30T16:28:22.268852+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/e3/ae/11e3ae8f-c1ec-124b-80a1-df5f26d9b276/057914020228.png/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/timeless-ep/1852396580?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Timeless - EP",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
           "sha256": "4f389a01e0241937e0b0fb9cac9caa67554c5eeaa7e2b4fdc4ef32e6c6c28218",
-          "verdict": "unclear",
-          "reason": "600黑白人像发丝和衣料边缘模糊",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
-        },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
-      }
+          "pixelSha256": "46eb74bf74e372cba53534396d465f79e584cd40bfced1f5458578659414ba8e",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "4f389a01e0241937e0b0fb9cac9caa67554c5eeaa7e2b4fdc4ef32e6c6c28218",
+            "verdict": "unclear",
+            "reason": "600黑白人像发丝和衣料边缘模糊",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        }
+      ]
     },
     {
       "title": "僕は君を愛してる - EP",

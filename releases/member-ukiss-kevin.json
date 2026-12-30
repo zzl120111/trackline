@@ -342,12 +342,21 @@
       "catalogCountSource": "https://music.apple.com/us/album/u-kiss-solo-unit-album/1208435416?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/df/06/7f/df067f8c-6cba-37ec-abb5-f7b3219528d4/ANTCD-21632.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/u-kiss-solo-unit-album/1208435416?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "U-KISS solo&unit ALBUM",
-        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
+        "source": "https://music.apple.com/us/album/u-kiss-solo-unit-album/1208435416",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/df/06/7f/df067f8c-6cba-37ec-abb5-f7b3219528d4/ANTCD-21632.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "U-KISS Solo & Unit Album",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "f5ffdb26631f4779b652174b9ebf926c343d85ac7503084b80ed22daaa1a2778",
+        "pixelSha256": "275d27e9cadb025410c18f497479c085b4e0ec8a220aff7c599ad582f0b60b00",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "f5ffdb26631f4779b652174b9ebf926c343d85ac7503084b80ed22daaa1a2778",
+          "verdict": "clear",
+          "reason": "Suit seams and typography crisp",
+          "checkedAt": "2026-12-30T16:48:46.731717+00:00"
+        }
       },
       "rights": {
         "name": "℗ 2017 AVEX MUSIC CREATIVE INC.",
@@ -391,6 +400,17 @@
           "w": 100,
           "h": 100,
           "title": "U-KISS solo&unit ALBUM"
+        }
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/df/06/7f/df067f8c-6cba-37ec-abb5-f7b3219528d4/ANTCD-21632.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/u-kiss-solo-unit-album/1208435416?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "U-KISS solo&unit ALBUM",
+          "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
         }
       ]
     },

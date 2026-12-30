@@ -77,7 +77,25 @@
       ],
       "routeId": "ec770ef07e3023c9e4d8d",
       "catalogCount": 5,
-      "catalogCountSource": "https://www.yhent.co.kr/album/smiley/"
+      "catalogCountSource": "https://www.yhent.co.kr/album/smiley/",
+      "cover": {
+        "provider": "YH Entertainment",
+        "source": "https://www.yhent.co.kr/album/smiley/",
+        "url": "https://www.yhent.co.kr/wp-content/uploads/2025/12/YENA-SMiLEY.jpg",
+        "w": 1800,
+        "h": 1800,
+        "title": "ˣ‿ˣ (SMiLEY)",
+        "note": "对应发行原官方厂牌页面主封面，完整曲数及每个曲位顺序与既存发行精确一致。仅引用官网真实原图，不把宣传照或MV缩略图当封面。",
+        "sha256": "0d22e358a47936b0f8cc58cc98b5cde423d52aadf083bbca329873006e922844",
+        "pixelSha256": "fb3fc645d90f35ecaf2d639292bb0dbd4dbf30d5e1bb37c94988b0f7f300b221",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "0d22e358a47936b0f8cc58cc98b5cde423d52aadf083bbca329873006e922844",
+          "verdict": "clear",
+          "reason": "官方1800px YENA封面人物发丝、蝴蝶结及黄色文字边缘清楚。",
+          "checkedAt": "2026-12-30T16:22:54.464858+00:00"
+        }
+      }
     },
     {
       "title": "SMARTPHONE",
@@ -196,7 +214,25 @@
       ],
       "routeId": "eb87aa2ff24b4f9130157",
       "catalogCount": 3,
-      "catalogCountSource": "https://www.yhent.co.kr/album/love-war/"
+      "catalogCountSource": "https://www.yhent.co.kr/album/love-war/",
+      "cover": {
+        "provider": "YH Entertainment",
+        "source": "https://www.yhent.co.kr/album/love-war/",
+        "url": "https://www.yhent.co.kr/wp-content/uploads/2025/12/YENA-Love-War.jpg",
+        "w": 1800,
+        "h": 1800,
+        "title": "Love War",
+        "note": "对应发行原官方厂牌页面主封面，完整曲数及每个曲位顺序与既存发行精确一致。仅引用官网真实原图，不把宣传照或MV缩略图当封面。",
+        "sha256": "45636f0920b0d7025b0fe832b783a4b546f258b79336a6f236204887633d79ba",
+        "pixelSha256": "fd334e4f8a882dcaba7ae580ebe0b472eb0f40224f87fe940dc2848f6913fca1",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "45636f0920b0d7025b0fe832b783a4b546f258b79336a6f236204887633d79ba",
+          "verdict": "clear",
+          "reason": "官方1800px深色摄影原封面，紫色粗字、小饰件和人物衣物细节清楚，低曝光为设计。",
+          "checkedAt": "2026-12-30T16:22:54.472150+00:00"
+        }
+      }
     },
     {
       "title": "HATE XX",
@@ -588,15 +624,35 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/77/12/3c/77123ccd-0e15-2388-ff7f-d456f57b56a4/888272093742_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/smiley-ep/1605083051",
-        "w": 100,
-        "h": 100,
-        "title": "SMiLEY"
+        "source": "https://music.apple.com/us/album/smiley-ep/1605083051?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/77/12/3c/77123ccd-0e15-2388-ff7f-d456f57b56a4/888272093742_Cover.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "SMiLEY - EP",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "cd5e88e0b1e228f404762a948cb886d8f996f986d2686b7b1d40f7109281fc38",
+        "pixelSha256": "1eeba474a2cabcd3dbc1b3093f756f9421c197018c4164d30fea7030c18043b4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cd5e88e0b1e228f404762a948cb886d8f996f986d2686b7b1d40f7109281fc38",
+          "verdict": "clear",
+          "reason": "与厂牌原封面相同实际图案，人物细节清楚；不计独立艺术版本，择更高清官方源。",
+          "checkedAt": "2026-12-30T16:30:08.033555+00:00"
+        }
       },
       "routeId": "e5cd59e9e9aebbdd4bc15",
       "catalogCount": 5,
-      "catalogCountSource": "https://music.apple.com/us/album/smiley-ep/1605083051?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/smiley-ep/1605083051?uo=4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/77/12/3c/77123ccd-0e15-2388-ff7f-d456f57b56a4/888272093742_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/smiley-ep/1605083051",
+          "w": 100,
+          "h": 100,
+          "title": "SMiLEY"
+        }
+      ]
     },
     {
       "title": "STAR! (feat. Hatsune Miku)",
@@ -1086,15 +1142,35 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/50/b0/8a50b049-dc53-ad92-15fa-29deb1d4139f/VICL-37817.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/mirror-mirror-star-feat-hatsune-miku-single/6772866175",
-        "w": 100,
-        "h": 100,
-        "title": "Mirror Mirror / STAR! (feat. Hatsune Miku)"
+        "source": "https://music.apple.com/us/album/mirror-mirror-star-feat-hatsune-miku-single/6772866175?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/50/b0/8a50b049-dc53-ad92-15fa-29deb1d4139f/VICL-37817.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "Mirror Mirror / STAR! (feat. Hatsune Miku) - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "cb17da96fa88c386537603c66aeb19bdd7dbe3306cb325be4163a32969ac7833",
+        "pixelSha256": "e3c5ef3195d2fce87e759cdc0a11cecdc273ed1b45f4d86979d80c51cd22efc2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cb17da96fa88c386537603c66aeb19bdd7dbe3306cb325be4163a32969ac7833",
+          "verdict": "clear",
+          "reason": "Eyes, hair and intentional pixel-art text sharp",
+          "checkedAt": "2026-12-30T16:45:16.232741+00:00"
+        }
       },
       "routeId": "ed064d8b86d0f56541f70",
       "catalogCount": 3,
-      "catalogCountSource": "https://music.apple.com/us/album/mirror-mirror-star-feat-hatsune-miku-single/6772866175?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/mirror-mirror-star-feat-hatsune-miku-single/6772866175?uo=4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/50/b0/8a50b049-dc53-ad92-15fa-29deb1d4139f/VICL-37817.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/mirror-mirror-star-feat-hatsune-miku-single/6772866175",
+          "w": 100,
+          "h": 100,
+          "title": "Mirror Mirror / STAR! (feat. Hatsune Miku)"
+        }
+      ]
     },
     {
       "title": "Catch Catch (Sped Up)",

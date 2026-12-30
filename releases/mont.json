@@ -266,13 +266,33 @@
       "routeId": "e94b1b3f4569d38f9410e",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/a1/f7/9aa1f7ad-5964-e622-cbb5-fedd185dd6df/8809717516369.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/burgundy-tape-single/1529217547?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/a1/f7/9aa1f7ad-5964-e622-cbb5-fedd185dd6df/8809717516369.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
         "title": "Burgundy TAPE - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "1b3981d4daf599428d938584b8cf72aabd23c51af9ab23ad80234497550b3dc1",
+        "pixelSha256": "4afcef5a8d29f3497deac828899128e2d118c498860a3400c853681a383d0136",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1b3981d4daf599428d938584b8cf72aabd23c51af9ab23ad80234497550b3dc1",
+          "verdict": "clear",
+          "reason": "Hair, plaid suits, curtains and lettering clearly defined",
+          "checkedAt": "2026-12-30T16:55:59.334876+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/a1/f7/9aa1f7ad-5964-e622-cbb5-fedd185dd6df/8809717516369.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/burgundy-tape-single/1529217547?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Burgundy TAPE - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "Aquatape - Single",
@@ -308,25 +328,45 @@
       ],
       "routeId": "e730ec2af60360fef69ce",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/ae/36/c4ae36e4-415d-5295-1f56-862fb49746fe/8809717496692.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/aquatape-single/1525333110?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Aquatape - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
-        "sha256": "891778f8fb754c6024207d210671091f1c8b8adb8ebdbf649a8a4030b7a8d70a",
-        "pixelSha256": "1da3a6ca48a8bec14e5ddd5f1ac565d58b31550d25ebfdaa97ffa704d5546752",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2A9gHbPotEbAAMJUCKZjkE",
+        "url": "https://i.scdn.co/image/ab67616d0000b27397e307f78cd936b224c3f5a1",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to AQUATAPE - Single by M.O.N.T | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "a94a0e8033488ef4296e39f2195dd83fdcc12e197dc6fa9e88b167e02f88fc2c",
+        "pixelSha256": "c007d5ca0db69092b8d5774d3c75bbfd600732180017ee4b35a7f44b4a3dc20b",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+          "sha256": "a94a0e8033488ef4296e39f2195dd83fdcc12e197dc6fa9e88b167e02f88fc2c",
+          "verdict": "clear",
+          "reason": "水纹、泡泡、贴纸标题和人像发丝清楚。",
+          "checkedAt": "2026-12-30T16:18:39.333638+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/ae/36/c4ae36e4-415d-5295-1f56-862fb49746fe/8809717496692.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/aquatape-single/1525333110?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Aquatape - Single",
+          "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
           "sha256": "891778f8fb754c6024207d210671091f1c8b8adb8ebdbf649a8a4030b7a8d70a",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
-      }
+          "pixelSha256": "1da3a6ca48a8bec14e5ddd5f1ac565d58b31550d25ebfdaa97ffa704d5546752",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
+            "sha256": "891778f8fb754c6024207d210671091f1c8b8adb8ebdbf649a8a4030b7a8d70a",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "대한민국만세 - Single",
@@ -634,13 +674,33 @@
       "routeId": "eb9a9687629a164634a12",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/40/82/bc408297-1446-c1e5-c23e-835d40efeb3d/888272146400.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/somewhere-out-there-ep/1787505651?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/40/82/bc408297-1446-c1e5-c23e-835d40efeb3d/888272146400.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
         "title": "Somewhere Out There - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "3430a0a75aeb55d2869daada77102e2ba36d76d39116a9a4a03d9d4aeb8c9664",
+        "pixelSha256": "eb522a6e9de5307798f3eec4684d69a3bf4cc0ed105c22ec49528b1a3fc481ac",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "3430a0a75aeb55d2869daada77102e2ba36d76d39116a9a4a03d9d4aeb8c9664",
+          "verdict": "clear",
+          "reason": "Case texture, clasps and labels intact",
+          "checkedAt": "2026-12-30T16:38:28.950976+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/40/82/bc408297-1446-c1e5-c23e-835d40efeb3d/888272146400.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/somewhere-out-there-ep/1787505651?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Somewhere Out There - EP",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "Stupidly in Love - Single",
@@ -895,13 +955,33 @@
       "routeId": "e03d1cfad083a8777f24c",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fb/55/5a/fb555a38-593a-9f49-5085-d2cdfaafa493/8809668677157.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/the-korean-island-dokdo-single/1510680405?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fb/55/5a/fb555a38-593a-9f49-5085-d2cdfaafa493/8809668677157.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
         "title": "The Korean Island Dokdo - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "d9db64b70501195f94d7e752d358137ea132779b763c9f4f191dc90d6b96421b",
+        "pixelSha256": "2f3fd47e1c58f3c3055952b3db8aede352c86e13af465d0ddb2e289577db02e4",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "d9db64b70501195f94d7e752d358137ea132779b763c9f4f191dc90d6b96421b",
+          "verdict": "clear",
+          "reason": "Platform-published exact single artwork; island contours, flag and typesetting distinct",
+          "checkedAt": "2026-12-30T16:52:15.750141+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fb/55/5a/fb555a38-593a-9f49-5085-d2cdfaafa493/8809668677157.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/the-korean-island-dokdo-single/1510680405?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "The Korean Island Dokdo - Single",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "UNLOCK - EP",
@@ -954,13 +1034,33 @@
       "routeId": "e98ec8c5b11d402ebbb4d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/5c/9d/c75c9d73-9b17-cc3c-74f2-6762aad46ff1/888272183894.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/unlock-ep/6783654921?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/5c/9d/c75c9d73-9b17-cc3c-74f2-6762aad46ff1/888272183894.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
         "title": "UNLOCK - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "cab4930e30d5c2dbae743eb7fb5b9a2afec2db216c074cdcf587c032ac742380",
+        "pixelSha256": "63c327fca9943f482690d1c370e5f48b5c0ea00b7fcd26c4a9a7c3544040f127",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "cab4930e30d5c2dbae743eb7fb5b9a2afec2db216c074cdcf587c032ac742380",
+          "verdict": "clear",
+          "reason": "Title jagged edges and waveform distinct",
+          "checkedAt": "2026-12-30T16:43:00.403312+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/5c/9d/c75c9d73-9b17-cc3c-74f2-6762aad46ff1/888272183894.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/unlock-ep/6783654921?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "UNLOCK - EP",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "When Winter Comes - Single",

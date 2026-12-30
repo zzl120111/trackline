@@ -2804,7 +2804,15 @@
         "w": 5284,
         "h": 5224,
         "sha256": "fd3d992d511d3fbe65f70d7a1ac219ef61e0d4006c91e5fb5ab217680206305b",
-        "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。"
+        "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
+        "pixelSha256": "0984118795e30fdc28970c492cf002b131a08ffee37b1d1a2c93e64a1f161a69",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fd3d992d511d3fbe65f70d7a1ac219ef61e0d4006c91e5fb5ab217680206305b",
+          "verdict": "clear",
+          "reason": "Official 5284x5224 cover; native 420px crop shows crisp type edge, true print grain and intentional glossy reflected jewelry",
+          "checkedAt": "2026-12-30T16:58:27.840520+00:00"
+        }
       },
       "coverVariants": [
         {
@@ -2844,7 +2852,14 @@
           "sha256": "fd3d992d511d3fbe65f70d7a1ac219ef61e0d4006c91e5fb5ab217680206305b",
           "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
           "pixelSha256": "0984118795e30fdc28970c492cf002b131a08ffee37b1d1a2c93e64a1f161a69",
-          "strictHd": false
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "fd3d992d511d3fbe65f70d7a1ac219ef61e0d4006c91e5fb5ab217680206305b",
+            "verdict": "clear",
+            "reason": "Official 5284x5224 cover; native 420px crop shows crisp type edge, true print grain and intentional glossy reflected jewelry",
+            "checkedAt": "2026-12-30T16:58:27.840520+00:00"
+          }
         },
         {
           "provider": "ITZY Japan Official",
@@ -2857,7 +2872,14 @@
           "sha256": "2757d1cf8c0b2d2ad4f53c8bcb7c2c96f26195d842abb6c4021e0123f588e447",
           "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
           "pixelSha256": "18cdf4639d922973e51c31ea2a0c9bc6a80ebb0ef9c35763b89d82f4c5a2a96e",
-          "strictHd": false
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "2757d1cf8c0b2d2ad4f53c8bcb7c2c96f26195d842abb6c4021e0123f588e447",
+            "verdict": "clear",
+            "reason": "Official 6839x6764 native original, individual eyelashes and iris detail shown in native crop",
+            "checkedAt": "2026-12-30T16:58:47.382959+00:00"
+          }
         },
         {
           "provider": "ITZY Japan Official",
@@ -2870,7 +2892,14 @@
           "sha256": "e021d59230d331cb8ae60beb3ef016b4160d3bb28c53d4e8075631c74ecae44b",
           "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
           "pixelSha256": "9325d135e869e621065950454cbe9fdcfad419b9e0e5b6cade5ef301b2a48104",
-          "strictHd": false
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "e021d59230d331cb8ae60beb3ef016b4160d3bb28c53d4e8075631c74ecae44b",
+            "verdict": "clear",
+            "reason": "Official 6669x6591 native original with eyebrow, lip and skin texture independently visible at pixel crop",
+            "checkedAt": "2026-12-30T16:58:47.341983+00:00"
+          }
         },
         {
           "provider": "ITZY Japan Official",
@@ -2883,8 +2912,55 @@
           "sha256": "c1803867d571c335fe19345634e040b9292ae125e6a2ee00bf7a775fd1f34c64",
           "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
           "pixelSha256": "74d612a3e60a9fa8cb84826864f7f754cb79f47bb58c08cda5be2f13e3130984",
-          "strictHd": false
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "c1803867d571c335fe19345634e040b9292ae125e6a2ee00bf7a775fd1f34c64",
+            "verdict": "clear",
+            "reason": "Official 4554x4504 native crop shows individually resolved eyelashes and detailed hair grain",
+            "checkedAt": "2026-12-30T16:58:47.393702+00:00"
+          }
         },
+        {
+          "provider": "Warner Music Japan",
+          "source": "https://wmg.jp/itzy/discography/28308",
+          "url": "https://prod-v2-assets.wmg.jp/uploads/YEJ_Iban_MINI_19f40caed0.jpg",
+          "w": 640,
+          "h": 640,
+          "title": "RINGO（日本 CD 版）",
+          "variantLabel": "MIDZY JAPAN 限定 成员个人封面版【YEJI】",
+          "note": "正式发行方同SKU独立官方封面，保留此前低清图片的来源历史。仅引用官网供比较。",
+          "sha256": "4a16cda684482f31f4a83999621c7f5c45d5c83dafc35b2e29119c1d2221a95c",
+          "pixelSha256": "123ccc6baf01b269b55da513562f78b08b38b2d738055c5dd40c82635a149aeb",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "4a16cda684482f31f4a83999621c7f5c45d5c83dafc35b2e29119c1d2221a95c",
+            "verdict": "clear",
+            "reason": "Warner native 640 actual original view: hair strands independently resolved, eye makeup and jewellery sharply detailed; same YEJI SKU alternative provider, not new artwork",
+            "checkedAt": "2026-12-30T16:52:37.117229+00:00"
+          }
+        },
+        {
+          "provider": "Warner Music Japan",
+          "source": "https://wmg.jp/itzy/discography/28312",
+          "url": "https://prod-v2-assets.wmg.jp/uploads/YUN_Aban_MINI_325680b645.jpg",
+          "w": 640,
+          "h": 640,
+          "title": "RINGO（日本 CD 版）",
+          "variantLabel": "MIDZY JAPAN 限定 成员个人封面版【YUNA】",
+          "note": "正式发行方同SKU独立官方封面，保留此前低清图片的来源历史。仅引用官网供比较。",
+          "sha256": "f052f9e27d0eff47ab557a64aeaaab393dc4105204a22c847e71516fc4d21e6b",
+          "pixelSha256": "b3df9b576da78d6c2e51771f15034308319ce1dd354f372e2dac9e136859a2ad",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "f052f9e27d0eff47ab557a64aeaaab393dc4105204a22c847e71516fc4d21e6b",
+            "verdict": "clear",
+            "reason": "Warner native 640 actual original view: YUNA hair strands, lashes, leather shine and jewellery defined; same SKU alternative provider, not duplicate artwork",
+            "checkedAt": "2026-12-30T16:52:37.109121+00:00"
+          }
+        }
+      ],
+      "coverHistory": [
         {
           "provider": "ITZY Japan Official",
           "source": "https://www.itzyjapan.com/discography/detail/5/",
@@ -3785,25 +3861,23 @@
           }
         },
         {
-          "provider": "ITZY Japan Official",
-          "source": "https://www.itzyjapan.com/discography/detail/3/",
-          "url": "https://s3-aop.plusmember.jp/prod/public/itzy/contents/discography/ad47ec506d2c93f4a3eb55ee12eff9ca.jpeg",
-          "title": "Blah Blah Blah",
+          "provider": "Warner Music Japan",
+          "source": "https://wmg.jp/itzy/discography/26554",
+          "url": "https://prod-v2-assets.wmg.jp/uploads/shokaigenteiban_B_569eca138d.jpg",
+          "w": 640,
+          "h": 640,
+          "title": "Blah Blah Blah（日本 CD 版）",
           "variantLabel": "初回限定版B",
-          "w": 5420,
-          "h": 4822,
-          "sha256": "fa6731dab682dc13944c0848891ba94e02aa5754926dbd66557c6f1759f02f67",
-          "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
-          "pixelSha256": "4dab71c323d7bcd59261ada3db0743887876ed46596789eb26c366d3f2c8f74e",
+          "note": "正式发行方同SKU独立官方封面，保留此前低清图片的来源历史。仅引用官网供比较。",
+          "sha256": "98b8ed46e9d7623264d82e416b41b7ee4a5266b59a85116313913f0642f51325",
+          "pixelSha256": "da2e291c1b976c4c28ae7508185714e0937295f6b33696fd51e7bcaeea3bf27a",
           "clarityReview": {
             "method": "visual-original",
-            "verdict": "unclear",
-            "sha256": "fa6731dab682dc13944c0848891ba94e02aa5754926dbd66557c6f1759f02f67",
-            "reason": "原像素主体边缘和发饰都明显弥散，细节不清，不能按大尺寸计高清。",
-            "checkedAt": "2026-12-29"
-          },
-          "qualityExcluded": true,
-          "strictHd": false
+            "sha256": "98b8ed46e9d7623264d82e416b41b7ee4a5266b59a85116313913f0642f51325",
+            "verdict": "clear",
+            "reason": "Warner native 640 actual original view sharp denim embellishments, jewellery, stair and masonry textures with discernible facial details; exact B SKU alternative source",
+            "checkedAt": "2026-12-30T16:52:37.116791+00:00"
+          }
         },
         {
           "provider": "ITZY Japan Official",
@@ -3842,6 +3916,29 @@
             "verdict": "unclear",
             "sha256": "90fa12c4416cceaa2db61c80fcfa9c2325b1065ff047ca678fa119d7d9971580",
             "reason": "原像素耳饰、发丝与主体边缘显著软糊，颗粒不等于有效细节。",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true,
+          "strictHd": false
+        }
+      ],
+      "coverHistory": [
+        {
+          "provider": "ITZY Japan Official",
+          "source": "https://www.itzyjapan.com/discography/detail/3/",
+          "url": "https://s3-aop.plusmember.jp/prod/public/itzy/contents/discography/ad47ec506d2c93f4a3eb55ee12eff9ca.jpeg",
+          "title": "Blah Blah Blah",
+          "variantLabel": "初回限定版B",
+          "w": 5420,
+          "h": 4822,
+          "sha256": "fa6731dab682dc13944c0848891ba94e02aa5754926dbd66557c6f1759f02f67",
+          "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
+          "pixelSha256": "4dab71c323d7bcd59261ada3db0743887876ed46596789eb26c366d3f2c8f74e",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "sha256": "fa6731dab682dc13944c0848891ba94e02aa5754926dbd66557c6f1759f02f67",
+            "reason": "原像素主体边缘和发饰都明显弥散，细节不清，不能按大尺寸计高清。",
             "checkedAt": "2026-12-29"
           },
           "qualityExcluded": true,
@@ -5795,26 +5892,47 @@
       ],
       "routeId": "ed43e863175a03b40443e",
       "cover": {
-        "provider": "ITZY Japan Official",
-        "source": "https://www.itzyjapan.com/discography/detail/3/",
-        "url": "https://s3-aop.plusmember.jp/prod/public/itzy/contents/discography/ad47ec506d2c93f4a3eb55ee12eff9ca.jpeg",
-        "title": "Blah Blah Blah",
+        "provider": "Warner Music Japan",
+        "source": "https://wmg.jp/itzy/discography/26554",
+        "url": "https://prod-v2-assets.wmg.jp/uploads/shokaigenteiban_B_569eca138d.jpg",
+        "w": 640,
+        "h": 640,
+        "title": "Blah Blah Blah（日本实体CD · 初回限定版B · WPZL-31998/9）",
         "variantLabel": "初回限定版B",
-        "w": 5420,
-        "h": 4822,
-        "sha256": "fa6731dab682dc13944c0848891ba94e02aa5754926dbd66557c6f1759f02f67",
-        "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
-        "pixelSha256": "4dab71c323d7bcd59261ada3db0743887876ed46596789eb26c366d3f2c8f74e",
+        "note": "正式发行方同SKU独立官方封面，保留此前低清图片的来源历史。仅引用官网供比较。",
+        "sha256": "98b8ed46e9d7623264d82e416b41b7ee4a5266b59a85116313913f0642f51325",
+        "pixelSha256": "da2e291c1b976c4c28ae7508185714e0937295f6b33696fd51e7bcaeea3bf27a",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
+          "sha256": "98b8ed46e9d7623264d82e416b41b7ee4a5266b59a85116313913f0642f51325",
+          "verdict": "clear",
+          "reason": "Warner native 640 actual original view sharp denim embellishments, jewellery, stair and masonry textures with discernible facial details; exact B SKU alternative source",
+          "checkedAt": "2026-12-30T16:52:37.116791+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "ITZY Japan Official",
+          "source": "https://www.itzyjapan.com/discography/detail/3/",
+          "url": "https://s3-aop.plusmember.jp/prod/public/itzy/contents/discography/ad47ec506d2c93f4a3eb55ee12eff9ca.jpeg",
+          "title": "Blah Blah Blah",
+          "variantLabel": "初回限定版B",
+          "w": 5420,
+          "h": 4822,
           "sha256": "fa6731dab682dc13944c0848891ba94e02aa5754926dbd66557c6f1759f02f67",
-          "reason": "原像素主体边缘和发饰都明显弥散，细节不清，不能按大尺寸计高清。",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true,
-        "strictHd": false
-      }
+          "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
+          "pixelSha256": "4dab71c323d7bcd59261ada3db0743887876ed46596789eb26c366d3f2c8f74e",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "sha256": "fa6731dab682dc13944c0848891ba94e02aa5754926dbd66557c6f1759f02f67",
+            "reason": "原像素主体边缘和发饰都明显弥散，细节不清，不能按大尺寸计高清。",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true,
+          "strictHd": false
+        }
+      ]
     },
     {
       "title": "Blah Blah Blah（日本实体CD · 通常版 · WPCL-13400）",
@@ -6443,7 +6561,14 @@
         "sha256": "fd3d992d511d3fbe65f70d7a1ac219ef61e0d4006c91e5fb5ab217680206305b",
         "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
         "pixelSha256": "0984118795e30fdc28970c492cf002b131a08ffee37b1d1a2c93e64a1f161a69",
-        "strictHd": false
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fd3d992d511d3fbe65f70d7a1ac219ef61e0d4006c91e5fb5ab217680206305b",
+          "verdict": "clear",
+          "reason": "Official 5284x5224 cover; native 420px crop shows crisp type edge, true print grain and intentional glossy reflected jewelry",
+          "checkedAt": "2026-12-30T16:58:27.840520+00:00"
+        }
       }
     },
     {
@@ -6579,26 +6704,47 @@
       ],
       "routeId": "ea2c3434ca962ca97199f",
       "cover": {
-        "provider": "ITZY Japan Official",
-        "source": "https://www.itzyjapan.com/discography/detail/5/",
-        "url": "https://s3-aop.plusmember.jp/prod/public/itzy/contents/discography/ff5d1ceda33cbab820286c86a9e8cb68.jpeg",
-        "title": "RINGO",
+        "provider": "Warner Music Japan",
+        "source": "https://wmg.jp/itzy/discography/28308",
+        "url": "https://prod-v2-assets.wmg.jp/uploads/YEJ_Iban_MINI_19f40caed0.jpg",
+        "w": 640,
+        "h": 640,
+        "title": "RINGO（日本实体CD · MIDZY JAPAN 限定 成员个人封面版【YEJI】 · WPCL-60040）",
         "variantLabel": "MIDZY JAPAN 限定 成员个人封面版【YEJI】",
-        "w": 6928,
-        "h": 6850,
-        "sha256": "52ead2c73381c6b8160914e85ad77e5763bec4c84093d7a119b053ffa6efdea8",
-        "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
-        "pixelSha256": "695b2caa8aa2d423beda3d819b2f10fa82697643eb682e00e17dc7f44509d345",
+        "note": "正式发行方同SKU独立官方封面，保留此前低清图片的来源历史。仅引用官网供比较。",
+        "sha256": "4a16cda684482f31f4a83999621c7f5c45d5c83dafc35b2e29119c1d2221a95c",
+        "pixelSha256": "123ccc6baf01b269b55da513562f78b08b38b2d738055c5dd40c82635a149aeb",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
+          "sha256": "4a16cda684482f31f4a83999621c7f5c45d5c83dafc35b2e29119c1d2221a95c",
+          "verdict": "clear",
+          "reason": "Warner native 640 actual original view: hair strands independently resolved, eye makeup and jewellery sharply detailed; same YEJI SKU alternative provider, not new artwork",
+          "checkedAt": "2026-12-30T16:52:37.117229+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "ITZY Japan Official",
+          "source": "https://www.itzyjapan.com/discography/detail/5/",
+          "url": "https://s3-aop.plusmember.jp/prod/public/itzy/contents/discography/ff5d1ceda33cbab820286c86a9e8cb68.jpeg",
+          "title": "RINGO",
+          "variantLabel": "MIDZY JAPAN 限定 成员个人封面版【YEJI】",
+          "w": 6928,
+          "h": 6850,
           "sha256": "52ead2c73381c6b8160914e85ad77e5763bec4c84093d7a119b053ffa6efdea8",
-          "reason": "原尺寸发丝只剩模糊色条，细节不满足严格清晰口径。",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true,
-        "strictHd": false
-      }
+          "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
+          "pixelSha256": "695b2caa8aa2d423beda3d819b2f10fa82697643eb682e00e17dc7f44509d345",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "sha256": "52ead2c73381c6b8160914e85ad77e5763bec4c84093d7a119b053ffa6efdea8",
+            "reason": "原尺寸发丝只剩模糊色条，细节不满足严格清晰口径。",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true,
+          "strictHd": false
+        }
+      ]
     },
     {
       "title": "RINGO（日本实体CD · MIDZY JAPAN 限定 成员个人封面版【LIA】 · WPCL-60041）",
@@ -6743,7 +6889,14 @@
         "sha256": "e021d59230d331cb8ae60beb3ef016b4160d3bb28c53d4e8075631c74ecae44b",
         "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
         "pixelSha256": "9325d135e869e621065950454cbe9fdcfad419b9e0e5b6cade5ef301b2a48104",
-        "strictHd": false
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e021d59230d331cb8ae60beb3ef016b4160d3bb28c53d4e8075631c74ecae44b",
+          "verdict": "clear",
+          "reason": "Official 6669x6591 native original with eyebrow, lip and skin texture independently visible at pixel crop",
+          "checkedAt": "2026-12-30T16:58:47.341983+00:00"
+        }
       }
     },
     {
@@ -6889,7 +7042,14 @@
         "sha256": "c1803867d571c335fe19345634e040b9292ae125e6a2ee00bf7a775fd1f34c64",
         "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
         "pixelSha256": "74d612a3e60a9fa8cb84826864f7f754cb79f47bb58c08cda5be2f13e3130984",
-        "strictHd": false
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "c1803867d571c335fe19345634e040b9292ae125e6a2ee00bf7a775fd1f34c64",
+          "verdict": "clear",
+          "reason": "Official 4554x4504 native crop shows individually resolved eyelashes and detailed hair grain",
+          "checkedAt": "2026-12-30T16:58:47.393702+00:00"
+        }
       }
     },
     {
@@ -7035,7 +7195,14 @@
         "sha256": "2757d1cf8c0b2d2ad4f53c8bcb7c2c96f26195d842abb6c4021e0123f588e447",
         "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
         "pixelSha256": "18cdf4639d922973e51c31ea2a0c9bc6a80ebb0ef9c35763b89d82f4c5a2a96e",
-        "strictHd": false
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "2757d1cf8c0b2d2ad4f53c8bcb7c2c96f26195d842abb6c4021e0123f588e447",
+          "verdict": "clear",
+          "reason": "Official 6839x6764 native original, individual eyelashes and iris detail shown in native crop",
+          "checkedAt": "2026-12-30T16:58:47.382959+00:00"
+        }
       }
     },
     {
@@ -7171,26 +7338,47 @@
       ],
       "routeId": "e66a28f7f1097be6c38d1",
       "cover": {
-        "provider": "ITZY Japan Official",
-        "source": "https://www.itzyjapan.com/discography/detail/5/",
-        "url": "https://s3-aop.plusmember.jp/prod/public/itzy/contents/discography/6b93ae196523e5488a160c6d4e4404fc.jpeg",
-        "title": "RINGO",
+        "provider": "Warner Music Japan",
+        "source": "https://wmg.jp/itzy/discography/28312",
+        "url": "https://prod-v2-assets.wmg.jp/uploads/YUN_Aban_MINI_325680b645.jpg",
+        "w": 640,
+        "h": 640,
+        "title": "RINGO（日本实体CD · MIDZY JAPAN 限定 成员个人封面版【YUNA】 · WPCL-60044）",
         "variantLabel": "MIDZY JAPAN 限定 成员个人封面版【YUNA】",
-        "w": 5922,
-        "h": 5855,
-        "sha256": "7fae00b95b58d28b66ef52a62f2764d9edadb9ac3d4f2beb11748bb71ddfe83b",
-        "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
-        "pixelSha256": "4c160628c1f6b8e6bd2b818fa22c4da837d2e906734b46619d7e9c2708aaf9d0",
+        "note": "正式发行方同SKU独立官方封面，保留此前低清图片的来源历史。仅引用官网供比较。",
+        "sha256": "f052f9e27d0eff47ab557a64aeaaab393dc4105204a22c847e71516fc4d21e6b",
+        "pixelSha256": "b3df9b576da78d6c2e51771f15034308319ce1dd354f372e2dac9e136859a2ad",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
+          "sha256": "f052f9e27d0eff47ab557a64aeaaab393dc4105204a22c847e71516fc4d21e6b",
+          "verdict": "clear",
+          "reason": "Warner native 640 actual original view: YUNA hair strands, lashes, leather shine and jewellery defined; same SKU alternative provider, not duplicate artwork",
+          "checkedAt": "2026-12-30T16:52:37.109121+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "ITZY Japan Official",
+          "source": "https://www.itzyjapan.com/discography/detail/5/",
+          "url": "https://s3-aop.plusmember.jp/prod/public/itzy/contents/discography/6b93ae196523e5488a160c6d4e4404fc.jpeg",
+          "title": "RINGO",
+          "variantLabel": "MIDZY JAPAN 限定 成员个人封面版【YUNA】",
+          "w": 5922,
+          "h": 5855,
           "sha256": "7fae00b95b58d28b66ef52a62f2764d9edadb9ac3d4f2beb11748bb71ddfe83b",
-          "reason": "原尺寸头发轮廓弥散、独立发丝不可清楚辨识。",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true,
-        "strictHd": false
-      }
+          "note": "日本官方同一CD曲目对应的实体版本封面；高分辨率原图实际解码，网页展示引用，不永久复制。",
+          "pixelSha256": "4c160628c1f6b8e6bd2b818fa22c4da837d2e906734b46619d7e9c2708aaf9d0",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "sha256": "7fae00b95b58d28b66ef52a62f2764d9edadb9ac3d4f2beb11748bb71ddfe83b",
+            "reason": "原尺寸头发轮廓弥散、独立发丝不可清楚辨识。",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true,
+          "strictHd": false
+        }
+      ]
     },
     {
       "title": "Algorhythm（日本实体CD · 初回限定版 · WPZL-32126）",

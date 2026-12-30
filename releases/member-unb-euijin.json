@@ -72,13 +72,33 @@
       "routeId": "ea5655709cae6172cf5b0",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a1/fd/c6/a1fdc6b6-778c-3e2d-da82-68a5dd5f90d4/8809669793085.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/e-motion-ep/1470209450?uo=4",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a1/fd/c6/a1fdc6b6-778c-3e2d-da82-68a5dd5f90d4/8809669793085.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
         "title": "E:Motion - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
-      }
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "363a189776472294c6f4201c5075c4a099cf60308672b99a9c06b7e298c5820e",
+        "pixelSha256": "9f4abe356f6787232f2d08687e31859ab2697856956e5a7f1611879eff7329c2",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "363a189776472294c6f4201c5075c4a099cf60308672b99a9c06b7e298c5820e",
+          "verdict": "clear",
+          "reason": "棕榈叶细线、橙色纹样及白色手写字体清楚。",
+          "checkedAt": "2026-12-30T16:28:55.837709+00:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a1/fd/c6/a1fdc6b6-778c-3e2d-da82-68a5dd5f90d4/8809669793085.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/e-motion-ep/1470209450?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "E:Motion - EP",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "SUMMER ILLUSION - Thinkin ‘Bout You - Single",

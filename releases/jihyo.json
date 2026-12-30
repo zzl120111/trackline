@@ -839,24 +839,22 @@
       "note": "原团体发行中明确标明个人独唱或名单的分组曲位。仅关联原团体发行；不得记为独立发行或所有团体歌曲均属个人。",
       "editionNote": "原团体发行中明确标明个人独唱或名单的分组曲位。仅关联原团体发行；不得记为独立发行或所有团体歌曲均属个人。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/27/0a/23270ab6-7191-9864-0228-0413879f45a4/8809928956664_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/6812503580",
-        "w": 600,
-        "h": 600,
-        "title": "<THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
-        "pixelSha256": "e4b15bb4a20a8e2afbe1457d5810d0cddb58cbfb0f99323c7c6fb8e078524003",
-        "strictHd": false,
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3HSgUtzlySkMA6JP288qO2",
+        "url": "https://i.scdn.co/image/ab67616d0000b273489cc8d2ca8d426e69548b15",
+        "w": 640,
+        "h": 640,
+        "title": "Listen to <THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE - Album by TWICE | Spotify",
+        "note": "Spotify官方独立同发行版本：发行名、署名、发行年份及完整READY曲数一致，每个既存曲位标题逐一顺序匹配。跨平台替补不改变既存发行和曲目证据。仅引用Spotify官方原封面。",
+        "sha256": "493f4cf18890c565571c5c6c767acaab278da4e449d06e6f62fd76acd2f9a222",
+        "pixelSha256": "e758b8278c9d632c23518b0a75acefe55a447d327c3ba15f9500dd7b2ded2f9d",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "小字与人物原像素明显软化",
-          "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
+          "sha256": "493f4cf18890c565571c5c6c767acaab278da4e449d06e6f62fd76acd2f9a222",
+          "verdict": "clear",
+          "reason": "巡演舞台团像轮廓、服饰及蓝白标题清楚，官方LIVE发行封面。",
+          "checkedAt": "2026-12-30T16:28:22.265876+00:00"
+        }
       },
       "catalogCount": 26,
       "catalogCountSource": "https://music.apple.com/us/album/this-is-for-world-tour-finale-in-seoul-live/6812503580?uo=4",
@@ -866,7 +864,29 @@
         "title": "<THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE",
         "catalogCount": 26,
         "source": "https://music.apple.com/us/album/this-is-for-world-tour-finale-in-seoul-live/6812503580"
-      }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/27/0a/23270ab6-7191-9864-0228-0413879f45a4/8809928956664_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/6812503580",
+          "w": 600,
+          "h": 600,
+          "title": "<THIS IS FOR> WORLD TOUR FINALE in SEOUL - LIVE",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+          "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
+          "pixelSha256": "e4b15bb4a20a8e2afbe1457d5810d0cddb58cbfb0f99323c7c6fb8e078524003",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "小字与人物原像素明显软化",
+            "sha256": "cdeac632eaad9756ee3deff8399c246ebce297f2da7ff0fa56a9b4ad81aec87d",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "on my way",

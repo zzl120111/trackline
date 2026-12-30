@@ -550,14 +550,34 @@
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1780047989&entity=song&country=us&limit=200",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/a6/57/5da65754-7382-a021-6851-5a050a45e216/5034644281667.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/neighborhood-ep/1780047989",
-        "w": 100,
-        "h": 100,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/a6/57/5da65754-7382-a021-6851-5a050a45e216/5034644281667.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
         "title": "Neighborhood - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "1524688390eb5ace4e5fd3c913b285d712e26db2df71f507c4be7782c934dbe5",
+        "pixelSha256": "f1be92185f83929536652f402bfc34619fdf6fd35b0dbf12909785256313c07c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1524688390eb5ace4e5fd3c913b285d712e26db2df71f507c4be7782c934dbe5",
+          "verdict": "clear",
+          "reason": "Shoe, newspaper and denim details distinct",
+          "checkedAt": "2026-12-30T16:39:13.839637+00:00"
+        }
       },
-      "routeId": "ef810de193fee897ccb77"
+      "routeId": "ef810de193fee897ccb77",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/a6/57/5da65754-7382-a021-6851-5a050a45e216/5034644281667.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/neighborhood-ep/1780047989",
+          "w": 100,
+          "h": 100,
+          "title": "Neighborhood - EP",
+          "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        }
+      ]
     },
     {
       "title": "ONE PACK",
