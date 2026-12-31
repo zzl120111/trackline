@@ -24,6 +24,7 @@ jobs:
           node scripts/assemble-photo-originals.cjs public publish
           node scripts/apply-catalog-metadata-overlays.cjs public publish
           node scripts/prepare-public-photo-archive.cjs public apply
+          node scripts/prepare-public-photo-mirrors.cjs public apply
           for page in index.html charts.html news.html artists/index.html calendar.html history/index.html; do
             test -s "public/$page"
           done

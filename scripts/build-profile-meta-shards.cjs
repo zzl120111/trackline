@@ -26,6 +26,7 @@ function readAux(root){
  }
  const originals=read('native-photo-sources.json')?.originals||{};
  const galleryDisplays=read('gallery-display-index.json')?.sources||{};
+ const mirroredLocalPhotos=Object.fromEntries((read('local-photo-mirror-index.json')?.entries||[]).map(x=>[x.sha256,x]));
  // Use a content revision so unchanged JSON is reusable on repeat navigation.
  // Only hash files actually requested by profiles, once per build.
  const revisions=new Map();
@@ -36,7 +37,7 @@ function readAux(root){
   }
   return revisions.get(name);
  }
- return {hasContext,context,stylesFor,members,ages,originals,galleryDisplays,revision};
+ return {hasContext,context,stylesFor,members,ages,originals,galleryDisplays,mirroredLocalPhotos,revision};
 }
 function profileProjection(db,profileId,html,aux){
  // Existing HTML supplies precisely the catalog key used by the release filter.
@@ -78,6 +79,15 @@ function profileProjection(db,profileId,html,aux){
    if(source.sourceOriginal!==exactOriginal||source.sourceSha256!==hash||source.sourcePage!==photo.page||source.credit!==photo.credit||source.license!==photo.license||source.licenseUrl!==photo.licenseUrl)continue;
    if(!Array.isArray(source.variants)||!source.variants.some(v=>v.publicVerified===true))continue;
    (profileData.repoPreview??={})[hash]=source;
+  }
+ }
+ if(profile&&aux?.mirroredLocalPhotos){
+  for(const photo of [profile.photo,...(profile.photos||[])]){
+   const hash=photo?.localSha256,source=hash&&aux.mirroredLocalPhotos[hash];
+   if(!source||!source.profiles?.includes(profileId)||source.localPath!==photo.localPath||source.sourceSha256!==photo.sourceSha256)continue;
+   if(['width','height','sourcePage','sourceUrl','credit','license','licenseUrl'].some((k,i)=>source[k]!==photo[['localW','localH','page','url','credit','license','licenseUrl'][i]]))continue;
+   if(source.pagesProof?.publicVerified!==true||source.rawProof?.publicVerified!==true)continue;
+   (profileData.mirroredLocalPhotos??={})[hash]=source;
   }
  }
  if(aux?.hasContext)profileData.context=aux.context[profileId]??null;
