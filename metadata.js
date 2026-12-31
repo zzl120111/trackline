@@ -5,7 +5,7 @@
  const web=(x,host)=>{try{const u=new URL(x);return u.protocol==='https:'&&(!host||u.hostname===host)?u.href:null}catch{return null}};
  const href=(url,text)=>{const u=web(url);return u?'<a href="'+e(u)+'" target="_blank" rel="noopener noreferrer">'+e(text)+'</a>':''};
  const has=(db,k)=>Object.prototype.hasOwnProperty.call(db,k)?db[k]:null;
- document.addEventListener?.('error',ev=>{const im=ev.target;if(im?.tagName!=='IMG'||!im.dataset?.repoFallback)return;const fallback=im.dataset.repoFallback;delete im.dataset.repoFallback;if(im.src!==fallback){im.src=fallback;if(im.dataset.fallbackKind==='local-preview'){const cap=im.closest('figure')?.querySelector('figcaption');if(cap){const note=document.createElement('span');note.textContent=' · 原图网络暂不可达，已显示本站备用图';cap.append(note);}}}},true);
+ document.addEventListener?.('error',ev=>{const im=ev.target;if(im?.tagName!=='IMG'||!im.dataset?.repoFallback)return;const fallback=im.dataset.repoFallback;delete im.dataset.repoFallback;if(im.src!==fallback){im.src=fallback;}},true);
  // Preserve all historical sources in the catalog; never render a verified low-quality
  // rendition or a known non-original derivative. A missing review remains unknown,
  // not verified HD. Check the exact reviewed rendition rather than the artist or title.
@@ -57,7 +57,7 @@
    const government=verifiedArchiveDisplay||verified2230Photo||verified0430Gov||govTainan||govKogl||govHualien||govDaejeon||govTaoyuan||govThird||verifiedRoundPhotos||verified0610Portrait||verified0710Photo;
    const img=local||repoImage||web(p.url,'upload.wikimedia.org'),liz=(government?web(p.licenseUrl):null)||(tainan?web(p.licenseUrl,'www.tainan.gov.tw'):null)||(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=local?p.localW:repoImage?stored.width:p.w,ph=local?p.localH:repoImage?stored.height:p.h;
    if(!img||!liz||!(government||press||web(p.page,'commons.wikimedia.org'))||!Number.isInteger(pw)||!Number.isInteger(ph)||pw<=0||ph<=0)return '';
-   return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"'+(local&&repoImage?' data-repo-fallback="'+e(repoImage)+'"':!local&&backup?' data-repo-fallback="'+e(backup)+'" data-fallback-kind="local-preview"':'')+'><figcaption>'+e(!p.date||String(p.date).toLowerCase()==='unknown'?'日期待核':p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local||repoImage?p.localNote:'未裁切')+(verifiedArchiveDisplay?' · '+href(p.archiveOriginal.url,p.archiveOriginal.kind==='source-rendition'?'已保存高清展示原档':p.archiveOriginal.url.endsWith('.zip')?'原件归档ZIP':'原生高清原件')+' · '+e(p.archiveOriginal.originalWidth+'×'+p.archiveOriginal.originalHeight)+(p.archiveOriginal.directOriginalSHA256===p.sourceSha256&&typeof p.archiveOriginal.directOriginalUrl==='string'&&new RegExp('^https://raw\\.githubusercontent\\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/(?:gen-[1-9][0-9]*|unclassified|solo)/originals/'+p.sourceSha256+'\\.(?:jpg|jpeg|png|webp)$').test(p.archiveOriginal.directOriginalUrl)?' · '+href(p.archiveOriginal.directOriginalUrl,'查看原尺寸'):''):'')+(p.personalContext===true?' · 本人为主要拍摄对象的现场照片（背景有他人，不计严格单人原幅）':'')+(p.clarityReview?.verdict==='clear'?(p.clarityReview.method==='visual-source-rendition'?(verifiedArchiveDisplay?(p.sourceRenditionOnly===true?' · 公开高清展示版已保存并目视核验，非原始相机像素':' · 真实原件已确证归档，高清展示图已目视核验'):' · 清晰来源展示图已目视核验（全尺寸原图未核）'):' · 原图细节已目视核验'):p.clarityReview?.verdict==='unclear'?' · 原图清晰度不足（历史照片）':'')+'</figcaption></figure>';
+   return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"'+(local&&repoImage?' data-repo-fallback="'+e(repoImage)+'"':!local&&repoImage&&nativeOK&&web(p.url,'upload.wikimedia.org')&&!p.url.includes('/thumb/')?' data-repo-fallback="'+e(p.url)+'"':'')+'><figcaption>'+e(!p.date||String(p.date).toLowerCase()==='unknown'?'日期待核':p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local||repoImage?p.localNote:'未裁切')+(verifiedArchiveDisplay?' · '+href(p.archiveOriginal.url,p.archiveOriginal.kind==='source-rendition'?'已保存高清展示原档':p.archiveOriginal.url.endsWith('.zip')?'原件归档ZIP':'原生高清原件')+' · '+e(p.archiveOriginal.originalWidth+'×'+p.archiveOriginal.originalHeight)+(p.archiveOriginal.directOriginalSHA256===p.sourceSha256&&typeof p.archiveOriginal.directOriginalUrl==='string'&&new RegExp('^https://raw\\.githubusercontent\\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/(?:gen-[1-9][0-9]*|unclassified|solo)/originals/'+p.sourceSha256+'\\.(?:jpg|jpeg|png|webp)$').test(p.archiveOriginal.directOriginalUrl)?' · '+href(p.archiveOriginal.directOriginalUrl,'查看原尺寸'):''):'')+(p.personalContext===true?' · 本人为主要拍摄对象的现场照片（背景有他人，不计严格单人原幅）':'')+(p.clarityReview?.verdict==='clear'?(p.clarityReview.method==='visual-source-rendition'?(verifiedArchiveDisplay?(p.sourceRenditionOnly===true?' · 公开高清展示版已保存并目视核验，非原始相机像素':' · 真实原件已确证归档，高清展示图已目视核验'):' · 清晰来源展示图已目视核验（全尺寸原图未核）'):' · 原图细节已目视核验'):p.clarityReview?.verdict==='unclear'?' · 原图清晰度不足（历史照片）':'')+'</figcaption></figure>';
   }
   // Dates, not ingestion order, determine gallery order; unknown dates are last.
   const dateKey=p=>{const v=String(p?.date??'').trim();return /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(v)?v+(v.length===4?'-99-99':v.length===7?'-99':''):'9999-99-99'};
@@ -266,9 +266,31 @@
   if(shownMarks.length){const area=document.createElement('section');area.className='group-logo-section';area.setAttribute('aria-label','团徽与团标');const h=document.createElement('h3');h.textContent='团徽与团标';area.append(h,...shownMarks);card.append(area)}
   // Keep gallery controls, ordering, source attributions and responsive scrolling intact.
   const rendered=view({...x,fields:[]},'档案');if(!rendered)return;
-  const box=document.createElement('div');box.innerHTML=rendered;const extra=box.firstElementChild;if(!extra)return;
+  const box=document.createElement('div');
+  // Native lazy loading can fetch many large originals outside a horizontal scrollport.
+  // Keep the true width and height, but assign the original URL only on intersection.
+  const deferPhotos=typeof IntersectionObserver==='function'&&rendered.includes('class="artist-gallery"');
+  box.innerHTML=deferPhotos?rendered.replaceAll('<figure class="sourced-photo"><img src="','<figure class="sourced-photo"><img data-original-src="'):rendered;const extra=box.firstElementChild;if(!extra)return;
   const visuals=Array.from(extra.children).filter(el=>el.classList.contains('artist-gallery')||el.classList.contains('sourced-photo')||el.classList.contains('sourced-photo-note')||el.classList.contains('release-cover'));
   if(visuals.length){const area=document.createElement('section');area.className='profile-image-section';area.setAttribute('aria-label','图片区');const h=document.createElement('h3');h.textContent='图片区';area.append(h,...visuals);card.append(area)}
+  if(deferPhotos){
+   const pending=new Set(box.querySelectorAll('img[data-original-src]'));
+   for(const section of visuals)for(const im of section.querySelectorAll('img[data-original-src]'))pending.add(im);
+   const load=im=>{
+    if(!pending.delete(im))return;
+    watcher.unobserve(im);
+    im.loading='eager';
+    im.src=im.dataset.originalSrc;
+    delete im.dataset.originalSrc;
+    if(!pending.size){watcher.disconnect();window.removeEventListener('beforeprint',printAll)}
+   };
+   const printAll=()=>pending.forEach(load);
+   const watcher=new IntersectionObserver(entries=>{
+    for(const entry of entries)if(entry.isIntersecting)load(entry.target);
+   },{rootMargin:'96px 0px 96px 0px'});
+   pending.forEach(im=>watcher.observe(im));
+   if(pending.size)window.addEventListener('beforeprint',printAll);
+  }
   const others=Array.from(extra.children).filter(el=>el.tagName!=='H2');
   if(others.length){const area=document.createElement('div');area.className='profile-archive-related';const h=document.createElement('h3');h.textContent='相关资料';area.append(h,...others);card.append(area)}
   if(!dl.children.length)dl.remove();
@@ -341,7 +363,12 @@ if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
 
 ;(()=>{if(!location.pathname.includes("/artists/")||!document.createElement||!document.head)return;const s=document.createElement("script");s.src="age.js?v=20261228-profileperf1";s.defer=true;document.head.append(s)})();
 
-;(()=>{if(typeof document==='undefined'||!document.createElement||!document.head||window.TracklineCanonicalRoute)return;const q=document.createElement('script');q.src="https://zzl120111.github.io/trackline/route-guard.js?v=20261223-0152";q.async=false;document.head.append(q)})();
+;(()=>{if(typeof document==='undefined'||!document.createElement||!document.head||window.TracklineCanonicalRoute)return;
+ const guard=()=>{
+ if(window.TracklineCanonicalRoute||Array.from(document.scripts||[]).some(s=>/\/route-guard\.js(?:[?#]|$)/.test(s.src)))return;
+ const q=document.createElement('script');q.src="https://zzl120111.github.io/trackline/route-guard.js?v=20261223-0152";q.async=false;document.head.append(q)};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',guard,{once:true});else guard();
+})();
 
 ;(()=>{
  // A factual profile introduction built only from the reviewed personal page.
@@ -390,8 +417,9 @@ if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
 })();
 
 ;(()=>{if(typeof document==='undefined'||!/^\/trackline\/artists\/(?:artist|member)-[a-z0-9-]+\.html$/.test(location.pathname))return;
- const base="https://zzl120111.github.io/trackline/";function js(f){return new Promise((resolve,reject)=>{const q=document.createElement('script');q.src=base+f;q.onload=resolve;q.onerror=reject;document.head.append(q)})}
- js("preference-graph.js?v=20261224-1810").then(()=>js("preferences.js?v=20261224-perf1")).then(()=>js("preference-ui.js?v=20261223-pref1")).then(()=>js("member-profile-parity.js?v=20261228-profileperf1")).catch(()=>{});
+ // Fetch dependent modules in parallel while keeping their execution order.
+ const base="https://zzl120111.github.io/trackline/";function js(f){return new Promise((resolve,reject)=>{const q=document.createElement('script');q.async=false;q.fetchPriority="low";q.src=base+f;q.onload=resolve;q.onerror=reject;document.head.append(q)})}
+ Promise.all(["preference-graph.js?v=20261224-1810","preferences.js?v=20261224-perf1","preference-ui.js?v=20261223-pref1","member-profile-parity.js?v=20261228-profileperf1"].map(js)).catch(()=>{});
 })();
 
 ;(()=>{if(typeof document==="undefined"||!/^\/trackline\/(?:release|song|album)\.html$/.test(location.pathname))return;const t=document.createElement("script");t.src="https://zzl120111.github.io/trackline/cover-cache-init.js?v=20261223-cover1";document.head.append(t)})();
