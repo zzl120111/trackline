@@ -65,7 +65,7 @@ function build(root){
   const f=path.join(dir,name),html=fs.readFileSync(f,'utf8'),m=html.match(reference);
   // Pages already built can be run again without losing original records.
   if(!m){if(html.includes('meta-shards/'))continue;throw Error('Missing metadata entry on '+name)}
-  const id=name.slice(0,-5),projection=profileProjection(db,id,html,aux),payload='window.TracklineMetaData='+JSON.stringify(projection)+';\n';
+  const id=name.slice(0,-5),projection=profileProjection(db,id,html,aux),payload=require('./pack-profile-meta.cjs').metadataPayload(projection);
   const hash=crypto.createHash('sha256').update(payload).digest('hex').slice(0,24),filename=hash+'.js',target=path.join(out,filename);
   if(!fs.existsSync(target))fs.writeFileSync(target,payload);
   else if(fs.readFileSync(target,'utf8')!==payload)throw Error('Metadata hash collision');
