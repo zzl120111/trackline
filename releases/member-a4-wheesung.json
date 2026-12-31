@@ -2596,19 +2596,28 @@
       "typeSource": "https://music.apple.com/us/album/%EB%85%B8-%EB%9D%BC-%EB%B3%B4-%EC%84%B8/1345308955?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/d2/43/c1d24350-f22a-3827-7094-1d7d4de86780/8806197905423.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EB%85%B8-%EB%9D%BC-%EB%B3%B4-%EC%84%B8/1345308955?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/d2/43/c1d24350-f22a-3827-7094-1d7d4de86780/8806197905423.jpg/600x600bb.jpg",
         "w": 600,
         "h": 600,
+        "localPath": "assets/release-covers/jinusean-yg-e89f01cc933dc460.jpg",
+        "localSha256": "e89f01cc933dc4607e448bb20437250b83efb9c04cdb10be85949a37866fc64b",
         "title": "노.라.보.세.",
-        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
-        "sha256": "e89f01cc933dc4607e448bb20437250b83efb9c04cdb10be85949a37866fc64b",
+        "editionSource": "https://music.apple.com/us/album/%EB%85%B8-%EB%9D%BC-%EB%B3%B4-%EC%84%B8/1345308955?uo=4",
+        "credit": "YG Entertainment",
+        "license": "YG Entertainment · CC BY 2.0",
+        "licenseCode": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "permissionSource": "https://commons.wikimedia.org/wiki/Category:Album_covers_by_YG_Entertainment",
+        "permissionTicket": "2013102510001373",
+        "method": "发行平台归档图。核对 YG Entertainment 在授权日以前发行的唱片、版次编号、曲数、图案和原图尺寸。原文件未裁切。",
+        "strictHd": true,
         "clarityReview": {
           "method": "visual-original",
           "sha256": "e89f01cc933dc4607e448bb20437250b83efb9c04cdb10be85949a37866fc64b",
           "verdict": "clear",
           "checkedAt": "2026-12-29T18:15:54+08:00",
-          "reason": "原尺寸复核。书法笔触与红色印章可辨。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。"
+          "reason": "原尺寸复核。书法笔触与红色印章可辨。"
         }
       },
       "rights": {
@@ -2661,7 +2670,24 @@
             }
           ]
         }
-      ]
+      ],
+      "previousCover": {
+        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/d2/43/c1d24350-f22a-3827-7094-1d7d4de86780/8806197905423.jpg/600x600bb.jpg",
+        "source": "https://music.apple.com/us/album/%EB%85%B8-%EB%9D%BC-%EB%B3%B4-%EC%84%B8/1345308955?uo=4",
+        "w": 600,
+        "h": 600,
+        "title": "노.라.보.세.",
+        "note": "同一官方发行与同一封面原始资源；大尺寸原图实际解码，和现有小图一致性及真实细节残差通过；浏览器展示引用，非本地图。",
+        "sha256": "e89f01cc933dc4607e448bb20437250b83efb9c04cdb10be85949a37866fc64b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "e89f01cc933dc4607e448bb20437250b83efb9c04cdb10be85949a37866fc64b",
+          "verdict": "clear",
+          "checkedAt": "2026-12-29T18:15:54+08:00",
+          "reason": "原尺寸复核。书法笔触与红色印章可辨。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。"
+        }
+      }
     },
     {
       "title": "Me, Myself & I (feat. Jessi & Wheesung) [From \"Unpretty Rapstar 2 Track 2\"]",
