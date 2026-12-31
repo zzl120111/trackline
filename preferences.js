@@ -3,9 +3,14 @@
 const norm=x=>String(x??'').normalize('NFKC').trim().toLowerCase();
 const graph=window.TracklinePreferenceGraph??{people:{},parents:{}};
 const people=graph.people??{},parents=graph.parents??{};
-const looked=new Map();
-for(const [id,p] of Object.entries(people))for(const alias of [id,p.name,...(p.aliases??[])]){const n=norm(alias);if(!n)continue;if(!looked.has(n))looked.set(n,new Set());looked.get(n).add(id)}
-const resolve=x=>{const k=norm(x);if(people[k])return k;const v=looked.get(k);return v?.size===1?[...v][0]:null};
+let looked=null;
+function aliasIndex(){
+ if(looked)return looked;
+ const next=new Map();
+ for(const [id,p] of Object.entries(people))for(const alias of [id,p.name,...(p.aliases??[])]){const n=norm(alias);if(!n)continue;if(!next.has(n))next.set(n,new Set());next.get(n).add(id)}
+ return looked=next;
+}
+const resolve=x=>{const k=norm(x);if(people[k])return k;if(!k)return null;const v=aliasIndex().get(k);return v?.size===1?[...v][0]:null};
 const KEY='seoul-tracks.preferences.v1';
 function read(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')??{}}catch{return{}}}
 function explicit(p,id){const name=resolve(id)??norm(id);for(const f of ['neutral','hide','follow'])if((p[f]??[]).some(v=>(resolve(v)??norm(v))===name))return f;return null}

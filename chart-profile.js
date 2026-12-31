@@ -54,10 +54,20 @@ function make(data){
  const head='<div class="tl-rank-h"><h2>'+(isArtist?'音源榜位':'歌曲榜位')+'</h2><span>'+esc(data.date)+' · 日榜7天 / 周榜7周</span></div>';
  const chips='<div class="tl-rank-chips">'+items.map(r=>'<a href="'+esc(chartRoute(r))+'" title="'+esc(r.title+' · '+r.period)+'"><span>'+esc(r.platform)+'</span><b>#'+r.rank+'</b><small>'+esc(modes[r.mode])+'</small></a>').join('')+'</div>';
  const select=plats.length?'<label class="tl-rank-select">平台 <select aria-label="选择日榜或周榜平台">'+plats.map(p=>'<option>'+esc(p)+'</option>').join('')+'</select></label><div class="tl-rank-chart">'+plot(data,plats[0])+'</div>':'<p class="muted">暂无可比榜期。</p>';
- const ordered=all.filter(r=>!r.archiveOnly||weeklyArchiveRoute(r)).slice().sort((a,b)=>b.date.localeCompare(a.date)||a.platform.localeCompare(b.platform)||a.rank-b.rank);
- const table='<details class="tl-rank-details"><summary>全部榜位记录（'+ordered.length+'）</summary><div class="scroller"><table><thead><tr><th>榜期 / 平台</th><th>名次</th><th>曲目 / 指标</th></tr></thead><tbody>'+ordered.map(r=>'<tr><td>'+esc(r.date)+'<br>'+esc(r.platform)+' · '+esc(r.weeklyReferenceSource?'周榜参考':modes[r.mode])+(r.mode==='weekly'?'<br>'+esc(r.period):'')+'</td><td>#'+r.rank+'</td><td><a href="'+esc(chartRoute(r))+'">'+esc(r.title)+'</a>'+(metric(r)?'<br><small>'+esc(metric(r))+'</small>':'')+'</td></tr>').join('')+'</tbody></table></div></details>';
+ const recorded=all.filter(r=>!r.archiveOnly||weeklyArchiveRoute(r));
+ const table='<details class="tl-rank-details"><summary>全部榜位记录（'+recorded.length+'）</summary></details>';
  const active=chosen?'<p class="tl-rank-current">'+esc(chosen.platform+' #'+chosen.rank+' · '+modes[chosen.mode]+' · '+(chosen.mode==='weekly'?chosen.period:chosen.date)+(metric(chosen)?' · '+metric(chosen):''))+' · <a href="'+base+'charts.html?'+new URLSearchParams({platform:chosen.platform})+'">返回原分榜</a></p>':'';
  panel.innerHTML=head+(isArtist?'<p class="tl-rank-note">各平台为艺人在所示刊期的最高名次；合作署名仅收录已核实身份。不同作品不可当作一首曲目。</p>':'<p class="tl-rank-note">仅列此歌曲已确认或唯一精确曲名与艺人匹配的榜位；不推定同一录音版次。</p>')+active+chips+select+table;
+ const details=panel.querySelector('.tl-rank-details');
+ let tableBuilt=false;
+ const materialize=()=>{
+  if(tableBuilt||!details?.open)return;
+  const ordered=recorded.slice().sort((a,b)=>b.date.localeCompare(a.date)||a.platform.localeCompare(b.platform)||a.rank-b.rank);
+  details.insertAdjacentHTML('beforeend','<div class="scroller"><table><thead><tr><th>榜期 / 平台</th><th>名次</th><th>曲目 / 指标</th></tr></thead><tbody>'+ordered.map(r=>'<tr><td>'+esc(r.date)+'<br>'+esc(r.platform)+' · '+esc(r.weeklyReferenceSource?'周榜参考':modes[r.mode])+(r.mode==='weekly'?'<br>'+esc(r.period):'')+'</td><td>#'+r.rank+'</td><td><a href="'+esc(chartRoute(r))+'">'+esc(r.title)+'</a>'+(metric(r)?'<br><small>'+esc(metric(r))+'</small>':'')+'</td></tr>').join('')+'</tbody></table></div>');
+  tableBuilt=true;
+ };
+ details?.addEventListener('toggle',materialize);
+ materialize();
  panel.querySelector('select')?.addEventListener('change',e=>{panel.querySelector('.tl-rank-chart').innerHTML=plot(data,e.target.value)});
  return panel;
 }

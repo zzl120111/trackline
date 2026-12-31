@@ -539,7 +539,7 @@ if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
 ;(()=>{if(typeof document==='undefined'||!/^\/trackline\/artists\/(?:artist|member)-[a-z0-9-]+\.html$/.test(location.pathname))return;
  // Fetch dependent modules in parallel while keeping their execution order.
  const base="https://zzl120111.github.io/trackline/";function js(f){return new Promise((resolve,reject)=>{const q=document.createElement('script');q.async=false;q.fetchPriority="low";q.src=base+f;q.onload=resolve;q.onerror=reject;document.head.append(q)})}
- Promise.all(["preference-graph.js?v=20261224-1810","preferences.js?v=20261224-perf1","preference-ui.js?v=20261223-pref1","member-profile-parity.js?v=20261228-profileperf1"].map(js)).catch(()=>{});
+ Promise.all(["preference-graph.js?v=20261224-1810","preferences.js?v=1e8ed28438f5","preference-ui.js?v=20261223-pref1","member-profile-parity.js?v=20261228-profileperf1"].map(js)).catch(()=>{});
 })();
 
 ;(()=>{if(typeof document==="undefined"||!/^\/trackline\/(?:release|song|album)\.html$/.test(location.pathname))return;const t=document.createElement("script");t.src="https://zzl120111.github.io/trackline/cover-cache-init.js?v=20261223-cover1";document.head.append(t)})();
