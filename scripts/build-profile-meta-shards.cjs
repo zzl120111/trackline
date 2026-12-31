@@ -24,7 +24,18 @@ function readAux(root){
   for(const w of r.releases??[])for(const t of w.tracks??[])if(t.routeId&&Object.hasOwn(styles,t.routeId))selection[t.routeId]=styles[t.routeId];
   cache.set(catalog,selection);return selection;
  }
- return {hasContext,context,stylesFor,members,ages};
+ const originals=read('native-photo-sources.json')?.originals||{};
+ // Use a content revision so unchanged JSON is reusable on repeat navigation.
+ // Only hash files actually requested by profiles, once per build.
+ const revisions=new Map();
+ function revision(name){
+  if(!revisions.has(name)){
+   const file=path.join(root,name);
+   revisions.set(name,fs.existsSync(file)?crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0,16):null);
+  }
+  return revisions.get(name);
+ }
+ return {hasContext,context,stylesFor,members,ages,originals,revision};
 }
 function profileProjection(db,profileId,html,aux){
  // Existing HTML supplies precisely the catalog key used by the release filter.
@@ -35,6 +46,29 @@ function profileProjection(db,profileId,html,aux){
  const memberCatalog=aux?.members&&profileId.startsWith('member-')?(aux.members[profileId]??null):undefined;
  if(typeof memberCatalog==='string'&&/^[a-z0-9-]+$/.test(memberCatalog))keys.add(memberCatalog);
  const profileData={id:profileId};
+ if(aux?.revision){
+  const versions={};
+  for(const k of keys){
+   if(!/^[a-z0-9-]+$/.test(k))continue;
+   const rev=aux.revision('releases/'+k+'.json');
+   if(rev)versions[k]=rev;
+  }
+  if(Object.keys(versions).length)profileData.releaseVersions=versions;
+  const namesRevision=aux.revision('artists/member-chinese-names.json');
+  if(namesRevision)profileData.namesRevision=namesRevision;
+ }
+ const profile=db.artists[profileId];
+ if(profile&&aux?.originals){
+  for(const photo of [profile.photo,...(profile.photos||[])]){
+   const hash=photo?.localSha256,source=hash&&aux.originals[hash];
+   if(!source||!source.profiles.includes(profileId))continue;
+   // An edited photo or attribution must not inherit a stale association.
+   if(source.unchanged!==true||source.source!==photo.url||['w','h','credit','page','license','licenseUrl'].some(k=>source[k]!==photo[k]))continue;
+   if(photo.sourceSha256&&photo.sourceSha256!==source.sourceSha256)continue;
+   if(photo.sourceSha1&&photo.sourceSha1!==source.sourceSha1)continue;
+   (profileData.nativePhotos??={})[hash]=[source.sourceSha256,source.url];
+  }
+ }
  if(aux?.hasContext)profileData.context=aux.context[profileId]??null;
  if(memberCatalog!==undefined)profileData.memberCatalog=memberCatalog;
  if(aux?.stylesFor){const styles={};for(const k of keys){const row=aux.stylesFor(k);if(row!==undefined)styles[k]=row}if(Object.keys(styles).length)profileData.styles=styles}

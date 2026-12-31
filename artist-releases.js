@@ -60,7 +60,9 @@ if(!area||!name||!/^[a-z0-9-]+$/.test(name))return;
 if(area.dataset.tracklineReleaseInitialized==='1')return;
 area.dataset.tracklineReleaseInitialized='1';
 const opt=(value,title)=>'<option value="'+e(value)+'">'+e(title)+'</option>';
-fetch('../releases/'+name+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(x=>{
+const revision=window.TracklineMetaData?.profileData?.releaseVersions?.[name];
+const versioned=/^[a-f0-9]{16}$/.test(revision||'');
+fetch('../releases/'+name+'.json'+(versioned?'?v='+revision:''),{cache:versioned?'default':'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(x=>{
  if(!Array.isArray(x.releases))throw Error('catalog');
 
  const works=x.releases.filter(w=>!w.identityPending && !w.sourceOnly && Array.isArray(w.tracks)&&w.tracks.length);

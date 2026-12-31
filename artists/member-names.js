@@ -33,5 +33,9 @@
   const small=document.createElement('small');small.append(' · ',src);dd.append(small);dl.append(dt,dd);
  }
  window.TracklineMemberNames={apply};
- fetch(new URL('member-chinese-names.json',location.href),{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(x=>{if(x?.records)apply(x.records)}).catch(()=>{});
+ const url=new URL('member-chinese-names.json',location.href);
+ const revision=window.TracklineMetaData?.profileData?.namesRevision;
+ const versioned=/^[a-f0-9]{16}$/.test(revision||'');
+ if(versioned)url.searchParams.set('v',revision);
+ fetch(url,{cache:versioned?'default':'no-cache'}).then(r=>r.ok?r.json():null).then(x=>{if(x?.records)apply(x.records)}).catch(()=>{});
 })();
