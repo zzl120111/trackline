@@ -5,7 +5,21 @@
  const web=(x,host)=>{try{const u=new URL(x);return u.protocol==='https:'&&(!host||u.hostname===host)?u.href:null}catch{return null}};
  const href=(url,text)=>{const u=web(url);return u?'<a href="'+e(u)+'" target="_blank" rel="noopener noreferrer">'+e(text)+'</a>':''};
  const has=(db,k)=>Object.prototype.hasOwnProperty.call(db,k)?db[k]:null;
- document.addEventListener?.('error',ev=>{const im=ev.target;if(im?.tagName!=='IMG'||!im.dataset?.repoFallback)return;const fallback=im.dataset.repoFallback;delete im.dataset.repoFallback;if(im.src!==fallback){im.src=fallback;}},true);
+ // Recover only from already verified alternative locations; do not retry failed URLs.
+ document.addEventListener?.('error',ev=>{
+  const im=ev.target;if(im?.tagName!=='IMG'||(!im.dataset?.repoFallbacks&&!im.dataset?.repoFallback))return;
+  let rows=[];try{rows=im.dataset.repoFallbacks?JSON.parse(im.dataset.repoFallbacks):[{src:im.dataset.repoFallback,kind:'source'}]}catch{}
+  delete im.dataset.repoFallback;delete im.dataset.repoFallbacks;
+  const resolve=u=>{try{return new URL(u,document.baseURI).href}catch{return ''}};
+  const current=resolve(im.currentSrc||im.src),i=rows.findIndex(r=>r?.src&&resolve(r.src)&&resolve(r.src)!==current);
+  if(i<0)return;
+  const choice=rows[i];rows=rows.slice(i+1);
+  if(rows.length)im.dataset.repoFallbacks=JSON.stringify(rows);
+  if(choice.kind==='backup'){
+   const cap=im.closest?.('figure')?.querySelector?.('figcaption');if(cap&&!cap.querySelector('.gallery-backup-note')){const note=document.createElement('span');note.className='gallery-backup-note';note.textContent=' · 原图加载失败，当前显示低清备用图';cap.append(note)}
+  }
+  im.src=choice.src;
+ },true);
  // Preserve all historical sources in the catalog; never render a verified low-quality
  // rendition or a known non-original derivative. A missing review remains unknown,
  // not verified HD. Check the exact reviewed rendition rather than the artist or title.
@@ -58,9 +72,32 @@
    const native=local&&db.profileData?.nativePhotos?.[p.localSha256];
    const nativeMatch=Array.isArray(native)&&typeof native[1]==='string'&&native[1].match(/^https:\/\/raw\.githubusercontent\.com\/zzl120111\/trackline-media-photos\/[a-f0-9]{40}\/(?:gen-[1-9][0-9]*|unclassified|solo)\/originals\/([a-f0-9]{64})\.(?:jpg|jpeg|png|webp)$/);
    const restored=nativeMatch&&native[0]===nativeMatch[1]&&(!p.sourceSha256||p.sourceSha256===native[0])?native[1]:null;
-   const img=restored||local||repoImage||web(p.url,'upload.wikimedia.org'),liz=(government?web(p.licenseUrl):null)||(tainan?web(p.licenseUrl,'www.tainan.gov.tw'):null)||(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=restored?p.w:local?p.localW:repoImage?stored.width:p.w,ph=restored?p.h:local?p.localH:repoImage?stored.height:p.h;
+   const originalImg=restored||local||repoImage||web(p.url,'upload.wikimedia.org');
+   const displayRow=p.sourceSha256&&db.profileData?.repoPreview?.[p.sourceSha256];
+   const displayVariants=displayRow?.sourceOriginal===(restored||repoImage)&&Array.isArray(displayRow.variants)?displayRow.variants.flatMap(v=>{
+    if(v.derivedDisplay!==true||v.strictHd!==false||v.sourceSha256!==p.sourceSha256||v.credit!==p.credit||v.license!==p.license||v.licenseUrl!==p.licenseUrl||v.sourcePage!==p.page||v.mime!=='image/webp'||!Number.isInteger(v.width)||!Number.isInteger(v.height)||Math.max(v.width,v.height)<1200||Math.max(v.width,v.height)>3000||Math.min(v.width,v.height)<720||!/^[a-f0-9]{64}$/.test(v.sha256)||!Number.isInteger(v.bytes)||v.bytes<1)return [];
+    if(!Array.isArray(v.previewProof)||![p.sourceSha256,v.sha256,v.path,v.width,v.height,v.bytes,p.page,p.credit,p.license,p.licenseUrl,displayRow.sourceOriginal].every((x,i)=>x===v.previewProof[i]))return [];
+    const expectedPath=new RegExp('^(?:gen-[1-9][0-9]*|unclassified|solo)/display/'+p.sourceSha256+'/'+v.sha256+'\\.webp$');
+    if(!expectedPath.test(v.path))return [];
+    const pagesURL='https://zzl120111.github.io/trackline-media-photos/'+v.path;
+    const isRaw=u=>typeof u==='string'&&new RegExp('^https://raw\\.githubusercontent\\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/'+v.path.replaceAll('.','\\.')+'$').test(u);
+    const verified=q=>q&&q.publicVerified===true&&q.httpStatus===200&&q.verifiedSha256===v.sha256&&q.verifiedContentType==='image/webp'&&q.verifiedUrl===q.url;
+    const candidates=[v.pagesProof,v.rawProof,v].filter(verified);
+    const pageSource=candidates.find(q=>q.url===pagesURL)?.url,rawSource=candidates.find(q=>isRaw(q.url))?.url;
+    return pageSource||rawSource?[{...v,url:pageSource||rawSource,rawFallback:pageSource?rawSource:null}]:[];
+   }):[];
+   const wanted=typeof matchMedia==='function'&&matchMedia('(max-width:720px)').matches?1200:1600;
+   const fast=displayVariants.find(v=>v.label===(wanted===1200?'mobile':'desktop'))||displayVariants.sort((a,b)=>Math.abs(Math.max(a.width,a.height)-wanted)-Math.abs(Math.max(b.width,b.height)-wanted))[0];
+   const img=fast?.url||originalImg,liz=(government?web(p.licenseUrl):null)||(tainan?web(p.licenseUrl,'www.tainan.gov.tw'):null)||(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=fast?.width||(restored?p.w:local?p.localW:repoImage?stored.width:p.w),ph=fast?.height||(restored?p.h:local?p.localH:repoImage?stored.height:p.h);
    if(!img||!liz||!(government||press||web(p.page,'commons.wikimedia.org'))||!Number.isInteger(pw)||!Number.isInteger(ph)||pw<=0||ph<=0)return '';
-   return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"'+(local&&repoImage?' data-repo-fallback="'+e(repoImage)+'"':(restored||(!local&&repoImage&&nativeOK))&&web(p.url,'upload.wikimedia.org')&&!p.url.includes('/thumb/')?' data-repo-fallback="'+e(p.url)+'"':'')+'><figcaption>'+e(!p.date||String(p.date).toLowerCase()==='unknown'?'日期待核':p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local||repoImage?p.localNote:'未裁切')+(verifiedArchiveDisplay?' · '+href(p.archiveOriginal.url,p.archiveOriginal.kind==='source-rendition'?'已保存高清展示原档':p.archiveOriginal.url.endsWith('.zip')?'原件归档ZIP':'原生高清原件')+' · '+e(p.archiveOriginal.originalWidth+'×'+p.archiveOriginal.originalHeight)+(p.archiveOriginal.directOriginalSHA256===p.sourceSha256&&typeof p.archiveOriginal.directOriginalUrl==='string'&&new RegExp('^https://raw\\.githubusercontent\\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/(?:gen-[1-9][0-9]*|unclassified|solo)/originals/'+p.sourceSha256+'\\.(?:jpg|jpeg|png|webp)$').test(p.archiveOriginal.directOriginalUrl)?' · '+href(p.archiveOriginal.directOriginalUrl,'查看原尺寸'):''):'')+(p.personalContext===true?' · 本人为主要拍摄对象的现场照片（背景有他人，不计严格单人原幅）':'')+(p.clarityReview?.verdict==='clear'?(p.clarityReview.method==='visual-source-rendition'?(verifiedArchiveDisplay?(p.sourceRenditionOnly===true?' · 公开高清展示版已保存并目视核验，非原始相机像素':' · 真实原件已确证归档，高清展示图已目视核验'):' · 清晰来源展示图已目视核验（全尺寸原图未核）'):' · 原图细节已目视核验'):p.clarityReview?.verdict==='unclear'?' · 原图清晰度不足（历史照片）':'')+'</figcaption></figure>';
+   const fallbackRows=[],addFallback=(src,kind)=>{if(src&&src!==img&&!fallbackRows.some(r=>r.src===src))fallbackRows.push({src,kind})};
+   if(fast?.rawFallback)addFallback(fast.rawFallback,'preview');
+   if(fast)addFallback(originalImg,'archive');
+   if(restored&&local)addFallback(local,'local');
+   if(local&&repoImage)addFallback(repoImage,'archive');
+   if(restored||(!local&&repoImage&&nativeOK)){const commons=web(p.url,'upload.wikimedia.org');if(commons&&!p.url.includes('/thumb/'))addFallback(commons,'source')}
+   if(backup){const idx=fallbackRows.findIndex(r=>r.kind==='source');if(idx>=0)fallbackRows.splice(idx,1);addFallback(backup,'backup')}
+   return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"'+(fallbackRows.length?' data-repo-fallbacks="'+e(JSON.stringify(fallbackRows))+'"':'')+'><figcaption>'+((p.strictHd!==true&&(p.displayQuality==='acceptable-standard'||p.clarityReview?.verdict==='acceptable'))?'标准清晰展示（非严格原图） · ':'')+(fast?'高清显示副本（原件保留） · '+href(displayRow.sourceOriginal,'查看原尺寸')+' · ':'')+e(!p.date||String(p.date).toLowerCase()==='unknown'?'日期待核':p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local||repoImage?p.localNote:'未裁切')+(verifiedArchiveDisplay?' · '+href(p.archiveOriginal.url,p.archiveOriginal.kind==='source-rendition'?'已保存高清展示原档':p.archiveOriginal.url.endsWith('.zip')?'原件归档ZIP':'原生高清原件')+' · '+e(p.archiveOriginal.originalWidth+'×'+p.archiveOriginal.originalHeight)+(p.archiveOriginal.directOriginalSHA256===p.sourceSha256&&typeof p.archiveOriginal.directOriginalUrl==='string'&&new RegExp('^https://raw\\.githubusercontent\\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/(?:gen-[1-9][0-9]*|unclassified|solo)/originals/'+p.sourceSha256+'\\.(?:jpg|jpeg|png|webp)$').test(p.archiveOriginal.directOriginalUrl)?' · '+href(p.archiveOriginal.directOriginalUrl,'查看原尺寸'):''):'')+(p.personalContext===true?' · 本人为主要拍摄对象的现场照片（背景有他人，不计严格单人原幅）':'')+(p.clarityReview?.verdict==='clear'?(p.clarityReview.method==='visual-source-rendition'?(verifiedArchiveDisplay?(p.sourceRenditionOnly===true?' · 公开高清展示版已保存并目视核验，非原始相机像素':' · 真实原件已确证归档，高清展示图已目视核验'):' · 清晰来源展示图已目视核验（全尺寸原图未核）'):' · 原图细节已目视核验'):p.clarityReview?.verdict==='unclear'?' · 原图清晰度不足（历史照片）':'')+'</figcaption></figure>';
   }
   // Dates, not ingestion order, determine gallery order; unknown dates are last.
   const dateKey=p=>{const v=String(p?.date??'').trim();return /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(v)?v+(v.length===4?'-99-99':v.length===7?'-99':''):'9999-99-99'};
@@ -288,18 +325,43 @@
   if(deferPhotos){
    const pending=new Set(box.querySelectorAll('img[data-original-src]'));
    for(const section of visuals)for(const im of section.querySelectorAll('img[data-original-src]'))pending.add(im);
-   const load=im=>{
+   // Desktop keeps the existing IO behavior. Mobile limits active image loads, also
+   // removing no-longer-visible queued items while a rapid swipe is in progress.
+   const mobile=typeof matchMedia==='function'&&matchMedia('(max-width:720px)').matches;
+   const queued=new Map();let inflight=0,printing=false;
+   const pump=()=>{
+    if(!mobile||printing)return;
+    while(inflight<2&&queued.size){
+     const [im]=[...queued.entries()].sort((a,b)=>b[1]-a[1])[0];queued.delete(im);if(!pending.has(im))continue;
+     load(im,true);
+    }
+   };
+   const load=(im,limited=false)=>{
     if(!pending.delete(im))return;
-    watcher.unobserve(im);
+    watcher.unobserve(im);queued.delete(im);
+    if(limited){
+     inflight++;
+     let requested='';
+     const done=()=>{im.removeEventListener('load',done);im.removeEventListener('error',error);inflight--;pump()};
+     const error=()=>{const next=im.src;if(next!==requested){requested=next;return}done()};
+     im.addEventListener('load',done);im.addEventListener('error',error);
+     // URL normalization matches the DOM src accessor, including relative paths.
+     try{requested=new URL(im.dataset.originalSrc,document.baseURI).href}catch{requested=im.dataset.originalSrc}
+    }
     im.loading='eager';
     im.src=im.dataset.originalSrc;
     delete im.dataset.originalSrc;
     if(!pending.size){watcher.disconnect();window.removeEventListener('beforeprint',printAll)}
    };
-   const printAll=()=>pending.forEach(load);
+   const printAll=()=>{printing=true;pending.forEach(im=>load(im));printing=false};
    const watcher=new IntersectionObserver(entries=>{
-    for(const entry of entries)if(entry.isIntersecting)load(entry.target);
-   },{rootMargin:'96px 0px 96px 0px'});
+    for(const entry of entries){
+     if(!entry.isIntersecting||(mobile&&entry.intersectionRatio<0.12)){queued.delete(entry.target);continue}
+     if(mobile){if(pending.has(entry.target))queued.set(entry.target,entry.intersectionRatio)}
+     else load(entry.target);
+    }
+    pump();
+   },mobile?{rootMargin:'32px 0px 32px 0px',threshold:0.12}:{rootMargin:'96px 0px 96px 0px'});
    pending.forEach(im=>watcher.observe(im));
    if(pending.size)window.addEventListener('beforeprint',printAll);
   }

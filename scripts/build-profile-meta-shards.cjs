@@ -25,6 +25,7 @@ function readAux(root){
   cache.set(catalog,selection);return selection;
  }
  const originals=read('native-photo-sources.json')?.originals||{};
+ const galleryDisplays=read('gallery-display-index.json')?.sources||{};
  // Use a content revision so unchanged JSON is reusable on repeat navigation.
  // Only hash files actually requested by profiles, once per build.
  const revisions=new Map();
@@ -35,7 +36,7 @@ function readAux(root){
   }
   return revisions.get(name);
  }
- return {hasContext,context,stylesFor,members,ages,originals,revision};
+ return {hasContext,context,stylesFor,members,ages,originals,galleryDisplays,revision};
 }
 function profileProjection(db,profileId,html,aux){
  // Existing HTML supplies precisely the catalog key used by the release filter.
@@ -67,6 +68,16 @@ function profileProjection(db,profileId,html,aux){
    if(photo.sourceSha256&&photo.sourceSha256!==source.sourceSha256)continue;
    if(photo.sourceSha1&&photo.sourceSha1!==source.sourceSha1)continue;
    (profileData.nativePhotos??={})[hash]=[source.sourceSha256,source.url];
+  }
+ }
+ if(profile&&aux?.galleryDisplays){
+  for(const photo of [profile.photo,...(profile.photos||[])]){
+   const hash=photo?.sourceSha256,source=hash&&aux.galleryDisplays[hash];if(!source||!source.profiles?.includes(profileId))continue;
+   if(photo.qualityExcluded||photo.rightsExcluded||photo.identityExcluded||photo.nonOriginalDerivative||photo.contextOnly)continue;
+   const exactOriginal=photo.repoDisplay?.url||profileData.nativePhotos?.[photo.localSha256]?.[1];
+   if(source.sourceOriginal!==exactOriginal||source.sourceSha256!==hash||source.sourcePage!==photo.page||source.credit!==photo.credit||source.license!==photo.license||source.licenseUrl!==photo.licenseUrl)continue;
+   if(!Array.isArray(source.variants)||!source.variants.some(v=>v.publicVerified===true))continue;
+   (profileData.repoPreview??={})[hash]=source;
   }
  }
  if(aux?.hasContext)profileData.context=aux.context[profileId]??null;
