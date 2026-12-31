@@ -1,9 +1,11 @@
 'use strict';
 const q=s=>document.querySelector(s), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]), normal=x=>String(x??'').toLowerCase().normalize('NFKC').trim();
-const search=window.TracklineArtistSearch, a=search.prepare(window.ArtistIndex??[],window.TracklineMemberSearch??[],window.TracklineDirectoryMeta??window.TracklineMetaData?.artists);const params=new URLSearchParams(location.search);let page=Math.max(1,Number.parseInt(params.get('page'),10)||1);
+const search=window.TracklineArtistSearch,rawArtists=window.ArtistIndex??[],rawMembers=window.TracklineMemberSearch??[],directoryMeta=window.TracklineDirectoryMeta??window.TracklineMetaData?.artists;let browseRows=search.browse(rawArtists,rawMembers),preparedRows=null;const params=new URLSearchParams(location.search);let page=Math.max(1,Number.parseInt(params.get('page'),10)||1);
 
 const sort=window.TracklineDirectorySort;
-const groupCategories=sort.attach(a,window.TracklineDirectoryMeta??window.TracklineMetaData?.artists);
+const groupCategories=sort.attach(browseRows,directoryMeta);
+// The default directory only needs display rows and ordering; exact search preparation waits for a real query.
+function fullSearchRows(){if(!preparedRows){const cachedKeys=new Map(browseRows.filter(r=>r.directoryNameKey).map(r=>[r.id,r.directoryNameKey]));preparedRows=search.prepare(rawArtists,rawMembers,directoryMeta);sort.attach(preparedRows,directoryMeta);for(const r of preparedRows)if(cachedKeys.has(r.id))r.directoryNameKey=cachedKeys.get(r.id);browseRows=preparedRows;}return preparedRows;}
 
 const term=q('#term');term.value=params.get('q')??'';
 let typingTimer,composing=false;
@@ -13,7 +15,7 @@ term.addEventListener('compositionstart',()=>{composing=true;clearTimeout(typing
 term.addEventListener('compositionend',()=>{composing=false;scheduleQuery()});
 term.addEventListener('input',e=>{if(!composing&&!e.isComposing)scheduleQuery()});
 const generationBox=q('#generation');const genNames=['','一','二','三','四','五','六','七','八','九','十'];
-for(const n of Array.from(new Set(a.map(r=>r.directoryCategory).filter(x=>x?.[0]===0).map(x=>x[1]))).sort((a,b)=>a-b)){if(![...generationBox.options].some(o=>sort.genNumber(o.value)===n)&&document.createElement){const option=document.createElement('option');option.value=(genNames[n]??String(n))+'代';option.textContent=option.value;generationBox.appendChild(option)}}
+for(const n of Array.from(new Set(browseRows.map(r=>r.directoryCategory).filter(x=>x?.[0]===0).map(x=>x[1]))).sort((a,b)=>a-b)){if(![...generationBox.options].some(o=>sort.genNumber(o.value)===n)&&document.createElement){const option=document.createElement('option');option.value=(genNames[n]??String(n))+'代';option.textContent=option.value;generationBox.appendChild(option)}}
 q('#generation').value=[...q('#generation').options].some(o=>o.value===params.get('gen'))?params.get('gen'):'';
 q('#record-type').value=['artist','member','song','album','limited'].includes(params.get('type'))?params.get('type'):'';
 const sortBox=q('#directory-sort');sortBox.value=params.get('sort')==='generation'?'generation':'alpha';sortBox.addEventListener('change',applyQuery);
@@ -28,7 +30,7 @@ function peopleFor(t,gen,scope,onlyWorks,mode){
  const key=JSON.stringify([t,gen,scope,mode]);
  if(key!==peopleKey||!peopleCache){
   peopleKey=key;
-  const {matches,suggested}=onlyWorks?{matches:[],suggested:false}:search.search(a,t,{generation:gen,scope});
+  const {matches,suggested}=onlyWorks?{matches:[],suggested:false}:search.search(t.trim()?fullSearchRows():browseRows,t,{generation:gen,scope});
   const rows=sort.ordered(matches,mode,Boolean(t.trim()));
   peopleCache={rows,suggested,wire:rows.map(({id,name,meta,status,scope,aliases,matchReason,matchScore,directoryCategory,directoryNameKey})=>({id,name,meta,status,scope,aliases,matchReason,matchScore,directoryCategory,directoryNameKey}))};
  }

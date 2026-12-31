@@ -21,7 +21,9 @@
   node.setAttribute('role','status');node.textContent='部分资料暂时无法读取，请稍后刷新重试。';
   host.append(node);
  };
+ const slimPath='detail-shards/metadata-detail-runtime.js';
  async function core(){
+  let mustUseFull=false;
   if(!known){ // Unknown/absent keys have no exact metadata records.
    const d=empty();window.TracklineMetaData=d.metadata;window.TracklineWorkIntroData=d.intro;
   }else{
@@ -30,15 +32,24 @@
     if(!response.ok)throw new Error('detail shard '+response.status);
     const d=await response.json();
     if(d.schema!=='trackline-detail-shard.v1'||d.key!==key||!d.metadata||!d.intro||!Array.isArray(d.metadata.releases)||!Array.isArray(d.intro.rows))throw new Error('Invalid detail shard');
+    const records=[...Object.values(d.metadata.entities??{}),...d.metadata.releases.map(row=>row[3])];
+    mustUseFull=records.some(x=>x&&typeof x==='object'&&(Object.hasOwn(x,'photo')||Object.hasOwn(x,'photos')));
     window.TracklineMetaData=d.metadata;window.TracklineWorkIntroData=d.intro;
    }catch{
+    mustUseFull=true;
     // Keep the old complete renderer if a CDN/cache or malformed-shard error occurs.
     await Promise.allSettled([load('metadata-data.js'+version),load('work-intro.js'+version)]);
     if(!window.TracklineMetaData||!window.TracklineWorkIntro)warn();
    }
   }
   const runtime=[];
-  if(!window.TracklineMeta)runtime.push(load('metadata.js'+version));
+  if(!window.TracklineMeta){
+   const slimEnabled=!mustUseFull&&cfg.metadataRuntime===slimPath;
+   const loadFull=()=>load('metadata.js'+version);
+   // A missing or invalid generated slim script must not strand the detail page.
+   // Exactly one previously supported full-runtime recovery; no repeated attempts.
+   runtime.push(slimEnabled?load(slimPath+version).then(()=>{if(!window.TracklineMeta)throw new Error('Slim metadata runtime did not initialize')}).catch(loadFull):loadFull());
+  }
   if(!window.TracklineWorkIntro)runtime.push(load('detail-shards/work-intro-runtime.js'+version));
   const result=await Promise.allSettled(runtime);
   if(result.some(x=>x.status==='rejected'))warn();

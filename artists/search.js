@@ -38,6 +38,12 @@ window.TracklineArtistSearch=(()=>{
   });
   return r.filter(x=>x.key);
  }
+ function baseRows(artists,members){
+  const basic=artists.filter(x=>/^artist-[a-z0-9-]+$/.test(x.id)).map(x=>({...x,name:decode(x.name),scope:'artist',aliases:[...new Set([x.name,...(names[x.id]??[]),...(Array.isArray(x.aliases)?x.aliases:[]),...(x.find??'').split(/[\/／、]/).map(x=>x.trim())].filter(Boolean))]}));
+  const personal=members.filter(([id])=>/^[a-z0-9-]+$/.test(id)).map(([id,name,native,group,aliases])=>({id:'member-'+id,name:decode(name),status:'成员档案',meta:group,group,scope:'member',aliases:[name,native,...aliases].filter(Boolean)}));
+  return [...basic,...personal];
+ }
+ function browse(artists,members){return baseRows(artists,members).map(row=>({...row,group:compact(row.group??'')}));}
  function prepare(artists,members,meta={}){
   // Repeated stage names, aliases and member variants share normalization
   // work. The preparation cache is discarded before any user query.
@@ -45,9 +51,7 @@ window.TracklineArtistSearch=(()=>{
   const memo=(map,fn,v)=>{if(!map.has(v))map.set(v,fn(v));return map.get(v);};
   const n=v=>memo(normalized,normal,v),c=v=>memo(compacted,x=>n(x).replace(/[^\p{L}\p{N}]/gu,''),v);
   const py=v=>memo(pinyins,x=>window.TracklinePinyin?.(x)??[],v),fold=v=>memo(folds,window.TracklineHanFold??(x=>x),v);
-  const basic=artists.filter(x=>/^artist-[a-z0-9-]+$/.test(x.id)).map(x=>({...x,name:decode(x.name),scope:'artist',aliases:[...new Set([x.name,...(names[x.id]??[]),...(Array.isArray(x.aliases)?x.aliases:[]),...(x.find??'').split(/[\/／、]/).map(x=>x.trim())].filter(Boolean))]}));
-  const personal=members.filter(([id])=>/^[a-z0-9-]+$/.test(id)).map(([id,name,native,group,aliases])=>({id:'member-'+id,name:decode(name),status:'成员档案',meta:group,group,scope:'member',aliases:[name,native,...aliases].filter(Boolean)}));
-  return [...basic,...personal].map(row=>{
+  return baseRows(artists,members).map(row=>{
    const explicit=[row.name,...(row.scope==='member'?row.aliases:row.aliases.filter(x=>!(x??'').includes(' '))),...(names[row.id]??[])];
    const alias=[...row.aliases,...row.aliases.flatMap(s=>n(s).match(/[가-힣]+|\p{Script=Han}+/gu)??[])];
    const focused=[...new Set([...explicit,...alias.flatMap(s=>n(s).match(/[가-힣]+|\p{Script=Han}+/gu)??[])])];
@@ -134,5 +138,5 @@ window.TracklineArtistSearch=(()=>{
   }
   return {matches:output.sort((a,b)=>b[1]-a[1]).map(x=>x[0]),suggested:false};
  }
- return {prepare,search};
+ return {prepare,browse,search};
 })();

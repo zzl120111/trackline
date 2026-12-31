@@ -1,7 +1,7 @@
 'use strict';
 // Build-only projections for exact detail pages. The canonical datasets and
 // authored HTML remain unchanged in the repository; only Pages output is patched.
-const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),vm=require('node:vm');
 const digest=s=>crypto.createHash('sha256').update(s).digest('hex');
 const asJson=s=>JSON.parse(s.trim().replace(/;$/,''));
 function read(root){
@@ -35,11 +35,25 @@ function project(raw){
  }
  return {release,entity};
 }
+// Detail pages currently contain covers and textual metadata, never artist portraits.
+// Keep the full canonical runtime and data. A photo-bearing future detail record disables
+// this build-time optimization instead of omitting any potentially renderable photo.
+function detailRuntime(metadata,source){
+ const records=[...Object.values(metadata.entities??{}),...(metadata.releases??[]).map(row=>row[3])];
+ if(records.some(x=>x&&typeof x==='object'&&(Object.hasOwn(x,'photo')||Object.hasOwn(x,'photos'))))return null;
+ const start='  function photoItem(p){',end='  // Dates, not ingestion order, determine gallery order; unknown dates are last.';
+ const a=source.indexOf(start),b=source.indexOf(end,a);
+ if(a<0||b<=a||source.indexOf(start,a+start.length)>=0||source.indexOf(end,b+end.length)>=0)return null;
+ const slim=source.slice(0,a)+'  function photoItem(){return \'\';} // No artist-photo records in validated detail shards.\n'+source.slice(b);
+ new vm.Script(slim);return slim;
+}
 function build(root,loaderPath=path.join(__dirname,'..','detail-loader.js')){
  const raw=read(root),groups=project(raw),out=path.join(root,'detail-shards');fs.mkdirSync(out,{recursive:true});
  const loader=fs.readFileSync(loaderPath,'utf8');
  const version=digest(raw.metadataText+raw.workText+loader+fs.readFileSync(__filename,'utf8')+['metadata.js','release.js','entity.js'].map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('')).slice(0,20);
- const sizes={release:[],entity:[]},manifest={version,release:{},entity:{}};
+ const sizes={release:[],entity:[]},manifest={version,release:{},entity:{},metadataRuntime:'metadata.js'};
+ const slim=detailRuntime(raw.metadata,fs.readFileSync(path.join(root,'metadata.js'),'utf8'));
+ if(slim!==null){manifest.metadataRuntime='detail-shards/metadata-detail-runtime.js';fs.writeFileSync(path.join(out,'metadata-detail-runtime.js'),slim);}
  fs.writeFileSync(path.join(out,'work-intro-runtime.js'),raw.runtime);
  for(const [kind,map] of Object.entries(groups)){
   const dir=path.join(out,kind);fs.mkdirSync(dir,{recursive:true});
@@ -50,7 +64,7 @@ function build(root,loaderPath=path.join(__dirname,'..','detail-loader.js')){
  }
  const entry='window.TracklineDetailConfig='+JSON.stringify(manifest)+';\n'+loader;
  fs.writeFileSync(path.join(out,'detail-entry.js'),entry);
- const bytes={loader:Buffer.byteLength(entry),runtime:Buffer.byteLength(raw.runtime),canonical:Buffer.byteLength(raw.metadataText)+Buffer.byteLength(raw.workText)};
+ const bytes={loader:Buffer.byteLength(entry),runtime:Buffer.byteLength(raw.runtime),canonical:Buffer.byteLength(raw.metadataText)+Buffer.byteLength(raw.workText),metadataRuntime:Buffer.byteLength(slim??fs.readFileSync(path.join(root,'metadata.js'),'utf8')),fullMetadataRuntime:fs.statSync(path.join(root,'metadata.js')).size};
  for(const file of ['album.html','song.html','release.html']){
   const f=path.join(root,file);let html=fs.readFileSync(f,'utf8');
   // Preserve ordering of catalog, route, collaboration and presentation scripts.
@@ -65,12 +79,12 @@ function build(root,loaderPath=path.join(__dirname,'..','detail-loader.js')){
    return tag;
   });
   if(removed!==3||main!==1)throw Error('Unexpected detail script configuration '+file);
-  const pre=['metadata.js','detail-shards/work-intro-runtime.js',file==='release.html'?'release.js':'entity.js']
+  const pre=[manifest.metadataRuntime,'detail-shards/work-intro-runtime.js',file==='release.html'?'release.js':'entity.js']
    .map(src=>'<link rel="preload" as="script" href="'+src+'?v='+version+'">').join('');
   html=html.replace('</head>',pre+'</head>');fs.writeFileSync(f,html);
  }
  const summary=s=>({files:s.length,bytes:s.reduce((a,b)=>a+b,0),median:s.sort((a,b)=>a-b)[Math.floor(s.length/2)]??0,max:Math.max(0,...s)});
  return {version,bytes,release:summary(sizes.release),entity:summary(sizes.entity)};
 }
-module.exports={read,project,build};
+module.exports={read,project,build,detailRuntime};
 if(require.main===module)console.log('Detail page metadata shards:',build(process.argv[2]??process.cwd()));
