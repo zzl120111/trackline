@@ -93,3 +93,9 @@ document.addEventListener('click',event=>{
  document.body.append(el);const remove=()=>{el.remove();if(effect===el)effect=null};el.addEventListener('animationend',ev=>{if(ev.target===el)remove()},{once:true});setTimeout(remove,720);
 },true);
 })();
+
+// Compact chart ranks are fetched only by the specific artist or song page.
+(()=>{if(typeof document==='undefined'||!document.head||typeof location==='undefined'||location.hostname!=='zzl120111.github.io')return;
+const p=location.pathname,query=new URLSearchParams(location.search);if(!(/^\/trackline\/artists\/(artist|member)-[a-z0-9-]+\.html$/.test(p)||p==='/trackline/song.html'||p==='/trackline/release.html'&&query.has('track')&&query.get('credit')!=='1'))return;
+if(document.getElementById('tl-chart-profile-js'))return;const script=document.createElement('script');script.id='tl-chart-profile-js';script.src='https://zzl120111.github.io/trackline/chart-profile.js?v=20261231-chartprofile1';document.head.append(script);
+})();
