@@ -28,7 +28,7 @@ test('fractional SVG viewBoxes render with integer HTML dimensions, preserving r
  const vm=require('node:vm');
  const source=fs.readFileSync(path.join(root,'metadata.js'),'utf8');
  const make=tag=>({
-  tagName:tag.toUpperCase(),children:[],classList:{add(){}},append(...nodes){this.children.push(...nodes)},
+  tagName:tag.toUpperCase(),children:[],style:{},dataset:{},listeners:{},addEventListener(k,f){this.listeners[k]=f},classList:{add(){}},append(...nodes){this.children.push(...nodes)},
   querySelector(){return null},querySelectorAll(){return []},setAttribute(){},remove(){},after(){}
  });
  const main=make('main'),card=make('section');
@@ -42,6 +42,13 @@ test('fractional SVG viewBoxes render with integer HTML dimensions, preserving r
  const data={artists:{'artist-example':{logos:[mark]}}};
  const doc={querySelector:()=>main,createElement:make,createTextNode:text=>({textContent:text})};
  vm.runInNewContext(source,{URL,fetch:()=>Promise.resolve({ok:false}),location:{pathname:'/artists/artist-example.html'},document:doc,window:{TracklineMetaData:data}});
+ const find=node=>[node,...(node.children||[]).flatMap(find)];
+ const panel=find(main).find(x=>x.tagName==='DETAILS');
+ assert.ok(panel&&!panel.open);
+ const marks=find(panel).filter(x=>x.tagName==='IMG');
+ assert.ok(marks.length&&marks.every(im=>!im.src&&im.dataset.markOriginal));
+ panel.querySelectorAll=()=>marks.filter(im=>im.dataset.markOriginal);
+ panel.open=true;panel.listeners.toggle();
  const rendered=[];
  const collect=node=>{if(node.tagName==='IMG')rendered.push([node.src,node.width,node.height]);for(const child of node.children??[])collect(child)};
  collect(main);

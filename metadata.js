@@ -25,21 +25,50 @@
   return index.get(page)?.get(url)??emptyPhotoMatches;
  }
 
- // Recover only from already verified alternative locations; do not retry failed URLs.
- document.addEventListener?.('error',ev=>{
-  const im=ev.target;if(im?.tagName!=='IMG'||(!im.dataset?.repoFallbacks&&!im.dataset?.repoFallback))return;
-  let rows=[];try{rows=im.dataset.repoFallbacks?JSON.parse(im.dataset.repoFallbacks):[{src:im.dataset.repoFallback,kind:'source'}]}catch{}
-  delete im.dataset.repoFallback;delete im.dataset.repoFallbacks;
-  const resolve=u=>{try{return new URL(u,document.baseURI).href}catch{return ''}};
-  const current=resolve(im.currentSrc||im.src),i=rows.findIndex(r=>r?.src&&resolve(r.src)&&resolve(r.src)!==current);
-  if(i<0)return;
-  const choice=rows[i];rows=rows.slice(i+1);
-  if(rows.length)im.dataset.repoFallbacks=JSON.stringify(rows);
-  if(choice.kind==='backup'){
-   const cap=im.closest?.('figure')?.querySelector?.('figcaption');if(cap&&!cap.querySelector('.gallery-backup-note')){const note=document.createElement('span');note.className='gallery-backup-note';note.textContent=' · 原图加载失败，当前显示低清备用图';cap.append(note)}
+ // Only try the original and its verified locations. A fresh attempt is bounded,
+ // even if the browser fires several error / online events in quick succession.
+ const recoveries=new WeakMap();
+ function clearFailure(im){
+  const state=recoveries.get(im);if(!state)return;
+  clearTimeout(state.timer);state.note?.remove();recoveries.delete(im);
+ }
+ function imageFailed(ev){
+  const im=ev.target;if(im?.tagName!=='IMG'||!im.dataset)return;
+  const fig=im.closest?.('figure'),cover=im.classList?.contains('release-cover-art');
+  if(!cover&&!fig?.classList?.contains('sourced-photo')&&!im.dataset.repoFallbacks&&!im.dataset.repoFallback)return;
+  let state=recoveries.get(im);
+  if(!state){
+   let rows=[];try{rows=im.dataset.repoFallbacks?JSON.parse(im.dataset.repoFallbacks):[{src:im.dataset.repoFallback}]}catch{}
+   const primary=im.src;
+   const urls=new Set([primary]);
+   if(Array.isArray(rows))for(const r of rows){
+    if(!r?.src||r.kind==='backup'||r.kind==='preview')continue;
+    try{const u=new URL(r.src,document.baseURI);if(u.protocol==='https:'||u.origin===location.origin)urls.add(u.href)}catch{}
+   }
+   state={primary,remaining:[...urls].slice(1),retried:false};recoveries.set(im,state);
   }
-  im.src=choice.src;
- },true);
+  if(state.timer||state.note)return;
+  if(state.remaining.length&&navigator.onLine!==false){im.src=state.remaining.shift();return}
+  const retry=()=>{
+   state.timer=0;
+   if(!im.isConnected||recoveries.get(im)!==state||im.naturalWidth)return;
+   state.retried=true;im.src=state.primary;
+  };
+  if(!state.retried&&navigator.onLine!==false){state.timer=setTimeout(retry,1100);return}
+  if(!fig)return;
+  const note=document.createElement('p'),button=document.createElement('button');
+  note.className='muted cover-load-note';button.type='button';button.textContent='重新加载原图';
+  note.append('原图暂时无法显示。',button);fig.append(note);state.note=note;
+  button.addEventListener('click',()=>{clearFailure(im);im.src=state.primary},{once:true});
+ }
+ document.addEventListener?.('error',imageFailed,true);
+ document.addEventListener?.('load',ev=>{if(ev.target?.tagName==='IMG'&&ev.target.naturalWidth)clearFailure(ev.target)},true);
+ window.addEventListener?.('online',()=>{
+  for(const im of document.querySelectorAll('figure.sourced-photo img,figure img.release-cover-art')){
+   const state=recoveries.get(im);
+   if(state&&!im.naturalWidth){clearFailure(im);im.src=state.primary}
+  }
+ });
  // Preserve all historical sources in the catalog; never render a verified low-quality
  // rendition or a known non-original derivative. A missing review remains unknown,
  // not verified HD. Check the exact reviewed rendition rather than the artist or title.
@@ -114,34 +143,18 @@
    const mirrorPage=mirrorValid&&mirrorProof(mirrorRow.pagesProof)&&mirrorRow.pagesProof.url==='https://zzl120111.github.io/trackline-media-photos/'+mirrorRow.path?mirrorRow.pagesProof.url:null;
    const mirrorRaw=mirrorPage&&mirrorProof(mirrorRow.rawProof)&&new RegExp('^https://raw\\.githubusercontent\\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/'+mirrorRow.path.replaceAll('.','\\.')+'$').test(mirrorRow.rawProof.url)?mirrorRow.rawProof.url:null;
    const mirrored=mirrorPage&&mirrorRaw?mirrorPage:null;
-   const originalImg=mirrored||restored||local||repoImage||web(p.url,'upload.wikimedia.org');
-   const displayRow=p.sourceSha256&&db.profileData?.repoPreview?.[p.sourceSha256];
-   const localPreviewSource=displayRow&&local&&!mirrored&&p.sourceSha256===p.localSha256&&displayRow.sourceLocalSha256===p.localSha256&&displayRow.sourceLocalPath===p.localPath&&displayRow.sourceOriginal==='https://zzl120111.github.io/trackline/'+p.localPath&&displayRow.sourceLocalProof?.publicVerified===true&&displayRow.sourceLocalProof?.httpStatus===200&&displayRow.sourceLocalProof?.verifiedSha256===p.localSha256&&displayRow.sourceLocalProof?.url===displayRow.sourceOriginal&&displayRow.sourceLocalProof?.verifiedWidth===p.localW&&displayRow.sourceLocalProof?.verifiedHeight===p.localH;
-   const displayVariants=(localPreviewSource||displayRow?.sourceOriginal===(mirrorRaw||restored||repoImage))&&Array.isArray(displayRow.variants)?displayRow.variants.flatMap(v=>{
-    if(v.derivedDisplay!==true||v.strictHd!==false||v.sourceSha256!==p.sourceSha256||v.credit!==p.credit||v.license!==p.license||v.licenseUrl!==p.licenseUrl||v.sourcePage!==p.page||v.mime!=='image/webp'||!Number.isInteger(v.width)||!Number.isInteger(v.height)||Math.max(v.width,v.height)<1200||Math.max(v.width,v.height)>3000||Math.min(v.width,v.height)<720||!/^[a-f0-9]{64}$/.test(v.sha256)||!Number.isInteger(v.bytes)||v.bytes<1)return [];
-    if(!Array.isArray(v.previewProof)||![p.sourceSha256,v.sha256,v.path,v.width,v.height,v.bytes,p.page,p.credit,p.license,p.licenseUrl,displayRow.sourceOriginal].every((x,i)=>x===v.previewProof[i]))return [];
-    const expectedPath=new RegExp('^(?:gen-[1-9][0-9]*|unclassified|solo)/display/'+p.sourceSha256+'/'+v.sha256+'\\.webp$');
-    if(!expectedPath.test(v.path))return [];
-    const pagesURL='https://zzl120111.github.io/trackline-media-photos/'+v.path;
-    const isRaw=u=>typeof u==='string'&&new RegExp('^https://raw\\.githubusercontent\\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/'+v.path.replaceAll('.','\\.')+'$').test(u);
-    const verified=q=>q&&q.publicVerified===true&&q.httpStatus===200&&q.verifiedSha256===v.sha256&&q.verifiedContentType==='image/webp'&&q.verifiedUrl===q.url;
-    const candidates=[v.pagesProof,v.rawProof,v].filter(verified);
-    const pageSource=candidates.find(q=>q.url===pagesURL)?.url,rawSource=candidates.find(q=>isRaw(q.url))?.url;
-    return pageSource||rawSource?[{...v,url:pageSource||rawSource,rawFallback:pageSource?rawSource:null}]:[];
-   }):[];
-   const wanted=typeof matchMedia==='function'&&matchMedia('(max-width:720px)').matches?1200:1600;
-   const fast=displayVariants.find(v=>v.label===(wanted===1200?'mobile':'desktop'))||(wanted===1200?displayVariants.sort((a,b)=>Math.abs(Math.max(a.width,a.height)-wanted)-Math.abs(Math.max(b.width,b.height)-wanted))[0]:null);
-   const img=fast?.url||originalImg,liz=(government?web(p.licenseUrl):null)||(tainan?web(p.licenseUrl,'www.tainan.gov.tw'):null)||(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=fast?.width||(restored?p.w:local?p.localW:repoImage?stored.width:p.w),ph=fast?.height||(restored?p.h:local?p.localH:repoImage?stored.height:p.h);
+   const commonsOriginal=web(p.url,'upload.wikimedia.org');
+   const sourceOriginal=commonsOriginal&&!commonsOriginal.includes('/thumb/')&&p.sourceSha256&&p.sourceOriginalFullFrame&&!p.sourceRenditionOnly?commonsOriginal:null;
+   const originalImg=mirrored||restored||(nativeOK||segmentedOK?repoImage:null)||(local&&p.sourceSha256===p.localSha256?local:null)||sourceOriginal||local||repoImage||web(p.url,'upload.wikimedia.org');
+   const img=originalImg,liz=(government?web(p.licenseUrl):null)||(tainan?web(p.licenseUrl,'www.tainan.gov.tw'):null)||(press?web(p.permissionSource,'prtimes.com'):null)||web(p.licenseUrl,'creativecommons.org')||(p.license==='Public domain'&&p.licenseUrl===p.page?web(p.licenseUrl,'commons.wikimedia.org'):null),pw=(restored||img===sourceOriginal?p.w:local?p.localW:repoImage?stored.width:p.w),ph=(restored||img===sourceOriginal?p.h:local?p.localH:repoImage?stored.height:p.h);
    if(!img||!liz||!(government||press||web(p.page,'commons.wikimedia.org'))||!Number.isInteger(pw)||!Number.isInteger(ph)||pw<=0||ph<=0)return '';
    const fallbackRows=[],addFallback=(src,kind)=>{if(src&&src!==img&&!fallbackRows.some(r=>r.src===src))fallbackRows.push({src,kind})};
-   if(fast?.rawFallback)addFallback(fast.rawFallback,'preview');
-   if(fast)addFallback(originalImg,'archive');
    if(mirrored)addFallback(mirrorRaw,'archive');
-   if(restored&&local&&!mirrored)addFallback(local,'local');
-   if(local&&repoImage)addFallback(repoImage,'archive');
-   if(restored||(!local&&repoImage&&nativeOK)){const commons=web(p.url,'upload.wikimedia.org');if(commons&&!p.url.includes('/thumb/'))addFallback(commons,'source')}
-   if(backup){const idx=fallbackRows.findIndex(r=>r.kind==='source');if(idx>=0)fallbackRows.splice(idx,1);addFallback(backup,'backup')}
-   return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"'+(fallbackRows.length?' data-repo-fallbacks="'+e(JSON.stringify(fallbackRows))+'"':'')+'><figcaption>'+(mirrored?href(mirrored,'查看原尺寸')+' · ':'')+((p.strictHd!==true&&(p.displayQuality==='acceptable-standard'||p.clarityReview?.verdict==='acceptable'))?'标准清晰展示（非严格原图） · ':'')+(fast?'高清显示副本（原件保留） · '+href(displayRow.sourceOriginal,'查看原尺寸')+' · ':'')+e(!p.date||String(p.date).toLowerCase()==='unknown'?'日期待核':p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local||repoImage?p.localNote:'未裁切')+(verifiedArchiveDisplay?' · '+href(p.archiveOriginal.url,p.archiveOriginal.kind==='segmented-native-original'?'查看分片重组原尺寸':p.archiveOriginal.kind==='source-rendition'?'已保存高清展示原档':p.archiveOriginal.url.endsWith('.zip')?'原件归档ZIP':'原生高清原件')+' · '+e(p.archiveOriginal.originalWidth+'×'+p.archiveOriginal.originalHeight)+(p.archiveOriginal.directOriginalSHA256===p.sourceSha256&&typeof p.archiveOriginal.directOriginalUrl==='string'&&new RegExp('^https://raw\\.githubusercontent\\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/(?:gen-[1-9][0-9]*|unclassified|solo)/originals/'+p.sourceSha256+'\\.(?:jpg|jpeg|png|webp)$').test(p.archiveOriginal.directOriginalUrl)?' · '+href(p.archiveOriginal.directOriginalUrl,'查看原尺寸'):''):'')+(p.personalContext===true?' · 本人为主要拍摄对象的现场照片（背景有他人，不计严格单人原幅）':'')+(p.clarityReview?.verdict==='clear'?(p.clarityReview.method==='visual-source-rendition'?(verifiedArchiveDisplay?(p.sourceRenditionOnly===true?' · 公开高清展示版已保存并目视核验，非原始相机像素':' · 真实原件已确证归档，高清展示图已目视核验'):' · 清晰来源展示图已目视核验（全尺寸原图未核）'):' · 原图细节已目视核验'):p.clarityReview?.verdict==='unclear'?' · 原图清晰度不足（历史照片）':'')+'</figcaption></figure>';
+   if(restored)addFallback(restored,'archive');
+   if(repoImage&&(nativeOK||segmentedOK))addFallback(repoImage,'archive');
+   if(local&&p.localSha256===p.sourceSha256)addFallback(local,'local');
+   if((restored||nativeOK||segmentedOK||sourceOriginal)&&commonsOriginal&&!commonsOriginal.includes('/thumb/'))addFallback(commonsOriginal,'source');
+   return '<figure class="sourced-photo"><img src="'+e(img)+'" alt="'+e(p.alt)+'" width="'+pw+'" height="'+ph+'" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer"'+(fallbackRows.length?' data-repo-fallbacks="'+e(JSON.stringify(fallbackRows))+'"':'')+'><figcaption>'+(mirrored?href(mirrored,'查看原尺寸')+' · ':'')+((p.strictHd!==true&&(p.displayQuality==='acceptable-standard'||p.clarityReview?.verdict==='acceptable'))?'标准清晰展示（非严格原图） · ':'')+e(!p.date||String(p.date).toLowerCase()==='unknown'?'日期待核':p.date)+(p.dateNote?'（'+e(p.dateNote)+'）':'')+' · '+e(p.credit)+' · '+href(p.page,'图源')+' · '+href(liz,p.license)+' · '+e(local||repoImage?p.localNote:'未裁切')+(verifiedArchiveDisplay?' · '+href(p.archiveOriginal.url,p.archiveOriginal.kind==='segmented-native-original'?'查看分片重组原尺寸':p.archiveOriginal.kind==='source-rendition'?'已保存高清展示原档':p.archiveOriginal.url.endsWith('.zip')?'原件归档ZIP':'原生高清原件')+' · '+e(p.archiveOriginal.originalWidth+'×'+p.archiveOriginal.originalHeight)+(p.archiveOriginal.directOriginalSHA256===p.sourceSha256&&typeof p.archiveOriginal.directOriginalUrl==='string'&&new RegExp('^https://raw\\.githubusercontent\\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/(?:gen-[1-9][0-9]*|unclassified|solo)/originals/'+p.sourceSha256+'\\.(?:jpg|jpeg|png|webp)$').test(p.archiveOriginal.directOriginalUrl)?' · '+href(p.archiveOriginal.directOriginalUrl,'查看原尺寸'):''):'')+(p.personalContext===true?' · 本人为主要拍摄对象的现场照片（背景有他人，不计严格单人原幅）':'')+(p.clarityReview?.verdict==='clear'?(p.clarityReview.method==='visual-source-rendition'?(verifiedArchiveDisplay?(p.sourceRenditionOnly===true?' · 公开高清展示版已保存并目视核验，非原始相机像素':' · 真实原件已确证归档，高清展示图已目视核验'):' · 清晰来源展示图已目视核验（全尺寸原图未核）'):' · 原图细节已目视核验'):p.clarityReview?.verdict==='unclear'?' · 原图清晰度不足（历史照片）':'')+'</figcaption></figure>';
   }
   // Dates, not ingestion order, determine gallery order; unknown dates are last.
   const dateKey=p=>{const v=String(p?.date??'').trim();return /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(v)?v+(v.length===4?'-99-99':v.length===7?'-99':''):'9999-99-99'};
@@ -218,7 +231,6 @@
   const artwork=coverUrl&&coverSource&&Number.isInteger(c.w)&&Number.isInteger(c.h)&&c.w>0&&c.h>0&&c.w<=(isExact0610?Math.max(c.w,c.h):c.provider==="PLAVE Japan official"&&exactOK&&cu==="https://image.weversejapan.com/official/live/plave/contents/Discography/a722049d9da047bfa1068245e06bfbb1.jpg"?8534:c.provider==="ITZY Japan Official"&&exactOK?7000:c.provider==="TWICE Japan Official"&&exactOK?4500:(c.provider==="FNC Entertainment official"||c.provider==="BOYNEXTDOOR Japan official")&&exactOK?3000:c.provider==="WAKEONE official"&&exactOK?2560:2048)&&c.h<=(isExact0610?Math.max(c.w,c.h):c.provider==="PLAVE Japan official"&&exactOK&&cu==="https://image.weversejapan.com/official/live/plave/contents/Discography/a722049d9da047bfa1068245e06bfbb1.jpg"?8534:c.provider==="ITZY Japan Official"&&exactOK?7000:c.provider==="TWICE Japan Official"&&exactOK?4500:(c.provider==="FNC Entertainment official"||c.provider==="BOYNEXTDOOR Japan official")&&exactOK?3000:c.provider==="WAKEONE official"&&exactOK?2560:2048)&&c.w/c.h>=0.5&&c.w/c.h<=2?'<figure class="release-cover"><a href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer"><img class="release-cover-art" src="'+e(coverUrl)+'" alt="'+e(c.title)+' '+(c.inherited?'所属发行封面':'正式发行封面')+'" width="'+c.w+'" height="'+c.h+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>'+e(c.title)+' · '+(c.inherited?'所属发行封面':'发行封面')+(allowedLocal&&c.license?' · '+e(c.license):'')+(allowedLocal&&c.permissionTicket==='2013102510001373'&&c.provider!=='Wikimedia Commons'?' · '+href(c.licenseUrl,'使用许可')+' · '+href(c.permissionSource,'授权记录'):'')+(c.clarityReview?.verdict==='clear'?' · 原图细节已核':c.clarityReview?.verdict==='unclear'?' · 原图清晰度不足，目前保留原源':'')+'<a class="release-cover-provider" href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer">'+providerLabel+'</a></figcaption></figure>':'';
   return finish(artwork);
  }
- if(typeof document.addEventListener==='function')document.addEventListener('error',event=>{const img=event.target;if(!img?.classList?.contains('release-cover-art'))return;const figure=img.closest('figure');if(!figure||figure.querySelector('.cover-load-note'))return;img.hidden=true;const note=document.createElement('p');note.className='muted cover-load-note';note.textContent='封面原图暂未加载，可打开下方原图来源链接查看。';figure.append(note);},true);
  const key=location.pathname.split('/').pop()?.replace(/\.html$/,'');
  const root=document.querySelector('main');
  // Artist metadata belongs in the authored profile, not a second standalone card.
@@ -386,7 +398,11 @@
     if(limited){
      inflight++;
      let requested='';
-     const done=()=>{im.removeEventListener('load',done);im.removeEventListener('error',error);inflight--;pump()};
+     // A request can hang indefinitely without an error. Release its queue
+     // slot without cancelling an original that is still downloading.
+     let settled=false;
+     const timeout=setTimeout(()=>done(),12000);
+     const done=()=>{if(settled)return;settled=true;clearTimeout(timeout);im.removeEventListener('load',done);im.removeEventListener('error',error);inflight--;pump()};
      const error=()=>{const next=im.src;if(next!==requested){requested=next;return}done()};
      im.addEventListener('load',done);im.addEventListener('error',error);
      // URL normalization matches the DOM src accessor, including relative paths.
@@ -400,12 +416,12 @@
    const printAll=()=>{printing=true;pending.forEach(im=>load(im));printing=false};
    const watcher=new IntersectionObserver(entries=>{
     for(const entry of entries){
-     if(!entry.isIntersecting||(mobile&&entry.intersectionRatio<0.12)){queued.delete(entry.target);continue}
+     if(!entry.isIntersecting){queued.delete(entry.target);continue}
      if(mobile){if(pending.has(entry.target))queued.set(entry.target,entry.intersectionRatio)}
      else load(entry.target);
     }
     pump();
-   },mobile?{rootMargin:'32px 0px 32px 0px',threshold:0.12}:{rootMargin:'96px 0px 96px 0px'});
+   },mobile?{rootMargin:'32px 0px 32px 0px',threshold:0}:{rootMargin:'96px 0px 96px 0px'});
    pending.forEach(im=>watcher.observe(im));
    if(pending.size)window.addEventListener('beforeprint',printAll);
   }
