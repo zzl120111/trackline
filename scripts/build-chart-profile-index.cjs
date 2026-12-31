@@ -62,8 +62,9 @@ function build(root){
  for(const r of rows){const k=find(r.entry);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r.row)}
  const folder=path.join(root,'chart-profile');fs.mkdirSync(folder,{recursive:true});for(const f of ['artists','groups','access'])fs.mkdirSync(path.join(folder,f),{recursive:true});
  const write=(f,d)=>fs.writeFileSync(path.join(folder,f),JSON.stringify(d)+'\n');
- for(const [id,list] of profiles)write('artists/'+id+'.json',{kind:'artist',date:latest.date,dates,weeklyDates,rows:list});
- for(const [rootKey,list] of groups){const hash=keyfile(rootKey);write('groups/'+hash+'.json',{kind:'song',date:latest.date,dates,weeklyDates,rows:list});}
+ const periodsFor=list=>Object.fromEntries([...new Set(list.filter(r=>r.mode==='weekly').map(r=>r.platform))].map(p=>[p,weeklyDates[p]]));
+ for(const [id,list] of profiles)write('artists/'+id+'.json',{kind:'artist',date:latest.date,dates,weeklyDates:periodsFor(list),rows:list});
+ for(const [rootKey,list] of groups){const hash=keyfile(rootKey);write('groups/'+hash+'.json',{kind:'song',date:latest.date,dates,weeklyDates:periodsFor(list),rows:list});}
  const needEntry=new Set(rows.filter(r=>!r.sid).map(r=>r.entry));
  for(const k of parent.keys()){if(k.startsWith('p:')||k.startsWith('c:')&&!needEntry.has(k))continue;const rootKey=find(k);write('access/'+keyfile(k)+'.json',{group:keyfile(rootKey)});}
  // Only current chart table routes are needed by the primary listing; no duplicate row data.

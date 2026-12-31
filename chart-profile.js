@@ -29,7 +29,7 @@ function plot(data,platform){
  const points=dates.map(d=>list.filter(r=>(weekly?r.weekEnd:r.date)===d).sort((a,b)=>a.rank-b.rank)[0]??null);
  // The official chart explicitly supplies prior-week position for each recording.
  // This is safe for a song, not a whole-artist best rank on incomplete weeks.
- if(weekly&&!isArtist){for(let i=points.length-1;i>0;i--){const r=points[i];if(!r||!Number.isInteger(r.lastWeek)||r.lastWeek<1)continue;if(!points[i-1]||(!r.weeklyReferenceSource&&points[i-1].weeklyReferenceSource&&points[i-1].rank===r.lastWeek))points[i-1]={...r,weekEnd:dates[i-1],rank:r.lastWeek,previousEvidence:true,archiveOnly:true,views:undefined,lastWeek:undefined};}}
+ if(weekly&&!isArtist){for(let i=1;i<points.length;i++){const r=points[i];if(!r||!Number.isInteger(r.lastWeek)||r.lastWeek<1)continue;if(!points[i-1]||(!r.weeklyReferenceSource&&points[i-1].weeklyReferenceSource&&points[i-1].rank===r.lastWeek))points[i-1]={...r,weekEnd:dates[i-1],rank:r.lastWeek,previousEvidence:true,archiveOnly:true,views:undefined,lastWeek:undefined};}}
  const official=r=>r.mode==='formal'||r.mode==='weekly'&&!r.weeklyReferenceSource;
  const when=r=>weekly?r.weekEnd:r.date;
  if(!points.some(Boolean))return '<p class="muted">此平台暂无可核的对应榜期位次。</p>';
