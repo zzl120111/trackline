@@ -91,7 +91,7 @@
    return total===q.bytes&&Array.isArray(proof)&&[p.page,p.url,p.credit,p.license,p.licenseUrl,s,s,a.sha256,a.url,a.entry,d.url].every((x,i)=>x===proof[i])&&JSON.stringify(proof[12])===JSON.stringify([q.schema,q.mediaCommit,q.manifestSha256,s,q.bytes,q.width,q.height,v.url,ordered]);
   }catch{return false}
  }
- function view(x,h){
+ function view(x,h,artOnly=false){
   if(!x)return '';
   const fields=(x.fields??[]).filter(v=>Array.isArray(v)&&v[0]&&v[1]&&web(v[2])).map(([k,v,u])=>'<dt>'+e(k)+'</dt><dd>'+e(v)+' <small>· '+href(u,'出处')+'</small></dd>').join('');
   // Photos are a primary image plus an optional array of independently sourced images.
@@ -228,8 +228,12 @@
   const coverUrl=isExact0610?cu:!exact0610.some(([p,s])=>c?.provider===p&&c?.source===s)&&exactOK&&(allowedLocal?'https://zzl120111.github.io/trackline/'+c.localPath:provider&&cu&&provider.image.test(cu)?cu:null);
   const providerLabel=c?.provider==='Spotify'?'<img src="spotify-brand-black.svg" alt="Spotify" width="92" loading="lazy">查看原发行':escProvider(c?.provider);
   function escProvider(v){return e(v??'原图来源')+' · 原图来源'}
-  const artwork=coverUrl&&coverSource&&Number.isInteger(c.w)&&Number.isInteger(c.h)&&c.w>0&&c.h>0&&c.w<=(isExact0610?Math.max(c.w,c.h):c.provider==="PLAVE Japan official"&&exactOK&&cu==="https://image.weversejapan.com/official/live/plave/contents/Discography/a722049d9da047bfa1068245e06bfbb1.jpg"?8534:c.provider==="ITZY Japan Official"&&exactOK?7000:c.provider==="TWICE Japan Official"&&exactOK?4500:(c.provider==="FNC Entertainment official"||c.provider==="BOYNEXTDOOR Japan official")&&exactOK?3000:c.provider==="WAKEONE official"&&exactOK?2560:2048)&&c.h<=(isExact0610?Math.max(c.w,c.h):c.provider==="PLAVE Japan official"&&exactOK&&cu==="https://image.weversejapan.com/official/live/plave/contents/Discography/a722049d9da047bfa1068245e06bfbb1.jpg"?8534:c.provider==="ITZY Japan Official"&&exactOK?7000:c.provider==="TWICE Japan Official"&&exactOK?4500:(c.provider==="FNC Entertainment official"||c.provider==="BOYNEXTDOOR Japan official")&&exactOK?3000:c.provider==="WAKEONE official"&&exactOK?2560:2048)&&c.w/c.h>=0.5&&c.w/c.h<=2?'<figure class="release-cover"><a href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer"><img class="release-cover-art" src="'+e(coverUrl)+'" alt="'+e(c.title)+' '+(c.inherited?'所属发行封面':'正式发行封面')+'" width="'+c.w+'" height="'+c.h+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>'+e(c.title)+' · '+(c.inherited?'所属发行封面':'发行封面')+(allowedLocal&&c.license?' · '+e(c.license):'')+(allowedLocal&&c.permissionTicket==='2013102510001373'&&c.provider!=='Wikimedia Commons'?' · '+href(c.licenseUrl,'使用许可')+' · '+href(c.permissionSource,'授权记录'):'')+(c.clarityReview?.verdict==='clear'?' · 原图细节已核':c.clarityReview?.verdict==='unclear'?' · 原图清晰度不足，目前保留原源':'')+'<a class="release-cover-provider" href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer">'+providerLabel+'</a></figcaption></figure>':'';
-  return finish(artwork);
+  // A larger rendition is only available for the identical, checked Apple asset.
+  const proof=coverUrl&&db.checkedCovers?.[coverUrl];
+  const larger=proof?.[2]===1&&c.provider==='Apple Music'&&/^https:\/\/is[0-9]+(?:-ssl)?\.mzstatic\.com\/image\/thumb\/Music[^?]+\/\d+x\d+bb\.jpg$/.test(coverUrl);
+  const artURL=larger?coverUrl.slice(0,coverUrl.lastIndexOf('/')+1)+'2048x2048bb.jpg':coverUrl;
+  const artwork=coverUrl&&coverSource&&Number.isInteger(c.w)&&Number.isInteger(c.h)&&c.w>0&&c.h>0&&c.w<=(isExact0610?Math.max(c.w,c.h):c.provider==="PLAVE Japan official"&&exactOK&&cu==="https://image.weversejapan.com/official/live/plave/contents/Discography/a722049d9da047bfa1068245e06bfbb1.jpg"?8534:c.provider==="ITZY Japan Official"&&exactOK?7000:c.provider==="TWICE Japan Official"&&exactOK?4500:(c.provider==="FNC Entertainment official"||c.provider==="BOYNEXTDOOR Japan official")&&exactOK?3000:c.provider==="WAKEONE official"&&exactOK?2560:2048)&&c.h<=(isExact0610?Math.max(c.w,c.h):c.provider==="PLAVE Japan official"&&exactOK&&cu==="https://image.weversejapan.com/official/live/plave/contents/Discography/a722049d9da047bfa1068245e06bfbb1.jpg"?8534:c.provider==="ITZY Japan Official"&&exactOK?7000:c.provider==="TWICE Japan Official"&&exactOK?4500:(c.provider==="FNC Entertainment official"||c.provider==="BOYNEXTDOOR Japan official")&&exactOK?3000:c.provider==="WAKEONE official"&&exactOK?2560:2048)&&c.w/c.h>=0.5&&c.w/c.h<=2?'<figure class="release-cover"><a href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer"><img class="release-cover-art" src="'+e(artURL)+'" alt="'+e(c.title)+' '+(c.inherited?'所属发行封面':'正式发行封面')+'" width="'+(larger?proof[0]:c.w)+'" height="'+(larger?proof[1]:c.h)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption>'+e(c.title)+' · '+(c.inherited?'所属发行封面':'发行封面')+(allowedLocal&&c.license?' · '+e(c.license):'')+(allowedLocal&&c.permissionTicket==='2013102510001373'&&c.provider!=='Wikimedia Commons'?' · '+href(c.licenseUrl,'使用许可')+' · '+href(c.permissionSource,'授权记录'):'')+(c.clarityReview?.verdict==='clear'?' · 原图细节已核':c.clarityReview?.verdict==='unclear'?' · 原图清晰度不足，目前保留原源':'')+'<a class="release-cover-provider" href="'+e(coverSource)+'" target="_blank" rel="noopener noreferrer">'+providerLabel+'</a></figcaption></figure>':'';
+  return artOnly?artwork:finish(artwork);
  }
  const key=location.pathname.split('/').pop()?.replace(/\.html$/,'');
  const root=document.querySelector('main');
@@ -461,15 +465,42 @@ if(root && /^(artist|member)-[a-z0-9-]+$/.test(key)){
    const html=view({...x,fields:filtered},'档案');if(html)q.insertAdjacentHTML('afterend',html);
   }
  }}}
+ function albumArt(r){
+  const extra=db.editionCovers?.[r?.routeId];
+  return r?.cover??(extra&&extra.title===r?.title&&extra.source===r?.source?extra:null);
+ }
+ function shelf(key,list,active){
+  if(!db.checkedCovers||!Array.isArray(list)||!/^[a-z0-9-]{1,128}$/.test(key))return '';
+  const choices=r=>[albumArt(r),...(Array.isArray(r.coverVariants)?r.coverVariants.filter(c=>c?.variantLabel):[])];
+  const group=c=>c&&db.checkedCovers[c.url]?.[3];
+  const seen=new Set(choices(active).map(group)),cards=[];
+  const year=r=>Number(String(r.date??'').slice(0,4))||0;
+  const distance=r=>Math.abs(year(active)-year(r));
+  const sorted=list.filter(r=>r!==active&&r.routeId!==active.routeId&&!r.identityPending&&!r.identityExcluded&&/^e[a-f0-9]{12,40}$/.test(r.routeId)).sort((a,b)=>distance(a)-distance(b));
+  for(const r of sorted){
+   for(const c of choices(r)){
+    const id=group(c);if(!Number.isInteger(id)||seen.has(id)||qualityRejected(c))continue;
+    const fig=view({cover:c},'',true);
+    if(!fig.includes('class="release-cover-art"'))continue;
+    seen.add(id);
+    const label=r.title+(c.variantLabel?' · '+c.variantLabel:'');
+    cards.push('<div class="related-cover">'+fig+'<a href="release.html?artist='+encodeURIComponent(key)+'&amp;id='+r.routeId+'">'+e(label)+'</a>'+(r.date?'<small> · '+e(r.date)+'</small>':'')+'</div>');
+    if(cards.length===12)break;
+   }
+   if(cards.length===12)break;
+  }
+  return cards.length?'<section class="panel details related-editions"><h2>同一艺人参与的其他发行</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1.5rem 1rem;align-items:start;overflow-wrap:anywhere">'+cards.join('')+'</div></section>':'';
+ }
  window.TracklineMeta={
+   shelf,
    entity:(kind,id)=>view(has(db.entities??{},kind+'-'+id),'名称、版本与封面'),
    release:(artist,title,track,version)=>{const exact=(x)=>!version?.ambiguous||x?.cover?.source===version?.release?.source||x?.editionSource===version?.release?.source;
     const row=(db.releases??[]).find(([x,y,z,v])=>x===artist&&n(y)===n(title)&&(track==null?z==null:z!=null&&n(z)===n(track))&&exact(v));
     const album=track==null?null:(db.releases??[]).find(([x,y,z,v])=>x===artist&&n(y)===n(title)&&z==null&&exact(v));
     // Legacy track.cover === true denotes a cover song, not artwork.
     const artworkRecord=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:null;
-    const own=row?.[3], ownCover=artworkRecord(version?.track?.cover)??(track==null?artworkRecord(version?.release?.cover):null)??artworkRecord(own?.cover);
-    const parentCover=artworkRecord(version?.release?.cover)??artworkRecord(album?.[3]?.cover);
+    const own=row?.[3], ownCover=artworkRecord(version?.track?.cover)??(track==null?artworkRecord(albumArt(version?.release)):null)??artworkRecord(own?.cover);
+    const parentCover=artworkRecord(albumArt(version?.release))??artworkRecord(album?.[3]?.cover);
     let cover=ownCover??(track!=null&&parentCover?{...parentCover,inherited:true}:null);
     // Preserve the specific track artwork, but when its pixels are rejected or not
     // reviewed and the exact parent edition has a verified clear cover, prefer that

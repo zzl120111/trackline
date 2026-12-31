@@ -99,6 +99,22 @@ fetch('releases/'+key+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(
  (x.releaseLabel?.name?'<p>发行厂牌／企划：'+esc(x.releaseLabel.name)+(x.releaseLabel.source?' · '+out(x.releaseLabel.source,'出处'):'')+'</p>':'')+
  (x.distributor?.name?'<p>发行商／分销方：'+esc(x.distributor.name)+(x.distributor.source?' · '+out(x.distributor.source,'出处'):'')+'</p>':'')+
  (x.rights?.name?'<p>本版本录音版权署名：'+esc(x.rights.name)+(x.rights.licensee?' · 被授权方：'+esc(x.rights.licensee):'')+'</p>':'')+'<p>'+out(x.source,'原始发行资料')+'</p>';
+ // Render related covers only as readers approach the end of the detail.
+ // The release and its variants above remain separate from other editions.
+ if(!sourceCreditOnly&&window.TracklineMeta?.shelf&&window.TracklineMetaData?.checkedCovers&&document.createElement){
+  const anchor=document.createElement('div');
+  anchor.className='related-editions-slot';root.append(anchor);
+  const render=()=>{
+   if(!anchor.isConnected)return;
+   const html=window.TracklineMeta.shelf(key,catalog,x);
+   if(html)anchor.innerHTML=html;else anchor.remove();
+  };
+  if(typeof IntersectionObserver==='function'){
+   const observer=new IntersectionObserver(entries=>{
+    if(entries.some(e=>e.isIntersecting)){observer.disconnect();render()}
+   },{rootMargin:'320px 0px'});observer.observe(anchor);
+  }else setTimeout(render,0);
+ }
  if(track)window.TracklineWorkIntro?.drawGenre?.(root,track.routeId,'track',esc,out);
 }).catch(fail);
 })();

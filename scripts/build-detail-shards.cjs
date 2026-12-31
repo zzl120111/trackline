@@ -50,7 +50,8 @@ function detailRuntime(metadata,source){
 function build(root,loaderPath=path.join(__dirname,'..','detail-loader.js')){
  const raw=read(root),groups=project(raw),out=path.join(root,'detail-shards');fs.mkdirSync(out,{recursive:true});
  const loader=fs.readFileSync(loaderPath,'utf8');
- const version=digest(raw.metadataText+raw.workText+loader+fs.readFileSync(__filename,'utf8')+['metadata.js','release.js','entity.js'].map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('')).slice(0,20);
+ const coverVersion=require('./verified-covers.cjs').integrate(root,groups,make);
+ const version=digest(coverVersion+raw.metadataText+raw.workText+loader+fs.readFileSync(__filename,'utf8')+['metadata.js','release.js','entity.js'].map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('')).slice(0,20);
  const sizes={release:[],entity:[]},manifest={version,release:{},entity:{},metadataRuntime:'metadata.js'};
  const slim=detailRuntime(raw.metadata,fs.readFileSync(path.join(root,'metadata.js'),'utf8'));
  if(slim!==null){manifest.metadataRuntime='detail-shards/metadata-detail-runtime.js';fs.writeFileSync(path.join(out,'metadata-detail-runtime.js'),slim);}
