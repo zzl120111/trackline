@@ -32,8 +32,15 @@ function build(root){
  for(const f of fs.readdirSync(root).filter(f=>/^ytm-kr-\d{4}-\d{2}-\d{2}\.json$/.test(f))){const a=read(root,f);if(a.region!=='KR'||a.chart!=='Weekly Top Songs'||a.platform!=='YouTube Music KR'||a.rows?.length!==100||new Set(a.rows.map(r=>r.rank)).size!==100)continue;rememberWeek({name:a.platform,kind:'weekly',weeklyReference:true,archiveReference:!!a.referenceOnly,periodStart:a.periodStart,periodEnd:a.periodEnd,source:a.source,rows:a.rows,archiveOnly:true},a.periodEnd);}
  for(const {chart:c} of weekSources.values()){const end=c.periodEnd??c.chartDate;if(!weeklyEnds[c.name]||end>weeklyEnds[c.name])weeklyEnds[c.name]=end;}
  const weeklyDates=Object.fromEntries(Object.entries(weeklyEnds).map(([p,d])=>[p,Array.from({length:7},(_,i)=>new Date(Date.parse(d+'T00:00:00Z')-(6-i)*7*86400000).toISOString().slice(0,10))]));
+ const weeklyCompletePeriods={};
+ for(const {chart:c} of weekSources.values()){
+  const end=c.periodEnd??c.chartDate;
+  if(c.rows?.length===100&&c.rows.every((r,i)=>r.rank===i+1)){
+   (weeklyCompletePeriods[c.name]??=[]).push(end);
+  }
+ }
  const archiveEditions=[...weekSources.values()].filter(({chart:c})=>weeklyDates[c.name]?.includes(c.periodEnd??c.chartDate)).map(({chart:c,issue})=>({date:issue,charts:[c]}));
- const rows=[],links={},profiles=new Map(),parent=new Map();
+ const rows=[],links={},profiles=new Map(),parent=new Map(),weeklyByRank=new Map();
  function find(k){if(!parent.has(k))parent.set(k,k);let p=parent.get(k);if(p!==k){p=find(p);parent.set(k,p)}return p}
  function union(a,b){if(a&&b){a=find(a);b=find(b);if(a!==b)parent.set(b,a)}}
  const existing=id=>safe(id)&&fs.existsSync(path.join(root,'entities','song-'+id+'.json'));
@@ -49,12 +56,25 @@ function build(root){
    if(!exactRoutes.length&&counts.get(titleKey(r.title,r.artist))===1&&artistId(r.title,r.artist)){const candidates=[...(catalogByTitle.get(titleKey(r.title,r.artist))??[])];if(candidates.length===1){exactRoutes=candidates;evidence='unique exact title + verified artist; edition not asserted'}}
    const rec={date:edition.date,weekEnd:chart.weeklyReference?chart.periodEnd??chart.chartDate:undefined,weeklyReferenceSource:chart.weeklyReference?!!chart.archiveReference:undefined,archiveOnly:!!chart.archiveOnly,platform:chart.name,rank:r.rank,title:r.title,artist:r.artist,mode:chart.weeklyReference?'weekly':chart.provisionalActual?'provisional':chart.referenceOnly?'reference':'formal',period:chart.weeklyReference?(chart.periodStart??'')+' — '+(chart.periodEnd??''):(chart.referenceOnly||chart.provisionalActual||chart.name==='FLO')?String(chart.period??chart.chartDate??edition.date).slice(0,110):(chart.chartDate??edition.date),sourceKey:crypto.createHash('sha1').update(String(chart.source??'')).digest('hex').slice(0,10),sid:sid?r.sid:undefined,digitalIndex:r.digitalIndex,views:r.views,lastWeek:r.lastWeek,weeks:r.weeks,delta:!chart.referenceOnly&&Number.isInteger(r.delta)?r.delta:undefined,route:evidence&&exactRoutes.length===1?exactRoutes[0]:null};
    rows.push({entry,row:rec,sid,provider,exactRoutes});
+   if(rec.mode==='weekly'&&rec.weekEnd)weeklyByRank.set(rec.platform+'|'+rec.weekEnd+'|'+rec.rank,{entry,row:rec});
    find(entry);if(sid)union(entry,sid);if(provider)union(entry,'p:'+provider);for(const u of exactRoutes)union(entry,routeKeys.get(u));
    for(const id of people(r.title,r.artist)){if(!profiles.has(id))profiles.set(id,[]);profiles.get(id).push(rec)}
    // Prefer real release track page only when there is a unique proven candidate,
    // otherwise keep the selected song entity, or exact source entry as a last resort.
    if(edition.date===latest.date&&!chart.archiveOnly&&exactRoutes.length===1){links[key]={url:exactRoutes[0],basis:evidence}}
   }
+ }
+ // Bridge official adjacent weekly rankings only where the platform's reported previous
+ // rank explicitly identifies a row with the exact same title and artist. Do not infer
+ // matching studio editions or merge duplicate names merely from their text.
+ for(const {entry,row:r} of weeklyByRank.values()){
+  if(r.weeklyReferenceSource||!Number.isInteger(r.lastWeek)||r.lastWeek<1||r.lastWeek>100||!r.weekEnd)continue;
+  const prevDate=new Date(Date.parse(r.weekEnd+'T00:00:00Z')-7*86400000).toISOString().slice(0,10);
+  const prev=weeklyByRank.get(r.platform+'|'+prevDate+'|'+r.lastWeek);
+  if(!prev||prev.row.weeklyReferenceSource)continue;
+  if(norm(prev.row.title)!==norm(r.title)||norm(prev.row.artist)!==norm(r.artist))continue;
+  if(Number.isInteger(r.weeks)&&Number.isInteger(prev.row.weeks)&&r.weeks!==prev.row.weeks+1)continue;
+  union(entry,prev.entry);
  }
  // Existing song entity historical provider links bridge distinct source-row SIDs only with exact provider IDs.
  for(const f of fs.readdirSync(path.join(root,'entities'))){if(!/^song-[a-z0-9-]+\.json$/.test(f))continue;const id=f.slice(5,-5),s='s:'+id;if(!parent.has(s))continue;const x=read(root,'entities/'+f);for(const rr of x.ranks??[]){const p=providerId(rr.trackUrl??rr.url);if(p&&parent.has('p:'+p))union(s,'p:'+p)}}
@@ -63,8 +83,8 @@ function build(root){
  const folder=path.join(root,'chart-profile');fs.mkdirSync(folder,{recursive:true});for(const f of ['artists','groups','access'])fs.mkdirSync(path.join(folder,f),{recursive:true});
  const write=(f,d)=>fs.writeFileSync(path.join(folder,f),JSON.stringify(d)+'\n');
  const periodsFor=list=>Object.fromEntries([...new Set(list.filter(r=>r.mode==='weekly').map(r=>r.platform))].map(p=>[p,weeklyDates[p]]));
- for(const [id,list] of profiles)write('artists/'+id+'.json',{kind:'artist',date:latest.date,dates,weeklyDates:periodsFor(list),rows:list});
- for(const [rootKey,list] of groups){const hash=keyfile(rootKey);write('groups/'+hash+'.json',{kind:'song',date:latest.date,dates,weeklyDates:periodsFor(list),rows:list});}
+ for(const [id,list] of profiles)write('artists/'+id+'.json',{kind:'artist',date:latest.date,dates,weeklyDates:periodsFor(list),weeklyCompletePeriods:Object.fromEntries(Object.keys(periodsFor(list)).map(p=>[p,weeklyCompletePeriods[p]??[]])),rows:list});
+ for(const [rootKey,list] of groups){const hash=keyfile(rootKey);write('groups/'+hash+'.json',{kind:'song',date:latest.date,dates,weeklyDates:periodsFor(list),weeklyCompletePeriods:Object.fromEntries(Object.keys(periodsFor(list)).map(p=>[p,weeklyCompletePeriods[p]??[]])),rows:list});}
  const needEntry=new Set(rows.filter(r=>!r.sid).map(r=>r.entry));
  for(const k of parent.keys()){if(k.startsWith('p:')||k.startsWith('c:')&&!needEntry.has(k))continue;const rootKey=find(k);write('access/'+keyfile(k)+'.json',{group:keyfile(rootKey)});}
  // Only current chart table routes are needed by the primary listing; no duplicate row data.
