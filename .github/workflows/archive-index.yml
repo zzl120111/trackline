@@ -10,6 +10,8 @@ on:
       - 'artists/member-search.js'
       - 'artists/member-catalogs.json'
       - 'metadata-data.js'
+      - 'catalog-metadata-overlays/**'
+      - 'scripts/apply-catalog-metadata-overlays.cjs'
       - 'scripts/assemble-photo-originals.cjs'
       - 'assets/artist-photo-source-parts/**'
       - 'releases/*.json'
@@ -31,9 +33,12 @@ jobs:
           sparse-checkout: |
             /scripts/build-archive-index.py
             /metadata-data.js
+            /catalog-metadata-overlays/
+            /scripts/apply-catalog-metadata-overlays.cjs
             /scripts/assemble-photo-originals.cjs
             /assets/artist-photo-source-parts/
             /artists/catalog.js
+            /artists/*.html
             /artists/member-search.js
             /artists/member-catalogs.json
             /releases/*.json
@@ -41,6 +46,7 @@ jobs:
         run: |
           mkdir -p assets/artist-photos
           node scripts/assemble-photo-originals.cjs . local
+          node scripts/apply-catalog-metadata-overlays.cjs . local
           python3 scripts/build-archive-index.py
       - name: Publish verified files
         env:

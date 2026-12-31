@@ -190,7 +190,7 @@ def build(root,cover_valid,photo_counts,scope):
      c['editionWithExplicitVariants']+=1;c['editionVariantPositions']+=len(va);explicit.update(va)
      if len(eassets)>1:c['editionWithMultipleCoverAssets']+=1
     for t in trs:
-     tc=t.get('cover') or meta(norm(t.get('title'))).get('cover')
+     tc=t.get('cover') if isinstance(t.get('cover'),dict) else meta(norm(t.get('title'))).get('cover')
      kt=add_asset(tc);ta=eassets|({kt} if kt else set())
      if ta:c['trackCover']+=1
      if any(hd(v) for v in [tc]+cover_list):c['trackHDCover']+=1

@@ -24,9 +24,9 @@ function lyricsReference(track){
 function versionInfo(track,compact=false){
  if(!track)return '';
  const original=track.originalTitle||track.originalWork,artist=track.originalArtist;
- const isCover=track.coverSong===true||track.isCover===true||track.version==='cover'||/翻唱|改编|重新演绎|remake/i.test(track.version||'');
+ const isCover=track.cover===true||track.coverSong===true||track.isCover===true||track.version==='cover'||/翻唱|改编|重新演绎|remake/i.test(track.version||'');
  if(!original&&!artist&&!isCover&&!track.versionNote)return '';
- const label=track.version==='cover'?'翻唱版':track.version||(isCover?'翻唱／改编版':'原作资料');
+ const label=track.version==='cover'||track.cover===true?'翻唱版':track.version||(isCover?'翻唱／改编版':'原作资料');
  if(compact)return ' <span class="badge">'+esc(label)+'</span>';
  const source=track.versionSource||track.originalSource||track.coverSongSource;
  const cited=out(source,'版本／原作出处');
