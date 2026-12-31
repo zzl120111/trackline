@@ -1,0 +1,9 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os'),vm=require('node:vm'),{apply}=require('../scripts/pack-public-metadata.cjs');
+const temp=fs.mkdtempSync(path.join(os.tmpdir(),'tl-public-meta-')),root=path.join(temp,'public');fs.mkdirSync(root);
+fs.mkdirSync(path.join(root,'artists'));
+const obj={artists:{'artist-demo':{fields:[['名称','艺人','https://example.org/official']],photos:Array.from({length:120},(_,i)=>({url:'https://example.org/public/photos/'+i+'.jpg',text:'clear real metadata'}))}},entities:{'song-demo':{fields:[['歌词来源','来源','https://example.org/licensed']]}},releases:[['demo','Album',null,{note:'Original recording source'}]],photoArchiveProofs:{x:['unchanged']}};
+const text='window.TracklineMetaData='+JSON.stringify(obj)+';\n';
+fs.writeFileSync(path.join(root,'metadata-data.js'),text);
+fs.writeFileSync(path.join(root,'artists','artist-demo.html'),'<script src="meta-shards/known.js?v=1"></script>');
+fs.writeFileSync(path.join(root,'index.html'),'<script src="metadata-data.js?v=old&amp;z=2"></script><script src="room.js?v=keep"></script>');
+const report=apply(root),window={};vm.runInNewContext(fs.readFileSync(path.join(root,'metadata-data.js'),'utf8'),{window,atob,TextDecoder,Uint8Array});assert.equal(JSON.stringify(window.TracklineMetaData),JSON.stringify(obj));assert(report.savedBytes>0);assert.equal(fs.readFileSync(path.join(root,'artists','artist-demo.html'),'utf8'),'<script src="meta-shards/known.js?v=1"></script>');assert(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('room.js?v=keep'));assert(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('z=2'));assert(apply(root).unchanged);assert.throws(()=>apply(temp));fs.rmSync(temp,{recursive:true,force:true});console.log('all public metadata fields exact, profile/detail cache unaffected, isolated-only packing passed');
