@@ -259,14 +259,23 @@
     const dimension=value=>vector&&Number.isFinite(value)&&value>0?Math.max(1,Math.round(value)):value;
     const width=dimension(im?.w),height=dimension(im?.h);
     if(!im||!/^assets\/(?:artist|group)-logos\/[a-z0-9-]+\.(?:svg|png|jpg|jpeg|webp)$/.test(im.localPath??'')||!im.license||!im.credit||!web(im.source)||!web(im.licenseUrl)||!Number.isInteger(width)||!Number.isInteger(height)||width<=0||height<=0||qualityRejected(im))continue;
-    const f=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');f.className='group-logo-image'+(im.backgroundHint==='dark'?' group-logo-dark':'');img.src='../'+im.localPath;img.alt=item.name;img.width=width;img.height=height;img.loading='lazy';img.decoding='async';cap.textContent=im.credit+' · '+im.license+' · ';
+    const f=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');f.className='group-logo-image'+(im.backgroundHint==='dark'?' group-logo-dark':'');img.dataset.markOriginal='../'+im.localPath;img.alt=item.name;img.width=width;img.height=height;img.loading='lazy';img.decoding='async';cap.textContent=im.credit+' · '+im.license+' · ';
     const a=document.createElement('a');a.href=web(im.licenseUrl);a.target='_blank';a.rel='noopener noreferrer';a.textContent='使用许可';cap.append(a);f.append(img,cap);figures.push(f)
    }
    if(figures.length){const grid=document.createElement('div');grid.className='group-logo-grid';grid.append(...figures);section.append(grid)}
    else if(item.imageStatus){const note=document.createElement('small');note.className='muted';note.textContent=item.imageStatus;section.append(note)}
    shownMarks.push(section)
   }
-  if(shownMarks.length){const area=document.createElement('section');area.className='group-logo-section';area.setAttribute('aria-label','团徽与团标');const h=document.createElement('h3');h.textContent='团徽与团标';area.append(h,...shownMarks);card.append(area)}
+  if(shownMarks.length){
+   const area=document.createElement('section'),panel=document.createElement('details'),toggle=document.createElement('summary'),close=document.createElement('button');
+   area.className='group-logo-section';area.setAttribute('aria-label','团徽与团标');
+   toggle.style.cssText='cursor:pointer;font-weight:700;padding:.65em 0';
+   const label=()=>{toggle.textContent='团徽与团标 · 已收录 '+shownMarks.length+' 条 · '+(panel.open?'收起':'展开')};
+   close.type='button';close.textContent='收起团徽与团标';close.style.cssText='cursor:pointer;margin-block:1em';
+   panel.addEventListener('toggle',()=>{label();if(panel.open)for(const img of panel.querySelectorAll('img[data-mark-original]')){img.src=img.dataset.markOriginal;delete img.dataset.markOriginal}});
+   close.addEventListener('click',()=>{panel.open=false;label();toggle.focus({preventScroll:true});toggle.scrollIntoView({block:'nearest'})});
+   label();panel.append(toggle,...shownMarks,close);area.append(panel);card.append(area)
+  }
   // Keep gallery controls, ordering, source attributions and responsive scrolling intact.
   const rendered=view({...x,fields:[]},'档案');if(!rendered)return;
   const box=document.createElement('div');

@@ -59,6 +59,7 @@ if(require.main===module){
  const root=process.argv[2],cmd=process.argv[3]||'apply';
  if(cmd==='measure'){
   console.log('Lossless complete public metadata packing:',require('./pack-public-metadata.cjs').apply(root));
+  console.log('Optimized entry requests:',require('./fast-entry-assets.cjs').apply(root));
   const bytes=measure(root);
   console.log('Trackline actual published bytes:',bytes);
   if(bytes>1000000000)throw Error('Pages 1 GB hard limit: leave current public deploy untouched; do not delete catalog data');
