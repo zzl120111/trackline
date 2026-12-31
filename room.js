@@ -4,14 +4,14 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 function url(x){try{const u=new URL(x);return u.protocol==='https:'?u.href:null}catch{return null}}
 const link=(u,t)=>url(u)?'<a href="'+esc(url(u))+'" target="_blank" rel="noopener noreferrer">'+esc(t)+'</a>':'';
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
-const label={day:'日榜',snapshot:'快照',archive:'日期存档',missing:'未核实'};
+const label={day:'日榜',snapshot:'快照',archive:'日期存档',weekly:'歌曲周榜',missing:'未核实'};
 const dateLocal=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
 const availableCharts=()=>D.charts.filter(x=>x.rows.length);
 const stagedChart=x=>x.provisionalActual===true;
 const published=()=>availableCharts().filter(x=>!x.referenceOnly&&!stagedChart(x));
 const provisional=()=>availableCharts().filter(stagedChart);
-const references=()=>availableCharts().filter(x=>x.referenceOnly&&!stagedChart(x));
-const chartState=x=>stagedChart(x)?'暂定实际 · 参考快照':x.referenceOnly?'参考':'正式';
+const references=()=>availableCharts().filter(x=>x.referenceOnly&&!stagedChart(x)&&!x.weeklyReference);
+const chartState=x=>x.weeklyReference?'周榜 · 参考':stagedChart(x)?'暂定实际 · 参考快照':x.referenceOnly?'参考':'正式';
 const delta=r=>Number.isInteger(r.delta)?r.delta:null;
 function move(r,t){if(stagedChart(t))return '<span class="muted" title="暂定参考快照未核实正式升降">—</span>';if(t.observedComparison?.kind==='adjacent_midnight_rolling_observation'){if(r.observedMovement==='new')return '<span class="up" title="午夜滚动榜观察变化">观察新进</span>';if(Number.isInteger(r.observedDelta)){const n=r.observedDelta;return '<span class="'+(n>0?'up':n<0?'down':'muted')+'" title="相邻午夜滚动榜观察变化，不是平台公布升降">'+(n>0?'↑ '+n:n<0?'↓ '+(-n):'=')+'</span>'}}if(t.directionOnly&&r.officialDirection==='up')return '<span class="up" title="来源仅提供升降方向">↑</span>';if(t.directionOnly&&r.officialDirection==='down')return '<span class="down" title="来源仅提供升降方向">↓</span>';if(r.movement==='new_entry')return '<span class="up">新进</span>';if(r.movement==='reentry')return '<span class="up">回榜</span>';if(t.movement&&delta(r)!==null){const n=delta(r);return '<span class="'+(n>0?'up':n<0?'down':'muted')+'">'+(n>0?'↑ '+n:n<0?'↓ '+(-n):'=')+'</span>'}return '<span class="muted" title="无可比数据">—</span>'}
 function identity(name){if(window.TracklineArtistRoute)return window.TracklineArtistRoute.resolve(name);const k=norm(name);return D.artists.find(a=>norm(a.name)===k||a.fields.some(([key,v])=>key==='其他写法'&&v.split(/\s*[/／、]\s*/).some(x=>norm(x)===k)))}
@@ -24,7 +24,7 @@ q('#stats').innerHTML=[[published().length+'/'+D.charts.length,provisional().len
 if(q('#charts')){
 let current=0;
 function renderPlatforms(){
- q('#platforms').innerHTML=D.charts.map((t,i)=>'<button type="button" data-chart="'+i+'" aria-pressed="'+(i===current)+'"><span>'+esc(t.name)+'</span><small>'+ (t.rows.length?(stagedChart(t)?'暂定实际 · ':t.referenceOnly?'参考 · ':'')+fmt(t.rows.length)+' 名':'缺榜')+'</small></button>').join('');
+ q('#platforms').innerHTML=D.charts.map((t,i)=>'<button type="button" data-chart="'+i+'" aria-pressed="'+(i===current)+'"><span>'+esc(t.name)+'</span><small>'+ (t.rows.length?(stagedChart(t)?'暂定实际 · ':t.weeklyReference?'周榜 · ':t.referenceOnly?'参考 · ':'')+fmt(t.rows.length)+' 名':'缺榜')+'</small></button>').join('');
 }
 function chart(){
  const t=D.charts[current], query=norm(q('#chart-search').value),sort=q('#chart-sort').value;
@@ -34,7 +34,7 @@ function chart(){
  q('#chart-info').textContent=(stagedChart(t)?'暂定实际 · 参考快照':label[t.kind]??'未核实')+' · '+(t.period??D.date)+(stagedChart(t)?' · 暂定快照不作正式升降':t.movement?(t.name==='VIBE'?'':' · 升降依来源公布'):(t.observedComparison?' · 观察位次变化（非官方）':' · 未核实同口径升降'));
  const a=q('#chart-source');a.hidden=!url(t.source);if(!a.hidden)a.href=url(t.source);
  q('#chart-count').textContent=t.rows.length?(filtered.length+' / '+t.rows.length+' 名'):'没有可核的本期榜单，不用别日数据填充。';
- q('#chart-table').innerHTML=filtered.length?'<div class="scroller"><table><thead><tr><th>名次</th><th>曲目 / 艺人</th><th class="num">变化</th></tr></thead><tbody>'+filtered.map(x=>'<tr><td class="rank">'+esc(x.rank)+'</td><td><div class="track">'+(x.sid?'<a href="song.html?id='+encodeURIComponent(x.sid)+'">'+esc(x.title)+'</a>':/^https:\/\/zzl120111\.github\.io\/trackline\/release\.html\?artist=[a-z0-9-]+&id=[a-z0-9-]+&track=[a-z0-9-]+$/.test(x.siteTrackRoute??'')?'<a href="'+esc(x.siteTrackRoute.slice('https://zzl120111.github.io/trackline/'.length))+'">'+esc(x.title)+'</a>':esc(x.title))+'</div>'+(window.TracklineChartIdentity?.resolve(x)?.profileId?'<a class="credit" href="artists/'+esc(window.TracklineChartIdentity.resolve(x).profileId)+'.html">'+esc(x.artist)+'</a>':artistLink(x.artist,x.cid))+'</td><td class="num">'+move(x,t)+'</td></tr>').join('')+'</tbody></table></div>':t.rows.length?'<p>没有符合条件的曲目。</p>':'';
+ q('#chart-table').innerHTML=filtered.length?'<div class="scroller"><table><thead><tr><th>名次</th><th>曲目 / 艺人</th><th class="num">变化</th>'+(t.name==="Hanteo Digital"?'<th class="num">数字指数</th>':t.weeklyReference?'<th class="num">上周</th><th class="num">在榜周数</th><th class="num">周观看量</th>':'')+'</tr></thead><tbody>'+filtered.map(x=>'<tr><td class="rank">'+esc(x.rank)+'</td><td><div class="track">'+(x.sid?'<a href="song.html?id='+encodeURIComponent(x.sid)+'">'+esc(x.title)+'</a>':/^https:\/\/zzl120111\.github\.io\/trackline\/release\.html\?artist=[a-z0-9-]+&id=[a-z0-9-]+&track=[a-z0-9-]+$/.test(x.siteTrackRoute??'')?'<a href="'+esc(x.siteTrackRoute.slice('https://zzl120111.github.io/trackline/'.length))+'">'+esc(x.title)+'</a>':esc(x.title))+'</div>'+(window.TracklineChartIdentity?.resolve(x)?.profileId?'<a class="credit" href="artists/'+esc(window.TracklineChartIdentity.resolve(x).profileId)+'.html">'+esc(x.artist)+'</a>':artistLink(x.artist,x.cid))+'</td><td class="num">'+move(x,t)+'</td>'+(t.name==="Hanteo Digital"?'<td class="num">'+(Number.isFinite(x.digitalIndex)?x.digitalIndex.toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2}):'—')+'</td>':t.weeklyReference?'<td class="num">'+esc(x.lastWeek??'—')+'</td><td class="num">'+esc(x.weeks)+'</td><td class="num">'+fmt(x.views)+'</td>':'')+'</tr>').join('')+'</tbody></table></div>':t.rows.length?'<p>没有符合条件的曲目。</p>':'';
  if(window.TracklineChartViz) q('#chart-visual').innerHTML=TracklineChartViz.render(t,filtered,D.date);
 }
 q('#platforms').addEventListener('click',e=>{const b=e.target.closest('[data-chart]');if(!b)return;current=+b.dataset.chart;q('#chart-sort').value='all';q('#platforms').querySelectorAll('button').forEach((v,i)=>v.setAttribute('aria-pressed',String(i===current)));chart()});
