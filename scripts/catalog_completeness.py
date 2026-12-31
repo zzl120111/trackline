@@ -55,13 +55,16 @@ def concrete_role_text(value):
 def exact(r):
  return r.get('full') is True and isinstance(r.get('catalogCount'),int) and r['catalogCount']>0 and len(r.get('tracks',[]))==r['catalogCount'] and https(r.get('catalogCountSource'))
 
-def native_photo_proven(ph):
+from segmented_photo_proof import segmented_native_proven
+
+def native_photo_proven(ph,archive_proof=None):
  # A local file with a sharp rendition is not proof of its camera-source pixel dimensions.
  # Accept exact recovered source bytes OR an explicitly verified full-frame format conversion at identical dimensions.
  if ph.get('personalContext') is True or ph.get('sourceOriginalFullFrame') is False or ph.get('strictHd') is False:return False
  sha=ph.get('localSha256');src=ph.get('sourceSha256')
  if not re.fullmatch('[a-f0-9]{64}',str(src or '')):return False
  repo=ph.get('repoDisplay') or {}
+ if repo.get('kind')=='segmented-native-original':return segmented_native_proven(ph,archive_proof)
  if not sha and repo.get('kind')=='native-original':
   return repo.get('sha256')==src and repo.get('httpStatus')==200 and (repo.get('width'),repo.get('height'))==(ph.get('w'),ph.get('h')) and ph.get('sourceOriginalFullFrame') is True
  native_dims=(ph.get('w'),ph.get('h'))==(ph.get('localW'),ph.get('localH'))
@@ -234,14 +237,14 @@ def build(root,cover_valid,photo_counts,scope):
       clear_photos.add(h)
       if ph.get('personalContext') is True:personal_event.add(h)
       a=ph.get('archiveOriginal');oq=ph.get('originalClarityReview');src=ph.get('sourceSha256')
-      if isinstance(a,dict) and isinstance(oq,dict) and re.fullmatch('[a-f0-9]{64}',str(src or '')) and a.get('originalSHA256')==src and re.fullmatch('[a-f0-9]{64}',str(a.get('sha256') or '')) and (str(a.get('url','')).startswith('https://github.com/zzl120111/trackline-media-photos/releases/download/') or a.get('kind')=='native-original' and re.fullmatch(r'https://raw\.githubusercontent\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/(?:gen-[1-9][0-9]*|unclassified|solo)/originals/[a-f0-9]{64}\.(?:jpg|jpeg|png|webp)',str(a.get('url','')))) and isinstance(a.get('entry'),str) and re.fullmatch(r'(?:gen-[1-9][0-9]*|unclassified|solo)/originals/[a-f0-9]{64}\.(?:jpg|jpeg|png|webp)',a['entry']) and oq.get('method')=='visual-original' and oq.get('verdict')=='clear' and oq.get('sha256')==src and min(a.get('originalWidth',0),a.get('originalHeight',0))>=500:
+      if isinstance(a,dict) and isinstance(oq,dict) and re.fullmatch('[a-f0-9]{64}',str(src or '')) and a.get('originalSHA256')==src and re.fullmatch('[a-f0-9]{64}',str(a.get('sha256') or '')) and (str(a.get('url','')).startswith('https://github.com/zzl120111/trackline-media-photos/releases/download/') or segmented_native_proven(ph,md.get('photoArchiveProofs',{}).get(h)) or a.get('kind')=='native-original' and re.fullmatch(r'https://raw\.githubusercontent\.com/zzl120111/trackline-media-photos/[a-f0-9]{40}/(?:gen-[1-9][0-9]*|unclassified|solo)/originals/[a-f0-9]{64}\.(?:jpg|jpeg|png|webp)',str(a.get('url','')))) and isinstance(a.get('entry'),str) and re.fullmatch(r'(?:gen-[1-9][0-9]*|unclassified|solo)/originals/[a-f0-9]{64}\.(?:jpg|jpeg|png|webp)',a['entry']) and oq.get('method')=='visual-original' and oq.get('verdict')=='clear' and oq.get('sha256')==src and min(a.get('originalWidth',0),a.get('originalHeight',0))>=500:
        archive_originals.add(src)
       if q.get('method')=='visual-source-rendition':rendition_clear.add(h)
       else:
        original_clear.add(h)
        if ph.get('nativePixelPortraitCrop') is True or ph.get('sourceOriginalFullFrame') is False:clear_crops.add(h)
        if ph.get('contextOnly') is not True and min(ph.get('localW') or (ph.get('repoDisplay') or {}).get('width',0),ph.get('localH') or (ph.get('repoDisplay') or {}).get('height',0))>=500:
-        if native_photo_proven(ph):hd_photos.add(h)
+        if native_photo_proven(ph,md.get('photoArchiveProofs',{}).get(h)):hd_photos.add(h)
         else:unproven_native.add(h)
      elif q.get('verdict')=='unclear' or ph.get('qualityExclusionReason','').startswith('同一原像素SHA'):unclear_photos.add(h)
    clear_photo_sha.update(clear_photos);original_clear_sha.update(original_clear);rendition_clear_sha.update(rendition_clear);unclear_photo_sha.update(unclear_photos);c['photoClearRenditionOnlyAssociations']+=len(rendition_clear-original_clear-unclear_photos);c['photoClearVerifiedAssociations']+=len(clear_photos-unclear_photos);c['photoUnclearVerifiedAssociations']+=len(unclear_photos);

@@ -75,8 +75,11 @@ function profileProjection(db,profileId,html,aux){
   for(const photo of [profile.photo,...(profile.photos||[])]){
    const hash=photo?.sourceSha256,source=hash&&aux.galleryDisplays[hash];if(!source||!source.profiles?.includes(profileId))continue;
    if(photo.qualityExcluded||photo.rightsExcluded||photo.identityExcluded||photo.nonOriginalDerivative||photo.contextOnly)continue;
-   const exactOriginal=photo.repoDisplay?.url||profileData.nativePhotos?.[photo.localSha256]?.[1];
-   if(source.sourceOriginal!==exactOriginal||source.sourceSha256!==hash||source.sourcePage!==photo.page||source.credit!==photo.credit||source.license!==photo.license||source.licenseUrl!==photo.licenseUrl)continue;
+   const candidateMirror=aux.mirroredLocalPhotos?.[photo.localSha256];
+   const verifiedMirror=candidateMirror&&candidateMirror.profiles?.includes(profileId)&&candidateMirror.localPath===photo.localPath&&candidateMirror.sourceSha256===photo.sourceSha256&&candidateMirror.pagesProof?.publicVerified===true&&candidateMirror.rawProof?.publicVerified===true&&candidateMirror.sourcePage===photo.page&&candidateMirror.sourceUrl===photo.url&&candidateMirror.credit===photo.credit&&candidateMirror.license===photo.license&&candidateMirror.licenseUrl===photo.licenseUrl;
+   const exactOriginal=verifiedMirror?candidateMirror.rawProof.url:photo.repoDisplay?.url||profileData.nativePhotos?.[photo.localSha256]?.[1];
+   const localExact=!verifiedMirror&&photo.sourceSha256===photo.localSha256&&source.sourceLocalSha256===photo.localSha256&&source.sourceLocalPath===photo.localPath&&source.sourceOriginal==='https://zzl120111.github.io/trackline/'+photo.localPath&&source.sourceLocalProof?.publicVerified===true&&source.sourceLocalProof?.httpStatus===200&&source.sourceLocalProof?.verifiedSha256===photo.localSha256&&source.sourceLocalProof?.url===source.sourceOriginal&&source.sourceLocalProof?.verifiedWidth===photo.localW&&source.sourceLocalProof?.verifiedHeight===photo.localH;
+   if((!localExact&&source.sourceOriginal!==exactOriginal)||source.sourceSha256!==hash||source.sourcePage!==photo.page||source.credit!==photo.credit||source.license!==photo.license||source.licenseUrl!==photo.licenseUrl)continue;
    if(!Array.isArray(source.variants)||!source.variants.some(v=>v.publicVerified===true))continue;
    (profileData.repoPreview??={})[hash]=source;
   }
