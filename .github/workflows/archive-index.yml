@@ -10,6 +10,8 @@ on:
       - 'artists/member-search.js'
       - 'artists/member-catalogs.json'
       - 'metadata-data.js'
+      - 'scripts/assemble-photo-originals.cjs'
+      - 'assets/artist-photo-source-parts/**'
       - 'releases/*.json'
 permissions:
   contents: write
@@ -29,12 +31,17 @@ jobs:
           sparse-checkout: |
             /scripts/build-archive-index.py
             /metadata-data.js
+            /scripts/assemble-photo-originals.cjs
+            /assets/artist-photo-source-parts/
             /artists/catalog.js
             /artists/member-search.js
             /artists/member-catalogs.json
             /releases/*.json
       - name: Build and check the public catalog
-        run: python3 scripts/build-archive-index.py
+        run: |
+          mkdir -p assets/artist-photos
+          node scripts/assemble-photo-originals.cjs . local
+          python3 scripts/build-archive-index.py
       - name: Publish verified files
         env:
           GH_TOKEN: ${{ github.token }}

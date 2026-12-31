@@ -38,14 +38,33 @@ CREATE INDEX image_track ON images(track);
 CREATE INDEX file_hash ON assets(sha256);
 CREATE INDEX profile_catalog ON profiles(catalog);
 CREATE VIEW duplicate_files AS SELECT sha256,count(*) AS paths FROM assets WHERE sha256 IS NOT NULL GROUP BY sha256 HAVING count(*)>1;
+CREATE VIEW media_originals AS
+SELECT profile, id AS image_id, json_extract(details, '$.repoDisplay.url') AS url,
+       json_extract(details, '$.repoDisplay.sha256') AS sha256, width, height, credit, license, license_url, source
+FROM images
+WHERE json_extract(details, '$.repoDisplay.kind')='native-original'
+AND json_extract(details, '$.repoDisplay.httpStatus')=200
+AND json_extract(details, '$.repoDisplay.sha256')=json_extract(details, '$.sourceSha256')
+AND json_extract(details, '$.repoDisplay.url') LIKE 'https://raw.githubusercontent.com/zzl120111/trackline-media-photos/%';
 CREATE VIEW missing_assets AS SELECT path FROM assets WHERE in_repo=0;
 """)
 sql("INSERT INTO build VALUES(?,1)",(sha,))
+# The Pages build and this job share the same validated assembly procedure.
+split_assets = {}
+manifest = Path("assets/artist-photo-source-parts/manifest.json")
+if str(manifest) in files:
+    for entry in read(manifest)["originals"]:
+        item = Path(entry["path"])
+        if item.parent != Path("assets/artist-photos") or item.is_symlink():
+            raise ValueError("Invalid archive image path")
+        if item.is_file() and item.stat().st_size == entry["bytes"] and hashlib.sha256(item.read_bytes()).hexdigest() == entry["sha256"]:
+            split_assets[str(item)] = entry["sha256"]
+
 def image(x,role,profile=None,edition=None,track=None,label=None):
     if not isinstance(x,dict) or not x:return
     path=x.get("localPath") or None
     if path:
-        sql("INSERT OR IGNORE INTO assets VALUES(?,?,?)",(path,x.get("localSha256") or x.get("sha256"),int(path in files)))
+        sql("INSERT OR IGNORE INTO assets VALUES(?,?,?)",(path,x.get("localSha256") or x.get("sha256"),int(path in files or (path in split_assets and split_assets[path]==x.get("localSha256")) )))
     review=x.get("clarityReview") or {}
     verdict="excluded" if x.get("qualityExcluded") or x.get("nonOriginalDerivative") else review.get("verdict")
     sql("INSERT INTO images VALUES(NULL,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
@@ -86,7 +105,7 @@ for file in sorted(Path("releases").glob("*.json")):
             tid=sql("INSERT INTO tracks VALUES(NULL,?,?,?,?,?,?,?,?,?,?,?)",(eid,t.get("routeId"),t.get("title"),t.get("credit"),t.get("disc"),t.get("number"),t.get("url"),lang.get("kind"),dump(lang.get("codes")) if lang else None,lang.get("source"),dump(t))).lastrowid
             image(t.get("cover"),"track",edition=eid,track=tid)
 db.commit()
-counts={k:sql("SELECT count(*) FROM "+k).fetchone()[0] for k in ["profiles","editions","tracks","images","assets","missing_assets","duplicate_files"]}
+counts={k:sql("SELECT count(*) FROM "+k).fetchone()[0] for k in ["profiles","editions","tracks","images","assets","missing_assets","duplicate_files","media_originals"]}
 print(counts,flush=True)
 if min(counts[k] for k in ("profiles","editions","tracks","assets"))<1:raise ValueError("Incomplete checkout")
 if sql("PRAGMA integrity_check").fetchall()!=[("ok",)] or sql("PRAGMA foreign_key_check").fetchone():raise ValueError("Integrity error")
