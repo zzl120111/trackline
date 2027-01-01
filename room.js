@@ -6,7 +6,8 @@ const link=(u,t)=>url(u)?'<a href="'+esc(url(u))+'" target="_blank" rel="noopene
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
 const label={day:'日榜',snapshot:'快照',archive:'日期存档',weekly:'歌曲周榜',missing:'未核实'};
 const dateLocal=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
-const availableCharts=()=>D.charts.filter(x=>x.rows.length);
+const currentCharts=D.charts.filter(t=>!(D.date>='2027-01-01'&&t.name==='VIBE'));
+const availableCharts=()=>currentCharts.filter(x=>x.rows.length);
 const stagedChart=x=>x.provisionalActual===true;
 const published=()=>availableCharts().filter(x=>!x.referenceOnly&&!stagedChart(x));
 const provisional=()=>availableCharts().filter(stagedChart);
@@ -30,15 +31,15 @@ const chartSongLink=(t,x)=>'<a href="'+esc(chartSongHref(t,x))+'">'+esc(x.title)
 if(q('#overview')){
 q('#edition-code').textContent=D.date+' KST';
 q('#date-note').textContent='刊期 '+D.date+' · 韩国时间 · 非实时榜';
-q('#stats').innerHTML=[[published().length+'/'+D.charts.length,provisional().length?'正式音源分榜':'非参考音源分榜'],[fmt(published().reduce((n,x)=>n+x.rows.length,0)),provisional().length?'正式榜位记录':'非参考榜位记录'],...(provisional().length?[[fmt(provisional().reduce((n,x)=>n+x.rows.length,0)),'暂定实际榜位（参考快照）']]:[]),[fmt(references().reduce((n,x)=>n+x.rows.length,0)),'参考榜位记录'],[D.news.length,'可追溯新闻']].map(([n,t])=>'<div class="signal-row"><b>'+n+'</b><span>'+t+'</span></div>').join('');
+q('#stats').innerHTML=[[published().length+'/'+currentCharts.length,provisional().length?'正式音源分榜':'非参考音源分榜'],[fmt(published().reduce((n,x)=>n+x.rows.length,0)),provisional().length?'正式榜位记录':'非参考榜位记录'],...(provisional().length?[[fmt(provisional().reduce((n,x)=>n+x.rows.length,0)),'暂定实际榜位（参考快照）']]:[]),[fmt(references().reduce((n,x)=>n+x.rows.length,0)),'参考榜位记录'],[D.news.length,'可追溯新闻']].map(([n,t])=>'<div class="signal-row"><b>'+n+'</b><span>'+t+'</span></div>').join('');
 }
 if(q('#charts')){
-const selectedPlatform=new URLSearchParams(location.search).get('platform');let current=Math.max(0,D.charts.findIndex(t=>t.name===selectedPlatform));
+const selectedPlatform=new URLSearchParams(location.search).get('platform');let current=Math.max(0,currentCharts.findIndex(t=>t.name===selectedPlatform));
 function renderPlatforms(){
- q('#platforms').innerHTML=D.charts.map((t,i)=>'<button type="button" data-chart="'+i+'" aria-pressed="'+(i===current)+'"><span>'+esc(t.name)+'</span><small>'+ (t.rows.length?(stagedChart(t)?'暂定实际 · ':t.weeklyReference?'周榜 · ':t.referenceOnly?'参考 · ':'')+fmt(t.rows.length)+' 名':'缺榜')+'</small></button>').join('');
+ q('#platforms').innerHTML=currentCharts.map((t,i)=>'<button type="button" data-chart="'+i+'" aria-pressed="'+(i===current)+'"><span>'+esc(t.name)+'</span><small>'+ (t.rows.length?(stagedChart(t)?'暂定实际 · ':t.weeklyReference?'周榜 · ':t.referenceOnly?'参考 · ':'')+fmt(t.rows.length)+' 名':'缺榜')+'</small></button>').join('');
 }
 function chart(){
- const t=D.charts[current], query=norm(q('#chart-search').value),sort=q('#chart-sort').value;
+ const t=currentCharts[current], query=norm(q('#chart-search').value),sort=q('#chart-sort').value;
  const r=t.rows.filter(x=>!query||norm(x.title+' '+x.artist).includes(query)||identity(x.artist)?.find&&norm(identity(x.artist).find).includes(query));
  const classified=r.map(x=>({x,m:movement(x,t)}));const matches=(m,sort)=>m&&(sort==='new'?['new','reentry'].includes(m.type):sort==='up'?m.type==='up'||m.d>0:sort==='down'?m.type==='down'||m.d<0:true);
  const filtered=sort==='all'?r:classified.filter(z=>matches(z.m,sort)).sort((a,b)=>sort==='up'?(b.m.d??0)-(a.m.d??0)||a.x.rank-b.x.rank:sort==='down'?(a.m.d??0)-(b.m.d??0)||a.x.rank-b.x.rank:a.x.rank-b.x.rank).map(z=>z.x);
