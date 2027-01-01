@@ -141,6 +141,29 @@
         "title": "HAPPY BURSTDAY",
         "catalogCount": 16,
         "source": "https://music.bugs.co.kr/album/4120399"
+      },
+      "cover": {
+        "url": "https://s3-ap-northeast-1.amazonaws.com/pf-web/fanclubs/15/posts/99639/prbh89v7fh.jpg",
+        "w": 2000,
+        "h": 2000,
+        "sha256": "4063fb5933abc6182715e1c0c54b1c1a9955872c806671ecbcb239430afe4df5",
+        "pixelSha256": "548f6339b6b24bf965eb7dcccd914c1448c0d4bbd4991dc1e0e8b40bac99547b",
+        "source": "https://www.seventeen-17.jp/posts/discography/incaiv",
+        "sourcePageSha256": "6096595571b32c1f9ff2037479cb39ef4c48ee1398858b228987c2b9d1459237",
+        "nativeTitle": "SEVENTEEN 5th Album HAPPY BURSTDAY",
+        "title": "HAPPY BURSTDAY",
+        "provider": "PLEDIS Japan official",
+        "variantLabel": "韩国首发16曲官方发行图",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "4063fb5933abc6182715e1c0c54b1c1a9955872c806671ecbcb239430afe4df5",
+          "checkedAt": "2027-01-01T23:13:39.430397+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://music.bugs.co.kr/album/4120399",
+        "strictHd": true
       }
     },
     {
@@ -167,12 +190,61 @@
       "typeSource": "https://music.apple.com/us/album/%E8%80%B3%E6%9C%B5-single/6792617648?uo=4",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/9d/72/c69d7258-8741-6d26-7c45-418918549247/6926105856295.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/%E8%80%B3%E6%9C%B5-single/6792617648?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "耳朵"
+        "url": "https://i.scdn.co/image/ab67616d0000b27314ce4299736e6e0fddde6197",
+        "source": "https://open.spotify.com/album/1FZpcoXBBVEa29ot7HEydO",
+        "w": 640,
+        "h": 640,
+        "sha256": "e998d92a86f7435c7cc024313259137be7f9ef1612bd29f6f0f7a1a5686ef630",
+        "pixelSha256": "af358c129363b31ab6dd48b1a3e1639c0b82cb988842285b454dad65fddfd952",
+        "sourcePageSha256": "f033145157db8133cf08f944beb8a6242cc5460815f3c6adfefa6bd4d0f7ea8b",
+        "nativeTitle": "耳朵",
+        "nativeDate": "2026-07-23",
+        "nativeArtists": [
+          "JOSHUA"
+        ],
+        "nativeAlbumId": "1FZpcoXBBVEa29ot7HEydO",
+        "provider": "Spotify",
+        "title": "耳朵",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "e998d92a86f7435c7cc024313259137be7f9ef1612bd29f6f0f7a1a5686ef630",
+          "checkedAt": "2027-01-01T23:46:16.223097+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/9d/72/c69d7258-8741-6d26-7c45-418918549247/6926105856295.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/%E8%80%B3%E6%9C%B5-single/6792617648?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/9d/72/c69d7258-8741-6d26-7c45-418918549247/6926105856295.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/%E8%80%B3%E6%9C%B5-single/6792617648?uo=4",
+        "sourceAlbumId": "1FZpcoXBBVEa29ot7HEydO",
+        "editionAssociation": {
+          "nativeDate": "2026-07-23",
+          "nativeArtists": [
+            "JOSHUA"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "耳朵",
+              "disc": 1,
+              "number": 1,
+              "id": "3LO5YMHSmjgNr0TEs5u1uW",
+              "artists": [
+                "JOSHUA"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e2e20c992dd77ead83d3e",
       "catalogCount": 1,
@@ -311,13 +383,120 @@
         "catalogCount": 7
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/fa/10/17fa102c-b868-5caa-3647-90356f44485b/823375384984_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/6818441016",
-        "w": 600,
-        "h": 600,
+        "url": "https://i.scdn.co/image/ab67616d0000b273b06117340bea9774f3745473",
+        "source": "https://open.spotify.com/album/5jD5t9PK0GH5wvJ4vdk0u4",
+        "w": 640,
+        "h": 640,
+        "sha256": "b562f374fcf5d41c9b5cc5e7a19c7291f0a2dc2adf6711aee257b99b7ad2d5c8",
+        "pixelSha256": "80884df1a49504be949963d782637396d0c254a3d65d5ae3fea478f9c8f6a625",
+        "sourcePageSha256": "5fb6249afb5104af06c65448951ebb346f37e268ecc6677ff6eaca67a4d35be5",
+        "nativeTitle": "DREAMSCAPE",
+        "nativeDate": "2026-10-19",
+        "nativeArtists": [
+          "JEONGHAN"
+        ],
+        "nativeAlbumId": "5jD5t9PK0GH5wvJ4vdk0u4",
+        "provider": "Spotify",
         "title": "DREAMSCAPE",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "b562f374fcf5d41c9b5cc5e7a19c7291f0a2dc2adf6711aee257b99b7ad2d5c8",
+          "checkedAt": "2027-01-01T22:54:10.574734+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/fa/10/17fa102c-b868-5caa-3647-90356f44485b/823375384984_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/6818441016",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/fa/10/17fa102c-b868-5caa-3647-90356f44485b/823375384984_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://open.spotify.com/album/5jD5t9PK0GH5wvJ4vdk0u4",
+        "sourceAlbumId": "5jD5t9PK0GH5wvJ4vdk0u4",
+        "editionAssociation": {
+          "nativeDate": "2026-10-19",
+          "nativeArtists": [
+            "JEONGHAN"
+          ],
+          "nativeCount": 7,
+          "nativeTracks": [
+            {
+              "title": "Like you",
+              "disc": 1,
+              "number": 1,
+              "id": "5ZMx7DaPnVisUBLcrFcnCl",
+              "artists": [
+                "JEONGHAN",
+                "JOSHUA"
+              ]
+            },
+            {
+              "title": "12 o'clock",
+              "disc": 1,
+              "number": 2,
+              "id": "1dp1GI9YcKDoxrKBpp0u9F",
+              "artists": [
+                "JEONGHAN",
+                "JOSHUA"
+              ]
+            },
+            {
+              "title": "Outside",
+              "disc": 1,
+              "number": 3,
+              "id": "4XBeSUSswrGhqYrwm3IS7A",
+              "artists": [
+                "JEONGHAN",
+                "JOSHUA"
+              ]
+            },
+            {
+              "title": "One plus one",
+              "disc": 1,
+              "number": 4,
+              "id": "1bGAA82A31CWflD6bqY5g6",
+              "artists": [
+                "JEONGHAN",
+                "JOSHUA"
+              ]
+            },
+            {
+              "title": "Not personal - JOSHUA Solo",
+              "disc": 1,
+              "number": 5,
+              "id": "2SWWDlOjKqgVvocnIfxId9",
+              "artists": [
+                "JOSHUA"
+              ]
+            },
+            {
+              "title": "Coloring - JEONGHAN Solo",
+              "disc": 1,
+              "number": 6,
+              "id": "69umJ9yk5uay7PQmhBOKk8",
+              "artists": [
+                "JEONGHAN"
+              ]
+            },
+            {
+              "title": "No looking back",
+              "disc": 1,
+              "number": 7,
+              "id": "2lDG4sMZwAC2TTlXNHMgA1",
+              "artists": [
+                "JEONGHAN",
+                "JOSHUA"
+              ]
+            }
+          ],
+          "method": "direct source/cover album ID already associated with exact edition"
+        },
+        "strictHd": false
       }
     },
     {

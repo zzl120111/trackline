@@ -555,7 +555,56 @@
         "w": 640,
         "h": 640,
         "title": "Forever & Forever",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "sha256": "ea690f897e8c478746397806c6bc420b29f45ed0bb512644675a04bf77109e16",
+        "pixelSha256": "49b60e83911b7dcdbf1a0ee8b8f1f4128dc90be5dfa0b43a42a9d6512bf0657c",
+        "sourcePageSha256": "6d9320ed6e84831866f3323b44cb792fdb5a98bcac7f1ce024bf801641f5af35",
+        "nativeTitle": "Forever & Forever",
+        "nativeDate": "2023-01-13",
+        "nativeArtists": [
+          "Kim Myung Hoon"
+        ],
+        "nativeAlbumId": "0CT4IzxowulRumkG5kyAvL",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "ea690f897e8c478746397806c6bc420b29f45ed0bb512644675a04bf77109e16",
+          "checkedAt": "2027-01-01T22:53:50.972874+08:00"
+        },
+        "editionSource": "https://open.spotify.com/album/0CT4IzxowulRumkG5kyAvL",
+        "sourceAlbumId": "0CT4IzxowulRumkG5kyAvL",
+        "editionAssociation": {
+          "nativeDate": "2023-01-13",
+          "nativeArtists": [
+            "Kim Myung Hoon"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Forever & Forever",
+              "disc": 1,
+              "number": 1,
+              "id": "2DckJcogCIn5uXvTmuADRx",
+              "artists": [
+                "Kim Myung Hoon",
+                "Kim Chaewon"
+              ]
+            },
+            {
+              "title": "Forever & Forever - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "5QuHt8zAqRbS1Zyr5xJ5cF",
+              "artists": [
+                "Kim Myung Hoon",
+                "Kim Chaewon"
+              ]
+            }
+          ],
+          "method": "direct source/cover album ID already associated with exact edition"
+        },
+        "strictHd": false
       }
     }
   ],

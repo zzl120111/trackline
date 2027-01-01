@@ -99,7 +99,23 @@
         "w": 640,
         "h": 640,
         "title": "回:Walpurgis Night",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "275a512182aebf45472de65814f337fb0feee2cf2110f6ffcab4e78b7d769e21",
+        "pixelSha256": "4cc54717eb627c0d7539ac1d6d9260e1b6d9886d1e48ea5379f2e6bcbb74b19b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "275a512182aebf45472de65814f337fb0feee2cf2110f6ffcab4e78b7d769e21",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "reuseEditionEvidence": {
+          "path": "releases/member-gfriend-sinb.json",
+          "routeId": "ef6197b524151e22dcf08",
+          "source": "https://open.spotify.com/album/6kfPGWOSabPMdO2AoSDeXY",
+          "imageSHA256": "275a512182aebf45472de65814f337fb0feee2cf2110f6ffcab4e78b7d769e21",
+          "method": "same exact source URL and prior visual image SHA evidence"
+        }
       },
       "rights": {
         "name": "℗ 2020 SOURCE MUSIC",
@@ -211,14 +227,97 @@
       ],
       "routeId": "e1b946f0197436882c53f",
       "cover": {
-        "provider": "Apple Music",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e236325ca09a50298486a076",
+        "source": "https://open.spotify.com/album/27QtRd7Fhr3ZaU0vdtwnHW",
+        "w": 640,
+        "h": 640,
+        "sha256": "0ce96e4ff08bee9e48fcfaed729d614811e1a3630fb9f5c21daeb4fd387c43fe",
+        "pixelSha256": "67f3670584a95d8a5141a8623a5f4558415e5294256863c70fc498d758f9100c",
+        "sourcePageSha256": "2f529217687aeb5bcfa5a314c7d0f336f06a53221dc6140131a576207d39d19d",
+        "nativeTitle": "ARIA",
+        "nativeDate": "2022-05-18",
+        "nativeArtists": [
+          "Yerin"
+        ],
+        "nativeAlbumId": "27QtRd7Fhr3ZaU0vdtwnHW",
+        "provider": "Spotify",
         "title": "ARIA",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/da/09/5ada09e1-49f3-9753-4b76-c7d91d66bdea/cover_KM0015249_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/aria-ep/1624475844?uo=4",
-        "w": 100,
-        "h": 100,
-        "credit": "℗ 2022 SUBLIME,under license to Kakao Entertainment",
-        "versionNote": "Apple 原始封面链接；发行标题、艺人、曲数和已核跨平台版本匹配，非截图、非本站永久副本。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "0ce96e4ff08bee9e48fcfaed729d614811e1a3630fb9f5c21daeb4fd387c43fe",
+          "checkedAt": "2027-01-01T22:58:40.161504+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/da/09/5ada09e1-49f3-9753-4b76-c7d91d66bdea/cover_KM0015249_1.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/aria-ep/1624475844?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/da/09/5ada09e1-49f3-9753-4b76-c7d91d66bdea/cover_KM0015249_1.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://www.genie.co.kr/detail/albumInfo?axnm=82695667",
+        "sourceAlbumId": "27QtRd7Fhr3ZaU0vdtwnHW",
+        "editionAssociation": {
+          "nativeDate": "2022-05-18",
+          "nativeArtists": [
+            "Yerin"
+          ],
+          "nativeCount": 5,
+          "nativeTracks": [
+            {
+              "title": "Intro : Bloom",
+              "disc": 1,
+              "number": 1,
+              "id": "7ydnDXXiSoGsyauHUVFSeP",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "ARIA",
+              "disc": 1,
+              "number": 2,
+              "id": "2ImbyerPmaYvCAijEsXtoD",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "Believer",
+              "disc": 1,
+              "number": 3,
+              "id": "6kawegHn52nQjzxZ28c9T8",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "Lalala",
+              "disc": 1,
+              "number": 4,
+              "id": "2jIrjpQr1XjunVPonA5MgA",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "Time",
+              "disc": 1,
+              "number": 5,
+              "id": "2vwQGB9ySpQDDKN5DxfXoj",
+              "artists": [
+                "Yerin"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 5,
       "catalogCountSource": "https://www.genie.co.kr/detail/albumInfo?axnm=82695667",
@@ -458,12 +557,52 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "eb2e05cd2bd3e750d080a",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a0/ce/76/a0ce763b-a5c1-95d4-5a2c-7b30483c9a86/888272115079_Cover.jpg/100x100bb.jpg",
-        "provider": "Apple Music",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a0/ce/76/a0ce763b-a5c1-95d4-5a2c-7b30483c9a86/888272115079_Cover.jpg/1400x1400bb.jpg",
         "source": "https://music.apple.com/us/album/webtoonsinger-i-feel-you-the-girl-downstairs-x-yerin/1679485267",
-        "w": 100,
-        "h": 100,
-        "title": "<Webtoonsinger> I Feel You (The Girl Downstairs x YERIN) [Original Soundtrack]"
+        "w": 1400,
+        "h": 1400,
+        "sha256": "e428f1c26ecbeb9f24aa49368b0dff004786974fd40c571470bd6913b8e4d432",
+        "pixelSha256": "211adc83f96eab034638ed42d04ba3aea17723fe2bd67bacb4a6141e7e67c41a",
+        "sourcePageSha256": "defb60801931b4b0ea14c8584faebeadcd9f386209ec15ff63a9918767855b2c",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a0/ce/76/a0ce763b-a5c1-95d4-5a2c-7b30483c9a86/888272115079_Cover.jpg/{w}x{h}bb.{f}",
+        "nativeAlbumId": "1679485267",
+        "nativeTitle": "<Webtoonsinger> I Feel You (The Girl Downstairs x YERIN) [Original Soundtrack] - Single",
+        "nativeDate": "2023-04-01",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a0/ce/76/a0ce763b-a5c1-95d4-5a2c-7b30483c9a86/888272115079_Cover.jpg/100x100bb.jpg",
+          "referenceSha256": "acb111db0ae829190f5ee48c6f698a7414be5b4d8c7551f7765b10a0ef7fb471",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.548,
+          "detailGain": 6.91
+        },
+        "provider": "Apple Music",
+        "title": "<Webtoonsinger> I Feel You (The Girl Downstairs x YERIN) [Original Soundtrack]",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "e428f1c26ecbeb9f24aa49368b0dff004786974fd40c571470bd6913b8e4d432",
+          "checkedAt": "2027-01-01T22:39:59.269737+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a0/ce/76/a0ce763b-a5c1-95d4-5a2c-7b30483c9a86/888272115079_Cover.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/webtoonsinger-i-feel-you-the-girl-downstairs-x-yerin/1679485267",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a0/ce/76/a0ce763b-a5c1-95d4-5a2c-7b30483c9a86/888272115079_Cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "nativeSourceAlbumId": "1679485267",
+        "canonicalArtworkSource": "https://music.apple.com/us/album/webtoonsinger-i-feel-you-the-girl-downstairs-x-yerin/1679485267",
+        "strictHd": true
       }
     },
     {
@@ -649,13 +788,107 @@
       "catalogCountSource": "https://music.apple.com/us/album/rewrite-ep/1765294743",
       "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/16/79/6816793c-750a-7880-9fb4-0a868e4f818e/cover_KM0020299_1.jpg/600x600bb.jpg",
-        "title": "Rewrite - EP",
-        "source": "https://music.apple.com/us/album/rewrite-ep/1765294743?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "url": "https://i.scdn.co/image/ab67616d0000b2732bf7608150318c6f01237cad",
+        "source": "https://open.spotify.com/album/5H80DTznH6q3sVcb7aKAid?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=774beea7-b4a1-497d-a3a7-fa3e836b30ca",
+        "w": 640,
+        "h": 640,
+        "sha256": "08fa2a3569fa478bd50583bd3b639a2a6c481e9f37c669e6b94ac7b3ae4e8f5e",
+        "pixelSha256": "e05d5a183b62047ea203ac2ceda8d3843aced85897b23ba0d05a0ad5bdb3a64e",
+        "sourcePageSha256": "38608a0c2bb699959bffae2b15a7840502e8179dcff56794ee8bae15cc7fdbd7",
+        "nativeTitle": "Rewrite",
+        "nativeDate": "2024-09-04",
+        "nativeArtists": [
+          "Yerin"
+        ],
+        "nativeAlbumId": "5H80DTznH6q3sVcb7aKAid",
+        "provider": "Spotify",
+        "title": "Rewrite",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "08fa2a3569fa478bd50583bd3b639a2a6c481e9f37c669e6b94ac7b3ae4e8f5e",
+          "checkedAt": "2027-01-01T23:16:38.103331+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/16/79/6816793c-750a-7880-9fb4-0a868e4f818e/cover_KM0020299_1.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/rewrite-ep/1765294743?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/16/79/6816793c-750a-7880-9fb4-0a868e4f818e/cover_KM0020299_1.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://www.melon.com/album/detail.htm?albumId=11583284",
+        "sourceAlbumId": "5H80DTznH6q3sVcb7aKAid",
+        "editionAssociation": {
+          "nativeDate": "2024-09-04",
+          "nativeArtists": [
+            "Yerin"
+          ],
+          "nativeCount": 6,
+          "nativeTracks": [
+            {
+              "title": "Wavy",
+              "disc": 1,
+              "number": 1,
+              "id": "1Bk4mFK1shZUoHfYJMwqWp",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "SHINE",
+              "disc": 1,
+              "number": 2,
+              "id": "6oU1Dtkowgpb6BxImOo2ep",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "Permeate",
+              "disc": 1,
+              "number": 3,
+              "id": "7gWjZnQLNNWlL30HvbCnQY",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "Save me",
+              "disc": 1,
+              "number": 4,
+              "id": "5OlHp1BWTCYaSm7JuwUC3n",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "One Thing (Feat. KIM DAYEON of Kep1er)",
+              "disc": 1,
+              "number": 5,
+              "id": "3UVQEM2Pw3RRHZt5qVtXjD",
+              "artists": [
+                "Yerin",
+                "KIM DAYEON Of Kep1er"
+              ]
+            },
+            {
+              "title": "4U",
+              "disc": 1,
+              "number": 6,
+              "id": "1j3G8FWwszuSM20bqkxiFF",
+              "artists": [
+                "Yerin"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     },
     {
@@ -718,12 +951,70 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "e487bfcbb4c53a6aca271",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/fc/fd/10fcfdf3-07ff-79d8-6c23-940e09d297d6/8800303185068.jpg/100x100bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/to-be-honest-this-is-a-campus-romance-series-x/1795422396",
-        "w": 100,
-        "h": 100,
-        "title": "To Be Honest (This is a Campus Romance Series X YERIN) (Original Webtoon Soundtrack)"
+        "url": "https://i.scdn.co/image/ab67616d0000b273707968c8aabd299262db8490",
+        "source": "https://open.spotify.com/album/78aLFDfPK2uw2rfAeVfvTk",
+        "w": 640,
+        "h": 640,
+        "sha256": "1137bce6a6e98fdc59f52145a75b16869a053e952bdf3af27b7134d46cdce807",
+        "pixelSha256": "f81f86084ae63e6c521c403ce753f910adbb0c0d2b0a271f39f807ae2ce67425",
+        "sourcePageSha256": "9ad5406f8d0686fd4d1c3f198737315600984ed4cca49334e12ab4d90a982546",
+        "nativeTitle": "To Be Honest (This is a Campus Romance Series X YERIN) (Original Webtoon Soundtrack)",
+        "nativeDate": "2025-02-13",
+        "nativeArtists": [
+          "Yerin"
+        ],
+        "nativeAlbumId": "78aLFDfPK2uw2rfAeVfvTk",
+        "provider": "Spotify",
+        "title": "To Be Honest (This is a Campus Romance Series X YERIN) (Original Webtoon Soundtrack)",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "1137bce6a6e98fdc59f52145a75b16869a053e952bdf3af27b7134d46cdce807",
+          "checkedAt": "2027-01-01T22:58:40.161519+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/fc/fd/10fcfdf3-07ff-79d8-6c23-940e09d297d6/8800303185068.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/to-be-honest-this-is-a-campus-romance-series-x/1795422396",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/fc/fd/10fcfdf3-07ff-79d8-6c23-940e09d297d6/8800303185068.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/to-be-honest-this-is-a-campus-romance-series-x/1795422396",
+        "sourceAlbumId": "78aLFDfPK2uw2rfAeVfvTk",
+        "editionAssociation": {
+          "nativeDate": "2025-02-13",
+          "nativeArtists": [
+            "Yerin"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "To Be Honest",
+              "disc": 1,
+              "number": 1,
+              "id": "3sDrJj3KZ5Mqvuf4E9qaoa",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "To Be Honest - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "0sBRRmCcYjaLq42AgOZnZt",
+              "artists": [
+                "Yerin"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     },
     {
@@ -786,12 +1077,70 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "ef2ffac06fba54215e7d5",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/04/87/da048772-67df-e587-31ef-224fdc8f1722/198704721656_Cover.jpg/100x100bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/awake-single/1838658327",
-        "w": 100,
-        "h": 100,
-        "title": "Awake"
+        "url": "https://i.scdn.co/image/ab67616d0000b27334981b5f9f58885c1b2cc544",
+        "source": "https://open.spotify.com/album/1mhkm2sS4ZCj2u7yHsVmBH",
+        "w": 640,
+        "h": 640,
+        "sha256": "f27079a916d7a46df0760e1707faf61c9ab705bc451a3c817ce1cb67a916033b",
+        "pixelSha256": "817aabac3c2e5c18cdac5329b292a5d6158d2600d8ef7f94680620fb2aefb526",
+        "sourcePageSha256": "51c679a244a014919455d5ddbe076a8a0945e29c0373ec9dd4c49a61b1145d2c",
+        "nativeTitle": "Awake",
+        "nativeDate": "2025-09-24",
+        "nativeArtists": [
+          "Yerin"
+        ],
+        "nativeAlbumId": "1mhkm2sS4ZCj2u7yHsVmBH",
+        "provider": "Spotify",
+        "title": "Awake",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "f27079a916d7a46df0760e1707faf61c9ab705bc451a3c817ce1cb67a916033b",
+          "checkedAt": "2027-01-01T22:58:40.161532+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/04/87/da048772-67df-e587-31ef-224fdc8f1722/198704721656_Cover.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/awake-single/1838658327",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/04/87/da048772-67df-e587-31ef-224fdc8f1722/198704721656_Cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/awake-single/1838658327",
+        "sourceAlbumId": "1mhkm2sS4ZCj2u7yHsVmBH",
+        "editionAssociation": {
+          "nativeDate": "2025-09-24",
+          "nativeArtists": [
+            "Yerin"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Awake",
+              "disc": 1,
+              "number": 1,
+              "id": "0jkTfpiISLOLYnIozYBX0x",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "Awake (Instrumental)",
+              "disc": 1,
+              "number": 2,
+              "id": "14RbMgzVx0MEhlNVCvJW1N",
+              "artists": [
+                "Yerin"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     },
     {
@@ -854,12 +1203,72 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "e83593ad7a22fd05487d0",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/7d/1b/d87d1b60-ca8a-97bc-f646-33bdb2c57cb5/198704907319_Cover.jpg/100x100bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/b%C3%BCnytune-ep-4-beyond-the-stars-single/1860780348",
-        "w": 100,
-        "h": 100,
-        "title": "BünyTune ep.4 (Beyond the stars)"
+        "url": "https://i.scdn.co/image/ab67616d0000b273c988773b68db4773faed173a",
+        "source": "https://open.spotify.com/album/4vrOZg0Vb3jv2pTotHbol2",
+        "w": 640,
+        "h": 640,
+        "sha256": "f71e19fd4f4e59413e4e28e948b600fffb831593955f6be269332807cb0b5ba3",
+        "pixelSha256": "348fa77e887b3fd30feec12bd8fc05eca1e7b3b2cc7af05f53854cc8b50749bb",
+        "sourcePageSha256": "bf29618e9c1b24d592a892aba9d73ca3b7a6db191eeaf510c583e1cc441697d3",
+        "nativeTitle": "BünyTune ep.4 [Beyond the stars]",
+        "nativeDate": "2025-12-31",
+        "nativeArtists": [
+          "Yerin"
+        ],
+        "nativeAlbumId": "4vrOZg0Vb3jv2pTotHbol2",
+        "provider": "Spotify",
+        "title": "BünyTune ep.4 (Beyond the stars)",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "f71e19fd4f4e59413e4e28e948b600fffb831593955f6be269332807cb0b5ba3",
+          "checkedAt": "2027-01-01T22:58:40.161545+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/7d/1b/d87d1b60-ca8a-97bc-f646-33bdb2c57cb5/198704907319_Cover.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/b%C3%BCnytune-ep-4-beyond-the-stars-single/1860780348",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/7d/1b/d87d1b60-ca8a-97bc-f646-33bdb2c57cb5/198704907319_Cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/b%C3%BCnytune-ep-4-beyond-the-stars-single/1860780348",
+        "sourceAlbumId": "4vrOZg0Vb3jv2pTotHbol2",
+        "editionAssociation": {
+          "nativeDate": "2025-12-31",
+          "nativeArtists": [
+            "Yerin"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Beyond the stars",
+              "disc": 1,
+              "number": 1,
+              "id": "273a1d6o7w1EcfEOyDVY7v",
+              "artists": [
+                "Yerin",
+                "BünyTune"
+              ]
+            },
+            {
+              "title": "Beyond the stars (Instrumental)",
+              "disc": 1,
+              "number": 2,
+              "id": "5SApW9Qr1dWsFH7Y3WjL3S",
+              "artists": [
+                "Yerin",
+                "BünyTune"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     },
     {
@@ -991,12 +1400,70 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "routeId": "ebf6d2dec1fcee4505d05",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/61/a7/e161a742-8a75-ab17-c8e0-f83fe729e645/191953542799.jpg/100x100bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/so-pretty-yerin-x-lulu-lala-friends-2-single/6768554894",
-        "w": 100,
-        "h": 100,
-        "title": "So Pretty (YERIN X Lulu-lala Friends 2)"
+        "url": "https://i.scdn.co/image/ab67616d0000b273ec18ee26dd94d8d20e6d38f2",
+        "source": "https://open.spotify.com/album/244OLXlUTfyQKt9y9HKdUN",
+        "w": 640,
+        "h": 640,
+        "sha256": "01f58f81406bb3e7df12ac1205329c001b3cf2355cf699220d7446f31bbe9362",
+        "pixelSha256": "e508eb0f8d352ba4e308b2df2c615243b61fb7b4a15b89cb961452020dc16dfe",
+        "sourcePageSha256": "57c9d1b7d1b96c9362d3352a8b8fd6207ce44d36189beecb562db462fcc37710",
+        "nativeTitle": "So Pretty (YERIN X Lulu-lala Friends 2)",
+        "nativeDate": "2026-05-14",
+        "nativeArtists": [
+          "Yerin"
+        ],
+        "nativeAlbumId": "244OLXlUTfyQKt9y9HKdUN",
+        "provider": "Spotify",
+        "title": "So Pretty (YERIN X Lulu-lala Friends 2)",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "01f58f81406bb3e7df12ac1205329c001b3cf2355cf699220d7446f31bbe9362",
+          "checkedAt": "2027-01-01T22:58:40.161560+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/61/a7/e161a742-8a75-ab17-c8e0-f83fe729e645/191953542799.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/so-pretty-yerin-x-lulu-lala-friends-2-single/6768554894",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/61/a7/e161a742-8a75-ab17-c8e0-f83fe729e645/191953542799.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/so-pretty-yerin-x-lulu-lala-friends-2-single/6768554894",
+        "sourceAlbumId": "244OLXlUTfyQKt9y9HKdUN",
+        "editionAssociation": {
+          "nativeDate": "2026-05-14",
+          "nativeArtists": [
+            "Yerin"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "So Pretty",
+              "disc": 1,
+              "number": 1,
+              "id": "4f88fde48qabdvUNwFXMJi",
+              "artists": [
+                "Yerin"
+              ]
+            },
+            {
+              "title": "So Pretty - inst.",
+              "disc": 1,
+              "number": 2,
+              "id": "3Q66UJh3dDQUyiBaiiIXUr",
+              "artists": [
+                "Yerin"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       }
     },
     {
@@ -1209,7 +1676,65 @@
           "routeId": "t24236be099b94f496370"
         }
       ],
-      "routeId": "e6b5d742b32be0a0e0c27"
+      "routeId": "e6b5d742b32be0a0e0c27",
+      "cover": {
+        "url": "https://i.scdn.co/image/ab67616d0000b273f900c19b184e54a89dc5caf0",
+        "source": "https://open.spotify.com/album/5YJNbiNkUmGsWMALb2v3s1",
+        "w": 640,
+        "h": 640,
+        "sha256": "03e5bb03d82e277631eadfb4456a1114a9c01e043a6d613fb88534740c807750",
+        "pixelSha256": "1cf9dccb2558095c15c6a365311cbad8c3697fba66d4dee866af0faa46ed8bb3",
+        "sourcePageSha256": "4a74f51a95b2fea1a2d341923e60eb56c8c661ff92e6d075a34a0bdca00ba35b",
+        "nativeTitle": "All I need is you (Original Television Soundtrack From \"The Witch Store Reopening\")",
+        "nativeDate": "2023-09-15",
+        "nativeArtists": [
+          "Song I Han"
+        ],
+        "nativeAlbumId": "5YJNbiNkUmGsWMALb2v3s1",
+        "provider": "Spotify",
+        "title": "All I need is you (Original Television Soundtrack From \"The Witch Store Reopening\") - Single",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "03e5bb03d82e277631eadfb4456a1114a9c01e043a6d613fb88534740c807750",
+          "checkedAt": "2027-01-01T22:54:10.574972+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://music.apple.com/us/album/all-i-need-is-you-original-television-soundtrack-from/1707337328?uo=4",
+        "sourceAlbumId": "5YJNbiNkUmGsWMALb2v3s1",
+        "editionAssociation": {
+          "nativeDate": "2023-09-15",
+          "nativeArtists": [
+            "Song I Han"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "All I need is you",
+              "disc": 1,
+              "number": 1,
+              "id": "4Y8q8RnXL2Y3T9uqeQq03G",
+              "artists": [
+                "Song I Han",
+                "Yerin"
+              ]
+            },
+            {
+              "title": "All I need is you - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "0IkntLaiKsjMzaWn2TXtVu",
+              "artists": [
+                "Song I Han",
+                "Yerin"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
+      }
     }
   ],
   "routeHistory": []

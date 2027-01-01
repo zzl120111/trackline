@@ -55,25 +55,89 @@
       ],
       "routeId": "e82487ddcc2b23af139a2",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/70/e3/e070e36a-ad19-49bf-8030-1626bf06c501/8804775026164_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/the-wonder-begins-ep/1698682216?uo=4",
-        "w": 600,
-        "h": 600,
+        "url": "https://i.scdn.co/image/ab67616d0000b273104050e22d0cf7561b593712",
+        "source": "https://open.spotify.com/album/426WAODJjVD7Hciu86q4ZN",
+        "w": 640,
+        "h": 640,
+        "sha256": "083c9d68ad2efb78fbd2ee6da1668145712bc3a6580697909bf1167cd0dae9de",
+        "pixelSha256": "8278e0ee605960530d5a76ab0cf348f579b1355979cf5b989690989a74260c1e",
+        "sourcePageSha256": "0e347eb5997780e17d51b02bcb79c9e556ebe72bb8d5bc16c87266b7b200f7d2",
+        "nativeTitle": "The Wonder Begins",
+        "nativeDate": "2007-02-13",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "426WAODJjVD7Hciu86q4ZN",
+        "provider": "Spotify",
         "title": "The Wonder Begins",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
-        "sha256": "0d7f8b8185bac1af5a99579fb1f788f718d8665ff13335a8996b2698f0825a9e",
-        "pixelSha256": "b72e2ca7445ac98713c579b78f6dda976f804e47eb5e777ade9de9a397ada937",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "0d7f8b8185bac1af5a99579fb1f788f718d8665ff13335a8996b2698f0825a9e",
-          "verdict": "unclear",
-          "reason": "600老版人物像素化明显，脸部及衣料边缘模糊",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "083c9d68ad2efb78fbd2ee6da1668145712bc3a6580697909bf1167cd0dae9de",
+          "checkedAt": "2027-01-01T23:06:09.494293+08:00"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/70/e3/e070e36a-ad19-49bf-8030-1626bf06c501/8804775026164_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/the-wonder-begins-ep/1698682216?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/70/e3/e070e36a-ad19-49bf-8030-1626bf06c501/8804775026164_Cover.jpg/600x600bb.jpg",
+          "sha256": "0d7f8b8185bac1af5a99579fb1f788f718d8665ff13335a8996b2698f0825a9e",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1698682216",
+        "sourceAlbumId": "426WAODJjVD7Hciu86q4ZN",
+        "editionAssociation": {
+          "nativeDate": "2007-02-13",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 4,
+          "nativeTracks": [
+            {
+              "title": "Irony (The Wonder Begins)",
+              "disc": 1,
+              "number": 1,
+              "id": "56WSG1r9xBmoaO21mU2zlm",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Bad Boy",
+              "disc": 1,
+              "number": 2,
+              "id": "3tEzm7TDGWkZUXCZbuTkzk",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "It's Not Love",
+              "disc": 1,
+              "number": 3,
+              "id": "0JXzPn5zUq75I1jfTwGcft",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Irony (The Wonder Begins) (Tae Kwon Daybreak Remix)",
+              "disc": 1,
+              "number": 4,
+              "id": "5etDIWcD64o42t5adBeLcH",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/1698682216",
@@ -122,13 +186,70 @@
         "source": "https://music.apple.com/us/album/%EB%AF%B8%EC%95%88%ED%95%9C-%EB%A7%88%EC%9D%8C-tears-single/1698696204?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/2d/f0/ba2df08c-d9a4-5973-5379-b780ed463c2d/738676856200_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/%EB%AF%B8%EC%95%88%ED%95%9C-%EB%A7%88%EC%9D%8C-tears-single/1698696204?uo=4",
-        "w": 600,
-        "h": 600,
+        "url": "https://i.scdn.co/image/ab67616d0000b273d45a7468ccf271ce7506ecbb",
+        "source": "https://open.spotify.com/album/0soekW04MN40wnF7RWraV3?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=3ab23c80-937d-4098-a3f6-7127221769c0",
+        "w": 640,
+        "h": 640,
+        "sha256": "a42c91c785c030517d896207682ce1c4460357bf0cb5b10b08d3b91d01410d13",
+        "pixelSha256": "05d42dbdbe544f683a7a9d4c7a559334bb5a03b87aadcdfef8f210776b1b8b06",
+        "sourcePageSha256": "ffe40769ac49aede7bda9edd5b5feb4396bbd8868dd52df4a0ded39588064f9c",
+        "nativeTitle": "미안한 마음 ∼tears∼",
+        "nativeDate": "2007-04-27",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "0soekW04MN40wnF7RWraV3",
+        "provider": "Spotify",
         "title": "미안한 마음 ∼tears∼",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "a42c91c785c030517d896207682ce1c4460357bf0cb5b10b08d3b91d01410d13",
+          "checkedAt": "2027-01-01T23:19:33.947055+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/2d/f0/ba2df08c-d9a4-5973-5379-b780ed463c2d/738676856200_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/%EB%AF%B8%EC%95%88%ED%95%9C-%EB%A7%88%EC%9D%8C-tears-single/1698696204?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/2d/f0/ba2df08c-d9a4-5973-5379-b780ed463c2d/738676856200_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/%EB%AF%B8%EC%95%88%ED%95%9C-%EB%A7%88%EC%9D%8C-tears-single/1698696204?uo=4",
+        "sourceAlbumId": "0soekW04MN40wnF7RWraV3",
+        "editionAssociation": {
+          "nativeDate": "2007-04-27",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "미안한 마음 ∼tears∼",
+              "disc": 1,
+              "number": 1,
+              "id": "3rlNbYqMUYdO8w1YiHXtAr",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "미안한 마음 ∼tears∼ (Instrumental)",
+              "disc": 1,
+              "number": 2,
+              "id": "3BaHDB0q6gsDqlBwF4M4UP",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "e1d811e100bcabd2300f6",
       "catalogCount": 2,
@@ -254,13 +375,171 @@
         "source": "https://music.apple.com/us/album/the-wonder-years/1698696987?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9c/f6/bb/9cf6bb20-1217-299b-795f-dab1a344b450/8804775027727_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/the-wonder-years/1698696987?uo=4",
-        "w": 600,
-        "h": 600,
+        "url": "https://i.scdn.co/image/ab67616d0000b273ba5baf00d793695d029648ec",
+        "source": "https://open.spotify.com/album/3svp0TRDC5MMUAPNMimAi1?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=50669283-df82-4a6c-a4f9-cb00c0fb6aa8",
+        "w": 640,
+        "h": 640,
+        "sha256": "0827a4c4de1014f92cad72827f52e1f473e2da3d8bc7bf9fcdb3c0e74d44da2b",
+        "pixelSha256": "9cf7ae21f4211e09f69ccb9ccca4c2a224ad9bcf351294c4b3988bbfbc184f57",
+        "sourcePageSha256": "3e3d7736c7d2c05eb09ce549f827a8f91f94c6f059aca774804277a94e3c11a2",
+        "nativeTitle": "The Wonder Years",
+        "nativeDate": "2007-09-12",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "3svp0TRDC5MMUAPNMimAi1",
+        "provider": "Spotify",
         "title": "The Wonder Years",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "0827a4c4de1014f92cad72827f52e1f473e2da3d8bc7bf9fcdb3c0e74d44da2b",
+          "checkedAt": "2027-01-01T23:19:33.947069+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9c/f6/bb/9cf6bb20-1217-299b-795f-dab1a344b450/8804775027727_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/the-wonder-years/1698696987?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9c/f6/bb/9cf6bb20-1217-299b-795f-dab1a344b450/8804775027727_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/the-wonder-years/1698696987?uo=4",
+        "sourceAlbumId": "3svp0TRDC5MMUAPNMimAi1",
+        "editionAssociation": {
+          "nativeDate": "2007-09-12",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 13,
+          "nativeTracks": [
+            {
+              "title": "I Wanna",
+              "disc": 1,
+              "number": 1,
+              "id": "0mJo7LtMncgVo48pgt2D20",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "This Fool",
+              "disc": 1,
+              "number": 2,
+              "id": "5jeHJL3H9L8Jnl9jgMZTy5",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Tell Me",
+              "disc": 1,
+              "number": 3,
+              "id": "2UuKZDzjZ7cVMOvpmuAMYj",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Friend",
+              "disc": 1,
+              "number": 4,
+              "id": "3OT3jIn3waApzyYRzuyCW1",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Headache",
+              "disc": 1,
+              "number": 5,
+              "id": "7yrbO8k5Us2KrRjbx33Xnv",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "So What",
+              "disc": 1,
+              "number": 6,
+              "id": "0UGYXsIT8V37L0nPVYym8p",
+              "artists": [
+                "Wonder Girls",
+                "David Kim"
+              ]
+            },
+            {
+              "title": "Wishing On a Star",
+              "disc": 1,
+              "number": 7,
+              "id": "0d07deD92Isv3UJpggaafE",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Move",
+              "disc": 1,
+              "number": 8,
+              "id": "3Ei1eb3AK5eXsHvbN1jfFk",
+              "artists": [
+                "Wonder Girls",
+                "Mrising"
+              ]
+            },
+            {
+              "title": "Take It",
+              "disc": 1,
+              "number": 9,
+              "id": "4Ukg2a9mP2WFg1zrWm5lVh",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Good Bye",
+              "disc": 1,
+              "number": 10,
+              "id": "7rtqStG9R4TVoDOHcRqLix",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Bad Boy",
+              "disc": 1,
+              "number": 11,
+              "id": "7jGdM7zF2ZUrIpxDqzofkU",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "It's Not Love",
+              "disc": 1,
+              "number": 12,
+              "id": "3dOrwcejdzLnwFYotdVYDM",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Irony",
+              "disc": 1,
+              "number": 13,
+              "id": "6fPeh9hN0Zi9u8P7uDnAm4",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "e02e5e18407ccfc4bb34d",
       "catalogCount": 13,
@@ -369,25 +648,89 @@
         "source": "https://music.apple.com/us/album/so-hot-ep/1698682666?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/c7/12/8ec71207-3464-4350-9106-8da1088b1b02/8804775030291_Cover.jpg/600x600bb.jpg",
-        "title": "So Hot - EP",
-        "source": "https://music.apple.com/us/album/so-hot-ep/1698682666?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
-        "sha256": "fcc8b2f3ee04ddbbe14e3e4e19aed936c1ac4b8c89edea6c4bde0008b85fb75e",
-        "pixelSha256": "766ff2eed5efcdf275e7750894496eff2030a17a8a2fc22511b219b6b40ebcb4",
+        "url": "https://i.scdn.co/image/ab67616d0000b273911ec384e21ccdf7ad8c045b",
+        "source": "https://open.spotify.com/album/7uLVRq4SzLmamXRIBONIBv",
+        "w": 640,
+        "h": 640,
+        "sha256": "2d0bbd52c5a57f7e007375bc7c7f5a4a2ec95e68d3439a6a61314e900ae3fd4a",
+        "pixelSha256": "b5e47595e123d86e85f97c02017d16b45f24d329cd1acfc94e77052cb7beaf0d",
+        "sourcePageSha256": "39520070d5af8ee37758aeedc65ef6065ece9a871b1ff8eab7341bec14bfa897",
+        "nativeTitle": "So Hot",
+        "nativeDate": "2008-06-03",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "7uLVRq4SzLmamXRIBONIBv",
+        "provider": "Spotify",
+        "title": "So Hot",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "fcc8b2f3ee04ddbbe14e3e4e19aed936c1ac4b8c89edea6c4bde0008b85fb75e",
-          "verdict": "unclear",
-          "reason": "600群像强闪光与柔焦、脸部细节不足，非严格高清",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "2d0bbd52c5a57f7e007375bc7c7f5a4a2ec95e68d3439a6a61314e900ae3fd4a",
+          "checkedAt": "2027-01-01T23:06:09.494277+08:00"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/c7/12/8ec71207-3464-4350-9106-8da1088b1b02/8804775030291_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/so-hot-ep/1698682666?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/c7/12/8ec71207-3464-4350-9106-8da1088b1b02/8804775030291_Cover.jpg/600x600bb.jpg",
+          "sha256": "fcc8b2f3ee04ddbbe14e3e4e19aed936c1ac4b8c89edea6c4bde0008b85fb75e",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/so-hot-ep/1698682666?uo=4",
+        "sourceAlbumId": "7uLVRq4SzLmamXRIBONIBv",
+        "editionAssociation": {
+          "nativeDate": "2008-06-03",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 4,
+          "nativeTracks": [
+            {
+              "title": "So Hot",
+              "disc": 1,
+              "number": 1,
+              "id": "34ur063WdATV4hGzCeEAsx",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "This Time",
+              "disc": 1,
+              "number": 2,
+              "id": "0zbCjNJqfMu263mz2wFfwn",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "You're Out",
+              "disc": 1,
+              "number": 3,
+              "id": "37a8KVlLn7MhdwZq3HeSTb",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Tell Me (Rap Version)",
+              "disc": 1,
+              "number": 4,
+              "id": "3tJ8hMF7uJZKKL0ZU4FUDx",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "e9c6e1f762a4286252114",
       "catalogCount": 4,
@@ -624,13 +967,61 @@
         "source": "https://music.apple.com/us/album/nobody-english-version-single/1699138279?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7e/6f/b3/7e6fb318-f677-7c32-021c-b8be814f64c9/094922285539_Cover.jpg/600x600bb.jpg",
-        "title": "Nobody (English Version) - Single",
-        "source": "https://music.apple.com/us/album/nobody-english-version-single/1699138279?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "url": "https://i.scdn.co/image/ab67616d0000b273083f624a19b4c82b0c9a2107",
+        "source": "https://open.spotify.com/album/7Lo42txeik6mXRHdzvUPUp?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=af2b420d-3202-4bc0-8532-f014e1cfccec",
+        "w": 640,
+        "h": 640,
+        "sha256": "78ad2dd26560b2f212cbe66caa65e651041782ae1d52c50f8199c4c7506a9098",
+        "pixelSha256": "f5648f17eb6f5a500d117282b7df5cf562419de4405b239fdf2236751c173986",
+        "sourcePageSha256": "39caf07581736b3a85fe086de1fcbbdc73a96f543eaf66347c44ec0a78ccc2e8",
+        "nativeTitle": "Nobody (English Version)",
+        "nativeDate": "2009-06-29",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "7Lo42txeik6mXRHdzvUPUp",
+        "provider": "Spotify",
+        "title": "Nobody (English Version)",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "78ad2dd26560b2f212cbe66caa65e651041782ae1d52c50f8199c4c7506a9098",
+          "checkedAt": "2027-01-01T23:19:33.947084+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7e/6f/b3/7e6fb318-f677-7c32-021c-b8be814f64c9/094922285539_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/nobody-english-version-single/1699138279?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7e/6f/b3/7e6fb318-f677-7c32-021c-b8be814f64c9/094922285539_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/nobody-english-version-single/1699138279?uo=4",
+        "sourceAlbumId": "7Lo42txeik6mXRHdzvUPUp",
+        "editionAssociation": {
+          "nativeDate": "2009-06-29",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Nobody - English Version",
+              "disc": 1,
+              "number": 1,
+              "id": "1tg1HYT3PgQ4pSlxB7AhMA",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "eb9d8e025e38c67b5da4d",
       "catalogCount": 1,
@@ -1087,25 +1478,154 @@
         "source": "https://music.apple.com/us/album/2-different-tears/1699123817?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/eb/bd/35ebbd8b-d9ad-205e-73ab-af0c1f3df491/094922020499_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/2-different-tears/1699123817?uo=4",
-        "w": 600,
-        "h": 600,
+        "url": "https://i.scdn.co/image/ab67616d0000b273104b8c8736be776d6e7c86d6",
+        "source": "https://open.spotify.com/album/2yX8lMVN1DViIGPPUDRbrm",
+        "w": 640,
+        "h": 640,
+        "sha256": "eb296a49bb6c74fde1ecf685f0ccef6e2cb907eb3306929dab7e9bfe3454a71e",
+        "pixelSha256": "8515b864e55d1afa4ad17fcc164389cef954b26e9f257379796d69f29dddc0d5",
+        "sourcePageSha256": "d12818d0de5a54b6e07a50fa0aab87a97db5abc7691c14b99b380871271c6592",
+        "nativeTitle": "2 Different Tears",
+        "nativeDate": "2010-05-15",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "2yX8lMVN1DViIGPPUDRbrm",
+        "provider": "Spotify",
         "title": "2 Different Tears",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
-        "sha256": "974782b39d1a8557879ad50047d6a8cef7c09f97ccc17bfbdb3eb7cfd17c90dd",
-        "pixelSha256": "a7a4a7cdfc841622b9da493286d6482e8bac9f81709205c78b35ae766109cb43",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "974782b39d1a8557879ad50047d6a8cef7c09f97ccc17bfbdb3eb7cfd17c90dd",
-          "verdict": "unclear",
-          "reason": "人物脸部五官、服装印花明显有像素化与软糊。",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "eb296a49bb6c74fde1ecf685f0ccef6e2cb907eb3306929dab7e9bfe3454a71e",
+          "checkedAt": "2027-01-01T23:06:09.494262+08:00"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/eb/bd/35ebbd8b-d9ad-205e-73ab-af0c1f3df491/094922020499_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/2-different-tears/1699123817?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/eb/bd/35ebbd8b-d9ad-205e-73ab-af0c1f3df491/094922020499_Cover.jpg/600x600bb.jpg",
+          "sha256": "974782b39d1a8557879ad50047d6a8cef7c09f97ccc17bfbdb3eb7cfd17c90dd",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/2-different-tears/1699123817?uo=4",
+        "sourceAlbumId": "2yX8lMVN1DViIGPPUDRbrm",
+        "editionAssociation": {
+          "nativeDate": "2010-05-15",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 11,
+          "nativeTracks": [
+            {
+              "title": "2 Different Tears",
+              "disc": 1,
+              "number": 1,
+              "id": "2vPgc8HOpJa7UryyVxjJmi",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "So Hot",
+              "disc": 1,
+              "number": 2,
+              "id": "0BbmSyoM0d6x0jy30mIAPV",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Tell Me",
+              "disc": 1,
+              "number": 3,
+              "id": "3WiwXdfoTkavPsUeO5V97p",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Nobody",
+              "disc": 1,
+              "number": 4,
+              "id": "5R9cUtY574Wd6olnaJG6sQ",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "2 Different Tears (Remix)",
+              "disc": 1,
+              "number": 5,
+              "id": "4bqhh4ZJKVtfERTKEFucZi",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Nobody (Rainstone Remix)",
+              "disc": 1,
+              "number": 6,
+              "id": "3Bc9EXRPEIw9Tm0trhbi6o",
+              "artists": [
+                "Wonder Girls",
+                "RAINSTONE"
+              ]
+            },
+            {
+              "title": "Nobody (Jason Nevins Remix)",
+              "disc": 1,
+              "number": 7,
+              "id": "2KE6yJepOq5qvxw7a5gJmZ",
+              "artists": [
+                "Wonder Girls",
+                "Jason Nevins"
+              ]
+            },
+            {
+              "title": "2 Different Tears (Korean Version)",
+              "disc": 1,
+              "number": 8,
+              "id": "1xXMikS4cPSbmtgUFhIfH7",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "2 Different Tears (Chinese Version)",
+              "disc": 1,
+              "number": 9,
+              "id": "4aQrybmY6ZM5fvQI2W4LsV",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "2 Different Tears (Backing Track)",
+              "disc": 1,
+              "number": 10,
+              "id": "5i3TozqnuiyGX2fqrEO84S",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "2 Different Tears (Instrumental)",
+              "disc": 1,
+              "number": 11,
+              "id": "3aGYUquNzFgFs5PUAZZzLF",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "eebd2ef7a2bf4f6762869",
       "catalogCount": 11,
@@ -1239,24 +1759,172 @@
         "source": "https://music.apple.com/us/album/wonder-world/1698733190?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ee/17/ca/ee17ca7d-2265-c2e0-1daf-e09246516008/610696268433_Cover.jpg/600x600bb.jpg",
+        "url": "https://i.scdn.co/image/ab67616d0000b273904d89127cab88d14a535a10",
+        "source": "https://open.spotify.com/album/318RAh1OyVhnegQ7oZ8Fib",
+        "w": 640,
+        "h": 640,
+        "sha256": "7545d08c5aa705c857f3ac13afbaf19a741adef91d67399d96f014987d984be0",
+        "pixelSha256": "b5ddc6277444cba3d6f1304e614c949e984f862840217dc20ebfbc1c0ae3fcba",
+        "sourcePageSha256": "42044c86421a48835be475a257b0f4a95d772a08cb404497e8d49f4cb6d182c9",
+        "nativeTitle": "Wonder World",
+        "nativeDate": "2011-11-07",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "318RAh1OyVhnegQ7oZ8Fib",
+        "provider": "Spotify",
         "title": "Wonder World",
-        "source": "https://music.apple.com/us/album/wonder-world/1698733190?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
-        "sha256": "02fbfdc4693545c04af87ed1e6b00632e669990e7e15db5be3cccedc8e23e161",
-        "pixelSha256": "cc4939ca55ff51d0754c707cd6a3bd1f542e923c370e0d08e997728c486bf6fc",
-        "strictHd": false,
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "人物面部与黑衣边缘软化",
-          "sha256": "02fbfdc4693545c04af87ed1e6b00632e669990e7e15db5be3cccedc8e23e161",
-          "checkedAt": "2026-12-29"
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "7545d08c5aa705c857f3ac13afbaf19a741adef91d67399d96f014987d984be0",
+          "checkedAt": "2027-01-01T23:06:09.494206+08:00"
         },
-        "qualityExcluded": true
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ee/17/ca/ee17ca7d-2265-c2e0-1daf-e09246516008/610696268433_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/wonder-world/1698733190?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ee/17/ca/ee17ca7d-2265-c2e0-1daf-e09246516008/610696268433_Cover.jpg/600x600bb.jpg",
+          "sha256": "02fbfdc4693545c04af87ed1e6b00632e669990e7e15db5be3cccedc8e23e161",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/wonder-world/1698733190?uo=4",
+        "sourceAlbumId": "318RAh1OyVhnegQ7oZ8Fib",
+        "editionAssociation": {
+          "nativeDate": "2011-11-07",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 13,
+          "nativeTracks": [
+            {
+              "title": "G.N.O.",
+              "disc": 1,
+              "number": 1,
+              "id": "3P99fSeslkbBG0jUSp8E6y",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Be My Baby",
+              "disc": 1,
+              "number": 2,
+              "id": "5GCixDdpW0HcfR8ewmOOcI",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Girls Girls",
+              "disc": 1,
+              "number": 3,
+              "id": "56cvcMdO4S4gtOugpe92eB",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Me,In",
+              "disc": 1,
+              "number": 4,
+              "id": "6rXU3HXaOEU9tvOkJeSfgE",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Sweet Dreams",
+              "disc": 1,
+              "number": 5,
+              "id": "6aluepSvz1YLn2T8ty7WN8",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Stop!",
+              "disc": 1,
+              "number": 6,
+              "id": "6uM0mL83RFNmvl4IIF2z41",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Dear Boy",
+              "disc": 1,
+              "number": 7,
+              "id": "64sYDQ0KpLoGaNwWF3xDM3",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Do Go Do Go",
+              "disc": 1,
+              "number": 8,
+              "id": "6WXesq327tkDZXYfq00ygu",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Super B",
+              "disc": 1,
+              "number": 9,
+              "id": "3PpdYw6Sw8uFVUr4F320D0",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Act Cool",
+              "disc": 1,
+              "number": 10,
+              "id": "1wlXKpOuOtkJn0reEAqYRB",
+              "artists": [
+                "Wonder Girls",
+                "San E"
+              ]
+            },
+            {
+              "title": "Be My Baby (Ra.D Mix)",
+              "disc": 1,
+              "number": 11,
+              "id": "6fC6fYCxkRlx11BsdiFkPQ",
+              "artists": [
+                "Wonder Girls",
+                "Ra.D"
+              ]
+            },
+            {
+              "title": "Nu Shoes",
+              "disc": 1,
+              "number": 12,
+              "id": "2eLb523oteBEIvuKuGzQwF",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Be My Baby (English Version)",
+              "disc": 1,
+              "number": 13,
+              "id": "2su5J8AmzlFYqccWw8d6tM",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e4fa51f9ab39ff0976825",
       "catalogCount": 13,
@@ -1664,7 +2332,31 @@
       },
       "routeId": "e5640e7ca64c6f491a04d",
       "catalogCount": 5,
-      "catalogCountSource": "https://www.billboard-japan.com/goods/detail/351350"
+      "catalogCountSource": "https://www.billboard-japan.com/goods/detail/351350",
+      "cover": {
+        "url": "https://cdn.suruga-ya.jp/database/pics_webp/game/221136031.jpg.webp",
+        "w": 384,
+        "h": 384,
+        "sha256": "00a0bc906dcaffb089253a3e21d061cb9a90f70e30ca4de07f30606ae0f3811e",
+        "pixelSha256": "b75aa0552ee6139c6f81e7ce097453db359367eb6e5810bfd7e32eed2b3802ea",
+        "source": "https://www.suruga-ya.jp/product/detail/221136031",
+        "sourcePageSha256": "1e0812473ddb52536064bbbd49b643b455eff0baa500ddc11899bd7577019ea6",
+        "nativeTitle": "é§¿æ²³å± -<ä¸­å¤>ã¯ã³ãã¼ã»ã¬ã¼ã«ãº / Nobody For Everybody[DVDä»ååçç£éå®ç¤B]ï¼ã¢ã¸ã¢ï¼",
+        "title": "Nobody For Everybody",
+        "provider": "Suruga-ya retailer",
+        "variantLabel": "日本初回限定B",
+        "catalogNumber": "DFCL-1903/4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "00a0bc906dcaffb089253a3e21d061cb9a90f70e30ca4de07f30606ae0f3811e",
+          "checkedAt": "2027-01-01T23:41:16.630821+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://www.billboard-japan.com/goods/detail/351350",
+        "strictHd": false
+      }
     },
     {
       "title": "WONDER BEST KOREA/U.S.A/JAPAN 2007-2012",
@@ -2057,7 +2749,31 @@
       },
       "routeId": "e61d0b35b1e028c7d3f7c",
       "catalogCount": 24,
-      "catalogCountSource": "https://barks.jp/news/684205/"
+      "catalogCountSource": "https://barks.jp/news/684205/",
+      "cover": {
+        "url": "https://cdn.suruga-ya.jp/database/pics_webp/game/232004484.jpg.webp",
+        "w": 512,
+        "h": 505,
+        "sha256": "15aec70a9d2910b3064a8514866b2fbc2c70f46ce7358f97be0cf6369afd2ec6",
+        "pixelSha256": "97c8a1d777efae2f9452f9a0148b57bb5ee1388185c67ca887521cb7a07cbeed",
+        "source": "https://www.suruga-ya.jp/product/detail/232004484",
+        "sourcePageSha256": "efcffcea37b366c7a502842c526731c98dbc03dd2b4ee1b5552b4898a60ee5b4",
+        "nativeTitle": "é§¿æ²³å± -<ä¸­å¤>Wonder Girls / WONDER BEST KOREA / U.S.A / JAPAN 2007-2012ï¼ã¢ã¸ã¢ï¼",
+        "title": "WONDER BEST KOREA/U.S.A/JAPAN 2007-2012",
+        "provider": "Suruga-ya retailer",
+        "variantLabel": "日本通常版2CD",
+        "catalogNumber": "DFCL-1954/5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "15aec70a9d2910b3064a8514866b2fbc2c70f46ce7358f97be0cf6369afd2ec6",
+          "checkedAt": "2027-01-01T23:41:16.630786+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://tower.jp/article/feature_item/2012/10/18/0105",
+        "strictHd": false
+      }
     },
     {
       "title": "REBOOT",
@@ -2352,25 +3068,80 @@
         "source": "https://music.apple.com/us/album/why-so-lonely-single/1698667522?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/66/f8/5866f867-3c54-3b59-30e0-6ee40afd1cf2/738676856460_Cover.jpg/600x600bb.jpg",
-        "title": "Why So Lonely - Single",
-        "source": "https://music.apple.com/us/album/why-so-lonely-single/1698667522?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
-        "sha256": "c99ae6a32cc0a5e5b20aa6fd35aec1a07976e8472e0ab20aacf6fc2159d6e261",
-        "pixelSha256": "a32729392a134ea90ec48d10b4b416e7a93abf849ba22411fdea0d4b2a2feeef",
+        "url": "https://i.scdn.co/image/ab67616d0000b273544a6e99632cd340e1619796",
+        "source": "https://open.spotify.com/album/2TzaSJlsVyKcZ0NOf2TI9U",
+        "w": 640,
+        "h": 640,
+        "sha256": "3f586601f7aa37c0ff6a992dab3547d587395eb96f075f1c5cec74b2d1087465",
+        "pixelSha256": "3812c6e76a90382064ad423a8519fbe3d72db830b3fbc4b3329093fd401762ba",
+        "sourcePageSha256": "b69928836900db7bed72954bc208c7aa2596685927942bbf5d993340519522c7",
+        "nativeTitle": "Why So Lonely",
+        "nativeDate": "2016-07-05",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "2TzaSJlsVyKcZ0NOf2TI9U",
+        "provider": "Spotify",
+        "title": "Why So Lonely",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "c99ae6a32cc0a5e5b20aa6fd35aec1a07976e8472e0ab20aacf6fc2159d6e261",
-          "verdict": "unclear",
-          "reason": "600老复古照片整体偏软，人物面部细节不够",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "3f586601f7aa37c0ff6a992dab3547d587395eb96f075f1c5cec74b2d1087465",
+          "checkedAt": "2027-01-01T23:06:09.494312+08:00"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/66/f8/5866f867-3c54-3b59-30e0-6ee40afd1cf2/738676856460_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/why-so-lonely-single/1698667522?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/66/f8/5866f867-3c54-3b59-30e0-6ee40afd1cf2/738676856460_Cover.jpg/600x600bb.jpg",
+          "sha256": "c99ae6a32cc0a5e5b20aa6fd35aec1a07976e8472e0ab20aacf6fc2159d6e261",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/why-so-lonely-single/1698667522?uo=4",
+        "sourceAlbumId": "2TzaSJlsVyKcZ0NOf2TI9U",
+        "editionAssociation": {
+          "nativeDate": "2016-07-05",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 3,
+          "nativeTracks": [
+            {
+              "title": "Why So Lonely",
+              "disc": 1,
+              "number": 1,
+              "id": "2FBNkgK3GbF2tVWxKNFRjX",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Beautiful Boy",
+              "disc": 1,
+              "number": 2,
+              "id": "15GyIx7lA0Dz59uKOfvyDj",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Sweet & Easy",
+              "disc": 1,
+              "number": 3,
+              "id": "2VG0CJNm1uBcaD2omMrIhG",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "ea4af1fc3f33969a05092",
       "catalogCount": 3,
@@ -2400,13 +3171,61 @@
         "source": "https://music.apple.com/us/album/draw-me-single/1698669312?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/63/7b/c8/637bc82b-d1ed-1817-c649-b107c25e8ac1/738676856644_Cover.jpg/600x600bb.jpg",
-        "title": "DRAW ME - Single",
-        "source": "https://music.apple.com/us/album/draw-me-single/1698669312?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "url": "https://i.scdn.co/image/ab67616d0000b27349fc2f2ec06c85b41ed2563a",
+        "source": "https://open.spotify.com/album/7iIbUVRv2cmaR64BviY3ro",
+        "w": 640,
+        "h": 640,
+        "sha256": "44425849773862a50bd0b14467838c6df54fe40d14f421a2f16a4a789d98c4cb",
+        "pixelSha256": "b247cd1f47043494fa0f6a3c1aacdaedef722765bcd8ee207c238fca3b646675",
+        "sourcePageSha256": "d4c6ca754bd649714c106a1f96162cb148d5399ddd00c4f7032e0c4c281a5d4f",
+        "nativeTitle": "DRAW ME",
+        "nativeDate": "2017-02-10",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "7iIbUVRv2cmaR64BviY3ro",
+        "provider": "Spotify",
+        "title": "DRAW ME",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "44425849773862a50bd0b14467838c6df54fe40d14f421a2f16a4a789d98c4cb",
+          "checkedAt": "2027-01-01T23:41:16.631118+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/63/7b/c8/637bc82b-d1ed-1817-c649-b107c25e8ac1/738676856644_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/draw-me-single/1698669312?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/63/7b/c8/637bc82b-d1ed-1817-c649-b107c25e8ac1/738676856644_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/draw-me-single/1698669312?uo=4",
+        "sourceAlbumId": "7iIbUVRv2cmaR64BviY3ro",
+        "editionAssociation": {
+          "nativeDate": "2017-02-10",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "DRAW ME",
+              "disc": 1,
+              "number": 1,
+              "id": "72iu3hgp40gPZDB5VJeSRM",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e1c05c94333bad7eab26b",
       "catalogCount": 1,
@@ -3369,7 +4188,29 @@
         }
       ],
       "editionNote": "Exact 12/12 audio positions; Bugs/JYP Korean standard12 while overseas Apple/Spotify13; duo credits from JYP album description.",
-      "routeId": "e8adb43f80c4daa649324"
+      "routeId": "e8adb43f80c4daa649324",
+      "cover": {
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/272/947/80272947_1320651689278_1_600x600.JPG",
+        "w": 600,
+        "h": 600,
+        "sha256": "3e0134109d309b03041e205b420925689d5acdee179df78a99db17850e6a089c",
+        "pixelSha256": "52c1374dac532fd96a2035ad024ac6d81b906e0343eb721e72b47aced1e4b74f",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80272947",
+        "sourcePageSha256": "183f53ed6a8bb5c422fd61b7ea0a079c714dfe4f2800543bcb233fd755b21c2f",
+        "nativeTitle": "Wonder World / 원더걸스 - genie",
+        "title": "Wonder World [Korea 12-song Edition]",
+        "provider": "Genie",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "3e0134109d309b03041e205b420925689d5acdee179df78a99db17850e6a089c",
+          "checkedAt": "2027-01-01T23:11:04.533980+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://music.bugs.co.kr/album/312047",
+        "strictHd": false
+      }
     },
     {
       "title": "Wonder World [Taiwan Deluxe Edition]",
@@ -3496,7 +4337,30 @@
         }
       ],
       "editionNote": "Exact 13/13 audio positions; Universal Taiwan 2793685 barcode 0602527936857; 13th position Chinese not English unlike Apple catalog; local Hit FM verifies 13.",
-      "routeId": "e60a39cbc9ebfef50a0e5"
+      "routeId": "e60a39cbc9ebfef50a0e5",
+      "cover": {
+        "url": "https://www.ccr.com.tw/GIMG/223/0602527936857_xpqb.JPG",
+        "w": 459,
+        "h": 390,
+        "sha256": "032ab554e09285dafc76a3a15568fa83c2d9e845bc3d0f922698151a94ae3d7f",
+        "pixelSha256": "73f0f20edab168cea852e7a2ae38a12dc558093712509d7c1fdbd0cf3856faac",
+        "source": "https://www.ccr.com.tw/goods/223133",
+        "sourcePageSha256": "e23f26c6c586932824eb242937f57d0b0ca5f97db85d0dfc30eb40f01408fb31",
+        "nativeTitle": "Wonder World ( CD+DVD) 台灣獨占豪華盤 3區 > WONDER GIRLS > 佳佳唱片行",
+        "title": "Wonder World [Taiwan Deluxe Edition]",
+        "provider": "CCR Taiwan",
+        "variantLabel": "台湾独占豪华版",
+        "catalogNumber": "0602527936857",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "032ab554e09285dafc76a3a15568fa83c2d9e845bc3d0f922698151a94ae3d7f",
+          "checkedAt": "2027-01-01T22:58:17.109419+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "strictHd": false
+      }
     }
   ],
   "routeHistory": [

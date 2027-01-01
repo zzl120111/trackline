@@ -581,7 +581,55 @@
         "w": 640,
         "h": 640,
         "title": "Slow Jam",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "sha256": "ea1d0fd7acd7525de2dde0c2e15aceac78c829ad161c345843866286159fda28",
+        "pixelSha256": "86d475b8b2f00b4a78efdc0c940b8fa2d8599e8e13e3a4c4609f9883ebc7fe03",
+        "sourcePageSha256": "57500513e353f176e958cde6877bdb54e16c368fac45195c303f27772f0fdb04",
+        "nativeTitle": "Slow Jam",
+        "nativeDate": "2026-11-05",
+        "nativeArtists": [
+          "Yubin"
+        ],
+        "nativeAlbumId": "2FbCvk2jhFevJjmhQm6D9V",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "ea1d0fd7acd7525de2dde0c2e15aceac78c829ad161c345843866286159fda28",
+          "checkedAt": "2027-01-01T22:53:50.972769+08:00"
+        },
+        "editionSource": "https://open.spotify.com/album/2FbCvk2jhFevJjmhQm6D9V",
+        "sourceAlbumId": "2FbCvk2jhFevJjmhQm6D9V",
+        "editionAssociation": {
+          "nativeDate": "2026-11-05",
+          "nativeArtists": [
+            "Yubin"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Slow Jam",
+              "disc": 1,
+              "number": 1,
+              "id": "3u6sEC67Q2DMVQ7bwlmqcD",
+              "artists": [
+                "Yubin"
+              ]
+            },
+            {
+              "title": "Slow Jam - Yunu Remix",
+              "disc": 1,
+              "number": 2,
+              "id": "4Civ9YLDaV4IFljtWF5Nwa",
+              "artists": [
+                "Yubin",
+                "Yunu"
+              ]
+            }
+          ],
+          "method": "direct source/cover album ID already associated with exact edition"
+        },
+        "strictHd": false
       }
     },
     {
@@ -626,24 +674,172 @@
         "source": "https://music.apple.com/us/album/wonder-world/1698733190?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ee/17/ca/ee17ca7d-2265-c2e0-1daf-e09246516008/610696268433_Cover.jpg/600x600bb.jpg",
+        "url": "https://i.scdn.co/image/ab67616d0000b273904d89127cab88d14a535a10",
+        "source": "https://open.spotify.com/album/318RAh1OyVhnegQ7oZ8Fib",
+        "w": 640,
+        "h": 640,
+        "sha256": "7545d08c5aa705c857f3ac13afbaf19a741adef91d67399d96f014987d984be0",
+        "pixelSha256": "b5ddc6277444cba3d6f1304e614c949e984f862840217dc20ebfbc1c0ae3fcba",
+        "sourcePageSha256": "42044c86421a48835be475a257b0f4a95d772a08cb404497e8d49f4cb6d182c9",
+        "nativeTitle": "Wonder World",
+        "nativeDate": "2011-11-07",
+        "nativeArtists": [
+          "Wonder Girls"
+        ],
+        "nativeAlbumId": "318RAh1OyVhnegQ7oZ8Fib",
+        "provider": "Spotify",
         "title": "Wonder World",
-        "source": "https://music.apple.com/us/album/wonder-world/1698733190?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
-        "sha256": "02fbfdc4693545c04af87ed1e6b00632e669990e7e15db5be3cccedc8e23e161",
-        "pixelSha256": "cc4939ca55ff51d0754c707cd6a3bd1f542e923c370e0d08e997728c486bf6fc",
-        "strictHd": false,
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "人物面部与黑衣边缘软化",
-          "sha256": "02fbfdc4693545c04af87ed1e6b00632e669990e7e15db5be3cccedc8e23e161",
-          "checkedAt": "2026-12-29"
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "7545d08c5aa705c857f3ac13afbaf19a741adef91d67399d96f014987d984be0",
+          "checkedAt": "2027-01-01T23:06:09.494206+08:00"
         },
-        "qualityExcluded": true
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ee/17/ca/ee17ca7d-2265-c2e0-1daf-e09246516008/610696268433_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/wonder-world/1698733190?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ee/17/ca/ee17ca7d-2265-c2e0-1daf-e09246516008/610696268433_Cover.jpg/600x600bb.jpg",
+          "sha256": "02fbfdc4693545c04af87ed1e6b00632e669990e7e15db5be3cccedc8e23e161",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/wonder-world/1698733190?uo=4",
+        "sourceAlbumId": "318RAh1OyVhnegQ7oZ8Fib",
+        "editionAssociation": {
+          "nativeDate": "2011-11-07",
+          "nativeArtists": [
+            "Wonder Girls"
+          ],
+          "nativeCount": 13,
+          "nativeTracks": [
+            {
+              "title": "G.N.O.",
+              "disc": 1,
+              "number": 1,
+              "id": "3P99fSeslkbBG0jUSp8E6y",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Be My Baby",
+              "disc": 1,
+              "number": 2,
+              "id": "5GCixDdpW0HcfR8ewmOOcI",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Girls Girls",
+              "disc": 1,
+              "number": 3,
+              "id": "56cvcMdO4S4gtOugpe92eB",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Me,In",
+              "disc": 1,
+              "number": 4,
+              "id": "6rXU3HXaOEU9tvOkJeSfgE",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Sweet Dreams",
+              "disc": 1,
+              "number": 5,
+              "id": "6aluepSvz1YLn2T8ty7WN8",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Stop!",
+              "disc": 1,
+              "number": 6,
+              "id": "6uM0mL83RFNmvl4IIF2z41",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Dear Boy",
+              "disc": 1,
+              "number": 7,
+              "id": "64sYDQ0KpLoGaNwWF3xDM3",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Do Go Do Go",
+              "disc": 1,
+              "number": 8,
+              "id": "6WXesq327tkDZXYfq00ygu",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Super B",
+              "disc": 1,
+              "number": 9,
+              "id": "3PpdYw6Sw8uFVUr4F320D0",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Act Cool",
+              "disc": 1,
+              "number": 10,
+              "id": "1wlXKpOuOtkJn0reEAqYRB",
+              "artists": [
+                "Wonder Girls",
+                "San E"
+              ]
+            },
+            {
+              "title": "Be My Baby (Ra.D Mix)",
+              "disc": 1,
+              "number": 11,
+              "id": "6fC6fYCxkRlx11BsdiFkPQ",
+              "artists": [
+                "Wonder Girls",
+                "Ra.D"
+              ]
+            },
+            {
+              "title": "Nu Shoes",
+              "disc": 1,
+              "number": 12,
+              "id": "2eLb523oteBEIvuKuGzQwF",
+              "artists": [
+                "Wonder Girls"
+              ]
+            },
+            {
+              "title": "Be My Baby (English Version)",
+              "disc": 1,
+              "number": 13,
+              "id": "2su5J8AmzlFYqccWw8d6tM",
+              "artists": [
+                "Wonder Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 13,
       "catalogCountSource": "https://itunes.apple.com/lookup?id=1698733190&entity=song&country=us&limit=200",
@@ -708,7 +904,29 @@
         "source": "https://music.bugs.co.kr/album/312047",
         "catalogCount": 12
       },
-      "routeId": "ee6b87bddb0628d0c5fb3"
+      "routeId": "ee6b87bddb0628d0c5fb3",
+      "cover": {
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/272/947/80272947_1320651689278_1_600x600.JPG",
+        "w": 600,
+        "h": 600,
+        "sha256": "3e0134109d309b03041e205b420925689d5acdee179df78a99db17850e6a089c",
+        "pixelSha256": "52c1374dac532fd96a2035ad024ac6d81b906e0343eb721e72b47aced1e4b74f",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80272947",
+        "sourcePageSha256": "183f53ed6a8bb5c422fd61b7ea0a079c714dfe4f2800543bcb233fd755b21c2f",
+        "nativeTitle": "Wonder World / 원더걸스 - genie",
+        "title": "Wonder World [Korea 12-song Edition]",
+        "provider": "Genie",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "3e0134109d309b03041e205b420925689d5acdee179df78a99db17850e6a089c",
+          "checkedAt": "2027-01-01T23:11:04.533980+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://music.bugs.co.kr/album/312047",
+        "strictHd": false
+      }
     },
     {
       "title": "Wonder World [Taiwan Deluxe Edition]",
@@ -756,7 +974,30 @@
         "source": "https://www.ccr.com.tw/goods/223133",
         "catalogCount": 13
       },
-      "routeId": "eef62c517ed0ee188f4ec"
+      "routeId": "eef62c517ed0ee188f4ec",
+      "cover": {
+        "url": "https://www.ccr.com.tw/GIMG/223/0602527936857_xpqb.JPG",
+        "w": 459,
+        "h": 390,
+        "sha256": "032ab554e09285dafc76a3a15568fa83c2d9e845bc3d0f922698151a94ae3d7f",
+        "pixelSha256": "73f0f20edab168cea852e7a2ae38a12dc558093712509d7c1fdbd0cf3856faac",
+        "source": "https://www.ccr.com.tw/goods/223133",
+        "sourcePageSha256": "e23f26c6c586932824eb242937f57d0b0ca5f97db85d0dfc30eb40f01408fb31",
+        "nativeTitle": "Wonder World ( CD+DVD) 台灣獨占豪華盤 3區 > WONDER GIRLS > 佳佳唱片行",
+        "title": "Wonder World [Taiwan Deluxe Edition]",
+        "provider": "CCR Taiwan",
+        "variantLabel": "台湾独占豪华版",
+        "catalogNumber": "0602527936857",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "032ab554e09285dafc76a3a15568fa83c2d9e845bc3d0f922698151a94ae3d7f",
+          "checkedAt": "2027-01-01T22:58:17.109419+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "strictHd": false
+      }
     }
   ],
   "routeHistory": []

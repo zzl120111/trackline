@@ -188,24 +188,107 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e0cb4ac7dd7531c51290c",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/a6/bb/29/a6bb2906-ec28-1f2f-e07e-fbcf434f47e0/cover-.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1367395703",
-        "w": 600,
-        "h": 600,
+        "url": "https://i.scdn.co/image/ab67616d0000b273e824ec819e18f2857421a766",
+        "source": "https://open.spotify.com/album/4HnxhuDasxI3pCyz8o61Lg",
+        "w": 640,
+        "h": 640,
+        "sha256": "07342918332f33eaf27f785838e7992529860ffa7405c5d636be9b36d2bb606a",
+        "pixelSha256": "8a881a7ea2acb2d6100e29c67cedaad30971cdddfc4c5fe62825940558f4a15a",
+        "sourcePageSha256": "2b332ae0942fb77e339a20144c5c889c4d017e9b9ff48158689a5525db30fd56",
+        "nativeTitle": "THE BOYZ MINI ALBUM [THE START]",
+        "nativeDate": "2018-04-03",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "4HnxhuDasxI3pCyz8o61Lg",
+        "provider": "Spotify",
         "title": "THE BOYZ Mini Album 'The Start'",
-        "sha256": "432c9c0e59bbec7fbeed401f7a190dbe74e463e828c5fd7c5e15f4aadc8e852a",
-        "pixelSha256": "24d2f60ff12d1a81dc59a9bbb3d64ee34e8a27add159237327ed6d32c22ab04b",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "432c9c0e59bbec7fbeed401f7a190dbe74e463e828c5fd7c5e15f4aadc8e852a",
-          "verdict": "unclear",
-          "reason": "600群像人物极小且细节模糊，天空区不能证明清晰",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "07342918332f33eaf27f785838e7992529860ffa7405c5d636be9b36d2bb606a",
+          "checkedAt": "2027-01-01T23:06:09.494221+08:00"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/a6/bb/29/a6bb2906-ec28-1f2f-e07e-fbcf434f47e0/cover-.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1367395703",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/a6/bb/29/a6bb2906-ec28-1f2f-e07e-fbcf434f47e0/cover-.jpg/600x600bb.jpg",
+          "sha256": "432c9c0e59bbec7fbeed401f7a190dbe74e463e828c5fd7c5e15f4aadc8e852a",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1367395703",
+        "sourceAlbumId": "4HnxhuDasxI3pCyz8o61Lg",
+        "editionAssociation": {
+          "nativeDate": "2018-04-03",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 6,
+          "nativeTracks": [
+            {
+              "title": "The Start",
+              "disc": 1,
+              "number": 1,
+              "id": "5D7ElMPD2XXclEVoGwl14X",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Giddy Up",
+              "disc": 1,
+              "number": 2,
+              "id": "1E8nyp18bEsa3Nth2qRykg",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Text Me Back",
+              "disc": 1,
+              "number": 3,
+              "id": "26dIowMFejhhJYRKgcCTzv",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Just U",
+              "disc": 1,
+              "number": 4,
+              "id": "2AKbuqMkR3RSqAiaNAs01K",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Back 2 U",
+              "disc": 1,
+              "number": 5,
+              "id": "1LjmSCjrtoFoEQfh6SFNrG",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Get It",
+              "disc": 1,
+              "number": 6,
+              "id": "0Zgm8eaoRCq4RZRw8yzWQJ",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/the-boyz-mini-album-the-start-ep/1367395703?uo=4"
@@ -236,12 +319,61 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e3f005c31987d6ede2df5",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6f/2a/af/6f2aaf75-05b3-9877-0f08-ebbd909c2d55/cover-_DS.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1411246723",
-        "w": 600,
-        "h": 600,
-        "title": "Keeper"
+        "url": "https://i.scdn.co/image/ab67616d0000b273c36cf3f4c1879d932dc180a6",
+        "source": "https://open.spotify.com/album/6XtqWsZGdpcV4NcYSpgSiS?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=dc28f9a2-0f14-48a2-95b5-bdba0fd22b78",
+        "w": 640,
+        "h": 640,
+        "sha256": "cc52f913f6fe590d188fc730cc2a63aed911fc41900d854bdc4d3780e0e38fca",
+        "pixelSha256": "85332be965fe72bb7970954ad12bb7cecc53891e5b3876c24f2f77febb4ea645",
+        "sourcePageSha256": "c193d22488cf4bf58daae1746fb0936de7b5b3b4987bd775972db0ee66b6c976",
+        "nativeTitle": "THE BOYZ Special Single 'KeePer(Prod. PARK KYUNG)'",
+        "nativeDate": "2018-07-12",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "6XtqWsZGdpcV4NcYSpgSiS",
+        "provider": "Spotify",
+        "title": "Keeper",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "cc52f913f6fe590d188fc730cc2a63aed911fc41900d854bdc4d3780e0e38fca",
+          "checkedAt": "2027-01-01T23:24:48.981431+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6f/2a/af/6f2aaf75-05b3-9877-0f08-ebbd909c2d55/cover-_DS.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1411246723",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6f/2a/af/6f2aaf75-05b3-9877-0f08-ebbd909c2d55/cover-_DS.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1411246723",
+        "sourceAlbumId": "6XtqWsZGdpcV4NcYSpgSiS",
+        "editionAssociation": {
+          "nativeDate": "2018-07-12",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "KeePer (Prod. PARK KYUNG)",
+              "disc": 1,
+              "number": 1,
+              "id": "1d2bUIuA2f7XSFueDTFmQw",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/keeper-single/1411246723?uo=4"
@@ -409,12 +541,106 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e347568ee7a9ad72489ac",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e8/2a/61/e82a610f-de88-7321-8f11-30c6f46e49cd/cover-_THE_BOYZ.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1444996041",
-        "w": 600,
-        "h": 600,
-        "title": "THE BOYZ 3rd MINI ALBUM [THE ONLY]"
+        "url": "https://i.scdn.co/image/ab67616d0000b273a0eed6bf14cc6ebf1a290f93",
+        "source": "https://open.spotify.com/album/0OQZQq2066KZgauv3M24CK?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=aabf3f3f-94f6-4ea1-b902-560f37531d05",
+        "w": 640,
+        "h": 640,
+        "sha256": "197459adc98a2a470b4d58ae95c418c2fc1cbdfb96d7790676f06f3da1175c92",
+        "pixelSha256": "2a5243495a5d9a68fc2572d5cc86e9b07017064f292e7deb25fd73fcf560647a",
+        "sourcePageSha256": "021493b2442f81809fd9a6704eedd117b27c9f1b2782d319f1f725e39660b6f4",
+        "nativeTitle": "THE BOYZ 3rd MINI ALBUM [THE ONLY]",
+        "nativeDate": "2018-11-29",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "0OQZQq2066KZgauv3M24CK",
+        "provider": "Spotify",
+        "title": "THE BOYZ 3rd MINI ALBUM [THE ONLY]",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "197459adc98a2a470b4d58ae95c418c2fc1cbdfb96d7790676f06f3da1175c92",
+          "checkedAt": "2027-01-01T23:24:48.981446+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e8/2a/61/e82a610f-de88-7321-8f11-30c6f46e49cd/cover-_THE_BOYZ.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1444996041",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e8/2a/61/e82a610f-de88-7321-8f11-30c6f46e49cd/cover-_THE_BOYZ.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1444996041",
+        "sourceAlbumId": "0OQZQq2066KZgauv3M24CK",
+        "editionAssociation": {
+          "nativeDate": "2018-11-29",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 6,
+          "nativeTracks": [
+            {
+              "title": "Breath to Breath",
+              "disc": 1,
+              "number": 1,
+              "id": "6356I0zQ2zSi297bzWE5Rc",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "No Air",
+              "disc": 1,
+              "number": 2,
+              "id": "0mve4vxmwumqI6gnw7euma",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Only ONE",
+              "disc": 1,
+              "number": 3,
+              "id": "3XCN39iIWQe61XfcyV9lDU",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Lucid Dream",
+              "disc": 1,
+              "number": 4,
+              "id": "32wDIV69yrTGGf96PprsrX",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Melting Heart",
+              "disc": 1,
+              "number": 5,
+              "id": "58Dc06zTMe3SKaJ4tMjRlc",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "4EVER",
+              "disc": 1,
+              "number": 6,
+              "id": "3eaNqetkMvBEqdpONk7KXQ",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "catalogCount": 6,
       "catalogCountSource": "https://music.apple.com/us/album/the-boyz-3rd-mini-album-the-only-ep/1444996041?uo=4"
@@ -736,12 +962,61 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e93e95e014620f588a8e4",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/23/cf/82/23cf82da-93cf-b136-d946-6d14b126f5c6/cover_-_DS.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1490559156",
-        "w": 600,
-        "h": 600,
-        "title": "White"
+        "url": "https://i.scdn.co/image/ab67616d0000b273b8e46b33469ca088e61ec8ba",
+        "source": "https://open.spotify.com/album/1YYdEA6ykYQ0dpXrqj7tWP?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=3e2f6c80-c013-45ea-957c-63adb92f2e03",
+        "w": 640,
+        "h": 640,
+        "sha256": "2e106cac63e5d90a15368c5f23ab2be79c67f97e4bc772cdcd29604a638b017a",
+        "pixelSha256": "2c00d173ac414be984f706ec1ed3ac69dc001f28fbd1de80fab044a8f4222fdc",
+        "sourcePageSha256": "fd16a6f9e4247b2842bffbc6dcc9739acd34e62a5645c363834f5c91ccb70a1f",
+        "nativeTitle": "THE BOYZ Special Single 'White'",
+        "nativeDate": "2019-12-06",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "1YYdEA6ykYQ0dpXrqj7tWP",
+        "provider": "Spotify",
+        "title": "White",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "2e106cac63e5d90a15368c5f23ab2be79c67f97e4bc772cdcd29604a638b017a",
+          "checkedAt": "2027-01-01T23:24:48.981461+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/23/cf/82/23cf82da-93cf-b136-d946-6d14b126f5c6/cover_-_DS.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1490559156",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/23/cf/82/23cf82da-93cf-b136-d946-6d14b126f5c6/cover_-_DS.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1490559156",
+        "sourceAlbumId": "1YYdEA6ykYQ0dpXrqj7tWP",
+        "editionAssociation": {
+          "nativeDate": "2019-12-06",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "White",
+              "disc": 1,
+              "number": 1,
+              "id": "4RUF7vLA3KutJHfQ1eGWuA",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/white-single/1490559156?uo=4"
@@ -1027,12 +1302,61 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "ee876b5cc4539947ba95c",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/93/0b/46930b13-794d-da33-e327-eb30b586e84f/cover_3000.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1543671652",
-        "w": 600,
-        "h": 600,
-        "title": "Christmassy!"
+        "url": "https://i.scdn.co/image/ab67616d0000b273c5c51026d699c22d44a95cca",
+        "source": "https://open.spotify.com/album/5KR9XuMapeh6JjUdcy4MHM?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=464d4729-a97d-4419-9024-3fb2e8c0e82e",
+        "w": 640,
+        "h": 640,
+        "sha256": "fd3ce9e25a71783c7be121adfcb6538fac51f7a0b76d65ef88634990287d8b44",
+        "pixelSha256": "07d624f51e4d1d86dda63152acde38652f511b5afef42846227f412206a85478",
+        "sourcePageSha256": "4479b7d707b31ff254f054d0541e21dbec22026ae6c18be77c7803a6c89bb7d6",
+        "nativeTitle": "THE BOYZ Special Single 'Christmassy!'",
+        "nativeDate": "2020-12-07",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "5KR9XuMapeh6JjUdcy4MHM",
+        "provider": "Spotify",
+        "title": "Christmassy!",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "fd3ce9e25a71783c7be121adfcb6538fac51f7a0b76d65ef88634990287d8b44",
+          "checkedAt": "2027-01-01T23:24:48.981474+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/93/0b/46930b13-794d-da33-e327-eb30b586e84f/cover_3000.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1543671652",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/93/0b/46930b13-794d-da33-e327-eb30b586e84f/cover_3000.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1543671652",
+        "sourceAlbumId": "5KR9XuMapeh6JjUdcy4MHM",
+        "editionAssociation": {
+          "nativeDate": "2020-12-07",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Christmassy!",
+              "disc": 1,
+              "number": 1,
+              "id": "1KMc5CXwEkjklwSqPMQjB1",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/christmassy-single/1543671652?uo=4"
@@ -1132,12 +1456,61 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "eaeb6358e6aab1a842646",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/44/e6/9a44e699-3044-ba38-852b-ea3a8059bca9/4547366497762.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1554238403",
-        "w": 600,
-        "h": 600,
-        "title": "Breaking Dawn"
+        "url": "https://i.scdn.co/image/ab67616d0000b273bc3e7bd572483d2456240deb",
+        "source": "https://open.spotify.com/album/1hpTeRzpWd0l3nn0fuF8fU?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=382db8f0-a855-4921-a40e-f2c4bcb370e4",
+        "w": 640,
+        "h": 640,
+        "sha256": "a8d06db81c57f5f1053a005373caf6ab6964904f8c78c31bbb62fd815e88aa56",
+        "pixelSha256": "9de5460efc6a52a0f80519d5d3e0a8d5fc16c1ff5a1ecbaf240582903bb73e27",
+        "sourcePageSha256": "4acd74d768fd757da921ae8c5512f502be6980eacbea9af3fef8abbe126e5ec1",
+        "nativeTitle": "Breaking Dawn",
+        "nativeDate": "2021-02-24",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "1hpTeRzpWd0l3nn0fuF8fU",
+        "provider": "Spotify",
+        "title": "Breaking Dawn",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "a8d06db81c57f5f1053a005373caf6ab6964904f8c78c31bbb62fd815e88aa56",
+          "checkedAt": "2027-01-01T23:24:48.981490+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/44/e6/9a44e699-3044-ba38-852b-ea3a8059bca9/4547366497762.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1554238403",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/44/e6/9a44e699-3044-ba38-852b-ea3a8059bca9/4547366497762.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1554238403",
+        "sourceAlbumId": "1hpTeRzpWd0l3nn0fuF8fU",
+        "editionAssociation": {
+          "nativeDate": "2021-02-24",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Breaking Dawn",
+              "disc": 1,
+              "number": 1,
+              "id": "1SPSElkXDmkrG1SxUlDQeD",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/breaking-dawn-single/1554238403?uo=4"
@@ -1341,12 +1714,61 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e08e1b8336880f4ab9793",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4c/7b/6d/4c7b6dbc-4e48-acf2-d7c0-251656306e48/888272122763.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1705659791",
-        "w": 600,
-        "h": 600,
-        "title": "Drink It"
+        "url": "https://i.scdn.co/image/ab67616d0000b273aedeab2e5f4fd02a6f88ed50",
+        "source": "https://open.spotify.com/album/74IsJrJHaHhgZ5If35HLGN?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=50bb4b11-170e-4346-ab8d-c9b8fc7cd2f6",
+        "w": 640,
+        "h": 640,
+        "sha256": "387b30852a56d3709c3451b98ab721ffe032857f7f6e4ddc66f598ec4dc2e37d",
+        "pixelSha256": "edfd4dd046d4b434eb03735426d2770d27ab8cc341d138582250826bbb2122a5",
+        "sourcePageSha256": "98ff09b759ac8bbd6b2039fe151fa8349848b63b1309b52b71d7b441719f45c6",
+        "nativeTitle": "Drink It",
+        "nativeDate": "2021-07-11",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "74IsJrJHaHhgZ5If35HLGN",
+        "provider": "Spotify",
+        "title": "Drink It",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "387b30852a56d3709c3451b98ab721ffe032857f7f6e4ddc66f598ec4dc2e37d",
+          "checkedAt": "2027-01-01T23:24:48.981503+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4c/7b/6d/4c7b6dbc-4e48-acf2-d7c0-251656306e48/888272122763.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1705659791",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4c/7b/6d/4c7b6dbc-4e48-acf2-d7c0-251656306e48/888272122763.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1705659791",
+        "sourceAlbumId": "74IsJrJHaHhgZ5If35HLGN",
+        "editionAssociation": {
+          "nativeDate": "2021-07-11",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Drink It",
+              "disc": 1,
+              "number": 1,
+              "id": "3dT0qsBg8B8bEOtYzhjYUA",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/drink-it-single/1705659791?uo=4"
@@ -1558,12 +1980,61 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e2fb0998677217e961259",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/56/fd/e9/56fde9f2-ef8a-22ed-8934-c76b72c17d57/THE_BOYZ_Candles_fin.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1597849835",
-        "w": 600,
-        "h": 600,
-        "title": "Candles"
+        "url": "https://i.scdn.co/image/ab67616d0000b273e24237521fd72dfa162ccefe",
+        "source": "https://open.spotify.com/album/0kIrSdkjAIqiQ8yhXyrtun?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=9a1404f5-9386-4c8d-bfa5-43b0a853d625",
+        "w": 640,
+        "h": 640,
+        "sha256": "bd35cd9cefbf0cbdff7fad36615d65e91eac94196aaadbd219a205ae42807d4d",
+        "pixelSha256": "734e9391041887805012b41cc628ad149d67094d54a2f1df57d550b56b9fbed8",
+        "sourcePageSha256": "e30dd4e9fc94a25049d544d99ba30b555534728fb23911d3dc4e9faca516ddb3",
+        "nativeTitle": "THE BOYZ Special Single [Candles]",
+        "nativeDate": "2021-12-06",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "0kIrSdkjAIqiQ8yhXyrtun",
+        "provider": "Spotify",
+        "title": "Candles",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "bd35cd9cefbf0cbdff7fad36615d65e91eac94196aaadbd219a205ae42807d4d",
+          "checkedAt": "2027-01-01T23:24:48.981517+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/56/fd/e9/56fde9f2-ef8a-22ed-8934-c76b72c17d57/THE_BOYZ_Candles_fin.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1597849835",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/56/fd/e9/56fde9f2-ef8a-22ed-8934-c76b72c17d57/THE_BOYZ_Candles_fin.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1597849835",
+        "sourceAlbumId": "0kIrSdkjAIqiQ8yhXyrtun",
+        "editionAssociation": {
+          "nativeDate": "2021-12-06",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Candles",
+              "disc": 1,
+              "number": 1,
+              "id": "5vT3UDjwJt87muaqyLW13W",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/candles-single/1597849835?uo=4"
@@ -1663,12 +2134,61 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "eeb64a741560b060447b3",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/ac/3c/f4ac3cbe-3e77-3226-fbcf-0ba9101b85b3/888272122817.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1705660172",
-        "w": 600,
-        "h": 600,
-        "title": "SWEET"
+        "url": "https://i.scdn.co/image/ab67616d0000b273ef3f6927db862e83f91598f1",
+        "source": "https://open.spotify.com/album/1oF7KRe6jjIGTydkmK6EoV?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=0588936f-0e14-4703-8a55-9ea4676ad914",
+        "w": 640,
+        "h": 640,
+        "sha256": "72f55decd010a557873f6735319a7c9188ae327984755b977f5dafab49b4d8d7",
+        "pixelSha256": "e97ddb1fa5a1fa610dc6970e8c52f82da5b3f76a181cc3c434ccca564ec0ebb5",
+        "sourcePageSha256": "6e0b6f274b0b687f4d825e43f6ddfaf501c409be44b2c7e135701eb0f10d0163",
+        "nativeTitle": "SWEET",
+        "nativeDate": "2022-06-17",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "1oF7KRe6jjIGTydkmK6EoV",
+        "provider": "Spotify",
+        "title": "SWEET",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "72f55decd010a557873f6735319a7c9188ae327984755b977f5dafab49b4d8d7",
+          "checkedAt": "2027-01-01T23:24:48.981529+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/ac/3c/f4ac3cbe-3e77-3226-fbcf-0ba9101b85b3/888272122817.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1705660172",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/ac/3c/f4ac3cbe-3e77-3226-fbcf-0ba9101b85b3/888272122817.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1705660172",
+        "sourceAlbumId": "1oF7KRe6jjIGTydkmK6EoV",
+        "editionAssociation": {
+          "nativeDate": "2022-06-17",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "SWEET",
+              "disc": 1,
+              "number": 1,
+              "id": "7KpeuVWk80f0r3VpX3f0Jr",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/sweet-single/1705660172?uo=4"
@@ -1878,12 +2398,61 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e5c324122bb57d8741c59",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/18/4b/7b/184b7bf8-c02c-900f-f71c-b318ba06e758/cover_KM0016587_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1657167616",
-        "w": 600,
-        "h": 600,
-        "title": "All About You"
+        "url": "https://i.scdn.co/image/ab67616d0000b273ba122c594d9e53136309e660",
+        "source": "https://open.spotify.com/album/16VQsGjUDQ11VCfAJjFKYs?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=0997f630-73d6-4152-9e7f-289aca0aac50",
+        "w": 640,
+        "h": 640,
+        "sha256": "321892a0c93d09b1b0b0da7ebded6d175b2c09674afbb58adb6e84aee1dc970c",
+        "pixelSha256": "ae368b61e5adb3215b99c181d2cb9b7ce1141432ebebe91273e9d5b19c5a900f",
+        "sourcePageSha256": "b8c9a31c06679f1ec6380faf237a3aea3b074be8aee14b486c27752a67083b37",
+        "nativeTitle": "THE BOYZ Special Single [All About You]",
+        "nativeDate": "2022-12-06",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "16VQsGjUDQ11VCfAJjFKYs",
+        "provider": "Spotify",
+        "title": "All About You",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "321892a0c93d09b1b0b0da7ebded6d175b2c09674afbb58adb6e84aee1dc970c",
+          "checkedAt": "2027-01-01T23:24:48.981542+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/18/4b/7b/184b7bf8-c02c-900f-f71c-b318ba06e758/cover_KM0016587_1.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1657167616",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/18/4b/7b/184b7bf8-c02c-900f-f71c-b318ba06e758/cover_KM0016587_1.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1657167616",
+        "sourceAlbumId": "16VQsGjUDQ11VCfAJjFKYs",
+        "editionAssociation": {
+          "nativeDate": "2022-12-06",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "All About You",
+              "disc": 1,
+              "number": 1,
+              "id": "5MCARv92OMtNgUufLR3W4r",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/all-about-you-single/1657167616?uo=4"
@@ -2518,12 +3087,61 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e4145ff51dca0eb897946",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/94/2b/ea942bb2-f437-2107-36c6-bc98034bade0/cover_KM0019091_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1719743735",
-        "w": 600,
-        "h": 600,
-        "title": "Dear."
+        "url": "https://i.scdn.co/image/ab67616d0000b27319a3a02ed2212cbef08a4cf1",
+        "source": "https://open.spotify.com/album/4AaM6fXI6FAGOgaMQO22AD?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=2c746777-e4fc-4942-9fe2-56c05650ea46",
+        "w": 640,
+        "h": 640,
+        "sha256": "202924f47d1e46cd1ff364fad32f38ae301440962079632f6be860a8dda9d661",
+        "pixelSha256": "cff865d0b7e8fb2da648c1038887cb7236cdfdb971731731f429a6a60f19d33b",
+        "sourcePageSha256": "160965f6e46f9e9043a9b7deb7e2b9e76439bed6cb40fe7b8d8f897b242246a8",
+        "nativeTitle": "THE BOYZ Special Single [Dear.]",
+        "nativeDate": "2023-12-06",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "4AaM6fXI6FAGOgaMQO22AD",
+        "provider": "Spotify",
+        "title": "Dear.",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "202924f47d1e46cd1ff364fad32f38ae301440962079632f6be860a8dda9d661",
+          "checkedAt": "2027-01-01T23:24:48.981555+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/94/2b/ea942bb2-f437-2107-36c6-bc98034bade0/cover_KM0019091_1.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1719743735",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/94/2b/ea942bb2-f437-2107-36c6-bc98034bade0/cover_KM0019091_1.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1719743735",
+        "sourceAlbumId": "4AaM6fXI6FAGOgaMQO22AD",
+        "editionAssociation": {
+          "nativeDate": "2023-12-06",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Dear.",
+              "disc": 1,
+              "number": 1,
+              "id": "28n96eIVJvJ9pkreZYclYC",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/dear-single/1719743735?uo=4"
@@ -2707,12 +3325,70 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e905d38d3b97b16e55fd5",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/23/83/4323838f-2dec-bfca-5aa8-57e36f9cfd06/8800243548329.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1745050563",
-        "w": 600,
-        "h": 600,
-        "title": "How about you? (No Office Romance! X THE BOYZ) (Original Webtoon Soundtrack)"
+        "url": "https://i.scdn.co/image/ab67616d0000b2736bd5682b5f866d9e716ffada",
+        "source": "https://open.spotify.com/album/1xXbRj29uRvRA7iT7aKT3N?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=9855bfb1-66b7-4764-8b04-0c2956904cbd",
+        "w": 640,
+        "h": 640,
+        "sha256": "d92733656c715649d398a03d6909b56e9e9b8ff9daefcc27b35e366c25b86afa",
+        "pixelSha256": "d860391ac1049b79708d77629af681e58c6e3fb826013529213a342efc0e8da7",
+        "sourcePageSha256": "241b616065cb2465d5b6908d9f0b48dd1cf1e9f7019109dd0ca5f442fe1238a6",
+        "nativeTitle": "How about you? (No Office Romance! X THE BOYZ) (Original Webtoon Soundtrack)",
+        "nativeDate": "2024-05-09",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "1xXbRj29uRvRA7iT7aKT3N",
+        "provider": "Spotify",
+        "title": "How about you? (No Office Romance! X THE BOYZ) (Original Webtoon Soundtrack)",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "d92733656c715649d398a03d6909b56e9e9b8ff9daefcc27b35e366c25b86afa",
+          "checkedAt": "2027-01-01T23:24:48.981568+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/23/83/4323838f-2dec-bfca-5aa8-57e36f9cfd06/8800243548329.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1745050563",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/23/83/4323838f-2dec-bfca-5aa8-57e36f9cfd06/8800243548329.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1745050563",
+        "sourceAlbumId": "1xXbRj29uRvRA7iT7aKT3N",
+        "editionAssociation": {
+          "nativeDate": "2024-05-09",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "How about you?",
+              "disc": 1,
+              "number": 1,
+              "id": "6bOuFd9CLbQA8IKRWwVVBP",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "How about you? - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "0lj1VFodAqYw2rzDU9Vdhf",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/how-about-you-no-office-romance-x-the-boyz-original/1745050563?uo=4"
@@ -2871,12 +3547,70 @@
       "editionNote": "Apple Music 美国公开数字版；曲数与原始目录一致。",
       "routeId": "e19ca0ce3a2b83afe3766",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/b8/c5/d8b8c503-d4ec-6081-1a0d-7ba80e9580f9/8800263530946.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1761321491",
-        "w": 600,
-        "h": 600,
-        "title": "Romance in the House (Original Television Soundtrack) Pt. 1"
+        "url": "https://i.scdn.co/image/ab67616d0000b273965eb946b2b9e612c5cf730d",
+        "source": "https://open.spotify.com/album/4JmbCcuAGJm10DtWJRUMrY?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=d94440cc-3024-4c63-83cc-9863c03c2d05",
+        "w": 640,
+        "h": 640,
+        "sha256": "3c4bfc1f6cc552e4774fa793a23714b7c44bc1bd016c243d8a0f0a9f0a04e75b",
+        "pixelSha256": "e0e513f0f1494b1fb0a93d381dc10024be7ecaf9bb385f251735feadad59edbc",
+        "sourcePageSha256": "577311e17fb2eac2e1e8ace47efc51113313185f17787b1068f0c82a556ed80e",
+        "nativeTitle": "Romance in the House (Original Television Soundtrack) Pt. 1",
+        "nativeDate": "2024-08-11",
+        "nativeArtists": [
+          "THE BOYZ"
+        ],
+        "nativeAlbumId": "4JmbCcuAGJm10DtWJRUMrY",
+        "provider": "Spotify",
+        "title": "Romance in the House (Original Television Soundtrack) Pt. 1",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "3c4bfc1f6cc552e4774fa793a23714b7c44bc1bd016c243d8a0f0a9f0a04e75b",
+          "checkedAt": "2027-01-01T23:24:48.981581+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/b8/c5/d8b8c503-d4ec-6081-1a0d-7ba80e9580f9/8800263530946.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1761321491",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/b8/c5/d8b8c503-d4ec-6081-1a0d-7ba80e9580f9/8800263530946.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1761321491",
+        "sourceAlbumId": "4JmbCcuAGJm10DtWJRUMrY",
+        "editionAssociation": {
+          "nativeDate": "2024-08-11",
+          "nativeArtists": [
+            "THE BOYZ"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Neverland",
+              "disc": 1,
+              "number": 1,
+              "id": "4bUOvMzcR9G6qE3qqIMgmd",
+              "artists": [
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Neverland - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "0guHWDiSb4z4nwbm0sozxs",
+              "artists": [
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/romance-in-the-house-original-television-soundtrack/1761321491?uo=4"
@@ -3755,21 +4489,73 @@
       ],
       "routeId": "e8de6cdcc26fd78ff6c13",
       "cover": {
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/1650175254",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7a/64/5b/7a645b2d-a207-abf7-a482-7d6f1ff5d36c/cover_KM0016230_1.jpg/600x600bb.jpg",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739fa5d3188f7cbd202c31d502",
+        "source": "https://open.spotify.com/album/4OoCJBxqLwoKhCkip2DRGr?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=c10a98e5-8720-4ea2-8a9e-3814b7884523",
+        "w": 640,
+        "h": 640,
+        "sha256": "31caffef2d6d42e2a062af768d0332750998ddbd4f88fc8d3cb9a612e5ff72cf",
+        "pixelSha256": "fbb5b8ad029bff602433988817d5686647271320da7246d099427c3cf0cc8c91",
+        "sourcePageSha256": "e4ed86e7414022fd7253b9b2d7f14eceed7131ec38ecd01408dcca41d9a625f4",
+        "nativeTitle": "Last Man Standing",
+        "nativeDate": "2022-10-15",
+        "nativeArtists": [
+          "Raiden"
+        ],
+        "nativeAlbumId": "4OoCJBxqLwoKhCkip2DRGr",
+        "provider": "Spotify",
         "title": "Last Man Standing - Single",
-        "w": 600,
-        "h": 600,
-        "sha256": "4bc8b60f22165f411d1e8e0271c046c53d971a22cd3f0102bc55ef9fe692f125",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unknown",
-          "reason": "背光剪影和大片光晕是原设计，无法确认真实主体清晰度。",
-          "sha256": "4bc8b60f22165f411d1e8e0271c046c53d971a22cd3f0102bc55ef9fe692f125",
-          "checkedAt": "2026-12-28"
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "31caffef2d6d42e2a062af768d0332750998ddbd4f88fc8d3cb9a612e5ff72cf",
+          "checkedAt": "2027-01-01T23:24:48.981596+08:00"
         },
-        "note": "Apple官方确切发行ID、2022-10-15、2曲完整曲序一致。；背光剪影和大片光晕是原设计，无法确认真实主体清晰度。；平台源公开显示链接，未复制版权图到库。"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7a/64/5b/7a645b2d-a207-abf7-a482-7d6f1ff5d36c/cover_KM0016230_1.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1650175254",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7a/64/5b/7a645b2d-a207-abf7-a482-7d6f1ff5d36c/cover_KM0016230_1.jpg/600x600bb.jpg",
+          "sha256": "4bc8b60f22165f411d1e8e0271c046c53d971a22cd3f0102bc55ef9fe692f125",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1650175254",
+        "sourceAlbumId": "4OoCJBxqLwoKhCkip2DRGr",
+        "editionAssociation": {
+          "nativeDate": "2022-10-15",
+          "nativeArtists": [
+            "Raiden"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Last Man Standing",
+              "disc": 1,
+              "number": 1,
+              "id": "7w0M9LifnxVstGcRYOl8Zl",
+              "artists": [
+                "Raiden",
+                "THE BOYZ"
+              ]
+            },
+            {
+              "title": "Last Man Standing (Instrumental)",
+              "disc": 1,
+              "number": 2,
+              "id": "0pyMeyIiYR59XzxaL5c2oq",
+              "artists": [
+                "Raiden",
+                "THE BOYZ"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       }
     }
   ],

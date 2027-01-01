@@ -92,13 +92,88 @@
       "additionalSource": "https://music.amazon.com/albums/B08MB5Z15W",
       "routeId": "e39ebbbc9cc54d36e0b01",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/28/d6/0b/28d60b63-4a57-b9e3-30e3-e1e061ad3777/8809764924360.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/reason-of-my-life-ep/1537041755?uo=4",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c1244574dd7288473df8be5a",
+        "source": "https://open.spotify.com/album/0nZoFPHyaWO1Q8yMiqCGUK?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f58952b9-04d7-471b-9709-ad63f559f641",
+        "w": 640,
+        "h": 640,
+        "sha256": "df9c0c614bbceba6a8dfff126eade0e3777740e71e093973d79c706a5ee1f630",
+        "pixelSha256": "111228073cbfda2a88e5c462cbceb0094f1e9566dfaae481827c2018ab2a987a",
+        "sourcePageSha256": "efbd02a331ff2ce63efaa07a1389329e3e9b6ce6b04bb295d8be3fdd547bed3f",
+        "nativeTitle": "Reason Of My Life",
+        "nativeDate": "2020-10-25",
+        "nativeArtists": [
+          "HimChan"
+        ],
+        "nativeAlbumId": "0nZoFPHyaWO1Q8yMiqCGUK",
+        "provider": "Spotify",
         "title": "Reason Of My Life",
-        "w": 600,
-        "h": 600,
-        "note": "新候选独立既有艺人精确Apple母版ID、发行日期及全部曲位名称／录音ID一致；官方高清原图实解码、缩略图一致性/细节残差通过，网页展示引用，非本地图。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "df9c0c614bbceba6a8dfff126eade0e3777740e71e093973d79c706a5ee1f630",
+          "checkedAt": "2027-01-01T23:34:44.477028+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/28/d6/0b/28d60b63-4a57-b9e3-30e3-e1e061ad3777/8809764924360.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/reason-of-my-life-ep/1537041755?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/28/d6/0b/28d60b63-4a57-b9e3-30e3-e1e061ad3777/8809764924360.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/reason-of-my-life-ep/1537041755",
+        "sourceAlbumId": "0nZoFPHyaWO1Q8yMiqCGUK",
+        "editionAssociation": {
+          "nativeDate": "2020-10-25",
+          "nativeArtists": [
+            "HimChan"
+          ],
+          "nativeCount": 4,
+          "nativeTracks": [
+            {
+              "title": "Reason Of My Life",
+              "disc": 1,
+              "number": 1,
+              "id": "4jr2ZoOSZTtnygQGznjsW8",
+              "artists": [
+                "HimChan"
+              ]
+            },
+            {
+              "title": "Be Your Side",
+              "disc": 1,
+              "number": 2,
+              "id": "3LKLVabtkXj8b2EIrRLBma",
+              "artists": [
+                "HimChan"
+              ]
+            },
+            {
+              "title": "Reason Of My Life Instrumental",
+              "disc": 1,
+              "number": 3,
+              "id": "1ilZQrqawyif2iYXaVRlnc",
+              "artists": [
+                "HimChan"
+              ]
+            },
+            {
+              "title": "Be Your Side Instrumental",
+              "disc": 1,
+              "number": 4,
+              "id": "7wh0n8gfwrFxjnIsjQUuZq",
+              "artists": [
+                "HimChan"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     }
   ],

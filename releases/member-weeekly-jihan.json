@@ -86,21 +86,62 @@
       ],
       "routeId": "e8c93aabc4f111e76d902",
       "cover": {
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/1880668253",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/36/d6/c636d6f5-73d4-dfae-9807-5c8190fc6f51/8800366564220.jpg/600x600bb.jpg",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ef571cbcd2203c53d470e42f",
+        "source": "https://open.spotify.com/album/4TI4X9KNVXIfgcBIpep9ef?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=226a9889-082d-4f7e-bc5e-029e10622a1e",
+        "w": 640,
+        "h": 640,
+        "sha256": "d5513b4228178752c2be47cf9b03c149184df79aa86a375891e0e0ae0b9e486f",
+        "pixelSha256": "f8711c1ee35d54482afa3faf9b37ef07e3696116f0f60b908137766c20b575ad",
+        "sourcePageSha256": "e1d6968f1b61db3988c5a262ff8485f1700c3ef58d36490491fcfaa8dc4c1dac",
+        "nativeTitle": "You Loved Me First",
+        "nativeDate": "2026-03-04",
+        "nativeArtists": [
+          "Han Jihyo"
+        ],
+        "nativeAlbumId": "4TI4X9KNVXIfgcBIpep9ef",
+        "provider": "Spotify",
         "title": "You Loved Me First",
-        "w": 600,
-        "h": 600,
-        "sha256": "ee3f01edb3b53acd6f6844a8b6176ae80c08e7c7cdfd38a1f2248286519f71d5",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unknown",
-          "reason": "人像有明显柔光，文字设计可辨但脸部真实清晰未知。",
-          "sha256": "ee3f01edb3b53acd6f6844a8b6176ae80c08e7c7cdfd38a1f2248286519f71d5",
-          "checkedAt": "2026-12-28"
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "d5513b4228178752c2be47cf9b03c149184df79aa86a375891e0e0ae0b9e486f",
+          "checkedAt": "2027-01-01T23:34:44.478547+08:00"
         },
-        "note": "Apple官方固定发行ID日期2026-03-04、总曲数1、完整曲序一致；人像有明显柔光，文字设计可辨但脸部真实清晰未知。；平台源公开显示链接，未复制版权图到库。"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/36/d6/c636d6f5-73d4-dfae-9807-5c8190fc6f51/8800366564220.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1880668253",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/36/d6/c636d6f5-73d4-dfae-9807-5c8190fc6f51/8800366564220.jpg/600x600bb.jpg",
+          "sha256": "ee3f01edb3b53acd6f6844a8b6176ae80c08e7c7cdfd38a1f2248286519f71d5",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1880668253",
+        "sourceAlbumId": "4TI4X9KNVXIfgcBIpep9ef",
+        "editionAssociation": {
+          "nativeDate": "2026-03-04",
+          "nativeArtists": [
+            "Han Jihyo"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "You Loved Me First",
+              "disc": 1,
+              "number": 1,
+              "id": "7gUapsjxZTkvpZXv7FZ3AR",
+              "artists": [
+                "Han Jihyo"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       }
     },
     {

@@ -76,13 +76,61 @@
       "editionNote": "Apple iTunes公开版本元数据逐曲位核验；不同地区/实体版和全生涯范围另核。",
       "routeId": "e15083a5be1b3779dbe9a",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/5c/ec/225cec62-2b67-42e4-906b-a451be5af5f3/4896004014893.jpg/600x600bb.jpg",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b8ddd7122c6d7cce2639bde9",
+        "source": "https://open.spotify.com/album/5IZXAM3jZjSPYlOGdZTR6s?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=cd261666-19d4-48b0-80d6-51dd81552260",
+        "w": 640,
+        "h": 640,
+        "sha256": "4045fe934185e1787486af501702d4b63d16b226e3c41489020e0aaee455f517",
+        "pixelSha256": "b9955a3b3f335fa35336a1cb7eb2363af10124785fcc719ee4903bf4324592b2",
+        "sourcePageSha256": "10c6fc8a07624f8512b42b7d78250edbd7c4d34f1572ebe837966c176edb63dc",
+        "nativeTitle": "Fairy",
+        "nativeDate": "2025-05-15",
+        "nativeArtists": [
+          "韩东"
+        ],
+        "nativeAlbumId": "5IZXAM3jZjSPYlOGdZTR6s",
+        "provider": "Spotify",
         "title": "Fairy - Single",
-        "source": "https://music.apple.com/us/album/1889376921",
-        "w": 600,
-        "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码。原版日期/署名沿既有版次，未另查。仅展示源图链接。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "4045fe934185e1787486af501702d4b63d16b226e3c41489020e0aaee455f517",
+          "checkedAt": "2027-01-01T23:26:36.634077+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/5c/ec/225cec62-2b67-42e4-906b-a451be5af5f3/4896004014893.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1889376921",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/5c/ec/225cec62-2b67-42e4-906b-a451be5af5f3/4896004014893.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1889376921",
+        "sourceAlbumId": "5IZXAM3jZjSPYlOGdZTR6s",
+        "editionAssociation": {
+          "nativeDate": "2025-05-15",
+          "nativeArtists": [
+            "韩东"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Fairy",
+              "disc": 1,
+              "number": 1,
+              "id": "1ootJSJtY7bEDlonhc19AG",
+              "artists": [
+                "韩东"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       }
     },
     {

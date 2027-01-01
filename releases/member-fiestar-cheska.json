@@ -65,13 +65,71 @@
       "editionNote": "Apple Music exact artist ID 1168908652 and album 1465087819; audio positions 2/2; artist catalog may not include all collaborations.",
       "routeId": "efae84a9bd74d89e4cb1b",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/ef/f7/27eff744-f403-7b47-0541-1370a327e3ce/cover_KM0007997_1.jpg/600x600bb.jpg",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a8b242a5d2a23d8c127a19a5",
+        "source": "https://open.spotify.com/album/6Q3e4YikrsDHjdbGexfHGq?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=34f2d325-431c-48d3-9701-9d4fefed32f8",
+        "w": 640,
+        "h": 640,
+        "sha256": "073e3ecff41d139c21061e72acaf7da27a2a97d45b6da0f20df4573e3961bfa1",
+        "pixelSha256": "c842e5a22ffbec64363bf3fb6508a5086cad6f17936649a91ae551d7f7087560",
+        "sourcePageSha256": "51ef7ab401c6dbc992451b106445d438a4389ab238b4d7d1696057e1e2495527",
+        "nativeTitle": "Swish",
+        "nativeDate": "2016-10-25",
+        "nativeArtists": [
+          "Cheska"
+        ],
+        "nativeAlbumId": "6Q3e4YikrsDHjdbGexfHGq",
+        "provider": "Spotify",
         "title": "Swish",
-        "source": "https://music.apple.com/us/album/swish-single/1465087819?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码。原版日期/署名沿既有版次，未另查。仅展示源图链接。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "073e3ecff41d139c21061e72acaf7da27a2a97d45b6da0f20df4573e3961bfa1",
+          "checkedAt": "2027-01-01T23:34:44.476444+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/ef/f7/27eff744-f403-7b47-0541-1370a327e3ce/cover_KM0007997_1.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/swish-single/1465087819?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/ef/f7/27eff744-f403-7b47-0541-1370a327e3ce/cover_KM0007997_1.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/swish-single/1465087819?uo=4",
+        "sourceAlbumId": "6Q3e4YikrsDHjdbGexfHGq",
+        "editionAssociation": {
+          "nativeDate": "2016-10-25",
+          "nativeArtists": [
+            "Cheska"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Swish (Feat. TakeOne)",
+              "disc": 1,
+              "number": 1,
+              "id": "7axu0dBrMMn1Av151ijXCj",
+              "artists": [
+                "Cheska",
+                "TAKEONE"
+              ]
+            },
+            {
+              "title": "Panorama",
+              "disc": 1,
+              "number": 2,
+              "id": "1r6Z1Ama2Eu07eyPssfHJW",
+              "artists": [
+                "Cheska"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     },
     {

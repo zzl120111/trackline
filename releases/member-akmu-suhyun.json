@@ -600,7 +600,102 @@
         "w": 640,
         "h": 640,
         "title": "Hopeless Romantic",
-        "note": "Spotify原始封面，实际解码640×640；合法来源展示引用，非本地图库。"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "sha256": "11d2437b923b4f1549456ab73df5262861ffc75341e207d065b2fb8154588d0e",
+        "pixelSha256": "aaa03dba462babd74390946e11baeeaa8217b53f7bd9d44f9524b3691dd59e1b",
+        "sourcePageSha256": "0beb4dd2db11b2ac0ba8809315dfa7552c683644e59d893c2841ccc06cfe5bbf",
+        "nativeTitle": "Hopeless Romantic",
+        "nativeDate": "2023-02-28",
+        "nativeArtists": [
+          "BIG Naughty"
+        ],
+        "nativeAlbumId": "1EVvzyt33kcS37UOcQIhYS",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "11d2437b923b4f1549456ab73df5262861ffc75341e207d065b2fb8154588d0e",
+          "checkedAt": "2027-01-01T22:53:50.972589+08:00"
+        },
+        "editionSource": "https://open.spotify.com/album/1EVvzyt33kcS37UOcQIhYS",
+        "sourceAlbumId": "1EVvzyt33kcS37UOcQIhYS",
+        "editionAssociation": {
+          "nativeDate": "2023-02-28",
+          "nativeArtists": [
+            "BIG Naughty"
+          ],
+          "nativeCount": 7,
+          "nativeTracks": [
+            {
+              "title": "Hopeless Romantic (Feat. LEE SUHYUN)",
+              "disc": 1,
+              "number": 1,
+              "id": "0LY4jOJChwNOYUp2dTNEss",
+              "artists": [
+                "BIG Naughty",
+                "LEE SUHYUN"
+              ]
+            },
+            {
+              "title": "Korean Ballad",
+              "disc": 1,
+              "number": 2,
+              "id": "6dXt2gwVdumUj1pFEyGg6w",
+              "artists": [
+                "BIG Naughty"
+              ]
+            },
+            {
+              "title": "Fxxxnds (Feat. Kim Min Seok of MeloMance)",
+              "disc": 1,
+              "number": 3,
+              "id": "3tMigZQBu4jhyEsG9nOgL2",
+              "artists": [
+                "BIG Naughty",
+                "Kim Min Seok (MeloMance)"
+              ]
+            },
+            {
+              "title": "Dot",
+              "disc": 1,
+              "number": 4,
+              "id": "1dRQMnYKNIEtLy36jHvwIt",
+              "artists": [
+                "BIG Naughty"
+              ]
+            },
+            {
+              "title": "Sleepwalker (Feat. Nochang)",
+              "disc": 1,
+              "number": 5,
+              "id": "6cA9Sbxb2Pt4eoPzpbx6rn",
+              "artists": [
+                "BIG Naughty",
+                "Nochang"
+              ]
+            },
+            {
+              "title": "One Last Poem",
+              "disc": 1,
+              "number": 6,
+              "id": "3NXNehGmRu9mH6BItOwSEp",
+              "artists": [
+                "BIG Naughty"
+              ]
+            },
+            {
+              "title": "Papillon,",
+              "disc": 1,
+              "number": 7,
+              "id": "0rARKCfNtzBegIyIEiJjLK",
+              "artists": [
+                "BIG Naughty"
+              ]
+            }
+          ],
+          "method": "direct source/cover album ID already associated with exact edition"
+        },
+        "strictHd": false
       }
     },
     {
@@ -640,7 +735,30 @@
         "w": 600,
         "h": 600,
         "title": "2014 YG FAMILY CONCERT IN SEOUL LIVE",
-        "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。"
+        "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。",
+        "sha256": "f14c5ee77c3dc1b09c88b0c64c9e63971b7998eb52a7886f1abd0733b7c48364",
+        "priorClarityReview": {
+          "method": "visual-original",
+          "verdict": "unknown",
+          "reason": "图形字标锐利，但非方形原图短边不足600，待查更高规格。",
+          "sha256": "f14c5ee77c3dc1b09c88b0c64c9e63971b7998eb52a7886f1abd0733b7c48364",
+          "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "2c35f58b1c67c28bdc5bd2b8f64aaf794156ecd6b7d98252bde502ff6d81cea5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "已逐原图目视清晰证据完全相同的实际SHA，不重复审图。照片印刷线和标题边缘清楚",
+          "sha256": "f14c5ee77c3dc1b09c88b0c64c9e63971b7998eb52a7886f1abd0733b7c48364",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "reuseEditionEvidence": {
+          "path": "releases/member-2ne1-bom.json",
+          "routeId": "e7957fa6e6c8464994bcd",
+          "source": "https://open.spotify.com/album/4uI4ZBpgii7V7BwMDSZD9F",
+          "imageSHA256": "f14c5ee77c3dc1b09c88b0c64c9e63971b7998eb52a7886f1abd0733b7c48364",
+          "method": "same exact source URL and prior visual image SHA evidence"
+        }
       }
     },
     {
@@ -673,7 +791,45 @@
         "w": 640,
         "h": 640,
         "title": "[THE SEASONS VolⅡ. 13] <AKMU's Long day Long night> ReːWake x LEE SUHYUN",
-        "note": "官方发行页面同ID同题名日期艺人及总曲数，最大原图实际解码，来源引用。"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "sha256": "a806c389db02f5505b9353d1153d4288807c38473cee84d0d251c63036ce88dd",
+        "pixelSha256": "2f087182281e4d825689852307aa1522a7b3824b8404f27b2d598a82768f67dc",
+        "sourcePageSha256": "a14dda25b9bb6ec0c582c1bd56410fb56de68a9d33481880d93330e0b4781ffb",
+        "nativeTitle": "[THE SEASONS VolⅡ. 13] <AKMU's Long day Long night> ReːWake x LEE SUHYUN",
+        "nativeDate": "2023-12-23",
+        "nativeArtists": [
+          "LEE SUHYUN"
+        ],
+        "nativeAlbumId": "3CboovTlKxcgO4EMwjVJ6n",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "a806c389db02f5505b9353d1153d4288807c38473cee84d0d251c63036ce88dd",
+          "checkedAt": "2027-01-01T22:53:50.972667+08:00"
+        },
+        "editionSource": "https://open.spotify.com/album/3CboovTlKxcgO4EMwjVJ6n",
+        "sourceAlbumId": "3CboovTlKxcgO4EMwjVJ6n",
+        "editionAssociation": {
+          "nativeDate": "2023-12-23",
+          "nativeArtists": [
+            "LEE SUHYUN"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "The Veiled Path",
+              "disc": 1,
+              "number": 1,
+              "id": "0BmMoxLwTSWUXchbPisAYp",
+              "artists": [
+                "LEE SUHYUN"
+              ]
+            }
+          ],
+          "method": "direct source/cover album ID already associated with exact edition"
+        },
+        "strictHd": false
       }
     },
     {
@@ -890,6 +1046,30 @@
         "title": "LEE HI JAPAN DEBUT ALBUM (CD only / AVCY-58622)",
         "source": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
         "catalogCount": 17
+      },
+      "cover": {
+        "url": "https://cdn.suruga-ya.jp/database/pics_webp/game/221211594.jpg.webp",
+        "w": 512,
+        "h": 504,
+        "sha256": "9de9540961d931c750e027730fdb9f4ce4e383e55ecaa0a171d73a20996be2ef",
+        "pixelSha256": "da5153f6f1f2fb75e037880e4eff1f53bf9c41a319dc949bc92b5d17cc04b978",
+        "source": "https://www.suruga-ya.jp/product/detail/221211594",
+        "sourcePageSha256": "bbf0c8973e7c11569f5d48ce32755c9a61b87c090f8b9733a46f3cb4fe7f0861",
+        "nativeTitle": "LEE HI JAPAN DEBUT ALBUM CD-only",
+        "title": "LEE HI JAPAN DEBUT ALBUM (CD only / AVCY-58622)",
+        "provider": "Suruga-ya retailer",
+        "variantLabel": "LEE HI JAPAN DEBUT ALBUM CD-only",
+        "catalogNumber": "AVCY-58622",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "9de9540961d931c750e027730fdb9f4ce4e383e55ecaa0a171d73a20996be2ef",
+          "checkedAt": "2027-01-01T23:43:11.633073+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=216889",
+        "strictHd": false
       }
     },
     {
@@ -1047,12 +1227,62 @@
       ],
       "editionNote": "Gaeko与LEE SUHYUN共同署名；此为经核实的实际录音参与视图，保留母版原曲位，不等于个人完整生涯。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/7f/2c/3d7f2c01-f2ba-9d3a-fd11-2baabf2986ed/888272148619_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1796974270",
-        "w": 600,
-        "h": 600,
-        "title": "Journey - Single"
+        "url": "https://i.scdn.co/image/ab67616d0000b2734fe3a915977a4478ec69bbfa",
+        "source": "https://open.spotify.com/album/2EQ9kO7mz10ZOvopsViCp8?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=521fc6e5-5039-464c-a1c7-259115744d18",
+        "w": 640,
+        "h": 640,
+        "sha256": "c9ac04779ae02c0aee27f94eb6eb179d451ae748362241dd52e380dcea530acf",
+        "pixelSha256": "19bf3e046b6f9c0a9f40e04c514bce5fb30c8d1aa21086521e7e40c61de2232e",
+        "sourcePageSha256": "c26109511f7a3d09580bb6df014c68868fbbfce14408e955bb1eeac6b05283a2",
+        "nativeTitle": "Journey",
+        "nativeDate": "2025-02-20",
+        "nativeArtists": [
+          "Gaeko"
+        ],
+        "nativeAlbumId": "2EQ9kO7mz10ZOvopsViCp8",
+        "provider": "Spotify",
+        "title": "Journey - Single",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "c9ac04779ae02c0aee27f94eb6eb179d451ae748362241dd52e380dcea530acf",
+          "checkedAt": "2027-01-01T23:16:38.103344+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/7f/2c/3d7f2c01-f2ba-9d3a-fd11-2baabf2986ed/888272148619_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1796974270",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/7f/2c/3d7f2c01-f2ba-9d3a-fd11-2baabf2986ed/888272148619_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/1796974270",
+        "sourceAlbumId": "2EQ9kO7mz10ZOvopsViCp8",
+        "editionAssociation": {
+          "nativeDate": "2025-02-20",
+          "nativeArtists": [
+            "Gaeko"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Journey",
+              "disc": 1,
+              "number": 1,
+              "id": "0bJK7JJxK8jph9Nazai0Dr",
+              "artists": [
+                "Gaeko",
+                "LEE SUHYUN"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "identitySource": "https://music.apple.com/us/album/1796974270",
       "participationSource": "https://music.apple.com/us/album/1796974270",

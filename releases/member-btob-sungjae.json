@@ -46,11 +46,35 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/5a/df/aa/5adfaafb-7b4b-71a6-c318-2a378990e84f/asset.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/5a/df/aa/5adfaafb-7b4b-71a6-c318-2a378990e84f/asset.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/922801595",
-        "w": 100,
-        "h": 100,
-        "title": "아홉수 소년 (Original Television Soundtrack), Pt. 4"
+        "title": "아홉수 소년 (Original Television Soundtrack), Pt. 4",
+        "sourceAlbumId": "922801595",
+        "editionSource": "https://music.apple.com/us/album/922801595",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/5a/df/aa/5adfaafb-7b4b-71a6-c318-2a378990e84f/asset.jpg/100x100bb.jpg"
+        ],
+        "sourceImageKey": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/5a/df/aa/5adfaafb-7b4b-71a6-c318-2a378990e84f/asset.jpg",
+        "note": "同一准确Apple发行既有Artwork唯一文件；Apple官方CDN返回较大真实展示规格、实际解码、与100像素模拟比较及1:1目视，非人工放大。仅使用公开来源链接，未复制版权图入库。",
+        "detailAboveSynthetic100": 9.585,
+        "w": 600,
+        "h": 600,
+        "sha256": "ef7dab6e21de83350046def98de9ede7624454dca321f6b089d545e788fab2cd",
+        "pixelSha256": "d27012bb950ec4d51a90039a657c252b7b7a5d13f4fafe1ec0ccc73b2bffbae3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "标题刻纹、衣饰轮廓清楚",
+          "sha256": "ef7dab6e21de83350046def98de9ede7624454dca321f6b089d545e788fab2cd",
+          "checkedAt": "2026-12-31T23:25:02.907167+08:00"
+        },
+        "reuseEditionEvidence": {
+          "path": "releases/member-clc-seunghee.json",
+          "routeId": "ed9ed85850d828c98a6c7",
+          "source": "https://music.apple.com/us/album/922801595",
+          "imageSHA256": "ef7dab6e21de83350046def98de9ede7624454dca321f6b089d545e788fab2cd",
+          "method": "same exact edition source, title, full catalog count/date and existing ordered track positions; verified prior cover"
+        }
       },
       "routeId": "e3405371041b697985b05",
       "catalogCount": 2,
@@ -99,12 +123,71 @@
       "typeSource": "https://music.apple.com/us/album/1701923844",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/71/1a/a7/711aa747-26a7-d339-f8e9-bde55a380d42/8809435816109_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1701923844",
-        "w": 100,
-        "h": 100,
-        "title": "Who Are You : School 2015, Pt. 8 (Original Television Soundtrack)"
+        "url": "https://i.scdn.co/image/ab67616d0000b27312d1094fb2e816950ecea6a0",
+        "source": "https://open.spotify.com/album/7eaL2uYtoyjiMMJBRRBcXU",
+        "w": 640,
+        "h": 640,
+        "sha256": "dcb04ecca0b2c22f656add097db24758e8d2f16c15afeba5a548fa43cc93990c",
+        "pixelSha256": "b5b9af7a90d703027d605403f1561be1812641b42c17e99c78c82253a69eea6a",
+        "sourcePageSha256": "0e5952ca9f71f62d57087ac3571c716aa3f5a67a2ec3c7569648ff19979582ca",
+        "nativeTitle": "Who Are You : School 2015 (Original Television Soundtrack), Pt. 8",
+        "nativeDate": "2015-06-16",
+        "nativeArtists": [
+          "YOOK SUNGJAE"
+        ],
+        "nativeAlbumId": "7eaL2uYtoyjiMMJBRRBcXU",
+        "provider": "Spotify",
+        "title": "Who Are You : School 2015, Pt. 8 (Original Television Soundtrack)",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "dcb04ecca0b2c22f656add097db24758e8d2f16c15afeba5a548fa43cc93990c",
+          "checkedAt": "2027-01-01T23:41:36.546256+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/71/1a/a7/711aa747-26a7-d339-f8e9-bde55a380d42/8809435816109_Cover.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1701923844",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/71/1a/a7/711aa747-26a7-d339-f8e9-bde55a380d42/8809435816109_Cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/1701923844",
+        "sourceAlbumId": "7eaL2uYtoyjiMMJBRRBcXU",
+        "editionAssociation": {
+          "nativeDate": "2015-06-16",
+          "nativeArtists": [
+            "YOOK SUNGJAE"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Love Song",
+              "disc": 1,
+              "number": 1,
+              "id": "3ZWC2fak7uG3WPEtsj5YHR",
+              "artists": [
+                "YOOK SUNGJAE",
+                "Park Hye Soo"
+              ]
+            },
+            {
+              "title": "Love Song - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "40aarkrNYGY6qOp7zhM7oi",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "e0c43515fc40a97aad2f4",
       "catalogCount": 2,
@@ -153,12 +236,70 @@
       "typeSource": "https://music.apple.com/us/album/1811544053",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/48/6a/18486a2e-d8e3-aca7-1904-f2384d0b7d6d/cover_KM0021531_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1811544053",
-        "w": 100,
-        "h": 100,
-        "title": "Scholar Who Walks The Night (Original Television Soundtrack) - Pt. 3"
+        "url": "https://i.scdn.co/image/ab67616d0000b2737c0d9383bab8f707f3eb84be",
+        "source": "https://open.spotify.com/album/68q44gNXEGmAJYZRORQ5Bd",
+        "w": 640,
+        "h": 640,
+        "sha256": "ee6e8436bf348026e3ab742935730a840d05f112a0746499552cea8ae65e1af8",
+        "pixelSha256": "68cd97bb5395915202c6ca88bdc76998ff763e76f4669026149f9f32c801620b",
+        "sourcePageSha256": "e262ee33cbe66687d52426ec4d67d145ae9e8d14f973781136d1f48ee7e91681",
+        "nativeTitle": "Scholar Who Walks The Night (Original Television Soundtrack) - Pt. 3",
+        "nativeDate": "2015-07-30",
+        "nativeArtists": [
+          "YOOK SUNGJAE"
+        ],
+        "nativeAlbumId": "68q44gNXEGmAJYZRORQ5Bd",
+        "provider": "Spotify",
+        "title": "Scholar Who Walks The Night (Original Television Soundtrack) - Pt. 3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "ee6e8436bf348026e3ab742935730a840d05f112a0746499552cea8ae65e1af8",
+          "checkedAt": "2027-01-01T23:41:36.546240+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/48/6a/18486a2e-d8e3-aca7-1904-f2384d0b7d6d/cover_KM0021531_1.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1811544053",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/48/6a/18486a2e-d8e3-aca7-1904-f2384d0b7d6d/cover_KM0021531_1.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/1811544053",
+        "sourceAlbumId": "68q44gNXEGmAJYZRORQ5Bd",
+        "editionAssociation": {
+          "nativeDate": "2015-07-30",
+          "nativeArtists": [
+            "YOOK SUNGJAE"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "또 사랑하고 만다",
+              "disc": 1,
+              "number": 1,
+              "id": "1UQSqtBm88G2ke2ErtF3jD",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "또 사랑하고 만다 (Instrumental)",
+              "disc": 1,
+              "number": 2,
+              "id": "5IGWBB53J9R4CxSydIk4LC",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "e660f8d3f1babfe97c7fa",
       "catalogCount": 2,
@@ -566,12 +707,117 @@
       "typeSource": "https://music.apple.com/us/album/1500355145",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/14/30/ed1430eb-5149-59bf-8e73-feee68a9664f/20UMGIM13445.rgb.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1500355145",
-        "w": 100,
-        "h": 100,
-        "title": "YOOK O'clock"
+        "url": "https://i.scdn.co/image/ab67616d0000b27355c8b87974d5a60839f82b75",
+        "source": "https://open.spotify.com/album/1ofKbRAsx2IWGcOzLN6enx",
+        "w": 640,
+        "h": 640,
+        "sha256": "8c0576957fb22e316eb9515680c8ee99d1fba45ffdc42c7d94861cdf48a4d146",
+        "pixelSha256": "8fc107bf5705cf85509a3ab7d1125a00637504d81a208ee106d315553693ef44",
+        "sourcePageSha256": "bc282c73d6a2939711a9b4cce8c9384152e2c892556214edd0627e8267edcada",
+        "nativeTitle": "YOOK O'clock",
+        "nativeDate": "2020-03-02",
+        "nativeArtists": [
+          "YOOK SUNGJAE"
+        ],
+        "nativeAlbumId": "1ofKbRAsx2IWGcOzLN6enx",
+        "provider": "Spotify",
+        "title": "YOOK O'clock",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "8c0576957fb22e316eb9515680c8ee99d1fba45ffdc42c7d94861cdf48a4d146",
+          "checkedAt": "2027-01-01T23:41:36.546271+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/14/30/ed1430eb-5149-59bf-8e73-feee68a9664f/20UMGIM13445.rgb.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1500355145",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/14/30/ed1430eb-5149-59bf-8e73-feee68a9664f/20UMGIM13445.rgb.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/1500355145",
+        "sourceAlbumId": "1ofKbRAsx2IWGcOzLN6enx",
+        "editionAssociation": {
+          "nativeDate": "2020-03-02",
+          "nativeArtists": [
+            "YOOK SUNGJAE"
+          ],
+          "nativeCount": 7,
+          "nativeTracks": [
+            {
+              "title": "Come With The Wind",
+              "disc": 1,
+              "number": 1,
+              "id": "6JF07uIg19KDC5cUoMtT1H",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "HMHN",
+              "disc": 1,
+              "number": 2,
+              "id": "6iuiqpyK3PklBfm4P9T0Ca",
+              "artists": [
+                "YOOK SUNGJAE",
+                "ILHOON"
+              ]
+            },
+            {
+              "title": "Hypnotized",
+              "disc": 1,
+              "number": 3,
+              "id": "3aU6rlTH4Py7VEHCzSfccg",
+              "artists": [
+                "YOOK SUNGJAE",
+                "PENIEL"
+              ]
+            },
+            {
+              "title": "W.A.U",
+              "disc": 1,
+              "number": 4,
+              "id": "4K4A2hMAf4lGFzCli1ewwy",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Chicken",
+              "disc": 1,
+              "number": 5,
+              "id": "6coYgp4v0p7ydzqfccmiTn",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Yook",
+              "disc": 1,
+              "number": 6,
+              "id": "3mqAHs12jSds3rbZpY32MB",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "From Winter",
+              "disc": 1,
+              "number": 7,
+              "id": "7w8JWp2NIWs2r666t79yek",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "eb03cebff156b3d0b94cc",
       "catalogCount": 7,
@@ -620,12 +866,70 @@
       "typeSource": "https://music.apple.com/us/album/1721098321",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/00/d1/5400d1d9-c358-caf5-829d-d433ec945801/8720205027870.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1721098321",
-        "w": 100,
-        "h": 100,
-        "title": "Mystic Pop-up Bar, Pt. 2 (Original Television Soundtrack)"
+        "url": "https://i.scdn.co/image/ab67616d0000b273500686a4dee97057b87496e2",
+        "source": "https://open.spotify.com/album/3gWyekqrsmcrt5Qtu86oHe",
+        "w": 640,
+        "h": 640,
+        "sha256": "7e8b356f4fb3a5d817c17998e78fc9af1964add42e5d87f0a1a1a757d77f1202",
+        "pixelSha256": "15adae560fbcd359f566c1e865a0d2451f7a98c02c98c6eab2232bb1f82d6134",
+        "sourcePageSha256": "03945a317b01beb5d761684543755d496f23e6d1b5653c36516d4e8b780fa3c4",
+        "nativeTitle": "Mystic Pop-up Bar, Pt. 2 (Original Television Soundtrack)",
+        "nativeDate": "2020-06-04",
+        "nativeArtists": [
+          "Yook Sungjae"
+        ],
+        "nativeAlbumId": "3gWyekqrsmcrt5Qtu86oHe",
+        "provider": "Spotify",
+        "title": "Mystic Pop-up Bar, Pt. 2 (Original Television Soundtrack)",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "7e8b356f4fb3a5d817c17998e78fc9af1964add42e5d87f0a1a1a757d77f1202",
+          "checkedAt": "2027-01-01T23:41:36.546123+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/00/d1/5400d1d9-c358-caf5-829d-d433ec945801/8720205027870.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1721098321",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/00/d1/5400d1d9-c358-caf5-829d-d433ec945801/8720205027870.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/1721098321",
+        "sourceAlbumId": "3gWyekqrsmcrt5Qtu86oHe",
+        "editionAssociation": {
+          "nativeDate": "2020-06-04",
+          "nativeArtists": [
+            "Yook Sungjae"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Love Resembles Memories",
+              "disc": 1,
+              "number": 1,
+              "id": "5J5dVFfhAVtIlNLk1EkqAM",
+              "artists": [
+                "Yook Sungjae"
+              ]
+            },
+            {
+              "title": "Love Resembles Memories - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "5mHu1hJtVwOthgFHbQqnIZ",
+              "artists": [
+                "Yook Sungjae"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e1ad6880b757d9d23e320",
       "catalogCount": 2,
@@ -671,12 +975,79 @@
       "typeSource": "https://music.apple.com/us/album/1745258417",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/b9/27/b3b927b0-b9c0-0971-fdc1-2dd3f4913a57/888272134032_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1745258417",
-        "w": 100,
-        "h": 100,
-        "title": "EXHIBITION : Look Closely"
+        "url": "https://i.scdn.co/image/ab67616d0000b273e07c967d390ef25776c13cf5",
+        "source": "https://open.spotify.com/album/5eXvNWA29n8vSvflqfDxOB",
+        "w": 640,
+        "h": 640,
+        "sha256": "823d68e4271eaa28f895e7774b97616ae15a2bb7fce84014e7f2081f78a37077",
+        "pixelSha256": "0aa49530bdd6eaef0ae4abf57b61aa003f0338b012eada642244cb1d301f689a",
+        "sourcePageSha256": "65302cf18f0bc6a1e27427389441d58f8d6ee73f6afc38d9920f025e017b4194",
+        "nativeTitle": "EXHIBITION : Look Closely",
+        "nativeDate": "2024-05-09",
+        "nativeArtists": [
+          "YOOK SUNGJAE"
+        ],
+        "nativeAlbumId": "5eXvNWA29n8vSvflqfDxOB",
+        "provider": "Spotify",
+        "title": "EXHIBITION : Look Closely",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "823d68e4271eaa28f895e7774b97616ae15a2bb7fce84014e7f2081f78a37077",
+          "checkedAt": "2027-01-01T23:41:16.631704+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/b9/27/b3b927b0-b9c0-0971-fdc1-2dd3f4913a57/888272134032_Cover.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1745258417",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/b9/27/b3b927b0-b9c0-0971-fdc1-2dd3f4913a57/888272134032_Cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/1745258417",
+        "sourceAlbumId": "5eXvNWA29n8vSvflqfDxOB",
+        "editionAssociation": {
+          "nativeDate": "2024-05-09",
+          "nativeArtists": [
+            "YOOK SUNGJAE"
+          ],
+          "nativeCount": 3,
+          "nativeTracks": [
+            {
+              "title": "BE SOMEBODY",
+              "disc": 1,
+              "number": 1,
+              "id": "4UibiUi3DvzFYI8EZO1NqC",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Without you",
+              "disc": 1,
+              "number": 2,
+              "id": "7DzjuMqXAUwPk3gXR1vioj",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "The Ghost",
+              "disc": 1,
+              "number": 3,
+              "id": "2cXclTASEcKCJNCn4GijzA",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e11f9671079c9d8849494",
       "catalogCount": 3,
@@ -725,12 +1096,70 @@
       "typeSource": "https://music.apple.com/us/album/1811498657",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/56/68/09566862-970b-a3e3-5618-71e68a3fbde3/888272153064.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1811498657",
-        "w": 100,
-        "h": 100,
-        "title": "LIE"
+        "url": "https://i.scdn.co/image/ab67616d0000b273ea5b336c89d75101b615328b",
+        "source": "https://open.spotify.com/album/2eYLpRHbySheFuIDyZyupu",
+        "w": 640,
+        "h": 640,
+        "sha256": "39f1ea65f5be33af59919c51295882f10017e643f98afdf1271794f6fbb82a54",
+        "pixelSha256": "a6d33a2cec828b24d0e7f7975cbf11e1ec9c0918a991dfe6a500eca12a8f170b",
+        "sourcePageSha256": "9b63646aaf4e5b6175f3e09c2b7fa1029a7325065e65e57576d49a72514e5f61",
+        "nativeTitle": "LIE",
+        "nativeDate": "2025-05-06",
+        "nativeArtists": [
+          "YOOK SUNGJAE"
+        ],
+        "nativeAlbumId": "2eYLpRHbySheFuIDyZyupu",
+        "provider": "Spotify",
+        "title": "LIE",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "39f1ea65f5be33af59919c51295882f10017e643f98afdf1271794f6fbb82a54",
+          "checkedAt": "2027-01-01T23:41:36.545976+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/56/68/09566862-970b-a3e3-5618-71e68a3fbde3/888272153064.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1811498657",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/56/68/09566862-970b-a3e3-5618-71e68a3fbde3/888272153064.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/1811498657",
+        "sourceAlbumId": "2eYLpRHbySheFuIDyZyupu",
+        "editionAssociation": {
+          "nativeDate": "2025-05-06",
+          "nativeArtists": [
+            "YOOK SUNGJAE"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "LIE",
+              "disc": 1,
+              "number": 1,
+              "id": "3Fjb8kEVJ6tOfm2uUFTEt7",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "LIE - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "1E0flS9CaMzHieaTyz3dBE",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "eb13652a606506681296c",
       "catalogCount": 2,
@@ -792,12 +1221,97 @@
       "typeSource": "https://music.apple.com/us/album/1821347384",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/21/27/d72127cb-bc1c-0209-91a6-820e5bab25b7/888272155327_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1821347384",
-        "w": 100,
-        "h": 100,
-        "title": "All About Blue"
+        "url": "https://i.scdn.co/image/ab67616d0000b273503bcb57d56be0ee95bff250",
+        "source": "https://open.spotify.com/album/68bPbXzJiC73kBZzXu9jmX",
+        "w": 640,
+        "h": 640,
+        "sha256": "9a22b08109e64a70feea58fd6a4258bf7b2d10a5b6e6752b5a41f76426bb04e1",
+        "pixelSha256": "59ec6c19db7f050a6f0ed2d2e30bd467ff4a85f940dc10cb8d78e103b671ad33",
+        "sourcePageSha256": "ebc1241e09e39b562d94e4629874dbb359d6a0988f1271ac929d52fb3c476bfa",
+        "nativeTitle": "All About Blue",
+        "nativeDate": "2025-06-19",
+        "nativeArtists": [
+          "YOOK SUNGJAE"
+        ],
+        "nativeAlbumId": "68bPbXzJiC73kBZzXu9jmX",
+        "provider": "Spotify",
+        "title": "All About Blue",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "9a22b08109e64a70feea58fd6a4258bf7b2d10a5b6e6752b5a41f76426bb04e1",
+          "checkedAt": "2027-01-01T23:41:16.631690+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/21/27/d72127cb-bc1c-0209-91a6-820e5bab25b7/888272155327_Cover.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1821347384",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/21/27/d72127cb-bc1c-0209-91a6-820e5bab25b7/888272155327_Cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/1821347384",
+        "sourceAlbumId": "68bPbXzJiC73kBZzXu9jmX",
+        "editionAssociation": {
+          "nativeDate": "2025-06-19",
+          "nativeArtists": [
+            "YOOK SUNGJAE"
+          ],
+          "nativeCount": 5,
+          "nativeTracks": [
+            {
+              "title": "at last",
+              "disc": 1,
+              "number": 1,
+              "id": "2U50ylcJ8KwDS1lZlb91wI",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "a millisecond",
+              "disc": 1,
+              "number": 2,
+              "id": "4TQjvorLE5aykBm9IZD8nw",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Movie",
+              "disc": 1,
+              "number": 3,
+              "id": "6DnVlBh1so8FhdimztPaO0",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Weightless",
+              "disc": 1,
+              "number": 4,
+              "id": "4Ugbup8Uv92U64rVZ54md5",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Break Away",
+              "disc": 1,
+              "number": 5,
+              "id": "0kziVJ7F35S7fg6n2S9r1g",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e0217ce9bcf414dba05ae",
       "catalogCount": 5,
@@ -843,12 +1357,79 @@
       "typeSource": "https://music.apple.com/us/album/1850922945",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/47/db/1747db6b-0a82-65aa-49dc-81d8df9bb6bf/4550713473258_cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1850922945",
-        "w": 100,
-        "h": 100,
-        "title": "One and Only Story"
+        "url": "https://i.scdn.co/image/ab67616d0000b2735c1092ac4fd452fdf80d8953",
+        "source": "https://open.spotify.com/album/7IohubD8i4GAV6gxVfOuCf",
+        "w": 640,
+        "h": 640,
+        "sha256": "3e8ac698bc85e731feda698cccafeff83b8ecb45be8ee6e03e2f3cac30717d7b",
+        "pixelSha256": "d5401a2b5979c404b374106564ac46853a14720d8f8678196a282dfd966c66c1",
+        "sourcePageSha256": "47cbefa235d5de740e50b77b705a61982f854a70fee8320fe1c396921024d7e0",
+        "nativeTitle": "One and Only Story",
+        "nativeDate": "2025-11-19",
+        "nativeArtists": [
+          "YOOK SUNGJAE"
+        ],
+        "nativeAlbumId": "7IohubD8i4GAV6gxVfOuCf",
+        "provider": "Spotify",
+        "title": "One and Only Story",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "3e8ac698bc85e731feda698cccafeff83b8ecb45be8ee6e03e2f3cac30717d7b",
+          "checkedAt": "2027-01-01T23:41:36.546184+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/47/db/1747db6b-0a82-65aa-49dc-81d8df9bb6bf/4550713473258_cover.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1850922945",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/47/db/1747db6b-0a82-65aa-49dc-81d8df9bb6bf/4550713473258_cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/1850922945",
+        "sourceAlbumId": "7IohubD8i4GAV6gxVfOuCf",
+        "editionAssociation": {
+          "nativeDate": "2025-11-19",
+          "nativeArtists": [
+            "YOOK SUNGJAE"
+          ],
+          "nativeCount": 3,
+          "nativeTracks": [
+            {
+              "title": "One and Only Story",
+              "disc": 1,
+              "number": 1,
+              "id": "0AeeT0lpwaWumWhTIlp93u",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Polaroid",
+              "disc": 1,
+              "number": 2,
+              "id": "1M5s9UrX3QC7GrTBtjVG3z",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Nostalgia",
+              "disc": 1,
+              "number": 3,
+              "id": "2poU1RQY0QZp3Nmf7qqHQA",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e6b357da280ce033868a3",
       "catalogCount": 3,
@@ -878,12 +1459,61 @@
       "typeSource": "https://music.apple.com/us/album/6844939317",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/fe/df/42fedf19-da2f-cd80-cf56-9f3caab01bb0/888272194746_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/6844939317",
-        "w": 100,
-        "h": 100,
-        "title": "Our Separate Ways"
+        "url": "https://i.scdn.co/image/ab67616d0000b273f6cfae782d8d2d97059372fb",
+        "source": "https://open.spotify.com/album/6SsvtHDtdcb3aUy6cM6Upi",
+        "w": 640,
+        "h": 640,
+        "sha256": "550967413cb51f0de415b87e03e12e45b8abb41889eefedc0eb3ff576a6b83e6",
+        "pixelSha256": "c01746cfca1366b65ab3b892997d28b5efd5ddcd542c2ccd98819322ff3bd19b",
+        "sourcePageSha256": "55368ca6e58d48f06fd89216b0acccdb5173d56e134f0b4da4ca7678e0d0d753",
+        "nativeTitle": "Our Separate Ways",
+        "nativeDate": "2026-12-13",
+        "nativeArtists": [
+          "YOOK SUNGJAE"
+        ],
+        "nativeAlbumId": "6SsvtHDtdcb3aUy6cM6Upi",
+        "provider": "Spotify",
+        "title": "Our Separate Ways",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "550967413cb51f0de415b87e03e12e45b8abb41889eefedc0eb3ff576a6b83e6",
+          "checkedAt": "2027-01-01T23:41:36.546220+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/fe/df/42fedf19-da2f-cd80-cf56-9f3caab01bb0/888272194746_Cover.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/6844939317",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/fe/df/42fedf19-da2f-cd80-cf56-9f3caab01bb0/888272194746_Cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/6844939317",
+        "sourceAlbumId": "6SsvtHDtdcb3aUy6cM6Upi",
+        "editionAssociation": {
+          "nativeDate": "2026-12-13",
+          "nativeArtists": [
+            "YOOK SUNGJAE"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Our Separate Ways",
+              "disc": 1,
+              "number": 1,
+              "id": "3tqmJUcvBqXHyhLWONbRa4",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "e24c4062ee5cc441dc5dc",
       "catalogCount": 1,
@@ -932,12 +1562,70 @@
       "typeSource": "https://music.apple.com/us/album/6845864384",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/9c/e8/c29ce8f2-e5a5-c087-37ea-4e19fcac7e41/888272194944.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/6845864384",
-        "w": 100,
-        "h": 100,
-        "title": "Nine to Six, Pt. 5 (Original Soundtrack)"
+        "url": "https://i.scdn.co/image/ab67616d0000b2734f2603c69a51d2c7a99e4491",
+        "source": "https://open.spotify.com/album/7lhEMqmW6WDi4p4wdHm9cg",
+        "w": 640,
+        "h": 640,
+        "sha256": "46a1b28b287a69a16aaab51680991e467a045688072e640502875168687357a9",
+        "pixelSha256": "68178ccef072f3a29286317931cb9499ad07d95bbd6d65b412a8ac6e42117a1c",
+        "sourcePageSha256": "0afd91b279a96015fc88d4f5f55b7f90026c1d179839317a012a94d7c0dd2a25",
+        "nativeTitle": "Nine to Six, Pt. 5 (Original Soundtrack)",
+        "nativeDate": "2026-12-17",
+        "nativeArtists": [
+          "YOOK SUNGJAE"
+        ],
+        "nativeAlbumId": "7lhEMqmW6WDi4p4wdHm9cg",
+        "provider": "Spotify",
+        "title": "Nine to Six, Pt. 5 (Original Soundtrack)",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "46a1b28b287a69a16aaab51680991e467a045688072e640502875168687357a9",
+          "checkedAt": "2027-01-01T23:41:36.546160+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/9c/e8/c29ce8f2-e5a5-c087-37ea-4e19fcac7e41/888272194944.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/6845864384",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/9c/e8/c29ce8f2-e5a5-c087-37ea-4e19fcac7e41/888272194944.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/6845864384",
+        "sourceAlbumId": "7lhEMqmW6WDi4p4wdHm9cg",
+        "editionAssociation": {
+          "nativeDate": "2026-12-17",
+          "nativeArtists": [
+            "YOOK SUNGJAE"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Maybe It′s Love (Nine to Six : Original Television Soundtrack)",
+              "disc": 1,
+              "number": 1,
+              "id": "4x3ywDKa3TEjECM2grOFoo",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Maybe It′s Love (Nine to Six : Original Television Soundtrack) (Instrumental)",
+              "disc": 1,
+              "number": 2,
+              "id": "5O834yOQJazs3eGk8SIfBY",
+              "artists": [
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "eb51e7f7a78b1dede2c8a",
       "catalogCount": 2,
@@ -1128,11 +1816,31 @@
       "typeSource": "https://music.apple.com/us/album/1246594059",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/3b/94/42/3b94421e-c473-7ce5-b555-527e0b2c5a8c/PART4_3000pixel.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/1246594059",
-        "w": 100,
-        "h": 100,
-        "title": "KBS2 드라마 쌈, 마이웨이 (Original Television Soundtrack), Pt. 4"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/3b/94/42/3b94421e-c473-7ce5-b555-527e0b2c5a8c/PART4_3000pixel.jpg/632x632bb.webp",
+        "w": 632,
+        "h": 632,
+        "title": "KBS2 Drama Fight For My Way (Original Television Soundtrack), Pt. 4 - Single",
+        "note": "Apple Music官方网站同一专辑ID、正式发行日期、完整目录曲数、原有曲目ID和顺序一致。仅采用官方页面实际声明的原封面最高srcset，非截图、不猜大图地址。",
+        "sha256": "ec728cf4582ee5aa331239f4cc42966fc5b13ab116055ce7cc424751e5e6ddf3",
+        "pixelSha256": "5c555734b75eaaf7075bf68fc815b0f582d9ebaccbefaf5056936ada20c4476e",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "ec728cf4582ee5aa331239f4cc42966fc5b13ab116055ce7cc424751e5e6ddf3",
+          "verdict": "clear",
+          "reason": "Textured hair, profile and graphic border sharp",
+          "checkedAt": "2026-12-30T16:48:56.940653+00:00"
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/3b/94/42/3b94421e-c473-7ce5-b555-527e0b2c5a8c/PART4_3000pixel.jpg/100x100bb.jpg"
+        ],
+        "reuseEditionEvidence": {
+          "path": "releases/member-btob-eunkwang.json",
+          "routeId": "ebef0896cb04f97aaf5b9",
+          "source": "https://music.apple.com/us/album/1246594059",
+          "imageSHA256": "ec728cf4582ee5aa331239f4cc42966fc5b13ab116055ce7cc424751e5e6ddf3",
+          "method": "same exact edition source, title, full catalog count/date and existing ordered track positions; verified prior cover"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/1246594059",
@@ -1205,13 +1913,72 @@
         "source": "https://music.apple.com/us/album/a-cube-for-season-blue-season-2-single/1000953366?uo=4"
       },
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/c3/76/3e/c3763e2e-01f4-e7f6-219d-594f93744b52/COVER-_DS.jpg/100x100bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/us/album/a-cube-for-season-blue-season-2-single/1000953366?uo=4",
+        "url": "https://i.scdn.co/image/ab67616d0000b2736d601c0e6b15a8ca13c2d83e",
+        "source": "https://open.spotify.com/album/6lC19kC5ieZHn8j9V1VXFR",
+        "w": 640,
+        "h": 640,
+        "sha256": "f7ef067f5b0fe1884a70f18d4253c7c1d6a85dc29f1b7fba01eba5d82eed8d61",
+        "pixelSha256": "eccb1e0291fdfcd56f832d3e0b55da7c3ddab27e6909ba4d800a56088a402694",
+        "sourcePageSha256": "1672a46d9db9860be7587e33a22762835210241a023fa9fa5493f7d138de13a3",
+        "nativeTitle": "'A CUBE' FOR SEASON # BLUE Season 2",
+        "nativeDate": "2015-06-02",
+        "nativeArtists": [
+          "Kim NamJoo"
+        ],
+        "nativeAlbumId": "6lC19kC5ieZHn8j9V1VXFR",
+        "provider": "Spotify",
         "title": "\"A Cube\" for Season # Blue Season 2 - Single",
-        "w": 100,
-        "h": 100,
-        "note": "原版封面缩略图已实际解码；使用来源引用，不复制未经许可图片至仓库。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "f7ef067f5b0fe1884a70f18d4253c7c1d6a85dc29f1b7fba01eba5d82eed8d61",
+          "checkedAt": "2027-01-01T23:41:16.631676+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/c3/76/3e/c3763e2e-01f4-e7f6-219d-594f93744b52/COVER-_DS.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/a-cube-for-season-blue-season-2-single/1000953366?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/c3/76/3e/c3763e2e-01f4-e7f6-219d-594f93744b52/COVER-_DS.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/a-cube-for-season-blue-season-2-single/1000953366?uo=4",
+        "sourceAlbumId": "6lC19kC5ieZHn8j9V1VXFR",
+        "editionAssociation": {
+          "nativeDate": "2015-06-02",
+          "nativeArtists": [
+            "Kim NamJoo"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Photograph",
+              "disc": 1,
+              "number": 1,
+              "id": "3A1hIxNPB5jOn5ZitFL9Dx",
+              "artists": [
+                "Kim NamJoo",
+                "YOOK SUNGJAE"
+              ]
+            },
+            {
+              "title": "Photograph (inst)",
+              "disc": 1,
+              "number": 2,
+              "id": "0Qo8qsCLOxm2CH3I6Mc6sa",
+              "artists": [
+                "Kim NamJoo",
+                "YOOK SUNGJAE"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "identitySource": "https://music.apple.com/us/album/a-cube-for-season-blue-season-2-single/1000953366?uo=4",
       "participationSource": "https://music.apple.com/us/album/a-cube-for-season-blue-season-2-single/1000953366?uo=4",

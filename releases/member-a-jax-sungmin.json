@@ -627,15 +627,63 @@
         }
       ],
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/0e/97/d60e9755-83a5-e25b-fe21-618f7da12009/8809784733638.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1542942454",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739b0869d4b3fd871bfcd3b192",
+        "source": "https://open.spotify.com/album/2vlgEMwtRM2BLPoeH8Ci4Z?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=4398425e-78de-4d46-8c09-d52b6ec229b3",
+        "w": 640,
+        "h": 640,
+        "sha256": "05f99ab253a310ed86e4f109de89ed66ea04b1f78bcf17dede6ab2f39b9de312",
+        "pixelSha256": "dea1622c9b386db3810a48cfc6f927b5caef3acf3cf0d595ad486a997b441a65",
+        "sourcePageSha256": "b63a27da26aca95a4fcb90ffdfd8005b97cfd70e773cc5c187acb6408622f330",
+        "nativeTitle": "Obsession",
+        "nativeDate": "2020-12-03",
+        "nativeArtists": [
+          "RYL"
+        ],
+        "nativeAlbumId": "2vlgEMwtRM2BLPoeH8Ci4Z",
+        "provider": "Spotify",
         "title": "Obsession",
-        "w": 600,
-        "h": 600,
-        "sha256": "6f86c203e12ea61045755642c1a416da1ef32ed4b72a3297e53d3fa96f507c33",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "05f99ab253a310ed86e4f109de89ed66ea04b1f78bcf17dede6ab2f39b9de312",
+          "checkedAt": "2027-01-01T23:34:44.471893+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/0e/97/d60e9755-83a5-e25b-fe21-618f7da12009/8809784733638.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/1542942454",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/0e/97/d60e9755-83a5-e25b-fe21-618f7da12009/8809784733638.jpg/600x600bb.jpg",
+          "sha256": "6f86c203e12ea61045755642c1a416da1ef32ed4b72a3297e53d3fa96f507c33",
+          "w": 600,
+          "h": 600
+        },
         "variantLabel": "Apple Music 正式数字版",
-        "note": "平台发行 ID、正式名称、发行日期 2020-12-03、曲数 1 一致；同一封面原资产，实际解码 600×600；无已知 Spotify 同版来源，作为缺图补位。"
+        "editionSource": "https://music.apple.com/us/album/1542942454",
+        "sourceAlbumId": "2vlgEMwtRM2BLPoeH8Ci4Z",
+        "editionAssociation": {
+          "nativeDate": "2020-12-03",
+          "nativeArtists": [
+            "RYL"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Obsession",
+              "disc": 1,
+              "number": 1,
+              "id": "14WT7doqFC9LYtCs5HVV6i",
+              "artists": [
+                "RYL"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     }
   ],

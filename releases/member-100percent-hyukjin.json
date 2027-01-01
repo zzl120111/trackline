@@ -26,13 +26,61 @@
       "editionNote": "FAVE1官网明确为100%前成员Hyuk Jin本人个人出道；TuneCore官方单曲1首。",
       "routeId": "e361519f090a3c4c7b3d7",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/47/70/ce477013-57ad-dd7c-4e0c-a370866ae971/4550754961349_cover.png/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/im-not-alone-single/1889551815?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "I'm Not Alone - Single",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "url": "https://i.scdn.co/image/ab67616d0000b273c4d3f768d04de604ac75bb8f",
+        "source": "https://open.spotify.com/album/2rSDGmolQTxdoQgmBHBx6K?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=746d7722-ce4d-459b-bd53-75e943275b72",
+        "w": 640,
+        "h": 640,
+        "sha256": "f623b68db7ee1b64e708adaba92580036f43858120ef5103df20a13fee9df230",
+        "pixelSha256": "0c82b1f7517124ad5fa627924c277d5aca91b71b69f8c4902d78a8ad89e974b7",
+        "sourcePageSha256": "87168dfa46c3244fd30dc48ddaeeb75cf82056742ce25e3126684a14b4a4253b",
+        "nativeTitle": "I'm not alone",
+        "nativeDate": "2026-04-01",
+        "nativeArtists": [
+          "Hyuk Jin"
+        ],
+        "nativeAlbumId": "2rSDGmolQTxdoQgmBHBx6K",
+        "provider": "Spotify",
+        "title": "I'm not alone",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "f623b68db7ee1b64e708adaba92580036f43858120ef5103df20a13fee9df230",
+          "checkedAt": "2027-01-01T23:24:58.801555+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/47/70/ce477013-57ad-dd7c-4e0c-a370866ae971/4550754961349_cover.png/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/im-not-alone-single/1889551815?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/47/70/ce477013-57ad-dd7c-4e0c-a370866ae971/4550754961349_cover.png/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/im-not-alone-single/1889551815?uo=4",
+        "sourceAlbumId": "2rSDGmolQTxdoQgmBHBx6K",
+        "editionAssociation": {
+          "nativeDate": "2026-04-01",
+          "nativeArtists": [
+            "Hyuk Jin"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "I'm not alone",
+              "disc": 1,
+              "number": 1,
+              "id": "0MTG4xajtfCuMFJwiBeB9C",
+              "artists": [
+                "Hyuk Jin"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     },
     {
@@ -56,7 +104,28 @@
       ],
       "additionalSource": "https://www.tunecore.co.jp/artists?id=879569",
       "editionNote": "TuneCore发行方直接列1曲及不同词作者，官方发行日2026-11-07；韩文发行名由官方英语标题显示，语言待进一步核实，Apple US相近版次标题重复，不据此合并。",
-      "routeId": "eaa54fd88f211be5b6b65"
+      "routeId": "eaa54fd88f211be5b6b65",
+      "cover": {
+        "url": "https://www.tunecore.co.jp/s3pna/tcj-image-production/u30745/r2041679/itd2041679.jpg",
+        "w": 800,
+        "h": 800,
+        "sha256": "220ba05d74aa7698388b51a492807289e0ffe484ced69f018e191e231d932797",
+        "pixelSha256": "cc8d9c8852afefe3a9c6761dc6b8af3e56c79ae433768b7a31b432b86e8dafef",
+        "source": "https://linkco.re/3Xsf0zY8?lang=ja",
+        "sourcePageSha256": "255bd894e002b2765252dcbdde937f98be7b254d08a126bb2a826dd5b2ce89dc",
+        "nativeTitle": "You and I, Today. by Hyuk Jin | TuneCore Japan",
+        "title": "You and I, Today.",
+        "provider": "TuneCore Japan",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "220ba05d74aa7698388b51a492807289e0ffe484ced69f018e191e231d932797",
+          "checkedAt": "2027-01-01T22:47:13.015066+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "strictHd": true
+      }
     },
     {
       "title": "特別だから",
@@ -79,7 +148,28 @@
       ],
       "additionalSource": "https://www.tunecore.co.jp/artists?id=879569",
       "editionNote": "TuneCore发行方直接列1曲及不同词作者，官方发行日2026-11-07；日本发行标题，Apple US相近版次标题重复，不据此合并。",
-      "routeId": "e503e87dfab77823040a5"
+      "routeId": "e503e87dfab77823040a5",
+      "cover": {
+        "url": "https://www.tunecore.co.jp/s3pna/tcj-image-production/u30745/r2041715/itd2041715.jpg",
+        "w": 800,
+        "h": 800,
+        "sha256": "cb9e95e5473a85fb732f176c8077829a8718f09156c1c564cca4f8eadc9a1ee1",
+        "pixelSha256": "064e75ac92e70c3cd234e2d3f2ed277467f572fb39c1a31289456c7c0cb57f8c",
+        "source": "https://linkco.re/xF42Hxpx?lang=ja",
+        "sourcePageSha256": "094fee8f42846ce23969809f185fd69f515b5d319fa9435a1cab0ee6942241b3",
+        "nativeTitle": "特別だから by Hyuk Jin | TuneCore Japan",
+        "title": "特別だから",
+        "provider": "TuneCore Japan",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "cb9e95e5473a85fb732f176c8077829a8718f09156c1c564cca4f8eadc9a1ee1",
+          "checkedAt": "2027-01-01T22:47:13.015035+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "strictHd": true
+      }
     }
   ],
   "routeHistory": []

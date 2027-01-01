@@ -950,13 +950,61 @@
         }
       ],
       "cover": {
-        "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273aa2255c69b83438f39701841",
+        "url": "https://i.scdn.co/image/ab67616d0000b273aa2255c69b83438f39701841",
         "source": "https://open.spotify.com/album/0wZwkLcWOwotzErerMIe6V",
-        "title": "A Bird Flutters Away",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "sha256": "cb681f5adf3211cea860d9b623d41ff35632aae2cc7f93ebb1c2a40af36bf41d",
+        "pixelSha256": "0bda68420854f857984035f7f4c06199ea6f3b8f28cf2cd1aa0b190804c0799e",
+        "sourcePageSha256": "e14ccaceddd8b7a20c9e200cbc6acbccd6f54f5e0272e187fd98de83afc43cc0",
+        "nativeTitle": "A Bird Flutters Away",
+        "nativeDate": "2019-02-20",
+        "nativeArtists": [
+          "Kim Bo Hyung"
+        ],
+        "nativeAlbumId": "0wZwkLcWOwotzErerMIe6V",
+        "provider": "Spotify",
+        "title": "A Bird Flutters Away",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "cb681f5adf3211cea860d9b623d41ff35632aae2cc7f93ebb1c2a40af36bf41d",
+          "checkedAt": "2027-01-01T22:53:50.974561+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273aa2255c69b83438f39701841"
+        ],
+        "previousCoverSource": {
+          "provider": "Spotify",
+          "source": "https://open.spotify.com/album/0wZwkLcWOwotzErerMIe6V",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273aa2255c69b83438f39701841",
+          "w": 640,
+          "h": 640
+        },
+        "editionSource": "https://open.spotify.com/album/0wZwkLcWOwotzErerMIe6V",
+        "sourceAlbumId": "0wZwkLcWOwotzErerMIe6V",
+        "editionAssociation": {
+          "nativeDate": "2019-02-20",
+          "nativeArtists": [
+            "Kim Bo Hyung"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Howl Howl",
+              "disc": 1,
+              "number": 1,
+              "id": "5qGFBfM5go7ta2FMUzO0NI",
+              "artists": [
+                "Kim Bo Hyung"
+              ]
+            }
+          ],
+          "method": "direct source/cover album ID already associated with exact edition"
+        },
+        "strictHd": false
       }
     },
     {
@@ -1831,21 +1879,83 @@
       "identitySource": "https://music.bugs.co.kr/album/20052011",
       "editionNote": "Spotify READY 3/3；JTBC官网逐名明确两位Seunghee身份，Bugs逐曲发行文案确认实际演唱及原作品。",
       "cover": {
-        "provider": "Spotify",
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d68a82ba9fb5987b390d6e1e",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d68a82ba9fb5987b390d6e1e",
         "source": "https://open.spotify.com/album/28VGFUcY0HOZKWqEu3PAlc",
+        "w": 640,
+        "h": 640,
+        "sha256": "3a2b7ac52120d4a986c09633b3888e116621084deb95bce86a9777dab4d01767",
+        "pixelSha256": "8dbfb611ac4e89188006a7bb7b5a07ff2b06f5f24ea8e3ea5de0b5fcb154add7",
+        "sourcePageSha256": "5036dca8e635b7767816b4b7fd500a5e41e73c02889cb69b194c4882d35ac554",
+        "nativeTitle": "아이돌보컬리그-걸스피릿 EPISODE 06",
+        "nativeDate": "2016-08-24",
+        "nativeArtists": [
+          "Various Artists"
+        ],
+        "nativeAlbumId": "28VGFUcY0HOZKWqEu3PAlc",
+        "provider": "Spotify",
         "title": "아이돌보컬리그-걸스피릿 EPISODE 06",
-        "w": 300,
-        "h": 300,
-        "method": "Spotify官方oEmbed原始缩略图URL，已解码；未证更大图时保留，引用。",
-        "sha256": "d8c8f5b229b5bf92c08bd614f81e9c29f7a484efbdf709d9b2f74442b636a977",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unknown",
-          "reason": "仅核官方300px oEmbed缩略图；原版大图未证，不计真实清晰。",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "3a2b7ac52120d4a986c09633b3888e116621084deb95bce86a9777dab4d01767",
+          "checkedAt": "2027-01-01T22:53:50.974576+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d68a82ba9fb5987b390d6e1e"
+        ],
+        "previousCoverSource": {
+          "provider": "Spotify",
+          "source": "https://open.spotify.com/album/28VGFUcY0HOZKWqEu3PAlc",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d68a82ba9fb5987b390d6e1e",
           "sha256": "d8c8f5b229b5bf92c08bd614f81e9c29f7a484efbdf709d9b2f74442b636a977",
-          "checkedAt": "2026-12-29"
-        }
+          "w": 300,
+          "h": 300
+        },
+        "editionSource": "https://open.spotify.com/album/28VGFUcY0HOZKWqEu3PAlc",
+        "sourceAlbumId": "28VGFUcY0HOZKWqEu3PAlc",
+        "editionAssociation": {
+          "nativeDate": "2016-08-24",
+          "nativeArtists": [
+            "Various Artists"
+          ],
+          "nativeCount": 3,
+          "nativeTracks": [
+            {
+              "title": "24시간이 모자라 + NoNoNo",
+              "disc": 1,
+              "number": 1,
+              "id": "3bOlY2FlQXfeOSrXDVU4U0",
+              "artists": [
+                "Sojung",
+                "승희"
+              ]
+            },
+            {
+              "title": "Twinkle + Something",
+              "disc": 1,
+              "number": 2,
+              "id": "2kwkkyTA7zvRXGF07QysW4",
+              "artists": [
+                "Jung Yu Ji",
+                "Kei"
+              ]
+            },
+            {
+              "title": "엄마",
+              "disc": 1,
+              "number": 3,
+              "id": "4qWfknLT9TdQF6terr9FIC",
+              "artists": [
+                "Kim Bo Hyung",
+                "SeungHee"
+              ]
+            }
+          ],
+          "method": "direct source/cover album ID already associated with exact edition"
+        },
+        "strictHd": true
       }
     }
   ],

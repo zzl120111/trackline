@@ -116,18 +116,91 @@
         "w": 640,
         "h": 640,
         "title": "INCENSE",
-        "note": "精确Spotify发行ID对应的官方原图，实际解码，标题一致。浏览器展示引用。",
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
         "sha256": "17cb911bd6d3e84548321bc99ae808382e77f771882ad7594a7c6b404f897dde",
         "pixelSha256": "9af781d521cdecfd35fe1f31774d6ac8656f43e5d51269c6e8e1f581e6a153cb",
-        "strictHd": false,
+        "strictHd": true,
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
           "sha256": "17cb911bd6d3e84548321bc99ae808382e77f771882ad7594a7c6b404f897dde",
-          "checkedAt": "2026-12-29"
+          "checkedAt": "2027-01-01T22:54:10.574602+08:00"
         },
-        "qualityExcluded": true
+        "qualityExcluded": true,
+        "sourcePageSha256": "56fb4c0111b4bf375b243bfa6db87d22f1efd840773fd11378225f8e8a308a41",
+        "nativeTitle": "INCENSE",
+        "nativeDate": "2023-01-04",
+        "nativeArtists": [
+          "MOONBIN&SANHA(ASTRO)"
+        ],
+        "nativeAlbumId": "7xKTS5lUeMzF5pyhVj505Z",
+        "editionSource": "https://open.spotify.com/album/7xKTS5lUeMzF5pyhVj505Z",
+        "sourceAlbumId": "7xKTS5lUeMzF5pyhVj505Z",
+        "editionAssociation": {
+          "nativeDate": "2023-01-04",
+          "nativeArtists": [
+            "MOONBIN&SANHA(ASTRO)"
+          ],
+          "nativeCount": 6,
+          "nativeTracks": [
+            {
+              "title": "Perfumer",
+              "disc": 1,
+              "number": 1,
+              "id": "3NRna4qyRQRcOoujt1q4bR",
+              "artists": [
+                "MOONBIN&SANHA(ASTRO)"
+              ]
+            },
+            {
+              "title": "Madness",
+              "disc": 1,
+              "number": 2,
+              "id": "7n21DchMhEHga46iMecQHW",
+              "artists": [
+                "MOONBIN&SANHA(ASTRO)"
+              ]
+            },
+            {
+              "title": "Desire",
+              "disc": 1,
+              "number": 3,
+              "id": "7u1HEeHxPgY9DSnXmhCe9U",
+              "artists": [
+                "MOON BIN (ASTRO)"
+              ]
+            },
+            {
+              "title": "Wish",
+              "disc": 1,
+              "number": 4,
+              "id": "2CcgbTKExUv9sfzkkGh5QO",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "Chup Chup",
+              "disc": 1,
+              "number": 5,
+              "id": "37tdPvMCDhUJHkunyln3DN",
+              "artists": [
+                "MOONBIN&SANHA(ASTRO)"
+              ]
+            },
+            {
+              "title": "Your day",
+              "disc": 1,
+              "number": 6,
+              "id": "4O1NX7or8t3i0BqCpny8hb",
+              "artists": [
+                "MOONBIN&SANHA(ASTRO)"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        }
       },
       "fullEditionLink": {
         "artist": "source-edition-21acbc095c7e07",
@@ -203,12 +276,106 @@
         "source": "https://music.apple.com/us/album/dusk-ep/1759932346?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/65/df/4e65df0e-557f-0aba-13f4-41c28969d19d/cover_KM0020210_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/dusk-ep/1759932346?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "DUSK"
+        "url": "https://i.scdn.co/image/ab67616d0000b27312773dfb6007deef3605a82e",
+        "source": "https://open.spotify.com/album/2jbCByI5iMiDkkuTqq9RzF",
+        "w": 640,
+        "h": 640,
+        "sha256": "0108c562ae2969a2b4bfe1336bdb13e7f1cd624f0deed5aad386be98b66bf8e3",
+        "pixelSha256": "0d2537371b5795cd1f2e75593ce527b1cc7aa9b4c60538877fe4bb044231500c",
+        "sourcePageSha256": "34728dd1dedd594e2993159e99f08965cda32eb41961f764e489c2dc544d9e70",
+        "nativeTitle": "DUSK",
+        "nativeDate": "2024-08-06",
+        "nativeArtists": [
+          "YOON SAN-HA"
+        ],
+        "nativeAlbumId": "2jbCByI5iMiDkkuTqq9RzF",
+        "provider": "Spotify",
+        "title": "DUSK",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "0108c562ae2969a2b4bfe1336bdb13e7f1cd624f0deed5aad386be98b66bf8e3",
+          "checkedAt": "2027-01-01T23:16:49.358971+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/65/df/4e65df0e-557f-0aba-13f4-41c28969d19d/cover_KM0020210_1.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/dusk-ep/1759932346?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/65/df/4e65df0e-557f-0aba-13f4-41c28969d19d/cover_KM0020210_1.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/dusk-ep/1759932346?uo=4",
+        "sourceAlbumId": "2jbCByI5iMiDkkuTqq9RzF",
+        "editionAssociation": {
+          "nativeDate": "2024-08-06",
+          "nativeArtists": [
+            "YOON SAN-HA"
+          ],
+          "nativeCount": 6,
+          "nativeTracks": [
+            {
+              "title": "Yeowoobyul",
+              "disc": 1,
+              "number": 1,
+              "id": "7m4oeNou77dkeFvkjlwaQ0",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "Losing My Mind",
+              "disc": 1,
+              "number": 2,
+              "id": "6YkOH5FNzp3BmKQ0Xx7wEs",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "BITTERSWEET MISTAKE",
+              "disc": 1,
+              "number": 3,
+              "id": "6UKljEFJ6aqtBe29cd2ZA8",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "Dive",
+              "disc": 1,
+              "number": 4,
+              "id": "61zU5KDGPC3OIYOwJJvbbC",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "BLEEDING",
+              "disc": 1,
+              "number": 5,
+              "id": "0aE89s9Qy6JduOuVaURsdP",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "Rain Down On Me",
+              "disc": 1,
+              "number": 6,
+              "id": "62qqgw1Fa9TIlY6R3aORht",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       },
       "routeId": "ed0922fecb0910700e3cb"
     },
@@ -270,12 +437,97 @@
         "source": "https://music.apple.com/us/album/chameleon-ep/1825538824?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/b1/68/65b168ad-3b90-a9d8-f72e-b20e515853d9/cover_KM0023179_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/chameleon-ep/1825538824?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "CHAMELEON"
+        "url": "https://i.scdn.co/image/ab67616d0000b27396bae8eff9e0ce895d1f8c92",
+        "source": "https://open.spotify.com/album/61lFO56ewu4yjeGKc8UnA5",
+        "w": 640,
+        "h": 640,
+        "sha256": "19768394e3d368d08784705bb74f69fa964cb8210075bd6cc4389c2da740fa6d",
+        "pixelSha256": "953397d32d27b5ae2924bf299bbb168dfe2fb469c9362e94f1430c5ca88f40b4",
+        "sourcePageSha256": "0d3edcca255b8afdaa191455341f6d019b016b101222ff57ce9807d894e4acaf",
+        "nativeTitle": "CHAMELEON",
+        "nativeDate": "2025-07-15",
+        "nativeArtists": [
+          "YOON SAN-HA"
+        ],
+        "nativeAlbumId": "61lFO56ewu4yjeGKc8UnA5",
+        "provider": "Spotify",
+        "title": "CHAMELEON",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "19768394e3d368d08784705bb74f69fa964cb8210075bd6cc4389c2da740fa6d",
+          "checkedAt": "2027-01-01T23:16:49.358888+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/b1/68/65b168ad-3b90-a9d8-f72e-b20e515853d9/cover_KM0023179_1.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/chameleon-ep/1825538824?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/b1/68/65b168ad-3b90-a9d8-f72e-b20e515853d9/cover_KM0023179_1.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/chameleon-ep/1825538824?uo=4",
+        "sourceAlbumId": "61lFO56ewu4yjeGKc8UnA5",
+        "editionAssociation": {
+          "nativeDate": "2025-07-15",
+          "nativeArtists": [
+            "YOON SAN-HA"
+          ],
+          "nativeCount": 5,
+          "nativeTracks": [
+            {
+              "title": "AURA",
+              "disc": 1,
+              "number": 1,
+              "id": "68hmcVP9PzhdpCsmPAUpsf",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "Bad Mosquito",
+              "disc": 1,
+              "number": 2,
+              "id": "7gDEFqKmLqCccHEZw9GRRY",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "EXTRA VIRGIN",
+              "disc": 1,
+              "number": 3,
+              "id": "6jl087OUMBa74HMWRNcCtK",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "6PM (Nobody's Business)",
+              "disc": 1,
+              "number": 4,
+              "id": "5ZmWZ4jhMsPIEM3btScfD1",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "Love you like fools",
+              "disc": 1,
+              "number": 5,
+              "id": "2ZV3IpmuSujOXa9RwsGHbO",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "ef74201e7256bcf59b457"
     },
@@ -324,12 +576,72 @@
         "source": "https://music.apple.com/us/album/my-girlfriend-is-the-man-original-soundtrack-part-2-single/1829622799?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/f7/b4/7cf7b40c-50fe-2798-fce2-299cf9240aa2/191953462547.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/my-girlfriend-is-the-man-original-soundtrack-part-2-single/1829622799?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "My Girlfriend is the Man (Original Soundtrack) Part.2"
+        "url": "https://i.scdn.co/image/ab67616d0000b273236d50f9c29b97b6e778f1f4",
+        "source": "https://open.spotify.com/album/00kngcDnCkg25qjOUNUJ7L",
+        "w": 640,
+        "h": 640,
+        "sha256": "cb24cae425e4acd710b054b113b85e3609a1034851947dea89d79671e8cdc601",
+        "pixelSha256": "35079d66de6d8bc99099ec997b88249448f7e8f9d294ae72da4092815f0c055f",
+        "sourcePageSha256": "16ac6ad886c212d9f2bf56e2b744ac6b62458a72fa3e47f63f461f90c4cbdaca",
+        "nativeTitle": "My Girlfriend is the Man (Original Soundtrack) Part.2",
+        "nativeDate": "2025-07-31",
+        "nativeArtists": [
+          "YOON SAN-HA"
+        ],
+        "nativeAlbumId": "00kngcDnCkg25qjOUNUJ7L",
+        "provider": "Spotify",
+        "title": "My Girlfriend is the Man (Original Soundtrack) Part.2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "cb24cae425e4acd710b054b113b85e3609a1034851947dea89d79671e8cdc601",
+          "checkedAt": "2027-01-01T23:16:49.359000+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/f7/b4/7cf7b40c-50fe-2798-fce2-299cf9240aa2/191953462547.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/my-girlfriend-is-the-man-original-soundtrack-part-2-single/1829622799?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/f7/b4/7cf7b40c-50fe-2798-fce2-299cf9240aa2/191953462547.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/my-girlfriend-is-the-man-original-soundtrack-part-2-single/1829622799?uo=4",
+        "sourceAlbumId": "00kngcDnCkg25qjOUNUJ7L",
+        "editionAssociation": {
+          "nativeDate": "2025-07-31",
+          "nativeArtists": [
+            "YOON SAN-HA"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Lovey Dovey",
+              "disc": 1,
+              "number": 1,
+              "id": "0sDbmJillp1rvmiROBeFtW",
+              "artists": [
+                "YOON SAN-HA",
+                "ARIN"
+              ]
+            },
+            {
+              "title": "Lovey Dovey - Inst.",
+              "disc": 1,
+              "number": 2,
+              "id": "14p2Vh3kuHx3MBMdVBW8ZW",
+              "artists": [
+                "YOON SAN-HA",
+                "ARIN"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e693245598665912c70d9"
     },
@@ -391,12 +703,97 @@
         "source": "https://music.apple.com/us/album/no-reason-ep/1895916969?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/97/51/b497514d-06aa-91c0-6ccb-138b19f40d49/cover_KM0024597_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/no-reason-ep/1895916969?uo=4",
-        "w": 100,
-        "h": 100,
-        "title": "NO REASON"
+        "url": "https://i.scdn.co/image/ab67616d0000b27310d085f32564a42e05c8463f",
+        "source": "https://open.spotify.com/album/4dTfr7yYcXjLZQEhUsYwiM",
+        "w": 640,
+        "h": 640,
+        "sha256": "dffcf275460cc303f74db5cc3d4224d869f697819a69c620fc491c518098ccc1",
+        "pixelSha256": "b3204a95a17c1aa485fe9ebbee98299851933d4a5c849f05499b99caf4fae218",
+        "sourcePageSha256": "efe293960997ef0bc067ff5cff14ed10ec9c366bc5f340f096f7d73697f60972",
+        "nativeTitle": "NO REASON",
+        "nativeDate": "2026-05-20",
+        "nativeArtists": [
+          "YOON SAN-HA"
+        ],
+        "nativeAlbumId": "4dTfr7yYcXjLZQEhUsYwiM",
+        "provider": "Spotify",
+        "title": "NO REASON",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "dffcf275460cc303f74db5cc3d4224d869f697819a69c620fc491c518098ccc1",
+          "checkedAt": "2027-01-01T23:16:49.359022+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/97/51/b497514d-06aa-91c0-6ccb-138b19f40d49/cover_KM0024597_1.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/no-reason-ep/1895916969?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/97/51/b497514d-06aa-91c0-6ccb-138b19f40d49/cover_KM0024597_1.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/no-reason-ep/1895916969?uo=4",
+        "sourceAlbumId": "4dTfr7yYcXjLZQEhUsYwiM",
+        "editionAssociation": {
+          "nativeDate": "2026-05-20",
+          "nativeArtists": [
+            "YOON SAN-HA"
+          ],
+          "nativeCount": 5,
+          "nativeTracks": [
+            {
+              "title": "NO REASON",
+              "disc": 1,
+              "number": 1,
+              "id": "3FcXgVRN31xlSaO5WG3O9f",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "IDK ME",
+              "disc": 1,
+              "number": 2,
+              "id": "5uBE6QvvlMRiM0v74T4gEH",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "If We",
+              "disc": 1,
+              "number": 3,
+              "id": "6mWpAo9SZpv8ZwjqQqgi4n",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "+1",
+              "disc": 1,
+              "number": 4,
+              "id": "7DHRdODRFC5JsfeDzGE1iy",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            },
+            {
+              "title": "demo",
+              "disc": 1,
+              "number": 5,
+              "id": "1k17a4gWfJmFvftSW36voI",
+              "artists": [
+                "YOON SAN-HA"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e15bf08c50b237708b92d"
     },

@@ -27,24 +27,71 @@
         "source": "https://music.apple.com/us/album/somehow-family-pt-12-original-soundtrack-single/1829345822?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/e0/4f/ebe04fb9-81f1-8111-764f-30daf6a1b49b/191953122656.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/somehow-family-pt-12-original-soundtrack-single/1829345822?uo=4",
-        "w": 600,
-        "h": 600,
+        "url": "https://i.scdn.co/image/ab67616d0000b273db702b36d5898e3c679d0693",
+        "source": "https://open.spotify.com/album/20cbxlWceBbG0SIzf4nZ34",
+        "w": 640,
+        "h": 640,
+        "sha256": "558fd210f6985283d1e7ec5d18df2697800e78df80d23ed60fe50adaa40f829b",
+        "pixelSha256": "dca5add3b93901ecf6b61a50b2dce92099a6c0d815a29934291922cfa664ea20",
+        "sourcePageSha256": "e14b8b62260997834072715fd83a17291688bfccdd714d517b83789abfa7ab28",
+        "nativeTitle": "Somehow Family, Pt.12 (Original Soundtrack)",
+        "nativeDate": "2021-05-01",
+        "nativeArtists": [
+          "VAV"
+        ],
+        "nativeAlbumId": "20cbxlWceBbG0SIzf4nZ34",
+        "provider": "Spotify",
         "title": "Somehow Family, Pt.12 (Original Soundtrack)",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。",
-        "sha256": "91ee54ebd6e01bcd1f4cf068f976cef903b212ef4a893b8b1723a774be93a39e",
-        "pixelSha256": "6fe364789a05f5aabfd685a949bdf291e1acd52fb83b74bebbb502bca65ad64d",
-        "strictHd": false,
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
-          "sha256": "91ee54ebd6e01bcd1f4cf068f976cef903b212ef4a893b8b1723a774be93a39e",
-          "checkedAt": "2026-12-29"
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "558fd210f6985283d1e7ec5d18df2697800e78df80d23ed60fe50adaa40f829b",
+          "checkedAt": "2027-01-01T23:06:09.494026+08:00"
         },
-        "qualityExcluded": true
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/e0/4f/ebe04fb9-81f1-8111-764f-30daf6a1b49b/191953122656.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/somehow-family-pt-12-original-soundtrack-single/1829345822?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/e0/4f/ebe04fb9-81f1-8111-764f-30daf6a1b49b/191953122656.jpg/600x600bb.jpg",
+          "sha256": "91ee54ebd6e01bcd1f4cf068f976cef903b212ef4a893b8b1723a774be93a39e",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/somehow-family-pt-12-original-soundtrack-single/1829345822?uo=4",
+        "sourceAlbumId": "20cbxlWceBbG0SIzf4nZ34",
+        "editionAssociation": {
+          "nativeDate": "2021-05-01",
+          "nativeArtists": [
+            "VAV"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "Night",
+              "disc": 1,
+              "number": 1,
+              "id": "0CSzHI5jILjnRSJ0SrTvjJ",
+              "artists": [
+                "VAV"
+              ]
+            },
+            {
+              "title": "Night - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "0ZBpycFmBUM08N6Qa6F0MB",
+              "artists": [
+                "VAV"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/somehow-family-pt-12-original-soundtrack-single/1829345822?uo=4",

@@ -26,24 +26,64 @@
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/bittersweet-feat-leehi-single/1568808261?uo=4",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/43/f1/3e/43f13eb9-c323-ca37-b43b-549f5d1e4a64/192641603914_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/bittersweet-feat-leehi-single/1568808261?uo=4",
-        "w": 600,
-        "h": 600,
+        "url": "https://i.scdn.co/image/ab67616d0000b2734a40f1624faabce03d3eabbb",
+        "source": "https://open.spotify.com/album/6qVk855QPCh57noNeeHMXQ",
+        "w": 640,
+        "h": 640,
+        "sha256": "4b4d1e789d148eba9546355730a7f8e5867f08b14029f16bd4f81ba0e1c14039",
+        "pixelSha256": "b3020f54ac185bbc5bcb7668d117f571768fb1622ab704f73cbfb1216cc71362",
+        "sourcePageSha256": "049343823374a22c928227fa36276ad4ac8b81ac0c9fdf1abafd9d0e3dcf6cb5",
+        "nativeTitle": "Bittersweet (feat. LeeHi)",
+        "nativeDate": "2021-05-28",
+        "nativeArtists": [
+          "WONWOO"
+        ],
+        "nativeAlbumId": "6qVk855QPCh57noNeeHMXQ",
+        "provider": "Spotify",
         "title": "Bittersweet (feat. LeeHi)",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
-        "sha256": "50776f7d1533040a219d3fb3805cd8ac2a3b1e64b596b518e2192d0becdcf1e9",
-        "pixelSha256": "694be5ac50eb59b0744544a8b210373e6ffe4521d61b3d0f1081f235e8695181",
-        "strictHd": false,
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "人物发丝及衣料细节软化",
-          "sha256": "50776f7d1533040a219d3fb3805cd8ac2a3b1e64b596b518e2192d0becdcf1e9",
-          "checkedAt": "2026-12-29"
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "4b4d1e789d148eba9546355730a7f8e5867f08b14029f16bd4f81ba0e1c14039",
+          "checkedAt": "2027-01-01T23:06:09.482205+08:00"
         },
-        "qualityExcluded": true
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/43/f1/3e/43f13eb9-c323-ca37-b43b-549f5d1e4a64/192641603914_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/bittersweet-feat-leehi-single/1568808261?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/43/f1/3e/43f13eb9-c323-ca37-b43b-549f5d1e4a64/192641603914_Cover.jpg/600x600bb.jpg",
+          "sha256": "50776f7d1533040a219d3fb3805cd8ac2a3b1e64b596b518e2192d0becdcf1e9",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/bittersweet-feat-leehi-single/1568808261",
+        "sourceAlbumId": "6qVk855QPCh57noNeeHMXQ",
+        "editionAssociation": {
+          "nativeDate": "2021-05-28",
+          "nativeArtists": [
+            "WONWOO"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Bittersweet (feat. LeeHi)",
+              "disc": 1,
+              "number": 1,
+              "id": "347PJwH4XqRbeaKaIW9sX3",
+              "artists": [
+                "WONWOO",
+                "MINGYU",
+                "LEEHI"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     },
     {
@@ -186,6 +226,29 @@
         "title": "HAPPY BURSTDAY",
         "catalogCount": 16,
         "source": "https://music.bugs.co.kr/album/4120399"
+      },
+      "cover": {
+        "url": "https://s3-ap-northeast-1.amazonaws.com/pf-web/fanclubs/15/posts/99639/prbh89v7fh.jpg",
+        "w": 2000,
+        "h": 2000,
+        "sha256": "4063fb5933abc6182715e1c0c54b1c1a9955872c806671ecbcb239430afe4df5",
+        "pixelSha256": "548f6339b6b24bf965eb7dcccd914c1448c0d4bbd4991dc1e0e8b40bac99547b",
+        "source": "https://www.seventeen-17.jp/posts/discography/incaiv",
+        "sourcePageSha256": "6096595571b32c1f9ff2037479cb39ef4c48ee1398858b228987c2b9d1459237",
+        "nativeTitle": "SEVENTEEN 5th Album HAPPY BURSTDAY",
+        "title": "HAPPY BURSTDAY",
+        "provider": "PLEDIS Japan official",
+        "variantLabel": "韩国首发16曲官方发行图",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "4063fb5933abc6182715e1c0c54b1c1a9955872c806671ecbcb239430afe4df5",
+          "checkedAt": "2027-01-01T23:13:39.430397+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://music.bugs.co.kr/album/4120399",
+        "strictHd": true
       }
     },
     {
@@ -211,13 +274,61 @@
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/gogae-single/1825530195?uo=4",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/aa/9f/1aaa9f28-3c9b-d39b-1b5c-02511f3c8501/198704603174_Cover.jpg/600x600bb.jpg",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ec1fe128f2c253f39e21543e",
+        "source": "https://open.spotify.com/album/0JcYest2TlXqNMDVOgFs8u?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=d4b7c7ba-0ec2-4813-a33e-6ce8861d78b5",
+        "w": 640,
+        "h": 640,
+        "sha256": "dfbd7ad0a8e57e748237369c857b0d930d2ac2487d2fb0bffb2570cb61083bf2",
+        "pixelSha256": "56bb42d74235b3793f98f120dcf32cfa698045d03b566f71b253366930d2f08a",
+        "sourcePageSha256": "e91c9d96f6c08d724d38dbd3e6f3342f8789520cd0eebc6f4cd9afbb3b0495d1",
+        "nativeTitle": "GOGAE",
+        "nativeDate": "2025-07-16",
+        "nativeArtists": [
+          "WONWOO"
+        ],
+        "nativeAlbumId": "0JcYest2TlXqNMDVOgFs8u",
+        "provider": "Spotify",
         "title": "GOGAE",
-        "source": "https://music.apple.com/us/album/gogae-single/1825530195",
-        "w": 600,
-        "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "dfbd7ad0a8e57e748237369c857b0d930d2ac2487d2fb0bffb2570cb61083bf2",
+          "checkedAt": "2027-01-01T23:26:36.634462+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/aa/9f/1aaa9f28-3c9b-d39b-1b5c-02511f3c8501/198704603174_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/gogae-single/1825530195",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/aa/9f/1aaa9f28-3c9b-d39b-1b5c-02511f3c8501/198704603174_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/gogae-single/1825530195",
+        "sourceAlbumId": "0JcYest2TlXqNMDVOgFs8u",
+        "editionAssociation": {
+          "nativeDate": "2025-07-16",
+          "nativeArtists": [
+            "WONWOO"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "GOGAE",
+              "disc": 1,
+              "number": 1,
+              "id": "27HQm8e5nnVq5y7rHR3ROl",
+              "artists": [
+                "WONWOO"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     }
   ],

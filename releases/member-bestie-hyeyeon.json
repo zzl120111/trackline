@@ -89,15 +89,81 @@
         "w": 640,
         "h": 640,
         "title": "THE UNI+ G STEP 1",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。",
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
         "sha256": "0f33da0f3c4a5c02dbdf74379d888cfd50452f74f7bfcd84df5abc41716fd0ce",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。；此前已核同一实际URL及相同像素尺寸，复用原始字节SHA；不重新查询。",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
           "sha256": "0f33da0f3c4a5c02dbdf74379d888cfd50452f74f7bfcd84df5abc41716fd0ce",
-          "checkedAt": "2026-12-29"
-        }
+          "checkedAt": "2027-01-01T22:54:10.574615+08:00"
+        },
+        "pixelSha256": "d88ae0061ed13ae0364b7180ac93b725914bcf68ccd2d72e7647a06f768eeeb4",
+        "sourcePageSha256": "89d91d8c1fbc8c3ad02d8b4a64ad92404c0b0ee56870bc01f523044b425c2612",
+        "nativeTitle": "THE UNI+ G STEP 1",
+        "nativeDate": "2018-01-20",
+        "nativeArtists": [
+          "THE UNI+"
+        ],
+        "nativeAlbumId": "79SuQIvH2C5WnvE5TN1Kiw",
+        "editionSource": "https://open.spotify.com/album/79SuQIvH2C5WnvE5TN1Kiw",
+        "sourceAlbumId": "79SuQIvH2C5WnvE5TN1Kiw",
+        "editionAssociation": {
+          "nativeDate": "2018-01-20",
+          "nativeArtists": [
+            "THE UNI+"
+          ],
+          "nativeCount": 5,
+          "nativeTracks": [
+            {
+              "title": "Always",
+              "disc": 1,
+              "number": 1,
+              "id": "6Mrxjn08XJdH1fw8VlKvdd",
+              "artists": [
+                "Blooming"
+              ]
+            },
+            {
+              "title": "Cherry On Top",
+              "disc": 1,
+              "number": 2,
+              "id": "5hvJjJjpQ8rlQbrvhmngOB",
+              "artists": [
+                "10:45"
+              ]
+            },
+            {
+              "title": "달콤해",
+              "disc": 1,
+              "number": 3,
+              "id": "2kbY74fHVjHNEQkPwwEC8S",
+              "artists": [
+                "Too Charming"
+              ]
+            },
+            {
+              "title": "COSMOS",
+              "disc": 1,
+              "number": 4,
+              "id": "5sJpSF1bZD8dX4eSEWdTTX",
+              "artists": [
+                "Red Band Girls"
+              ]
+            },
+            {
+              "title": "Poco a Poco",
+              "disc": 1,
+              "number": 5,
+              "id": "0CzsDr0P9lrRKuCUxd2VnA",
+              "artists": [
+                "Nine Girls"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "fullEditionLink": {
         "artist": "source-edition-e43ff300274125",
@@ -1022,7 +1088,54 @@
         "w": 640,
         "h": 640,
         "title": "천치 바보야",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "sha256": "ec4400a4e355aca709104e85acea099766842b4c3a0061d022a46c37f90d1c07",
+        "pixelSha256": "6955331ead66b1cba6e9fefc3b07f934b75f4d436bb87947c2b2f733eb5588f0",
+        "sourcePageSha256": "f68edf539c5dc080642e7ed23f5d1d2857870db76d6c54bbec4b254709e6a960",
+        "nativeTitle": "천치 바보야",
+        "nativeDate": "2022-12-08",
+        "nativeArtists": [
+          "강혜연"
+        ],
+        "nativeAlbumId": "1HdwINvzJNUpiLZJWRIbhb",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "ec4400a4e355aca709104e85acea099766842b4c3a0061d022a46c37f90d1c07",
+          "checkedAt": "2027-01-01T22:54:10.574630+08:00"
+        },
+        "editionSource": "https://open.spotify.com/album/1HdwINvzJNUpiLZJWRIbhb",
+        "sourceAlbumId": "1HdwINvzJNUpiLZJWRIbhb",
+        "editionAssociation": {
+          "nativeDate": "2022-12-08",
+          "nativeArtists": [
+            "강혜연"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "천치 바보야",
+              "disc": 1,
+              "number": 1,
+              "id": "1F2BLuwRgv3pKrpM0RB7pI",
+              "artists": [
+                "강혜연"
+              ]
+            },
+            {
+              "title": "천치 바보야 - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "3GVlGsUeo0pu213Q4qffmv",
+              "artists": [
+                "강혜연"
+              ]
+            }
+          ],
+          "method": "direct source/cover album ID already associated with exact edition"
+        },
+        "strictHd": false
       }
     },
     {
@@ -1398,7 +1511,54 @@
         "w": 640,
         "h": 640,
         "title": "몰라도 너무 몰랐네",
-        "note": "官方Spotify该发行ID、网页发行日期及原封面真实图像解码一致，来源引用。"
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "sha256": "80dc3251cbce50d5777cb3d955a2327982a7f4d67b2e397aa8fac520628d646c",
+        "pixelSha256": "4f3163ddbe8e03beee173d253413d7a80b672f3389a9dc701566ec31209257d9",
+        "sourcePageSha256": "8137601b51cd1b5ed04b5eaf9e4f6ac8f7b2d3b48c34435ec263318fcd348b4d",
+        "nativeTitle": "몰라도 너무 몰랐네",
+        "nativeDate": "2025-04-24",
+        "nativeArtists": [
+          "강혜연"
+        ],
+        "nativeAlbumId": "2c4GbiHZWWgXbTWMGO2IOw",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "80dc3251cbce50d5777cb3d955a2327982a7f4d67b2e397aa8fac520628d646c",
+          "checkedAt": "2027-01-01T22:54:10.574645+08:00"
+        },
+        "editionSource": "https://open.spotify.com/album/2c4GbiHZWWgXbTWMGO2IOw",
+        "sourceAlbumId": "2c4GbiHZWWgXbTWMGO2IOw",
+        "editionAssociation": {
+          "nativeDate": "2025-04-24",
+          "nativeArtists": [
+            "강혜연"
+          ],
+          "nativeCount": 2,
+          "nativeTracks": [
+            {
+              "title": "몰라도 너무 몰랐네",
+              "disc": 1,
+              "number": 1,
+              "id": "7eU9bwUSM5wNGzYIMhIr3W",
+              "artists": [
+                "강혜연"
+              ]
+            },
+            {
+              "title": "몰라도 너무 몰랐네 - Instrumental",
+              "disc": 1,
+              "number": 2,
+              "id": "05UFFSSRhsyDcUcn5sG81r",
+              "artists": [
+                "강혜연"
+              ]
+            }
+          ],
+          "method": "direct source/cover album ID already associated with exact edition"
+        },
+        "strictHd": false
       }
     },
     {

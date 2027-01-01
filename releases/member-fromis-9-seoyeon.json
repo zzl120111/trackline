@@ -54,7 +54,29 @@
           "routeId": "t111830f9f884cf5fa502"
         }
       ],
-      "routeId": "e9b7248370520ba99f021"
+      "routeId": "e9b7248370520ba99f021",
+      "cover": {
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/110/062/88110062_1788418312349_1_600x600.JPG",
+        "w": 600,
+        "h": 600,
+        "sha256": "6569a74e5d949d5f9748770a06543e4b14e2957223626b89c16e6522312a4946",
+        "pixelSha256": "bd07189b818f8a7f6aaef0bcf722b2e9c05c86af3ef66ab67377802cc83f28b9",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=88110062",
+        "sourcePageSha256": "81c281a857979ebf2a14b230979486c7c627ac0a1929082c75b1771ae7367a25",
+        "nativeTitle": "GOODIES / 이서연 (Y:SY) - genie",
+        "title": "GOODIES",
+        "provider": "Genie",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "6569a74e5d949d5f9748770a06543e4b14e2957223626b89c16e6522312a4946",
+          "checkedAt": "2027-01-01T23:24:48.981107+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://music.bugs.co.kr/album/4154739",
+        "strictHd": false
+      }
     },
     {
       "title": "NAKED",
@@ -80,13 +102,61 @@
       ],
       "routeId": "e57ae55cc2d0dc1e8ed78",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/04/33/29043350-98a0-3dfe-4904-56136f0cc6ef/888272170856_Cover.jpg/600x600bb.jpg",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d9536704ef73c6f10b1abc46",
+        "source": "https://open.spotify.com/album/2BXbtEqrsNv1LNV3y4Dtki?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=a666b468-cb4e-487b-9a5e-52decbcdd638",
+        "w": 640,
+        "h": 640,
+        "sha256": "7905dda7f4e42c2e0ee2431581ca97920bc89dc6e7c8a1b1a208bd6e938a6ea5",
+        "pixelSha256": "9a05fe89147ca350e4663653787f6e27d688b165a0a8f7b1c457920ef3e06280",
+        "sourcePageSha256": "68225dea94579f7815e7eb0e81e26b8812bbbba588bf892ce700ba4993f72dca",
+        "nativeTitle": "NAKED",
+        "nativeDate": "2025-11-17",
+        "nativeArtists": [
+          "Y:SY"
+        ],
+        "nativeAlbumId": "2BXbtEqrsNv1LNV3y4Dtki",
+        "provider": "Spotify",
         "title": "NAKED",
-        "source": "https://music.apple.com/us/album/naked-single/1852450118",
-        "w": 600,
-        "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码。原版日期/署名沿既有版次，未另查。仅展示源图链接。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实对应封面，全幅可辨但摄影视觉、艺术处理或原素材局部细节较柔，作为普通显示图，不计严格高清。",
+          "sha256": "7905dda7f4e42c2e0ee2431581ca97920bc89dc6e7c8a1b1a208bd6e938a6ea5",
+          "checkedAt": "2027-01-01T23:19:33.947007+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/04/33/29043350-98a0-3dfe-4904-56136f0cc6ef/888272170856_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/naked-single/1852450118",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/04/33/29043350-98a0-3dfe-4904-56136f0cc6ef/888272170856_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/naked-single/1852450118",
+        "sourceAlbumId": "2BXbtEqrsNv1LNV3y4Dtki",
+        "editionAssociation": {
+          "nativeDate": "2025-11-17",
+          "nativeArtists": [
+            "Y:SY"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "NAKED",
+              "disc": 1,
+              "number": 1,
+              "id": "2a6vMQiclAa0ZcBy6zFn4H",
+              "artists": [
+                "Y:SY"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": false
       }
     },
     {
@@ -136,7 +206,29 @@
         }
       ],
       "notes": "Bugs唱片说明确认翻唱ZICO原版。",
-      "routeId": "efe2ddaf6cd9d98f9d956"
+      "routeId": "efe2ddaf6cd9d98f9d956",
+      "cover": {
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/084/685/196/84685196_1704792211753_1_600x600.JPG",
+        "w": 600,
+        "h": 600,
+        "sha256": "d6b30a5ee35a509af5b6df84b28f4558447faa359c0c59c8657935de539d23a7",
+        "pixelSha256": "30aea1de3c96f12c15d3352da1ae9ee192efbc0645c1ed9ca3a083a51d0a30ea",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=84685196",
+        "sourcePageSha256": "b297e6db156a2f8925f0635f7569ec153589ce7d77a8cd92a651ed68183ba561",
+        "nativeTitle": "너는 나 나는 너 (말하고 싶은 비밀 X 이서연 (프로미스나인)) / 이서연 (Y:SY) - genie",
+        "title": "너는 나 나는 너 (말하고 싶은 비밀 X 이서연 (프로미스나인))",
+        "provider": "Genie",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "d6b30a5ee35a509af5b6df84b28f4558447faa359c0c59c8657935de539d23a7",
+          "checkedAt": "2027-01-01T23:24:48.980856+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://music.bugs.co.kr/album/4095092",
+        "strictHd": true
+      }
     },
     {
       "title": "우린 마지막 봄인가 봐",
@@ -226,7 +318,29 @@
           }
         }
       ],
-      "routeId": "ea673ae460c72d22e21db"
+      "routeId": "ea673ae460c72d22e21db",
+      "cover": {
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/857/047/87857047_1784109075292_1_600x600.JPG",
+        "w": 600,
+        "h": 600,
+        "sha256": "3858a5a52b7ff1fc4d7d1ba3c24599b1cab8468a94c374e9e780993ca8b9f3d1",
+        "pixelSha256": "85ee12ec7bd338b9b3344cdb833a77d2242a6b32466c84080a5c0373887b51f2",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=87857047",
+        "sourcePageSha256": "87019e829a6acdec5f2c88bc2ae836c81a2cf5df6d4dea4e64337748246f8610",
+        "nativeTitle": "웹툰 '재혼 황후' OST Part. 2 / 이서연 (Y:SY) - genie",
+        "title": "웹툰 ‘재혼 황후’ OST Part. 2",
+        "provider": "Genie",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "3858a5a52b7ff1fc4d7d1ba3c24599b1cab8468a94c374e9e780993ca8b9f3d1",
+          "checkedAt": "2027-01-01T23:24:48.981080+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://music.bugs.co.kr/album/20824599",
+        "strictHd": true
+      }
     },
     {
       "title": "의리소녀",

@@ -541,13 +541,61 @@
       "editionNote": "AMUSE艺人档案及唱片发行方公告确认同一艺人；单曲完整；Apple实际母版有序曲位核实。",
       "routeId": "e51be0ce86d4f16618973",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/eb/86/a9eb8680-41fe-811c-2f5a-53671eb42b32/888272191509.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/day-night-single/6826100695?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Day&Night - Single",
-        "note": "同一Apple Music发行ID、名称、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "url": "https://i.scdn.co/image/ab67616d0000b273afa593d7d337f65a7c5b15ee",
+        "source": "https://open.spotify.com/album/6Q1UKNauUKcz4C2diyifXY?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=299393ef-d1e5-43be-9606-ab51c49101fd",
+        "w": 640,
+        "h": 640,
+        "sha256": "4a56c5e59759284f8196e5cdf589ca4a37337373c570630043cbc46eab7ac076",
+        "pixelSha256": "1b5a7e5a103785c8b9380f268c8237632d9be247f30528bfae7635fc4b688040",
+        "sourcePageSha256": "f9b37f2b6d40572ae59bcc8b6ad0ecf03561ed9b1120f9ba9c268c9507fc8e53",
+        "nativeTitle": "Day&Night",
+        "nativeDate": "2026-10-28",
+        "nativeArtists": [
+          "Shin WonHo"
+        ],
+        "nativeAlbumId": "6Q1UKNauUKcz4C2diyifXY",
+        "provider": "Spotify",
+        "title": "Day&Night",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "4a56c5e59759284f8196e5cdf589ca4a37337373c570630043cbc46eab7ac076",
+          "checkedAt": "2027-01-01T23:24:58.802096+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/eb/86/a9eb8680-41fe-811c-2f5a-53671eb42b32/888272191509.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/day-night-single/6826100695?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/eb/86/a9eb8680-41fe-811c-2f5a-53671eb42b32/888272191509.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/day-night-single/6826100695?uo=4",
+        "sourceAlbumId": "6Q1UKNauUKcz4C2diyifXY",
+        "editionAssociation": {
+          "nativeDate": "2026-10-28",
+          "nativeArtists": [
+            "Shin WonHo"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Day&Night",
+              "disc": 1,
+              "number": 1,
+              "id": "4VHGODhv5ok6PZuXdkfFhO",
+              "artists": [
+                "Shin WonHo"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       }
     }
   ],

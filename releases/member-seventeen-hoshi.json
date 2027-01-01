@@ -26,14 +26,61 @@
       "typeSource": "https://music.apple.com/us/album/spider-single/1560249666?uo=4",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/ed/fe/bbedfe76-cb47-0137-e521-7b5b90f3a7a1/192641602863_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/spider-single/1560249666?uo=4",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739448197f00ccb91ff0685681",
+        "source": "https://open.spotify.com/album/3PtE3yizKf8e2MzCtXU8K9?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=d5c1e730-ed90-4742-93e9-6e73602f7d9b",
+        "w": 640,
+        "h": 640,
+        "sha256": "333365fab46b41128773e5dfd64d022cf08755f1120b76dfa7e5eea739d53953",
+        "pixelSha256": "1e54de1b2c021db6c9ac895125fc81169a528da9812c60241f43f69973066cdc",
+        "sourcePageSha256": "2eb96ce446396eb46d63e0002fed1a8bf37b77d04df783772c49292c475d062c",
+        "nativeTitle": "Spider",
+        "nativeDate": "2021-04-02",
+        "nativeArtists": [
+          "HOSHI"
+        ],
+        "nativeAlbumId": "3PtE3yizKf8e2MzCtXU8K9",
+        "provider": "Spotify",
         "title": "Spider",
-        "w": 600,
-        "h": 600,
-        "method": "Apple Music精确发行ID，实测解码原始封面，非截图，浏览器临时缓存。",
-        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "333365fab46b41128773e5dfd64d022cf08755f1120b76dfa7e5eea739d53953",
+          "checkedAt": "2027-01-01T23:34:44.478777+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/ed/fe/bbedfe76-cb47-0137-e521-7b5b90f3a7a1/192641602863_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/spider-single/1560249666?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/ed/fe/bbedfe76-cb47-0137-e521-7b5b90f3a7a1/192641602863_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/spider-single/1560249666?uo=4",
+        "sourceAlbumId": "3PtE3yizKf8e2MzCtXU8K9",
+        "editionAssociation": {
+          "nativeDate": "2021-04-02",
+          "nativeArtists": [
+            "HOSHI"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Spider",
+              "disc": 1,
+              "number": 1,
+              "id": "2TwB7aK39tnZBQjBPgcbCj",
+              "artists": [
+                "HOSHI"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e3c71b71d58519e493640",
       "catalogCount": 1,
@@ -122,6 +169,29 @@
         "title": "HAPPY BURSTDAY",
         "catalogCount": 16,
         "source": "https://music.bugs.co.kr/album/4120399"
+      },
+      "cover": {
+        "url": "https://s3-ap-northeast-1.amazonaws.com/pf-web/fanclubs/15/posts/99639/prbh89v7fh.jpg",
+        "w": 2000,
+        "h": 2000,
+        "sha256": "4063fb5933abc6182715e1c0c54b1c1a9955872c806671ecbcb239430afe4df5",
+        "pixelSha256": "548f6339b6b24bf965eb7dcccd914c1448c0d4bbd4991dc1e0e8b40bac99547b",
+        "source": "https://www.seventeen-17.jp/posts/discography/incaiv",
+        "sourcePageSha256": "6096595571b32c1f9ff2037479cb39ef4c48ee1398858b228987c2b9d1459237",
+        "nativeTitle": "SEVENTEEN 5th Album HAPPY BURSTDAY",
+        "title": "HAPPY BURSTDAY",
+        "provider": "PLEDIS Japan official",
+        "variantLabel": "韩国首发16曲官方发行图",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "4063fb5933abc6182715e1c0c54b1c1a9955872c806671ecbcb239430afe4df5",
+          "checkedAt": "2027-01-01T23:13:39.430397+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "editionSource": "https://music.bugs.co.kr/album/4120399",
+        "strictHd": true
       }
     },
     {
@@ -203,13 +273,61 @@
       "typeSource": "https://music.apple.com/us/album/fallen-superstar-single/1850993620?uo=4",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/f8/d4/b0f8d4d5-f131-3c87-80f5-bb0112774c94/198704823954_Cover.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/fallen-superstar-single/1850993620?uo=4",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732fbebf125e77af6363dde76d",
+        "source": "https://open.spotify.com/album/0VKcbuqSJKDWr5O9NhZPh5",
+        "w": 640,
+        "h": 640,
+        "sha256": "c4897e3876612bfa274c53b8c0a0ca5ee94ccc2ed76870de6a833595a961c7c8",
+        "pixelSha256": "500d4b8f8b7b8b67cdc748b875dfc02f7dc89b06c130b6c365cbc83fe2e2835d",
+        "sourcePageSha256": "05678fe63e80ed08479cc041b233162161ee6f24dc695071caea0063ec9fc9f7",
+        "nativeTitle": "Fallen Superstar",
+        "nativeDate": "2025-11-11",
+        "nativeArtists": [
+          "HOSHI"
+        ],
+        "nativeAlbumId": "0VKcbuqSJKDWr5O9NhZPh5",
+        "provider": "Spotify",
         "title": "Fallen Superstar",
-        "w": 100,
-        "h": 100,
-        "method": "Apple Music精确发行ID，实测解码原始封面，非截图，浏览器临时缓存。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "c4897e3876612bfa274c53b8c0a0ca5ee94ccc2ed76870de6a833595a961c7c8",
+          "checkedAt": "2027-01-01T23:46:16.223068+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/f8/d4/b0f8d4d5-f131-3c87-80f5-bb0112774c94/198704823954_Cover.jpg/100x100bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/fallen-superstar-single/1850993620?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/f8/d4/b0f8d4d5-f131-3c87-80f5-bb0112774c94/198704823954_Cover.jpg/100x100bb.jpg",
+          "w": 100,
+          "h": 100
+        },
+        "editionSource": "https://music.apple.com/us/album/fallen-superstar-single/1850993620?uo=4",
+        "sourceAlbumId": "0VKcbuqSJKDWr5O9NhZPh5",
+        "editionAssociation": {
+          "nativeDate": "2025-11-11",
+          "nativeArtists": [
+            "HOSHI"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Fallen Superstar",
+              "disc": 1,
+              "number": 1,
+              "id": "4cIL0R9GS1XEqZqEyDvxCn",
+              "artists": [
+                "HOSHI"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "efa638eece9355cc6c53d",
       "catalogCount": 1,
@@ -239,14 +357,61 @@
       "typeSource": "https://music.apple.com/us/album/baby-honey-single/1882027811?uo=4",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/38/6f/0a386f6e-47e8-d655-8acd-3812a577880f/823375005988_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/baby-honey-single/1882027811?uo=4",
+        "url": "https://i.scdn.co/image/ab67616d0000b27330ea7e8b1ba3472f6a8d9ae3",
+        "source": "https://open.spotify.com/album/7jJCkk3TCopiXz3M2JF0tM?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=af496a26-d1df-4be7-9d26-4d9f1ab099ba",
+        "w": 640,
+        "h": 640,
+        "sha256": "22104fc2b9e5198230c7698865d75f90c971384934367e954f9023c67c4dcd8c",
+        "pixelSha256": "1bf665ef0e2b5e54c2e9875849d5858658c59fb7a7fce013a491d8d9b70366b5",
+        "sourcePageSha256": "03161e39f9fb0afd214de7cd670de0d671deab3f74f4310a8c39da95c81d1b91",
+        "nativeTitle": "Baby, Honey",
+        "nativeDate": "2026-03-14",
+        "nativeArtists": [
+          "HOSHI"
+        ],
+        "nativeAlbumId": "7jJCkk3TCopiXz3M2JF0tM",
+        "provider": "Spotify",
         "title": "Baby, Honey",
-        "w": 600,
-        "h": 600,
-        "method": "Apple Music精确发行ID，实测解码原始封面，非截图，浏览器临时缓存。",
-        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "22104fc2b9e5198230c7698865d75f90c971384934367e954f9023c67c4dcd8c",
+          "checkedAt": "2027-01-01T23:34:44.478791+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/38/6f/0a386f6e-47e8-d655-8acd-3812a577880f/823375005988_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/baby-honey-single/1882027811?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/38/6f/0a386f6e-47e8-d655-8acd-3812a577880f/823375005988_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/baby-honey-single/1882027811?uo=4",
+        "sourceAlbumId": "7jJCkk3TCopiXz3M2JF0tM",
+        "editionAssociation": {
+          "nativeDate": "2026-03-14",
+          "nativeArtists": [
+            "HOSHI"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "Baby, Honey",
+              "disc": 1,
+              "number": 1,
+              "id": "1UeL63z2l6pAFTDsKdcNLz",
+              "artists": [
+                "HOSHI"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "ea9aa8d09994d7c6cd644",
       "catalogCount": 1,
@@ -276,14 +441,61 @@
       "typeSource": "https://music.apple.com/us/album/snapback-single/6775585089?uo=4",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/53/64/495364b4-f642-43af-dfd0-366499d9eaa8/823375205739_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/snapback-single/6775585089?uo=4",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737f999b02eaed7a922705db5e",
+        "source": "https://open.spotify.com/album/25CmZCmdlDSKjQ1CyBuysZ?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=64a0ab7a-ccde-4a61-b84b-01b4bcbfc316",
+        "w": 640,
+        "h": 640,
+        "sha256": "ec4a65aeacfcbc287bea50a061fa1a3674b32af12ceb473db1d60530fc1b0fe2",
+        "pixelSha256": "37da0c88dafb0aa40313cf61f507de1689f2b6d5fcce5b5974f3c4af7b805c0f",
+        "sourcePageSha256": "fcbb02351fb08de0838b633c53270e2cffc976b0b1e9178d72b0767f8f3734a2",
+        "nativeTitle": "SNAPBACK",
+        "nativeDate": "2026-06-15",
+        "nativeArtists": [
+          "HOSHI"
+        ],
+        "nativeAlbumId": "25CmZCmdlDSKjQ1CyBuysZ",
+        "provider": "Spotify",
         "title": "SNAPBACK",
-        "w": 600,
-        "h": 600,
-        "method": "Apple Music精确发行ID，实测解码原始封面，非截图，浏览器临时缓存。",
-        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "ec4a65aeacfcbc287bea50a061fa1a3674b32af12ceb473db1d60530fc1b0fe2",
+          "checkedAt": "2027-01-01T23:34:44.478806+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/53/64/495364b4-f642-43af-dfd0-366499d9eaa8/823375205739_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/snapback-single/6775585089?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/53/64/495364b4-f642-43af-dfd0-366499d9eaa8/823375205739_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/snapback-single/6775585089?uo=4",
+        "sourceAlbumId": "25CmZCmdlDSKjQ1CyBuysZ",
+        "editionAssociation": {
+          "nativeDate": "2026-06-15",
+          "nativeArtists": [
+            "HOSHI"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "SNAPBACK",
+              "disc": 1,
+              "number": 1,
+              "id": "3CVdqafJ9WtmiCGkR2d9rJ",
+              "artists": [
+                "HOSHI"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e12d99bbed28753a21b9d",
       "catalogCount": 1,
@@ -313,14 +525,61 @@
       "typeSource": "https://music.apple.com/us/album/boyfriend-single/6818405791?uo=4",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6c/6b/f76c6b7e-bbc9-d4f1-0cc5-93e5e6b78496/823375506775_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/boyfriend-single/6818405791?uo=4",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730a732a5dcca025d9bad3eddd",
+        "source": "https://open.spotify.com/album/20HcvlMoE3Y75MEkG7kATP?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=2a2d801b-69a8-475f-9674-2e0fc53b07a0",
+        "w": 640,
+        "h": 640,
+        "sha256": "487b3078ef81b150530897dd1f53dfbba1f931c4bce9bf86586181c00dcbd816",
+        "pixelSha256": "9f612de8c636cdf34d244d40498ad1f2a21e10d4f32fc792dabe69838df2deac",
+        "sourcePageSha256": "b557c53567a8bfb12233c4c0fc4de49968755eb9c2b261aa8dbb19812834a6c2",
+        "nativeTitle": "BOYFRIEND",
+        "nativeDate": "2026-10-10",
+        "nativeArtists": [
+          "HOSHI"
+        ],
+        "nativeAlbumId": "20HcvlMoE3Y75MEkG7kATP",
+        "provider": "Spotify",
         "title": "BOYFRIEND",
-        "w": 600,
-        "h": 600,
-        "method": "Apple Music精确发行ID，实测解码原始封面，非截图，浏览器临时缓存。",
-        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "全幅与原比例中心/上部局部1:1目视核对；主体、图案/文字或真实纹理明确，无明显虚放大。",
+          "sha256": "487b3078ef81b150530897dd1f53dfbba1f931c4bce9bf86586181c00dcbd816",
+          "checkedAt": "2027-01-01T23:34:44.478820+08:00"
+        },
+        "note": "精确发行来源图链接；原始媒体实际解码和全幅/原像素目视核对。未复制受保护封面到公开仓。",
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6c/6b/f76c6b7e-bbc9-d4f1-0cc5-93e5e6b78496/823375506775_Cover.jpg/600x600bb.jpg"
+        ],
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/us/album/boyfriend-single/6818405791?uo=4",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6c/6b/f76c6b7e-bbc9-d4f1-0cc5-93e5e6b78496/823375506775_Cover.jpg/600x600bb.jpg",
+          "w": 600,
+          "h": 600
+        },
+        "editionSource": "https://music.apple.com/us/album/boyfriend-single/6818405791?uo=4",
+        "sourceAlbumId": "20HcvlMoE3Y75MEkG7kATP",
+        "editionAssociation": {
+          "nativeDate": "2026-10-10",
+          "nativeArtists": [
+            "HOSHI"
+          ],
+          "nativeCount": 1,
+          "nativeTracks": [
+            {
+              "title": "BOYFRIEND",
+              "disc": 1,
+              "number": 1,
+              "id": "0Yyh9XpPntsMhbJcC80VfH",
+              "artists": [
+                "HOSHI"
+              ]
+            }
+          ],
+          "method": "exact date, full catalog count, order/position and artist credit"
+        },
+        "strictHd": true
       },
       "routeId": "e99a4fd78f3303f26fc38",
       "catalogCount": 1,
