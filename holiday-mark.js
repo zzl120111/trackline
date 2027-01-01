@@ -28,11 +28,12 @@ const root=document.documentElement,base='https://zzl120111.github.io/trackline/
 const ordinary=['spring','summer','autumn','winter'],festivals=['spring-festival','lantern-festival'],names=[...festivals,...ordinary];
 const labels={'dual':'音序 双节特别标志','spring-festival':'音序 春节特别标志','lantern-festival':'音序 元宵特别标志','spring':'音序 春季标志','summer':'音序 夏季标志','autumn':'音序 秋季标志','winter':'音序 冬季标志'};
 const iconFor=t=>base+(t==='dual'?'holiday-mark.svg?v=20261225-3':'assets/seasonal/'+t+'.svg?v='+version);
+const bundled=window.TracklineThemeBundled===true;
 let timer,style,theme,effects,seasonStyle,depthStyle,originals=new Map(),marks=new Map(),lastTheme=null;
 // Only decoration is added to the existing logo link. No buttons or content
 // nodes change identity; the original logo is still the accessible foreground.
 function refreshDepth(current,changed){
- if(!depthStyle){depthStyle=document.createElement('link');depthStyle.id='tl-theme-depth-css';depthStyle.rel='stylesheet';depthStyle.href=base+'theme-depth.css?v='+version;document.head.append(depthStyle)}
+ if(!bundled&&!depthStyle){depthStyle=document.createElement('link');depthStyle.id='tl-theme-depth-css';depthStyle.rel='stylesheet';depthStyle.href=base+'theme-depth.css?v='+version;document.head.append(depthStyle)}
  for(const brand of document.querySelectorAll('.brand')){
   const mark=brand.querySelector('.brandmark');if(!mark)continue;
   let scene=brand.querySelector('.tl-theme-depth');
@@ -65,11 +66,11 @@ function refresh(){
  }
  // Existing Christmas/New Year canvas and stylesheet retain their exact behavior.
  if(on){
-  if(!effects){effects=document.createElement('script');effects.id='tl-holiday-effects';effects.src=base+'holiday-effects.js?v=20270101-depth1';effects.defer=true;document.head.append(effects)}
-  if(!theme){theme=document.createElement('link');theme.rel='stylesheet';theme.id='tl-holiday-theme';theme.href=base+'holiday-theme.css?v=20261225-2';document.head.append(theme)}
+  if(!bundled&&!effects){effects=document.createElement('script');effects.id='tl-holiday-effects';effects.src=base+'holiday-effects.js?v=20270101-depth1';effects.defer=true;document.head.append(effects)}
+  if(!bundled&&!theme){theme=document.createElement('link');theme.rel='stylesheet';theme.id='tl-holiday-theme';theme.href=base+'holiday-theme.css?v=20261225-2';document.head.append(theme)}
   if(!style){style=document.createElement('style');style.id='tl-holiday-logo-style';style.textContent='html[data-tl-holiday-logo] .brand .brandmark{content:url("'+iconFor('dual')+'") !important;object-fit:contain}';document.head.append(style)}
  }else if(theme){theme.remove();theme=null}
- if(season&&!seasonStyle){
+ if(!bundled&&season&&!seasonStyle){
   seasonStyle=document.createElement('link');seasonStyle.rel='stylesheet';seasonStyle.id='tl-season-theme';seasonStyle.href=base+'seasonal-theme.css?v='+version;document.head.append(seasonStyle);
  }else if(!season&&seasonStyle){seasonStyle.remove();seasonStyle=null}
  if(on||season){

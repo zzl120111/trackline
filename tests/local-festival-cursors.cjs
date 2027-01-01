@@ -68,7 +68,7 @@ test('native desktop/touch events honor chosen modes, hide, trail, blur, editabl
 });
 test('old fireworks preserved in settings and multi-layer page renderer keeps existing scope and budgets',()=>{
  const {active,budget,END,START}=require('../holiday-effects.js'),css=fs.readFileSync(p.join(root,'personalization.css'),'utf8'),fx=fs.readFileSync(p.join(root,'holiday-effects.js'),'utf8');
- assert.equal(budget(true).burst,20);assert.equal(budget(false).burst,32);assert.equal(budget(false).fps,30);
+ assert.equal(budget(true).burst,18);assert.equal(budget(true).fps,20);assert.equal(budget(true,true).burst,12);assert.equal(budget(true,true).fps,15);assert.equal(budget(false).burst,32);assert.equal(budget(false).fps,30);
  assert.equal(active(START,true,true),false);assert.equal(active(END,true),false);assert.equal(active(START,false),false);
  assert.match(fx,/inner=i%3===0/);assert.match(fx,/smooth\*smooth/);assert.match(fx,/length:o\.burst/);assert.match(fx,/d\.age<d\.life\+d\.delay/);
  assert.match(css,/tl-click-firework::before/);assert.match(css,/tl-click-firework::after/);assert.match(css,/tl-lantern-ring\{[^}]*pointer-events:none/);assert.match(css,/prefers-reduced-motion:reduce[^]*tl-local-festival-particle/);

@@ -24,11 +24,16 @@ if(typeof MutationObserver==='function'&&document.body)new MutationObserver(reco
 document.addEventListener('click',event=>{const a=event.target?.closest?.('a[href]');if(a)rewrite(a)},true);
 })();
 
-// Shared same-origin optional interaction personalization; no outside network dependency.
-(()=>{if(typeof document==='undefined'||!document.head||!document.createElement||!document.body||typeof location==='undefined'||location.hostname!=='zzl120111.github.io'||!location.pathname.startsWith('/trackline/'))return;if(document.querySelector?.('#tl-personal-js'))return;const base='https://zzl120111.github.io/trackline/',style=document.createElement('link'),script=document.createElement('script');style.rel='stylesheet';style.href=base+'personalization.css?v=20270101-depth1';script.id='tl-personal-js';script.src=base+'personalization.js?v=20270101-depth1';script.defer=true;document.head.append(style,script)})();
-
-// Global Trackline Christmas + New Year logo; UTC cutoff, standard logo is untouched.
-(()=>{if(typeof document==='undefined'||!document.head||!document.createElement||typeof location==='undefined'||location.hostname!=='zzl120111.github.io'||!location.pathname.startsWith('/trackline/'))return;if(document.querySelector?.('#tl-holiday-logo-js'))return;const script=document.createElement('script');script.id='tl-holiday-logo-js';script.src='https://zzl120111.github.io/trackline/holiday-mark.js?v=20270101-depth1';script.defer=true;document.head.append(script)})();
+// Optional decoration is isolated from content. One same-origin JS and CSS
+// fetch in parallel, with exact compiled-content version supplied by Pages build.
+(()=>{if(typeof document==='undefined'||!document.head||!document.createElement||!document.body||typeof location==='undefined'||location.hostname!=='zzl120111.github.io'||!location.pathname.startsWith('/trackline/'))return;
+ if(document.querySelector?.('#tl-theme-runtime-js')||document.querySelector?.('#tl-personal-js'))return;
+ const base='https://zzl120111.github.io/trackline/',js='theme-runtime.js?v=TL_THEME_JS_HASH',css='theme-runtime.css?v=TL_THEME_CSS_HASH';
+ const style=document.createElement('link'),script=document.createElement('script');style.rel='stylesheet';style.id='tl-theme-runtime-css';style.href=base+css;script.id='tl-theme-runtime-js';script.src=base+js;script.async=true;
+ // Do not let optional decorative CSS or JS block main content; no external fallback.
+ // The map is built from the full unchanged source scripts and all theme styles.
+ document.head.append(style,script);
+})();
 
 // Six site links (the original five plus Home), native navigation and short CSS ink motion.
 // No routing interception, page fetch, scrolling listener or animation loop.

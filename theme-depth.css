@@ -31,3 +31,16 @@
 @media(pointer:coarse),(max-width:680px){.hero>.tl-theme-stage{width:72px;right:1%;top:2%}.tl-theme-stage>i{opacity:.13}.tl-theme-stage>i:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){.tl-theme-stage{animation:none!important}}
 @supports not (transform-style:preserve-3d){.tl-theme-stage{display:none!important}}
+
+/* Dimensional section faces: a single illumination direction and contact shadow.
+   Only fine-pointer desktop adds the full material treatment; mobile stays light.
+   No moving section, no repeated animation, no layout or tap-area changes. */
+@media(pointer:fine) and (min-width:960px){
+ main :is(.panel,.card,.section-card,.profile-section,.release-card){
+  box-shadow:inset 0 1px 0 #ffffff9c,0 1px 2px #15283c0f,0 9px 24px -14px #223b5650;
+ }
+}
+@media(pointer:coarse),(max-width:680px){
+ .tl-theme-depth>i{filter:none}
+ .tl-theme-stage>i{filter:none}
+}
