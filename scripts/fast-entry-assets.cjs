@@ -42,8 +42,8 @@ function apply(root){
    // Render the actual overview on the build server. The runtime remains in place.
    const source=read('room.js'),match=/^window\.RoomData\s*=\s*([\s\S]*?);?\s*$/.exec(read('data.js'));
    const body=/if\(q\('#overview'\)\)\{([\s\S]*?)\n\}/.exec(source);
-   const helpers=source.split('\n').filter(l=>/^const (availableCharts|stagedChart|published|provisional|references)=/.test(l));
-   if(match&&body&&helpers.length===5){
+   const helpers=source.split('\n').filter(l=>/^const (currentCharts|availableCharts|stagedChart|published|provisional|references)=/.test(l));
+   if(match&&body&&helpers.length===6){
     const D=JSON.parse(match[1]),nodes={'#edition-code':{},'#date-note':{},'#stats':{}};
     if(/^\d{4}-\d\d-\d\d$/.test(D.date)){
      vm.runInNewContext("const q=s=>nodes[s],fmt=n=>new Intl.NumberFormat('zh-CN').format(n);\n"+helpers.join('\n')+'\n'+body[1],{D,nodes},{timeout:1200});
