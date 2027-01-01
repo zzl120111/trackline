@@ -5,17 +5,36 @@ on:
     branches: [main]
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: trackline-pages
   cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install catalog image decoder
+        run: python -m pip install --disable-pip-version-check 'Pillow>=10,<13'
+      - name: Recover actual historical stats from previous successful Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/trackline-history"
+          # Only successful workflow runs (including deploy) supply observations.
+          # No prior artifact is normal on the first run; preserve checked-in history.
+          ids=$(gh run list --workflow pages.yml --branch main --status success --limit 10 --json databaseId --jq '.[].databaseId' || true)
+          for id in $ids; do
+            if gh run download "$id" --name trackline-catalog-stats-history --dir "$RUNNER_TEMP/trackline-history" >/dev/null 2>&1; then
+              test -s "$RUNNER_TEMP/trackline-history/catalog-stats.json" && break
+            fi
+          done
       - name: Prepare and check the same-domain site
         run: |
           mkdir public
@@ -23,6 +42,8 @@ jobs:
           rm -rf public/.github public/README.md
           node scripts/assemble-photo-originals.cjs public publish
           node scripts/apply-catalog-metadata-overlays.cjs public publish
+          # Statistics require actual source bytes, not the post-pruning delivery tree.
+          python scripts/rebuild-public-catalog-stats.py public --source "$GITHUB_SHA" --source-committed-at "$(git show -s --format=%cI "$GITHUB_SHA")" --prior "$RUNNER_TEMP/trackline-history/catalog-stats.json"
           node scripts/prepare-public-photo-archive.cjs public apply
           node scripts/prepare-public-photo-mirrors.cjs public apply
           for page in index.html charts.html news.html artists/index.html calendar.html history/index.html; do
@@ -36,6 +57,12 @@ jobs:
           node --check public/room.js
           node --check public/following.js
           node scripts/prepare-public-photo-archive.cjs public measure
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trackline-catalog-stats-history
+          path: public/catalog-stats.json
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
