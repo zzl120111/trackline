@@ -25,7 +25,17 @@ function buildWorkIndex(paths,read){
   });
  }
  const editions=['data.js',...paths.filter(p=>/^history\/\d{4}-\d{2}-\d{2}\.json$/.test(p)).reverse()];
- for(const p of editions){const d=obj(p,p==='data.js');for(const chart of d.charts??[]){for(const row of chart.rows??[]){const id=row.sid;if(typeof id==='string'&&keys.has('entities/song-'+id+'.json'))put('song',row.title,row.artist,'song.html?id='+id,md.entities?.['song-'+id],'榜单曲目','');}}}
+ // Reuse only exact existing stable song route AND exact provider recording identifier.
+ // This is a search-alias enrichment, not a new musical identity/edition merge.
+ const providerTitles=new Map();
+ for(const p of editions){const d=obj(p,p==='data.js');for(const chart of d.charts??[]){for(const row of chart.rows??[]){const id=row.sid;if(typeof id!=='string'||!keys.has('entities/song-'+id+'.json'))continue;
+  const href='song.html?id='+id;put('song',row.title,row.artist,href,md.entities?.['song-'+id],'榜单曲目','');
+  const track=String(row.platform_track_id??row.videoId??'').trim(), provider=str(chart.name);
+  if(!/^[A-Za-z0-9_-]{1,128}$/.test(track)||!provider||!str(row.title))continue;
+  const k=JSON.stringify([href,provider,track]);let item=providerTitles.get(k);if(!item){item={href,titles:new Set()};providerTitles.set(k,item)}item.titles.add(str(row.title));
+ }}}
+ const chartRows=new Map(rows.filter(r=>r[0]==='song'&&r[3].startsWith('song.html?id=')).map(r=>[r[3],r]));
+ for(const {href,titles} of providerTitles.values()){if(titles.size<2)continue;const item=chartRows.get(href);if(!item)continue;item[4]=[...new Set([...item[4],...[...titles].filter(t=>n(t)!==n(item[1]))])];}
  return rows;
 }
 const root=process.argv[2]??process.cwd();

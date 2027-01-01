@@ -242,3 +242,80 @@ main :where(a.textlink,a.wish-link),footer :where(a.textlink){
 @keyframes tl-pref-contract{0%{opacity:0;transform:scale(1.22)}22%{opacity:.92}100%{opacity:0;transform:translateY(-10px) scale(.72)}}
 @keyframes tl-pref-off{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:translateY(10px) scale(.4)}}
 @media(prefers-reduced-motion:reduce){.tl-pref-feedback{display:none!important;animation:none!important}}
+
+/* Release and track controls on ALL artist layouts, including legacy member pages
+   that load room.css but not artists/profile-layout.css. Keep content visible. */
+main > #artist-releases {
+  width:100%;min-width:0;max-width:100%;justify-self:stretch;
+  container:tl-release-catalog / inline-size;
+  overflow-wrap:anywhere;
+}
+#artist-releases > .release-filter[role="search"][aria-label] {
+  display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));
+  min-width:0;max-width:100%;gap:.55rem;margin:.7rem 0 .5rem;padding:.65rem;
+  background:var(--soft);border:1px solid var(--line);border-radius:.8rem;
+}
+#artist-releases > .release-filter[role="search"][aria-label] label {
+  display:grid;grid-template-columns:minmax(0,1fr);min-width:0;max-width:100%;
+  gap:.23rem;color:var(--muted);font-size:.82rem;overflow-wrap:anywhere;
+}
+#artist-releases > .release-filter[role="search"][aria-label] :is(input,select,button) {
+  box-sizing:border-box;display:block;width:100%;max-width:100%;min-width:0;font-size:.94rem;
+}
+#artist-releases > .release-filter[role="search"][aria-label] .release-filter-jump {grid-column:span 4}
+#artist-releases > .release-filter[role="search"][aria-label] #release-clear {align-self:end;white-space:normal}
+#artist-releases :is(#release-results,#release-pages,.release-entry,[data-release-tracks]) {
+  min-width:0;max-width:100%;overflow-wrap:anywhere;
+}
+#artist-releases #release-results > details.release-entry {
+  margin:.4rem 0 0;padding:.55rem .7rem;scroll-margin-top:5rem;
+}
+#artist-releases .release-entry > summary {
+  display:flex;flex-flow:row wrap;align-items:baseline;gap:.15rem .45rem;
+  min-width:0;max-width:100%;min-height:2.75rem;align-content:center;
+}
+#artist-releases .release-entry > summary > :is(strong,.release-meta,.badge) {
+  min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;
+}
+#artist-releases .release-entry .release-meta {color:var(--muted);font-size:.83rem}
+#artist-releases .release-entry .badge {
+  display:inline-block;max-width:100%;white-space:normal;overflow-wrap:anywhere;
+}
+#artist-releases .release-entry :is(h3,h4,h5,p,ol,li,a,small) {
+  min-width:0;max-width:100%;overflow-wrap:anywhere;
+}
+#artist-releases .release-entry ol {padding-inline-start:clamp(1rem,5vw,1.8rem);}
+#artist-releases .release-entry li > :is(a,small,span) {white-space:normal;overflow-wrap:anywhere;}
+@media (max-width:760px) {
+  #artist-releases > .release-filter[role="search"][aria-label] {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #artist-releases > .release-filter[role="search"][aria-label] :is(.release-filter-query,.release-filter-jump,#release-clear) {grid-column:1/-1}
+}
+@container tl-release-catalog (max-width:40rem) {
+  #artist-releases > .release-filter[role="search"][aria-label] {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #artist-releases > .release-filter[role="search"][aria-label] :is(.release-filter-query,.release-filter-jump,#release-clear) {grid-column:1/-1}
+}
+@container tl-release-catalog (max-width:20rem) {
+  #artist-releases > .release-filter[role="search"][aria-label] {grid-template-columns:minmax(0,1fr)}
+}
+
+/* Shrink single-column grid tracks on narrow viewports rather than clipping the
+   chart/table's intentionally scrollable inner scroller. */
+@media (max-width:720px) {
+  main :is(.hero,.chart-layout,.calendar-layout,.catalog-stat-rows) {
+    grid-template-columns:minmax(0,1fr);
+  }
+  main :is(.hero,.chart-layout,.calendar-layout,.catalog-stat-rows)>* {
+    min-inline-size:0;max-inline-size:100%;
+  }
+}
+@media (max-width:720px) {
+  main :is(.tools,.board-head,.line,.section-head)>* {
+    min-inline-size:0;max-inline-size:100%;
+  }
+  main :is(.tools input,.tools select,select#issue,select#chart-sort,select#event-filter,select#event-view) {
+    min-inline-size:0;max-inline-size:100%;
+  }
+  main :is(.tools,.board-head,.line,.section-head)>:is(label,button,.badge,.textlink) {
+    white-space:normal;overflow-wrap:anywhere;
+  }
+}

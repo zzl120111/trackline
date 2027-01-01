@@ -1,0 +1,18 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const candidate=fs.readFileSync('scripts/build-work-search.cjs','utf8').split('const root=process.argv')[0];
+const load=s=>vm.runInNewContext(s+'\nbuildWorkIndex',{require});
+const files=new Map();
+files.set('metadata-data.js','window.M={};');
+for(const p of ['data.js','history/2026-12-30.json','history/2026-12-31.json'])files.set(p,fs.readFileSync(p,'utf8'));
+for(const p of ['entities/song-dec20-apple-60.json','entities/song-dec20-apple-16.json','entities/song-dec20-apple-2.json','entities/song-dec20-apple-18.json'])files.set(p,'{}');
+const all=load(candidate)([...files.keys()],p=>files.get(p));
+const r=id=>all.find(x=>x[3]==='song.html?id='+id);
+assert.equal(new Set(all.map(x=>x[3])).size,all.length);
+assert.equal(r('dec20-apple-60')[1],'Heroine');assert(r('dec20-apple-60')[4].includes('ヒロイン'));
+assert(r('dec20-apple-16')[4].includes('Inside Out'));
+assert(r('dec20-apple-2')[4].includes('Love is Blind (feat. Jung Kook)'));
+assert(r('dec20-apple-18')[4].includes('Prankstar (feat. DPR IAN)'));
+const d={'date':'2027-01-01','charts':[{'name':'Apple Music KR','rows':[{'sid':'a','title':'Original','artist':'X','platform_track_id':'101'},{'sid':'b','title':'Original (Korean Ver.)','artist':'X','platform_track_id':'201'},{'sid':'c','title':'Original (Remix)','artist':'X','platform_track_id':'301'}]}]};
+const h={'date':'2026-12-31','charts':[{'name':'Apple Music KR','rows':[{'sid':'a','title':'Translated title','artist':'X','platform_track_id':'101'},{'sid':'a','title':'Different recording','artist':'X','platform_track_id':'999'}]},{'name':'Genie','rows':[{'sid':'a','title':'Same numeral wrong provider','artist':'X','platform_track_id':'101'}]}]};
+const x=new Map([['metadata-data.js','window.M={};'],['data.js','window.RoomData='+JSON.stringify(d)+';'],['history/2026-12-31.json',JSON.stringify(h)],...['a','b','c'].map(v=>['entities/song-'+v+'.json','{}'])]);
+const y=load(candidate)([...x.keys()],k=>x.get(k));assert.equal(y.length,3);let aa=y.find(v=>v[3]==='song.html?id=a');assert(aa[4].includes('Translated title'));assert(!aa[4].includes('Different recording'));assert(!aa[4].includes('Same numeral wrong provider'));assert(y.find(v=>v[3]==='song.html?id=b'));assert(y.find(v=>v[3]==='song.html?id=c'));console.log('4 real same-SID/provider aliases recovered, exact same route count; distinct language recording/remix and conflicting provider no merge');
