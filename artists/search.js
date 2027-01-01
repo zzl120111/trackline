@@ -22,18 +22,36 @@ window.TracklineArtistSearch=(()=>{
  };
  const multiHan=/^\p{Script=Han}$/u;
  const fandomField=/^(?:历史官方粉丝名|官方粉丝名|粉丝名|粉丝称呼|粉丝名中文释义|中文(?:区)?粉丝(?:名|称呼)|(?:日本|韩国|全球)官方粉丝会)$/u;
+ const additionalNameField=/^(?:中文媒体采访用名|中文媒体资料用名|中文音乐平台用名|中文资料用名（百科／访谈转述）|中文音译别名（百科／访谈转述，非正式汉字姓名）|官方演出合作方中文资料用名|官方中文艺名|官方中文用名（官号原文转载）|YG官方中文资料用名|中文地区资料异写|中文资料称呼|历史中文媒体称呼|历史中文译称／别称|中文区简称|官方地区中文名变体|官方粉丝名称中文常用译法|日文／中文资料用名|中文资料用名|历史中文区粉丝昵称|中文区粉丝名昵称|中文姓名（韩联社中文报道）|官方自用昵称|历史粉丝名|韩文历史爱称|历史官方宣传代号|历史发行商宣传代号（原文拼法）)$/u;
  const nickField=/^(?:花名|艺人花名|团体花名|中文(?:区)?(?:单字)?花名|别称)$/u;
  function related(meta,id){
   const r=(meta?.[id]?.fields??[]).flatMap(([k,value,source])=>{
-   const label=fandomField.test(k)?(k==='粉丝名中文释义'||k==='历史官方粉丝名'?k:'粉丝名'):nickField.test(k)?'花名':/^(?:官方中文名|中文名|其他写法|艺名|原名|本名)$/.test(k)?k:'';
+   const label=k==='历史粉丝名'?'历史粉丝名':k==='官方自用昵称'||k==='韩文历史爱称'?'昵称':k==='历史中文区粉丝昵称'?'花名':k==='中文区粉丝名昵称'?'粉丝名昵称':fandomField.test(k)?(k==='粉丝名中文释义'||k==='历史官方粉丝名'?k:'粉丝名'):nickField.test(k)?'花名':/^(?:官方中文名|中文名|其他写法|艺名|原名|本名)$/.test(k)?k:additionalNameField.test(k)?k:'';
    if(!label||typeof value!=='string'||!/^https:\/\//.test(source??''))return [];
    const alternatives=[];
+   // The following two source fields contain explicit variants in prose.
+   // Do not index editorial descriptions or fandom sentences as a name.
+   if(k==='官方粉丝名称中文常用译法'){
+    const names=value.match(/中文称([\p{Script=Han}、]{2,32})(?:；|;|。|$)/u)?.[1];
+    return (names??'').split('、').filter(Boolean).map(term=>({label:'粉丝名中文常用译法',term,key:compact(term)}));
+   }
+   if(k==='官方地区中文名变体'){
+    const alternative=value.match(/仍使用([\p{Script=Han}]{2,8})[，,]/u)?.[1];
+    if(alternative)alternatives.push(alternative);
+   }
    const outer=value.replace(/[（(]([^）)]+)[）)]/g,(_,inner)=>{
     // Korean/Latin spelling in parentheses can be a name, editorial notes aren't.
-    if(/^[가-힣]{1,15}$|^[a-z][a-z0-9.'-]{1,24}$/iu.test(inner.trim()))alternatives.push(inner.trim());
+    const text=inner.trim();
+    if(k==='历史粉丝名'){const first=text.split(/[；;]/u)[0].trim();if(/^[가-힣 ]{1,15}$|^[a-z][a-z0-9 .'-]{1,24}$/iu.test(first))alternatives.push(first);}
+    if(/^[가-힣]{1,15}$|^[a-z][a-z0-9.'-]{1,24}$/iu.test(text))alternatives.push(text);
+    else if(k==='官方中文名'||additionalNameField.test(k)){
+     const explicit=text.match(/^(?:繁体[：:]|日文[：:]?|媒体另见)([\p{Script=Han}]{2,8})(?=$|[；;])/u)?.[1];
+     if(explicit)alternatives.push(explicit);
+     else if(additionalNameField.test(k)&&/^[\p{Script=Han}]{2,8}$/u.test(text)){const fold=window.TracklineHanFold??(x=>x);const first=value.split(/[（(]/)[0].trim();if(text!==first&&fold(compact(text))===fold(compact(first)))alternatives.push(text);}
+    }
     return '';
    });
-   const parts=[...outer.split(/[、／/；;,，]/),...alternatives].map(v=>v.trim()).filter(Boolean);
+   const parts=[...outer.split(/[、／/；;,，]/),...alternatives].map(v=>additionalNameField.test(k)?v.trim().replace(/^(?:本名|艺名)[：:]?/u,'').replace(/[。！？.!?]+$/u,''):v.trim()).filter(Boolean);
    return parts.map(term=>({label,term,key:compact(term)}));
   });
   return r.filter(x=>x.key);

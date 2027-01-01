@@ -16,7 +16,23 @@
  const valid=(x,mobile)=>typeof x==='string'&&Object.prototype.hasOwnProperty.call(labels,x);
  function normalize(x){return {desktop:valid(x?.desktop,false)?x.desktop:'native',mobile:valid(x?.mobile,true)?x.mobile:'native',hideNative:valid(x?.desktop,false)&&x.desktop!=='native'&&x?.hideNative===true,motion:x?.motion!==false,trail:valid(x?.desktop,false)&&x.desktop!=='native'&&x?.trail===true,blur:valid(x?.desktop,false)&&x.desktop!=='native'&&x?.blur===true,snow:x?.snow!==false,fireworks:x?.fireworks!==false}}
  const svg=(name)=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">'+(icons[name]||icons.star)+'</svg>';
- const cssCursor=(name)=>'url("data:image/svg+xml,'+encodeURIComponent(svg(name))+'") 16 16';
+ // Native CSS cursors cannot host live DOM. Use an actual orthographic projection
+ // of the extruded silhouette; picker, hidden-system cursor and touch feedback use
+ // the same art in a true CSS 3D scene with independent depth planes.
+ const projectedSVG=(name)=>{
+  const content=icons[name]||icons.star,face=(x,y,part,n)=>{
+   const prefix='face'+n+'-',art=content.replace(/id="([^"]+)"/g,(_,id)=>'id="'+prefix+id+'"').replace(/url\(#([^)]+)\)/g,(_,id)=>'url(#'+prefix+id+')');
+   return '<g transform="translate('+x+' '+y+') matrix(.91,-.08,.15,.9,-.6,3.4)" '+part+'>'+art+'</g>';
+  };
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">'+
+   '<defs><filter id="tl-depthShade"><feColorMatrix type="matrix" values=".35 0 0 0 .06 0 .35 0 0 .04 0 0 .42 0 .09 0 0 0 1 0"/></filter></defs>'+
+   face(2.2,2.1,'filter="url(#tl-depthShade)"',1)+face(1.35,1.25,'filter="url(#tl-depthShade)"',2)+face(.55,.55,'',3)+face(0,0,'',4)+'</svg>';
+ };
+ const cssCursor=(name)=>'url("data:image/svg+xml,'+encodeURIComponent(projectedSVG(name))+'") 16 16';
+ const model=(name)=>{
+  const uri=encodeURIComponent(svg(name)).replace(/'/g,'%27');
+  return '<span class="tl-depth-model" data-tl-model="'+name+'" style="--tl-model-art:url(&quot;data:image/svg+xml,'+uri+'&quot;)" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>';
+ };
  const localFestivalBurst=(kind,touch,random=Math.random)=>{
   if(kind!=='knot'&&kind!=='lantern')return null;
   const rand=(a,b)=>a+random()*(b-a),scale=touch?.85:1;
@@ -28,7 +44,7 @@
   return {lifetime,particles,rings:kind==='lantern'?2:0};
  };
 
- if(typeof module!=='undefined'&&module.exports)module.exports={normalize,svg,cssCursor,labels,localFestivalBurst};
+ if(typeof module!=='undefined'&&module.exports)module.exports={normalize,svg,projectedSVG,cssCursor,model,labels,localFestivalBurst};
  if(typeof document==='undefined'||!document.body||window.TracklinePersonalization)return;
  window.TracklinePersonalization=true;
  const read=()=>{try{return normalize(JSON.parse(localStorage.getItem(KEY)||'null'))}catch{return normalize(null)}};
@@ -46,7 +62,7 @@
   grid.replaceChildren();
   for(const [value,label] of Object.entries(labels)){
    const button=document.createElement('button');button.type='button';button.className='tl-personal-choice';button.dataset.value=value;button.setAttribute('aria-pressed',String(state[mode]===value));
-   button.innerHTML='<span class="tl-choice-art" aria-hidden="true">'+(icons[value]?svg(value):nativeIcon)+'</span><span class="tl-choice-name">'+label+'</span><span class="tl-choice-tick" aria-hidden="true">✓</span>';
+   button.innerHTML='<span class="tl-choice-art" aria-hidden="true">'+(icons[value]?model(value):nativeIcon)+'</span><span class="tl-choice-name">'+label+'</span><span class="tl-choice-tick" aria-hidden="true">✓</span>';
    button.addEventListener('click',()=>{state[mode]=value;if(mode==='desktop'&&value==='native'){state.hideNative=false;state.trail=false;state.blur=false;clear();}apply();grid.querySelector('[data-value="'+value+'"]')?.focus({preventScroll:true});});grid.append(button);
   }
  }
@@ -56,11 +72,11 @@
  function apply(save=true){
   document.documentElement.dataset.tlCursor=state.desktop;
   document.documentElement.dataset.tlHideNative=String(state.hideNative&&state.desktop!=='native');
-  hide.checked=state.hideNative;hide.disabled=state.desktop==='native';customPointer.innerHTML=icons[state.desktop]?svg(state.desktop):'';customPointer.hidden=true;
+  hide.checked=state.hideNative;hide.disabled=state.desktop==='native';customPointer.innerHTML=icons[state.desktop]?model(state.desktop):'';customPointer.hidden=true;
   document.documentElement.style.setProperty('--tl-cursor',icons[state.desktop]?cssCursor(state.desktop):'auto');
   motion.checked=state.motion;trail.checked=state.desktop!=='native'&&state.trail;blur.checked=state.desktop!=='native'&&state.blur;trail.disabled=blur.disabled=state.desktop==='native';snow.checked=state.snow;fireworks.checked=state.fireworks;document.documentElement.dataset.tlFestivalSnow=String(state.snow);document.documentElement.dataset.tlFestivalFireworks=String(state.fireworks);renderPicker();
   const kind=coarse.matches?state.mobile:state.desktop;
-  preview.innerHTML=icons[kind]?svg(kind):'✦';
+  preview.innerHTML=icons[kind]?model(kind):'✦';
   box.querySelector('.tl-personal-label').textContent='个性化';
   if(!state.motion||reduced.matches)clear();
   if(save){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
@@ -79,7 +95,7 @@
  function effect(e,kind,move){
   if(!state.motion||reduced.matches||!icons[kind]||box.contains(e.target)||e.target?.closest?.('input,textarea,select,[contenteditable]'))return;
   const now=performance.now();if(move&&now-last<(state.trail?45:120))return;last=now;
-  const node=document.createElement('i');node.className='tl-personal-spark tl-spark-'+kind+(move?' tl-spark-move':'')+(move&&state.trail?' tl-spark-trail':'')+(move&&state.blur?' tl-spark-blur':'');node.setAttribute('aria-hidden','true');node.style.left=e.clientX+'px';node.style.top=e.clientY+'px';node.innerHTML=svg(kind);
+  const node=document.createElement('i');node.className='tl-personal-spark tl-spark-'+kind+(move?' tl-spark-move':'')+(move&&state.trail?' tl-spark-trail':'')+(move&&state.blur?' tl-spark-blur':'');node.setAttribute('aria-hidden','true');node.style.left=e.clientX+'px';node.style.top=e.clientY+'px';node.innerHTML=model(kind);
   let lifetime=650;const rand=(a,b)=>a+Math.random()*(b-a);
   if(!move&&kind==='snow'){lifetime=Math.round(rand(1600,2400));const drift=rand(12,24)*(Math.random()>.5?1:-1);node.style.setProperty('--flake-life',lifetime+'ms');node.style.setProperty('--flake-drift',drift+'px');node.style.setProperty('--flake-return',(-drift*.42)+'px');node.style.setProperty('--flake-fall',rand(36,52)+'px');node.style.setProperty('--flake-turn',rand(24,66)*(drift>0?1:-1)+'deg');}
   if(!move&&kind==='fireworks'){lifetime=Math.round(rand(1050,1400));node.style.setProperty('--firework-life',lifetime+'ms');const total=e.pointerType==='touch'?10:14,angle=rand(0,Math.PI*2);const palettes=[['#ffd477','#f4a371','#d87d9e'],['#a9d9fc','#d9b7f4','#f7d98d'],['#efc46f','#aad8bc','#f1adc4'],['#ed9db6','#ffc97a','#a9c1f8']];const palette=palettes[Math.floor(Math.random()*palettes.length)];for(let i=0;i<total;i++){const inner=i%3===0,a=angle+2*Math.PI*i/total+rand(-.075,.075),dist=rand(inner?15:29,inner?24:44)*(e.pointerType==='touch'?.85:1);const particle=document.createElement('span');particle.className='tl-click-firework'+(inner?' tl-click-firework-inner':'');particle.style.setProperty('--dx',Math.cos(a)*dist+'px');particle.style.setProperty('--dy',Math.sin(a)*dist+'px');particle.style.setProperty('--rot',a+'rad');particle.style.setProperty('--tail',rand(inner?5:9,inner?8:14)+'px');particle.style.setProperty('--dot-color',palette[i%palette.length]);particle.style.setProperty('--ray-delay',Math.round(inner?rand(90,160):rand(0,65))+'ms');node.append(particle);}}
@@ -94,7 +110,7 @@
   setTimeout(()=>{node.remove();sparks=sparks.filter(x=>x!==node)},lifetime+40);
  }
  document.addEventListener('pointerdown',e=>effect(e,e.pointerType==='touch'?state.mobile:state.desktop,false),{passive:true});
- document.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.buttons===0){if(state.hideNative&&icons[state.desktop]){customPointer.hidden=false;customPointer.style.left=e.clientX+'px';customPointer.style.top=e.clientY+'px';}else customPointer.hidden=true;effect(e,state.desktop,true)}},{passive:true});
+ document.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.buttons===0){if(state.hideNative&&icons[state.desktop]&&!e.target?.closest?.('input,textarea,select,option,[contenteditable],.tl-personal')){customPointer.hidden=false;customPointer.style.left=e.clientX+'px';customPointer.style.top=e.clientY+'px';}else customPointer.hidden=true;if(state.trail||state.blur)effect(e,state.desktop,true)}},{passive:true});
  document.addEventListener('pointerleave',()=>{customPointer.hidden=true});
  window.addEventListener('blur',()=>{customPointer.hidden=true});
  window.addEventListener('storage',e=>{if(e.key===KEY){state=read();apply(false)}});

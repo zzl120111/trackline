@@ -1,0 +1,33 @@
+/* Depth treatment of Trackline's existing visual identity only.
+   A true perspective projection of four offset face planes behind the original
+   logo. The first/front mark remains accessible, clickable and unchanged. */
+.brand:has(>.tl-theme-depth){position:relative;isolation:isolate}
+.brand>.tl-theme-depth{pointer-events:none!important;user-select:none;position:absolute;display:block;width:2rem;height:2rem;left:0;top:50%;z-index:-1;transform:translateY(-50%) perspective(80px) rotateX(13deg) rotateY(-20deg) rotateZ(-2deg);transform-style:preserve-3d}
+.tl-theme-depth>i{position:absolute;display:block;inset:0;background:var(--tl-theme-art) center/contain no-repeat;pointer-events:none;backface-visibility:hidden}
+.tl-theme-depth>i:nth-child(1){transform:translateZ(-6px);filter:brightness(.42) saturate(.8)}
+.tl-theme-depth>i:nth-child(2){transform:translateZ(-4px);filter:brightness(.56)}
+.tl-theme-depth>i:nth-child(3){transform:translateZ(-3px);filter:brightness(.7)}
+.tl-theme-depth>i:nth-child(4){transform:translateZ(-2px);filter:brightness(.85) var(--tl-mark-shadow,drop-shadow(0 0 0 transparent))}
+.brand:has(>.tl-theme-depth)>.brandmark{transform:perspective(80px) rotateX(13deg) rotateY(-20deg) rotateZ(-2deg);transform-style:preserve-3d}
+.tl-theme-depth[data-depth-theme="dual"]{--tl-mark-shadow:drop-shadow(0 1px 2px #d5b16d70)}
+.tl-theme-depth[data-depth-theme="spring-festival"]{--tl-mark-shadow:drop-shadow(0 1px 2px #c8536370)}
+.tl-theme-depth[data-depth-theme="lantern-festival"]{--tl-mark-shadow:drop-shadow(0 1px 2px #e5a45880)}
+.tl-theme-depth[data-depth-theme="spring"]{--tl-mark-shadow:drop-shadow(0 1px 2px #7fc6a780)}
+.tl-theme-depth[data-depth-theme="summer"]{--tl-mark-shadow:drop-shadow(0 1px 2px #57a7d080)}
+.tl-theme-depth[data-depth-theme="autumn"]{--tl-mark-shadow:drop-shadow(0 1px 2px #d4936670)}
+.tl-theme-depth[data-depth-theme="winter"]{--tl-mark-shadow:drop-shadow(0 1px 2px #7da4d680)}
+@media(pointer:coarse),(max-width:680px){.tl-theme-depth>i:nth-child(2),.tl-theme-depth>i:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){.brand>.tl-theme-depth,.brand:has(>.tl-theme-depth)>.brandmark{animation:none!important}}
+@supports not (transform-style:preserve-3d){.brand>.tl-theme-depth{display:none}.brand:has(>.tl-theme-depth)>.brandmark{transform:none}}
+
+/* The themed hero art extends the same model into space on the landing page.
+   It is deliberately behind all readable content and cannot capture gestures. */
+.hero>.tl-theme-stage{position:absolute;pointer-events:none!important;display:block;user-select:none;right:3%;top:4%;width:clamp(72px,18vw,170px);aspect-ratio:1;z-index:-1;transform-style:preserve-3d;transform:perspective(330px) rotateX(20deg) rotateY(-29deg) rotateZ(-12deg)}
+.tl-theme-stage>i{position:absolute;display:block;inset:19%;opacity:.22;background:var(--tl-theme-art) center/contain no-repeat;pointer-events:none}
+.tl-theme-stage>i:nth-child(1){inset:3%;border:1.8px solid var(--tl-season-edge,#caaacd);border-radius:50%;transform:translateZ(-18px);background:none}
+.tl-theme-stage>i:nth-child(2){inset:10%;border:1px solid var(--tl-season-edge,#caaacd);border-radius:50%;transform:translateZ(-7px) rotateX(48deg);background:none}
+.tl-theme-stage>i:nth-child(3){transform:translateZ(-3px);filter:brightness(.47)}
+.tl-theme-stage>i:nth-child(4){transform:translateZ(8px);filter:none}
+@media(pointer:coarse),(max-width:680px){.hero>.tl-theme-stage{width:72px;right:1%;top:2%}.tl-theme-stage>i{opacity:.13}.tl-theme-stage>i:nth-child(2){display:none}}
+@media(prefers-reduced-motion:reduce){.tl-theme-stage{animation:none!important}}
+@supports not (transform-style:preserve-3d){.tl-theme-stage{display:none!important}}
