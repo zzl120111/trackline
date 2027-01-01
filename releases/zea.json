@@ -108,28 +108,51 @@
         }
       ],
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0e/6a/79/0e6a79f1-edd2-a18b-69ce-ecfb53787132/cover_KM0015556_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/leap-for-detonation-single/1642524957?uo=4",
-        "w": 600,
-        "h": 600,
+        "provider": "Genie",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=80102573",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/080/102/573/80102573_1382346396487_1_600x600.JPG/dims/resize/Q_80,0",
         "title": "Leap For Detonation - Single",
         "note": "准确发行源原始封面，实际下载及解码验证；浏览器缓存。",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。",
-        "sha256": "86b6bc305e41fb48bf777d81f78c0538d299afd19c649416f9a1f3024fbfc030",
-        "pixelSha256": "6646e4a4505a7171e938729cb3af5aa708049e5d88e8479b1de14ad4bf7dbffe",
+        "w": 600,
+        "h": 600,
+        "sha256": "6ad3fef1311448f02bc7c451cbff7b2a1d4b7fa0c9c6249c92225509fc7fbc44",
+        "pixelSha256": "962cadcdec0f07ccfbfd7031458248a3ebb94ca6851574cd54e1c2738eb75721",
+        "method": "Genie官方Leap For Detonation (Single) 2010.03.25、ZE:A、Intro、All Day Long Original Ver.、Man 2 Man合共三曲，明确不是重装4曲款。仅引用公开600px原图，不获取音频、不存未授权封面。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "86b6bc305e41fb48bf777d81f78c0538d299afd19c649416f9a1f3024fbfc030",
-          "verdict": "unclear",
-          "reason": "600老版群像脸部严重过曝模糊，字形边界也有软糊",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "acceptable",
+          "sha256": "6ad3fef1311448f02bc7c451cbff7b2a1d4b7fa0c9c6249c92225509fc7fbc44",
+          "reason": "Genie Leap For Detonation原封面黑字、专辑标识和白色版式轮廓明确，底部原作有过曝小比例群像但人物排列和服饰清楚可辨；普通展示而非高清。",
+          "checkedAt": "2027-01-02T02:30:02+08:00"
         },
-        "qualityExcluded": true,
         "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "displayQuality": "acceptable-standard"
       },
-      "routeId": "e257b2fe33b0282615148"
+      "routeId": "e257b2fe33b0282615148",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0e/6a/79/0e6a79f1-edd2-a18b-69ce-ecfb53787132/cover_KM0015556_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/leap-for-detonation-single/1642524957?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Leap For Detonation - Single",
+          "note": "准确发行源原始封面，实际下载及解码验证；浏览器缓存。",
+          "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。",
+          "sha256": "86b6bc305e41fb48bf777d81f78c0538d299afd19c649416f9a1f3024fbfc030",
+          "pixelSha256": "6646e4a4505a7171e938729cb3af5aa708049e5d88e8479b1de14ad4bf7dbffe",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "86b6bc305e41fb48bf777d81f78c0538d299afd19c649416f9a1f3024fbfc030",
+            "verdict": "unclear",
+            "reason": "600老版群像脸部严重过曝模糊，字形边界也有软糊",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        }
+      ]
     },
     {
       "title": "R2 + 하루종일 - Single",
@@ -162,7 +185,19 @@
         "source": "https://music.apple.com/us/album/r2-%ED%95%98%EB%A3%A8%EC%A2%85%EC%9D%BC-single/1642524713?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "3f36c57e6bfc2020214cc6efd9372cf524814db6f0e7c715a52a56321155c306",
+        "pixelSha256": "bb097f5588b2b7a4b8eabecc815a0c9cfcf04da637153b42438e8ee27f5e09a6",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "3f36c57e6bfc2020214cc6efd9372cf524814db6f0e7c715a52a56321155c306",
+          "reason": "手写文字清楚，合照主体偏软，普通版。",
+          "checkedAt": "2027-01-02T01:48:00+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e450b263a6f4ca6717c15"
     },
@@ -216,7 +251,17 @@
         "source": "https://music.apple.com/us/album/level-up-single/1642515258?uo=4",
         "w": 600,
         "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。",
+        "sha256": "7832085ea0b1e572eb112e6266fc55a97503c6c5a8e7f2e6981871d30b20e5cb",
+        "pixelSha256": "dd19f51a9989d5c758608daf62a642e34ee328ecdc161681145e7056199030e4",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "7832085ea0b1e572eb112e6266fc55a97503c6c5a8e7f2e6981871d30b20e5cb",
+          "reason": "黄色图形标识、方格背景和细线清楚。",
+          "checkedAt": "2027-01-02T01:48:00+08:00"
+        }
       },
       "routeId": "e580af0d6ce7689929d50"
     },
@@ -850,7 +895,16 @@
         "w": 600,
         "h": 600,
         "title": "SPECTACULAR",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "sha256": "b6040854cd39d920303aab16fdb724ddee3343f6e0268006ed485405fe2a9a05",
+        "pixelSha256": "5fc8afdad3fd4a9acba647c24039129f4ed2898817617bb876969f10e6dab52c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "b6040854cd39d920303aab16fdb724ddee3343f6e0268006ed485405fe2a9a05",
+          "reason": "拼贴三角图及紫色字标字缘清楚。",
+          "checkedAt": "2027-01-02T01:48:00+08:00"
+        }
       }
     },
     {
@@ -1735,24 +1789,45 @@
       "routeId": "ebc9a8e41ce8caef2e96d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/67/8d/84678d74-14fb-e678-9e0a-cbefaec58e6d/cover_KM0015566_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1642516427",
-        "w": 600,
-        "h": 600,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/67/8d/84678d74-14fb-e678-9e0a-cbefaec58e6d/cover_KM0015566_1.jpg/1000x1000bb.jpg",
         "title": "Marry Me - Single",
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
-        "sha256": "ac8e7f98f03f5690082dea046773b40f8843e2574d7848eab8a7cf9f94659253",
-        "pixelSha256": "94767f42535256cacc423203ad5560f411824fe3ca3a305119a19abe0dda8166",
-        "strictHd": false,
+        "w": 1000,
+        "h": 1000,
+        "sha256": "84d7e6f4bc29a8e1db5fb4fbf900dcf4e3c07efb4c6a3b86e1ccbd479cf7ebdb",
+        "pixelSha256": "f75abe0e788fd62a22c559833a7474f9f952a2602b018ff20cf351de9780a5b4",
+        "method": "同一原平台封面文件标识的公开大尺寸响应；沿用既有精确发行关联。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "原像素面部及服装细节明显平滑",
+          "verdict": "clear",
+          "sha256": "84d7e6f4bc29a8e1db5fb4fbf900dcf4e3c07efb4c6a3b86e1ccbd479cf7ebdb",
+          "reason": "原图建筑线格、窗框、衣服及标题局部清楚。",
+          "checkedAt": "2027-01-02T01:44:00+08:00"
+        }
+      },
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/67/8d/84678d74-14fb-e678-9e0a-cbefaec58e6d/cover_KM0015566_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1642516427",
+          "w": 600,
+          "h": 600,
+          "title": "Marry Me - Single",
+          "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
           "sha256": "ac8e7f98f03f5690082dea046773b40f8843e2574d7848eab8a7cf9f94659253",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
-      }
+          "pixelSha256": "94767f42535256cacc423203ad5560f411824fe3ca3a305119a19abe0dda8166",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "原像素面部及服装细节明显平滑",
+            "sha256": "ac8e7f98f03f5690082dea046773b40f8843e2574d7848eab8a7cf9f94659253",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "The Classic - Single",
@@ -2043,7 +2118,27 @@
           }
         }
       ],
-      "routeId": "ec7b1c8ee7061737352ce"
+      "routeId": "ec7b1c8ee7061737352ce",
+      "cover": {
+        "provider": "CDJapan",
+        "source": "https://www.cdjapan.co.jp/product/HMCX-1100",
+        "url": "https://st.cdjapan.co.jp/pictures/l/10/10/HMCX-1100.jpg?v=1",
+        "title": "ZE:A!",
+        "w": 500,
+        "h": 360,
+        "sha256": "80e2477ac294f28064971e66bde46df5b0468ac1940895bdcf563feb4b8a62e9",
+        "pixelSha256": "bfb57fc8089a5525ac65c5eed6caf0586f4df30a02346b63904915ddf1a4ff1d",
+        "method": "同编号HMCX-1100、ZE:A! CD+DVD、原始9首目录在既有发行记录；CDJapan商品页展示唯一产品编号及正面封套，保持其公开引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "80e2477ac294f28064971e66bde46df5b0468ac1940895bdcf563feb4b8a62e9",
+          "reason": "实体专辑正面完整构图，衣纹细节尚清楚但短边360，不计严格。",
+          "checkedAt": "2027-01-02T01:46:00+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
+      }
     },
     {
       "title": "Love☆Letter (通常盤)",
@@ -2105,7 +2200,27 @@
           }
         }
       ],
-      "routeId": "e43f8f7905f7b6c576ba1"
+      "routeId": "e43f8f7905f7b6c576ba1",
+      "cover": {
+        "provider": "CDJapan",
+        "source": "https://www.cdjapan.co.jp/product/HMCX-1102",
+        "url": "https://st.cdjapan.co.jp/pictures/l/10/12/HMCX-1102.jpg?v=1",
+        "title": "Love☆Letter (通常盤)",
+        "w": 400,
+        "h": 400,
+        "sha256": "0d421c3e75af61dfe61fe2d6f03f2a0f8d363d61a4d3c23368953b51baddf023",
+        "pixelSha256": "30a49ff128e7ccb4c0b3b62db74fe8f444d5315d1667fcb4bf9ae8eb43037393",
+        "method": "同编号HMCX-1102、Love Letter Regular Edition、原始4曲；CDJapan商品页展示唯一产品编号及正面封套，保持其公开引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "0d421c3e75af61dfe61fe2d6f03f2a0f8d363d61a4d3c23368953b51baddf023",
+          "reason": "400像素真实封套，装饰纹样和人物构图可辨，普通清晰度。",
+          "checkedAt": "2027-01-02T01:46:00+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
+      }
     },
     {
       "title": "Love☆Letter (初回限定盤)",
@@ -2177,7 +2292,19 @@
         "w": 200,
         "h": 200,
         "title": "Love☆Letter (初回限定盤)",
-        "note": "该具体日本实体发行的Billboard JAPAN商品页原封面；实际解码仅作来源引用。"
+        "note": "该具体日本实体发行的Billboard JAPAN商品页原封面；实际解码仅作来源引用。",
+        "sha256": "08b27a6831fd69b3eb0377e08812295f62019669f9a85e0c28cc27c17e5bf344",
+        "pixelSha256": "c22324aca475d47b5c00a62011578b1bf95184cc3c33f0500ba2f8f7a0b308db",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "08b27a6831fd69b3eb0377e08812295f62019669f9a85e0c28cc27c17e5bf344",
+          "reason": "200像素牛皮纸风格标识与贴纸文字可辨，非严格。",
+          "checkedAt": "2027-01-02T01:50:30+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "ec791a9dca731679fd14c"
     },
@@ -2264,7 +2391,19 @@
         "w": 200,
         "h": 200,
         "title": "Here I am（日本盤）",
-        "note": "该具体日本实体发行的Billboard JAPAN商品页原封面；实际解码仅作来源引用。"
+        "note": "该具体日本实体发行的Billboard JAPAN商品页原封面；实际解码仅作来源引用。",
+        "sha256": "08f1df19647e6907b7272a0c23ee326b83007a43df2ce0cb2c2b4beec8a5421d",
+        "pixelSha256": "41bc3828cfdcdfac671c2ea4253229264e15272d636b9893cb88def4a4dab0c5",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "08f1df19647e6907b7272a0c23ee326b83007a43df2ce0cb2c2b4beec8a5421d",
+          "reason": "200像素合照标题及整体色块可读，非严格。",
+          "checkedAt": "2027-01-02T01:50:30+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e41778364de8b10a1412d"
     },
@@ -2413,7 +2552,19 @@
         "w": 200,
         "h": 200,
         "title": "Watch Out!! ～熱愛注意報～ (Type A)",
-        "note": "该具体日本实体发行的Billboard JAPAN商品页原封面；实际解码仅作来源引用。"
+        "note": "该具体日本实体发行的Billboard JAPAN商品页原封面；实际解码仅作来源引用。",
+        "sha256": "bc21ec58af2867838dc36d6d99e76bed38975232f7aa67d89de05019e2af4af8",
+        "pixelSha256": "27d814a1d58b94ee16a35a8a9676b64732b665f61cbb4b3a0b7d9e3fb3220447",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "bc21ec58af2867838dc36d6d99e76bed38975232f7aa67d89de05019e2af4af8",
+          "reason": "200像素来源仅普通小图，能辨真封面构图和印刷标题。",
+          "checkedAt": "2027-01-02T01:50:30+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e5a48e21dacb699fd4080"
     },
@@ -2543,7 +2694,19 @@
         "w": 200,
         "h": 200,
         "title": "Watch Out!! ～熱愛注意報～ (Type B)",
-        "note": "该具体日本实体发行的Billboard JAPAN商品页原封面；实际解码仅作来源引用。"
+        "note": "该具体日本实体发行的Billboard JAPAN商品页原封面；实际解码仅作来源引用。",
+        "sha256": "51749a0b79d7659af873f1f3ce6f0bbba642c09e39db46ed3b0fb6559aea7955",
+        "pixelSha256": "7ec0c613a83c52e2d86ba947cfc1979adb4ecbf14f2e9cf66bbcb8667a7cf7c6",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "51749a0b79d7659af873f1f3ce6f0bbba642c09e39db46ed3b0fb6559aea7955",
+          "reason": "200像素浅蓝团照可辨版式但人物细节不足，普通备选。",
+          "checkedAt": "2027-01-02T01:50:30+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e6a997a1ba45d61d4f94b"
     },
@@ -2880,7 +3043,17 @@
         "title": "LOVE COACH (Rude Questian Remix) - Single",
         "w": 600,
         "h": 600,
-        "note": "同版次Apple原封面，实际解码尺寸；图源引用，尚未查得更清晰Spotify同版图。"
+        "note": "同版次Apple原封面，实际解码尺寸；图源引用，尚未查得更清晰Spotify同版图。",
+        "sha256": "3edaff51b88d345da4eda84e53a3547707f673fc44a66be3d0faff5147c3ff8d",
+        "pixelSha256": "354e6ae393e0f0529e74777564714689665fbb1c2b07b2798f0de1e820850c22",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "3edaff51b88d345da4eda84e53a3547707f673fc44a66be3d0faff5147c3ff8d",
+          "reason": "泼墨笔画边沿清楚，全图排版可辨",
+          "checkedAt": "2027-01-02T01:54:50+08:00"
+        }
       },
       "routeId": "e674b7ebac372454a0122"
     },
@@ -3046,14 +3219,37 @@
         "sha256": "c501ec7162a01156373a09a731bbf94dea63dee53949b83c9fd0e938b4a40ff9",
         "clarityReview": {
           "method": "visual-original",
+          "verdict": "acceptable",
           "sha256": "c501ec7162a01156373a09a731bbf94dea63dee53949b83c9fd0e938b4a40ff9",
-          "verdict": "unclear",
-          "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
-          "checkedAt": "2026-12-29T16:19:25.650943+00:00"
+          "reason": "相片聚光舞台人物和纹理有软化但整体可辨。",
+          "checkedAt": "2027-01-02T01:44:00+08:00"
         },
-        "qualityExcluded": true
+        "pixelSha256": "dd9784e689228ab38f017fd0d9e0743fb632cf6fbfb74ab1c595918362fcfdef",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
-      "routeId": "e4983d5e2f8303656b337"
+      "routeId": "e4983d5e2f8303656b337",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/28/4f/72/284f728b-1d0a-478d-1378-d3e2f98f0270/HMCX-1122_ZEA_B1400_1400.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/jp/album/phoenix-type-b/551589030?uo=4",
+          "title": "PHOENIX (Type-B)",
+          "w": 600,
+          "h": 600,
+          "note": "同版次Apple原封面，实际解码尺寸；图源引用，尚未查得更清晰Spotify同版图。",
+          "sha256": "c501ec7162a01156373a09a731bbf94dea63dee53949b83c9fd0e938b4a40ff9",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "c501ec7162a01156373a09a731bbf94dea63dee53949b83c9fd0e938b4a40ff9",
+            "verdict": "unclear",
+            "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
+            "checkedAt": "2026-12-29T16:19:25.650943+00:00"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "Watch Out !! ~熱愛注意報~ (Type-C)",

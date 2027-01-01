@@ -703,7 +703,18 @@
         "w": 600,
         "h": 600,
         "title": "Come on baby tonight ('Ditto' Original Soundtrack)",
-        "method": "原已存同版Apple Music artwork的同一文件路径，平台600像素变体实际解码；未确认更佳Spotify同版图时备选。"
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "sha256": "778a88dd4579acd54245a008318d6bb73a34356e27a7d6293d31ce284b3f0a5a",
+        "pixelSha256": "a299eb27e2d123036de4e30186f1cd990f350174a1ba62f9c4df0baf023693c8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "778a88dd4579acd54245a008318d6bb73a34356e27a7d6293d31ce284b3f0a5a",
+          "reason": "原声人物摄影和标题可读，但旧图略暖柔焦。",
+          "checkedAt": "2027-01-02T01:47:00+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/come-on-baby-tonight-ditto-original-soundtrack-single/1654444304?uo=4"

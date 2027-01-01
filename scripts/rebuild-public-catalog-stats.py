@@ -4,7 +4,7 @@ No checked-in source is mutated. Actual observation time and immutable source
 commit time are separate. Prior successful Pages snapshot history is carried
 forward only as existing observed records, never interpolated or invented.
 """
-import argparse, importlib.util, json, os, re, time
+import argparse, functools, importlib.util, json, os, re, time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -124,6 +124,16 @@ def load_builder():
     p=Path(__file__).with_name('build-catalog-stats.py')
     spec=importlib.util.spec_from_file_location('trackline_stats_builder',p)
     mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+    # Exact full-record memoization within *one immutable source snapshot*.
+    # No cross-source cache, no weakened whitelist, no approximate matching.
+    raw_cover_valid=mod.cover_valid
+    @functools.lru_cache(maxsize=32768)
+    def cover_checked(payload,root):
+        return raw_cover_valid(json.loads(payload),root)
+    def cover_valid(c,root):
+        if not isinstance(c,dict):return raw_cover_valid(c,root)
+        return cover_checked(json.dumps(c,sort_keys=True,separators=(',',':'),ensure_ascii=False),root)
+    mod.cover_valid=cover_valid
     return mod.build
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -135,7 +145,22 @@ def main():
     root=a.root.resolve()
     if root.name!='public':raise SystemExit('refuse to rewrite anything other than isolated public build')
     out=root/'catalog-stats.json'
-    old=read(out);prior=read(a.prior);state=read(root/'catalog-stats-state.json')
+    old=read(out);state=read(root/'catalog-stats-state.json')
+    try:prior=read(a.prior)
+    except (ValueError,OSError) as e:
+        print('Previous stats artifact not readable; retain committed observations only:',str(e))
+        prior={}
+    if not isinstance(prior,dict):prior={}
+
+    # A corrupted optional cache must not block a truthful fresh decode.
+    if os.environ.get('TRACKLINE_VERIFIED_PHOTO_CACHE'):
+        try:
+            cache=read(Path(os.environ['TRACKLINE_VERIFIED_PHOTO_CACHE']))
+            if cache.get('schema')!='trackline-decoded-sha.v1' or not isinstance(cache.get('images'),dict):
+                raise ValueError('optional decoder cache schema')
+        except (ValueError,OSError,AttributeError) as e:
+            print('Previous decoder cache invalid; fresh decode:',str(e))
+            os.environ.pop('TRACKLINE_VERIFIED_PHOTO_CACHE',None)
     observed=datetime.now(SGT).isoformat(timespec='microseconds')
     t=time.monotonic()
     data=build_public(root,old,prior,state,a.source,a.source_committed_at,observed,load_builder())

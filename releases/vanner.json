@@ -1286,18 +1286,38 @@
       "routeId": "e70105bb131ca8de3e66a",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/ab/87/ceab878c-cd1b-e229-75e0-2dc8d3d411a5/5063857854566_cover.jpg/100x100bb.jpg",
         "source": "https://music.apple.com/us/album/6832590431",
-        "w": 100,
-        "h": 100,
-        "title": "Red Lights on My Skin (Vanner)"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/ab/87/ceab878c-cd1b-e229-75e0-2dc8d3d411a5/5063857854566_cover.jpg/1000x1000bb.jpg",
+        "title": "Red Lights on My Skin (Vanner)",
+        "w": 1000,
+        "h": 1000,
+        "sha256": "0df667f5c3b0f973f46c493ffa7d40ec858a3cb3478e8a385c2b24ce402f3042",
+        "pixelSha256": "242b5b59e3f5d313ce676be69fcf38b5146b6e06c9970398aea294774ecf14dd",
+        "method": "同一原平台封面文件标识的公开大尺寸响应；沿用既有精确发行关联。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "0df667f5c3b0f973f46c493ffa7d40ec858a3cb3478e8a385c2b24ce402f3042",
+          "reason": "漫画封面墨线、红色头巾笔触和肌理细节锐利。",
+          "checkedAt": "2027-01-02T01:46:00+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/6832590431",
       "identityExcluded": true,
       "identityNote": "身份纠错：此录音为意大利电子音乐制作人VANNER(it)，Fahm Studios，与韩国男子团体VANNER不是同一身份；保留历史链接，不计团体作品。",
       "identitySource": "https://inflyteapp.com/r/oetvh6",
-      "identitySource2": "https://www.beatport.com/track/red-lights-on-my-skin/31276695"
+      "identitySource2": "https://www.beatport.com/track/red-lights-on-my-skin/31276695",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/ab/87/ceab878c-cd1b-e229-75e0-2dc8d3d411a5/5063857854566_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/6832590431",
+          "w": 100,
+          "h": 100,
+          "title": "Red Lights on My Skin (Vanner)"
+        }
+      ]
     },
     {
       "title": "V (CD edition)",
@@ -1489,7 +1509,27 @@
           "routeId": "t782febed646d3270ed51"
         }
       ],
-      "routeId": "e70697b72ec39657205e8"
+      "routeId": "e70697b72ec39657205e8",
+      "cover": {
+        "provider": "Kpopalbums",
+        "source": "https://www.kpopalbums.com/products/vanner-v-1st-debut-album-cd-booklet-2p-photocard-tracking-k-pop-sealed-new-boy-group-vanner-v-1st",
+        "url": "https://www.kpopalbums.com/cdn/shop/products/dad8c54137b15f5d89d558580b5af0ebcc51d56816998fb97497cbef0c0b041c.jpg?v=1617371041",
+        "title": "V (CD edition)",
+        "w": 500,
+        "h": 500,
+        "sha256": "df9f35d4ae15932b0f5a041f5429121bc00ba0bda4d6be3c9bbe6e6842d2496b",
+        "pixelSha256": "b6845eca810659f752a8aef817162a3d2fe44e3cbcf136fd903d0a660cadefef",
+        "method": "同VANNER首张V实体版17曲，第14–17明确CD Only，实际产品目录、题名及封面一致；非数字13曲版。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "df9f35d4ae15932b0f5a041f5429121bc00ba0bda4d6be3c9bbe6e6842d2496b",
+          "reason": "图像版面自身为相册设计且照片较软；不计高清",
+          "checkedAt": "2027-01-02T01:53:29+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
+      }
     }
   ],
   "routeHistory": []

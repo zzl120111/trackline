@@ -33,7 +33,17 @@
         "source": "https://music.apple.com/us/album/vanilla-single/1570092875",
         "title": "Vanilla - Single",
         "w": 600,
-        "h": 600
+        "h": 600,
+        "sha256": "fb2ff3bc3bd43d313a549c7e905cfc3d5773c6ebd9aa7f1b7e300d6eb3dffac0",
+        "pixelSha256": "322f336e9be1b001b2932c8b6677955cf49edbacac82e2154ec81266c928b3cd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "粉色柔焦原画，整体人物及图案可辨但局部面容偏软；完整原图和1:1像素局部实查。",
+          "sha256": "fb2ff3bc3bd43d313a549c7e905cfc3d5773c6ebd9aa7f1b7e300d6eb3dffac0",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       }
     },
     {
@@ -72,12 +82,55 @@
       "typeSource": "https://music.apple.com/us/album/1588853619",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c6/a1/92/c6a1920c-c60d-037e-a35a-a8bbe30b9307/21UM1IM23701.rgb.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1588853619",
-        "w": 600,
-        "h": 600,
-        "title": "Light a Wish"
+        "title": "Light a Wish",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733d42cd69c17a79576a82b0b6",
+        "source": "https://open.spotify.com/album/4rweatsYVwajSONjLE5Qi9",
+        "w": 640,
+        "h": 640,
+        "sha256": "8f303235eaa3793cc30f8192f4b9dfb63769a9d24874736ebc9e06830f4c2b75",
+        "pixelSha256": "5ef53342b30c5342ffd08ab90ffdb21020ab6a04ccbd0006e2b10d15ee7b437b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "640px人物衣饰、画面标题与人像细节清楚；旧源未成功解码，不宣称视觉优越。",
+          "sha256": "8f303235eaa3793cc30f8192f4b9dfb63769a9d24874736ebc9e06830f4c2b75",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c6/a1/92/c6a1920c-c60d-037e-a35a-a8bbe30b9307/21UM1IM23701.rgb.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1588853619",
+          "w": 600,
+          "h": 600,
+          "title": "Light a Wish"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/4rweatsYVwajSONjLE5Qi9",
+          "sourcePageSha256": "1d282b71c01be7c2d5281b35737896071359bdec23d94c848295753e289e1da3",
+          "sourceTitle": "Light a Wish",
+          "artist": "LIGHTSUM",
+          "releaseDate": "2021-10-13",
+          "spotifyMetadataDate": "2021-10-13",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "VIVACE",
+            "You, jam",
+            "Popcorn"
+          ],
+          "sourceTrackIds": [
+            "4t2A9XnGWrIqzKOYKYfPTr",
+            "5TQc5UXJqciohmOLbHDyEF",
+            "5N3DRYuYkFMPOeLTS0jYTf"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c6/a1/92/c6a1920c-c60d-037e-a35a-a8bbe30b9307/21UM1IM23701.rgb.jpg/600x600bb.jpg",
+          "previousReview": "无法读取旧源；同版次核实新源，但未作视觉优劣结论。"
+        }
       },
       "routeId": "ef83518d13d7b35eac4be",
       "catalogCount": 3,
@@ -108,7 +161,17 @@
         "source": "https://music.apple.com/us/album/1867123353",
         "w": 600,
         "h": 600,
-        "title": "Beautiful Pain (SANGAH, CHOWON, JUHYEON)"
+        "title": "Beautiful Pain (SANGAH, CHOWON, JUHYEON)",
+        "sha256": "dd24910d472bbcf4c86927f5c3a9b22e98ea4fb61a44efeb6fc0eafc347eaad2",
+        "pixelSha256": "ccd808dab394c2518b0786e38516b4e7232d2571b8db2940158074f343e2a365",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "文字清晰但人物为原拍柔焦，细节不足；完整原图和1:1像素局部实查。",
+          "sha256": "dd24910d472bbcf4c86927f5c3a9b22e98ea4fb61a44efeb6fc0eafc347eaad2",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "routeId": "ec4e988f4da23bd6e3fca",
       "catalogCount": 1,
@@ -139,7 +202,17 @@
         "source": "https://music.apple.com/us/album/1802485973",
         "w": 600,
         "h": 600,
-        "title": "POSE!"
+        "title": "POSE!",
+        "sha256": "ac0e34d8e1453d49c7da677f826422c141c58e819c28e45f8ff998ee5865d901",
+        "pixelSha256": "93d4477337bbafc3fd57435ca1fd61dc39b0411888c01f37b57ddf92ef9ddd6c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "金属倒影和原始颗粒边缘可辨；完整原图和1:1像素局部实查。",
+          "sha256": "ac0e34d8e1453d49c7da677f826422c141c58e819c28e45f8ff998ee5865d901",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "routeId": "e282d020022de0c53d828",
       "catalogCount": 1,
@@ -268,7 +341,17 @@
         "source": "https://music.apple.com/us/album/1600876484",
         "w": 600,
         "h": 600,
-        "title": "Go Go Bella, Pt. 1 (Original Soundtrack)"
+        "title": "Go Go Bella, Pt. 1 (Original Soundtrack)",
+        "sha256": "e65cb03ee360452cdf0816c8d466e60359458002620387088fb5d4fdf877e665",
+        "pixelSha256": "f163c782d754b7093907edb1f8e74d24d42ef3bfb18dd6957f7aeec53c8f24f3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "插画图形与原作字样边缘清晰；完整原图和1:1像素局部实查。",
+          "sha256": "e65cb03ee360452cdf0816c8d466e60359458002620387088fb5d4fdf877e665",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "routeId": "e5180a41688820a1bc9d0",
       "catalogCount": 2,
@@ -331,7 +414,17 @@
         "source": "https://music.apple.com/us/album/1802620998",
         "w": 600,
         "h": 600,
-        "title": "Into The Light"
+        "title": "Into The Light",
+        "sha256": "87c853664903863c84664f425ddd5fff29ed1095d90c49001772454043d3e2af",
+        "pixelSha256": "82254406ca0540b41d2abd602b15e6eeb9e21eebdf64b571bb6c5af2932711ff",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "人物、原图印字以及场景细节可辨；完整原图和1:1像素局部实查。",
+          "sha256": "87c853664903863c84664f425ddd5fff29ed1095d90c49001772454043d3e2af",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "routeId": "e0515cb6902d29586dc2a",
       "catalogCount": 5,
@@ -420,7 +513,17 @@
         "source": "https://music.apple.com/us/album/6808323815",
         "w": 600,
         "h": 600,
-        "title": "Re:idol"
+        "title": "Re:idol",
+        "sha256": "0f6d3fc181c3d1534b970def59f2e34964ea6cbd2363fc766a831f6d2bcfdc8a",
+        "pixelSha256": "7390a2e9a0dceb21668023ad0e145053840ec86240346f232cb7fb5661dd76a6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "人物妆容及首饰细节清晰；完整原图和1:1像素局部实查。",
+          "sha256": "0f6d3fc181c3d1534b970def59f2e34964ea6cbd2363fc766a831f6d2bcfdc8a",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/6808323815",
@@ -454,7 +557,17 @@
         "source": "https://music.apple.com/us/album/6826196663",
         "w": 600,
         "h": 600,
-        "title": "Merry Kiss"
+        "title": "Merry Kiss",
+        "sha256": "0624771d433ecf84c8c374774b380acaa33ca41c9863cc1781a666a7e382ee9c",
+        "pixelSha256": "37f12980b3b6e7b211a1ed8634568a228a83a3972b64276ab49002d8dd0d00fb",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "字样颗粒和节日装饰边缘清晰；完整原图和1:1像素局部实查。",
+          "sha256": "0624771d433ecf84c8c374774b380acaa33ca41c9863cc1781a666a7e382ee9c",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/6826196663"
@@ -485,7 +598,17 @@
         "source": "https://music.apple.com/us/album/6841828701",
         "w": 600,
         "h": 600,
-        "title": "Merry Kiss (KR ver.)"
+        "title": "Merry Kiss (KR ver.)",
+        "sha256": "a01e13cb0e2da883e75629b6b558a2d4694c80be0603589f0be13d24d1fcb39f",
+        "pixelSha256": "a69561c206fbe6679701ff248e44ffc1dc01aafb4e03b9dd3cb6851e457283b3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "字符与原始颗粒清晰；完整原图和1:1像素局部实查。",
+          "sha256": "a01e13cb0e2da883e75629b6b558a2d4694c80be0603589f0be13d24d1fcb39f",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/6841828701"
@@ -516,7 +639,17 @@
         "source": "https://music.apple.com/us/album/6823477184",
         "w": 600,
         "h": 600,
-        "title": "어떡해 (Doshite KR ver.)"
+        "title": "어떡해 (Doshite KR ver.)",
+        "sha256": "834d34ccd41baee6ca0f3e6fc57eb0df2b5f5271424df127b25d7555503eb67d",
+        "pixelSha256": "b82baeabb1f83356462999747948b2135be042a5b55fb43732db800b0a6b512f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "织物装饰、头饰和标题清楚；完整原图和1:1像素局部实查。",
+          "sha256": "834d34ccd41baee6ca0f3e6fc57eb0df2b5f5271424df127b25d7555503eb67d",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/6823477184"

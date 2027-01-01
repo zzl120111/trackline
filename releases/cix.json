@@ -171,7 +171,17 @@
         "source": "https://music.apple.com/jp/album/hello-chapter-1-hello-stranger-1st-ep-japanese-version/1483233919",
         "title": "HELLO Chapter 1: Hello, Stranger [Japanese Ver.]",
         "w": 600,
-        "h": 600
+        "h": 600,
+        "sha256": "2d783b49dc0903736150d7b1e767501bcad30b867315d2d3b3e31c6f25fd86d3",
+        "pixelSha256": "513b96761fff017817ac03215484d71497dc91bcff2bfea4b84552a4b194fecf",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "滤镜风格的组合照整体可辨、衣料边界可查，面部及背景局部柔化；完整原图和1:1像素局部实查。",
+          "sha256": "2d783b49dc0903736150d7b1e767501bcad30b867315d2d3b3e31c6f25fd86d3",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/jp/album/hello-chapter-1-hello-stranger-1st-ep-japanese-version/1483233919?uo=4"
@@ -231,12 +241,62 @@
         "https://music.apple.com/jp/album/hello-chapter-2-hello-strange-place-ep/1488131115"
       ],
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e9/fc/66/e9fc6674-031b-627c-a85b-049c6e42f552/190295307486.jpg/600x600bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/jp/album/hello-chapter-2-hello-strange-place-ep/1488131115",
         "title": "HELLO Chapter 2: Hello, Strange Place",
-        "w": 600,
-        "h": 600
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737236ef70673b35fdb4637c85",
+        "source": "https://open.spotify.com/album/470CmgGjcBd9XmDA4jCyAD",
+        "w": 640,
+        "h": 640,
+        "sha256": "fe0fb4f61c20971cd53584e18859d9ad3e65501d80453510d69471d38bf589a8",
+        "pixelSha256": "d4897abefc1a48af0bd4cc1c9e633633c72e6883a5783c6ee3918017e3fe060b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "fe0fb4f61c20971cd53584e18859d9ad3e65501d80453510d69471d38bf589a8",
+          "verdict": "clear",
+          "reason": "同一红色几何版，Spotify 640像素的细密纵线和白色轮廓边缘比Apple600更精细。",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "精确同一发行图源；仅将同一画面切换到更清晰Spotify公开源，不把不同分辨率算独立封面。保留旧Apple引用及原始证明，不复制保护封面。",
+        "previousCoverSource": {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e9/fc/66/e9fc6674-031b-627c-a85b-049c6e42f552/190295307486.jpg/600x600bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/jp/album/hello-chapter-2-hello-strange-place-ep/1488131115",
+          "title": "HELLO Chapter 2: Hello, Strange Place",
+          "w": 600,
+          "h": 600
+        },
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e9/fc/66/e9fc6674-031b-627c-a85b-049c6e42f552/190295307486.jpg/600x600bb.jpg",
+          "previousSha256": "a2759735e30ff18e6f289baa7f5db7a4d60c7fcd7953920b6b7522c760fc24aa",
+          "previousPixelSha256": "3a78aa05a3f0f3eb4740ae79bbb765927cd1e139e301a93eba54188e1ac83381",
+          "previousW": 600,
+          "previousH": 600,
+          "sameDesign": true,
+          "betterSourceDetail": "同一红色几何版，Spotify 640像素的细密纵线和白色轮廓边缘比Apple600更精细。",
+          "strictDecision": "clear"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/470CmgGjcBd9XmDA4jCyAD",
+          "sourcePageSha256": "6c854000a1b1386b5f57e222f5fe2953f723e9405e4d310f6b59c957490772f6",
+          "sourceTitle": "Listen to HELLO Chapter 2: Hello, Strange Place - EP by CIX | Spotify",
+          "releaseDate": "2019-11-19",
+          "sourceTracks": [
+            "Black Out",
+            "Numb",
+            "Rewind",
+            "Bystander",
+            "Maybe I"
+          ],
+          "previousSourceTracks": [
+            "Black Out",
+            "순수의 시대 (Numb)",
+            "Rewind",
+            "방관자 (Bystander)",
+            "Maybe I"
+          ],
+          "proof": "已有发行/备选源明确该Spotify album ID；公开源日期、艺人、题名与逐曲顺序相等，韩英括号、标点及语种差异仅是显示名。"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/470CmgGjcBd9XmDA4jCyAD",
@@ -278,7 +338,17 @@
         "source": "https://music.apple.com/us/album/win-korean-version-single/1521814518",
         "w": 600,
         "h": 600,
-        "title": "WIN (Korean Version) - Single"
+        "title": "WIN (Korean Version) - Single",
+        "sha256": "313c9a339e8e01cd6aac22a278a4244de67d4546781616f3c6c313d8f9b4de0f",
+        "pixelSha256": "c11e6249999ae5f81dbd8d7b6e4c8729eee5a8c1649f48889584be4b5afedcc3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "蓝色涂层、白色印刷纹理及标题边可辨；完整原图和1:1像素局部实查。",
+          "sha256": "313c9a339e8e01cd6aac22a278a4244de67d4546781616f3c6c313d8f9b4de0f",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/win-korean-version-single/1521814518"
@@ -338,12 +408,62 @@
         "https://music.apple.com/jp/album/hello-chapter-3-hello-strange-time-ep/1536572561"
       ],
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/20/82/dc208291-425a-3fab-409c-f0a4863ec257/190295102463.jpg/600x600bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/jp/album/hello-chapter-3-hello-strange-time-ep/1536572561",
         "title": "HELLO Chapter 3: Hello, Strange Time",
-        "w": 600,
-        "h": 600
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273003a9c8210764a0e094563d3",
+        "source": "https://open.spotify.com/album/6w3QkgYGtf6LfiWb5iCYc1",
+        "w": 640,
+        "h": 640,
+        "sha256": "33f402089963b9bf7996b87b337f124c55e529de0677e87e62cca95d506a77d4",
+        "pixelSha256": "e422033fca7a7746cca718272c1ce04726837bef0ccd0d4b2e812d8450443b9c",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "33f402089963b9bf7996b87b337f124c55e529de0677e87e62cca95d506a77d4",
+          "verdict": "clear",
+          "reason": "同一蓝白几何版，Spotify 640像素细密直线更清楚，比Apple600的外沿锯齿更少。",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "精确同一发行图源；仅将同一画面切换到更清晰Spotify公开源，不把不同分辨率算独立封面。保留旧Apple引用及原始证明，不复制保护封面。",
+        "previousCoverSource": {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/20/82/dc208291-425a-3fab-409c-f0a4863ec257/190295102463.jpg/600x600bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/jp/album/hello-chapter-3-hello-strange-time-ep/1536572561",
+          "title": "HELLO Chapter 3: Hello, Strange Time",
+          "w": 600,
+          "h": 600
+        },
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/20/82/dc208291-425a-3fab-409c-f0a4863ec257/190295102463.jpg/600x600bb.jpg",
+          "previousSha256": "b2aae504833d9b7d3984055efab05ec84260540f8c08d951a6ba9abd8503c372",
+          "previousPixelSha256": "e07eb11ffdc20be202bf26cfd68decbe65a7a441e2fc65e7d57bd1e3e4f87572",
+          "previousW": 600,
+          "previousH": 600,
+          "sameDesign": true,
+          "betterSourceDetail": "同一蓝白几何版，Spotify 640像素细密直线更清楚，比Apple600的外沿锯齿更少。",
+          "strictDecision": "clear"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/6w3QkgYGtf6LfiWb5iCYc1",
+          "sourcePageSha256": "bfa2a7c717785b679a21cbb0090935540dadd740cf78b68d064822be1fbb1823",
+          "sourceTitle": "Listen to HELLO Chapter 3: Hello, Strange Time - EP by CIX | Spotify",
+          "releaseDate": "2020-10-27",
+          "sourceTracks": [
+            "Move My Body",
+            "Jungle",
+            "Change Me",
+            "Switch It Up",
+            "Rebel"
+          ],
+          "previousSourceTracks": [
+            "Move My Body",
+            "정글 (Jungle)",
+            "혹시라도 실수로 아름다운 널 해치지 않게 (Change Me)",
+            "Switch It Up",
+            "반항아 (Rebel)"
+          ],
+          "proof": "已有发行/备选源明确该Spotify album ID；公开源日期、艺人、题名与逐曲顺序相等，韩英括号、标点及语种差异仅是显示名。"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/6w3QkgYGtf6LfiWb5iCYc1",
@@ -458,7 +578,17 @@
         "source": "https://music.apple.com/us/album/tesseract-single/1705659518",
         "w": 600,
         "h": 600,
-        "title": "TESSERACT - Single"
+        "title": "TESSERACT - Single",
+        "sha256": "f627343492d7067ca94222b270f08376d9da041d85a2f4bad1d8475414d23a3e",
+        "pixelSha256": "b6e21456d75e14e323d032d7533e66ebd4c7932b605851338b2832571ae76eb8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "细小印刷字边与冰块透明表面边缘、面部轮廓清楚；完整原图和1:1像素局部实查。",
+          "sha256": "f627343492d7067ca94222b270f08376d9da041d85a2f4bad1d8475414d23a3e",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/tesseract-single/1705659518"
@@ -571,7 +701,17 @@
         "source": "https://music.apple.com/us/album/ok-prologue-be-ok/1580659214",
         "w": 600,
         "h": 600,
-        "title": "'OK' Prologue : Be OK"
+        "title": "'OK' Prologue : Be OK",
+        "sha256": "0707212c51e5852ab8049008d8f0ee3e0e8c9d1d6b6aede2fc75472cd632516e",
+        "pixelSha256": "45863f3dc6c0b150b2185f90846ddf89507032c9c036f87eea9778602166af66",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "蓝色圆形线条、叶片笔纹与英文标题清楚；完整原图和1:1像素局部实查。",
+          "sha256": "0707212c51e5852ab8049008d8f0ee3e0e8c9d1d6b6aede2fc75472cd632516e",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/ok-prologue-be-ok/1580784652"
@@ -725,12 +865,72 @@
         "https://open.spotify.com/album/7ke9Y6LfDUL4T2dZDtrtyX"
       ],
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6a/0c/22/6a0c2234-e4e2-5181-3d73-0ec361eb563c/190296219870.jpg/600x600bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/jp/album/pinky-swear/1611148426",
         "title": "Pinky Swear",
-        "w": 600,
-        "h": 600
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733c356d84aa4b3135fc400b42",
+        "source": "https://open.spotify.com/album/7ke9Y6LfDUL4T2dZDtrtyX",
+        "w": 640,
+        "h": 640,
+        "sha256": "22ed443e0750810b2343e53a2f2fbed161ea53c5e308d16983b4a53a886f7532",
+        "pixelSha256": "3f30267e82dcc6884eb5cc409aa5bb948c9eaa5551bcc68cc1b87fd0fbbd4f33",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "22ed443e0750810b2343e53a2f2fbed161ea53c5e308d16983b4a53a886f7532",
+          "verdict": "clear",
+          "reason": "同一日版封面，Spotify640版权小字、票证文字及织物边缘更易辨清。",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "精确同一发行图源；仅将同一画面切换到更清晰Spotify公开源，不把不同分辨率算独立封面。保留旧Apple引用及原始证明，不复制保护封面。",
+        "previousCoverSource": {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6a/0c/22/6a0c2234-e4e2-5181-3d73-0ec361eb563c/190296219870.jpg/600x600bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/jp/album/pinky-swear/1611148426",
+          "title": "Pinky Swear",
+          "w": 600,
+          "h": 600
+        },
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6a/0c/22/6a0c2234-e4e2-5181-3d73-0ec361eb563c/190296219870.jpg/600x600bb.jpg",
+          "previousSha256": "a17d20b71838da4236885a3608e660431b889fd3e8afb32cae61103e5740a78a",
+          "previousPixelSha256": "5bc9ccd63b0ba808405d8a03324bbcfa7feb7b0a74ce52e87c661ae65491cb18",
+          "previousW": 600,
+          "previousH": 600,
+          "sameDesign": true,
+          "betterSourceDetail": "同一日版封面，Spotify640版权小字、票证文字及织物边缘更易辨清。",
+          "strictDecision": "clear"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/7ke9Y6LfDUL4T2dZDtrtyX",
+          "sourcePageSha256": "90f83e7be25aa15b83abd932f35a39e4c5d78e99851650ed3d70adf970dcf145",
+          "sourceTitle": "Listen to Pinky Swear - Album by CIX | Spotify",
+          "releaseDate": "2022-03-30",
+          "sourceTracks": [
+            "All For You",
+            "Wondering",
+            "Pinky Swear",
+            "Future maker",
+            "Labyrinth",
+            "WIN - \"The God of HighSchool\" ED",
+            "I'll Take You",
+            "Plastic Umbrella",
+            "With you",
+            "Revival"
+          ],
+          "previousSourceTracks": [
+            "All For You",
+            "Wondering",
+            "Pinky Swear",
+            "Future maker",
+            "Labyrinth",
+            "WIN",
+            "I’ll Take You",
+            "Plastic Umbrella",
+            "With you",
+            "Revival"
+          ],
+          "proof": "已有发行/备选源明确该Spotify album ID；公开源日期、艺人、题名与逐曲顺序相等，韩英括号、标点及语种差异仅是显示名。"
+        }
       },
       "catalogCount": 10,
       "catalogCountSource": "https://wmg.jp/cix/discography/25634"
@@ -789,7 +989,17 @@
         "source": "https://music.apple.com/us/album/ok-episode-1-ok-not-ep/1640439899",
         "w": 600,
         "h": 600,
-        "title": "‘OK’ Episode 1 : OK Not - EP"
+        "title": "‘OK’ Episode 1 : OK Not - EP",
+        "sha256": "57845d5adbbd98b9b7b8843551976206173900410b16d4b00b43aa0f456fe137",
+        "pixelSha256": "e23ba628aee81fecea24fbf3b3108f3cd44282e2b8d95924f94e2a2254b56eef",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "火焰金边、红色发光纹理和标题边沿清楚；完整原图和1:1像素局部实查。",
+          "sha256": "57845d5adbbd98b9b7b8843551976206173900410b16d4b00b43aa0f456fe137",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/ok-episode-1-ok-not-ep/1640439899"
@@ -848,7 +1058,17 @@
         "source": "https://music.apple.com/us/album/ok-episode-2-im-ok-ep/1688970413",
         "w": 600,
         "h": 600,
-        "title": "'OK' Episode 2 : I'm OK - EP"
+        "title": "'OK' Episode 2 : I'm OK - EP",
+        "sha256": "577a6a498094be0e8c2c6da2293865263178bafb6e7e1d8604da156a020bead0",
+        "pixelSha256": "de9b9e3c8eabd273c605593cf09cbbf7143943896e3f564aae82e4da3cbd86e5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "放射星形光泽、细线圆环及标题印刷边清楚；完整原图和1:1像素局部实查。",
+          "sha256": "577a6a498094be0e8c2c6da2293865263178bafb6e7e1d8604da156a020bead0",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/ok-episode-2-im-ok-ep/1688970413"
@@ -889,7 +1109,17 @@
         "source": "https://music.apple.com/us/album/cix-1st-single-album-0-or-1-single/1726141349",
         "w": 600,
         "h": 600,
-        "title": "CIX 1st Single Album ‘0 or 1’ - Single"
+        "title": "CIX 1st Single Album ‘0 or 1’ - Single",
+        "sha256": "74bc2b84e89f331f1950e1c4961856a3c6ea738825db346662ff931a02c113f7",
+        "pixelSha256": "e9209a6d58bce6c6e542c307967f292f9d04d22895836ad4e5b4d382bc9681fc",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "红色背景金属字体轮廓及人物服装细节清楚；完整原图和1:1像素局部实查。",
+          "sha256": "74bc2b84e89f331f1950e1c4961856a3c6ea738825db346662ff931a02c113f7",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/cix-1st-single-album-0-or-1-single/1726141349"
@@ -957,7 +1187,17 @@
         "source": "https://music.apple.com/us/album/cix-7th-ep-album-thunder-fever-ep/1790109593",
         "w": 600,
         "h": 600,
-        "title": "CIX 7th EP Album 'THUNDER FEVER' - EP"
+        "title": "CIX 7th EP Album 'THUNDER FEVER' - EP",
+        "sha256": "ffe617681a976d85592a86d798086ae20998de3c241f450ea4b207325856ca81",
+        "pixelSha256": "bcc23f5cd8d0672355e2435855c909ce76246227f19fb86b3e017066125665ea",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "金属印刷大字、人物戒饰和衣料花纹清楚；完整原图和1:1像素局部实查。",
+          "sha256": "ffe617681a976d85592a86d798086ae20998de3c241f450ea4b207325856ca81",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/cix-7th-ep-album-thunder-fever-ep/1790109593"
@@ -1016,7 +1256,17 @@
         "source": "https://music.apple.com/us/album/cix-8th-ep-album-go-chapter-1-go-together-ep/1837065224",
         "w": 600,
         "h": 600,
-        "title": "CIX 8th EP Album GO Chapter 1 : GO Together - EP"
+        "title": "CIX 8th EP Album GO Chapter 1 : GO Together - EP",
+        "sha256": "bae3d3e60c0fce9261a68ef8d88703fe327c494c3c09e53270824f06b7594e55",
+        "pixelSha256": "1f2a910d619d93a607d60516f9d3b906b7b8aaa7b78408e4da674bc25c5dd5d7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "金色羽翼细纹、曲线光环及描绘细节清楚；完整原图和1:1像素局部实查。",
+          "sha256": "bae3d3e60c0fce9261a68ef8d88703fe327c494c3c09e53270824f06b7594e55",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/cix-8th-ep-album-go-chapter-1-go-together-ep/1837065224"
@@ -1395,7 +1645,17 @@
         "source": "https://music.apple.com/jp/album/revival-special-edition-single/1500557672",
         "w": 600,
         "h": 600,
-        "title": "Revival (Special Edition)"
+        "title": "Revival (Special Edition)",
+        "sha256": "665e1c2f89adacbaa885066efb073208f21c6a99ad8b51d314d1e3b77787da70",
+        "pixelSha256": "48df20f62d03489d34823b0f3181ab4db75d33aca12f89915da8380167525c7a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "巨大白色文字与服装缝线轮廓清楚；完整原图和1:1像素局部实查。",
+          "sha256": "665e1c2f89adacbaa885066efb073208f21c6a99ad8b51d314d1e3b77787da70",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "routeId": "ecc9b9259a9cbb43ec607",
       "catalogCount": 3,
@@ -1542,12 +1802,64 @@
       },
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/be/4c/f6be4c15-14fa-2c69-3b99-e8700adc3c2e/190296730948.jpg/600x600bb.jpg",
-        "provider": "Apple Music",
-        "source": "https://music.apple.com/jp/album/all-for-you-special-edition-ep/1559573045",
-        "w": 600,
-        "h": 600,
-        "title": "All For You (Special Edition)"
+        "title": "All For You (Special Edition)",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731a5cd6a02a017c25b6a3880a",
+        "source": "https://open.spotify.com/album/67bn2VhRcJJKJOlgXoP77M",
+        "w": 640,
+        "h": 640,
+        "sha256": "1cf9890e08328db64fa5aaf3e4351fbb1bf36ee7995d74ea2fa339363dbd0cfa",
+        "pixelSha256": "48b4271e767ff0fc2a86ddf49d3ce6306906fc7fde065f8dbdc6a4405e44aa4b",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "1cf9890e08328db64fa5aaf3e4351fbb1bf36ee7995d74ea2fa339363dbd0cfa",
+          "verdict": "acceptable",
+          "reason": "同一浅色摄影版，Spotify640人物面部及座椅、服饰纹理比Apple600更明确，但仍存在刻意温暖柔光，非严格高清。",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "精确同一发行图源；仅将同一画面切换到更清晰Spotify公开源，不把不同分辨率算独立封面。保留旧Apple引用及原始证明，不复制保护封面。",
+        "previousCoverSource": {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/be/4c/f6be4c15-14fa-2c69-3b99-e8700adc3c2e/190296730948.jpg/600x600bb.jpg",
+          "provider": "Apple Music",
+          "source": "https://music.apple.com/jp/album/all-for-you-special-edition-ep/1559573045",
+          "w": 600,
+          "h": 600,
+          "title": "All For You (Special Edition)"
+        },
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/be/4c/f6be4c15-14fa-2c69-3b99-e8700adc3c2e/190296730948.jpg/600x600bb.jpg",
+          "previousSha256": "83f54a7b6747eb263cdf4ea70014bd9692349097357973da11d45a9af41b44a0",
+          "previousPixelSha256": "731f52248788a28410752c7b3866964ed92a01e289cf1efaa425785dd0b05afb",
+          "previousW": 600,
+          "previousH": 600,
+          "sameDesign": true,
+          "betterSourceDetail": "同一浅色摄影版，Spotify640人物面部及座椅、服饰纹理比Apple600更明确，但仍存在刻意温暖柔光，非严格高清。",
+          "strictDecision": "acceptable"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/67bn2VhRcJJKJOlgXoP77M",
+          "sourcePageSha256": "94589a5d16fda8e81973c68575151f799fef4cbc6e45f3e72a68caac4c5af8f5",
+          "sourceTitle": "Listen to All For You - EP by CIX | Spotify",
+          "releaseDate": "2021-04-14",
+          "sourceTracks": [
+            "All For You",
+            "With you",
+            "Cinema - Japanese Ver.",
+            "All For You - instrumental",
+            "With you - instrumental",
+            "Cinema - Japanese Ver.- instrumental"
+          ],
+          "previousSourceTracks": [
+            "All For You",
+            "With you",
+            "Cinema -Japanese Ver.-",
+            "All For You (instrumental)",
+            "With you (instrumental)",
+            "Cinema -Japanese Ver.- (instrumental)"
+          ],
+          "proof": "已有发行/备选源明确该Spotify album ID；公开源日期、艺人、题名与逐曲顺序相等，韩英括号、标点及语种差异仅是显示名。"
+        }
       },
       "routeId": "e5bdcc7bb9c5ec8029538",
       "catalogCount": 6,
@@ -1586,7 +1898,17 @@
         "source": "https://music.apple.com/jp/album/win-the-god-of-highschool-ed-single/1520561239",
         "w": 600,
         "h": 600,
-        "title": "WIN (\"The God of HighSchool\" ED)"
+        "title": "WIN (\"The God of HighSchool\" ED)",
+        "sha256": "3db8432a3b2d572e2f13f01f395aa39d3bf196006084556b5247e6967e37d807",
+        "pixelSha256": "0cff3a7865bb01f056c62bfa67c3854ceb10f644147489a5b2fd3bf12e29493a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "黄色喷漆颗粒、黑色文字与边缘笔触清楚；完整原图和1:1像素局部实查。",
+          "sha256": "3db8432a3b2d572e2f13f01f395aa39d3bf196006084556b5247e6967e37d807",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "routeId": "e3f75bdb626e027406b94",
       "catalogCount": 1,
@@ -1630,7 +1952,17 @@
         "source": "https://music.apple.com/jp/album/win-korean-version-the-god-of-highschool-ed-single/1520562460",
         "w": 600,
         "h": 600,
-        "title": "WIN (Korean Version) [\"The God of HighSchool\" ED]"
+        "title": "WIN (Korean Version) [\"The God of HighSchool\" ED]",
+        "sha256": "9031a342b688e0360b8e528193715a6231c4971ca4bb725c60e4f7a81458b631",
+        "pixelSha256": "c11e6249999ae5f81dbd8d7b6e4c8729eee5a8c1649f48889584be4b5afedcc3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "蓝色油墨纹理和白色印刷字边清楚；完整原图和1:1像素局部实查。",
+          "sha256": "9031a342b688e0360b8e528193715a6231c4971ca4bb725c60e4f7a81458b631",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "routeId": "ea82dfe2d17a327952053",
       "catalogCount": 1,
@@ -1934,7 +2266,36 @@
           "note": "发行方明确3月13日零点正式先行"
         }
       ],
-      "routeId": "e5a0125d9b3c278beec3b"
+      "routeId": "e5a0125d9b3c278beec3b",
+      "cover": {
+        "title": "Revival（先行数字单曲）",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b27343ebaee29473244195238124",
+        "source": "https://open.spotify.com/album/6u6b0BCiW54ARWrJ5RqfJt",
+        "w": 640,
+        "h": 640,
+        "sha256": "0c293ce772b37cc4f68b775c3d356b8e252f0fe68948b788509d0a28b8efd60c",
+        "pixelSha256": "8924fccd042f514ed534e0ddf9ec82f36dc78b5e247b198be8d7642b95f34038",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "白色大字号及人物造型轮廓清楚，原图完整640像素。",
+          "sha256": "0c293ce772b37cc4f68b775c3d356b8e252f0fe68948b788509d0a28b8efd60c",
+          "checkedAt": "2027-01-02"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/6u6b0BCiW54ARWrJ5RqfJt",
+          "officialAnnouncement": "https://wmg.jp/cix/news/84937",
+          "officialLinkfire": "https://CIX-JP.lnk.to/Revival",
+          "releaseDate": "2020-03-13",
+          "sourceTracks": [
+            "Revival"
+          ],
+          "trackId": "7eiZblO33k0Onnse7Pentg",
+          "proof": "Warner官方明确3月13日先行，官方Linkfire直接给出此Spotify单曲ID；Spotify独立单曲1首、日期2020-03-13，区别4月1日合集。"
+        },
+        "note": "同版次官方平台源图精确核实、真实解码及目视，浏览器官方图源显示链接，未永久复制保护封面。"
+      }
     },
     {
       "title": "All For You（先行数字单曲）",

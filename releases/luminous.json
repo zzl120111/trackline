@@ -365,16 +365,16 @@
         "w": 600,
         "h": 600,
         "title": "LUMINOUS in WONDERLAND",
-        "sha256": "2b8fcdd425041d76cd11ac4c57c022aa40f68587fcfb05b2e53794c6a65c0f69",
+        "sha256": "9e79a738af06e14f604b416728854690d2609c2dbeb310a20ba4ec863931aebf",
         "pixelSha256": "e4e9f2ba282560cd1f7de64ad08a8a2832e08719e4f8e66b558213236ccd9dff",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "人像细节与背景枝叶模糊。",
-          "sha256": "2b8fcdd425041d76cd11ac4c57c022aa40f68587fcfb05b2e53794c6a65c0f69",
-          "checkedAt": "2026-12-29"
+          "verdict": "acceptable",
+          "reason": "版面和小照片可辨，但照片本身柔软，标题细节有限；完整原图和1:1像素局部实查。",
+          "sha256": "9e79a738af06e14f604b416728854690d2609c2dbeb310a20ba4ec863931aebf",
+          "checkedAt": "2027-01-02"
         },
-        "note": "原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。"
+        "note": "原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。"
       },
       "routeId": "edfa4e8b278c013672350",
       "catalogCount": 10,
@@ -419,12 +419,57 @@
       "typeSource": "https://music.apple.com/us/album/1625609940",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/74/88/bc/7488bc59-ab30-4aaf-0dca-dbfcdd8bdfdc/cover_KM0015400_1.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/1625609940",
-        "w": 100,
-        "h": 100,
-        "title": "Wish You Were Here"
+        "title": "Wish You Were Here",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f7a9489d6ad5b07e62e2c454",
+        "source": "https://open.spotify.com/album/1eVcFsPIsHZYC1noYJw6aO",
+        "w": 640,
+        "h": 640,
+        "sha256": "62178361867c6e6ed087f76021f5b4ea2230b4ab3e72ed6fe8b18c6c163cd827",
+        "pixelSha256": "b6843b40d612b3b579a78a4461d1dc3d6a35f780d954cd288e22f412da297b34",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "640px标题和照片边缘较100px明确改善，但嵌入旧照原生偏软，不计严格清晰。",
+          "sha256": "62178361867c6e6ed087f76021f5b4ea2230b4ab3e72ed6fe8b18c6c163cd827",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/74/88/bc/7488bc59-ab30-4aaf-0dca-dbfcdd8bdfdc/cover_KM0015400_1.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/1625609940",
+          "w": 100,
+          "h": 100,
+          "title": "Wish You Were Here"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/1eVcFsPIsHZYC1noYJw6aO",
+          "sourcePageSha256": "920b1de6ca1467ddae61ada669f08d469b28464d93d45de1df6e3d83882fed47",
+          "sourceTitle": "Wish You Were Here",
+          "artist": "LUMINOUS",
+          "releaseDate": "2022-05-21",
+          "spotifyMetadataDate": "2022-05-21",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "Wish You Were Here",
+            "Wish You Were Here (inst)"
+          ],
+          "sourceTrackIds": [
+            "0vSBxqizv7md4Kj7wFbgrC",
+            "0V6EouJbmQ1aTtAcaIXhWk"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/74/88/bc/7488bc59-ab30-4aaf-0dca-dbfcdd8bdfdc/cover_KM0015400_1.jpg/100x100bb.jpg",
+          "previousSha256": "3b4edfd7b89960f7488c90bccc2f6e1be8a7c8b2941003442fc3dfd1405da56d",
+          "previousW": 100,
+          "previousH": 100,
+          "sameDesign": true,
+          "betterSourceDetail": "640px标题和照片边缘较100px明确改善，但嵌入旧照原生偏软，不计严格清晰。"
+        }
       },
       "routeId": "e03e3ebfb9ef634d21267",
       "catalogCount": 2,

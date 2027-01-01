@@ -33,7 +33,19 @@
         "source": "https://music.apple.com/us/album/1608256722",
         "w": 600,
         "h": 600,
-        "title": "Hellevator"
+        "title": "Hellevator",
+        "sha256": "e75a9bf24eb05d64e42ce24caae58cef3e510c7810ac1cfa9e1951f08b6b6465",
+        "pixelSha256": "34f0c85c1eace07528046c5e21d1e47ddb63b6e2899f9cbc4abb2250e441ab02",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "e75a9bf24eb05d64e42ce24caae58cef3e510c7810ac1cfa9e1951f08b6b6465",
+          "reason": "灰色拼贴画及标题可读，原版噪点和柔焦明显。",
+          "checkedAt": "2027-01-02T01:47:00+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1608256722",
@@ -200,25 +212,48 @@
       "editionNote": "Spotify完整公开数字音轨；JYP发行日期；部分早期实体CD独占音轨不属于这个数字版。",
       "routeId": "e1d295eb854527c954dde",
       "cover": {
-        "provider": "Spotify",
-        "url": "https://i.scdn.co/image/ab67616d0000b273f6ace3e8860779591c193414",
-        "source": "https://open.spotify.com/album/6xP5hGAHaLArPqF07UYVJL",
-        "w": 640,
-        "h": 640,
+        "provider": "JYP Entertainment",
+        "source": "https://straykids.jype.com/discography/vuykzg89?AmSeq=undefined&PgIndex=undefined",
+        "url": "https://d1meds70430yck.cloudfront.net/artist/straykids/I_am_NOT.jpg",
         "title": "I am NOT",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。 原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。",
-        "sha256": "1186e104ee52b1b0e6dcc733d3ac9b98a40b50bc95eaee690014e65efd44f447",
-        "pixelSha256": "fadd26d39a0dcb8eed78cb61846884710f2b469fbfb170c63a33ae32f657ff32",
+        "w": 1000,
+        "h": 1000,
+        "sha256": "af3513fb4b3b8a9635598eca2c5ac6aba75e5662daf521173368fef0cf007823",
+        "pixelSha256": "5856f85d883ea786e9e31c525d4afe828a583bf510b431e8a7a772fee43200f4",
+        "method": "JYP官方I am NOT 2018-03-26，前七曲数字版，第8曲Mixtape#1独立标注CD ONLY，不混成数字8曲；公开官方1000px标准封面。不取得音频、不保存版权原图。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "原图使用强运动模糊效果，人物细节不足。",
-          "sha256": "1186e104ee52b1b0e6dcc733d3ac9b98a40b50bc95eaee690014e65efd44f447",
-          "checkedAt": "2026-12-29"
-        }
+          "verdict": "acceptable",
+          "sha256": "af3513fb4b3b8a9635598eca2c5ac6aba75e5662daf521173368fef0cf007823",
+          "reason": "JYP原厂1000版题字和建筑线条可辨，但原作白衣人物运动失真与扫描线是作品构图；不虚报高清。",
+          "checkedAt": "2027-01-02T02:23:43+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 7,
-      "catalogCountSource": "https://open.spotify.com/album/6xP5hGAHaLArPqF07UYVJL"
+      "catalogCountSource": "https://open.spotify.com/album/6xP5hGAHaLArPqF07UYVJL",
+      "coverHistory": [
+        {
+          "provider": "Spotify",
+          "url": "https://i.scdn.co/image/ab67616d0000b273f6ace3e8860779591c193414",
+          "source": "https://open.spotify.com/album/6xP5hGAHaLArPqF07UYVJL",
+          "w": 640,
+          "h": 640,
+          "title": "I am NOT",
+          "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。 原图完整画面与中心1:1像素实际目视核验；相同图片资源的大尺寸平台版本，仅引用源公开链接、未保存图像。",
+          "sha256": "1186e104ee52b1b0e6dcc733d3ac9b98a40b50bc95eaee690014e65efd44f447",
+          "pixelSha256": "fadd26d39a0dcb8eed78cb61846884710f2b469fbfb170c63a33ae32f657ff32",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "原图使用强运动模糊效果，人物细节不足。",
+            "sha256": "1186e104ee52b1b0e6dcc733d3ac9b98a40b50bc95eaee690014e65efd44f447",
+            "checkedAt": "2026-12-29"
+          }
+        }
+      ]
     },
     {
       "title": "I am WHO",
@@ -634,7 +669,17 @@
         "source": "https://music.apple.com/us/album/1486765377",
         "w": 600,
         "h": 600,
-        "title": "Extraordinary You, Pt. 7 (Original Television Soundtrack)"
+        "title": "Extraordinary You, Pt. 7 (Original Television Soundtrack)",
+        "sha256": "658105e76dca0929bcfab69d4b668a7de59d44d255a3e96663d3a455673f6e7c",
+        "pixelSha256": "da3a99189fdc53e9eb85922bb691201ad6a27ccf7410adb558e033e5ad8279a0",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "658105e76dca0929bcfab69d4b668a7de59d44d255a3e96663d3a455673f6e7c",
+          "reason": "摄影服饰格纹、手部及物件线缘清楚。",
+          "checkedAt": "2027-01-02T01:47:00+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/1486765377",
@@ -792,7 +837,17 @@
         "source": "https://music.apple.com/us/album/1608256498",
         "w": 600,
         "h": 600,
-        "title": "Step Out of Clé"
+        "title": "Step Out of Clé",
+        "sha256": "f0f8edcfab893b8350794cd42eed3cc4a5872633b3a3ad563dd5f17e4fe4c0ba",
+        "pixelSha256": "14c22f11a5cbf06ff4e9cc38ede9c7bda098b25d1d59e826280fdc6aea679646",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "f0f8edcfab893b8350794cd42eed3cc4a5872633b3a3ad563dd5f17e4fe4c0ba",
+          "reason": "磨砂黑底的白色粗体题名字缘清楚。",
+          "checkedAt": "2027-01-02T01:47:00+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/1608256498",
@@ -839,7 +894,17 @@
         "source": "https://music.apple.com/us/album/1536185442",
         "w": 600,
         "h": 600,
-        "title": "My Pace -Japanese ver.-"
+        "title": "My Pace -Japanese ver.-",
+        "sha256": "7c991f03bea3d9b625f138b9e2b0a6ab7e1c09bfedec64dd88003cefedff1666",
+        "pixelSha256": "ca2fa5544051a187eea9903aa99edaa3c74f4c2658c0d7ba4c2dcc98c2890634",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "7c991f03bea3d9b625f138b9e2b0a6ab7e1c09bfedec64dd88003cefedff1666",
+          "reason": "团体完整画面、手写白字与衣物边界清楚。",
+          "checkedAt": "2027-01-02T01:50:30+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1536185442",
@@ -886,7 +951,17 @@
         "source": "https://music.apple.com/us/album/1536185712",
         "w": 600,
         "h": 600,
-        "title": "Double Knot -Japanese ver.-"
+        "title": "Double Knot -Japanese ver.-",
+        "sha256": "e6956792ed6e3df7383ee142c39a037cd46c120534c8cf8cbccd60b1239e42e6",
+        "pixelSha256": "5ca3c9aab8f6253b54ebb2c108e9e0b6f44dd55a1c4f1677b58125f7ee5a46da",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "e6956792ed6e3df7383ee142c39a037cd46c120534c8cf8cbccd60b1239e42e6",
+          "reason": "团体服装及黄色字体局部线缘可辨。",
+          "checkedAt": "2027-01-02T01:50:30+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1536185712",
@@ -1286,7 +1361,17 @@
         "source": "https://music.apple.com/us/album/1608256891",
         "w": 600,
         "h": 600,
-        "title": "TOP"
+        "title": "TOP",
+        "sha256": "4d58a097b9ac998b54ed4fc1338780bf531202a4f7804239c9d170b8268dec64",
+        "pixelSha256": "cd0359f1e4e306f65c077ce272a92603ead9a5f6090d861aa5aa3cdf93e46deb",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "4d58a097b9ac998b54ed4fc1338780bf531202a4f7804239c9d170b8268dec64",
+          "reason": "深蓝背景白色签名体字缘及人物服装清楚。",
+          "checkedAt": "2027-01-02T01:50:30+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/1608256891",
@@ -1354,7 +1439,17 @@
         "source": "https://music.apple.com/us/album/1608256501",
         "w": 600,
         "h": 600,
-        "title": "TOP (English Version)"
+        "title": "TOP (English Version)",
+        "sha256": "8875690f7b639f452e49d0a29a5122bb730fe054369faa0314c63e590739c773",
+        "pixelSha256": "91215ab008df6f5c31730d9a80d7e274c478d8e2016d9722b747cc5d1afed6a9",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "8875690f7b639f452e49d0a29a5122bb730fe054369faa0314c63e590739c773",
+          "reason": "英语版本独立题名、白字边缘和原幅人像构图清楚。",
+          "checkedAt": "2027-01-02T01:50:30+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/1608256501",
@@ -1688,7 +1783,17 @@
         "source": "https://music.apple.com/us/album/1523814791",
         "w": 600,
         "h": 600,
-        "title": "Pop Out Boy! (Original Soundtrack), Pt. 1"
+        "title": "Pop Out Boy! (Original Soundtrack), Pt. 1",
+        "sha256": "8e65c69a2418d861ba24f44bc228b8cbc34fc3fb7767a421289882ac9a0217db",
+        "pixelSha256": "d8d1d07630e08df868482f89c60c12c8514b47903cc121ba1640d9bc25fa1e4d",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "8e65c69a2418d861ba24f44bc228b8cbc34fc3fb7767a421289882ac9a0217db",
+          "reason": "发丝与字体镶边细节清楚",
+          "checkedAt": "2027-01-02T01:54:50+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/1523814791",
@@ -2062,7 +2167,17 @@
         "source": "https://music.apple.com/us/album/1608256686",
         "w": 600,
         "h": 600,
-        "title": "ALL IN (Korean Version)"
+        "title": "ALL IN (Korean Version)",
+        "sha256": "70a133815e41ec233c24a540accd5551e3433311b9f37d4394120998fa1df8a3",
+        "pixelSha256": "01cd861b9957b60554c0a8c3d19d39c62f1baf46bba2f6b5447169356b0dbd5c",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "70a133815e41ec233c24a540accd5551e3433311b9f37d4394120998fa1df8a3",
+          "reason": "白色品牌字迹和背景建筑细部清楚",
+          "checkedAt": "2027-01-02T01:54:20+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1608256686",
@@ -2101,7 +2216,17 @@
         "source": "https://music.apple.com/us/album/1608256413",
         "w": 600,
         "h": 600,
-        "title": "Mixtape : OH"
+        "title": "Mixtape : OH",
+        "sha256": "310e3e19715a9d87d7a22afc564476a2cf2597de5502c345b40b9cd04a671326",
+        "pixelSha256": "ea94a6b1cd0f36b2f8ccb8d1230f53730ca8e2d1715de61568a32e43b4fdec96",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "310e3e19715a9d87d7a22afc564476a2cf2597de5502c345b40b9cd04a671326",
+          "reason": "字迹和蓝纸面真实细纹可辨",
+          "checkedAt": "2027-01-02T01:54:20+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1608256413",
@@ -2293,7 +2418,17 @@
         "source": "https://music.apple.com/us/album/1585762690",
         "w": 600,
         "h": 600,
-        "title": "ソリクン -Japanese ver.-"
+        "title": "ソリクン -Japanese ver.-",
+        "sha256": "66fb68a842732f48e968e255fbadb271ed9fb50a6f597be78b8b4cbcad2fd2da",
+        "pixelSha256": "b2624a168bfd0a6f3a4e811e832d989e9186b8ab88a52fd64ffccce09aece602",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "66fb68a842732f48e968e255fbadb271ed9fb50a6f597be78b8b4cbcad2fd2da",
+          "reason": "爪痕图形、手写标识及纸张颗粒清楚",
+          "checkedAt": "2027-01-02T01:54:20+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1585762690",
@@ -2408,7 +2543,17 @@
         "source": "https://music.apple.com/us/album/1588063262",
         "w": 600,
         "h": 600,
-        "title": "Scars / ソリクン -Japanese ver.-"
+        "title": "Scars / ソリクン -Japanese ver.-",
+        "sha256": "b60a5dfe898651e099593253fc3b63e5fbfbeb89a64066648841f4b31c35fcda",
+        "pixelSha256": "de6974bdc809b73a9910f80a90477e7576498a695be9985dac21bcf1bf7e53df",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "b60a5dfe898651e099593253fc3b63e5fbfbeb89a64066648841f4b31c35fcda",
+          "reason": "黑色爪痕与标志字边清楚",
+          "checkedAt": "2027-01-02T01:55:46+08:00"
+        }
       },
       "catalogCount": 3,
       "catalogCountSource": "https://music.apple.com/us/album/1588063262",
@@ -3035,7 +3180,17 @@
         "source": "https://music.apple.com/us/album/1635808794",
         "w": 600,
         "h": 600,
-        "title": "Mixtape : Time Out"
+        "title": "Mixtape : Time Out",
+        "sha256": "2d65bd61b2627d7a0f6a9c62463ae3eb8cd4a7e32a1a4f2178decc4dc0f113cd",
+        "pixelSha256": "e5ecf931ea5a1209260d33bbb2d1fd918d74ccf27cf9c9342139f73e6b8ca309",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "2d65bd61b2627d7a0f6a9c62463ae3eb8cd4a7e32a1a4f2178decc4dc0f113cd",
+          "reason": "浪花插画线条清晰",
+          "checkedAt": "2027-01-02T01:55:46+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1635808794",
@@ -3187,7 +3342,17 @@
         "source": "https://music.apple.com/us/album/1659565842",
         "w": 600,
         "h": 600,
-        "title": "CASE 143 -Japanese ver.-"
+        "title": "CASE 143 -Japanese ver.-",
+        "sha256": "4357286ad892d351f8f5d9363a0942dc62f9cc676b4c7facfe949f340fd475dd",
+        "pixelSha256": "765c4bfc46174436864db0930a1aff66fcf95e00620dd370c1b9fdf6bfb36b02",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "4357286ad892d351f8f5d9363a0942dc62f9cc676b4c7facfe949f340fd475dd",
+          "reason": "黑色字体与粉色背景纹理清楚",
+          "checkedAt": "2027-01-02T01:56:45+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1659565842",
@@ -3594,7 +3759,17 @@
         "source": "https://music.apple.com/us/album/1667452618",
         "w": 600,
         "h": 600,
-        "title": "THE SOUND"
+        "title": "THE SOUND",
+        "sha256": "0a7867c878b17e558629847b5d8bb190ccbc474ed42340534cbe313e9fb7f0a1",
+        "pixelSha256": "4336ce3db2b43cb1a0fab03f2fe4966cfde69d2d1c7252318b2813f37fed739a",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "0a7867c878b17e558629847b5d8bb190ccbc474ed42340534cbe313e9fb7f0a1",
+          "reason": "乐器拼贴细节和光线边沿清楚",
+          "checkedAt": "2027-01-02T01:55:46+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1667452618",
@@ -3633,7 +3808,17 @@
         "source": "https://music.apple.com/us/album/1671083320",
         "w": 600,
         "h": 600,
-        "title": "There"
+        "title": "There",
+        "sha256": "7fd91ba2f7fd4ca576588edfef7f5be4bcb87b1187cd09137c2c3220b79e27b7",
+        "pixelSha256": "41ff00b246f349b9893fbd93c9bfa2225144d53e83d2730d098350a5d014088f",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "7fd91ba2f7fd4ca576588edfef7f5be4bcb87b1187cd09137c2c3220b79e27b7",
+          "reason": "乐器拼贴及文字边沿清楚",
+          "checkedAt": "2027-01-02T01:56:45+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1671083320",
@@ -3765,7 +3950,17 @@
         "w": 640,
         "h": 640,
         "title": "THE SOUND",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "a5e54583bd34e65643ce28f0aea0663d1f1286fc94b0b13784ddf5b0673cc4c1",
+        "pixelSha256": "a5c8f821caa8080f0af98613eefa5a8841058ab357777e963b014bcedd36ec1a",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "a5e54583bd34e65643ce28f0aea0663d1f1286fc94b0b13784ddf5b0673cc4c1",
+          "reason": "乐器轮廓与白色标题边沿清楚",
+          "checkedAt": "2027-01-02T01:58:35+08:00"
+        }
       },
       "catalogCount": 10,
       "catalogCountSource": "https://open.spotify.com/album/4ZW5rXkLINHYqH2MIAhkP2"
@@ -3964,7 +4159,17 @@
         "source": "https://music.apple.com/us/album/1700211174",
         "w": 600,
         "h": 600,
-        "title": "Super Bowl -Japanese ver.-"
+        "title": "Super Bowl -Japanese ver.-",
+        "sha256": "bc123dfdb533bde3b29ebaf45e2b59f70bbd211c9353e45ee3544b4febf71e54",
+        "pixelSha256": "1a56c1740d69141a44ffe52cafb822cac58637d13fa0d023656592e544053173",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "bc123dfdb533bde3b29ebaf45e2b59f70bbd211c9353e45ee3544b4febf71e54",
+          "reason": "衣服号码印刷及服饰纹理清晰",
+          "checkedAt": "2027-01-02T01:59:50+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1700211174",
@@ -3998,17 +4203,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "e2084451e14481dd94b7c",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/0f/72/140f72e1-d8d9-ecd1-45b3-c6e3440fda48/4547366642858.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1702832802",
-        "w": 600,
-        "h": 600,
-        "title": "Social Path (feat. LiSA)"
+        "provider": "Deezer",
+        "source": "https://api.deezer.com/album/upc:4547366642858",
+        "url": "https://cdn-images.dzcdn.net/images/cover/d2c7a017b05b77633de098cedf840961/1000x1000-000000-80-0-0.jpg",
+        "title": "Social Path (feat. LiSA)",
+        "w": 1000,
+        "h": 1000,
+        "sha256": "a7656d530a6dabe99bf115c19dc3eaeaf84d3812f379046c26e26a7ffed3e4cf",
+        "pixelSha256": "cd2d2b08c294ce7f5f235d1c7eee31c1f984eafb507753b59de545f9c6025792",
+        "method": "Deezer公开发行元数据同UPC 4547366642858、日期2023-08-30、发行完整曲数1核对；发行标题略去feat.LiSA，但Deezer明确列LiSA为Featured贡献者，同条码、同日期单曲。官方公开大图链接，不获取音频、不保存版权原图。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "a7656d530a6dabe99bf115c19dc3eaeaf84d3812f379046c26e26a7ffed3e4cf",
+          "reason": "Stray Kids Social Path黑白团体图可读数字，衣物网眼和标题均能分辨。",
+          "checkedAt": "2027-01-02T02:17:43+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1702832802",
       "alternateSources": [
         "https://music.apple.com/us/album/social-path-feat-lisa-single/1702832802?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/0f/72/140f72e1-d8d9-ecd1-45b3-c6e3440fda48/4547366642858.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1702832802",
+          "w": 600,
+          "h": 600,
+          "title": "Social Path (feat. LiSA)"
+        }
       ]
     },
     {
@@ -4286,17 +4511,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "e0689cd6bb0cd6f447759",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/79/41/9b79417c-0c2c-9111-237d-dd7420ac8c04/4547366681536.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1739055026",
-        "w": 600,
-        "h": 600,
-        "title": "WHY?"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5mZvfyIv3rZ3ZCah58u6k2",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d78f0a111c688136776c01a8",
+        "title": "WHY?",
+        "w": 640,
+        "h": 640,
+        "sha256": "6033d1a9e87fcc8578a8b42c3d3ba85ab75129d253ba55913d514b9e599e89d5",
+        "pixelSha256": "704b336a79be2f04c6a4345bc1f41668c468a0937020924baa2601257e7f131f",
+        "method": "Spotify公开发行实页标题 WHY?；署名 Stray Kids；2024-04-12；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "6033d1a9e87fcc8578a8b42c3d3ba85ab75129d253ba55913d514b9e599e89d5",
+          "reason": "黑色刺丝与橙红纹理清楚",
+          "checkedAt": "2027-01-02T02:03:37+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1739055026",
       "alternateSources": [
         "https://music.apple.com/us/album/why-single/1739055026?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/79/41/9b79417c-0c2c-9111-237d-dd7420ac8c04/4547366681536.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1739055026",
+          "w": 600,
+          "h": 600,
+          "title": "WHY?"
+        }
       ]
     },
     {
@@ -4659,17 +4904,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "e0a9d8aede1ca4394c65b",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/55/55/f2555576-4b7e-e0ad-79aa-3ed7572a0ecd/8809928952147_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1756819950",
-        "w": 600,
-        "h": 600,
-        "title": "SLASH"
+        "provider": "Deezer",
+        "source": "https://api.deezer.com/album/upc:8809928952147",
+        "url": "https://cdn-images.dzcdn.net/images/cover/f64ff0ca8894bc76de7bf2b612edf71e/1000x1000-000000-80-0-0.jpg",
+        "title": "SLASH",
+        "w": 1000,
+        "h": 1000,
+        "sha256": "bfaed3f86dfc5629e8f6380b4f6944c1f2469d0edceb39d8d86b09958adcb1be",
+        "pixelSha256": "740f452e3dee2155c93f67db6c41939068d419624ed081269940b8ff7868b1a4",
+        "method": "Deezer官方公开发行UTC元数据精确UPC 8809928952147，日期 2024-07-23，完整发行1曲；同一唯一SLASH曲，Deezer额外注明From Deadpool & Wolverine，完全一致发行日期/条码/署名。公开原图仅引用，不获取音频，不保存版权原图。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "bfaed3f86dfc5629e8f6380b4f6944c1f2469d0edceb39d8d86b09958adcb1be",
+          "reason": "SLASH官方红黑插画虎头、衣料笔触及构图细节可辨，100%保真。",
+          "checkedAt": "2027-01-02T02:25:43+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1756819950",
       "alternateSources": [
         "https://music.apple.com/us/album/slash-single/1756819950?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/55/55/f2555576-4b7e-e0ad-79aa-3ed7572a0ecd/8809928952147_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1756819950",
+          "w": 600,
+          "h": 600,
+          "title": "SLASH"
+        }
       ]
     },
     {
@@ -4727,17 +4992,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "edc1829c8eac02334b994",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b2/46/abb24663-8056-8773-4b4b-7e89908766da/8809928952710_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1770881160",
-        "w": 600,
-        "h": 600,
-        "title": "NIGHT (Korean ver.)"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/1BBigQeejhkNHwAB25JNg6",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731e716cfa4af9e83a4fd1d39a",
+        "title": "NIGHT (Korean ver.)",
+        "w": 640,
+        "h": 640,
+        "sha256": "29a92f0189d48fbfdee3063fff4a8510b2ebf6b35800e91955774cdd5bb93bb3",
+        "pixelSha256": "2a66e8a4f6557198ee88f83b5336a3d580e79cb4c2421a69a7514da6da6d2fa1",
+        "method": "Spotify公开发行实页标题 NIGHT (Korean ver.)；署名 Stray Kids；2024-10-06；原顺序2曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "29a92f0189d48fbfdee3063fff4a8510b2ebf6b35800e91955774cdd5bb93bb3",
+          "reason": "岩面纹理与黑白标志图形细节清楚",
+          "checkedAt": "2027-01-02T02:07:55+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/1770881160",
       "alternateSources": [
         "https://music.apple.com/us/album/night-korean-ver-single/1770881160?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/b2/46/abb24663-8056-8773-4b4b-7e89908766da/8809928952710_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1770881160",
+          "w": 600,
+          "h": 600,
+          "title": "NIGHT (Korean ver.)"
+        }
       ]
     },
     {
@@ -4766,17 +5051,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "e867cb0f748bdf60875be",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/69/ba/5969ba3b-626a-1fd9-ff56-8f0d241eb0d9/4547366713428.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1770980106",
-        "w": 600,
-        "h": 600,
-        "title": "Falling Up"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2TTrJfMviwpwoCtwyPBN8B",
+        "url": "https://i.scdn.co/image/ab67616d0000b273bffd0f5444d02483abd24130",
+        "title": "Falling Up",
+        "w": 640,
+        "h": 640,
+        "sha256": "537a9b4976b71c0eaabd0860f0c18c9f9c18eb656156f09dc925ffe4cd9a088e",
+        "pixelSha256": "55404e824712c174b2f25ed449c099b16b8763ee8f246f8a696b3e7b9f5054c6",
+        "method": "Spotify公开发行实页标题 Falling Up；署名 Stray Kids；2024-10-07；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "537a9b4976b71c0eaabd0860f0c18c9f9c18eb656156f09dc925ffe4cd9a088e",
+          "reason": "石砖纹及刻印边沿自然细节清晰",
+          "checkedAt": "2027-01-02T02:07:55+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1770980106",
       "alternateSources": [
         "https://music.apple.com/us/album/falling-up-single/1770980106?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/69/ba/5969ba3b-626a-1fd9-ff56-8f0d241eb0d9/4547366713428.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1770980106",
+          "w": 600,
+          "h": 600,
+          "title": "Falling Up"
+        }
       ]
     },
     {
@@ -4813,17 +5118,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "eb15b4031e839742fd943",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/8c/63/2c8c63ec-d135-5be2-6907-f7bccc758c29/4547366713411.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1770979785",
-        "w": 600,
-        "h": 600,
-        "title": "Falling Up -English ver.-"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/6QPOVu0BT8kEGFFQLyB5ob",
+        "url": "https://i.scdn.co/image/ab67616d0000b27340e6dc2a4a1daa285fb636b3",
+        "title": "Falling Up -English ver.-",
+        "w": 640,
+        "h": 640,
+        "sha256": "537a9b4976b71c0eaabd0860f0c18c9f9c18eb656156f09dc925ffe4cd9a088e",
+        "pixelSha256": "55404e824712c174b2f25ed449c099b16b8763ee8f246f8a696b3e7b9f5054c6",
+        "method": "Spotify公开发行实页标题 Falling Up -English ver.-；署名 Stray Kids；2024-10-07；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "537a9b4976b71c0eaabd0860f0c18c9f9c18eb656156f09dc925ffe4cd9a088e",
+          "reason": "石砖纹及刻印边沿自然细节清晰",
+          "checkedAt": "2027-01-02T02:07:55+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1770979785",
       "alternateSources": [
         "https://music.apple.com/us/album/falling-up-english-ver-single/1770979785?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/8c/63/2c8c63ec-d135-5be2-6907-f7bccc758c29/4547366713411.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1770979785",
+          "w": 600,
+          "h": 600,
+          "title": "Falling Up -English ver.-"
+        }
       ]
     },
     {
@@ -4852,17 +5177,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "ed9e34120aac1a3b6c138",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/d0/34/2cd034d3-619a-7835-ddbe-fd0575b08a1f/4547366713404.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1770980094",
-        "w": 600,
-        "h": 600,
-        "title": "NIGHT"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0Wrd4UJLcfFemsSz4PVOaP",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d9b49481af5e33562b29d422",
+        "title": "NIGHT",
+        "w": 640,
+        "h": 640,
+        "sha256": "537a9b4976b71c0eaabd0860f0c18c9f9c18eb656156f09dc925ffe4cd9a088e",
+        "pixelSha256": "55404e824712c174b2f25ed449c099b16b8763ee8f246f8a696b3e7b9f5054c6",
+        "method": "Spotify公开发行实页标题 NIGHT；署名 Stray Kids；2024-10-07；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "537a9b4976b71c0eaabd0860f0c18c9f9c18eb656156f09dc925ffe4cd9a088e",
+          "reason": "石砖纹及刻印边沿自然细节清晰",
+          "checkedAt": "2027-01-02T02:07:55+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1770980094",
       "alternateSources": [
         "https://music.apple.com/us/album/night-single/1770980094?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/d0/34/2cd034d3-619a-7835-ddbe-fd0575b08a1f/4547366713404.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1770980094",
+          "w": 600,
+          "h": 600,
+          "title": "NIGHT"
+        }
       ]
     },
     {
@@ -4899,17 +5244,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "e233f229b278ed92717a8",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/27/f4/ea27f48b-7eb9-4617-12f1-7d5bd970de40/4547366713435.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1770979817",
-        "w": 600,
-        "h": 600,
-        "title": "NIGHT -English ver.-"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7xkc1bLWbeQabUkG6GwkNH",
+        "url": "https://i.scdn.co/image/ab67616d0000b273da96833f1bda40b0d9b23bd5",
+        "title": "NIGHT -English ver.-",
+        "w": 640,
+        "h": 640,
+        "sha256": "537a9b4976b71c0eaabd0860f0c18c9f9c18eb656156f09dc925ffe4cd9a088e",
+        "pixelSha256": "55404e824712c174b2f25ed449c099b16b8763ee8f246f8a696b3e7b9f5054c6",
+        "method": "Spotify公开发行实页标题 NIGHT -English ver.-；署名 Stray Kids；2024-10-07；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "537a9b4976b71c0eaabd0860f0c18c9f9c18eb656156f09dc925ffe4cd9a088e",
+          "reason": "石砖纹及刻印边沿自然细节清晰",
+          "checkedAt": "2027-01-02T02:07:55+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1770979817",
       "alternateSources": [
         "https://music.apple.com/us/album/night-english-ver-single/1770979817?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/27/f4/ea27f48b-7eb9-4617-12f1-7d5bd970de40/4547366713435.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1770979817",
+          "w": 600,
+          "h": 600,
+          "title": "NIGHT -English ver.-"
+        }
       ]
     },
     {
@@ -6594,17 +6959,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "e648a7dc010a45aac0bb6",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/16/1e/a3161ee4-b09b-8a32-5589-36b35d0c46f0/8809928958316_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1878241204",
-        "w": 600,
-        "h": 600,
-        "title": "Endless Sun"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/03OMdMTKelaOHZmnzpEL76",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735d2b0174a5eac0a849d23509",
+        "title": "Endless Sun",
+        "w": 640,
+        "h": 640,
+        "sha256": "0d83b119eb892e048e68fe9c80b34810637fc09cbe3e64132f6986ecc9d7799b",
+        "pixelSha256": "d0acbd7c905fcca1624918fdba1ee11e203b32d647d54d9d4decbb96e41a8570",
+        "method": "Spotify公开发行实页标题 Endless Sun；署名 Stray Kids；2026-03-13；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "0d83b119eb892e048e68fe9c80b34810637fc09cbe3e64132f6986ecc9d7799b",
+          "reason": "白色纤细标题边与天空高光细节清楚",
+          "checkedAt": "2027-01-02T02:08:40+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1878241204",
       "alternateSources": [
         "https://music.apple.com/us/album/endless-sun-single/1878241204?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/16/1e/a3161ee4-b09b-8a32-5589-36b35d0c46f0/8809928958316_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1878241204",
+          "w": 600,
+          "h": 600,
+          "title": "Endless Sun"
+        }
       ]
     },
     {
@@ -6633,17 +7018,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "e9dcb0fe4fed38c01d37f",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/e0/cc/c0e0cc62-2ee8-4e53-2e87-379e14278650/8809928958309_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1882902387",
-        "w": 600,
-        "h": 600,
-        "title": "STAY"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7DNvj1SDO23YL3O4m2UlPl",
+        "url": "https://i.scdn.co/image/ab67616d0000b27369b81583fd472c53052a1df7",
+        "title": "STAY",
+        "w": 640,
+        "h": 640,
+        "sha256": "060cd11f50be0324f5c9a0326bfdf78fcd04668e469bdd94c7f981562726042c",
+        "pixelSha256": "bce3dda0e34e7a01d82037545ebccfe4d10c999362242a18213f1b16a349f6cf",
+        "method": "Spotify公开发行实页标题 STAY；署名 Stray Kids；2026-03-25；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "060cd11f50be0324f5c9a0326bfdf78fcd04668e469bdd94c7f981562726042c",
+          "reason": "金属星形明暗纹理与黑色星空细线清楚",
+          "checkedAt": "2027-01-02T02:08:55+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/1882902387",
       "alternateSources": [
         "https://music.apple.com/us/album/stay-single/1882902387?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/e0/cc/c0e0cc62-2ee8-4e53-2e87-379e14278650/8809928958309_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1882902387",
+          "w": 600,
+          "h": 600,
+          "title": "STAY"
+        }
       ]
     },
     {
@@ -6672,17 +7077,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "e30df51201f5b4160efa3",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/03/f8/0103f8d4-c842-6a41-e4ce-240d6eabfc9c/8809928957500_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/6776381900",
-        "w": 600,
-        "h": 600,
-        "title": "RUN IT"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0qq4ARUCMYdH7iEN6Wcq2a",
+        "url": "https://i.scdn.co/image/ab67616d0000b273023b7265626fd61ab376745e",
+        "title": "RUN IT",
+        "w": 640,
+        "h": 640,
+        "sha256": "94703c9a29c0f02a5702fdc5bab1cf172daca35291861d42c900d151373ead80",
+        "pixelSha256": "4ecd1e20b34a60e4c648a377d0b024d03bf1b2147165c6423cfda2563e12758d",
+        "method": "Spotify公开发行实页标题 RUN IT；署名 Stray Kids；2026-06-24；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "94703c9a29c0f02a5702fdc5bab1cf172daca35291861d42c900d151373ead80",
+          "reason": "黑色刷迹轮廓和原作屏幕横纹细节清楚",
+          "checkedAt": "2027-01-02T02:09:15+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/6776381900",
       "alternateSources": [
         "https://music.apple.com/us/album/run-it-single/6776381900?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/03/f8/0103f8d4-c842-6a41-e4ce-240d6eabfc9c/8809928957500_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/6776381900",
+          "w": 600,
+          "h": 600,
+          "title": "RUN IT"
+        }
       ]
     },
     {
@@ -7136,17 +7561,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "e6abd09648db1562288a3",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/18/f4/f018f433-2128-676d-0d47-9f8f613369eb/8809928956763_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/6804531602",
-        "w": 600,
-        "h": 600,
-        "title": "November 11th"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3iFOSc0upPZ5vf90vQziw6",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ab08806681632f72e6744ce2",
+        "title": "November 11th",
+        "w": 640,
+        "h": 640,
+        "sha256": "c0894716b47ccbf5efaffff32d5974854a14f981b83a3e0e3e093689578e225c",
+        "pixelSha256": "e83617c3b679f0116da2e807112202be69f67005ce4c0ce44c6af71da4f0e51d",
+        "method": "Spotify公开发行实页标题 November 11th；署名 Stray Kids；2026-09-10；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "c0894716b47ccbf5efaffff32d5974854a14f981b83a3e0e3e093689578e225c",
+          "reason": "人物服饰与红色版面纹理细节可辨",
+          "checkedAt": "2027-01-02T02:10:00+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/6804531602",
       "alternateSources": [
         "https://music.apple.com/us/album/november-11th-single/6804531602?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/18/f4/f018f433-2128-676d-0d47-9f8f613369eb/8809928956763_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/6804531602",
+          "w": 600,
+          "h": 600,
+          "title": "November 11th"
+        }
       ]
     },
     {
@@ -7253,17 +7698,37 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；不代表其他地区或实体版。",
       "routeId": "ee67e71c7117faa44c0e3",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/ea/13/e9ea1310-a7c2-cc23-aa8a-7a9bfce24ee0/4547366864731.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/6829772542",
-        "w": 600,
-        "h": 600,
-        "title": "SUIATSU"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/67DGuV6YAyUMj9JEv2QMIA",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ed900421feed995f057ef025",
+        "title": "SUIATSU",
+        "w": 640,
+        "h": 640,
+        "sha256": "f2b104cd55b762b0bca3c0f3d29251a54556edf754a86f3c5f82027a9e409876",
+        "pixelSha256": "19054ea1b6642476607aaf81d83004d8185f2236014d97a2a992ee8d333aa095",
+        "method": "Spotify公开发行实页标题 SUIATSU；署名 Stray Kids；2026-11-25；原顺序7曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "f2b104cd55b762b0bca3c0f3d29251a54556edf754a86f3c5f82027a9e409876",
+          "reason": "蓝色贴纸与原作细节、标题边线清楚",
+          "checkedAt": "2027-01-02T02:10:00+08:00"
+        }
       },
       "catalogCount": 7,
       "catalogCountSource": "https://music.apple.com/us/album/6829772542",
       "alternateSources": [
         "https://music.apple.com/us/album/suiatsu/6829772542?uo=4"
+      ],
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/ea/13/e9ea1310-a7c2-cc23-aa8a-7a9bfce24ee0/4547366864731.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/6829772542",
+          "w": 600,
+          "h": 600,
+          "title": "SUIATSU"
+        }
       ]
     },
     {
@@ -7980,16 +8445,36 @@
       "editionNote": "Apple Music 美国区正式版本实际1首音频（搜索目录标2项；不并入MV或实体不同曲数版）。",
       "typeSource": "https://music.apple.com/us/album/1608248282",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/45/34/11453423-8d06-d782-cda4-c0928ae36dea/192641939433_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1608248282",
-        "w": 600,
-        "h": 600,
-        "title": "Mixtape : On Track"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/06ykNEdcnMw4eMsjVL6HoC",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c50ae5c154714ade792e10ed",
+        "title": "Mixtape : On Track",
+        "w": 640,
+        "h": 640,
+        "sha256": "05f24d0ed3636a3d458e738d85381d915326161a50eecd6e59dc66e013e43509",
+        "pixelSha256": "9bc1f0f8219a87551bf35071ca415e495a560a4a2da58f1995d729d4be368432",
+        "method": "Spotify公开发行实页标题 Mixtape : On Track；署名 Stray Kids；2020-03-25；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "05f24d0ed3636a3d458e738d85381d915326161a50eecd6e59dc66e013e43509",
+          "reason": "原版建筑砖墙纹理与手写字迹清楚",
+          "checkedAt": "2027-01-02T02:10:02+08:00"
+        }
       },
       "routeId": "effd34a2f8b4bed1ea2d5",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/mixtape-on-track-single/1608248282"
+      "catalogCountSource": "https://music.apple.com/us/album/mixtape-on-track-single/1608248282",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/45/34/11453423-8d06-d782-cda4-c0928ae36dea/192641939433_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1608248282",
+          "w": 600,
+          "h": 600,
+          "title": "Mixtape : On Track"
+        }
+      ]
     },
     {
       "title": "Mixtape : Gone Days",
@@ -8011,16 +8496,36 @@
       "editionNote": "Apple Music 美国区正式版本实际1首音频（搜索目录标2项；不并入MV或实体不同曲数版）。",
       "typeSource": "https://music.apple.com/us/album/1608248299",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a2/61/66/a2616672-d43c-d5e1-63f2-393d27edc9f1/192641939402_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1608248299",
-        "w": 600,
-        "h": 600,
-        "title": "Mixtape : Gone Days"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/09UQRAc0Mxhw057pGYc1LF",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739e5d9108388e850bea367322",
+        "title": "Mixtape : Gone Days",
+        "w": 640,
+        "h": 640,
+        "sha256": "50bf1305e1656ff5f00bc91b3154e30e6354bea16ee23120de6014bed8db3355",
+        "pixelSha256": "e01c54368eadc9b4ec41aa293329f27bd820c588dfe1b55f4b623aaad7943117",
+        "method": "Spotify公开发行实页标题 Mixtape : Gone Days；署名 Stray Kids；2019-12-26；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "50bf1305e1656ff5f00bc91b3154e30e6354bea16ee23120de6014bed8db3355",
+          "reason": "人物服饰及原作卡通标志细节清晰",
+          "checkedAt": "2027-01-02T02:11:10+08:00"
+        }
       },
       "routeId": "e32eb2b3cf86733bfbb5d",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/album/mixtape-gone-days-single/1608248299"
+      "catalogCountSource": "https://music.apple.com/us/album/mixtape-gone-days-single/1608248299",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a2/61/66/a2616672-d43c-d5e1-63f2-393d27edc9f1/192641939402_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1608248299",
+          "w": 600,
+          "h": 600,
+          "title": "Mixtape : Gone Days"
+        }
+      ]
     },
     {
       "title": "Double Knot",
@@ -8042,16 +8547,36 @@
       "editionNote": "Apple Music 美国区正式版本实际1首音频（搜索目录标2项；不并入MV或实体不同曲数版）。",
       "typeSource": "https://music.apple.com/us/album/1608248433",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b4/a6/aa/b4a6aada-a464-463c-0656-a60c7e97bc32/192641939396_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1608248433",
-        "w": 600,
-        "h": 600,
-        "title": "Double Knot"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0MLsHJBdNUHiHDvvRWgEaR",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739cc5067ebb7583000d632c2e",
+        "title": "Double Knot",
+        "w": 640,
+        "h": 640,
+        "sha256": "82987ad782e44cf0159fb5b2ddfe52e77400222a22332448122b5a6ae6005b5c",
+        "pixelSha256": "0d261152b1d45b4587f1d58e08631994ab38294f40f35174113fc2e5acd57801",
+        "method": "Spotify公开发行实页标题 Double Knot；署名 Stray Kids；2019-10-09；原顺序1曲的曲目逐项核对（可能含拼写/标点差异）。独立版次与精确既有档案对应。只用公开封面源引用。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "sha256": "82987ad782e44cf0159fb5b2ddfe52e77400222a22332448122b5a6ae6005b5c",
+          "reason": "红色针织图案与白色文字边沿可辨",
+          "checkedAt": "2027-01-02T02:11:10+08:00"
+        }
       },
       "routeId": "ee8de35722f4ba1b84e41",
       "catalogCount": 1,
-      "catalogCountSource": "https://music.apple.com/us/song/1608248587"
+      "catalogCountSource": "https://music.apple.com/us/song/1608248587",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b4/a6/aa/b4a6aada-a464-463c-0656-a60c7e97bc32/192641939396_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1608248433",
+          "w": 600,
+          "h": 600,
+          "title": "Double Knot"
+        }
+      ]
     },
     {
       "title": "ATE",

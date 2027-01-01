@@ -66,12 +66,43 @@
       "routeId": "e2ab7e0f9d1b4abcb3450",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/d4/1f/13d41f64-8030-22e3-9304-d4d76911be14/1963620452903_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/d4/1f/13d41f64-8030-22e3-9304-d4d76911be14/1963620452903_cover.jpg/632x632bb.webp",
         "title": "RE : WIND",
         "source": "https://music.apple.com/us/album/re-wind-single/1599900373?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "独立Apple记录 1599900373 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        "w": 632,
+        "h": 632,
+        "note": "独立Apple记录 1599900373 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。；同一Apple原始资源的实际公开高清版本，已解码及目视核验，非图片放大；保留旧源引用，不永久复制保护封面。",
+        "sha256": "4b1d9abce2bf707239db5d9397021d80aa7faaa398996db1de5dd219d66a4eaa",
+        "pixelSha256": "0d0c76ee05c44e84c2adfb6f792e47712a4685645652e383f5e69e55f4cf6dc3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原100像素改官方632像素同资产，金色钟表玻璃窗轮廓及机械指针细线清楚。实际完整原图与1:1局部逐张目视。",
+          "sha256": "4b1d9abce2bf707239db5d9397021d80aa7faaa398996db1de5dd219d66a4eaa",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/d4/1f/13d41f64-8030-22e3-9304-d4d76911be14/1963620452903_cover.jpg/100x100bb.jpg",
+          "title": "RE : WIND",
+          "source": "https://music.apple.com/us/album/re-wind-single/1599900373?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "独立Apple记录 1599900373 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        },
+        "sourceComparison": {
+          "sameOriginalAsset": true,
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/d4/1f/13d41f64-8030-22e3-9304-d4d76911be14/1963620452903_cover.jpg/100x100bb.jpg",
+          "previousSha256": "e0f4b02b6f7e77b73afef5d7588c48e1dbda475a3d780e92c35ebcf4303d537d",
+          "previousW": 100,
+          "previousH": 100,
+          "proof": "平台同一专辑官方页面实际公布更大方形图URL，非猜URL或本地放大。"
+        },
+        "identityEvidence": {
+          "source": "https://music.apple.com/us/album/re-wind-single/1599900373?uo=4",
+          "sourcePageSha256": "35c65ab6ac0fca15f9496f0275b52f577f9fcb260e49134d1d270be033a69d0e",
+          "proof": "同一Apple原专辑ID官方页标题、艺人同一，页面公布的更大方形图与原封资产路径字面相等，保留原发行身份/曲位。"
+        }
       }
     },
     {
@@ -137,7 +168,34 @@
           ]
         }
       ],
-      "routeId": "ecd2c4b70d88b1ca135d3"
+      "routeId": "ecd2c4b70d88b1ca135d3",
+      "cover": {
+        "title": "겨울봄 (Winter Spring)",
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/108/89/597/10889597_20220310184531_500.jpg?a04df22e2177580174cd3a92861619f5",
+        "source": "https://www.melon.com/album/detail.htm?albumId=10889597",
+        "w": 500,
+        "h": 500,
+        "sha256": "de289f2421ade79f7854e89ab93cf8bae68c9ecd487ac1a8ae0031f2549c4605",
+        "pixelSha256": "bf56a544283a550cb1d5d11bcfa532093d0d6f941530535c66de60f17d2f8aaf",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "冬雪插画为原始风格，标题印刷笔画及花叶线条清楚可辨。",
+          "sha256": "de289f2421ade79f7854e89ab93cf8bae68c9ecd487ac1a8ae0031f2549c4605",
+          "checkedAt": "2027-01-02"
+        },
+        "identityEvidence": {
+          "source": "https://www.melon.com/album/detail.htm?albumId=10889597",
+          "releaseDate": "2022-03-11",
+          "sourceTracks": [
+            "겨울봄",
+            "겨울봄 (Inst.)"
+          ],
+          "proof": "Melon官方艺人、标题、发行日与两曲顺序均相同；og:image为对应数字版且无截图。"
+        },
+        "note": "同版次官方平台源图精确核实、真实解码及目视，浏览器官方图源显示链接，未永久复制保护封面。"
+      }
     },
     {
       "title": "LOCKDOWN",
@@ -179,7 +237,34 @@
         }
       ],
       "editionNote": "韩国平台日期；网络漫画《마법소녀 이세계아이돌》OST。",
-      "routeId": "e681f029991f7d01c67b5"
+      "routeId": "e681f029991f7d01c67b5",
+      "cover": {
+        "title": "LOCKDOWN",
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm2/album/images/112/69/236/11269236_20230620112818_500.jpg?a692ab3fbe75124e83c03a7c3d81eca9",
+        "source": "https://www.melon.com/album/detail.htm?albumId=11269236",
+        "w": 500,
+        "h": 500,
+        "sha256": "a30e7cf5f04920ba82cf2999c212d8aaab365aa4cc3935ecdded70dd19a6a310",
+        "pixelSha256": "fbb20f8a56ba463658ac39a46b87b8019165694efb79aaa3955d754a2093f04b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "破裂的金属标题边缘、裂纹及底部细节分辨清楚。",
+          "sha256": "a30e7cf5f04920ba82cf2999c212d8aaab365aa4cc3935ecdded70dd19a6a310",
+          "checkedAt": "2027-01-02"
+        },
+        "identityEvidence": {
+          "source": "https://www.melon.com/album/detail.htm?albumId=11269236",
+          "releaseDate": "2023-06-22",
+          "sourceTracks": [
+            "LOCKDOWN",
+            "LOCKDOWN (Inst.)"
+          ],
+          "proof": "Melon官方韩国首发日期2023-06-22、原版艺人与双曲全序一致；并非翌日国际单曲版。"
+        },
+        "note": "同版次官方平台源图精确核实、真实解码及目视，浏览器官方图源显示链接，未永久复制保护封面。"
+      }
     },
     {
       "title": "Another World",
@@ -224,12 +309,43 @@
       "routeId": "e087628a6f3b69c74f88b",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/63/5a/8c635ac7-8450-0c93-249b-84a501165131/1963621498474_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/63/5a/8c635ac7-8450-0c93-249b-84a501165131/1963621498474_cover.jpg/632x632bb.webp",
         "title": "Another World",
         "source": "https://music.apple.com/us/album/another-world-single/1697998981?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "独立Apple记录 1697998981 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        "w": 632,
+        "h": 632,
+        "note": "独立Apple记录 1697998981 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。；同一Apple原始资源的实际公开高清版本，已解码及目视核验，非图片放大；保留旧源引用，不永久复制保护封面。",
+        "sha256": "34ad7a19e648e25fc01ebddc0c9aa83200032d9363519f508fdc12258afc8030",
+        "pixelSha256": "7fbed42a65ecaaf133ff749059dacef984f9c0e786b681308eaf582c10c0446d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原100像素改官方632像素同资产，英文标题曲线、黄色签字笔画及桌椅边界清楚。实际完整原图与1:1局部逐张目视。",
+          "sha256": "34ad7a19e648e25fc01ebddc0c9aa83200032d9363519f508fdc12258afc8030",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/63/5a/8c635ac7-8450-0c93-249b-84a501165131/1963621498474_cover.jpg/100x100bb.jpg",
+          "title": "Another World",
+          "source": "https://music.apple.com/us/album/another-world-single/1697998981?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "独立Apple记录 1697998981 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        },
+        "sourceComparison": {
+          "sameOriginalAsset": true,
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/63/5a/8c635ac7-8450-0c93-249b-84a501165131/1963621498474_cover.jpg/100x100bb.jpg",
+          "previousSha256": "7945064940dc1e667d6684105fc71c586c4a52ab99c4e2152080d575babc635f",
+          "previousW": 100,
+          "previousH": 100,
+          "proof": "平台同一专辑官方页面实际公布更大方形图URL，非猜URL或本地放大。"
+        },
+        "identityEvidence": {
+          "source": "https://music.apple.com/us/album/another-world-single/1697998981?uo=4",
+          "sourcePageSha256": "fc70de963803ad6e12e31dbd256bbce22d5a56be1ff09c64979209f5e8a62c15",
+          "proof": "同一Apple原专辑ID官方页标题、艺人同一，页面公布的更大方形图与原封资产路径字面相等，保留原发行身份/曲位。"
+        }
       }
     },
     {
@@ -274,12 +390,44 @@
       "routeId": "e469453c0d84fe9b8240b",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/58/bf/8358bffa-4706-9fc4-fca3-8b7040702ba6/1963621556884_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/58/bf/8358bffa-4706-9fc4-fca3-8b7040702ba6/1963621556884_cover.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/kidding-single/1702576257",
         "title": "Kidding - Single",
-        "w": 100,
-        "h": 100,
-        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+        "w": 632,
+        "h": 632,
+        "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。",
+        "sha256": "251b2e8db5c10f6e698c06d280c9a8a54345cd652a8ec9ded2417f73301fffbc",
+        "pixelSha256": "9f45412695430e586653ccd4457ccff88359cdc56496b26446fbb4a08c06e1e0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原100像素改官方632像素同资产，叶片、花朵轮廓和艺术字边沿清楚。实际完整原图与1:1局部逐张目视。",
+          "sha256": "251b2e8db5c10f6e698c06d280c9a8a54345cd652a8ec9ded2417f73301fffbc",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/58/bf/8358bffa-4706-9fc4-fca3-8b7040702ba6/1963621556884_cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/kidding-single/1702576257",
+          "title": "Kidding - Single",
+          "w": 100,
+          "h": 100,
+          "method": "iTunes精确发行ID，全部源曲位核对；原封面临时浏览器缓存，实际解码。"
+        },
+        "sourceComparison": {
+          "sameOriginalAsset": true,
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/58/bf/8358bffa-4706-9fc4-fca3-8b7040702ba6/1963621556884_cover.jpg/100x100bb.jpg",
+          "previousSha256": "47a6e6301011e6c76353ff4a546e6d5b10311697f33d3482af5c2688aaadb76a",
+          "previousW": 100,
+          "previousH": 100,
+          "proof": "平台同一专辑官方页面实际公布更大方形图URL，非猜URL或本地放大。"
+        },
+        "note": "同一Apple原始资源的实际公开高清版本，已解码及目视核验，非图片放大；保留旧源引用，不永久复制保护封面。",
+        "identityEvidence": {
+          "source": "https://music.apple.com/us/album/kidding-single/1702576257",
+          "sourcePageSha256": "4faf47dff300120b0b1af55d06af60cd108b9598d26b5648a377a7ea10cc170e",
+          "proof": "同一Apple原专辑ID官方页标题、艺人同一，页面公布的更大方形图与原封资产路径字面相等，保留原发行身份/曲位。"
+        }
       }
     },
     {
@@ -339,7 +487,16 @@
         "source": "https://music.apple.com/us/album/syzygy-single/1803039982",
         "w": 600,
         "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "34ea450d7a58c44f53208a42bd0341c8cd12a76a45cdea170c7e9930b1fb18ae",
+        "pixelSha256": "643945ecfbac219efcaabfb3414256c351e3af5928261ca425fb740dc548de0a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "城市建筑窗格、网格细线及顶部Logo字形清楚；完整原图和1:1像素局部实查。",
+          "sha256": "34ea450d7a58c44f53208a42bd0341c8cd12a76a45cdea170c7e9930b1fb18ae",
+          "checkedAt": "2027-01-02"
+        }
       }
     },
     {
@@ -574,12 +731,43 @@
       "routeId": "eccfc7b5e5357e227ce6d",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/4f/0c/eb4f0c4b-f7fb-c95b-7616-76bd73b9628f/888272163445.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/4f/0c/eb4f0c4b-f7fb-c95b-7616-76bd73b9628f/888272163445.jpg/632x632bb.webp",
         "title": "Be My Light",
         "source": "https://music.apple.com/us/album/be-my-light/1848817083?uo=4",
-        "w": 100,
-        "h": 100,
-        "note": "独立Apple记录 1848817083 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        "w": 632,
+        "h": 632,
+        "note": "独立Apple记录 1848817083 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。；同一Apple原始资源的实际公开高清版本，已解码及目视核验，非图片放大；保留旧源引用，不永久复制保护封面。",
+        "sha256": "b4d2047e83495c47515838a2e0546d5bcce921ec5f0176ca8794fa3ee76c1404",
+        "pixelSha256": "a5b6c26e853a0af768f8877eb4953f19712985f48a5d8c8555f91a7f12cf9f85",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原100像素改官方632像素同资产，机器人装甲边缘、光线和标题印刷笔画清楚。实际完整原图与1:1局部逐张目视。",
+          "sha256": "b4d2047e83495c47515838a2e0546d5bcce921ec5f0176ca8794fa3ee76c1404",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/4f/0c/eb4f0c4b-f7fb-c95b-7616-76bd73b9628f/888272163445.jpg/100x100bb.jpg",
+          "title": "Be My Light",
+          "source": "https://music.apple.com/us/album/be-my-light/1848817083?uo=4",
+          "w": 100,
+          "h": 100,
+          "note": "独立Apple记录 1848817083 和原发行艺人、标题、日期、完整曲数及全部盘号、曲序、录音署名逐项一致；原封面已实际解码，仅保留来源。"
+        },
+        "sourceComparison": {
+          "sameOriginalAsset": true,
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/4f/0c/eb4f0c4b-f7fb-c95b-7616-76bd73b9628f/888272163445.jpg/100x100bb.jpg",
+          "previousSha256": "2a2220b79c2df41423e7f9f18e47283b160f9c7e3c5ac5847400debbe391c5a7",
+          "previousW": 100,
+          "previousH": 100,
+          "proof": "平台同一专辑官方页面实际公布更大方形图URL，非猜URL或本地放大。"
+        },
+        "identityEvidence": {
+          "source": "https://music.apple.com/us/album/be-my-light/1848817083?uo=4",
+          "sourcePageSha256": "93e218e393f256aeeef942258266bf49808e1d288ee80aab13af62841828c38c",
+          "proof": "同一Apple原专辑ID官方页标题、艺人同一，页面公布的更大方形图与原封资产路径字面相等，保留原发行身份/曲位。"
+        }
       }
     },
     {
@@ -619,7 +807,16 @@
         "source": "https://music.apple.com/us/album/white-single/1861675536",
         "w": 600,
         "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "52833716fbe5c2df25f2a84fb65a1a3ba14c5ff7534673726ba8c08ea2d2327e",
+        "pixelSha256": "f9895e0f92ff4b01957b80b83bc9144cf12e6e0ef94101f1e8905dd536597833",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "粉色纸张肌理与红色字边清楚；完整原图和1:1像素局部实查。",
+          "sha256": "52833716fbe5c2df25f2a84fb65a1a3ba14c5ff7534673726ba8c08ea2d2327e",
+          "checkedAt": "2027-01-02"
+        }
       }
     },
     {
@@ -749,12 +946,43 @@
       "routeId": "eb87b98715647a1830ef4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/af/29/beaf2983-2120-8c87-8be8-1ff3a94d69cf/888272190922.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/af/29/beaf2983-2120-8c87-8be8-1ff3a94d69cf/888272190922.jpg/600x600bf-60.jpg",
         "source": "https://music.apple.com/us/album/across-dimensions-ep/6824387019?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Across Dimensions - EP",
-        "note": "已核指定发行原版封面实际解码；浏览器展示缓存"
+        "note": "已核指定发行原版封面实际解码；浏览器展示缓存；同一Apple原始资源的实际公开高清版本，已解码及目视核验，非图片放大；保留旧源引用，不永久复制保护封面。",
+        "sha256": "01304ed2a316e5f05898ad535ad13cd8a3885f961e0da7257096b16280aa0c50",
+        "pixelSha256": "55a90860c845aed77b999d9d8249551f81b4c65792e49acd288c3caf116ce310",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "原100像素换页面直接声明600像素同一方形原封，彩色光束渐变为设计，白色Logo细线明显更清楚。实际完整原图与1:1局部逐张目视。",
+          "sha256": "01304ed2a316e5f05898ad535ad13cd8a3885f961e0da7257096b16280aa0c50",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/af/29/beaf2983-2120-8c87-8be8-1ff3a94d69cf/888272190922.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/across-dimensions-ep/6824387019?uo=4",
+          "w": 100,
+          "h": 100,
+          "title": "Across Dimensions - EP",
+          "note": "已核指定发行原版封面实际解码；浏览器展示缓存"
+        },
+        "sourceComparison": {
+          "sameOriginalAsset": true,
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/af/29/beaf2983-2120-8c87-8be8-1ff3a94d69cf/888272190922.jpg/100x100bb.jpg",
+          "previousSha256": "a57cd1c67b61422b9f097100c9e9b555e0ee325029ba538b61ff416d18147e94",
+          "previousW": 100,
+          "previousH": 100,
+          "proof": "平台同一专辑官方页面实际公布更大方形图URL，非猜URL或本地放大。"
+        },
+        "identityEvidence": {
+          "source": "https://music.apple.com/us/album/across-dimensions-ep/6824387019?uo=4",
+          "sourcePageSha256": "19aa9853193cd62734730fde57bfde71f8e2fc862c6f53fe67fdd9c20f417373",
+          "proof": "同一Apple原专辑ID官方页标题、艺人同一，页面公布的更大方形图与原封资产路径字面相等，保留原发行身份/曲位。"
+        }
       }
     },
     {
@@ -804,13 +1032,58 @@
       "editionNote": "Apple同发行版逐个音频位读取；Misty Rainbow与Bugs/Melon两首互证，ISEGYE FESTIVAL与Melon四首互证。",
       "routeId": "eb6c89ddbbd1b5e2e9ed8",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/cd/3b/edcd3b70-51a5-42cf-b120-c364ebf8cc9b/888272151213.jpg/600x600bb.jpg",
         "title": "Misty Rainbow",
-        "source": "https://music.apple.com/us/album/misty-rainbow-single/1807248806",
-        "w": 600,
-        "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d6272214a36387c83aa1233a",
+        "source": "https://open.spotify.com/album/5XvnyOBfHMTW1S2BAdli0t",
+        "w": 640,
+        "h": 640,
+        "sha256": "3580a1b9fe938ba3c2823e3bc4fbbbe58fb0760b9f73a5ed2ac7042cffb34413",
+        "pixelSha256": "a55920dc68e3b1f5394eafd6bf0576da7d13b76f433727105803bbdff447c740",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "等比实际原生图比较，Spotify天际楼宇窗格与建筑细密线条比旧图更明确。",
+          "sha256": "3580a1b9fe938ba3c2823e3bc4fbbbe58fb0760b9f73a5ed2ac7042cffb34413",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/cd/3b/edcd3b70-51a5-42cf-b120-c364ebf8cc9b/888272151213.jpg/600x600bb.jpg",
+          "title": "Misty Rainbow",
+          "source": "https://music.apple.com/us/album/misty-rainbow-single/1807248806",
+          "w": 600,
+          "h": 600,
+          "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/5XvnyOBfHMTW1S2BAdli0t",
+          "sourcePageSha256": "0ee5c6948813e8cd84c8def9c708ee1ecc47c12d88fca23d364b2e0f786efc2c",
+          "sourceTitle": "Misty Rainbow",
+          "artist": "ISEGYE IDOL",
+          "releaseDate": "2025-04-25",
+          "spotifyMetadataDate": "2025-04-25",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "Misty Rainbow",
+            "Misty Rainbow - Instrumental"
+          ],
+          "sourceTrackIds": [
+            "1QqBB3K3CFdRGdbBAd9YM6",
+            "5G23adzmOYWKLD8LDuoft6"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/cd/3b/edcd3b70-51a5-42cf-b120-c364ebf8cc9b/888272151213.jpg/600x600bb.jpg",
+          "previousSha256": "443eb7bb664b0360e246b5e1c9f6c8ee09e6b625f20a6602fd7d784a606f9c20",
+          "previousW": 600,
+          "previousH": 600,
+          "sameDesign": true,
+          "betterSourceDetail": "等比实际原生图比较，Spotify天际楼宇窗格与建筑细密线条比旧图更明确。"
+        }
       }
     },
     {
@@ -890,7 +1163,16 @@
         "source": "https://music.apple.com/us/album/isegye-festival-ep/1841789787",
         "w": 600,
         "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "96187c99465d0f0a5d949eb0c6398a5c76005df2e89b5f60a5ea92d3b92d6320",
+        "pixelSha256": "026b2021e88856a7f508781d46b696931d13df115dd4c6ef089635638460d661",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "金色标题笔画、舞台光带及背景火花清楚；完整原图和1:1像素局部实查。",
+          "sha256": "96187c99465d0f0a5d949eb0c6398a5c76005df2e89b5f60a5ea92d3b92d6320",
+          "checkedAt": "2027-01-02"
+        }
       }
     }
   ],

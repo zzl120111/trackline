@@ -147,25 +147,46 @@
       "attributionNote": "音乐平台原始署名保留；经发行方或公开活动资料明确归属相应分队。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/67/8d/84678d74-14fb-e678-9e0a-cbefaec58e6d/cover_KM0015566_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/marry-me-single/1642516427?uo=4",
-        "w": 600,
-        "h": 600,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/67/8d/84678d74-14fb-e678-9e0a-cbefaec58e6d/cover_KM0015566_1.jpg/1000x1000bb.jpg",
         "title": "Marry Me - Single",
         "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
-        "sha256": "ac8e7f98f03f5690082dea046773b40f8843e2574d7848eab8a7cf9f94659253",
-        "pixelSha256": "94767f42535256cacc423203ad5560f411824fe3ca3a305119a19abe0dda8166",
-        "strictHd": false,
+        "w": 1000,
+        "h": 1000,
+        "sha256": "84d7e6f4bc29a8e1db5fb4fbf900dcf4e3c07efb4c6a3b86e1ccbd479cf7ebdb",
+        "pixelSha256": "f75abe0e788fd62a22c559833a7474f9f952a2602b018ff20cf351de9780a5b4",
+        "method": "同一原平台封面文件标识的公开大尺寸响应；沿用既有精确发行关联。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "原像素面部及服装细节明显平滑",
-          "sha256": "ac8e7f98f03f5690082dea046773b40f8843e2574d7848eab8a7cf9f94659253",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
+          "verdict": "clear",
+          "sha256": "84d7e6f4bc29a8e1db5fb4fbf900dcf4e3c07efb4c6a3b86e1ccbd479cf7ebdb",
+          "reason": "原图建筑线格、窗框、衣服及标题局部清楚。",
+          "checkedAt": "2027-01-02T01:44:00+08:00"
+        }
       },
-      "routeId": "e2a21415544d131c1f073"
+      "routeId": "e2a21415544d131c1f073",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/67/8d/84678d74-14fb-e678-9e0a-cbefaec58e6d/cover_KM0015566_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/marry-me-single/1642516427?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Marry Me - Single",
+          "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+          "sha256": "ac8e7f98f03f5690082dea046773b40f8843e2574d7848eab8a7cf9f94659253",
+          "pixelSha256": "94767f42535256cacc423203ad5560f411824fe3ca3a305119a19abe0dda8166",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "原像素面部及服装细节明显平滑",
+            "sha256": "ac8e7f98f03f5690082dea046773b40f8843e2574d7848eab8a7cf9f94659253",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "君のそばに - Love to You - EP",

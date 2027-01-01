@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install catalog image decoder
-        run: python -m pip install --disable-pip-version-check 'Pillow>=10,<13'
+        run: python -m pip install --disable-pip-version-check 'Pillow==13.0.0'
       - name: Recover actual historical stats from previous successful Pages build
         env:
           GH_TOKEN: ${{ github.token }}
@@ -43,7 +43,15 @@ jobs:
           node scripts/assemble-photo-originals.cjs public publish
           node scripts/apply-catalog-metadata-overlays.cjs public publish
           # Statistics require actual source bytes, not the post-pruning delivery tree.
+          # The existing photo validator rehashes every actual file; an identical
+          # SHA from a previous successful build can reuse only decoded dimensions.
+          mkdir -p "$RUNNER_TEMP/trackline-stats-artifact"
+          if test -s "$RUNNER_TEMP/trackline-history/decoded-cache.json"; then
+            export TRACKLINE_VERIFIED_PHOTO_CACHE="$RUNNER_TEMP/trackline-history/decoded-cache.json"
+          fi
+          export TRACKLINE_WRITE_VERIFIED_PHOTO_CACHE="$RUNNER_TEMP/trackline-stats-artifact/decoded-cache.json"
           python scripts/rebuild-public-catalog-stats.py public --source "$GITHUB_SHA" --source-committed-at "$(git show -s --format=%cI "$GITHUB_SHA")" --prior "$RUNNER_TEMP/trackline-history/catalog-stats.json"
+          cp public/catalog-stats.json "$RUNNER_TEMP/trackline-stats-artifact/catalog-stats.json"
           node scripts/prepare-public-photo-archive.cjs public apply
           node scripts/prepare-public-photo-mirrors.cjs public apply
           for page in index.html charts.html news.html artists/index.html calendar.html history/index.html; do
@@ -60,7 +68,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: trackline-catalog-stats-history
-          path: public/catalog-stats.json
+          path: ${{ runner.temp }}/trackline-stats-artifact/
           if-no-files-found: error
           retention-days: 30
       - uses: actions/upload-pages-artifact@v3

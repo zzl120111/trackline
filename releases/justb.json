@@ -164,7 +164,16 @@
         "w": 600,
         "h": 600,
         "title": "\" - EP",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "b50eb71ff3062cce8399691f2e8d38d307c0de4bcfb1baa1a8272064044284e2",
+        "pixelSha256": "77d155befbf620b106f553bebc2675baf2ee9c13fee834f3c4507ea4fdbd3486",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "唱片细密槽纹和中心字样清楚；完整原图和1:1像素局部实查。",
+          "sha256": "b50eb71ff3062cce8399691f2e8d38d307c0de4bcfb1baa1a8272064044284e2",
+          "checkedAt": "2027-01-02"
+        }
       }
     },
     {
@@ -325,7 +334,16 @@
         "w": 600,
         "h": 600,
         "title": "= - EP",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "194ad72d0ea97417fe247f27c67281fa73bf8cced0c8b3e133ebca538fb0239a",
+        "pixelSha256": "00a48cf7b98d56bc5c4904f74c2183fe7fa6fad5e2a54bab13fb92fbcb53e808",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "字体和原生画面颗粒、边缘可辨；完整原图和1:1像素局部实查。",
+          "sha256": "194ad72d0ea97417fe247f27c67281fa73bf8cced0c8b3e133ebca538fb0239a",
+          "checkedAt": "2027-01-02"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "efbd62792c0274aa66788"
@@ -460,12 +478,63 @@
       ],
       "rights": "℗ 2026 MUSIC&NEW",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/2f/0e/882f0e6f-14e1-0cce-0793-c1b93f72376d/8800422152699.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/k-pop-ep/6827029317",
         "title": "k-pop - EP",
-        "w": 100,
-        "h": 100
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732b92fc94c1706946d700f629",
+        "source": "https://open.spotify.com/album/0vImHrHI4gwCcSIYN9iyI5",
+        "w": 640,
+        "h": 640,
+        "sha256": "60e447c6e365cef4cb7639fcedcf4395c09be7898db79631f90f485fa949f5f9",
+        "pixelSha256": "e4315d2ea51bd60bf2239f6e8b7d251359e09141c800bfc112369b9ba237be61",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "640px真实源图，胶囊表面字样可读，设计柔光使轮廓偏软，但比100px旧图明显改善。",
+          "sha256": "60e447c6e365cef4cb7639fcedcf4395c09be7898db79631f90f485fa949f5f9",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/2f/0e/882f0e6f-14e1-0cce-0793-c1b93f72376d/8800422152699.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/k-pop-ep/6827029317",
+          "title": "k-pop - EP",
+          "w": 100,
+          "h": 100
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/0vImHrHI4gwCcSIYN9iyI5",
+          "sourcePageSha256": "8f98e25445103155e2d621e3306f216d04da05a3538e3602bc1a7ef9a430c0da",
+          "sourceTitle": "k-pop",
+          "artist": "JUSTB",
+          "releaseDate": "2026-10-28",
+          "spotifyMetadataDate": "2026-10-28",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "Party time",
+            "1,2,3&4",
+            "Ring Ring Ring",
+            "My soft spot",
+            "Narrow Gate"
+          ],
+          "sourceTrackIds": [
+            "4i6EOayNXDsoz7D7jYutWX",
+            "2tKUfQ9rLneQ9roJJFg9rf",
+            "5NxJTy1mwZeVvwEQ3Ud6Bs",
+            "0STSNqM9K4p2xt1RhjKJ0O",
+            "4mY59RB1PNDZ0XkC75RYQ7"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/2f/0e/882f0e6f-14e1-0cce-0793-c1b93f72376d/8800422152699.jpg/100x100bb.jpg",
+          "previousSha256": "3840dc3946895c5e9f305431d1b740ed8d7975bc93473fbc9914d7eaf3b0d30e",
+          "previousW": 100,
+          "previousH": 100,
+          "sameDesign": true,
+          "betterSourceDetail": "640px真实源图，胶囊表面字样可读，设计柔光使轮廓偏软，但比100px旧图明显改善。"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "ea73fe5bd44a6f6f39be8"
@@ -492,12 +561,55 @@
       ],
       "rights": "℗ 2025 MUSIC&NEW",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/f4/4f/85f44fa8-a704-85b9-21b2-d2ccd1df13d2/8800334225399.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/going-south-single/1846067293",
         "title": "GOING SOUTH - Single",
-        "w": 100,
-        "h": 100
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c4088ff2112ef28c7379ccd1",
+        "source": "https://open.spotify.com/album/4wYNiaqZxi4TodXu1xqUKH",
+        "w": 640,
+        "h": 640,
+        "sha256": "bf1d4dab2347c5adc98c5de41b70cc72b806166c52a6b677c290631d5e68abf6",
+        "pixelSha256": "8c485f1bf728a66d30e898779bb67cbf6044ec2e5bafd50617fa945c1d6c135e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "640px团体、烟雾和草地纹理远比100px旧图清楚。",
+          "sha256": "bf1d4dab2347c5adc98c5de41b70cc72b806166c52a6b677c290631d5e68abf6",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/f4/4f/85f44fa8-a704-85b9-21b2-d2ccd1df13d2/8800334225399.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/going-south-single/1846067293",
+          "title": "GOING SOUTH - Single",
+          "w": 100,
+          "h": 100
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/4wYNiaqZxi4TodXu1xqUKH",
+          "sourcePageSha256": "6d296dfe8a0bd7697017aa09416c9783074cefe973f7097ec08e79e725a7df9b",
+          "sourceTitle": "GOING SOUTH",
+          "artist": "JUSTB",
+          "releaseDate": "2025-10-24",
+          "spotifyMetadataDate": "2025-10-24",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "GOING SOUTH"
+          ],
+          "sourceTrackIds": [
+            "5vB7OHNcFXpd4I7Ocv5Xbw"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/f4/4f/85f44fa8-a704-85b9-21b2-d2ccd1df13d2/8800334225399.jpg/100x100bb.jpg",
+          "previousSha256": "43eac99212680c91bb8609100bb62579bdf735384eb6ff65e66819f5978d7844",
+          "previousW": 100,
+          "previousH": 100,
+          "sameDesign": true,
+          "betterSourceDetail": "640px团体、烟雾和草地纹理远比100px旧图清楚。"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "ee6b700198f9ada04b0ac"
@@ -549,7 +661,16 @@
         "w": 600,
         "h": 600,
         "title": "JUST Be with you Pt. 1 - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "36a900465e442130f5ff32b3e8641c818dfae3eb4b44ca05ff97db6e2dda6550",
+        "pixelSha256": "465e80314da3eafb0c24e62f33ff7696e206b4e61174cdda1780a4362a0628b9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "彩色字样、清晰轮廓保留原始平面设计；完整原图和1:1像素局部实查。",
+          "sha256": "36a900465e442130f5ff32b3e8641c818dfae3eb4b44ca05ff97db6e2dda6550",
+          "checkedAt": "2027-01-02"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "e7b4ad8016774d66b7c76"
@@ -666,7 +787,16 @@
         "w": 600,
         "h": 600,
         "title": "Camellia - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "313aee59135e7751b7d7e37d02487ef7147f270d3819144cc539dcaa97703a6c",
+        "pixelSha256": "76ada4a599480b57c77538920652045c0cbdf0d2f870dd63a36fe0960a59a1a7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "抽象楼宇和韩文字样尖锐边缘可辨；完整原图和1:1像素局部实查。",
+          "sha256": "313aee59135e7751b7d7e37d02487ef7147f270d3819144cc539dcaa97703a6c",
+          "checkedAt": "2027-01-02"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "eef8698270d683aa7a2d0"
@@ -777,12 +907,55 @@
       ],
       "rights": "℗ 2023 Bluedot Entertainment",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/02/ad/7002ad56-3f87-c1aa-9852-c18f46d2a3a6/8809960956516.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/i-luv-you-merry-christmas-single/1721312228",
         "title": "I luv you Merry Christmas - Single",
-        "w": 100,
-        "h": 100
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2736c87262926ae8794308cf824",
+        "source": "https://open.spotify.com/album/2NWcD366cvZP7DezSbaRtM",
+        "w": 640,
+        "h": 640,
+        "sha256": "38746847612f7c1fe0eb4b4192cd78687e9ce3db941092f09e84bb14f25d60d2",
+        "pixelSha256": "f93a4c33f17d11dbf760ce49645057a1c31ccab23a547740ceb18a59e6850408",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "640px原始混凝土纹理与手写圣诞字样相比100px旧图清楚可辨。",
+          "sha256": "38746847612f7c1fe0eb4b4192cd78687e9ce3db941092f09e84bb14f25d60d2",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/02/ad/7002ad56-3f87-c1aa-9852-c18f46d2a3a6/8809960956516.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/i-luv-you-merry-christmas-single/1721312228",
+          "title": "I luv you Merry Christmas - Single",
+          "w": 100,
+          "h": 100
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/2NWcD366cvZP7DezSbaRtM",
+          "sourcePageSha256": "959d72075e356383a73b863560c2360c42150d9d5f6ff0b49a514fcca88d83c2",
+          "sourceTitle": "I luv you Merry Christmas",
+          "artist": "JUSTB",
+          "releaseDate": "2023-12-22",
+          "spotifyMetadataDate": "2023-12-22",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "I luv you Merry Christmas"
+          ],
+          "sourceTrackIds": [
+            "6VZJlTEO8DsiP6cWR6TFX2"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/02/ad/7002ad56-3f87-c1aa-9852-c18f46d2a3a6/8809960956516.jpg/100x100bb.jpg",
+          "previousSha256": "d34dbd5e32e1fc151855c2d3b6bddadd1ba5b6fddcf5ea87caabf706d98a06ab",
+          "previousW": 100,
+          "previousH": 100,
+          "sameDesign": true,
+          "betterSourceDetail": "640px原始混凝土纹理与手写圣诞字样相比100px旧图清楚可辨。"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "e5cc87e5267e6a882abbe"
@@ -896,12 +1069,57 @@
       ],
       "rights": "℗ 2025 MUSIC&NEW",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/99/46/b0994685-aed0-7bc9-1005-fedacd9b932f/8800334252951.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/too-late-single/1834328751",
         "title": "Too Late - Single",
-        "w": 100,
-        "h": 100
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c11d958f30cdb6aa21991ddb",
+        "source": "https://open.spotify.com/album/3Ujb2gNK6PiUXWKH5yNYS2",
+        "w": 640,
+        "h": 640,
+        "sha256": "6a10ba963b00f64359d270672c3a64df06ee7e31cc832f1f83cb8220738db3ba",
+        "pixelSha256": "3e3237ab6dea8de2aa4116507a22d97b76cbe9efceb4bd8fa7ed790964c9a680",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "640px聊天文字与细节远比100px旧图可辨；这是正式图源设计而非网页截图。",
+          "sha256": "6a10ba963b00f64359d270672c3a64df06ee7e31cc832f1f83cb8220738db3ba",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/99/46/b0994685-aed0-7bc9-1005-fedacd9b932f/8800334252951.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/too-late-single/1834328751",
+          "title": "Too Late - Single",
+          "w": 100,
+          "h": 100
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/3Ujb2gNK6PiUXWKH5yNYS2",
+          "sourcePageSha256": "c3d6dd48187677ebe7eead6f255dc9954ee653961d994c465b44d45aa797d02f",
+          "sourceTitle": "Too Late",
+          "artist": "JUSTB",
+          "releaseDate": "2025-08-24",
+          "spotifyMetadataDate": "2025-08-24",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "Too Late",
+            "Too Late - Instrumental"
+          ],
+          "sourceTrackIds": [
+            "4QXqjG295YOXcNdVQsKTsQ",
+            "7pf4BjQXbJsj4WgWDjEMC9"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/99/46/b0994685-aed0-7bc9-1005-fedacd9b932f/8800334252951.jpg/100x100bb.jpg",
+          "previousSha256": "cbcba0142afa2f4b440487891b19ddf251967b53ad7dc4149cd5fa9f9eed0d66",
+          "previousW": 100,
+          "previousH": 100,
+          "sameDesign": true,
+          "betterSourceDetail": "640px聊天文字与细节远比100px旧图可辨；这是正式图源设计而非网页截图。"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "e9a56aabe01fd5e4ce2e9"
@@ -1034,12 +1252,57 @@
       ],
       "rights": "℗ 2025 MUSIC&NEW",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/af/f4/34aff4b7-1839-4a7d-3b5d-60e4f1706ef7/8800280916693.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/still-i-luv-you-single/1788291762",
         "title": "Still I Luv You - Single",
-        "w": 100,
-        "h": 100
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ab06579ba7bd3c804faa6773",
+        "source": "https://open.spotify.com/album/6k55kUMxCmOxb4leinLXFk",
+        "w": 640,
+        "h": 640,
+        "sha256": "b64e31575e4aa92068e3ce929e6abe5eb52348aed621b604c027b4c857e2cd24",
+        "pixelSha256": "c8bee5f4390e5643a150fbf2a7dde39d17274c471956cdb1748564371ecc8cc0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "640px封面中小团照的人脸衣饰和标题比100px旧图明显清晰。",
+          "sha256": "b64e31575e4aa92068e3ce929e6abe5eb52348aed621b604c027b4c857e2cd24",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/af/f4/34aff4b7-1839-4a7d-3b5d-60e4f1706ef7/8800280916693.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/still-i-luv-you-single/1788291762",
+          "title": "Still I Luv You - Single",
+          "w": 100,
+          "h": 100
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/6k55kUMxCmOxb4leinLXFk",
+          "sourcePageSha256": "6c2358a2e857139a6094a5dbaa5a26a982c3877540a665b1adafbb6a707168c0",
+          "sourceTitle": "Still I Luv You",
+          "artist": "JUSTB",
+          "releaseDate": "2025-01-05",
+          "spotifyMetadataDate": "2025-01-05",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "Still I Luv You",
+            "Still I Luv You - Instrumental"
+          ],
+          "sourceTrackIds": [
+            "5DLY7QNZVy4v0Bvklv57rL",
+            "3EzqhjNaVfsZEcdigDef9U"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/af/f4/34aff4b7-1839-4a7d-3b5d-60e4f1706ef7/8800280916693.jpg/100x100bb.jpg",
+          "previousSha256": "c52cc22b0370c6f76c3340835288deb55fe008f1917654239084e5a7e533465c",
+          "previousW": 100,
+          "previousH": 100,
+          "sameDesign": true,
+          "betterSourceDetail": "640px封面中小团照的人脸衣饰和标题比100px旧图明显清晰。"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "e2aa1f40963bc23df40c1"
@@ -1085,12 +1348,57 @@
       ],
       "rights": "℗ 2023 ARTMATIC COMPANY Inc.",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/71/e5/6f71e5b9-8dfa-af79-a70a-f763962d7a62/8804775281310.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/tasty-single/1789778817",
         "title": "Tasty - Single",
-        "w": 100,
-        "h": 100
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273288fdb6978ae4c7370ba123a",
+        "source": "https://open.spotify.com/album/0y7H9Dstzpz00gCazJEV4t",
+        "w": 640,
+        "h": 640,
+        "sha256": "71ff7f3f2faba6e29d619446b2e2359a80d09f62f127ca116343c384d70a0076",
+        "pixelSha256": "5e33a34a357fe0c54a6e1b186099d7efbc10b06e6801428ed08380d599b94ce8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "640px彩色插画线条和字样边缘清晰，原100px仅能看整体。",
+          "sha256": "71ff7f3f2faba6e29d619446b2e2359a80d09f62f127ca116343c384d70a0076",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/71/e5/6f71e5b9-8dfa-af79-a70a-f763962d7a62/8804775281310.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/tasty-single/1789778817",
+          "title": "Tasty - Single",
+          "w": 100,
+          "h": 100
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/0y7H9Dstzpz00gCazJEV4t",
+          "sourcePageSha256": "33b9f14ddfef4ebf24237280ead02b9de55cfe1bda60f1ef0c0e160de96b4826",
+          "sourceTitle": "Tasty",
+          "artist": "JUSTB",
+          "releaseDate": "2023-08-07",
+          "spotifyMetadataDate": "2023-08-07",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "Tasty",
+            "Tasty (Inst.)"
+          ],
+          "sourceTrackIds": [
+            "3ilTTtiNhcnioFLwH0M2Dv",
+            "0zP5W6F1kHfJu20foqqtEa"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/71/e5/6f71e5b9-8dfa-af79-a70a-f763962d7a62/8804775281310.jpg/100x100bb.jpg",
+          "previousSha256": "09e6a9397822774a25e4021ddcb599cb3fea0041d701758144c0f7a7a4f8f182",
+          "previousW": 100,
+          "previousH": 100,
+          "sameDesign": true,
+          "betterSourceDetail": "640px彩色插画线条和字样边缘清晰，原100px仅能看整体。"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "ee87b0febaed7de57ecc0"
@@ -1136,12 +1444,57 @@
       ],
       "rights": "℗ 2023 더그레이트쇼, 스튜디오모, PONY CANYON INC.",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/bb/bc/b3bbbce8-9c4c-8117-8252-ae2699f74f53/8809960959913.jpg/100x100bb.jpg",
-        "source": "https://music.apple.com/us/album/ceo-dol-mart-original-television-soundtrack-pt-2-single/1852662495",
         "title": "CEO-dol Mart (Original Television Soundtrack), Pt. 2 - Single",
-        "w": 100,
-        "h": 100
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735d397fa1478a86fd42ca9263",
+        "source": "https://open.spotify.com/album/57mOsUXOhjSTT9YW51Q8pC",
+        "w": 640,
+        "h": 640,
+        "sha256": "8756e9779e3b6e527c7f71d58f543b5a2a3c73add05dee1db7445a6562384294",
+        "pixelSha256": "e12a99de4afa1b19bb4249cfaae753b61b07e29b531a64b78abfe559e5fc828d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "640px纸面版式、团体衣饰及脸部细节清楚，实际改善100px。",
+          "sha256": "8756e9779e3b6e527c7f71d58f543b5a2a3c73add05dee1db7445a6562384294",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/bb/bc/b3bbbce8-9c4c-8117-8252-ae2699f74f53/8809960959913.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/ceo-dol-mart-original-television-soundtrack-pt-2-single/1852662495",
+          "title": "CEO-dol Mart (Original Television Soundtrack), Pt. 2 - Single",
+          "w": 100,
+          "h": 100
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/57mOsUXOhjSTT9YW51Q8pC",
+          "sourcePageSha256": "f8c583dd0a2e5750cc89cf3cb00f7da72d8f278293a927e6183c4dc071b5ce3f",
+          "sourceTitle": "CEO-dol Mart (Original Television Soundtrack), Pt. 2",
+          "artist": "JUSTB",
+          "releaseDate": "2023-09-15",
+          "spotifyMetadataDate": "2023-09-15",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "Paradise",
+            "Paradise - Instrumental"
+          ],
+          "sourceTrackIds": [
+            "6V7qjVIFITxzqBYhSJuyl5",
+            "0NmLfZALBipfShcAmm7eo9"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/bb/bc/b3bbbce8-9c4c-8117-8252-ae2699f74f53/8809960959913.jpg/100x100bb.jpg",
+          "previousSha256": "0fa70de7f3d178b913895e47155cebfe6463463483f50158767c61ccf69e37ee",
+          "previousW": 100,
+          "previousH": 100,
+          "sameDesign": true,
+          "betterSourceDetail": "640px纸面版式、团体衣饰及脸部细节清楚，实际改善100px。"
+        }
       },
       "editionNote": "具体发行版本与来源；不代表全生涯。",
       "routeId": "e579e45579f091ec018a1"
@@ -1166,7 +1519,36 @@
         }
       ],
       "editionNote": "独立指定单曲，官方Linktree https://linktr.ee/justbofficial；平台发行℗ MUSIC&NEW。",
-      "routeId": "eab95884a6309b1dfe980"
+      "routeId": "eab95884a6309b1dfe980",
+      "cover": {
+        "title": "STAY",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733add6d63f4249d5953ecb55e",
+        "source": "https://open.spotify.com/album/5U43cd2HhYZ9yk7oHv6tgs",
+        "w": 640,
+        "h": 640,
+        "sha256": "89a8ca906cb6ddc4f8f3bd1d3675bbfa49a6bc4d0ca56f941555ea72293a02e6",
+        "pixelSha256": "2ae2f74f400bac202141eac9e35f0a815f3b04d561565df55d14327ce600d073",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "积木人物轮廓、右下日期可辨，整体低照度且人物细部有限，不计严格高清。",
+          "sha256": "89a8ca906cb6ddc4f8f3bd1d3675bbfa49a6bc4d0ca56f941555ea72293a02e6",
+          "checkedAt": "2027-01-02"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/5U43cd2HhYZ9yk7oHv6tgs",
+          "officialArtistLink": "https://linktr.ee/justbofficial",
+          "appleExistingSource": "https://music.apple.com/us/album/stay-single/6849033664",
+          "releaseDate": "2026-12-24",
+          "sourceTracks": [
+            "STAY"
+          ],
+          "trackId": "1RexXu4x5yuRbC4PqoqU2D",
+          "proof": "艺人官网Linktree对应STAY官方Spotify链接；Spotify源页标题、艺人、音乐元数据日期及唯一曲目STAY完全匹配。"
+        },
+        "note": "同版次官方平台源图精确核实、真实解码及目视，浏览器官方图源显示链接，未永久复制保护封面。"
+      }
     }
   ],
   "routeHistory": []

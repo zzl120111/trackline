@@ -32,13 +32,42 @@
       "additionalSource": "https://www.melon.com/album/detail.htm?albumId=10166204",
       "routeId": "eb98f3a4792292777b0e6",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/82/a6/e4/82a6e4eb-5ade-434c-70ca-9761b1c94b39/8809550043176.jpg/600x600bb.jpg",
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731a0ec7a00ff7e46f30175804",
+        "source": "https://open.spotify.com/album/1YhBDHVB96ZieE8RgbmpE2",
         "title": "Sugar Man 2, Pt. 17 - Single",
-        "source": "https://music.apple.com/us/album/sugar-man-2-pt-17-single/1383667477?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "w": 640,
+        "h": 640,
+        "note": "发行官方页面原封面URL，实际下载解码核实尺寸；不以截图或上采样替代，页面显示来源引用。",
+        "sha256": "80e19c68694dab6d8a70ddaa7c1a86da5b22e0b587b338082e4f35dc30dd18dd",
+        "pixelSha256": "0eebe30d614d15b09f2846d04634944581d0646dce9bcca50865008d711df177",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "80e19c68694dab6d8a70ddaa7c1a86da5b22e0b587b338082e4f35dc30dd18dd",
+          "verdict": "clear",
+          "reason": "Costumes, small titles and episode label intact",
+          "checkedAt": "2026-12-30T16:58:18.828425+00:00"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/82/a6/e4/82a6e4eb-5ade-434c-70ca-9761b1c94b39/8809550043176.jpg/600x600bb.jpg",
+          "title": "Sugar Man 2, Pt. 17 - Single",
+          "source": "https://music.apple.com/us/album/sugar-man-2-pt-17-single/1383667477?uo=4",
+          "w": 600,
+          "h": 600,
+          "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/1YhBDHVB96ZieE8RgbmpE2",
+          "releaseDate": "2018-05-14",
+          "sourceTracks": [
+            "Maybe"
+          ],
+          "existingRoute": "e14df0bb5a6b0bc176097",
+          "existingSourceTrack": "https://open.spotify.com/track/4DSaBerLK3oNv0FipO6840",
+          "oldSourceTrack": "https://music.apple.com/us/album/maybe/1383667477?i=1383667948&uo=4",
+          "proof": "数据库已有精确同一单轨发行，艺人/标题/日期/曲序一致，引用已验Spotify原图而非重新下载，非新增独立版次图。"
+        }
       },
       "alternateFullEditionEvidence": {
         "artist": "source-edition-3deec03703ef91",
@@ -338,13 +367,52 @@
       ],
       "routeId": "e0cb2f227da4ec1455ce5",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/df/9a/addf9af5-d324-22af-d37b-8191843ae787/26UM1IM50301.rgb.jpg/600x600bb.jpg",
         "title": "SAN, WHATEVER VOL.2 - Flower in the Snow - Single",
-        "source": "https://music.apple.com/us/album/san-whatever-vol-2-flower-in-the-snow-single/6838192828?uo=4",
-        "w": 600,
-        "h": 600,
-        "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        "provider": "Spotify",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c3cf07adbd286ab1f2840cb2",
+        "source": "https://open.spotify.com/album/69xj0bLb0EZXRTBzCnHbC4",
+        "w": 640,
+        "h": 640,
+        "sha256": "bce00f0b20f0012ee4eea3aba6122e19da446d16507c8cac4abe1ee0f2d646b2",
+        "pixelSha256": "aab4619713b48e22f99595715d806d9ce4eb6eac46b8154c168bc7b7ddedfd41",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "花瓣玻璃反光、花蕊和细小标题清楚，确认UNB重组后同一正式单曲。",
+          "sha256": "bce00f0b20f0012ee4eea3aba6122e19da446d16507c8cac4abe1ee0f2d646b2",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/df/9a/addf9af5-d324-22af-d37b-8191843ae787/26UM1IM50301.rgb.jpg/600x600bb.jpg",
+          "title": "SAN, WHATEVER VOL.2 - Flower in the Snow - Single",
+          "source": "https://music.apple.com/us/album/san-whatever-vol-2-flower-in-the-snow-single/6838192828?uo=4",
+          "w": 600,
+          "h": 600,
+          "note": "同一Apple Music发行ID、题名、日期、艺人及总曲数一致，原图实际解码，来源引用。"
+        },
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/69xj0bLb0EZXRTBzCnHbC4",
+          "sourcePageSha256": "60fad5a0ad43e03ae454d7ae31cfe0c9faddb8d06e103a7ae19a89b43abd7655",
+          "sourceTitle": "SAN, WHATEVER VOL.2 - Flower in the Snow",
+          "artist": "UNB",
+          "releaseDate": "2026-11-29",
+          "spotifyMetadataDate": "2026-11-29",
+          "crossSourceEditionEvidence": null,
+          "sourceTracks": [
+            "SAN, WHATEVER VOL.2 - Flower in the Snow"
+          ],
+          "sourceTrackIds": [
+            "1MYshs7ilcrMfM6iSLO1wa"
+          ],
+          "proof": "Spotify精确发行目录搜索后直接公开源页校验真实发行日期、顺序曲目、艺人和图源；原发行及曲位不改。"
+        },
+        "note": "仅提供官方源图链接，不永久复制保护封面；旧源数据完整保留，不将多分辨率计作封面变体。",
+        "sourceComparison": {
+          "previousProvider": "Apple Music",
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/df/9a/addf9af5-d324-22af-d37b-8191843ae787/26UM1IM50301.rgb.jpg/600x600bb.jpg",
+          "previousReview": "无法读取旧源；同版次核实新源，但未作视觉优劣结论。"
+        }
       }
     },
     {
@@ -379,7 +447,36 @@
           "routeId": "t23ed5ae4f02bd55c2c09"
         }
       ],
-      "routeId": "eaa83314743c557288b7f"
+      "routeId": "eaa83314743c557288b7f",
+      "cover": {
+        "title": "투유 프로젝트 - 슈가맨2 Part.17",
+        "provider": "Melon",
+        "url": "https://cdnimg.melon.co.kr/cm/album/images/101/66/204/10166204_500.jpg?ce23c617dcb7887a53befde61d522211",
+        "source": "https://www.melon.com/album/detail.htm?albumId=10166204",
+        "w": 500,
+        "h": 500,
+        "sha256": "511f022c674553444eab73a23b618acecbe3a5a9b04638cf6cfde365390db86b",
+        "pixelSha256": "53dce12496d52bf5c0e847557b4314384995370306209e4f6bbbe1c49d32407d",
+        "clarityReview": {
+          "method": "visual-original",
+          "sha256": "511f022c674553444eab73a23b618acecbe3a5a9b04638cf6cfde365390db86b",
+          "verdict": "clear",
+          "reason": "节目海报大字、纸张图纹、人物服饰和集数清楚。",
+          "checkedAt": "2027-01-02"
+        },
+        "identityEvidence": {
+          "source": "https://www.melon.com/album/detail.htm?albumId=10166204",
+          "sourcePageSha256": "86c5eb00fb3b251ea5de05c658a8d569c3b459afdded6fcf12068f45d0066d0e",
+          "sourceTracks": [
+            "그랬나봐",
+            "사랑합니다"
+          ],
+          "date": "2018-05-14",
+          "sourceCredit": "Various Artists",
+          "proof": "Melon同日同名双曲合辑，首曲UNB、次曲Forestella；两曲原始身份不变，未把合辑的其他歌算UNB录音。"
+        },
+        "note": "同真实韩国节目合辑封面，以原平台官网图源显示，不永久保存保护图。"
+      }
     },
     {
       "title": "BLACK HEART (韩国Genie九项完整目录)",

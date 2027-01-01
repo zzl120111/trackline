@@ -226,28 +226,50 @@
         "source": "https://music.apple.com/us/album/exclamation-ep/1794681481?uo=4"
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/ba/13/0aba13aa-f78d-c73e-1a64-c298737d9d23/197338605165.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/exclamation-ep/1794681481?uo=4",
-        "w": 600,
-        "h": 600,
+        "provider": "Deezer",
+        "source": "https://api.deezer.com/album/upc:197338605165",
+        "url": "https://cdn-images.dzcdn.net/images/cover/3833a7bc8339cdd36f2a606c455522b6/1000x1000-000000-80-0-0.jpg",
         "title": "Exclamation",
-        "sha256": "38fbf3767a3a10bccc6278d4516ba9daf963b672479ee51843f96384259dc5de",
-        "pixelSha256": "dff8955aa43394e3eba33e1ecbcdc36974ce5ff9e0ab52787c87cb22db7bea23",
+        "w": 1000,
+        "h": 1000,
+        "sha256": "b39d266a3a0a38e8a2cd544f85aa50103ad24f5ba837a9e5955910f762bfa6d8",
+        "pixelSha256": "7a1f5611154f50eaefe427a31eefc58a411c626934201f695c8fae00d978b49b",
+        "method": "Deezer公开发行元数据精确UPC 197338605165、题名Exclamation、艺人WOOAH、2021-01-12及4完整曲位按顺序核对；官方公开大图URL，不获取音频，不存版权原图。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "38fbf3767a3a10bccc6278d4516ba9daf963b672479ee51843f96384259dc5de",
-          "verdict": "unclear",
-          "reason": "600放大后人像眼眉、衣物图案明显柔糊",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "acceptable",
+          "sha256": "b39d266a3a0a38e8a2cd544f85aa50103ad24f5ba837a9e5955910f762bfa6d8",
+          "reason": "WOOAH团体排布、封面题字可清楚辨识，但100%服饰纹理软化、轻压缩，不冒充严格高清。",
+          "checkedAt": "2027-01-02T02:17:30+08:00"
         },
-        "qualityExcluded": true,
         "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "eb914d6b1494648220506",
       "catalogCount": 4,
-      "catalogCountSource": "https://music.apple.com/us/album/exclamation-ep/1794681481?uo=4"
+      "catalogCountSource": "https://music.apple.com/us/album/exclamation-ep/1794681481?uo=4",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/ba/13/0aba13aa-f78d-c73e-1a64-c298737d9d23/197338605165.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/exclamation-ep/1794681481?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Exclamation",
+          "sha256": "38fbf3767a3a10bccc6278d4516ba9daf963b672479ee51843f96384259dc5de",
+          "pixelSha256": "dff8955aa43394e3eba33e1ecbcdc36974ce5ff9e0ab52787c87cb22db7bea23",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "38fbf3767a3a10bccc6278d4516ba9daf963b672479ee51843f96384259dc5de",
+            "verdict": "unclear",
+            "reason": "600放大后人像眼眉、衣物图案明显柔糊",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        }
+      ]
     },
     {
       "title": "\"Wish\"",
@@ -650,26 +672,46 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/cf/a9/bfcfa92b-7c0a-ab29-6fb4-3639c6c2f394/196922162558.png/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/becoming-witch-pt-8-single/1751411202?uo=4",
-        "w": 600,
-        "h": 600,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/cf/a9/bfcfa92b-7c0a-ab29-6fb4-3639c6c2f394/196922162558.png/1000x1000bb.jpg",
         "title": "Becoming Witch, Pt. 8",
-        "sha256": "68d00531157aa11fb0ba57faaa41d4ae6938a0f66fe2911031ddbd0712d368bd",
-        "pixelSha256": "ddd90bad45cf08a02819938c9d1eb59144e1477b6a5e15a712ddd33b32e71b1b",
-        "strictHd": false,
+        "w": 1000,
+        "h": 1000,
+        "sha256": "0ff921ff8ac83be1c199a3375dd85a8bcaabe88924d72e6a46a046eb43696a47",
+        "pixelSha256": "0f4f88770ab41103e14c8f91b824e18b069bfa1d7352002bedc2ad8466555adf",
+        "method": "同一原平台封面文件标识的公开大尺寸响应；沿用既有精确发行关联。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
         "clarityReview": {
           "method": "visual-original",
-          "verdict": "unclear",
-          "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
-          "sha256": "68d00531157aa11fb0ba57faaa41d4ae6938a0f66fe2911031ddbd0712d368bd",
-          "checkedAt": "2026-12-29"
-        },
-        "qualityExcluded": true
+          "verdict": "clear",
+          "sha256": "0ff921ff8ac83be1c199a3375dd85a8bcaabe88924d72e6a46a046eb43696a47",
+          "reason": "原幅肖像、笔触边缘及金色题名真实可辨。",
+          "checkedAt": "2027-01-02T01:44:00+08:00"
+        }
       },
       "routeId": "e522d17b69f7c78b4d167",
       "catalogCount": 2,
-      "catalogCountSource": "https://itunes.apple.com/lookup?id=1751411202&entity=song&country=us&limit=200"
+      "catalogCountSource": "https://itunes.apple.com/lookup?id=1751411202&entity=song&country=us&limit=200",
+      "coverHistory": [
+        {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/cf/a9/bfcfa92b-7c0a-ab29-6fb4-3639c6c2f394/196922162558.png/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/becoming-witch-pt-8-single/1751411202?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Becoming Witch, Pt. 8",
+          "sha256": "68d00531157aa11fb0ba57faaa41d4ae6938a0f66fe2911031ddbd0712d368bd",
+          "pixelSha256": "ddd90bad45cf08a02819938c9d1eb59144e1477b6a5e15a712ddd33b32e71b1b",
+          "strictHd": false,
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "unclear",
+            "reason": "实解码原像素局部明显软化，放大尺寸不计高清",
+            "sha256": "68d00531157aa11fb0ba57faaa41d4ae6938a0f66fe2911031ddbd0712d368bd",
+            "checkedAt": "2026-12-29"
+          },
+          "qualityExcluded": true
+        }
+      ]
     },
     {
       "title": "아바드림 트리뷰트 Memorial EP.1",

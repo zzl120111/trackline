@@ -64,7 +64,16 @@
         "w": 600,
         "h": 600,
         "title": "Listen and Speak",
-        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "c3a6d2949eaa93349a6aec371d3c935176b2ff46264efeb2563bd3e7b33f4991",
+        "pixelSha256": "18df2852561db18a989e1249001643e74c76d1051f8df3f6b80d75f1575b2553",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "彩色印刷插画、轮廓线条及白底字边清楚；完整原图和1:1像素局部实查。",
+          "sha256": "c3a6d2949eaa93349a6aec371d3c935176b2ff46264efeb2563bd3e7b33f4991",
+          "checkedAt": "2027-01-02"
+        }
       },
       "catalogCount": 5,
       "catalogCountSource": "https://music.apple.com/us/album/1613149871",
@@ -464,11 +473,42 @@
       "routeId": "ec9fdfe9b0a54d25fe549",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/44/35/2c/44352cdb-54c6-d728-0405-89637b040245/8809704413831_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/44/35/2c/44352cdb-54c6-d728-0405-89637b040245/8809704413831_Cover.jpg/632x632bb.webp",
         "source": "https://music.apple.com/us/album/assa-single/1668044694",
-        "w": 100,
-        "h": 100,
-        "title": "ASSA"
+        "w": 632,
+        "h": 632,
+        "title": "ASSA",
+        "sha256": "3fe8697dd3cac1218afbdc5bd4fa3c2e16f0671c332f9510af9abadc48934821",
+        "pixelSha256": "f6bebce78be488f0b5ed8a8950245682ab276b0e7034e3ecb152558df5f80f46",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "100像素原缩略图实际换成页面公布的632像素同一原资产，团体服装边界及白色细线Logo明显改善。实际完整原图与1:1局部逐张目视。",
+          "sha256": "3fe8697dd3cac1218afbdc5bd4fa3c2e16f0671c332f9510af9abadc48934821",
+          "checkedAt": "2027-01-02"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/44/35/2c/44352cdb-54c6-d728-0405-89637b040245/8809704413831_Cover.jpg/100x100bb.jpg",
+          "source": "https://music.apple.com/us/album/assa-single/1668044694",
+          "w": 100,
+          "h": 100,
+          "title": "ASSA"
+        },
+        "sourceComparison": {
+          "sameOriginalAsset": true,
+          "previousUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/44/35/2c/44352cdb-54c6-d728-0405-89637b040245/8809704413831_Cover.jpg/100x100bb.jpg",
+          "previousSha256": "e5a83124abf6193e33aeddf5a17b9daaf0901fb012eb277d1213de4493d9e02e",
+          "previousW": 100,
+          "previousH": 100,
+          "proof": "平台同一专辑官方页面实际公布更大方形图URL，非猜URL或本地放大。"
+        },
+        "note": "同一Apple原始资源的实际公开高清版本，已解码及目视核验，非图片放大；保留旧源引用，不永久复制保护封面。",
+        "identityEvidence": {
+          "source": "https://music.apple.com/us/album/assa-single/1668044694",
+          "sourcePageSha256": "8b62875a87617d9584aecf3451391a3112fab5c36e1842ffd2b9978312ec0d52",
+          "proof": "同一Apple原专辑ID官方页标题、艺人同一，页面公布的更大方形图与原封资产路径字面相等，保留原发行身份/曲位。"
+        }
       },
       "rights": {
         "name": "℗ 2020 J9 Entertainment",
@@ -507,7 +547,16 @@
         "w": 600,
         "h": 600,
         "title": "Nun Nu Nan Na",
-        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "3a1d1ba5d17bd7e3e914a3c16077504c9ef2208dc2b64bb3557ac14cabc3f0f6",
+        "pixelSha256": "198387588d847ac79105106c1f4286c06dc610ef54f130654ed6475603912e7f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "衣饰文字、颈饰、头发边沿、标题轮廓清楚；完整原图和1:1像素局部实查。",
+          "sha256": "3a1d1ba5d17bd7e3e914a3c16077504c9ef2208dc2b64bb3557ac14cabc3f0f6",
+          "checkedAt": "2027-01-02"
+        }
       },
       "rights": {
         "name": "℗ 2020 J9 Entertainment",
@@ -567,7 +616,16 @@
         "w": 600,
         "h": 600,
         "title": "Please don't meet him (Original Television Soundtrack), Pt.5",
-        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。"
+        "note": "既有版本原图分辨率修复：发行来源ID、封面来源ID、曲数证据来源ID一致，题名一致且完整曲表与既有母版计数相等；同一原始Artwork路径600档本轮实际解码。未独立复核日期/署名，不计独立版本复核，仅展示来源链接。；当批实际源图解码及目视核验，浏览器源链接展示，无永久复制保护图。",
+        "sha256": "47a07bd5cf54a29715dcc03c0cf4def039f925b76aa49fefb165dd4ba04d1ad1",
+        "pixelSha256": "9560dac33b68b3ac343fa96d84ca928a1c9bf04f8faa3072fca053b07b3b499b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "印刷字边和黄色蕾丝衣料纹理清楚；完整原图和1:1像素局部实查。",
+          "sha256": "47a07bd5cf54a29715dcc03c0cf4def039f925b76aa49fefb165dd4ba04d1ad1",
+          "checkedAt": "2027-01-02"
+        }
       },
       "rights": {
         "name": "℗ 2020 Ecast Entertainment Inc.,",
