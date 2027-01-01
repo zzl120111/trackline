@@ -10,7 +10,10 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&
 const num=n=>new Intl.NumberFormat('zh-CN').format(n);
 const modes={formal:'正式',reference:'参考',provisional:'暂定实际',weekly:'周榜'};
 const idSafe=x=>/^[a-z0-9-]{1,128}$/.test(x??'');
-const fetchJSON=async u=>{try{const r=await fetch(base+u,{cache:'no-cache'});return r.ok?await r.json():null}catch{return null}};
+const fetchJSON=async u=>{const ctl=typeof AbortController==='function'?new AbortController():null;let timer;
+ try{if(ctl)timer=setTimeout(()=>ctl.abort(),14000);const r=await fetch(base+u,{cache:'no-cache',...(ctl?{signal:ctl.signal}:{})});return r.ok?await r.json():null}
+ catch{return null}finally{if(timer)clearTimeout(timer)}};
+
 async function hash(s){const b=await crypto.subtle.digest('SHA-1',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 const weeklyArchiveRoute=r=>r?.mode==='weekly'&&r.platform==='YouTube Music KR'&&r.archiveOnly&&!r.previousEvidence&&/^\d{4}-\d{2}-\d{2}$/.test(r.weekEnd??'')&&Number.isInteger(r.rank)&&r.rank>=1&&r.rank<=100;
 const chartRoute=(r)=>{if(weeklyArchiveRoute(r))return base+'ytm-kr.html?'+new URLSearchParams({week:r.weekEnd,rank:String(r.rank)});const params=new URLSearchParams({date:r.date,platform:r.platform,rank:String(r.rank)});if(r.route&&/^release\.html\?artist=[a-z0-9-]+&id=e[a-f0-9]{20}&track=t[a-f0-9]{20}$/.test(r.route))return base+r.route+'&'+params;if(idSafe(r.sid))params.set('id',r.sid);return base+'song.html?'+params};

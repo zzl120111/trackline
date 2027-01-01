@@ -30,9 +30,17 @@ window.TracklineWorkSearch=(()=>{
   // A conditional fetch keeps the current Pages catalog fresh across visits,
   // while the worker keeps exactly one prepared index for its session.
   for(const url of ['work-index-compact.json','work-index.json']){
-   try{const r=await fetcher(url,{cache:'no-cache'});if(!r.ok)throw Error('work index');
+   const controller=typeof AbortController==='function'?new AbortController():null;
+   let timer,aborted=false;
+   // The full fallback is larger. Only try it for a missing/corrupt compact
+   // projection, never because a slow or offline network failed to deliver it.
+   try{
+    if(controller)timer=setTimeout(()=>{aborted=true;controller.abort()},30000);
+    let r;try{r=await fetcher(url,{cache:'no-cache',...(controller?{signal:controller.signal}:{})})}catch(error){throw Object.assign(Error('work network'),{network:true,cause:error})}
+    if(!r.ok){if(r.status&&r.status!==404)throw Object.assign(Error('work network'),{network:true});continue;}
     const x=await r.json();if(Array.isArray(x)||isCompact(x))return await convert(x);
-   }catch{}
+   }catch(error){if(aborted||error?.name==='AbortError'||error?.network)throw error}
+   finally{if(timer)clearTimeout(timer)}
   }
   throw Error('work index');
  }

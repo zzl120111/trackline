@@ -62,7 +62,14 @@ area.dataset.tracklineReleaseInitialized='1';
 const opt=(value,title)=>'<option value="'+e(value)+'">'+e(title)+'</option>';
 const revision=window.TracklineMetaData?.profileData?.releaseVersions?.[name];
 const versioned=/^[a-f0-9]{16}$/.test(revision||'');
-fetch('../releases/'+name+'.json'+(versioned?'?v='+revision:''),{cache:versioned?'default':'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(x=>{
+const requestJSON=async (url,cache='no-cache')=>{
+ const controller=typeof AbortController==='function'?new AbortController():null;
+ let timer;if(controller)timer=setTimeout(()=>controller.abort(),22000);
+ try{const r=await fetch(url,{cache,...(controller?{signal:controller.signal}:{})});if(!r.ok)throw Error('catalog');return await r.json()}
+ finally{if(timer)clearTimeout(timer)}
+};
+function load(){
+ requestJSON('../releases/'+name+'.json'+(versioned?'?v='+revision:''),versioned?'default':'no-cache').then(x=>{
  if(!Array.isArray(x.releases))throw Error('catalog');
 
  const works=x.releases.filter(w=>!w.identityPending && !w.sourceOnly && Array.isArray(w.tracks)&&w.tracks.length);
@@ -84,7 +91,7 @@ fetch('../releases/'+name+'.json'+(versioned?'?v='+revision:''),{cache:versioned
   info.innerHTML='<h2>作品足迹</h2><p>已收录 '+works.length+' 个发行版本'+(years.size?'，分布在 '+years.size+' 个有记录的年份':'')+'。含合作及参与作品。</p><p>'+[...kinds].sort((a,b)=>b[1]-a[1]).map(([k,v])=>e(k)+' × '+v).join(' · ')+'</p>'+(dated.length?'<dl><dt>最早收录的发行</dt><dd>'+edge(dated[0])+'</dd>'+(dated.length>1?'<dt>最近收录的发行</dt><dd>'+edge(dated.at(-1))+'</dd>':'')+'</dl>':'');
   area.before(info);
   const projectedStyles=window.TracklineMetaData?.profileData?.styles;
-  const stylePromise=projectedStyles&&Object.hasOwn(projectedStyles,name)?Promise.resolve(projectedStyles[name]):fetch('../artists/style-index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null);
+  const stylePromise=projectedStyles&&Object.hasOwn(projectedStyles,name)?Promise.resolve(projectedStyles[name]):requestJSON('../artists/style-index.json');
   stylePromise.then(index=>{
    if(!index)return;const styles=new Map();
    for(const w of works)for(const t of w.tracks){
@@ -158,5 +165,9 @@ fetch('../releases/'+name+'.json'+(versioned?'?v='+revision:''),{cache:versioned
  next.addEventListener('click',()=>{page++;renderPage();results.scrollIntoView({block:'start',behavior:'auto'})});
  jump.addEventListener('change',()=>{if(!/^\d+$/.test(jump.value))return;const index=filtered.findIndex(r=>r.i===Number(jump.value));if(index<0)return;const selected=Math.floor(index/PAGE_SIZE);if(selected!==page){page=selected;renderPage();}const target=area.querySelector('#release-entry-'+jump.value);if(!target)return;target.open=true;populate(target);target.scrollIntoView({block:'start',behavior:'auto'});target.querySelector('summary')?.focus({preventScroll:true})});
  render();
-}).catch(()=>{area.innerHTML='<h2>发行与曲目</h2><p>发行资料暂时读取失败，请刷新后重试。</p>'});
+}).catch(()=>{area.innerHTML='<h2>发行与曲目</h2><p>发行资料暂时读取失败，其他档案仍可浏览。</p><button type="button" id="tl-release-retry">重新加载发行资料</button>';
+ area.querySelector('#tl-release-retry')?.addEventListener('click',()=>{area.innerHTML='<h2>发行与曲目</h2><p role="status">正在重新读取发行资料…</p>';load()},{once:true});
+});
+}
+load();
 })();
