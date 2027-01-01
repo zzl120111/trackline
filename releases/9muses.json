@@ -68,7 +68,18 @@
         "w": 600,
         "h": 600,
         "title": "Prosecutor Princess (Original Sound Track)",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "531e37bc21914f7390cefffb90b6accb030067a6a9ca9c80d0c1f6b2a400ecf3",
+        "pixelSha256": "a030873606633be607f148676c90c044b3d7cee134a28e84ee9fdc5be33a845c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "531e37bc21914f7390cefffb90b6accb030067a6a9ca9c80d0c1f6b2a400ecf3",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1855376362",
@@ -382,18 +393,25 @@
         "h": 534,
         "title": "News",
         "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "062e2562be6aa90476e7df689d50c8628e86668567d5fc9ce8410a9047846375",
+        "sha256": "f09671fa15609fdd58065de4124005411fa6e581abf2a75c871cd274131efcee",
         "pixelSha256": "4cfb4325d31093ca16e81e48413cfbcc594868c7e3a44135f87b9b63cc792b9b",
-        "clarityReview": {
+        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清",
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "062e2562be6aa90476e7df689d50c8628e86668567d5fc9ce8410a9047846375",
           "verdict": "unclear",
           "reason": "534实际短边老群像面部和服装边缘整体软糊",
           "checkedAt": "2026-12-30T02:57:32+08:00"
         },
-        "qualityExcluded": true,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "f09671fa15609fdd58065de4124005411fa6e581abf2a75c871cd274131efcee",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
         "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e27f7a74965d1155dd969",
       "catalogCount": 2,
@@ -894,7 +912,18 @@
         "w": 600,
         "h": 541,
         "title": "Glue",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "ad1d3683d23d32f61969f5725ed521e3d6884e880f06cd67dbfc948dd93eb015",
+        "pixelSha256": "fa93ae72119b449f245cd204555fa52c6ddf1ecc4241de8d6185d92f07d09d4d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "ad1d3683d23d32f61969f5725ed521e3d6884e880f06cd67dbfc948dd93eb015",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "ef4f8c9adea206d6d402a",
       "catalogCount": 1,
@@ -1405,7 +1434,16 @@
         "w": 600,
         "h": 600,
         "title": "Remember",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "c99013aa1f6d182106a244ab62e26f696f551583f7f5b260674e6dc83cebda9c",
+        "pixelSha256": "65567a9720f2c46c4375ad72448d6aab7a54eaedbe72e754b38b367f0928b140",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "c99013aa1f6d182106a244ab62e26f696f551583f7f5b260674e6dc83cebda9c",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e165d7498f5a1f53d20ac",
       "catalogCount": 2,

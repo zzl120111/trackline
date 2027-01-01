@@ -124,12 +124,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/9f/46/f49f4636-a1e6-384f-1583-ec67a92719d9/4589907332125_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/9f/46/f49f4636-a1e6-384f-1583-ec67a92719d9/4589907332125_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/live-2015-solo-fmt-burning-studio-ii-ep/1528462844?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Live-2015 Solo Fmt -Burning Studio II- - EP",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "add5553bf04c964bc77d1ca2dd46239a0c676a566c293e02d0d00cd2167992a3",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/9f/46/f49f4636-a1e6-384f-1583-ec67a92719d9/4589907332125_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/9f/46/f49f4636-a1e6-384f-1583-ec67a92719d9/4589907332125_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "f06f8601a53332e940591358cba2c074babcd875f72ba9095f1ad5972aafe8fd",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.14,
+          "detailGain": 1.113
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/9f/46/f49f4636-a1e6-384f-1583-ec67a92719d9/4589907332125_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "90ef975a41a468bde9f80c801065dd18e048915f0af82722ef71bcce43d5fcf4",
+        "pixelSha256": "fad9374f9b2d5fa3feba7444c3edfeaa1b657d9840f77a4ba93a4e3a9490068a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "90ef975a41a468bde9f80c801065dd18e048915f0af82722ef71bcce43d5fcf4",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -645,12 +671,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/98/f8/e798f8f7-006c-6d8e-b854-9f120d30d98c/8809388743897_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/98/f8/e798f8f7-006c-6d8e-b854-9f120d30d98c/8809388743897_cover.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/romantic-j-single/6809649620?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 1600,
+        "h": 1600,
         "title": "Romantic J - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sourcePageSha256": "3c50952472c423738828acc2da03e1fbf8c84443881b40eda796d582172bfe74",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/98/f8/e798f8f7-006c-6d8e-b854-9f120d30d98c/8809388743897_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/98/f8/e798f8f7-006c-6d8e-b854-9f120d30d98c/8809388743897_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "83714222a8589a6f8e2aabb215b85f39d505e546a51e6786a15768c98b9be4f7",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.796,
+          "detailGain": 1.066
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/98/f8/e798f8f7-006c-6d8e-b854-9f120d30d98c/8809388743897_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "e5eabeeb4a96fad7f8e66b4b84778cecd0cb71dce89e9770f1f698ad1cc77d2c",
+        "pixelSha256": "3fde800ef8686c953b08fe4329bf5e43083b7b10d8405bf0baa1acf7f07a1e42",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "e5eabeeb4a96fad7f8e66b4b84778cecd0cb71dce89e9770f1f698ad1cc77d2c",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {

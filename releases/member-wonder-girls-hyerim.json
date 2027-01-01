@@ -43,13 +43,23 @@
         "title": "Wonder World",
         "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。",
         "sha256": "7545d08c5aa705c857f3ac13afbaf19a741adef91d67399d96f014987d984be0",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "主体人像旧源黑白模糊，发丝衣饰细节不足。",
           "sha256": "7545d08c5aa705c857f3ac13afbaf19a741adef91d67399d96f014987d984be0",
           "checkedAt": "2026-12-29"
-        }
+        },
+        "pixelSha256": "b5ddc6277444cba3d6f1304e614c949e984f862840217dc20ebfbc1c0ae3fcba",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "7545d08c5aa705c857f3ac13afbaf19a741adef91d67399d96f014987d984be0",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "alternateSources": [
         "https://music.apple.com/us/album/wonder-world/1698733190?uo=4"

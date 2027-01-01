@@ -182,15 +182,25 @@
         "title": "Trick - Single",
         "w": 600,
         "h": 600,
-        "sha256": "e7256530c9a5210d239e68156b3ede6aaa2e511d88f562fa2e5b8cb976d915b0",
-        "clarityReview": {
+        "sha256": "0b877af43c54bf8a01a827ebc756da129c75d85a68b76e551fb26047c1349483",
+        "note": "Apple官方固定发行ID日期2024-08-11、总曲数1、完整曲序一致；原图本身仿旧颗粒及色散，难辨真实源清晰度。；平台源公开显示链接，未复制版权图到库。",
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unknown",
           "reason": "原图本身仿旧颗粒及色散，难辨真实源清晰度。",
           "sha256": "e7256530c9a5210d239e68156b3ede6aaa2e511d88f562fa2e5b8cb976d915b0",
           "checkedAt": "2026-12-28"
         },
-        "note": "Apple官方固定发行ID日期2024-08-11、总曲数1、完整曲序一致；原图本身仿旧颗粒及色散，难辨真实源清晰度。；平台源公开显示链接，未复制版权图到库。"
+        "pixelSha256": "13cad2cff0722bb88cb37c950ca541bce91c0460ee98f1aeff0ff91f6224c2f3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "0b877af43c54bf8a01a827ebc756da129c75d85a68b76e551fb26047c1349483",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {

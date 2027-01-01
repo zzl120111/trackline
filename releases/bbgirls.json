@@ -66,7 +66,16 @@
         "w": 600,
         "h": 600,
         "title": "Brave Girls : The Difference - EP",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "f5203657dec91b77c532500239a6e7e727a3783f11e0b11433b450dd231f7799",
+        "pixelSha256": "0845eba6863fff72fe1880fe659bc7b3ed57831c2878032824629ea728d9d6fa",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "f5203657dec91b77c532500239a6e7e727a3783f11e0b11433b450dd231f7799",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -154,13 +163,23 @@
         "title": "Back To Da Future",
         "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
         "sha256": "38da84f9dcdcbbe96fb347a0d483c22865bfe8b4ae40462edb43e400ca7ce8ad",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "38da84f9dcdcbbe96fb347a0d483c22865bfe8b4ae40462edb43e400ca7ce8ad",
           "verdict": "unclear",
           "reason": "人物脸部和绿色小字可见软糊与锯齿，600像素并非真实细节充分",
           "checkedAt": "2026-12-28T16:25:00+08:00"
-        }
+        },
+        "pixelSha256": "b16f2f1d0314e3ee424b0f15aa943f16fb4762bb989ad5c08e2ae66f83c438dd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "38da84f9dcdcbbe96fb347a0d483c22865bfe8b4ae40462edb43e400ca7ce8ad",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -367,7 +386,16 @@
         "w": 600,
         "h": 600,
         "title": "For You",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "dee83963026dbf279432247d3af81f5ad54ebfca11987f8cb796c6eb627a4525",
+        "pixelSha256": "86ad7557f15882ebf7f3560068c75507cf9fe66bb140ec255d802d795a7c20b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "dee83963026dbf279432247d3af81f5ad54ebfca11987f8cb796c6eb627a4525",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -399,7 +427,16 @@
         "w": 600,
         "h": 600,
         "title": "올해가 가고 - Single",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "95031bea6cff0a814ca67a370851c08bf5c2ec4a97ba8bb4a7eb56a87e05d21e",
+        "pixelSha256": "b4b74d6815f10e5844d2027ff0e2b92e32c1aa888379db193f745f725e638431",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "95031bea6cff0a814ca67a370851c08bf5c2ec4a97ba8bb4a7eb56a87e05d21e",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -517,7 +554,16 @@
         "w": 600,
         "h": 600,
         "title": "변했어",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "82a5124704f2fe9ac4dfae85694b79e7a1a04d72215078fb417cf433dd82ecce",
+        "pixelSha256": "2d6637807a101e8b94dd60c72a1e04b1a98f5aeb120a2104e28bf00f6fed75be",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "82a5124704f2fe9ac4dfae85694b79e7a1a04d72215078fb417cf433dd82ecce",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -586,7 +632,16 @@
         "w": 600,
         "h": 600,
         "title": "Rollin' - EP",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "3ee4e49edc8a99568372221d17b3205a2e11e276291492354e92eefaa1640fb3",
+        "pixelSha256": "934f3794d55d1c74ef447222562ab3d23fd79ae7d69b5ef88e10ab0472a9ec27",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "3ee4e49edc8a99568372221d17b3205a2e11e276291492354e92eefaa1640fb3",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -618,7 +673,16 @@
         "w": 600,
         "h": 600,
         "title": "Rollin' (New Version) - Single",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "7e21ec9796e5eae5ddb4fba3ae33f37b679cd9da7643c8c336e604304f88a529",
+        "pixelSha256": "bba6eea34989cae30512614e3979298e1110b0336e9bd91ff04bfde965716cb0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7e21ec9796e5eae5ddb4fba3ae33f37b679cd9da7643c8c336e604304f88a529",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -654,7 +718,16 @@
         "w": 600,
         "h": 600,
         "title": "We Ride",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "06c6cf77b90444d7a3b36e055d4502b9a0460a2f66a111065bd151eae7318501",
+        "pixelSha256": "f3d72a15e5590e4eb6ad83997312a8072e4ed368c303ebedf3cbdd5d3947b032",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "06c6cf77b90444d7a3b36e055d4502b9a0460a2f66a111065bd151eae7318501",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -730,7 +803,16 @@
         "w": 600,
         "h": 600,
         "title": "Summer Queen",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "1d32b1ce3bfda8aa1a57c45981762732d482bc2285944587cb1b321b8bbe645f",
+        "pixelSha256": "a6fe849edae1833726e53e900ab89c713021fc9f5055646e64d2480f7ad5aebb",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "1d32b1ce3bfda8aa1a57c45981762732d482bc2285944587cb1b321b8bbe645f",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -766,7 +848,16 @@
         "w": 600,
         "h": 600,
         "title": "Summer by Myself (Piano Version)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "cb2d6c26a25a8008af47814d5dcb29f8f8336e056d8d54f822f5d5b5aa157b06",
+        "pixelSha256": "ec4c74333534fe4bc245267ec213bc9dfd13c0f8c481fb36576a6e2811e1a9f9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "cb2d6c26a25a8008af47814d5dcb29f8f8336e056d8d54f822f5d5b5aa157b06",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -798,7 +889,16 @@
         "w": 600,
         "h": 600,
         "title": "Summer Taste - Single",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "97259c59da4d03f829177e88a7f61e53684f8887ece9e764a5da25593ea07500",
+        "pixelSha256": "87d8c4df2ca163dbf7cfe4993201bd2a0db0d09aefe743f7d857af3d1b82e1df",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "97259c59da4d03f829177e88a7f61e53684f8887ece9e764a5da25593ea07500",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -822,7 +922,44 @@
         }
       ],
       "editionNote": "Bugs搜索索引确认该组唯一原曲位置；Genie团体关联发行显示7月16日1曲，同日新闻记录发行。",
-      "routeId": "ebb4dc1544bd812d9daa3"
+      "routeId": "ebb4dc1544bd812d9daa3",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5uxoimAk26QbbqXZyvXr1S",
+        "url": "https://i.scdn.co/image/ab67616d0000b27367a90f100186c1ce6281673a",
+        "title": "Song for you project Vol.2 : RED SUN",
+        "editionSource": "https://music.bugs.co.kr/album/20409396",
+        "sourceAlbumId": "5uxoimAk26QbbqXZyvXr1S",
+        "sourcePageSha256": "0ffbb01607ba71d56f27026ad5ec92b46e05712b12f647964be124c12792f597",
+        "editionAssociation": {
+          "actualSpotifyDate": "2021-07-16",
+          "artist": [
+            "Brave Girls"
+          ],
+          "exactMotherOrderedTracks": [
+            "RED SUN (With 롯백)"
+          ],
+          "spotifyOrderedTracks": [
+            {
+              "name": "RED SUN",
+              "id": "spotify:track:4KT7Y9EsFRzlWgONuSfOLw"
+            }
+          ],
+          "method": "官方完整发行日、艺人、完整曲数和曲序与既有母版相符；部分参与曲目逐项匹配，不扩大曲目层级。"
+        },
+        "note": "仅保留平台展示原始封面链接，真实图像逐项解码和人工检查。",
+        "w": 640,
+        "h": 640,
+        "sha256": "c1da1fb1db82403a10602898dec7c968e4cdd45d50ffcf032ec6a47e70fe9e56",
+        "pixelSha256": "ea06bea686afde731d226a1201a6d263340e0c926b05b9f7e8c2730e43202a5d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "c1da1fb1db82403a10602898dec7c968e4cdd45d50ffcf032ec6a47e70fe9e56",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "After 'We Ride'",
@@ -886,7 +1023,16 @@
         "w": 600,
         "h": 600,
         "title": "After 'We Ride'",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "7834e437ab6034a174ec1d46a58a5ea90dd7566a6a2a14c3d6848e59452fd891",
+        "pixelSha256": "b8aa67907813220048d0dbda8cf62975ff47f810cc2159b641b00583b0c5dd56",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7834e437ab6034a174ec1d46a58a5ea90dd7566a6a2a14c3d6848e59452fd891",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1012,7 +1158,16 @@
         "w": 600,
         "h": 600,
         "title": "<Queendom2>, Pt. 1-2 - EP",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "cc3d253959462b572f66412c2fa0ed8c715f7de35c25eaca80e1c5999bc5c9e4",
+        "pixelSha256": "6c83c476e8dd3bedbfdb99532905eaf8a181216c2acdfb5584d42fec76bfdc27",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "cc3d253959462b572f66412c2fa0ed8c715f7de35c25eaca80e1c5999bc5c9e4",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1105,7 +1260,16 @@
         "w": 600,
         "h": 600,
         "title": "How Come - Single",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "48286a665fd828601ba662176e07102e1f776ca95fad0a2dce645f44a4fa5bd8",
+        "pixelSha256": "a19209c897424311bc4803f9471b7cc73c3ec9e611f562a1a89a24415c7e2eb6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "48286a665fd828601ba662176e07102e1f776ca95fad0a2dce645f44a4fa5bd8",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1194,7 +1358,16 @@
         "w": 600,
         "h": 600,
         "title": "Goodbye",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "511e75418ff7de871ede07a4f8652b3477f0818aa3deee410e03855818bae1fe",
+        "pixelSha256": "85e806a5f7d6b02c1d3b25840999e4b6541afc800aaac98a487f5f31106d3797",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "511e75418ff7de871ede07a4f8652b3477f0818aa3deee410e03855818bae1fe",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1247,7 +1420,16 @@
         "w": 600,
         "h": 600,
         "title": "BASTIONS (Original Soundtrack), Pt. 3",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "02967ea0e19dae33bec045a54b849293005d63b7a1ac0d9d25af029cf8467799",
+        "pixelSha256": "b4262b01baab91306dfd932e50d2f598ec80286b1c152fb368f2871cc0f71284",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "02967ea0e19dae33bec045a54b849293005d63b7a1ac0d9d25af029cf8467799",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/1690771778",
@@ -1297,7 +1479,16 @@
         "w": 600,
         "h": 600,
         "title": "ONE MORE TIME",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "1c1be12ab51ea919cd552be73df6fb8616ed6bcd5b5d13eaf9640f532073894c",
+        "pixelSha256": "cdf2c6b461be341016eddb776c146009774818e2bfa7196cf0b20cea24ea1906",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "1c1be12ab51ea919cd552be73df6fb8616ed6bcd5b5d13eaf9640f532073894c",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/one-more-time-single/1699528085?uo=4"

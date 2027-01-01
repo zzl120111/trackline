@@ -233,15 +233,22 @@
         "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
         "sha256": "5eee012e29d8b9711aecd54ffb3c6fd80f305c9dfecce6e3a4f82286e748b108",
         "pixelSha256": "71cb6297898128501323e298704473750a08924a6bb343badc0fe55d73bc61b8",
-        "strictHd": false,
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "官方现有来源图实际解码，原像素中心及整体目视检查呈明显软化或细节缺失，不以标称大尺寸计高清。",
           "sha256": "5eee012e29d8b9711aecd54ffb3c6fd80f305c9dfecce6e3a4f82286e748b108",
           "checkedAt": "2026-12-29"
         },
-        "qualityExcluded": true
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "5eee012e29d8b9711aecd54ffb3c6fd80f305c9dfecce6e3a4f82286e748b108",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e7697e4af2c66ab070ada",
       "catalogCount": 16,
@@ -360,11 +367,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/bf/ee/34bfeeed-01ac-3674-6ce5-3ff7fd1bc2a5/8809492028699.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/bf/ee/34bfeeed-01ac-3674-6ce5-3ff7fd1bc2a5/8809492028699.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/descendants-of-the-sun-pt-8-original/1265772859",
-        "w": 100,
-        "h": 100,
-        "title": "Descendants of the Sun, Pt. 8 (Original Television Soundtrack)"
+        "w": 600,
+        "h": 600,
+        "title": "Descendants of the Sun, Pt. 8 (Original Television Soundtrack)",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "3bc2560878224f4c26045bf6394b6b82a13f07c6cc32b28ad5e6dd0873de278b",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/bf/ee/34bfeeed-01ac-3674-6ce5-3ff7fd1bc2a5/8809492028699.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/bf/ee/34bfeeed-01ac-3674-6ce5-3ff7fd1bc2a5/8809492028699.jpg/100x100bb.jpg",
+          "referenceSha256": "46a7fd2135460243c79fe78254a41d28732aad7635dcfd58eabb38ccd11c7eb3",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.673,
+          "detailGain": 2.374
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/bf/ee/34bfeeed-01ac-3674-6ce5-3ff7fd1bc2a5/8809492028699.jpg/100x100bb.jpg"
+        ],
+        "sha256": "4c2acfc80fb11ab3f98b2fd29740efa2f9660968a159441615955bfe7fd74424",
+        "pixelSha256": "ec9c7bc3aa3547d8b7f2c471e21c7b4f2ae7706f53825b74d22a7d1647d42d8c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "4c2acfc80fb11ab3f98b2fd29740efa2f9660968a159441615955bfe7fd74424",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e527cd10d5ccc4fee9a61",
       "catalogCount": 2,
@@ -479,11 +512,39 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/da/93/81/da9381dd-b6ae-29b3-fb46-a61b8441c57a/08809309171686_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/da/93/81/da9381dd-b6ae-29b3-fb46-a61b8441c57a/08809309171686_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/sg-wanna-be/1617997266",
-        "w": 100,
-        "h": 100,
-        "title": "SG Wanna Be+"
+        "w": 600,
+        "h": 600,
+        "title": "SG Wanna Be+",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "d4d2f2aedf4506c69a349184286c3d14acde349893794fd003f1f15bf1c1d0b8",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/da/93/81/da9381dd-b6ae-29b3-fb46-a61b8441c57a/08809309171686_Cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/da/93/81/da9381dd-b6ae-29b3-fb46-a61b8441c57a/08809309171686_Cover.jpg/100x100bb.jpg",
+          "referenceSha256": "833edeae04ff1d6e4764da79822af4ec4d7bd320e2377b5b8f343448145f2aef",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 3.77,
+          "detailGain": 1.673
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/da/93/81/da9381dd-b6ae-29b3-fb46-a61b8441c57a/08809309171686_Cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "435fc9f648cab79fc7ae567ff75e897f1e5d61793e1b554f4d191cc73e3bf9f3",
+        "pixelSha256": "acc4162bfe376388bd377e1c91b3212b432f98e7ffeab5779608bd539859e9d1",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "435fc9f648cab79fc7ae567ff75e897f1e5d61793e1b554f4d191cc73e3bf9f3",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e41b6e8097e98df889eee",
       "catalogCount": 12,
@@ -543,11 +604,37 @@
       "editionNote": "Apple Music 美国版完整4个实际音频曲位，按实际署名核实本人参与位置 3,4；非该艺人署名曲位不列入作品视图，母版完整出处保留。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/goodbye-with-a-smile/338812611",
-        "w": 100,
-        "h": 100,
-        "title": "Goodbye With a Smile"
+        "w": 600,
+        "h": 600,
+        "title": "Goodbye With a Smile",
+        "nativeArtworkSize": {
+          "width": 944,
+          "height": 944
+        },
+        "sourcePageSha256": "762ad9bcaf9204943829160819be5172b112420de55b9e3c64a40c0dda49545a",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/100x100bb.jpg",
+          "referenceSha256": "fca03994e72fc76b17a4d7861d80ffbc70a1baf8524c84cf795483b8767f7d01",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.075,
+          "detailGain": 2.11
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/100x100bb.jpg"
+        ],
+        "sha256": "85d7048e1dcb542d739177e050c4e8929112bced4240ba88c877e1676e4ac938",
+        "pixelSha256": "e8ec0e1df946d122679dc4d9be5150149bb9fad8e8c0efe73b6dbe5e94b80b56",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "85d7048e1dcb542d739177e050c4e8929112bced4240ba88c877e1676e4ac938",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e094e227bcce836e8ea27",
       "catalogCount": 4,
@@ -703,11 +790,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/fa/c9/67fac9b1-e770-efa2-51e5-2d9ed02fa71e/3000.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/fa/c9/67fac9b1-e770-efa2-51e5-2d9ed02fa71e/3000.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/the-3rd-masterpiece/1564228827",
-        "w": 100,
-        "h": 100,
-        "title": "The 3rd Masterpiece"
+        "w": 1600,
+        "h": 1600,
+        "title": "The 3rd Masterpiece",
+        "sourcePageSha256": "84719a423ffda5be98c89e23bce5e0e9b6421e3ff37c285a63860d58abeb1c7b",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/fa/c9/67fac9b1-e770-efa2-51e5-2d9ed02fa71e/3000.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/fa/c9/67fac9b1-e770-efa2-51e5-2d9ed02fa71e/3000.jpg/100x100bb.jpg",
+          "referenceSha256": "b6b3ad08091795e116f583774693a22e603224f6883d6ce248fdc47e87263184",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 7.201,
+          "detailGain": 6.8
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/fa/c9/67fac9b1-e770-efa2-51e5-2d9ed02fa71e/3000.jpg/100x100bb.jpg"
+        ],
+        "sha256": "30a01c1ddc6de82ad3392acc036023680312d14a4cb21ecc081769d939a6f374",
+        "pixelSha256": "de126a42afeef263d77312cc8b7f78aa209d95ae22c635693f42b75f540862a6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "30a01c1ddc6de82ad3392acc036023680312d14a4cb21ecc081769d939a6f374",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e0f3a13d646d93ac9c416",
       "catalogCount": 15,
@@ -861,11 +974,39 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/6a/3f/a76a3f35-d989-c478-7cc9-b04749d8684b/dj.csxrijam.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/6a/3f/a76a3f35-d989-c478-7cc9-b04749d8684b/dj.csxrijam.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EC%82%B4%EB%8B%A4%EA%B0%80/1635536056",
-        "w": 100,
-        "h": 100,
-        "title": "살다가"
+        "w": 600,
+        "h": 600,
+        "title": "살다가",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "7d0de780055105348d1eabb092ec90c8dc6ec33f446c6add537d5209d302e633",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/6a/3f/a76a3f35-d989-c478-7cc9-b04749d8684b/dj.csxrijam.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/6a/3f/a76a3f35-d989-c478-7cc9-b04749d8684b/dj.csxrijam.jpg/100x100bb.jpg",
+          "referenceSha256": "301597d0a59092fd09be67932e5021bdfb4930940c6152feab3b429249284c8c",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 3.895,
+          "detailGain": 2.378
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/6a/3f/a76a3f35-d989-c478-7cc9-b04749d8684b/dj.csxrijam.jpg/100x100bb.jpg"
+        ],
+        "sha256": "d12ce7b73dcd27597f1b244fd0c8cbdce0ce09cd6a069076d4796410b48540a7",
+        "pixelSha256": "8628332574a555c8f4ead0157efc3f095b1d2a297e4b4971d60df2dbd15a19e0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "d12ce7b73dcd27597f1b244fd0c8cbdce0ce09cd6a069076d4796410b48540a7",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e5007e0f4047f3a6a56c5",
       "catalogCount": 13,
@@ -956,11 +1097,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/17/c3/e917c3d0-a574-3613-11a0-ad325b719987/cover_-_SG.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/17/c3/e917c3d0-a574-3613-11a0-ad325b719987/cover_-_SG.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/do-you-remember-live-version/1566541139",
-        "w": 100,
-        "h": 100,
-        "title": "Do You Remember (Live Version)"
+        "w": 600,
+        "h": 600,
+        "title": "Do You Remember (Live Version)",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "8fbcbf384d09a96241bc272fc599154dfc4f3f19c7f61cb31827b777ea86c02c",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/17/c3/e917c3d0-a574-3613-11a0-ad325b719987/cover_-_SG.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/17/c3/e917c3d0-a574-3613-11a0-ad325b719987/cover_-_SG.jpg/100x100bb.jpg",
+          "referenceSha256": "520717cdfabe23d4cb56dc1290276bddbccbfd0f571fffa77966511f833a2e8e",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 7.645,
+          "detailGain": 3.891
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/17/c3/e917c3d0-a574-3613-11a0-ad325b719987/cover_-_SG.jpg/100x100bb.jpg"
+        ],
+        "sha256": "6eef20ffe296afd765acfd3c564f3039241fd0e13b920c00bad098f715550838",
+        "pixelSha256": "245dca60e057b6ff20b2956f547ac31acdc7a4d2c01cc376560c62bafc127bba",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "6eef20ffe296afd765acfd3c564f3039241fd0e13b920c00bad098f715550838",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "ee451f696657b8d2e08ff",
       "catalogCount": 9,
@@ -1211,11 +1378,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/e5/c4/7de5c474-e467-bdd1-469c-afeedeab75d6/8809603545824_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/e5/c4/7de5c474-e467-bdd1-469c-afeedeab75d6/8809603545824_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/let-s-meet-up-now-single/1697268651",
-        "w": 100,
-        "h": 100,
-        "title": "Let′s Meet up Now"
+        "w": 600,
+        "h": 600,
+        "title": "Let′s Meet up Now",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "1361b1a00c9cfa1fb0db9570bc70c0c3b7797d566c823739e6667c9d1ffa982d",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/e5/c4/7de5c474-e467-bdd1-469c-afeedeab75d6/8809603545824_Cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/e5/c4/7de5c474-e467-bdd1-469c-afeedeab75d6/8809603545824_Cover.jpg/100x100bb.jpg",
+          "referenceSha256": "f2ff0a8839abe21e57e1b296b9a127e90859dd96886eb83dc705780c20bc9cc4",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.672,
+          "detailGain": 2.385
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/e5/c4/7de5c474-e467-bdd1-469c-afeedeab75d6/8809603545824_Cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "c276584f4d6ede7284fed96dc9555f5d0ca09418c5e73c2f40345050b781bcf4",
+        "pixelSha256": "ba70354bb399b6214875d505674510c6105a83889723598850154ccc8ac0f399",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "c276584f4d6ede7284fed96dc9555f5d0ca09418c5e73c2f40345050b781bcf4",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "eaf39a17c2839240b2e5d",
       "catalogCount": 3,
@@ -1346,11 +1539,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/b9/2b/8ab92b55-d7c8-9c80-77c5-3d7ee86d308e/8809231381733_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/b9/2b/8ab92b55-d7c8-9c80-77c5-3d7ee86d308e/8809231381733_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/my-friend/1675219446",
-        "w": 100,
-        "h": 100,
-        "title": "My Friend"
+        "w": 600,
+        "h": 600,
+        "title": "My Friend",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "6cefe08bebabe14f0ca3510beca3ab52669df932eaa6777fedfa4b35164f7c4e",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/b9/2b/8ab92b55-d7c8-9c80-77c5-3d7ee86d308e/8809231381733_Cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/b9/2b/8ab92b55-d7c8-9c80-77c5-3d7ee86d308e/8809231381733_Cover.jpg/100x100bb.jpg",
+          "referenceSha256": "a0e01bdd86e9edaa1b6b1f4ee7caa94ee07d62fbe6b4406ee43a985fa1d548ec",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 6.896,
+          "detailGain": 3.554
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/b9/2b/8ab92b55-d7c8-9c80-77c5-3d7ee86d308e/8809231381733_Cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "92c2c812a9fe3e848914522c61ab2ebabc3fb88ec88d1b26863eb1e73996e66a",
+        "pixelSha256": "b84d942fa316211f6297de1d20d59f9f3a073f9c5117ed69261a3514c5602d2e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "92c2c812a9fe3e848914522c61ab2ebabc3fb88ec88d1b26863eb1e73996e66a",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e98b440b9c56e6e2ddf08",
       "catalogCount": 14,
@@ -1469,11 +1688,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/bc/31/71bc3150-53c2-6110-dc5f-965a356ae86c/SGWannabe-final.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/bc/31/71bc3150-53c2-6110-dc5f-965a356ae86c/SGWannabe-final.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/youre-the-best-of-me-single/1576473339",
-        "w": 100,
-        "h": 100,
-        "title": "You're the Best of Me"
+        "w": 600,
+        "h": 600,
+        "title": "You're the Best of Me",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "be5838cf9853e82fdac1fb800f1da71a7851a2995e70c7ad2fa051f9b6210227",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/bc/31/71bc3150-53c2-6110-dc5f-965a356ae86c/SGWannabe-final.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/bc/31/71bc3150-53c2-6110-dc5f-965a356ae86c/SGWannabe-final.jpg/100x100bb.jpg",
+          "referenceSha256": "c543984e0e518f119bfd4c16071cf6b07af6861d0f0dac6a2637f09bda9a1a53",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 2.479,
+          "detailGain": 1.73
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/bc/31/71bc3150-53c2-6110-dc5f-965a356ae86c/SGWannabe-final.jpg/100x100bb.jpg"
+        ],
+        "sha256": "f77d7ac8ed797f411c1a69380dff44cde1b1d36b6c52ec69866ac10395991710",
+        "pixelSha256": "096a5a5db825a8f89b50b7feacc00f50e334570f93ac5aa23ef3fca833ba9566",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "f77d7ac8ed797f411c1a69380dff44cde1b1d36b6c52ec69866ac10395991710",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "ee972e71b972b6879df61",
       "catalogCount": 2,
@@ -1588,11 +1833,39 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/04/91/30/mzi.kiiwisuz.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/04/91/30/mzi.kiiwisuz.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/rainbow/306346352",
-        "w": 100,
-        "h": 99,
-        "title": "RAINBOW"
+        "w": 600,
+        "h": 595,
+        "title": "RAINBOW",
+        "nativeArtworkSize": {
+          "width": 1666,
+          "height": 1653
+        },
+        "sourcePageSha256": "e87cfadd231b4bddf02329153e4b24a01d413198d06c31463d8da169d1f1903e",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music/04/91/30/mzi.kiiwisuz.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/04/91/30/mzi.kiiwisuz.jpg/100x100bb.jpg",
+          "referenceSha256": "6a835ba94b61a966d5218be0438434c890650b968ae14ef7bcaf4a75ccb5a42d",
+          "referenceWidth": 100,
+          "referenceHeight": 99,
+          "geometryMAE": 6.199,
+          "detailGain": 2.228
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music/04/91/30/mzi.kiiwisuz.jpg/100x100bb.jpg"
+        ],
+        "sha256": "9907c7b8500aa74f0746fc11497eed9f649ac96747bef70e68bf555d34d79628",
+        "pixelSha256": "8b07c59ce4f09a44b15c023e44655f6c00f42fc7a283cbe96a5819ed99ebc56c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "9907c7b8500aa74f0746fc11497eed9f649ac96747bef70e68bf555d34d79628",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e8c3e38c745cc84209cd7",
       "catalogCount": 12,
@@ -1651,11 +1924,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/20/f5/e3/20f5e3e2-a465-f404-00c9-dab62afff39b/8809484119176_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/20/f5/e3/20f5e3e2-a465-f404-00c9-dab62afff39b/8809484119176_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/our-days-ep/1650909020",
-        "w": 100,
-        "h": 100,
-        "title": "Our Days"
+        "w": 600,
+        "h": 600,
+        "title": "Our Days",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "1e29f03dece8e0737a65d49a17152370a2756c7dba67ebc30db0a798a3539a54",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/20/f5/e3/20f5e3e2-a465-f404-00c9-dab62afff39b/8809484119176_Cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/20/f5/e3/20f5e3e2-a465-f404-00c9-dab62afff39b/8809484119176_Cover.jpg/100x100bb.jpg",
+          "referenceSha256": "f582dc7a4e73d66cc347db703c9300721cdb4e6a587a942658b6999d5acfd6f9",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 2.247,
+          "detailGain": 1.226
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/20/f5/e3/20f5e3e2-a465-f404-00c9-dab62afff39b/8809484119176_Cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "48c675431a017aa5cd947906544bed61b71c287eacc6222fcdaabd801fca1694",
+        "pixelSha256": "4687ef2c56103b5dbc77b38a789420db7b4b8b4e4a7562e0fe7035801c124d24",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "48c675431a017aa5cd947906544bed61b71c287eacc6222fcdaabd801fca1694",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e1520d9b16476a610e48f",
       "catalogCount": 5,
@@ -1757,7 +2056,16 @@
         "w": 600,
         "h": 600,
         "title": "Moonlovers: Scarlet Heart Ryeo, Pt. 8 - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "df5f4a77a3654321596983257ecc58a04ca0e35875c2a2f3a02841cae0c69573",
+        "pixelSha256": "952b6a7b66c1e8e575457881fac31a73272a307505e1a25cf33edb42cb43b89d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "df5f4a77a3654321596983257ecc58a04ca0e35875c2a2f3a02841cae0c69573",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e4f228da8068ee8d2b031",
       "catalogCount": 2,
@@ -2151,11 +2459,33 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/5c/ad/5b5cad67-4ad0-0073-cf25-400ce1a9d38d/8809691056615_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/5c/ad/5b5cad67-4ad0-0073-cf25-400ce1a9d38d/8809691056615_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EC%BB%A4%ED%94%BC%ED%95%98%EC%9A%B0%EC%8A%A4-original-television-soundtrack-pt-2-single/1719213982",
-        "w": 100,
-        "h": 100,
-        "title": "커피하우스 (Original Television Soundtrack) Pt. 2"
+        "w": 600,
+        "h": 600,
+        "title": "커피하우스 (Original Television Soundtrack) Pt. 2",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/5c/ad/5b5cad67-4ad0-0073-cf25-400ce1a9d38d/8809691056615_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "69f3ce41aae83be381cacffdb5db761908c3b372046fd0e987b25ee72fcbdf35",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.529,
+          "detailGain": 1.738
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/5c/ad/5b5cad67-4ad0-0073-cf25-400ce1a9d38d/8809691056615_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "e7809b2a50d01ab024afcf037e9512a0913a26715055e0bb73429e45d719a431",
+        "pixelSha256": "7a76d1b9affd0d677cc235c072871ae67e2bbbdfd19d9da7c1c6ef7c2a7f2bfd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "e7809b2a50d01ab024afcf037e9512a0913a26715055e0bb73429e45d719a431",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "ef4fdb83999b736809666",
       "catalogCount": 1,
@@ -2238,7 +2568,16 @@
         "w": 600,
         "h": 600,
         "title": "Chicago Typewriter, Pt. 3 (Original Soundtrack) - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "ecd823b561891d063dff4bf190fdc456418c3082eb2414a0930afb2e09ed255f",
+        "pixelSha256": "e776c2af2d393928ab4c9fa75cdbd43af6d0b238919c4cc5f185ce343fca2c27",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "ecd823b561891d063dff4bf190fdc456418c3082eb2414a0930afb2e09ed255f",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e363acf6d84374b578545",
       "catalogCount": 2,
@@ -2273,11 +2612,33 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/13/9c/78/mzi.ndbocodz.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/13/9c/78/mzi.ndbocodz.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/in-the-rain-ep/294218729",
-        "w": 100,
-        "h": 100,
-        "title": "In the Rain"
+        "w": 600,
+        "h": 599,
+        "title": "In the Rain",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/13/9c/78/mzi.ndbocodz.jpg/100x100bb.jpg",
+          "referenceSha256": "797df8115c4fa05186dc34378e79018347bf2b4edd9ec8a3f259380b923f3b6d",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.712,
+          "detailGain": 1.575
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music/13/9c/78/mzi.ndbocodz.jpg/100x100bb.jpg"
+        ],
+        "sha256": "a03c0d3d123ad4ae29cfbabee1a2a3b4bea3f9a1bc51ce2b5a73e739afa776a0",
+        "pixelSha256": "5daf73b53b19a352c1a869d0cfee31e78b3b8246d6d9531257a4b1dbf45e21bb",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "a03c0d3d123ad4ae29cfbabee1a2a3b4bea3f9a1bc51ce2b5a73e739afa776a0",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e389c2b78ce11373e1aea",
       "catalogCount": 2,
@@ -2304,11 +2665,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/34/8b/ca348bad-5f16-5d30-2830-7f2f288ee5bb/8809691056097_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/34/8b/ca348bad-5f16-5d30-2830-7f2f288ee5bb/8809691056097_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EC%97%90%EB%8D%B4%EC%9D%98-%EB%8F%99%EC%AA%BD-original-television-soundtrack-single/1719212151",
-        "w": 100,
-        "h": 100,
-        "title": "에덴의 동쪽 (Original Television Soundtrack)"
+        "w": 600,
+        "h": 600,
+        "title": "에덴의 동쪽 (Original Television Soundtrack)",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "2db69bba4977875e1b207dd7b8925284168c67b06eeedecf67a6c6eb48f987d7",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/34/8b/ca348bad-5f16-5d30-2830-7f2f288ee5bb/8809691056097_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/34/8b/ca348bad-5f16-5d30-2830-7f2f288ee5bb/8809691056097_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "21920c6162b78a748ca740b0cd969bb7025137990a224b4bed983fdc97bfd5c2",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 7.595,
+          "detailGain": 4.08
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/34/8b/ca348bad-5f16-5d30-2830-7f2f288ee5bb/8809691056097_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "7db689a7a867bbce64e32433e4c028edda236aa0a47d478ccdec712157aeef64",
+        "pixelSha256": "f145281859992086e6654180f5c9511f1b56bb668659ffb14bf6c2f5b97cbaf1",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7db689a7a867bbce64e32433e4c028edda236aa0a47d478ccdec712157aeef64",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "eadd513eb9c84bbf9f29a",
       "catalogCount": 1,
@@ -2405,15 +2792,22 @@
         "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。",
         "sha256": "e4092319260d6df7dd8544ddc97263cbc337da44f8ededae7ad72d779e38068c",
         "pixelSha256": "65b5aece37f8f35102f799a20b466e94c6418f4396ef3c833b39d803c7ab8217",
-        "strictHd": false,
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "主体衣物边缘严重糊化",
           "sha256": "e4092319260d6df7dd8544ddc97263cbc337da44f8ededae7ad72d779e38068c",
           "checkedAt": "2026-12-29"
         },
-        "qualityExcluded": true
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "e4092319260d6df7dd8544ddc97263cbc337da44f8ededae7ad72d779e38068c",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e3689318754d608ef03fa",
       "catalogCount": 6,

@@ -340,13 +340,23 @@
         "h": 640,
         "note": "沿用同一Spotify原始Artwork标识、先前精确原版ID及已有题名/封面证据；本轮高分辨率原图实际解码，仅展示源图链接。",
         "sha256": "b27a2da262c81fc2e53d62d81999fe1b8c58f027fbe94f765054feb11f5f2bf0",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "b27a2da262c81fc2e53d62d81999fe1b8c58f027fbe94f765054feb11f5f2bf0",
           "verdict": "unclear",
           "reason": "实际1:1原图局部显示轮廓或文字/人物明显软化、压缩或像素细节丢失，不作高清展示。",
           "checkedAt": "2026-12-29T08:16:33+08:00"
-        }
+        },
+        "pixelSha256": "63b28d5fe054cab1432dd408dcc8062812ebb326a4fc089a8d386f778058a37b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "b27a2da262c81fc2e53d62d81999fe1b8c58f027fbe94f765054feb11f5f2bf0",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://music.apple.com/us/album/show-me-your-love-single/854886886?uo=4"
@@ -853,13 +863,23 @@
         "h": 640,
         "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
         "sha256": "d660d90aa29c13a19b283258d96c196b458fdf6241d044d88501d358f5295d59",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "d660d90aa29c13a19b283258d96c196b458fdf6241d044d88501d358f5295d59",
           "verdict": "unclear",
           "reason": "实际1:1原图局部显示轮廓或文字/人物明显软化、压缩或像素细节丢失，不作高清展示。",
           "checkedAt": "2026-12-29T08:16:33+08:00"
-        }
+        },
+        "pixelSha256": "1e6db188aff70b57832e64c73a2efb9117768b36d129d4f2caabfbc1d87c91bd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "d660d90aa29c13a19b283258d96c196b458fdf6241d044d88501d358f5295d59",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "rights": {
         "name": "℗ 2007 SM Entertainment",
@@ -2629,11 +2649,31 @@
       "routeId": "e8a912d24019bd4f02a30",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/ab/c3/f8abc325-4e39-f4b3-2ab3-3a60ebce58cc/asset.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/ab/c3/f8abc325-4e39-f4b3-2ab3-3a60ebce58cc/asset.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/854888529",
-        "w": 100,
-        "h": 100,
-        "title": "Super Show 2 (Live)"
+        "w": 600,
+        "h": 600,
+        "title": "Super Show 2 (Live)",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/ab/c3/f8abc325-4e39-f4b3-2ab3-3a60ebce58cc/asset.jpg/100x100bb.jpg",
+          "referenceSha256": "f220ac8cf3b747951c1e812edc2d669209e58e22aaef28923b05d6c4856114a9",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 13.142,
+          "detailGain": 5.428
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/ab/c3/f8abc325-4e39-f4b3-2ab3-3a60ebce58cc/asset.jpg/100x100bb.jpg"
+        ],
+        "sha256": "6f090cbcb52a69837d97338f622ce2910052b3bf127eed53a6252e8402ae08e9",
+        "pixelSha256": "de7958753c3906bf81a0ede527aad44ffd119420f1f70e741ddff94b5ff3d94e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "6f090cbcb52a69837d97338f622ce2910052b3bf127eed53a6252e8402ae08e9",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 39,
       "catalogCountSource": "https://music.apple.com/us/album/super-show-2-live/854888529?uo=4"
@@ -4915,11 +4955,39 @@
       "routeId": "e8f77c8007c2d61ce16e6",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/854898960",
-        "w": 100,
-        "h": 100,
-        "title": "Super Show 3 - The 3rd Asia Tour (Live)"
+        "w": 600,
+        "h": 600,
+        "title": "Super Show 3 - The 3rd Asia Tour (Live)",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "b410960a7629bb29c45436c0132f704ad330bd077a8e6d2608d5928abf656ef1",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg",
+          "referenceSha256": "75ae5b37cfa71b1fc13a8b751c796316112f79ca37167ba46286e18d7babce89",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.973,
+          "detailGain": 3.907
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg"
+        ],
+        "sha256": "740c5861c84fc77ef947fb1df9a70e7e67f9950f5166627bdc48bfa50bfbede7",
+        "pixelSha256": "52292a53601e351781f99b5ea3ab4b87b74c9712ead2c6c2dfa6c66ab2ed04b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "740c5861c84fc77ef947fb1df9a70e7e67f9950f5166627bdc48bfa50bfbede7",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 37,
       "catalogCountSource": "https://music.apple.com/us/album/super-show-3-the-3rd-asia-tour-live/854898960?uo=4"
@@ -7519,18 +7587,43 @@
       "routeId": "ec57658ebd3b173581434",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1039817410",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 599,
         "title": "MAGIC – SUPER JUNIOR SPECIAL ALBUM, Pt. 2",
-        "sha256": "0a85c90d9f48dc0986efe5d31043a76517b2c2e161390174d759c698237f0d91",
-        "clarityReview": {
+        "sha256": "d458ec95490af1970014927bf36263ead0781657c6a4f0d69ae25c882c798105",
+        "nativeArtworkSize": {
+          "width": 4004,
+          "height": 4000
+        },
+        "sourcePageSha256": "a67a66bbc981d8bb9a85537256df0c2ae9cb30724b31ff746c098c6b521f63d3",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/100x100bb.jpg",
+          "referenceSha256": "02555e7252c46ffba9fa482b9ca8741eb5ac0af3acd039edf879b0753b5942cb",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.309,
+          "detailGain": 1.163
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/100x100bb.jpg"
+        ],
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "0a85c90d9f48dc0986efe5d31043a76517b2c2e161390174d759c698237f0d91",
           "verdict": "unclear",
           "reason": "实际原图100×100；细圆线呈明显阶梯，右上小字无法辨认。",
           "checkedAt": "2026-12-28T16:25:00+08:00"
+        },
+        "pixelSha256": "81218492b2b0203210a9887069fdff82100466b98fd7c44c163fe043d60f3167",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "d458ec95490af1970014927bf36263ead0781657c6a4f0d69ae25c882c798105",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "catalogCount": 14,

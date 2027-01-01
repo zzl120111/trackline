@@ -230,12 +230,20 @@
         "title": "Season 2",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unknown",
           "reason": "原生纵版短边不足590，需更大规格，不按高清计。",
           "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
           "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "110884aa5f05d71811fdd4fcfc90facd54d5a2df0a63d7a515bf3f8063da45b5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "fullEditionLink": {
@@ -1338,12 +1346,32 @@
       "catalogCountSource": "https://music.apple.com/us/album/dear-my-fan-single/1654109470",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5a/ec/2e/5aec2e92-a58f-fdca-c272-da5f0b411bcf/cover_KM0016463_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5a/ec/2e/5aec2e92-a58f-fdca-c272-da5f0b411bcf/cover_KM0016463_1.jpg/600x600bb.jpg",
         "title": "Dear my fan",
         "source": "https://music.apple.com/us/album/dear-my-fan-single/1654109470",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5a/ec/2e/5aec2e92-a58f-fdca-c272-da5f0b411bcf/cover_KM0016463_1.jpg/100x100bb.jpg",
+          "referenceSha256": "a88101c9ec5e4f03f592c23f70eb96ea18ef8707262965d4c56f0640040b12f1",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.614,
+          "detailGain": 1.727
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5a/ec/2e/5aec2e92-a58f-fdca-c272-da5f0b411bcf/cover_KM0016463_1.jpg/100x100bb.jpg"
+        ],
+        "sha256": "e7a455efe87ceb05fb4164ef96e52bf1b129abd3f1aa85d7d3dded80fdc688b5",
+        "pixelSha256": "8418db10989e860d2a7e452b771edbe042ff2c9b5d4e803771e802835b16a798",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "e7a455efe87ceb05fb4164ef96e52bf1b129abd3f1aa85d7d3dded80fdc688b5",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1511,12 +1539,32 @@
       "catalogCountSource": "https://music.apple.com/us/album/feeling-single/1721857658",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/21/d3/2421d32e-1220-7e2b-0ff3-63a16150c7a9/5054197946073.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/21/d3/2421d32e-1220-7e2b-0ff3-63a16150c7a9/5054197946073.jpg/600x600bb.jpg",
         "title": "Feeling",
         "source": "https://music.apple.com/us/album/feeling-single/1721857658",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/21/d3/2421d32e-1220-7e2b-0ff3-63a16150c7a9/5054197946073.jpg/100x100bb.jpg",
+          "referenceSha256": "f4783c0b06a98cdbe93ffad5aa70a393686e1b07fcb0a5bd6ed2e659dae4f2be",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 3.485,
+          "detailGain": 12.311
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/21/d3/2421d32e-1220-7e2b-0ff3-63a16150c7a9/5054197946073.jpg/100x100bb.jpg"
+        ],
+        "sha256": "d6336720f123a2f6e4953007a6877f54edc738926c1811be21a9555cfa928537",
+        "pixelSha256": "99a8e9549307a5ab38913bd5189f27eadabf0af5748a5999436bdfaa41b8f960",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "d6336720f123a2f6e4953007a6877f54edc738926c1811be21a9555cfa928537",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1548,12 +1596,32 @@
       "catalogCountSource": "https://music.apple.com/us/album/i-am-sorry-i-hate-you-single/1726350713",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/18/2b/1b/182b1b7c-856c-8034-727f-ae7f4076d847/apple_KM0019403_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/18/2b/1b/182b1b7c-856c-8034-727f-ae7f4076d847/apple_KM0019403_1.jpg/600x600bb.jpg",
         "title": "I am sorry, I hate you",
         "source": "https://music.apple.com/us/album/i-am-sorry-i-hate-you-single/1726350713",
-        "w": 100,
-        "h": 100,
-        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。"
+        "w": 600,
+        "h": 600,
+        "note": "精确发行ID匹配平台题名与曲数（完整记录）并实际解码；仅来源引用。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/18/2b/1b/182b1b7c-856c-8034-727f-ae7f4076d847/apple_KM0019403_1.jpg/100x100bb.jpg",
+          "referenceSha256": "ae581eb4dfb9aea18f5caf0c8690d503709a5a461d1a2fbb453633fbc844badb",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 7.718,
+          "detailGain": 12.059
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/18/2b/1b/182b1b7c-856c-8034-727f-ae7f4076d847/apple_KM0019403_1.jpg/100x100bb.jpg"
+        ],
+        "sha256": "2c42e8ada79668ce49f7a286faae2921845909f645a55d7b4a0847c061a43c32",
+        "pixelSha256": "e072ced40e69d95f53e0dcd79d45918ffc5062045289cd0cc070fa189335408a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "2c42e8ada79668ce49f7a286faae2921845909f645a55d7b4a0847c061a43c32",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {

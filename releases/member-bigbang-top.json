@@ -165,6 +165,15 @@
           "verdict": "clear",
           "checkedAt": "2026-12-29T18:11:01+08:00",
           "reason": "原尺寸复核。人像眼睑、发梢及白色衬衣折线清楚。"
+        },
+        "sha256": "a0678bf8eaefe35fcd2001e4d6e0ba8ba037b2512f5269b171800937fea97c46",
+        "pixelSha256": "163f7df6a013692cebf24e159e929258ec9fa8f6594fc8390d6e817929b5de2f",
+        "localImageProof": {
+          "sourceFileAlreadyPresent": true,
+          "localSha256": "a0678bf8eaefe35fcd2001e4d6e0ba8ba037b2512f5269b171800937fea97c46",
+          "sourceSha1": "797419ac71bccf3e8e31e1a65039e56f269e4038",
+          "reviewedAt": "2027-01-01T01:59:50.391165+08:00",
+          "method": "此前原图目视清晰的完全一致本地原件，实际重新核验SHA和解码原像素，未下载或另存版权图。"
         }
       },
       "routeId": "e1113e133b7eca08d8c2c",
@@ -241,6 +250,16 @@
           "sha256": "f15b1b40dcde7ecff0baadbb249e59b01f4c9eeb696396a38a6b96654e5b24bb",
           "reason": "原存档解码尺寸实际核验；整体与原像素100%中央裁区观测，设计线条／纹理或人像细节明确、边缘无明显虚放大。",
           "checkedAt": "2026-12-29T05:12:00+08:00"
+        },
+        "sha256": "f15b1b40dcde7ecff0baadbb249e59b01f4c9eeb696396a38a6b96654e5b24bb",
+        "pixelSha256": "962897f07b7658d8e83104ceb579caf9c23d864de36b424ae3bbbbe7dd06243d",
+        "strictHd": true,
+        "localImageProof": {
+          "sourceFileAlreadyPresent": true,
+          "localSha256": "f15b1b40dcde7ecff0baadbb249e59b01f4c9eeb696396a38a6b96654e5b24bb",
+          "sourceSha1": "413590b0fdc50090d42ccdc789cf680ffcbc746b",
+          "reviewedAt": "2027-01-01T01:59:50.391165+08:00",
+          "method": "此前原图目视清晰的完全一致本地原件，实际重新核验SHA和解码原像素，未下载或另存版权图。"
         }
       },
       "previousCover": {
@@ -678,19 +697,38 @@
       "catalogCountSource": "https://music.apple.com/us/album/bigbang-japan-dome-tour-2013-2014/834202427?uo=4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/56/48/28564877-c3f8-c530-585f-ab12768868e8/ANTCD-11031.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/56/48/28564877-c3f8-c530-585f-ab12768868e8/ANTCD-11031.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/bigbang-japan-dome-tour-2013-2014/834202427",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "BIGBANG JAPAN DOME TOUR 2013~2014",
         "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
-        "sha256": "6e746f26475308cd23589e15f3b7cb7ea0b15aba5b4e1fe4e8be119f3f231f2a",
-        "clarityReview": {
+        "sha256": "c0312483aaeb02c3954ee048fd9da1f377c3a6826faa5afd46e2e5b2bfb2ca98",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/56/48/28564877-c3f8-c530-585f-ab12768868e8/ANTCD-11031.jpg/100x100bb.jpg",
+          "referenceSha256": "27f4333872570860bd6b8fea7504a5b05eb088b53861aa779e5593b2a57a9ddd",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 6.166,
+          "detailGain": 2.231
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/56/48/28564877-c3f8-c530-585f-ab12768868e8/ANTCD-11031.jpg/100x100bb.jpg"
+        ],
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "6e746f26475308cd23589e15f3b7cb7ea0b15aba5b4e1fe4e8be119f3f231f2a",
           "verdict": "unclear",
           "reason": "实际原图100×100；舞台人员及字样细节模糊，放大见像素网格。",
           "checkedAt": "2026-12-28T16:25:00+08:00"
+        },
+        "pixelSha256": "123bd5b540615fb501d63f54c322730e99a0565a653a0aa7aea6ce3b95d337a2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "c0312483aaeb02c3954ee048fd9da1f377c3a6826faa5afd46e2e5b2bfb2ca98",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "full": false,
@@ -1197,7 +1235,16 @@
         "source": "https://www.ygfamily.com/ko/artists/bigbang/discography/849",
         "w": 1000,
         "h": 1000,
-        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。",
+        "sha256": "2ee0d264bca53385706b87e1038f79d1ab99b6e90c9a8a3ae6028ca208a9b6c5",
+        "pixelSha256": "2b3a7c0d68929a73c04ac40e7c041fb1dfb16679317f9732aa23c2f473812f9b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "2ee0d264bca53385706b87e1038f79d1ab99b6e90c9a8a3ae6028ca208a9b6c5",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "bigbang",
@@ -1250,11 +1297,31 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/9b/8e/5b9b8ef2-998e-1210-8454-dfebfbf6271c/BB_COVER_IMAGE_4000.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/9b/8e/5b9b8ef2-998e-1210-8454-dfebfbf6271c/BB_COVER_IMAGE_4000.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/made/1313175579",
-        "w": 100,
-        "h": 100,
-        "title": "MADE"
+        "w": 600,
+        "h": 600,
+        "title": "MADE",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/9b/8e/5b9b8ef2-998e-1210-8454-dfebfbf6271c/BB_COVER_IMAGE_4000.jpg/100x100bb.jpg",
+          "referenceSha256": "0ae9c973592c4fcf1f6f50c3a3b6618d488132e58af9eae5896832a1b50b65f1",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 9.952,
+          "detailGain": 11.331
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/9b/8e/5b9b8ef2-998e-1210-8454-dfebfbf6271c/BB_COVER_IMAGE_4000.jpg/100x100bb.jpg"
+        ],
+        "sha256": "e2c5750ffa8f580f76bb7f9cfd55f137aed79714ab5ab37284b8036a87189ae5",
+        "pixelSha256": "3b406bf4ea1c0db9cde9b80b90cf9354264bc31131787cf727c2deb2847ddc4c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "e2c5750ffa8f580f76bb7f9cfd55f137aed79714ab5ab37284b8036a87189ae5",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 11,
       "catalogCountSource": "https://www.ygfamily.com/ko/artists/bigbang/discography/306",

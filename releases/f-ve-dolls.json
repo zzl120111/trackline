@@ -252,12 +252,20 @@
         "title": "Club Remix Time  To Play",
         "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
         "sha256": "5bf3f8b0bf6e92531942c409fa21ef55e8e7e4843af7a9520343193864366e85",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "5bf3f8b0bf6e92531942c409fa21ef55e8e7e4843af7a9520343193864366e85",
           "verdict": "unknown",
           "reason": "原图刻意使用霓虹散射与光晕，不能从纯图形判定真实细节",
           "checkedAt": "2026-12-28T16:25:00+08:00"
+        },
+        "pixelSha256": "71ed17736232b936374c493268be4ef7f15ff9d28a2979380ef7f940b7b78881",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "5bf3f8b0bf6e92531942c409fa21ef55e8e7e4843af7a9520343193864366e85",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       }
     },
@@ -285,7 +293,47 @@
           "genreSource": "https://music.bugs.co.kr/album/372584",
           "routeId": "t08ebd4b95620582516a9"
         }
-      ]
+      ],
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4NojHJGDn2z797EB9XSkGo",
+        "url": "https://i.scdn.co/image/ab67616d0000b2732d0f9303e392afdd844d8358",
+        "title": "Tears Of Mind",
+        "editionSource": "https://music.bugs.co.kr/album/372584",
+        "sourceAlbumId": "4NojHJGDn2z797EB9XSkGo",
+        "sourcePageSha256": "5645be7db9a24aeb48e6b60dcc9ca231318dee4fe77d9fd1b8df66228d4b4e4e",
+        "editionAssociation": {
+          "actualSpotifyDate": "2013-06-10",
+          "artist": [
+            "T-ARA",
+            "SPEED",
+            "F-Ve Dolls",
+            "The Seeya"
+          ],
+          "exactMotherOrderedTracks": [
+            "진통제"
+          ],
+          "spotifyOrderedTracks": [
+            {
+              "name": "Tears Of Mind - 진통제",
+              "id": "spotify:track:4TNqBbhya53DbaIV6jSgfD"
+            }
+          ],
+          "method": "官方完整发行日、艺人、完整曲数和曲序与既有母版相符；部分参与曲目逐项匹配，不扩大曲目层级。"
+        },
+        "note": "仅保留平台展示原始封面链接，真实图像逐项解码和人工检查。",
+        "w": 640,
+        "h": 640,
+        "sha256": "d926fe297162f77a81e02c807116abedfdaa0590b1f6a097c61262b14762c31d",
+        "pixelSha256": "160de0ea365aa9f142a9f4dbba04b1d6432196927bad9d0f0b267cc1e2a855ab",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "d926fe297162f77a81e02c807116abedfdaa0590b1f6a097c61262b14762c31d",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "SINCE 1971",
@@ -320,7 +368,68 @@
         }
       ],
       "sourceNote": "独立平台明确发行曲序及总数。",
-      "routeId": "e3fbb2cd3d15b81809baf"
+      "routeId": "e3fbb2cd3d15b81809baf",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/since-1971-single/1811928264?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/09/9b/1d099b1f-bc1d-9960-606b-52bc1015f36b/cover_KM0021584_1.jpg/600x600bb.jpg",
+        "title": "SINCE 1971 - Single",
+        "editionSource": "https://music.bugs.co.kr/album/380850?wl_ref=list_ab_03_ab",
+        "sourceAlbumId": "1811928264",
+        "sourcePageSha256": "f2e46eb55ac0eb8d12806120cee17ea597ca3774acb31f713b162de373f5d850",
+        "editionAssociation": {
+          "method": "iTunes官方同日发行、艺人、完整曲数与逐项双语曲名及版本比对一致；4和18等曲数/身份冲突排除。",
+          "actualAppleDate": "2013-07-30T07:00:00Z",
+          "actualAppleTracks": [
+            {
+              "trackId": 1811928265,
+              "trackName": "짝 1호",
+              "artistName": "F-ve Dolls",
+              "discNumber": 1,
+              "trackNumber": 1,
+              "collectionId": 1811928264,
+              "trackViewUrl": "https://music.apple.com/us/album/%EC%A7%9D-1%ED%98%B8/1811928264?i=1811928265&uo=4"
+            },
+            {
+              "trackId": 1811928266,
+              "trackName": "짝 1호 (Listen 2)",
+              "artistName": "F-ve Dolls",
+              "discNumber": 1,
+              "trackNumber": 2,
+              "collectionId": 1811928264,
+              "trackViewUrl": "https://music.apple.com/us/album/%EC%A7%9D-1%ED%98%B8-listen-2/1811928264?i=1811928266&uo=4"
+            }
+          ],
+          "originalBugsTracks": [
+            "짝 1호 (Original)",
+            "짝 1호 (Listen 2)"
+          ],
+          "lookupUrl": "https://itunes.apple.com/lookup?id=1811928264&entity=song&country=us&limit=200"
+        },
+        "note": "保留准确官方发行及图片链接，实际原图和小图对照，不复制版权封面。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/09/9b/1d099b1f-bc1d-9960-606b-52bc1015f36b/cover_KM0021584_1.jpg/100x100bb.jpg",
+          "referenceSha256": "90b6586652b1e1c0733e106e16bf5a24868ed73a00d1a78270959728e488d725",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 9.088,
+          "detailGain": 6.68
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/09/9b/1d099b1f-bc1d-9960-606b-52bc1015f36b/cover_KM0021584_1.jpg/100x100bb.jpg"
+        ],
+        "w": 600,
+        "h": 600,
+        "sha256": "11c4baaa90abf2a2f101e32aa9e6e2ae0101cb7de9858a2677e6f39a6b2104b4",
+        "pixelSha256": "f794a342abb575a0afbbf9879c74470b93485b395336237cf0eddcc0b7c1605a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "11c4baaa90abf2a2f101e32aa9e6e2ae0101cb7de9858a2677e6f39a6b2104b4",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "First Love",
@@ -410,13 +519,23 @@
         "title": "First Love",
         "method": "Genie官方发行页HTTP200，原发行ID、日期、总曲数及本视图逐曲精确录音ID或曲位/曲名匹配，600像素原图实际解码。",
         "sha256": "44bfe3e33f5b44b38d91a1df938438036fe86ef94a5e50d3efb81610236714ec",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "44bfe3e33f5b44b38d91a1df938438036fe86ef94a5e50d3efb81610236714ec",
           "verdict": "unknown",
           "reason": "浅色风格柔焦，人物脸部细节偏少，难区分源图处理与放大",
           "checkedAt": "2026-12-28T16:25:00+08:00"
-        }
+        },
+        "pixelSha256": "a5c1d8d9ac08b272390bd959439e6096d3a30945a464c37ee0fbd2fd07047a3f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "44bfe3e33f5b44b38d91a1df938438036fe86ef94a5e50d3efb81610236714ec",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     }
   ],

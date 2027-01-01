@@ -85,12 +85,32 @@
       ],
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/a1/fc/c7a1fcf9-5a44-94aa-ccfa-76a0206707bb/dj.taaqowvt.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/a1/fc/c7a1fcf9-5a44-94aa-ccfa-76a0206707bb/dj.taaqowvt.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/be-my-boyfriend-original-television-soundtrack-single/1557165726?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Be My BoyFriend (Original Television Soundtrack) - Single",
-        "note": "同一平台原发行ID、正式发行日期和来源曲数吻合；复用已记录并有尺寸的母版封面，不将不同版次混为一版。本轮不重复下载已核原图。"
+        "note": "同一平台原发行ID、正式发行日期和来源曲数吻合；复用已记录并有尺寸的母版封面，不将不同版次混为一版。本轮不重复下载已核原图。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/a1/fc/c7a1fcf9-5a44-94aa-ccfa-76a0206707bb/dj.taaqowvt.jpg/100x100bb.jpg",
+          "referenceSha256": "023c9f9bc31dd26db557394071d2c542690b7b5658dfa5e6bbabfb3f18d4e094",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 8.565,
+          "detailGain": 6.809
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/a1/fc/c7a1fcf9-5a44-94aa-ccfa-76a0206707bb/dj.taaqowvt.jpg/100x100bb.jpg"
+        ],
+        "sha256": "e4ea17ef6e345aaffb2794481afb9f65f1a7c666831adeed0daa305c7e1d6d01",
+        "pixelSha256": "ddb56830af2b7c97fefcaadaa9bff3ab13c0df4d6ad2590e30fcb1d38804658b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "e4ea17ef6e345aaffb2794481afb9f65f1a7c666831adeed0daa305c7e1d6d01",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -133,7 +153,68 @@
         }
       ],
       "editionNote": "Bugs明确曲目总数、曲序与录音版本。",
-      "routeId": "e02c8ea6bbda882cdb9dd"
+      "routeId": "e02c8ea6bbda882cdb9dd",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/be-my-boyfriend-original-television-soundtrack-single/1557165726?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/a1/fc/c7a1fcf9-5a44-94aa-ccfa-76a0206707bb/dj.taaqowvt.jpg/600x600bb.jpg",
+        "title": "Be My BoyFriend (Original Television Soundtrack) - Single",
+        "editionSource": "https://music.bugs.co.kr/album/20383126",
+        "sourceAlbumId": "1557165726",
+        "sourcePageSha256": "f36f0695ab32e95fb90559125ee022b7d939e95d62f6e9cba68c8bf20638ed9c",
+        "editionAssociation": {
+          "method": "iTunes官方同日发行、艺人、完整曲数与逐项双语曲名及版本比对一致；4和18等曲数/身份冲突排除。",
+          "actualAppleDate": "2021-03-09T08:00:00Z",
+          "actualAppleTracks": [
+            {
+              "trackId": 1557165728,
+              "trackName": "Another Level (feat. SEUNG HEE, 승연 & 예은)",
+              "artistName": "CLC",
+              "discNumber": 1,
+              "trackNumber": 1,
+              "collectionId": 1557165726,
+              "trackViewUrl": "https://music.apple.com/us/album/another-level-feat-seung-hee-%EC%8A%B9%EC%97%B0-%EC%98%88%EC%9D%80/1557165726?i=1557165728&uo=4"
+            },
+            {
+              "trackId": 1557165729,
+              "trackName": "Another Level (Instrumental)",
+              "artistName": "CLC",
+              "discNumber": 1,
+              "trackNumber": 2,
+              "collectionId": 1557165726,
+              "trackViewUrl": "https://music.apple.com/us/album/another-level-instrumental/1557165726?i=1557165729&uo=4"
+            }
+          ],
+          "originalBugsTracks": [
+            "Another Level (Sung by 승희, 승연, 예은)",
+            "Another Level (Inst.)"
+          ],
+          "lookupUrl": "https://itunes.apple.com/lookup?id=1557165726&entity=song&country=us&limit=200"
+        },
+        "note": "保留准确官方发行及图片链接，实际原图和小图对照，不复制版权封面。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/a1/fc/c7a1fcf9-5a44-94aa-ccfa-76a0206707bb/dj.taaqowvt.jpg/100x100bb.jpg",
+          "referenceSha256": "023c9f9bc31dd26db557394071d2c542690b7b5658dfa5e6bbabfb3f18d4e094",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 8.565,
+          "detailGain": 6.809
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/a1/fc/c7a1fcf9-5a44-94aa-ccfa-76a0206707bb/dj.taaqowvt.jpg/100x100bb.jpg"
+        ],
+        "w": 600,
+        "h": 600,
+        "sha256": "e4ea17ef6e345aaffb2794481afb9f65f1a7c666831adeed0daa305c7e1d6d01",
+        "pixelSha256": "ddb56830af2b7c97fefcaadaa9bff3ab13c0df4d6ad2590e30fcb1d38804658b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "e4ea17ef6e345aaffb2794481afb9f65f1a7c666831adeed0daa305c7e1d6d01",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "오늘부터 계약연애 (Original Soundtrack)",

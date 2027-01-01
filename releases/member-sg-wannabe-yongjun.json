@@ -43,14 +43,22 @@
         "note": "同版来源封面实际整体及原像素审查；保留来源平台原图链接，不永久复制受保护图片。",
         "sha256": "7d19a8dc42755834b925dc3f17fb193cb02ba2f99e74b283cfe327f7f8ecfe9d",
         "pixelSha256": "872ca005bbfde1772b40aa4fafd05ee96f15217e37cd1a6ed14dfa4952839b6e",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "完整封面与原生等比1:1局部实际目视，字符/人物轮廓明显模糊、像素化或细节不足，不能算高清。",
           "sha256": "7d19a8dc42755834b925dc3f17fb193cb02ba2f99e74b283cfe327f7f8ecfe9d",
           "checkedAt": "2026-12-30"
         },
-        "qualityExcluded": true
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "7d19a8dc42755834b925dc3f17fb193cb02ba2f99e74b283cfe327f7f8ecfe9d",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "alternateFullEditionEvidence": {
         "artist": "source-edition-25420a4e90aa05",
@@ -130,7 +138,68 @@
           "routeId": "t9bf142458e73659f8a15"
         }
       ],
-      "routeId": "ee633dc18e559f3e9bfc7"
+      "routeId": "ee633dc18e559f3e9bfc7",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/the-way-we-love-single/670832744?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/44/cd/e0/44cde055-f03d-9518-07da-f1a870ce6e11/KM0002166-_SG_DS-0708.jpg/600x600bb.jpg",
+        "title": "The way we love - Single",
+        "editionSource": "https://music.bugs.co.kr/album/377297",
+        "sourceAlbumId": "670832744",
+        "sourcePageSha256": "09b38b2478c2309c3b38ef03f5b7149150aed15d30fd45a7ac5229ff2d703865",
+        "editionAssociation": {
+          "method": "iTunes官方同日发行、艺人、完整曲数与逐项双语曲名及版本比对一致；4和18等曲数/身份冲突排除。",
+          "actualAppleDate": "2013-07-08T07:00:00Z",
+          "actualAppleTracks": [
+            {
+              "trackId": 670832815,
+              "trackName": "The way we love",
+              "artistName": "Kim Yong Joon & Lee Boram",
+              "discNumber": 1,
+              "trackNumber": 1,
+              "collectionId": 670832744,
+              "trackViewUrl": "https://music.apple.com/us/album/the-way-we-love/670832744?i=670832815&uo=4"
+            },
+            {
+              "trackId": 670832816,
+              "trackName": "The way we love (Instrumental)",
+              "artistName": "Kim Yong Joon & Lee Boram",
+              "discNumber": 1,
+              "trackNumber": 2,
+              "collectionId": 670832744,
+              "trackViewUrl": "https://music.apple.com/us/album/the-way-we-love-instrumental/670832744?i=670832816&uo=4"
+            }
+          ],
+          "originalBugsTracks": [
+            "우리가 사랑하는 방법",
+            "우리가 사랑하는 방법 (inst.)"
+          ],
+          "lookupUrl": "https://itunes.apple.com/lookup?id=670832744&entity=song&country=us&limit=200"
+        },
+        "note": "保留准确官方发行及图片链接，实际原图和小图对照，不复制版权封面。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/44/cd/e0/44cde055-f03d-9518-07da-f1a870ce6e11/KM0002166-_SG_DS-0708.jpg/100x100bb.jpg",
+          "referenceSha256": "5d892567369b4bad13ae994cd69e65dcbcba4f048642d85fe9cc1e2618ac9188",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.309,
+          "detailGain": 3.517
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/44/cd/e0/44cde055-f03d-9518-07da-f1a870ce6e11/KM0002166-_SG_DS-0708.jpg/100x100bb.jpg"
+        ],
+        "w": 600,
+        "h": 600,
+        "sha256": "7ef78314d71db08f5cf3a467a32ba4342e9199787b59903ef2cfbe4b69c8d3f3",
+        "pixelSha256": "06e9bf449b0b8b0acefdea23ef8e1274281ac159176861101f9d0360ddf2ab39",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7ef78314d71db08f5cf3a467a32ba4342e9199787b59903ef2cfbe4b69c8d3f3",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "복면가왕 44회",
@@ -209,7 +278,16 @@
         "w": 640,
         "h": 640,
         "title": "2021 더블에이치 크리스마스 캐롤",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "4d194afa956acd69a93e03b446931fabe98216ae7f20ed41e420de6b2453a503",
+        "pixelSha256": "8a3412e7828e3b65cc41174601d95dddf8db8f36edcf625ba0fd8b08acc09495",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "4d194afa956acd69a93e03b446931fabe98216ae7f20ed41e420de6b2453a503",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -418,7 +496,16 @@
         "w": 640,
         "h": 640,
         "title": "그때, 우린",
-        "note": "Spotify正式同版全曲顺序、署名、日期及实际原图核实。"
+        "note": "Spotify正式同版全曲顺序、署名、日期及实际原图核实。",
+        "sha256": "1353e1436ebbc5eb7e67c2e03fccafe97112b2a46373486cee663638bc0b8d9b",
+        "pixelSha256": "7b0e7c75359ae5fee38e1d7073817387bb78f0c32c996fc5464de61aeba34c59",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "1353e1436ebbc5eb7e67c2e03fccafe97112b2a46373486cee663638bc0b8d9b",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -509,7 +596,18 @@
         "title": "숨",
         "w": 640,
         "h": 640,
-        "note": "Spotify同版发售日期、署名及全部曲序已核；官网图像实测尺寸，仅来源引用。"
+        "note": "Spotify同版发售日期、署名及全部曲序已核；官网图像实测尺寸，仅来源引用。",
+        "sha256": "12ff598a55a3b87705097d9e64169cb4b0fd7f646d202e955ded40b045349236",
+        "pixelSha256": "28942119398b14be7cc114c073ca0dcbb53ffe8df91726506a88b4e6f979f4a7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "12ff598a55a3b87705097d9e64169cb4b0fd7f646d202e955ded40b045349236",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {

@@ -38,7 +38,54 @@
         }
       ],
       "editionNote": "Bugs同一版次实际收录曲数、日期和原曲序；专辑发行方说明歌手与既存团体成员为同一人。",
-      "routeId": "e6c95ac79f223490b23d1"
+      "routeId": "e6c95ac79f223490b23d1",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5q9LT6U7yEj9hZy3CDJszy",
+        "url": "https://i.scdn.co/image/ab67616d0000b273104206cd211abaecd0fc7178",
+        "title": "TOO LATE",
+        "editionSource": "https://music.bugs.co.kr/album/20037875",
+        "sourceAlbumId": "5q9LT6U7yEj9hZy3CDJszy",
+        "sourcePageSha256": "18317eb6febd3086c69e27969c574558434d676c7eddf955f0257762be95ff5b",
+        "editionAssociation": {
+          "actualSpotifyDate": "2016-05-28",
+          "artist": [
+            "ZE:After"
+          ],
+          "exactMotherOrderedTracks": [
+            "Birth",
+            "Too Late (늦은후회..) (feat. 박상준)",
+            "For My Lady (feat. ENAN)"
+          ],
+          "spotifyOrderedTracks": [
+            {
+              "name": "Birth",
+              "id": "spotify:track:3kMDjuHlU77uE9wnuDVeDG"
+            },
+            {
+              "name": "Too Late (Feat. 박상준)",
+              "id": "spotify:track:66RMpfzrVIqDkmDL4L0MOK"
+            },
+            {
+              "name": "For My Lady (Feat. ENAN)",
+              "id": "spotify:track:2yW2CYztQXkYqi2WcMsce4"
+            }
+          ],
+          "method": "官方完整发行日、艺人、完整曲数和曲序与既有母版相符；部分参与曲目逐项匹配，不扩大曲目层级。"
+        },
+        "note": "仅保留平台展示原始封面链接，真实图像逐项解码和人工检查。",
+        "w": 640,
+        "h": 640,
+        "sha256": "b3d708642ff3e483ec0a068c315f4447c8654915aac595056925046f655e1557",
+        "pixelSha256": "55758f211e761b246decf84b311568ee5c223c9966d2dcfc4cc1ea8afd8d60f7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "b3d708642ff3e483ec0a068c315f4447c8654915aac595056925046f655e1557",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "불어라 미풍아 (MBC 주말드라마) OST - Part.24",

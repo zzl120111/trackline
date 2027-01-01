@@ -613,14 +613,24 @@
         "w": 600,
         "h": 600,
         "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。",
-        "sha256": "6512fc9582f7ff9d797992f2f2ff72db461a960ec9dcb8696940b2721dd2017c",
-        "clarityReview": {
+        "sha256": "51af8264fc05c94c0bae6343b703f236feb959ccd00be5f59fdb01d2a9f81a8b",
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "6512fc9582f7ff9d797992f2f2ff72db461a960ec9dcb8696940b2721dd2017c",
           "verdict": "unknown",
           "reason": "故意做旧及手写笔触，字边偏软但无法区分原设计和来源低清。",
           "checkedAt": "2026-12-28T16:25:00+08:00"
-        }
+        },
+        "pixelSha256": "8cbde42f01ab276a043d6b0bff900d064ae0ffeee56389490fce6f34542aad16",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "51af8264fc05c94c0bae6343b703f236feb959ccd00be5f59fdb01d2a9f81a8b",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "fullEditionLink": {
         "artist": "source-edition-apple-1272479567",

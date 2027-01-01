@@ -443,13 +443,23 @@
         "title": "SS501 S.T 01 NOW",
         "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
         "sha256": "9ec2e62524a99dcca9c59204b9efa9e99d370038e47ca0aefc03ff867820e41e",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "9ec2e62524a99dcca9c59204b9efa9e99d370038e47ca0aefc03ff867820e41e",
           "verdict": "unclear",
           "reason": "实际1:1原图局部显示轮廓或文字/人物明显软化、压缩或像素细节丢失，不作高清展示。",
           "checkedAt": "2026-12-29T08:16:33+08:00"
-        }
+        },
+        "pixelSha256": "070412c756cb898fff0f657bc6b375e8f34add2dfb7562e72945fb8a33efc311",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "9ec2e62524a99dcca9c59204b9efa9e99d370038e47ca0aefc03ff867820e41e",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 15,
       "catalogCountSource": "https://open.spotify.com/album/0c9LKPC123b61FftdwBNII",
@@ -1907,7 +1917,16 @@
         "w": 640,
         "h": 628,
         "title": "Lucky Days (First Edition B)",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "5e13ce4e31a5b5c304a0be6bcbaf81bb42efb95912a47049cd5002a481a5880d",
+        "pixelSha256": "55ca2d247f17778324a4cad13cba7a5bf6ef3b4b9dbd553a9c364e1882d092e6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "5e13ce4e31a5b5c304a0be6bcbaf81bb42efb95912a47049cd5002a481a5880d",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/1426Y0fGyxd02HcbiHiWOk"
@@ -2029,7 +2048,16 @@
         "w": 640,
         "h": 630,
         "title": "Lucky Days (Standard Edition)",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "83e5fc2e8a1868a97b789e358ffe141c97e2f35a438f8aaa62cb52bd798c069a",
+        "pixelSha256": "6d34c4e12a25a2a39934538ce9e74f424289906aa8ec469dcc634daf4f923ad5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "83e5fc2e8a1868a97b789e358ffe141c97e2f35a438f8aaa62cb52bd798c069a",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 6,
       "catalogCountSource": "https://open.spotify.com/album/5DGvjJWpMUcbUNozdTgIn2",
@@ -2208,7 +2236,16 @@
         "title": "Heartbreak Library (Theme Single)",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "73a42f645f7b35cfe9ad76f9e5a7a21326b4b3c00697f7222de45a7502b92dbc",
+        "pixelSha256": "48d0388347e7b99331a0883c09d875d01a0657576927755893c31127913b9db1",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "73a42f645f7b35cfe9ad76f9e5a7a21326b4b3c00697f7222de45a7502b92dbc",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -2675,13 +2712,23 @@
         "title": "SS501 Collection",
         "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。",
         "sha256": "e884da4ed877059abdca64e943aa9c5711bf944866c8df07d33b8a413e4e936d",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "照片低光源像偏软且有明显颗粒，面部细节不足。",
           "sha256": "e884da4ed877059abdca64e943aa9c5711bf944866c8df07d33b8a413e4e936d",
           "checkedAt": "2026-12-29"
-        }
+        },
+        "pixelSha256": "7bc473788c6d101141006da07f1799a81949d1de9defe47ff9c2b5668224c97d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "e884da4ed877059abdca64e943aa9c5711bf944866c8df07d33b8a413e4e936d",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 3,
       "catalogCountSource": "https://open.spotify.com/album/2tQzhjCn57QSOnjE2ufegl",
@@ -2847,7 +2894,18 @@
         "title": "SS501 / Rebirth",
         "w": 640,
         "h": 640,
-        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。"
+        "method": "Spotify 同一发行ID的嵌入元数据列示封面尺寸；核对题名、署名及精确曲目ID，实际解码正方形。仅临时缓存显示。",
+        "sha256": "bcdd66a9673d2cbb0c0cc5fb232fe46813fb6c3b0fae8678d4a44a30120ab2fa",
+        "pixelSha256": "69a8b4b72aff485bf6a808d18da94e106f5d9f00b44aee156cfc0c5e159dd10a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "bcdd66a9673d2cbb0c0cc5fb232fe46813fb6c3b0fae8678d4a44a30120ab2fa",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/45b7ZY0JnkHSXOvIph0a0s",
@@ -3167,7 +3225,16 @@
         "w": 640,
         "h": 640,
         "title": "Ss501 Best Collection Vol.2",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "88f5e56684e68551334da39989ccb255df799e145e5ce9f185297168d512a883",
+        "pixelSha256": "9ea2c6f8409d83cc473632eaac1ee4610ebfb859e29a7ccfae963c3c2ef1d152",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "88f5e56684e68551334da39989ccb255df799e145e5ce9f185297168d512a883",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "rights": {
         "name": "℗ ポニーキャニオン",

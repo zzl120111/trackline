@@ -25,19 +25,44 @@
       "routeId": "e6f087b9674385e5b519c",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1039817410",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 599,
         "title": "MAGIC – SUPER JUNIOR SPECIAL ALBUM, Pt. 2",
         "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
-        "sha256": "0a85c90d9f48dc0986efe5d31043a76517b2c2e161390174d759c698237f0d91",
-        "clarityReview": {
+        "sha256": "d458ec95490af1970014927bf36263ead0781657c6a4f0d69ae25c882c798105",
+        "nativeArtworkSize": {
+          "width": 4004,
+          "height": 4000
+        },
+        "sourcePageSha256": "a67a66bbc981d8bb9a85537256df0c2ae9cb30724b31ff746c098c6b521f63d3",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/100x100bb.jpg",
+          "referenceSha256": "02555e7252c46ffba9fa482b9ca8741eb5ac0af3acd039edf879b0753b5942cb",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.309,
+          "detailGain": 1.163
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/e2/c8/8be2c8cc-fe6b-8650-872a-70c8544fe9cb/45363534534.jpg/100x100bb.jpg"
+        ],
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "0a85c90d9f48dc0986efe5d31043a76517b2c2e161390174d759c698237f0d91",
           "verdict": "unclear",
           "reason": "实际原图100×100；细圆线呈明显阶梯，右上小字无法辨认。",
           "checkedAt": "2026-12-28T16:25:00+08:00"
+        },
+        "pixelSha256": "81218492b2b0203210a9887069fdff82100466b98fd7c44c163fe043d60f3167",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "d458ec95490af1970014927bf36263ead0781657c6a4f0d69ae25c882c798105",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "catalogCount": 14,
@@ -273,7 +298,16 @@
         "source": "https://music.apple.com/us/album/1590262286",
         "w": 600,
         "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。",
+        "sha256": "99a3b262f968f663f5f43879a57d4d378500f88e15fdc070796e0ff1537776ac",
+        "pixelSha256": "46129bd1f2ec3072f279a1cc27c6d292882076f4adb323bf9300a06194c2348e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "99a3b262f968f663f5f43879a57d4d378500f88e15fdc070796e0ff1537776ac",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -372,7 +406,18 @@
         "source": "https://music.apple.com/us/album/1754898304",
         "w": 600,
         "h": 600,
-        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。"
+        "note": "复用既有精确发行ID、平台题名、完整曲数及已解码小图证据；同一原图600档本轮实际解码，保留原版日期/署名来源；仅展示源图链接。",
+        "sha256": "408ceb461f7b9d15e7444d5f008daf00716057e0b78d968487e14db1e4a31fdb",
+        "pixelSha256": "76c54ab40171a0b2000306f290755bcf391c6e1bc141b1b15a806f9fc5718af3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "408ceb461f7b9d15e7444d5f008daf00716057e0b78d968487e14db1e4a31fdb",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -534,7 +579,16 @@
         "w": 640,
         "h": 640,
         "title": "TIMESCAPE",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "0ebc2f0340df6c8ac184bfda1ea8069c780683918ffbd63ec575e3d7107fdbcf",
+        "pixelSha256": "ec3c54624b3a1ad51ef3ef0ec7581f1d5c08ebc56835321714e64f75cde499d0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "0ebc2f0340df6c8ac184bfda1ea8069c780683918ffbd63ec575e3d7107fdbcf",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -567,7 +621,18 @@
         "w": 640,
         "h": 640,
         "title": "Blue Sky",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "2d0d2eaaddfff0725e768c4a441755c29d0871f405a40eb74697505e7d6451d5",
+        "pixelSha256": "06b4b0c102598585a7b0a50273f5cb1c55128a2ce3f3318e2547440953a2f2df",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "2d0d2eaaddfff0725e768c4a441755c29d0871f405a40eb74697505e7d6451d5",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -579,12 +644,40 @@
       "credit": "SUPER JUNIOR",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/854898960",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Super Show 3 - The 3rd Asia Tour (Live)",
-        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "b410960a7629bb29c45436c0132f704ad330bd077a8e6d2608d5928abf656ef1",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg",
+          "referenceSha256": "75ae5b37cfa71b1fc13a8b751c796316112f79ca37167ba46286e18d7babce89",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.973,
+          "detailGain": 3.907
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg"
+        ],
+        "sha256": "740c5861c84fc77ef947fb1df9a70e7e67f9950f5166627bdc48bfa50bfbede7",
+        "pixelSha256": "52292a53601e351781f99b5ea3ab4b87b74c9712ead2c6c2dfa6c66ab2ed04b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "740c5861c84fc77ef947fb1df9a70e7e67f9950f5166627bdc48bfa50bfbede7",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 37,
       "catalogCountSource": "https://music.apple.com/us/album/super-show-3-the-3rd-asia-tour-live/854898960?uo=4",

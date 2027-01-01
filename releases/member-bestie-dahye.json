@@ -27,7 +27,44 @@
       "routeId": "e55d7943c31f05d1cdea7",
       "catalogCount": 1,
       "catalogCountSource": "https://music.bugs.co.kr/album/20352851",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5kALc1xMtrcCZipC3ovRBs",
+        "url": "https://i.scdn.co/image/ab67616d0000b273584f96330654f054be6ec864",
+        "title": "Poison",
+        "editionSource": "https://music.bugs.co.kr/album/20352851",
+        "sourceAlbumId": "5kALc1xMtrcCZipC3ovRBs",
+        "sourcePageSha256": "d107ac99453ed4030f2d0ea0e5358fbad13168dc2734a9c6afc0b652a0ccd0dc",
+        "editionAssociation": {
+          "actualSpotifyDate": "2020-10-10",
+          "artist": [
+            "DaHye"
+          ],
+          "exactMotherOrderedTracks": [
+            "Poison"
+          ],
+          "spotifyOrderedTracks": [
+            {
+              "name": "Poison",
+              "id": "spotify:track:51dPW55FdRAxgrMW7mhYQO"
+            }
+          ],
+          "method": "官方完整发行日、艺人、完整曲数和曲序与既有母版相符；部分参与曲目逐项匹配，不扩大曲目层级。"
+        },
+        "note": "仅保留平台展示原始封面链接，真实图像逐项解码和人工检查。",
+        "w": 640,
+        "h": 640,
+        "sha256": "b3aa5ebe49f9c77cb0a7fbdc4be6e319cae6fab192517c6d5706660bb88afb33",
+        "pixelSha256": "f2da4ffecd0e217bb0a8f9335305eb15b6802b0b28cae5ba089dd698f64546f9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "b3aa5ebe49f9c77cb0a7fbdc4be6e319cae6fab192517c6d5706660bb88afb33",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "나쁜 피 (Bad Blood)",
@@ -54,7 +91,58 @@
       "routeId": "e124d0924738836119e40",
       "catalogCount": 1,
       "catalogCountSource": "https://music.bugs.co.kr/album/20358236",
-      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。"
+      "editionNote": "本版本曲位总数已核实；完整生涯范围仍需交叉核查。",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/bad-blood-single/1668950973?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/04/e9/e9/04e9e943-9044-f560-d470-d1b92d15fe8b/888272070446_Cover.jpg/600x600bb.jpg",
+        "title": "Bad Blood - Single",
+        "editionSource": "https://music.bugs.co.kr/album/20358236",
+        "sourceAlbumId": "1668950973",
+        "sourcePageSha256": "0c4c48002d4f858a7c44103df1b7178353c595878706ea089cbc9d455f8bd6f7",
+        "editionAssociation": {
+          "method": "iTunes官方同日发行、艺人、完整曲数与逐项双语曲名及版本比对一致；4和18等曲数/身份冲突排除。",
+          "actualAppleDate": "2020-11-05T08:00:00Z",
+          "actualAppleTracks": [
+            {
+              "trackId": 1668950975,
+              "trackName": "Bad Blood",
+              "artistName": "Dahye",
+              "discNumber": 1,
+              "trackNumber": 1,
+              "collectionId": 1668950973,
+              "trackViewUrl": "https://music.apple.com/us/album/bad-blood/1668950973?i=1668950975&uo=4"
+            }
+          ],
+          "originalBugsTracks": [
+            "나쁜 피 (Bad Blood)"
+          ],
+          "lookupUrl": "https://itunes.apple.com/lookup?id=1668950973&entity=song&country=us&limit=200"
+        },
+        "note": "保留准确官方发行及图片链接，实际原图和小图对照，不复制版权封面。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/04/e9/e9/04e9e943-9044-f560-d470-d1b92d15fe8b/888272070446_Cover.jpg/100x100bb.jpg",
+          "referenceSha256": "f20189288729676ab7c2b765c9368b1869476da5a823412ceb849c4e04efa09a",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.92,
+          "detailGain": 1.319
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/04/e9/e9/04e9e943-9044-f560-d470-d1b92d15fe8b/888272070446_Cover.jpg/100x100bb.jpg"
+        ],
+        "w": 600,
+        "h": 600,
+        "sha256": "809b5628b5affb4f9bf84c797f8eef466e91bae800f39c530b6a7bcf17eeaa2e",
+        "pixelSha256": "39ddcdc4c2de29c906214281ac88e325a68cf3118c35104ff5604aabd62878f5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "809b5628b5affb4f9bf84c797f8eef466e91bae800f39c530b6a7bcf17eeaa2e",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "Prologue at the End",

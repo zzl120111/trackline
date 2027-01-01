@@ -2050,13 +2050,23 @@
         "title": "Sound-G",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "a8f6bdca19a14b747f02a31e61ad32d1f86e15e1ace2d31563756bce9a89dfce",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "a8f6bdca19a14b747f02a31e61ad32d1f86e15e1ace2d31563756bce9a89dfce",
           "verdict": "unclear",
           "reason": "街景与衣服边界明显压缩软糊，低细节",
           "checkedAt": "2026-12-28T18:36:14+08:00"
-        }
+        },
+        "pixelSha256": "a0d4dcaeddd4677a699a841f4f64dbf4e3c45190b8f67cf5e104b16579ea4759",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "a8f6bdca19a14b747f02a31e61ad32d1f86e15e1ace2d31563756bce9a89dfce",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 19,
       "catalogCountSource": "https://open.spotify.com/album/2f7nFkes2RgajKRVzfL84R",

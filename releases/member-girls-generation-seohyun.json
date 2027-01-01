@@ -32,7 +32,18 @@
         "w": 600,
         "h": 600,
         "title": "Jjarajajja (feat. Davichi) - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。",
+        "sha256": "4375ae214c8f0f637826c1cbffcca17105cf06d0ac216cf38cec2d73bfbf215e",
+        "pixelSha256": "8f553580b835f46976a1b78f10f28c5d86e0fc3d04cb9042b3475f164419c2ff",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "4375ae214c8f0f637826c1cbffcca17105cf06d0ac216cf38cec2d73bfbf215e",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e8f8b43808d47c0b25408",
       "catalogCount": 1,
@@ -171,11 +182,37 @@
       "editionNote": "Apple Music 美国公开目录此发行的音频曲位；实体或地区版及独立参与仍需源核。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/8c/15/508c151c-1922-92be-6f45-cea5f75570c4/STATION-28_COVER.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/8c/15/508c151c-1922-92be-6f45-cea5f75570c4/STATION-28_COVER.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/1145317804",
         "title": "Secret - Single",
-        "w": 100,
-        "h": 100
+        "w": 1600,
+        "h": 1600,
+        "sourcePageSha256": "2d04c0a4cf56690e64415e6c0e6aec77ace7be3a4f9c72ed8f80d0cd075fc926",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/8c/15/508c151c-1922-92be-6f45-cea5f75570c4/STATION-28_COVER.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/8c/15/508c151c-1922-92be-6f45-cea5f75570c4/STATION-28_COVER.jpg/100x100bb.jpg",
+          "referenceSha256": "701803abf32e09ce2439ad8eabde57734e214ba16a854fb6017092f700c6af00",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 8.665,
+          "detailGain": 4.846
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/8c/15/508c151c-1922-92be-6f45-cea5f75570c4/STATION-28_COVER.jpg/100x100bb.jpg"
+        ],
+        "sha256": "f1d01a8a83a9c5515dba21307e6600246aaa3c69111f79024523b7089bf7cd9c",
+        "pixelSha256": "318a16630f4a96815cf4819afb9d4ed005b0ac50cb8a4983d98e192657d5ad19",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "f1d01a8a83a9c5515dba21307e6600246aaa3c69111f79024523b7089bf7cd9c",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "eb0977d5f9b6dc51593c2",
       "catalogCount": 2,
@@ -251,11 +288,37 @@
       "editionNote": "Apple公开专辑页实际音频曲数与所核曲序一致；旧lookup计数差非额外音轨。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9e/90/cb/9e90cb58-9046-2d8f-7e2a-66747db2bea0/4000px.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9e/90/cb/9e90cb58-9046-2d8f-7e2a-66747db2bea0/4000px.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1195424072",
         "title": "Don’t Say No - The 1st Mini Album",
-        "w": 100,
-        "h": 100
+        "w": 600,
+        "h": 600,
+        "nativeArtworkSize": {
+          "width": 4000,
+          "height": 4000
+        },
+        "sourcePageSha256": "02e0db1c40054b95e42c8706c53a1a363a8f8df1c11916f704598f974be77f80",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9e/90/cb/9e90cb58-9046-2d8f-7e2a-66747db2bea0/4000px.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9e/90/cb/9e90cb58-9046-2d8f-7e2a-66747db2bea0/4000px.jpg/100x100bb.jpg",
+          "referenceSha256": "5fd8db4bc7903861af42bb0a684adad60a92530f92c3eba532b52b2ac5e9d7e3",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 7.356,
+          "detailGain": 9.975
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9e/90/cb/9e90cb58-9046-2d8f-7e2a-66747db2bea0/4000px.jpg/100x100bb.jpg"
+        ],
+        "sha256": "65a8f601c8d4513dd148fe53fd7962df65dd0a8ef8074ebef97015104ab31c0f",
+        "pixelSha256": "a2895c5bac5b5e1207495c450f5cf2479f45d070e5c4c7ff6f1e73bd2acf1647",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "65a8f601c8d4513dd148fe53fd7962df65dd0a8ef8074ebef97015104ab31c0f",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e767833d75feaeb439fc0",
       "catalogCount": 7,

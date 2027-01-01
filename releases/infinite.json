@@ -650,12 +650,20 @@
         "title": "Season 2",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unknown",
           "reason": "原生纵版短边不足590，需更大规格，不按高清计。",
           "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
           "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "110884aa5f05d71811fdd4fcfc90facd54d5a2df0a63d7a515bf3f8063da45b5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "catalogCount": 13,
@@ -905,7 +913,18 @@
         "w": 600,
         "h": 600,
         "title": "Lately",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "837d74950364399bb2b2cd982db1f187b397cccc04f54cd0c0147a39a43d85b3",
+        "pixelSha256": "c687e7def0a98eaa2da5880cc211f22b919bd32d54dd8f0bd289592609800b92",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "837d74950364399bb2b2cd982db1f187b397cccc04f54cd0c0147a39a43d85b3",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -1057,7 +1076,16 @@
         "w": 600,
         "h": 600,
         "title": "Clock (Japanese Version) - Single",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "f76d9c2f394852ed7f408785b08d5eb2d696fd478b99fa0f90e081f1c4ab82ac",
+        "pixelSha256": "2b6e3c78746d6d7ec7c8a35797140254a023641b38a8451bfb521dd9f9b08d0b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "f76d9c2f394852ed7f408785b08d5eb2d696fd478b99fa0f90e081f1c4ab82ac",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1094,7 +1122,18 @@
         "w": 600,
         "h": 600,
         "title": "Cover Girl (Live Version) - Single",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "7ba8d6fd2fa33cb0955c9094606716fed42837191a21fa4b310cfa2086bc2eaf",
+        "pixelSha256": "96d393d02ace64a441decb573156ff06505e0412f96d017b7cadfa3e365e801d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "7ba8d6fd2fa33cb0955c9094606716fed42837191a21fa4b310cfa2086bc2eaf",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -1131,7 +1170,16 @@
         "w": 600,
         "h": 600,
         "title": "몬스터타임 (Music from 텔레몬스터) - Single",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "fae2b1b1dcce9dc54053c8cc07bf4397f1827d179dc13f5695090d31c9fcc7bf",
+        "pixelSha256": "2f156a1c44f82cff8d5a952b3b81f9dec9660b93954475cc3d6b76dc8b3e8369",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "fae2b1b1dcce9dc54053c8cc07bf4397f1827d179dc13f5695090d31c9fcc7bf",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1312,7 +1360,16 @@
         "w": 600,
         "h": 600,
         "title": "Flower - Single",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "a7f2abc73b85fabed620f253608c26db0ad607218b26b0634d0e1c33d5d5cba9",
+        "pixelSha256": "8222ebe4599864a6d641658eae45a939065908bf34bb00490fe20f3addd84a23",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "a7f2abc73b85fabed620f253608c26db0ad607218b26b0634d0e1c33d5d5cba9",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1349,7 +1406,16 @@
         "w": 600,
         "h": 600,
         "title": "Clock",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "78a28499da80ec714fbc1f37e85ceb055c2fb77439010090b3eb6db3684e85d7",
+        "pixelSha256": "9ad0aed0027423be22b6448914898c077325263e8819961ebb84a13f0acbbfb5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "78a28499da80ec714fbc1f37e85ceb055c2fb77439010090b3eb6db3684e85d7",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1562,7 +1628,16 @@
         "w": 600,
         "h": 600,
         "title": "Sad Loop",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "95b498aeda2ab75c84b1c3bfddd1f36056ddc44fb6256a0ca54148883654a037",
+        "pixelSha256": "3642d24e537277a09a61cb2fef4ce18a0ab52e10f1b0338154850ecd55be2816",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "95b498aeda2ab75c84b1c3bfddd1f36056ddc44fb6256a0ca54148883654a037",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1757,7 +1832,18 @@
         "w": 600,
         "h": 600,
         "title": "I Still Remember",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "c660557770fa4743f73cf699e773dd716659da8d05620eb76b4a96816f5ea0c4",
+        "pixelSha256": "161744d4b5db9e5e41b68f2a793bc597caec4e770d25b4b2a01fd187ad1658e8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "c660557770fa4743f73cf699e773dd716659da8d05620eb76b4a96816f5ea0c4",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -2038,7 +2124,16 @@
         "w": 600,
         "h": 600,
         "title": "That Summer (Second Story) - Single",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "b1fc5fa36b434a42083f9156dcd5a812a41c4508e354a62d7f7e689b385370f6",
+        "pixelSha256": "d07b9b13c7fe335a2ee516b9409d68cad75ada120e8a8678ccbdb36ac641aab1",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "b1fc5fa36b434a42083f9156dcd5a812a41c4508e354a62d7f7e689b385370f6",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -2075,7 +2170,16 @@
         "w": 600,
         "h": 600,
         "title": "Request - Single",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "7e815e13d05b47eb7a1e8217678cd5125fb3651c9cdfea5b5a00814dd670f734",
+        "pixelSha256": "4e8ff7d781821e73e2e93b0ce19d49d23c46725d9d73391e9f97924501229c83",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7e815e13d05b47eb7a1e8217678cd5125fb3651c9cdfea5b5a00814dd670f734",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -2184,7 +2288,16 @@
         "w": 600,
         "h": 600,
         "title": "Fantasy (from \"What's a Mother Anyways” Original Television Soundtrack, Pt. 1) - Single",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "c82668307035c4d7944bb22b863f1e18a130102d0a66939bc77e13533c565c54",
+        "pixelSha256": "b0b0f9d7af933ba1eb7a20e3611252d3430f6e94f80b4804003110c524aa7281",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "c82668307035c4d7944bb22b863f1e18a130102d0a66939bc77e13533c565c54",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -2442,7 +2555,18 @@
         "w": 600,
         "h": 600,
         "title": "She's Back",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "bc2bea01145d017e7552c5e67b12ea7d39a8d2e6d4b80b333f2b7cf797b99b8e",
+        "pixelSha256": "3b45df7b118e462d1c4ba20b598a86cea38da8c2efbdf437617410c42f91d932",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "bc2bea01145d017e7552c5e67b12ea7d39a8d2e6d4b80b333f2b7cf797b99b8e",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -2479,7 +2603,18 @@
         "w": 600,
         "h": 600,
         "title": "Can U Smile (Broadcasting Version)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "610ad1974999b0a355906c589b0d4430d272d154f986d7029b5eb624b6ba595b",
+        "pixelSha256": "0d2bbf96736686bbc23997269eb23e92aa131f5db2e195546092b9532fbe7b9a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "610ad1974999b0a355906c589b0d4430d272d154f986d7029b5eb624b6ba595b",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -2733,14 +2868,24 @@
         "h": 600,
         "title": "One Great Step Returns Live",
         "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "89e04365654f709de83d9643dfb796f08018a2d07ed2029ceec57ab5f1172a6c",
-        "clarityReview": {
+        "sha256": "7c25f2d29e8c4b036ca1e62c32f24dbe5776a2aa2b4e7234b7deb3c7a39b871e",
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "89e04365654f709de83d9643dfb796f08018a2d07ed2029ceec57ab5f1172a6c",
           "verdict": "unclear",
           "reason": "实际1:1原图局部显示轮廓或文字/人物明显软化、压缩或像素细节丢失，不作高清展示。",
           "checkedAt": "2026-12-29T08:19:31+08:00"
-        }
+        },
+        "pixelSha256": "e88f5bc7822d7f03f16c0bca997a46a5182fcfcdac5babd6b503b285ad5b85e0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "7c25f2d29e8c4b036ca1e62c32f24dbe5776a2aa2b4e7234b7deb3c7a39b871e",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -3712,7 +3857,16 @@
         "w": 600,
         "h": 600,
         "title": "Together (From \"Grow\" [Original Soundtrack])",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "9f7eac17af932d12ab4d0ad3193be95cde1624f693da06ecbedcdd1b738c7c9c",
+        "pixelSha256": "bc6959e183a685a71cb3e1470fe5dfde02b3b14b39849f90c4aa25368dcb3e3f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "9f7eac17af932d12ab4d0ad3193be95cde1624f693da06ecbedcdd1b738c7c9c",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -4032,7 +4186,16 @@
         "w": 600,
         "h": 600,
         "title": "D.N.A / Paradise (Japanese Version)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "46f6c7960063ad914028fd2e8da1fdb23bd0356b33a0d2c53f952d759c03659a",
+        "pixelSha256": "7bf1a1dc3415128386af941a89062967f506cce9214de82df69cd90ecb870dfa",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "46f6c7960063ad914028fd2e8da1fdb23bd0356b33a0d2c53f952d759c03659a",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -4565,7 +4728,16 @@
         "w": 600,
         "h": 600,
         "title": "Boys And Girls (feat. INFINITE)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+        "sha256": "97460a0d435bb7504798e5b3603d4632f6a0200ec81bd0012b396ee22874c3c3",
+        "pixelSha256": "7ead957cb1cca086a8c71c1bf50fb58cd0552b24e2ccdf162579eeb7fa9685f8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "97460a0d435bb7504798e5b3603d4632f6a0200ec81bd0012b396ee22874c3c3",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e3b6a71c02f9a16f5f3d2"
     }

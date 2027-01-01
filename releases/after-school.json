@@ -155,13 +155,23 @@
         "w": 640,
         "h": 640,
         "sha256": "e9b6a8586d73db61ee33ec1b87d4dcec6812f98a2d5dfa0574f08159ff7eed27",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "e9b6a8586d73db61ee33ec1b87d4dcec6812f98a2d5dfa0574f08159ff7eed27",
           "verdict": "unclear",
           "reason": "演出人像细部和标题边缘明显有压缩软化及像素块",
           "checkedAt": "2026-12-28T18:36:14+08:00"
-        }
+        },
+        "pixelSha256": "cf5adeb61cc7c7be0a6886f2ae34c0fe2f1c456968ddc8bdbf748e5d1b0b6707",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "e9b6a8586d73db61ee33ec1b87d4dcec6812f98a2d5dfa0574f08159ff7eed27",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 4,
       "catalogCountSource": "https://open.spotify.com/album/2Gwu5SCjiLprQy9GTaAQ5h"
@@ -785,13 +795,23 @@
         "title": "HAPPY PLEDIS 2012 ‘LOVE LETTER’",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "2f0ea268e9cfc242508ee807b1c9ac72a528b5e16b031c9ba2d89898e031a668",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "主体群像旧源低清，人物面部显著模糊。",
           "sha256": "2f0ea268e9cfc242508ee807b1c9ac72a528b5e16b031c9ba2d89898e031a668",
           "checkedAt": "2026-12-29"
-        }
+        },
+        "pixelSha256": "f1e2d5cb98eb8aa1f088fc838096fef11afb6d8e1b764137e110198f9f7afa50",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "2f0ea268e9cfc242508ee807b1c9ac72a528b5e16b031c9ba2d89898e031a668",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -833,15 +853,22 @@
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "6cf6b751fd5a69d1d41bdca8c6d4dcd3a675411a20287667084af066bfa44310",
         "pixelSha256": "ddecc4b769b3c9af7d7db62de0019d72e81e4b41c3bea8cdb249b0bc1d735c77",
-        "strictHd": false,
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "中央饰物及衣料细节颗粒化",
           "sha256": "6cf6b751fd5a69d1d41bdca8c6d4dcd3a675411a20287667084af066bfa44310",
           "checkedAt": "2026-12-29"
         },
-        "qualityExcluded": true
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "6cf6b751fd5a69d1d41bdca8c6d4dcd3a675411a20287667084af066bfa44310",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -882,16 +909,23 @@
         "title": "THE 4TH SINGLE ALBUM-BLUE",
         "note": "同一Spotify原始封面资产或官方精确发行源；实际原图尺寸及真实像素目视，只引用合法公开来源，不永久复制，不改变任何发行/录音身份。",
         "sha256": "4d575067b62415bc7839afc3337c8be0f8e7309f7a67a9abdc370fe62f3bf0b0",
-        "clarityReview": {
+        "pixelSha256": "5898d7609ff20d38f845035b9c6d764f3c3eadfaefdaa1efc0d638f7ba86834d",
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "checkedAt": "2026-12-30T04:46:42+08:00",
           "reason": "原图实际明显模糊/压缩，不能作为清晰封面。",
           "sha256": "4d575067b62415bc7839afc3337c8be0f8e7309f7a67a9abdc370fe62f3bf0b0"
         },
-        "pixelSha256": "5898d7609ff20d38f845035b9c6d764f3c3eadfaefdaa1efc0d638f7ba86834d",
-        "qualityExcluded": true,
-        "strictHd": false
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "4d575067b62415bc7839afc3337c8be0f8e7309f7a67a9abdc370fe62f3bf0b0",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {

@@ -46,7 +46,68 @@
       "catalogCount": 2,
       "catalogCountSource": "https://music.bugs.co.kr/album/4133968",
       "editionNote": "Bugs证实两曲位、抒情曲风，艺人档身份明确为Girl’s Day成员；节目播出期间本人为演播室嘉宾。",
-      "routeId": "e9aedff506ad1b74cc3d4"
+      "routeId": "e9aedff506ad1b74cc3d4",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/exchange4-pt-7-original-soundtrack-single/1853771801?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/0d/da/ad0dda29-bafe-9178-9a28-0f23f4ba9467/888272171259_Cover.jpg/600x600bb.jpg",
+        "title": "EXchange4, Pt. 7 (Original Soundtrack) - Single",
+        "editionSource": "https://music.bugs.co.kr/album/4133968",
+        "sourceAlbumId": "1853771801",
+        "sourcePageSha256": "406033152074fd5ac97d9e9ec2f99b2e5e0ba274cd1f0fc0bba803bb4c9b5316",
+        "editionAssociation": {
+          "method": "iTunes官方同日发行、艺人、完整曲数与逐项双语曲名及版本比对一致；4和18等曲数/身份冲突排除。",
+          "actualAppleDate": "2025-11-20T08:00:00Z",
+          "actualAppleTracks": [
+            {
+              "trackId": 1853771802,
+              "trackName": "Remember",
+              "artistName": "Yura",
+              "discNumber": 1,
+              "trackNumber": 1,
+              "collectionId": 1853771801,
+              "trackViewUrl": "https://music.apple.com/us/album/remember/1853771801?i=1853771802&uo=4"
+            },
+            {
+              "trackId": 1853771804,
+              "trackName": "Remember (Instrumental)",
+              "artistName": "Yura",
+              "discNumber": 1,
+              "trackNumber": 2,
+              "collectionId": 1853771801,
+              "trackViewUrl": "https://music.apple.com/us/album/remember-instrumental/1853771801?i=1853771804&uo=4"
+            }
+          ],
+          "originalBugsTracks": [
+            "Remember",
+            "Remember (Inst.)"
+          ],
+          "lookupUrl": "https://itunes.apple.com/lookup?id=1853771801&entity=song&country=us&limit=200"
+        },
+        "note": "保留准确官方发行及图片链接，实际原图和小图对照，不复制版权封面。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/0d/da/ad0dda29-bafe-9178-9a28-0f23f4ba9467/888272171259_Cover.jpg/100x100bb.jpg",
+          "referenceSha256": "387018cb53ad615e961a7c78bd3e66cf28ba26072edb61f9fc0ecaa8750c1246",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.908,
+          "detailGain": 6.953
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/0d/da/ad0dda29-bafe-9178-9a28-0f23f4ba9467/888272171259_Cover.jpg/100x100bb.jpg"
+        ],
+        "w": 600,
+        "h": 600,
+        "sha256": "105796bffcb81cd72c5fbbafe33e705cbf883e56049c892cdb282d3971736298",
+        "pixelSha256": "cfc6137cbe0686b78ae1dca274b124087ec0ba6475a6fcbb509cd59c70813f95",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "105796bffcb81cd72c5fbbafe33e705cbf883e56049c892cdb282d3971736298",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

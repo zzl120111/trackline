@@ -349,13 +349,23 @@
         "title": "Hit U",
         "note": "同一已核发行ID既有封面文件标识；平台大图；衣服图案细节与腿部轮廓显著模糊。；平台源公开显示链接，未复制版权图到库。",
         "sha256": "058c29459fb2831ae838ab8ef5b7190c9d748d576b7e6a20c0750362341bee99",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "衣服图案细节与腿部轮廓显著模糊。",
           "sha256": "058c29459fb2831ae838ab8ef5b7190c9d748d576b7e6a20c0750362341bee99",
           "checkedAt": "2026-12-28"
-        }
+        },
+        "pixelSha256": "8b797b8d419bdeaf9a3b6a107862123900fb92217994d47a16c800979e12401e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "058c29459fb2831ae838ab8ef5b7190c9d748d576b7e6a20c0750362341bee99",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "rights": {
         "name": "℗ 2012 STONE MUSIC",
@@ -708,7 +718,16 @@
         "w": 640,
         "h": 640,
         "title": "THE 1ST ALBUM ′BANG BANG′（Spotify 11轨版）",
-        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。"
+        "note": "同一精确Spotify母版、实际发布日期/完整曲序/录音身份及真实图像尺寸核实；仅来源展示。",
+        "sha256": "12340ccad818aa86f23b7ca2ea4708c8d37f524112e1687c99eceba90c47dfd5",
+        "pixelSha256": "ee0b51c31a2463fc837e709509e82f229ff45d6101a388d9744dc3d5761c5639",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "12340ccad818aa86f23b7ca2ea4708c8d37f524112e1687c99eceba90c47dfd5",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1085,7 +1104,16 @@
         "w": 640,
         "h": 640,
         "title": "Joker is Alive",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "ccaf1cea7da36250e6c60365cf37a8061af8009386329affe4669e57b66b5226",
+        "pixelSha256": "296b478c9e56aea01aa676edd9e558ed8aa3bdb6bf3677578014659b956bf632",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "ccaf1cea7da36250e6c60365cf37a8061af8009386329affe4669e57b66b5226",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "rights": {
         "name": "℗ 2015 Warner Music Korea",

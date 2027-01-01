@@ -210,13 +210,23 @@
         "title": "Girls' Generation",
         "note": "同一已核发行ID既有封面文件标识；平台大图；复古印刷字边缘及小字局部明显模糊。；平台源公开显示链接，未复制版权图到库。",
         "sha256": "c39dd4e673fa4853e7d618b29aead44ad9e05ddfb66690c31dd63ac11e0f2323",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "复古印刷字边缘及小字局部明显模糊。",
           "sha256": "c39dd4e673fa4853e7d618b29aead44ad9e05ddfb66690c31dd63ac11e0f2323",
           "checkedAt": "2026-12-28"
-        }
+        },
+        "pixelSha256": "96ba58dfe4a2ba0c02647c1897a2216d3c6aa666b4cb2567e9af1cf93f0ecedb",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "c39dd4e673fa4853e7d618b29aead44ad9e05ddfb66690c31dd63ac11e0f2323",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 11,
       "catalogCountSource": "https://open.spotify.com/album/2U1BPwhkzHt05OFugiSB3g"
@@ -371,7 +381,18 @@
         "w": 566,
         "h": 640,
         "title": "BABYBABY",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "233155e330555ae43401694cd8e3d9a4180aa6b488d010c6717aa1dd52b19b3d",
+        "pixelSha256": "7b6cf0102ec76a3a94897c645d3654ad57786cd19c5f09a2812d1f51d93b890e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "233155e330555ae43401694cd8e3d9a4180aa6b488d010c6717aa1dd52b19b3d",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 14,
       "catalogCountSource": "https://open.spotify.com/album/1xbVi5T6nMgrfmjHhjjVIu"
@@ -443,15 +464,23 @@
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "d64a066447273282c67dd59fd5daba5439403e5ef168a78364552ab27f587e13",
         "pixelSha256": "33a9fa8e88cb6edef3cb52ab5f9ac875697fe1309b6f524d38e143efbeb53a3e",
-        "clarityReview": {
+        "qualityExclusionReason": "印刷小字与成员眉眼、发丝、衣纹呈明显统一放大柔化而非仅字体或背景风格。",
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "d64a066447273282c67dd59fd5daba5439403e5ef168a78364552ab27f587e13",
           "verdict": "unclear",
           "reason": "印刷小字与成员眉眼、发丝、衣纹呈明显统一放大柔化而非仅字体或背景风格。",
           "checkedAt": "2026-12-30T14:39:19.114529+00:00"
         },
-        "qualityExcluded": true,
-        "qualityExclusionReason": "印刷小字与成员眉眼、发丝、衣纹呈明显统一放大柔化而非仅字体或背景风格。"
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "d64a066447273282c67dd59fd5daba5439403e5ef168a78364552ab27f587e13",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 5,
       "catalogCountSource": "https://open.spotify.com/album/4YroJ4NELkaJ34JjEZ6RyJ"
@@ -531,12 +560,20 @@
         "title": "Genie - The Second Mini Album",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "fb48113a950717495e3b26fc28f6d2f183f67e11e70a521c6602605cec046167",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unknown",
           "reason": "原生封面短边不足590，需更高规格，人物局部清楚。",
           "sha256": "fb48113a950717495e3b26fc28f6d2f183f67e11e70a521c6602605cec046167",
           "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "08da02dedbb6d04c751b2c0ddbbfaf61abb0f7321915bd6aabdae41bb1523a89",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "fb48113a950717495e3b26fc28f6d2f183f67e11e70a521c6602605cec046167",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "catalogCount": 6,
@@ -849,13 +886,23 @@
         "title": "Run Devil Run - The 2nd Album Repackage",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "c8e37c88072b94665949de7eea0c060b448c3e01f93d1686e5f00799522242ba",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unknown",
           "reason": "原生纵图短边不足590；不能以文字清楚当高清。",
           "sha256": "c8e37c88072b94665949de7eea0c060b448c3e01f93d1686e5f00799522242ba",
           "checkedAt": "2026-12-29"
-        }
+        },
+        "pixelSha256": "5ba785766873bfe8288a9a0af167957376d5283ba53698fd8c3ffb585a77d9b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "c8e37c88072b94665949de7eea0c060b448c3e01f93d1686e5f00799522242ba",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 15,
       "catalogCountSource": "https://open.spotify.com/album/2b4JQKXl0gwf3bnAfhZwLA"
@@ -6206,7 +6253,16 @@
         "source": "https://www.universal-music.co.jp/girlsgeneration/products/upch-20250/",
         "w": 500,
         "h": 500,
-        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。",
+        "sha256": "04e0e79103201914373fc513b7c29a0715ce7be2ef0ae8b77d4a2a3d370199a8",
+        "pixelSha256": "a691238192248f70239c83466599f7029d0c5ed93573b2abf2532f2fa3bdfece",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "04e0e79103201914373fc513b7c29a0715ce7be2ef0ae8b77d4a2a3d370199a8",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -6375,14 +6431,23 @@
         "h": 500,
         "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。",
         "sha256": "dd08079eede8119f9e3ffb3736bc46e35230ae6a585f90072572473956c51950",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "dd08079eede8119f9e3ffb3736bc46e35230ae6a585f90072572473956c51950",
           "verdict": "unclear",
           "reason": "现有来源原图实际获取及解码；原生局部明显模糊、低辨识度细节或压缩劣化，严格高清不达标。",
           "checkedAt": "2026-12-29T16:19:25.650495+00:00"
         },
-        "qualityExcluded": true
+        "pixelSha256": "cc4420c95e4af31465c75f9e3a38c933ae8773ed9f43569bfc8367c30f14ee05",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "dd08079eede8119f9e3ffb3736bc46e35230ae6a585f90072572473956c51950",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {

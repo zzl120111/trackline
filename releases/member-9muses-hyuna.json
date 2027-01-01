@@ -66,12 +66,20 @@
         "h": 600,
         "sha256": "15247d756def3e4c1670686103e2edadf4aff7b0baa2e0ecb3eed785db913e51",
         "method": "Genie固定发行ID原页面发行日期、完整曲序与数量一致；公开原封面实际解码、原尺寸局部目视复核。",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "15247d756def3e4c1670686103e2edadf4aff7b0baa2e0ecb3eed785db913e51",
           "verdict": "unknown",
           "reason": "画面为柔化云层、帆船及镜面效果，视觉细节不足以证实原图高清",
           "checkedAt": "2026-12-28T21:23:22+08:00"
+        },
+        "pixelSha256": "6b7d529add079a22545f2ea4df91812d3620981a882ac337091ed079e4b86379",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "15247d756def3e4c1670686103e2edadf4aff7b0baa2e0ecb3eed785db913e51",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       }
     },

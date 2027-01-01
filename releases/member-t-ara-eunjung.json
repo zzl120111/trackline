@@ -453,12 +453,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/22/87/bb2287c9-4711-f136-231d-469dbda90634/cover_KM0021467_1.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/22/87/bb2287c9-4711-f136-231d-469dbda90634/cover_KM0021467_1.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/good-bye-single/1811677838?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Good Bye - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "1a5568ae5d5d2a7c1c6003316e5fd6814dd6099e1ed7d23d2fefd1a0577b3eb7",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/22/87/bb2287c9-4711-f136-231d-469dbda90634/cover_KM0021467_1.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/22/87/bb2287c9-4711-f136-231d-469dbda90634/cover_KM0021467_1.jpg/100x100bb.jpg",
+          "referenceSha256": "10b808f0e530f3b531305b8fce798da24402dfc87828181ccb222d9a14e1150e",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 3.06,
+          "detailGain": 1.116
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/22/87/bb2287c9-4711-f136-231d-469dbda90634/cover_KM0021467_1.jpg/100x100bb.jpg"
+        ],
+        "sha256": "810cb9efeff67df24094859660f61858577c79b3d86864f65d423771ad8d2933",
+        "pixelSha256": "7ad7b5a9bdebb30035c27de7a2d1029558aeefafb43f2c61a43a5ab2fdbc7ed6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "810cb9efeff67df24094859660f61858577c79b3d86864f65d423771ad8d2933",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -631,12 +657,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/be/f6/26/bef62685-c676-698b-ad90-55fd4fdc1b90/8809640912450.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/be/f6/26/bef62685-c676-698b-ad90-55fd4fdc1b90/8809640912450.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/terius-behind-me-pt-4-original-television-soundtrack/1440720075?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 1600,
+        "h": 1600,
         "title": "Terius Behind Me, Pt. 4 (Original Television Soundtrack) - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sourcePageSha256": "e260893a41ea5cf420907275a3ce368203e5c8769ecdbe2eec9b983e54714365",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/be/f6/26/bef62685-c676-698b-ad90-55fd4fdc1b90/8809640912450.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/be/f6/26/bef62685-c676-698b-ad90-55fd4fdc1b90/8809640912450.jpg/100x100bb.jpg",
+          "referenceSha256": "09bfde84c6a41c46cab76f59e9d748173024488e9bf0ade1c7ac8d775fdf7a88",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.92,
+          "detailGain": 0.871
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/be/f6/26/bef62685-c676-698b-ad90-55fd4fdc1b90/8809640912450.jpg/100x100bb.jpg"
+        ],
+        "sha256": "380e440ce9a01a8d65b45de296beb37e0786575ef0fc46fcd5db6a17732a5c7f",
+        "pixelSha256": "89f52db652adb61b421763bb48c5f8ad55d1ea47176e86a011fbcfc345c5b645",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "380e440ce9a01a8d65b45de296beb37e0786575ef0fc46fcd5db6a17732a5c7f",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -688,12 +740,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/ae/da/9daedab1-93c7-ddee-c47b-7d5554e08328/8809649897741.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/ae/da/9daedab1-93c7-ddee-c47b-7d5554e08328/8809649897741.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/i-hate-you-juliet-original-television-soundtrack-pt/1454632516?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "I Hate You Juliet (Original Television Soundtrack), Pt. 3 - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "8151a9ac057d84277ac713790322b53a1ac52716c79a84ee53f99f633eecb3ca",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/ae/da/9daedab1-93c7-ddee-c47b-7d5554e08328/8809649897741.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/ae/da/9daedab1-93c7-ddee-c47b-7d5554e08328/8809649897741.jpg/100x100bb.jpg",
+          "referenceSha256": "43b4d072ac48f5cce3b86db37881644effb3710268ceb6afa09ab1d7f3a4e2ab",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 6.688,
+          "detailGain": 5.316
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/ae/da/9daedab1-93c7-ddee-c47b-7d5554e08328/8809649897741.jpg/100x100bb.jpg"
+        ],
+        "sha256": "41414396db0f6743ce86911d6d276cd159e8f44f59c41fef3ff2df27f649d2e9",
+        "pixelSha256": "26700473ebad0b46c4f8a1585f347b0ed020e6145671a5fc68204a6eee3c45a9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "41414396db0f6743ce86911d6d276cd159e8f44f59c41fef3ff2df27f649d2e9",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -902,12 +980,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/bd/41/f7bd4156-1ac1-4473-4663-b1912951ff91/8809795776105.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/bd/41/f7bd4156-1ac1-4473-4663-b1912951ff91/8809795776105.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EC%9B%B9%EB%93%9C%EB%9D%BC%EB%A7%88-%EC%B2%AD%EC%B6%98-%EB%A0%88%EC%8B%9C%ED%94%BC-original-television-soundtrack-pt-1-single/1558017604?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "웹드라마 청춘 레시피 (Original Television Soundtrack), Pt. 1 - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "3cf63f0343efe6c25388e2055afdcb30fbf408fd3ae66a2f956ce64a5e7b3d99",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/bd/41/f7bd4156-1ac1-4473-4663-b1912951ff91/8809795776105.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/bd/41/f7bd4156-1ac1-4473-4663-b1912951ff91/8809795776105.jpg/100x100bb.jpg",
+          "referenceSha256": "171500ce81ecddc340ae6e571ba0baf29e210b2136271998194f1cb0eac43911",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.563,
+          "detailGain": 2.753
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/bd/41/f7bd4156-1ac1-4473-4663-b1912951ff91/8809795776105.jpg/100x100bb.jpg"
+        ],
+        "sha256": "56bb2cbbc101d39d83911ef0d6da982433eaa4c0496adef88da4234f5e16baf3",
+        "pixelSha256": "cf13c52015e1fb22f6cf69355679c58f2d4fe94c9387d0f18675988d7ed03321",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "56bb2cbbc101d39d83911ef0d6da982433eaa4c0496adef88da4234f5e16baf3",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {

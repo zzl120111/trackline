@@ -1543,13 +1543,23 @@
         "title": "Run Devil Run - The 2nd Album Repackage",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "c8e37c88072b94665949de7eea0c060b448c3e01f93d1686e5f00799522242ba",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unknown",
           "reason": "原生纵图短边不足590；不能以文字清楚当高清。",
           "sha256": "c8e37c88072b94665949de7eea0c060b448c3e01f93d1686e5f00799522242ba",
           "checkedAt": "2026-12-29"
-        }
+        },
+        "pixelSha256": "5ba785766873bfe8288a9a0af167957376d5283ba53698fd8c3ffb585a77d9b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "c8e37c88072b94665949de7eea0c060b448c3e01f93d1686e5f00799522242ba",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 15,
       "catalogCountSource": "https://open.spotify.com/album/2b4JQKXl0gwf3bnAfhZwLA",

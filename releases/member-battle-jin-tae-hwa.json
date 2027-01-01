@@ -30,7 +30,51 @@
         }
       ],
       "editionNote": "Bugs同一版次实际收录曲数、日期和原曲序；专辑发行方说明歌手与既存团体成员为同一人。",
-      "routeId": "e16b6973be2f9d82fd0ea"
+      "routeId": "e16b6973be2f9d82fd0ea",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5HgoCGfsjrShjCwsU2PAHY",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734df21a8609eff0a804c739bf",
+        "title": "타락천사",
+        "editionSource": "https://music.bugs.co.kr/album/201095",
+        "sourceAlbumId": "5HgoCGfsjrShjCwsU2PAHY",
+        "sourcePageSha256": "4de256db599fa18ea03506bdcab325d3e3c7e347030bb93adac9165087065f38",
+        "editionAssociation": {
+          "actualSpotifyDate": "2009-10-06",
+          "artist": [
+            "진태화"
+          ],
+          "exactMotherOrderedTracks": [
+            "With U...",
+            "타락천사 (feat. Jed)"
+          ],
+          "spotifyOrderedTracks": [
+            {
+              "name": "With U…",
+              "id": "spotify:track:5EATQu5uGNaqerqbkb4mCm"
+            },
+            {
+              "name": "타락천사",
+              "id": "spotify:track:33n0SuxHz0LqglmlfC6eEJ"
+            }
+          ],
+          "method": "官方完整发行日、艺人、完整曲数和曲序与既有母版相符；部分参与曲目逐项匹配，不扩大曲目层级。"
+        },
+        "note": "仅保留平台展示原始封面链接，真实图像逐项解码和人工检查。",
+        "w": 640,
+        "h": 640,
+        "sha256": "efecce0afa8220fb84158c83887cc0dd7fddf571ef2a02cae7cf3bb7520e10a5",
+        "pixelSha256": "f664598277251d17272341b47c05c7376085b43988a042394f6b607e6c24f4ba",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "efecce0afa8220fb84158c83887cc0dd7fddf571ef2a02cae7cf3bb7520e10a5",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
+      }
     },
     {
       "title": "뮤지컬 '드라큘라(Dracula)' OST [10TH ANNIVERSARY CAST RECORDING]",

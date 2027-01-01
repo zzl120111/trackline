@@ -23,7 +23,44 @@
         }
       ],
       "editionNote": "平台明确曲目总数、曲序与录音版本。",
-      "routeId": "e45626afcc52531900280"
+      "routeId": "e45626afcc52531900280",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4wcSC1wN7LDG2vPFeYp5yG",
+        "url": "https://i.scdn.co/image/ab67616d0000b273926b46599544973c129d18f7",
+        "title": "24hrs",
+        "editionSource": "https://music.bugs.co.kr/album/20232282",
+        "sourceAlbumId": "4wcSC1wN7LDG2vPFeYp5yG",
+        "sourcePageSha256": "0dbbe92d8e811dd2c4a86f6f2dcfd0c5da992af14c0d202aa4747585eee1a019",
+        "editionAssociation": {
+          "actualSpotifyDate": "2019-02-26",
+          "artist": [
+            "Sangmin"
+          ],
+          "exactMotherOrderedTracks": [
+            "24hrs"
+          ],
+          "spotifyOrderedTracks": [
+            {
+              "name": "24hrs",
+              "id": "spotify:track:3dsuiYNfCiJmQdANHrhIOm"
+            }
+          ],
+          "method": "官方完整发行日、艺人、完整曲数和曲序与既有母版相符；部分参与曲目逐项匹配，不扩大曲目层级。"
+        },
+        "note": "仅保留平台展示原始封面链接，真实图像逐项解码和人工检查。",
+        "w": 640,
+        "h": 640,
+        "sha256": "9806cd19f9cf377f4eaabbce8d4b1c3ac6dc8110d3ecf8616c2f29e245be7333",
+        "pixelSha256": "9aff5e778eb2de27955da64a2c7fcb187788d43cb1a88ff21f6dec84271e4e97",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "9806cd19f9cf377f4eaabbce8d4b1c3ac6dc8110d3ecf8616c2f29e245be7333",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "Karma",

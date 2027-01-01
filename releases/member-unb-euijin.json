@@ -132,7 +132,16 @@
         "w": 600,
         "h": 600,
         "title": "SUMMER ILLUSION - Thinkin ‘Bout You - Single",
-        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。"
+        "note": "明确同一发行ID、标题、署名、日期及曲数；真实封面600档实际解码；仅保留平台展示来源链接。",
+        "sha256": "5a0ada0e4b6dd8d294637bdcb312d3f6024840b2d7d12726adff9b4370d1ea7d",
+        "pixelSha256": "5c29ad8726546bcd3de491d4534868c1be70fbe571100e21f21681028266ab26",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "5a0ada0e4b6dd8d294637bdcb312d3f6024840b2d7d12726adff9b4370d1ea7d",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -197,12 +206,38 @@
       "routeId": "e09dc54ef7e0ff1cdb036",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/33/64/d7336475-5711-da99-bf78-f7a45a2cec8e/8809833868557.png/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/33/64/d7336475-5711-da99-bf78-f7a45a2cec8e/8809833868557.png/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/breath-in-single/1828406595?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Breath In - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "a3cfc1aeea89fa266cb72b6a68a898fcfd677c3991b3753492f13148e2cb3fc4",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/33/64/d7336475-5711-da99-bf78-f7a45a2cec8e/8809833868557.png/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/33/64/d7336475-5711-da99-bf78-f7a45a2cec8e/8809833868557.png/100x100bb.jpg",
+          "referenceSha256": "8ef32d4225c446aa1ac0aa8274585eb3e7783da9b86e0ba7ae98f06b2f6fcfc9",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.942,
+          "detailGain": 1.246
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/33/64/d7336475-5711-da99-bf78-f7a45a2cec8e/8809833868557.png/100x100bb.jpg"
+        ],
+        "sha256": "fb0b87662df424de2a84538df115c1f169ba8d28191b9ee94934839c2cf9620f",
+        "pixelSha256": "3081c9fd8780b7de6b6adca4f4dd02e1db50efb6a9e9cf1f663b39acf2a2f0f5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "fb0b87662df424de2a84538df115c1f169ba8d28191b9ee94934839c2cf9620f",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -256,12 +291,38 @@
       "routeId": "ea3caa3cb76e395e1ffd4",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/db/cd/a3dbcd04-5467-2b42-8b0d-6b9c5bd6c1ba/191953390178.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/db/cd/a3dbcd04-5467-2b42-8b0d-6b9c5bd6c1ba/191953390178.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/silhouette-single/1769598704?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 1600,
+        "h": 1600,
         "title": "SILHOUETTE - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sourcePageSha256": "650943e018d7969d9db95fdf562e0c1fc460fdc2766eb2af70bd4f88e117aa47",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/db/cd/a3dbcd04-5467-2b42-8b0d-6b9c5bd6c1ba/191953390178.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/db/cd/a3dbcd04-5467-2b42-8b0d-6b9c5bd6c1ba/191953390178.jpg/100x100bb.jpg",
+          "referenceSha256": "765e9df78585b48feb22690096c4c2e1b55183dee0b0c919c412c7360e7c30d3",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.785,
+          "detailGain": 6.751
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/db/cd/a3dbcd04-5467-2b42-8b0d-6b9c5bd6c1ba/191953390178.jpg/100x100bb.jpg"
+        ],
+        "sha256": "3a83195a0af0f64e601010464e22683f29f9d236567b21aa9db1f870750149a4",
+        "pixelSha256": "b7d22ba15901b4e377defdd5f988786f0bce357b7fc9e15d475ffb59f1ce67a9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "3a83195a0af0f64e601010464e22683f29f9d236567b21aa9db1f870750149a4",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     }
   ],

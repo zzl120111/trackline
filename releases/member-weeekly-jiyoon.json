@@ -24,11 +24,37 @@
       "routeId": "ec547ec6be115f4c8cb26",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/42/81/f64281f0-0aaf-6c5a-90f4-991abd41e8a9/8800250623774_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/42/81/f64281f0-0aaf-6c5a-90f4-991abd41e8a9/8800250623774_cover.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/1739757228",
-        "w": 100,
-        "h": 100,
-        "title": "Yellow Light (feat. YANGJEONGMAN)"
+        "w": 1600,
+        "h": 1600,
+        "title": "Yellow Light (feat. YANGJEONGMAN)",
+        "sourcePageSha256": "5f8095816d9f4be024d0146b6c4419ca8edc087089fd9b59ff749a5fe40cbbff",
+        "nativeArtworkSize": {
+          "width": 4096,
+          "height": 4096
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/42/81/f64281f0-0aaf-6c5a-90f4-991abd41e8a9/8800250623774_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/42/81/f64281f0-0aaf-6c5a-90f4-991abd41e8a9/8800250623774_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "4cfd817feb37685418e8a116a077a66de860a1861ba9bc16cb69ce917a1f7b7b",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 8.333,
+          "detailGain": 2.262
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/42/81/f64281f0-0aaf-6c5a-90f4-991abd41e8a9/8800250623774_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "5443ab2fdce8309a6b5dfa3f6b14305f0b1654bc433ac7cca4d48f3708bfe59d",
+        "pixelSha256": "4b116025fdb9ac5f036a4b2197e643f971649ff91a586cf13bdde5087242fce7",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "5443ab2fdce8309a6b5dfa3f6b14305f0b1654bc433ac7cca4d48f3708bfe59d",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1739757228"
@@ -55,11 +81,39 @@
       "routeId": "e12c9e2a9d69fd901f28e",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/04/ee/5104ee0b-7c77-a851-d23a-b974f6427cf9/8800276477597_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/04/ee/5104ee0b-7c77-a851-d23a-b974f6427cf9/8800276477597_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1767741022",
-        "w": 100,
-        "h": 100,
-        "title": "Madagascar"
+        "w": 600,
+        "h": 600,
+        "title": "Madagascar",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "f002f7b9d76cccd54b16cec839b43f71b923def1c67b83593db4899ad5986930",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/04/ee/5104ee0b-7c77-a851-d23a-b974f6427cf9/8800276477597_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/04/ee/5104ee0b-7c77-a851-d23a-b974f6427cf9/8800276477597_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "45a08713fc22248b8aa558cb5b4e4e4bc239dae098c663ee00f7718ee74b56eb",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.607,
+          "detailGain": 3.034
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/04/ee/5104ee0b-7c77-a851-d23a-b974f6427cf9/8800276477597_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "8fa60870093137899b6f29b548bafa5ac306320fa9cadcb15a958ca651f8b082",
+        "pixelSha256": "63a3710669f5b8db279199f4835fa6e6c903bfa33aa6578ba78e17870798162e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "8fa60870093137899b6f29b548bafa5ac306320fa9cadcb15a958ca651f8b082",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1767741022"
@@ -91,11 +145,37 @@
       "routeId": "e05a040ab88f8a519ae84",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/eb/03/b7eb0375-24c3-0b34-1374-5ca0e7d4a5db/8800306816815_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/eb/03/b7eb0375-24c3-0b34-1374-5ca0e7d4a5db/8800306816815_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/1808820251",
-        "w": 100,
-        "h": 100,
-        "title": "Yellow Light (Ray Remix)"
+        "w": 599,
+        "h": 600,
+        "title": "Yellow Light (Ray Remix)",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3003
+        },
+        "sourcePageSha256": "e454901721fd68d53adb3dd8d4e93166c9871a26e14c0b62f130603bc0e01e62",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/eb/03/b7eb0375-24c3-0b34-1374-5ca0e7d4a5db/8800306816815_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/eb/03/b7eb0375-24c3-0b34-1374-5ca0e7d4a5db/8800306816815_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "626bb15b0a2d090ecfc5e348747a9ea399344c16b4b53d61b0d9678d59fb8a75",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.905,
+          "detailGain": 4.27
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/eb/03/b7eb0375-24c3-0b34-1374-5ca0e7d4a5db/8800306816815_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "7a89db14e23fc3c5213e133a1ecf7e078267c54fc5b0436ce2e4e859f1ee8464",
+        "pixelSha256": "6c522c006fcd865f95dda15b56d6c6c36a50f2814e2b2cfd44d091bd4520d3d0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7a89db14e23fc3c5213e133a1ecf7e078267c54fc5b0436ce2e4e859f1ee8464",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1808820251"
@@ -122,11 +202,37 @@
       "routeId": "eb37a71702e551c58227c",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/02/97/7302970e-3884-88d2-0a2c-05c4d5285495/8800306819878_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/02/97/7302970e-3884-88d2-0a2c-05c4d5285495/8800306819878_cover.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/1815437178",
-        "w": 100,
-        "h": 100,
-        "title": "Did you love me?"
+        "w": 1600,
+        "h": 1600,
+        "title": "Did you love me?",
+        "sourcePageSha256": "ff7144560d4456af8856ad1dc6381ded9f8d2105f4c11d818c7efbafdde4826a",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/02/97/7302970e-3884-88d2-0a2c-05c4d5285495/8800306819878_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/02/97/7302970e-3884-88d2-0a2c-05c4d5285495/8800306819878_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "277d4156122b18631bffc7e26b941f355fe809689ab5f2ab984576fcf778ab84",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.819,
+          "detailGain": 2.552
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/02/97/7302970e-3884-88d2-0a2c-05c4d5285495/8800306819878_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "6d2d6172a7807807f790290281b0283593eb4c530f223663aaea99779fde40ae",
+        "pixelSha256": "c8d0c4902933e26b13b406437d739804dc355bef7367ea39c41ee83a77e6a5dd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "6d2d6172a7807807f790290281b0283593eb4c530f223663aaea99779fde40ae",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1815437178"
@@ -153,11 +259,37 @@
       "routeId": "edffbad63a3eaf07876ec",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/29/c7/7a29c753-199c-1a2d-b053-6096697b14d5/191953523569.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/29/c7/7a29c753-199c-1a2d-b053-6096697b14d5/191953523569.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/1883016127",
-        "w": 100,
-        "h": 100,
-        "title": "Livin' in SEOUL!"
+        "w": 1600,
+        "h": 1600,
+        "title": "Livin' in SEOUL!",
+        "sourcePageSha256": "ea99d51f7438af905221c17735d4f35778e61c4f4090079e82963a838800a011",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/29/c7/7a29c753-199c-1a2d-b053-6096697b14d5/191953523569.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/29/c7/7a29c753-199c-1a2d-b053-6096697b14d5/191953523569.jpg/100x100bb.jpg",
+          "referenceSha256": "77b62a1a8353eb8be30d29e6ecaf5be4aed27d81c45a79f86d03786c1efe6f44",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.8,
+          "detailGain": 7.95
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/29/c7/7a29c753-199c-1a2d-b053-6096697b14d5/191953523569.jpg/100x100bb.jpg"
+        ],
+        "sha256": "28b93cc918762e0438edb32c9956ab5e3946ed825c369215669ea4623a421728",
+        "pixelSha256": "2eb31df8cf4d3df6be8a9b069e7c4b959dd949381f7858f9096937ce3a326655",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "28b93cc918762e0438edb32c9956ab5e3946ed825c369215669ea4623a421728",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1883016127"
@@ -203,11 +335,37 @@
       "routeId": "e03a567a5e35432888fee",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/d0/85/3fd085c3-7609-4633-b446-538b3f40a8a4/8800366558601.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/d0/85/3fd085c3-7609-4633-b446-538b3f40a8a4/8800366558601.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/1890364928",
-        "w": 100,
-        "h": 100,
-        "title": "사랑해 악마 X 신지윤 (Original Webtoon Soundtrack)"
+        "w": 1600,
+        "h": 1600,
+        "title": "사랑해 악마 X 신지윤 (Original Webtoon Soundtrack)",
+        "sourcePageSha256": "3ab0a89d72c8f74732a11a9b658f9f3873c07d520100240d7d81ff93c9f81c1b",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/d0/85/3fd085c3-7609-4633-b446-538b3f40a8a4/8800366558601.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/d0/85/3fd085c3-7609-4633-b446-538b3f40a8a4/8800366558601.jpg/100x100bb.jpg",
+          "referenceSha256": "f7bd8105052de8ccd86db2dec8737bccd95bf30d951b16b962c5aecb07e8251d",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 7.837,
+          "detailGain": 3.38
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/d0/85/3fd085c3-7609-4633-b446-538b3f40a8a4/8800366558601.jpg/100x100bb.jpg"
+        ],
+        "sha256": "765c82f07b75062a3d3b3efd875622e306d549dd3a5de9a994bc33eb3ca839b4",
+        "pixelSha256": "cc3ac095ab665f095420f7b00a64ab42b863e8018efc19ec108fe3715dd132b8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "765c82f07b75062a3d3b3efd875622e306d549dd3a5de9a994bc33eb3ca839b4",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://itunes.apple.com/lookup?country=US&id=1890364928"

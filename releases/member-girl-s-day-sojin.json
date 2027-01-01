@@ -117,7 +117,58 @@
       "catalogCount": 1,
       "catalogCountSource": "https://music.bugs.co.kr/album/466978",
       "editionNote": "联合署名：Bugs曲目页明确소진 (Sojin), 도끼(Dok2)，原发行说明为舒缓R&B。",
-      "routeId": "e7c0e138ff52d2d910609"
+      "routeId": "e7c0e138ff52d2d910609",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/finale-single/946789535?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/22/7c/14227c09-b260-a819-fd48-c763f149578e/2.jpg/600x600bb.jpg",
+        "title": "Finale - Single",
+        "editionSource": "https://music.bugs.co.kr/album/466978",
+        "sourceAlbumId": "946789535",
+        "sourcePageSha256": "401e813b5b9c955c165185c514f5b99e844ff2bf73dd0298e24571dddeebccc2",
+        "editionAssociation": {
+          "method": "iTunes官方同日发行、艺人、完整曲数与逐项双语曲名及版本比对一致；4和18等曲数/身份冲突排除。",
+          "actualAppleDate": "2014-12-01T08:00:00Z",
+          "actualAppleTracks": [
+            {
+              "trackId": 946789597,
+              "trackName": "Finale",
+              "artistName": "So Jin & DOK2",
+              "discNumber": 1,
+              "trackNumber": 1,
+              "collectionId": 946789535,
+              "trackViewUrl": "https://music.apple.com/us/album/finale/946789535?i=946789597&uo=4"
+            }
+          ],
+          "originalBugsTracks": [
+            "Finale"
+          ],
+          "lookupUrl": "https://itunes.apple.com/lookup?id=946789535&entity=song&country=us&limit=200"
+        },
+        "note": "保留准确官方发行及图片链接，实际原图和小图对照，不复制版权封面。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/22/7c/14227c09-b260-a819-fd48-c763f149578e/2.jpg/100x100bb.jpg",
+          "referenceSha256": "f7058f4787abdb3224ee67f361ba8f9e6039b32a9cf2d2c233a43d5f16773c28",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 8.617,
+          "detailGain": 7.674
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/22/7c/14227c09-b260-a819-fd48-c763f149578e/2.jpg/100x100bb.jpg"
+        ],
+        "w": 600,
+        "h": 600,
+        "sha256": "4b06ca88abc08d7d1c5e3829cbffed4a6a12ffef8578a6f39e12c7f6fbf0c263",
+        "pixelSha256": "e8c4aac9da5d12a907ef96d83c3ccec9109c2e8fec0b9de0dcf69b2c3f2c2252",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "4b06ca88abc08d7d1c5e3829cbffed4a6a12ffef8578a6f39e12c7f6fbf0c263",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     },
     {
       "title": "응답하라 1988 (tvN 드라마) OST - Part.8",
@@ -199,15 +250,22 @@
         "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。",
         "sha256": "3b400197f99851a4b600c47a1cb48d26fadd99d3f93cf6fd6fada107e8e63617",
         "pixelSha256": "a790ef44df4f6a01bb863fede0c233a605bd8094e6f0ebbcc30fb8cc0d86e501",
-        "strictHd": false,
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "面部和头发细节软化",
           "sha256": "3b400197f99851a4b600c47a1cb48d26fadd99d3f93cf6fd6fada107e8e63617",
           "checkedAt": "2026-12-29"
         },
-        "qualityExcluded": true
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "3b400197f99851a4b600c47a1cb48d26fadd99d3f93cf6fd6fada107e8e63617",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "fullEditionLink": {
         "artist": "girl-s-day",

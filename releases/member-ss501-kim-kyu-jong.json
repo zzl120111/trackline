@@ -228,12 +228,34 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/96/10/ba9610a0-60c5-47e4-2eac-00108286f279/8809550025219.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/96/10/ba9610a0-60c5-47e4-2eac-00108286f279/8809550025219.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/play-in-nature-pt-1-spring-single/1266551535?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Play in Nature, Pt. 1 - SPRING - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/96/10/ba9610a0-60c5-47e4-2eac-00108286f279/8809550025219.jpg/100x100bb.jpg",
+          "referenceSha256": "be38815bd501ccc702886ca7c717c27a0f062e1809d01e12f1dbe980351dbfb0",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 3.889,
+          "detailGain": 2.034
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/96/10/ba9610a0-60c5-47e4-2eac-00108286f279/8809550025219.jpg/100x100bb.jpg"
+        ],
+        "sha256": "800e357211131cc0b9fd38a54460b764d5ab71626ecd4ae6a738c25a17131cfb",
+        "pixelSha256": "4985e2fb7566b6405a3e5aa8b62d8d4cb071d6b301ef11de18b95d36b2363ccd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "800e357211131cc0b9fd38a54460b764d5ab71626ecd4ae6a738c25a17131cfb",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -294,12 +316,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/66/45/1c66456e-dc02-4886-09f1-0b530372a46d/8809550034518.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/66/45/1c66456e-dc02-4886-09f1-0b530372a46d/8809550034518.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/play-in-nature-pt-2-forest-single/1291221514?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Play in Nature, Pt. 2 FOREST - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "da740a036b8aa56c3cbf40bcecaecc914ce5fc1a468acf9c50ba6566d6e5d89a",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/66/45/1c66456e-dc02-4886-09f1-0b530372a46d/8809550034518.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/66/45/1c66456e-dc02-4886-09f1-0b530372a46d/8809550034518.jpg/100x100bb.jpg",
+          "referenceSha256": "b9688b5c31f48faada2bfeefd412e5e854617a432701d0513ac467f37f5c6563",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.852,
+          "detailGain": 1.342
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/66/45/1c66456e-dc02-4886-09f1-0b530372a46d/8809550034518.jpg/100x100bb.jpg"
+        ],
+        "sha256": "c46eb2d598061dc46968851136f20e6bbaa5a8f25b87c335c781e453c657488c",
+        "pixelSha256": "b5e792eae11824b3a0a62ada01cdb140edf2a1e31aaa9b8ac5b3a3555d486d92",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "c46eb2d598061dc46968851136f20e6bbaa5a8f25b87c335c781e453c657488c",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -360,12 +408,40 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/0e/7c/4d0e7c0a-2a56-827c-7a5f-5098d941b972/234211.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/0e/7c/4d0e7c0a-2a56-827c-7a5f-5098d941b972/234211.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/play-in-nature-pt-3-snow-flake-single/1329905253?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Play in Nature, Pt. 3 SNOW FLAKE - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "43bcb69edb8d016d8684c00f9685b8f92edcb8f49003bcb5b1599d5abec77226",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/0e/7c/4d0e7c0a-2a56-827c-7a5f-5098d941b972/234211.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/0e/7c/4d0e7c0a-2a56-827c-7a5f-5098d941b972/234211.jpg/100x100bb.jpg",
+          "referenceSha256": "f55a3d00cf3a0085a1dbcd4cebc62a454c13648354bf49d504c599cdc3fc0d70",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 2.749,
+          "detailGain": 1.763
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/0e/7c/4d0e7c0a-2a56-827c-7a5f-5098d941b972/234211.jpg/100x100bb.jpg"
+        ],
+        "sha256": "cec4ec6f0e50965ea783c2e25ef7a7ac2873f78578601b63f6447f45cd47f8a7",
+        "pixelSha256": "9b9fb3395f252e6613dc9f70b3dd602dfcc570f9bc075aa88f1f8d073e59e951",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "cec4ec6f0e50965ea783c2e25ef7a7ac2873f78578601b63f6447f45cd47f8a7",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       }
     },
     {
@@ -451,12 +527,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a1/d4/03/a1d40370-05e4-359b-cf0d-398247afb510/Cover_3000.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a1/d4/03/a1d40370-05e4-359b-cf0d-398247afb510/Cover_3000.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/play-in-nature/1374179746?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 1600,
+        "h": 1600,
         "title": "Play in Nature",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sourcePageSha256": "bdbffd8429560d0cd2a91bea5ddc7e5644512486c869287483a9fb502d90a3a0",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a1/d4/03/a1d40370-05e4-359b-cf0d-398247afb510/Cover_3000.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a1/d4/03/a1d40370-05e4-359b-cf0d-398247afb510/Cover_3000.jpg/100x100bb.jpg",
+          "referenceSha256": "85166b93def15f050426a0e3fdb2baa0442649b1cd1bea77f68c659081de15f3",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.055,
+          "detailGain": 3.491
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a1/d4/03/a1d40370-05e4-359b-cf0d-398247afb510/Cover_3000.jpg/100x100bb.jpg"
+        ],
+        "sha256": "c078f4df1c65851d0df4bac98b147ebd208e047bcd156a07a25878fedd68f4ff",
+        "pixelSha256": "8c5ddadcdbcb602a575539984818177de07f89bae1bf57a32e61900c12fed353",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "c078f4df1c65851d0df4bac98b147ebd208e047bcd156a07a25878fedd68f4ff",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -508,12 +610,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/eb/ff/0eebff32-5ea7-651a-6eab-f373f50d059a/8809661189138_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/eb/ff/0eebff32-5ea7-651a-6eab-f373f50d059a/8809661189138_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/just-love-song-single/1650174008?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Just Love Song - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "a85d02136996e82d10dbddb3dd80ddc484c4c5e984d36a927b8fc8d732dc3923",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/eb/ff/0eebff32-5ea7-651a-6eab-f373f50d059a/8809661189138_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/eb/ff/0eebff32-5ea7-651a-6eab-f373f50d059a/8809661189138_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "2da1167cb9dfc2a079b8fc1e36303272ca53c432a4afa03cad3ee8e78774f3d1",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 2.341,
+          "detailGain": 3.956
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/eb/ff/0eebff32-5ea7-651a-6eab-f373f50d059a/8809661189138_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "48ccf0fe12cc9b47d4efa2ada335fc5e585bbfd037842c0955b8f392e54e3771",
+        "pixelSha256": "89fb0ca2af38f13661c4976d3a25ffd0a778ded1ed716dd9c74550cec02b0bd4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "48ccf0fe12cc9b47d4efa2ada335fc5e585bbfd037842c0955b8f392e54e3771",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -565,12 +693,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a5/4f/fa/a54ffac6-75f9-8d65-3ff8-eaa7e5ffc05d/8809717521066_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a5/4f/fa/a54ffac6-75f9-8d65-3ff8-eaa7e5ffc05d/8809717521066_cover.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/autumn-night-single/1651625245?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 1600,
+        "h": 1600,
         "title": "Autumn Night - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sourcePageSha256": "524a964fb1c04898075305786ba729159fa182bdf282bb8a2c76c30caf58cd11",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a5/4f/fa/a54ffac6-75f9-8d65-3ff8-eaa7e5ffc05d/8809717521066_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a5/4f/fa/a54ffac6-75f9-8d65-3ff8-eaa7e5ffc05d/8809717521066_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "650376895486f1e42f78b0747052aa0da50a7406054f4b61d4b8479a70554ca1",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.569,
+          "detailGain": 1.747
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a5/4f/fa/a54ffac6-75f9-8d65-3ff8-eaa7e5ffc05d/8809717521066_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "ae5f9325fb8e371ec003215fedce3417eae5c84ea175ca97132cc8081eb31688",
+        "pixelSha256": "8f285bbc28396e971381ed0b5fe90a59c658a3626cf73f12c66024ad7d0eae87",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "ae5f9325fb8e371ec003215fedce3417eae5c84ea175ca97132cc8081eb31688",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1084,12 +1238,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/37/13/ce37130b-a1e7-026b-b55f-76010577d7c5/8809795715616.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/37/13/ce37130b-a1e7-026b-b55f-76010577d7c5/8809795715616.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/break-up-also-love-single/1569320906?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Break Up Also Love? - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "e8d1b60ed2cd33212f3bf4af7bc1a2c6fb7818cc0d07b002421d78dbd2c3f8de",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/37/13/ce37130b-a1e7-026b-b55f-76010577d7c5/8809795715616.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/37/13/ce37130b-a1e7-026b-b55f-76010577d7c5/8809795715616.jpg/100x100bb.jpg",
+          "referenceSha256": "2e42a25c8743e33bb3e832f74032f904fbadd46d754707ed0fe5cd8234baaec1",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.708,
+          "detailGain": 1.309
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/37/13/ce37130b-a1e7-026b-b55f-76010577d7c5/8809795715616.jpg/100x100bb.jpg"
+        ],
+        "sha256": "b1f2217bde67e67193b8c839d274ac493ccb02315ecd76095d055fd34aa211be",
+        "pixelSha256": "75dfcdc7ac29b4c5bb2f1b37a325028268fd614e62ac57bc4122599cec4ed754",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "b1f2217bde67e67193b8c839d274ac493ccb02315ecd76095d055fd34aa211be",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1218,12 +1398,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/f8/6e/1cf86e0d-2fc4-e226-4a81-c9e3b01b5826/8809838632986.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/f8/6e/1cf86e0d-2fc4-e226-4a81-c9e3b01b5826/8809838632986.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/go-to-space-single/1596875174?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Go to Space - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "ba332e139bb45b2ecea57644cf9c00cb36275fd38ca966ec068b099a19e67b59",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/f8/6e/1cf86e0d-2fc4-e226-4a81-c9e3b01b5826/8809838632986.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/f8/6e/1cf86e0d-2fc4-e226-4a81-c9e3b01b5826/8809838632986.jpg/100x100bb.jpg",
+          "referenceSha256": "c28eaf075d8d39380c9ac1aad764a8ba50df4b423fad46a40a3374aef09c6cf5",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 2.919,
+          "detailGain": 2.064
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/f8/6e/1cf86e0d-2fc4-e226-4a81-c9e3b01b5826/8809838632986.jpg/100x100bb.jpg"
+        ],
+        "sha256": "2871463c45c52a8f0e4943691a58229fe7da03aec46cc7b13b934f6715ca3d6e",
+        "pixelSha256": "b5635ce978eeb9f126237be11714d779730be4c60cce8c93c6eb5cb1f98d4d5a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "2871463c45c52a8f0e4943691a58229fe7da03aec46cc7b13b934f6715ca3d6e",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1275,12 +1481,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/9a/b9/5c9ab9cf-739c-e305-4e01-1b75924848d2/8809838637189.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/9a/b9/5c9ab9cf-739c-e305-4e01-1b75924848d2/8809838637189.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/now-i-single/1605696896?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Now I - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "8d001cc2b142480933637dc41ce44665ce89865d1944153e97e04fdffb99d4c8",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/9a/b9/5c9ab9cf-739c-e305-4e01-1b75924848d2/8809838637189.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/9a/b9/5c9ab9cf-739c-e305-4e01-1b75924848d2/8809838637189.jpg/100x100bb.jpg",
+          "referenceSha256": "9fd6ca38976b527fe448b06f36e7bc55845324b83daf76f4c72a82c526642794",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 3.876,
+          "detailGain": 3.821
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/9a/b9/5c9ab9cf-739c-e305-4e01-1b75924848d2/8809838637189.jpg/100x100bb.jpg"
+        ],
+        "sha256": "a4de923864672a7ff8804cc1c73275ead8e8583d33403e59b1a82e972f11fe85",
+        "pixelSha256": "c84cb840e70d68a7a7c139dacad2d6e127d70a6f40bfb5da59c10d6628c49a6d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "a4de923864672a7ff8804cc1c73275ead8e8583d33403e59b1a82e972f11fe85",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1332,12 +1564,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8c/2a/33/8c2a3364-c47d-ae5d-9986-69c03555f924/dj.mmnceqkx.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8c/2a/33/8c2a3364-c47d-ae5d-9986-69c03555f924/dj.mmnceqkx.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/type-delete-single/1621255089?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Type & Delete - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "8e0cf117f51b5c9124ed7881cd14fc139cf1db32c702e99b20a03367bfcb6975",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8c/2a/33/8c2a3364-c47d-ae5d-9986-69c03555f924/dj.mmnceqkx.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8c/2a/33/8c2a3364-c47d-ae5d-9986-69c03555f924/dj.mmnceqkx.jpg/100x100bb.jpg",
+          "referenceSha256": "0390b7538a85d2f0f687bda3a2ac4cf830f47b38b911de613eb6f561a510b41e",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 9.016,
+          "detailGain": 1.415
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8c/2a/33/8c2a3364-c47d-ae5d-9986-69c03555f924/dj.mmnceqkx.jpg/100x100bb.jpg"
+        ],
+        "sha256": "f183e23c11216ac7f827b1df80c564c91c3199826b1b31ae65205dfba12a7cfa",
+        "pixelSha256": "ef9896c662dc0b8ae4b8f42c1ec619f17210dd22a4b23fc9a8171b5cc0a1cf1f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "f183e23c11216ac7f827b1df80c564c91c3199826b1b31ae65205dfba12a7cfa",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1369,12 +1627,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1a/1c/66/1a1c6641-f772-7511-d9ce-9ce071e33338/191953172460.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1a/1c/66/1a1c6641-f772-7511-d9ce-9ce071e33338/191953172460.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/afterimage-project-pt-1-oasis-single/1623781923?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Afterimage Project Pt.1 'Oasis' - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "573088463e2a8a6c1e2fd63a2fa37e8df3fd6979eae9b5e0f4c00b16efa78422",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1a/1c/66/1a1c6641-f772-7511-d9ce-9ce071e33338/191953172460.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1a/1c/66/1a1c6641-f772-7511-d9ce-9ce071e33338/191953172460.jpg/100x100bb.jpg",
+          "referenceSha256": "75e85e755854b9ec197c800d849b9a42c7a6dcc3f69e96d9a79eeff997fd13a8",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 2.709,
+          "detailGain": 3.963
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1a/1c/66/1a1c6641-f772-7511-d9ce-9ce071e33338/191953172460.jpg/100x100bb.jpg"
+        ],
+        "sha256": "fe8da7ecdef95e29ae28952ad31bfe2f160b659659ada459ba4338f1211a9868",
+        "pixelSha256": "2d795e75107dc35941c3a86945a02ae06b68f41275a833235d907d456791c718",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "fe8da7ecdef95e29ae28952ad31bfe2f160b659659ada459ba4338f1211a9868",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1642,12 +1926,38 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/44/57/cc4457eb-f65b-55b2-1908-b8bc5c68b569/8800431002701_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/44/57/cc4457eb-f65b-55b2-1908-b8bc5c68b569/8800431002701_cover.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/%EB%84%88%EB%A5%BC-%EA%B0%80%EB%93%9D-%EB%8B%B4%EC%9D%80-%EB%85%B8%EB%9E%98-single/6839435508?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 1600,
+        "h": 1600,
         "title": "너를 가득 담은 노래 - Single",
-        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。"
+        "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
+        "sourcePageSha256": "7f3ab4e72cd1b615939339342dbcb6c3937c7490c8c3cd0001a6272b409f463a",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/44/57/cc4457eb-f65b-55b2-1908-b8bc5c68b569/8800431002701_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/44/57/cc4457eb-f65b-55b2-1908-b8bc5c68b569/8800431002701_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "175fadd7675ed82c7fa117e06d1c76d4ed6c2c22a41e82f8beb350f20c383211",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 6.171,
+          "detailGain": 1.972
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/44/57/cc4457eb-f65b-55b2-1908-b8bc5c68b569/8800431002701_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "5aaccc3cd5dc6de530e11eecfd9b968a96256aaa52a1d907e1c62c423a28875d",
+        "pixelSha256": "b1e5facde6c3cad3ffbbdf14a9dcb888a5cb53ad971fc269c10a07eb7848c6e3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "5aaccc3cd5dc6de530e11eecfd9b968a96256aaa52a1d907e1c62c423a28875d",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -1791,13 +2101,23 @@
         "title": "SS501 Collection",
         "note": "精确Spotify发行ID、公开页年份及母版曲数一致；原图已解码，优先高清原封面；展示引用，不永久转载。",
         "sha256": "e884da4ed877059abdca64e943aa9c5711bf944866c8df07d33b8a413e4e936d",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "照片低光源像偏软且有明显颗粒，面部细节不足。",
           "sha256": "e884da4ed877059abdca64e943aa9c5711bf944866c8df07d33b8a413e4e936d",
           "checkedAt": "2026-12-29"
-        }
+        },
+        "pixelSha256": "7bc473788c6d101141006da07f1799a81949d1de9defe47ff9c2b5668224c97d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "e884da4ed877059abdca64e943aa9c5711bf944866c8df07d33b8a413e4e936d",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 3,
       "catalogCountSource": "https://open.spotify.com/album/2tQzhjCn57QSOnjE2ufegl",

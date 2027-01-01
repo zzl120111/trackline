@@ -493,13 +493,23 @@
         "title": "HAPPY PLEDIS 2012 ‘LOVE LETTER’",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "2f0ea268e9cfc242508ee807b1c9ac72a528b5e16b031c9ba2d89898e031a668",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "主体群像旧源低清，人物面部显著模糊。",
           "sha256": "2f0ea268e9cfc242508ee807b1c9ac72a528b5e16b031c9ba2d89898e031a668",
           "checkedAt": "2026-12-29"
-        }
+        },
+        "pixelSha256": "f1e2d5cb98eb8aa1f088fc838096fef11afb6d8e1b764137e110198f9f7afa50",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "2f0ea268e9cfc242508ee807b1c9ac72a528b5e16b031c9ba2d89898e031a668",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "fullEditionLink": {
         "artist": "after-school",

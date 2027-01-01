@@ -289,11 +289,31 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/11/e1/7611e1f4-296e-5f6c-f37f-0fc153fb4a85/191953369648.jpg/300x300bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/11/e1/7611e1f4-296e-5f6c-f37f-0fc153fb4a85/191953369648.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/my-sea-my-universe-single/1750843696?uo=4",
-        "w": 300,
-        "h": 300,
-        "title": "MY SEA, MY UNIVERSE - Single"
+        "w": 600,
+        "h": 600,
+        "title": "MY SEA, MY UNIVERSE - Single",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/11/e1/7611e1f4-296e-5f6c-f37f-0fc153fb4a85/191953369648.jpg/300x300bb.jpg",
+          "referenceSha256": "39cb5f922815e0cfd4a05a9dd45c74f0017ba8cbc464e3d62034414d54994dcc",
+          "referenceWidth": 300,
+          "referenceHeight": 300,
+          "geometryMAE": 0.365,
+          "detailGain": 1.583
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/11/e1/7611e1f4-296e-5f6c-f37f-0fc153fb4a85/191953369648.jpg/300x300bb.jpg"
+        ],
+        "sha256": "1742ec47e0c95146f1bee0ac2542660e4662b4eea6bdb9e32040cadb2439cff9",
+        "pixelSha256": "2e90b57ca15d3ae53e58410464eec42125f815bece728e7e5775c78c66468949",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "1742ec47e0c95146f1bee0ac2542660e4662b4eea6bdb9e32040cadb2439cff9",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e9166b0205f50ff14be84"
     }

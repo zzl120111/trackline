@@ -86,6 +86,15 @@
           "verdict": "clear",
           "checkedAt": "2026-12-29T18:15:54+08:00",
           "reason": "原尺寸复核。人像眼睫和右上方细字清楚。"
+        },
+        "sha256": "e0b4b7236926612197445e7d8bb3a6eb04901b30ea7cb6aa66ae5c2883e51cfd",
+        "pixelSha256": "2ef44caa7369910250028daed0e4a828623488eff3e811d7db3458211e4764e1",
+        "localImageProof": {
+          "sourceFileAlreadyPresent": true,
+          "localSha256": "e0b4b7236926612197445e7d8bb3a6eb04901b30ea7cb6aa66ae5c2883e51cfd",
+          "sourceSha1": "92eb57b5555b6c5984fda58015065cf50c7c0e09",
+          "reviewedAt": "2027-01-01T01:59:50.391165+08:00",
+          "method": "此前原图目视清晰的完全一致本地原件，实际重新核验SHA和解码原像素，未下载或另存版权图。"
         }
       },
       "routeId": "e3dc434fd89ccf5106ae9",
@@ -172,6 +181,16 @@
           "sha256": "f15b1b40dcde7ecff0baadbb249e59b01f4c9eeb696396a38a6b96654e5b24bb",
           "reason": "原存档解码尺寸实际核验；整体与原像素100%中央裁区观测，设计线条／纹理或人像细节明确、边缘无明显虚放大。",
           "checkedAt": "2026-12-29T05:12:00+08:00"
+        },
+        "sha256": "f15b1b40dcde7ecff0baadbb249e59b01f4c9eeb696396a38a6b96654e5b24bb",
+        "pixelSha256": "962897f07b7658d8e83104ceb579caf9c23d864de36b424ae3bbbbe7dd06243d",
+        "strictHd": true,
+        "localImageProof": {
+          "sourceFileAlreadyPresent": true,
+          "localSha256": "f15b1b40dcde7ecff0baadbb249e59b01f4c9eeb696396a38a6b96654e5b24bb",
+          "sourceSha1": "413590b0fdc50090d42ccdc789cf680ffcbc746b",
+          "reviewedAt": "2027-01-01T01:59:50.391165+08:00",
+          "method": "此前原图目视清晰的完全一致本地原件，实际重新核验SHA和解码原像素，未下载或另存版权图。"
         }
       },
       "previousCover": {
@@ -319,11 +338,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，3 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/27/d4/41/27d441b5-f1ac-9c70-8c7c-1bd25d00b440/888618206539_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/27/d4/41/27d441b5-f1ac-9c70-8c7c-1bd25d00b440/888618206539_cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/spring-single/1680170405",
-        "w": 100,
-        "h": 100,
-        "title": "Spring"
+        "w": 600,
+        "h": 600,
+        "title": "Spring",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "4d0e50efe631a6181901921241d51306065ef867eda96e9716d229c412ba3386",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/27/d4/41/27d441b5-f1ac-9c70-8c7c-1bd25d00b440/888618206539_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/27/d4/41/27d441b5-f1ac-9c70-8c7c-1bd25d00b440/888618206539_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "01f908f2335be819d6dcdc8964b2b21fe457673290c73b4b301ad1f34e81e3b2",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 3.698,
+          "detailGain": 3.926
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/27/d4/41/27d441b5-f1ac-9c70-8c7c-1bd25d00b440/888618206539_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "d916971b517df04b77ac1cc5d2ddd1894390a1fdf1b599f566625357429e990b",
+        "pixelSha256": "2a3b3c5810154aa49cb5ee9f01f5bdfb1253c5cc01a74b13d8ab4b6409482519",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "d916971b517df04b77ac1cc5d2ddd1894390a1fdf1b599f566625357429e990b",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e5f0d743ad146c5cd0523",
       "catalogCount": 3,
@@ -382,11 +427,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，5 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b6/7b/d8/b67bd87d-b3b5-1d30-def5-81609db652be/888618207291_cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b6/7b/d8/b67bd87d-b3b5-1d30-def5-81609db652be/888618207291_cover.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/re-blue-rose-ep/1680159188",
-        "w": 100,
-        "h": 100,
-        "title": "re:BLUE ROSE"
+        "w": 1600,
+        "h": 1600,
+        "title": "re:BLUE ROSE",
+        "sourcePageSha256": "1ef9ece72efe5f60a6184733e598e0bbd002dc5513f7e8773cab7a9b8b3ff973",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b6/7b/d8/b67bd87d-b3b5-1d30-def5-81609db652be/888618207291_cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b6/7b/d8/b67bd87d-b3b5-1d30-def5-81609db652be/888618207291_cover.jpg/100x100bb.jpg",
+          "referenceSha256": "b218bd07146d8299abdae5e3bb9f4dcd6eefa4c4b917389a331613b28d94b372",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.227,
+          "detailGain": 2.857
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b6/7b/d8/b67bd87d-b3b5-1d30-def5-81609db652be/888618207291_cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "1ec869f0d21972b29fbd7a27edc577e442c22a5c8beee5a6af91ed3dfb4b7e86",
+        "pixelSha256": "4bd0a5981f204a08a09b4ae6ba095c72d6ec63015f201c5cef168aaa6aa03e93",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "1ec869f0d21972b29fbd7a27edc577e442c22a5c8beee5a6af91ed3dfb4b7e86",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e0f1bcd6402e19413752c",
       "catalogCount": 5,
@@ -432,11 +503,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，2 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5c/3f/39/5c3f3927-5ee0-f1f7-fa0e-bada36c8785c/3000.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5c/3f/39/5c3f3927-5ee0-f1f7-fa0e-bada36c8785c/3000.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%ED%8D%BC%ED%93%B8-original-soundtrack-pt-8-single/1552918063",
-        "w": 100,
-        "h": 100,
-        "title": "퍼퓸 (Original Soundtrack), Pt. 8"
+        "w": 600,
+        "h": 600,
+        "title": "퍼퓸 (Original Soundtrack), Pt. 8",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "1211445fdfa0c316838af694ccc28909d54db96cc19bae29f0e0b10e2145e67e",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5c/3f/39/5c3f3927-5ee0-f1f7-fa0e-bada36c8785c/3000.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5c/3f/39/5c3f3927-5ee0-f1f7-fa0e-bada36c8785c/3000.jpg/100x100bb.jpg",
+          "referenceSha256": "56edbedc2f8c083cf3540d650ae1e0b26eb3f26faff1a50c29b23114d91212b4",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.307,
+          "detailGain": 3.068
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5c/3f/39/5c3f3927-5ee0-f1f7-fa0e-bada36c8785c/3000.jpg/100x100bb.jpg"
+        ],
+        "sha256": "29b070cf03b91be1c895a35174505e6248f2a978844208c70f1d2b8c51e1afd0",
+        "pixelSha256": "91d5951ec8cd83d9acf740b8048dc6612ee4eb659ff94393a3a2644487c2ed3d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "29b070cf03b91be1c895a35174505e6248f2a978844208c70f1d2b8c51e1afd0",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "ed8f66aea4b35fbb08d86",
       "catalogCount": 2,
@@ -513,11 +610,33 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，1 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ed/b4/f8/edb4f832-8daa-bf82-24bf-55f60c23c1ef/191953254975.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ed/b4/f8/edb4f832-8daa-bf82-24bf-55f60c23c1ef/191953254975.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/red-light-single/1663738750",
-        "w": 100,
-        "h": 100,
-        "title": "RED LIGHT"
+        "w": 600,
+        "h": 600,
+        "title": "RED LIGHT",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ed/b4/f8/edb4f832-8daa-bf82-24bf-55f60c23c1ef/191953254975.jpg/100x100bb.jpg",
+          "referenceSha256": "ef75e23132e82eea7daf91ac78f482d918ee0e29022a9084cbf9aa73645f23d0",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.5,
+          "detailGain": 1.101
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ed/b4/f8/edb4f832-8daa-bf82-24bf-55f60c23c1ef/191953254975.jpg/100x100bb.jpg"
+        ],
+        "sha256": "0be14714ea64d2ccb0f7222d7261c1e8b19fa4e5c1156c2e20d1e384d0a610d2",
+        "pixelSha256": "deb3c6303afc5532b84844e079d8e77390acffa021c28a3103958bd5cb5cfc29",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "0be14714ea64d2ccb0f7222d7261c1e8b19fa4e5c1156c2e20d1e384d0a610d2",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e52ce57059b578b3af7e2",
       "catalogCount": 1,
@@ -575,11 +694,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/d9/11/85d911ed-7a85-3bbe-af13-c86cc7af519b/888272077780_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/d9/11/85d911ed-7a85-3bbe-af13-c86cc7af519b/888272077780_Cover.jpg/1400x1400bb.jpg",
         "source": "https://music.apple.com/us/album/do-re-mi-fa-sol-feat-changmo-single/1619307945",
-        "w": 100,
-        "h": 100,
-        "title": "Do Re Mi Fa Sol (feat. CHANGMO)"
+        "w": 1400,
+        "h": 1400,
+        "title": "Do Re Mi Fa Sol (feat. CHANGMO)",
+        "sourcePageSha256": "f22d511777f8f25d31866ceb1af6b88059aba7ddc53cc13bc4d41dae7361961c",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/d9/11/85d911ed-7a85-3bbe-af13-c86cc7af519b/888272077780_Cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/d9/11/85d911ed-7a85-3bbe-af13-c86cc7af519b/888272077780_Cover.jpg/100x100bb.jpg",
+          "referenceSha256": "2d2f78842f387b405d778218bd37cf0b606fd440276de77a7bbc84c59dc16568",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 2.921,
+          "detailGain": 2.776
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/d9/11/85d911ed-7a85-3bbe-af13-c86cc7af519b/888272077780_Cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "9137875cf8e1f0d44ad0860dcfe644987db6cb97510a85dc276b47db629f5366",
+        "pixelSha256": "91e48ead263d9ee078baf32a49383fb7ab31a4fbfc15101192d7a092240f7d2d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "9137875cf8e1f0d44ad0860dcfe644987db6cb97510a85dc276b47db629f5366",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e77a08b0818f73d317c12",
       "catalogCount": 1,
@@ -625,11 +770,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8f/2f/7d/8f2f7d9e-4470-6e87-6a40-9066ab2b8bd2/8804775245503.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8f/2f/7d/8f2f7d9e-4470-6e87-6a40-9066ab2b8bd2/8804775245503.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/my-reflection-original-soundtrack-from-the-webtoon/1609155211",
-        "w": 100,
-        "h": 100,
-        "title": "My Reflection (Original Soundtrack from the Webtoon \"Fight For My Way\")"
+        "w": 600,
+        "h": 600,
+        "title": "My Reflection (Original Soundtrack from the Webtoon \"Fight For My Way\")",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "sourcePageSha256": "895eedafd636530bbd968ae52797ecb02f410bf7492a92059f0c3fc90eb4b1f6",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8f/2f/7d/8f2f7d9e-4470-6e87-6a40-9066ab2b8bd2/8804775245503.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8f/2f/7d/8f2f7d9e-4470-6e87-6a40-9066ab2b8bd2/8804775245503.jpg/100x100bb.jpg",
+          "referenceSha256": "03133f695dc6773d3150dc9cb0cac718c4343f1eee42af652fdca70de2bc252e",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 6.164,
+          "detailGain": 5.155
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8f/2f/7d/8f2f7d9e-4470-6e87-6a40-9066ab2b8bd2/8804775245503.jpg/100x100bb.jpg"
+        ],
+        "sha256": "7f82b009312dedd879ec34b109f00c16119b7ece444c7084146195f28c412660",
+        "pixelSha256": "30c60d8777c9b8a2daf6d78c2e4a6b656bc6d6589afa5d0b5a68a830c28ac1ef",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7f82b009312dedd879ec34b109f00c16119b7ece444c7084146195f28c412660",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e03eaa004f4607e951b70",
       "catalogCount": 2,
@@ -675,11 +846,39 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/f5/25/16f52547-d1d6-90fa-9931-4a3aebaa649a/888272095791_Cover.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/f5/25/16f52547-d1d6-90fa-9931-4a3aebaa649a/888272095791_Cover.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/flower-feat-kim-min-seok-single/1613298976",
-        "w": 100,
-        "h": 100,
-        "title": "Flower (feat. Kim Min Seok)"
+        "w": 600,
+        "h": 600,
+        "title": "Flower (feat. Kim Min Seok)",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "9e5c65cc43bb817d03978ef6df11f826e711e42717e45b5ad5906bee7a516470",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/f5/25/16f52547-d1d6-90fa-9931-4a3aebaa649a/888272095791_Cover.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/f5/25/16f52547-d1d6-90fa-9931-4a3aebaa649a/888272095791_Cover.jpg/100x100bb.jpg",
+          "referenceSha256": "94ba50d291caa7f687c94946054ed2da2bdf81ccac75ac3d146efff13f0c2728",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 2.64,
+          "detailGain": 1.687
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/f5/25/16f52547-d1d6-90fa-9931-4a3aebaa649a/888272095791_Cover.jpg/100x100bb.jpg"
+        ],
+        "sha256": "2ff413db72f443a5bfde6d4ab3124fe1255835837bbb323aa0c53be88bc892b6",
+        "pixelSha256": "9acdee81b6b88e4ec61c1ae4e6d318f92a4895ccca15f80f12aac57a6346b6ab",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "2ff413db72f443a5bfde6d4ab3124fe1255835837bbb323aa0c53be88bc892b6",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e2a6a1b0d7a869e4190db",
       "catalogCount": 2,
@@ -875,11 +1074,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。；Apple Music 逐曲位音频核对，2 首音频完整吻合。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/93/23/a99323d7-cfc9-850e-f59e-8ec1e59564cc/00602448862389.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/93/23/a99323d7-cfc9-850e-f59e-8ec1e59564cc/00602448862389.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/remembered-single/1742832305",
-        "w": 100,
-        "h": 100,
-        "title": "Remembered"
+        "w": 1600,
+        "h": 1600,
+        "title": "Remembered",
+        "sourcePageSha256": "2329dceb3c870f2228bdceef769737e98a0ce2f40b49e91fa296a8a0bf554d13",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/93/23/a99323d7-cfc9-850e-f59e-8ec1e59564cc/00602448862389.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/93/23/a99323d7-cfc9-850e-f59e-8ec1e59564cc/00602448862389.jpg/100x100bb.jpg",
+          "referenceSha256": "97d0c8186065d76ce53990d5f412df4eb95adab45fa9ed30877244425b715d86",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 1.306,
+          "detailGain": 2.671
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/93/23/a99323d7-cfc9-850e-f59e-8ec1e59564cc/00602448862389.jpg/100x100bb.jpg"
+        ],
+        "sha256": "d8f5faa7db472b6eb21300ab9f28ec57ec64240600bc3d2a8b734c91e308924f",
+        "pixelSha256": "48aeb828b8852a421e821f812721599f5116ec8afd244236728a54423c844231",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "d8f5faa7db472b6eb21300ab9f28ec57ec64240600bc3d2a8b734c91e308924f",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "ef5ff18cbfa9838bce8b7",
       "catalogCount": 2,
@@ -1014,11 +1239,37 @@
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/51/c0/9a51c0dc-2464-3a7c-7d57-e0633f857227/8809902644891.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/51/c0/9a51c0dc-2464-3a7c-7d57-e0633f857227/8809902644891.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%AF%B8-ost-part-1-original-sound-track-single/1862653824",
-        "w": 100,
-        "h": 100,
-        "title": "페이스 미 OST Part.1 (Original Sound Track)"
+        "w": 1600,
+        "h": 1600,
+        "title": "페이스 미 OST Part.1 (Original Sound Track)",
+        "sourcePageSha256": "d62e4182f5b5051a3bd4941df800a58021ced6ecfc9d01282cf193fc48e78ac4",
+        "nativeArtworkSize": {
+          "width": 3000,
+          "height": 3000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/51/c0/9a51c0dc-2464-3a7c-7d57-e0633f857227/8809902644891.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/51/c0/9a51c0dc-2464-3a7c-7d57-e0633f857227/8809902644891.jpg/100x100bb.jpg",
+          "referenceSha256": "f406222533501e75001e2c5f18dd3904ff94be51c5a8b54290620af823baa182",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.826,
+          "detailGain": 1.454
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/51/c0/9a51c0dc-2464-3a7c-7d57-e0633f857227/8809902644891.jpg/100x100bb.jpg"
+        ],
+        "sha256": "7caf19e9c016653ceec58e799208f12d4c44febb1e65dfa0fd826687c9008126",
+        "pixelSha256": "a0fc1a9e86b54584d510e6bc47c6c008d1a3aca7a41b1287275835d375f13338",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7caf19e9c016653ceec58e799208f12d4c44febb1e65dfa0fd826687c9008126",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "routeId": "e672ded8e4c857fa381a7",
       "catalogCount": 2,
@@ -1131,6 +1382,16 @@
           "reason": "已许可本地原文件实际解码600×600，SHA与档案一致；三角底纹、彩色数字内部镶边及蓝色细节可分辨；600px小细节略有编码痕迹，清晰可辨。",
           "checkedAt": "2026-12-28T17:21:00+08:00",
           "byteIdenticalReview": true
+        },
+        "sha256": "fa4e018237fdf7432c22aa962718246d6f208978be34213d41584b788c59eb42",
+        "pixelSha256": "5fa1266335318fc1968437c1eb3d0f3092e6b2761c632fffebe0c81702014a66",
+        "strictHd": true,
+        "localImageProof": {
+          "sourceFileAlreadyPresent": true,
+          "localSha256": "fa4e018237fdf7432c22aa962718246d6f208978be34213d41584b788c59eb42",
+          "sourceSha1": "bd665275194397c4cfe25cf8ddf5825a4a4daa7d",
+          "reviewedAt": "2027-01-01T01:59:50.391165+08:00",
+          "method": "此前原图目视清晰的完全一致本地原件，实际重新核验SHA和解码原像素，未下载或另存版权图。"
         }
       },
       "full": false,
@@ -1353,12 +1614,20 @@
         "title": "2014 YG FAMILY CONCERT IN SEOUL LIVE",
         "note": "Spotify原始封面，实际解码高清原图；合法来源展示引用，非本地图库。",
         "sha256": "f14c5ee77c3dc1b09c88b0c64c9e63971b7998eb52a7886f1abd0733b7c48364",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unknown",
           "reason": "图形字标锐利，但非方形原图短边不足600，待查更高规格。",
           "sha256": "f14c5ee77c3dc1b09c88b0c64c9e63971b7998eb52a7886f1abd0733b7c48364",
           "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "2c35f58b1c67c28bdc5bd2b8f64aaf794156ecd6b7d98252bde502ff6d81cea5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "已逐原图目视清晰证据完全相同的实际SHA，不重复审图。照片印刷线和标题边缘清楚",
+          "sha256": "f14c5ee77c3dc1b09c88b0c64c9e63971b7998eb52a7886f1abd0733b7c48364",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "fullEditionLink": {
@@ -1493,6 +1762,15 @@
           "verdict": "clear",
           "checkedAt": "2026-12-29T18:15:54+08:00",
           "reason": "原尺寸复核。三角形网格和右下角字标边界清楚。"
+        },
+        "sha256": "e52be261869744e10bd85996ad21fb7ca08afbe696452ce90a86834951cda220",
+        "pixelSha256": "2c0f76cbd30befd751967a96b112463784d80d394c725d37abe4ee67f6c52f40",
+        "localImageProof": {
+          "sourceFileAlreadyPresent": true,
+          "localSha256": "e52be261869744e10bd85996ad21fb7ca08afbe696452ce90a86834951cda220",
+          "sourceSha1": "c2d314d936bec8f80871f0b23c8d6e66c44298b5",
+          "reviewedAt": "2027-01-01T01:59:50.391165+08:00",
+          "method": "此前原图目视清晰的完全一致本地原件，实际重新核验SHA和解码原像素，未下载或另存版权图。"
         }
       },
       "identitySource": "https://music.apple.com/us/album/99/1330922530",

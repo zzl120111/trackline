@@ -776,7 +776,71 @@
         "source": "https://music.bugs.co.kr/album/20030275",
         "catalogCount": 6
       },
-      "routeId": "ec12f32828cca39dc3584"
+      "routeId": "ec12f32828cca39dc3584",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0j200gVJhL56SoTrYXytx3",
+        "url": "https://i.scdn.co/image/ab67616d0000b273fb237e46800c10bcbf402167",
+        "title": "Blooming Period",
+        "editionSource": "https://music.bugs.co.kr/album/20030275",
+        "sourceAlbumId": "0j200gVJhL56SoTrYXytx3",
+        "sourcePageSha256": "80bf93fe2dc843482638765d38800bfe1aea92c4b40a08fca8fd97d08934bb31",
+        "editionAssociation": {
+          "actualSpotifyDate": "2016-04-11",
+          "artist": [
+            "Block B"
+          ],
+          "exactMotherOrderedTracks": [
+            "몇 년 후에",
+            "Toy",
+            "사랑이었다 (Song By 태일)",
+            "Walkin' In The Rain",
+            "빙글빙글 (Song By 비범, 유권)",
+            "몇 년 후에 (Inst.)"
+          ],
+          "spotifyOrderedTracks": [
+            {
+              "name": "A Few Years Later",
+              "id": "spotify:track:2vUylXQAzd8Oe8p8IhKUPB"
+            },
+            {
+              "name": "Toy",
+              "id": "spotify:track:68ABnHNR4y2COQa4eaM6PS"
+            },
+            {
+              "name": "It Was Love",
+              "id": "spotify:track:5ufhycZW54OLSiKqTGDrcL"
+            },
+            {
+              "name": "Walkin' In The Rain",
+              "id": "spotify:track:5DArdd6RR1xZyCEeVLlNRg"
+            },
+            {
+              "name": "Bingle Bingle",
+              "id": "spotify:track:4RUyWYMemnpBePGgZ0VNgJ"
+            },
+            {
+              "name": "A Few Years Later - Instrumental",
+              "id": "spotify:track:2XdO0wLU8gtuPz3T7vU0Ph"
+            }
+          ],
+          "method": "官方完整发行日、艺人、完整曲数和曲序与既有母版相符；部分参与曲目逐项匹配，不扩大曲目层级。"
+        },
+        "note": "仅保留平台展示原始封面链接，真实图像逐项解码和人工检查。",
+        "w": 640,
+        "h": 640,
+        "sha256": "f04fbc59958ed4d8d4f2b2d72d3156f23436faafa56ac4fb2699dfc3e63d981e",
+        "pixelSha256": "675127520049cc0464823db63fc5e069c2289be31df276da6c2df5e2eb99a9f8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "f04fbc59958ed4d8d4f2b2d72d3156f23436faafa56ac4fb2699dfc3e63d981e",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
+      }
     },
     {
       "title": "Re:MONTAGE",
@@ -824,7 +888,16 @@
         "source": "https://blockb.jp/musics/19197",
         "w": 1000,
         "h": 1000,
-        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。",
+        "sha256": "d03b5dd53d69d1ce02b11b298cf9920ec4d380d549259b357ce7b8225dff40b3",
+        "pixelSha256": "91e07d408ce592fa566904bbac0aa481fed95476ee3b6157e39d4ba7e51dc676",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "d03b5dd53d69d1ce02b11b298cf9920ec4d380d549259b357ce7b8225dff40b3",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "fullEditionLink": {
         "artist": "block-b",
@@ -851,7 +924,16 @@
         "source": "https://blockb.jp/musics/19233",
         "w": 1000,
         "h": 1000,
-        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。"
+        "note": "厂牌精确发行／实体目录原始图，图像已解码；仅保留来源地址，不保存未经授权版权文件。",
+        "sha256": "08de96f29114da1ade0029f44c37eac9bbce984e7a3ff547bcfc58ae0a66eda6",
+        "pixelSha256": "34cdc38789a3f84857ac9327c353d4029fb127b7a26ce33d9a64f2011c1e07d6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "08de96f29114da1ade0029f44c37eac9bbce984e7a3ff547bcfc58ae0a66eda6",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "full": false,
       "routeId": "ed5ee8df0ea6d1d5dfd78",

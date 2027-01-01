@@ -2636,11 +2636,37 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/goodbye-with-a-smile/338812611",
-        "w": 100,
-        "h": 100,
-        "title": "Goodbye With a Smile"
+        "w": 600,
+        "h": 600,
+        "title": "Goodbye With a Smile",
+        "nativeArtworkSize": {
+          "width": 944,
+          "height": 944
+        },
+        "sourcePageSha256": "762ad9bcaf9204943829160819be5172b112420de55b9e3c64a40c0dda49545a",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/100x100bb.jpg",
+          "referenceSha256": "fca03994e72fc76b17a4d7861d80ffbc70a1baf8524c84cf795483b8767f7d01",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 4.075,
+          "detailGain": 2.11
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music/90/9f/27/mzi.mwwnhcwf.jpg/100x100bb.jpg"
+        ],
+        "sha256": "85d7048e1dcb542d739177e050c4e8929112bced4240ba88c877e1676e4ac938",
+        "pixelSha256": "e8ec0e1df946d122679dc4d9be5150149bb9fad8e8c0efe73b6dbe5e94b80b56",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "85d7048e1dcb542d739177e050c4e8929112bced4240ba88c877e1676e4ac938",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "full": false,
       "routeId": "e4db00ce392b43212a596",

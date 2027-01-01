@@ -53,11 +53,31 @@
       "routeId": "edc97352943fb3d468773",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c5/9d/7e/c59d7efd-5cf8-669e-df41-5cb2f1f54e9b/asset.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c5/9d/7e/c59d7efd-5cf8-669e-df41-5cb2f1f54e9b/asset.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/%EB%82%A8%EC%A3%BC%EA%B8%B4-%EC%95%84%EA%B9%8C%EC%9B%8C-single/918403885",
-        "w": 100,
-        "h": 100,
-        "title": "남주긴 아까워?"
+        "w": 600,
+        "h": 600,
+        "title": "남주긴 아까워?",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c5/9d/7e/c59d7efd-5cf8-669e-df41-5cb2f1f54e9b/asset.jpg/100x100bb.jpg",
+          "referenceSha256": "8a0660d7f76399099a9c4f60a7ab06391821222dd93aef51c62077af3524105e",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.433,
+          "detailGain": 4.674
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c5/9d/7e/c59d7efd-5cf8-669e-df41-5cb2f1f54e9b/asset.jpg/100x100bb.jpg"
+        ],
+        "sha256": "7c6d91e3adf71f58dfc34cf49d33853db924c9a3e4e791f832433d848c1205ca",
+        "pixelSha256": "1b3d9fdfb484498f01a12b9d973ef8a9b5a8c7c6c0e2d8b408a76bc5bca53c6d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7c6d91e3adf71f58dfc34cf49d33853db924c9a3e4e791f832433d848c1205ca",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/%EB%82%A8%EC%A3%BC%EA%B8%B4-%EC%95%84%EA%B9%8C%EC%9B%8C-single/918403885?uo=4"
@@ -102,7 +122,68 @@
       "routeId": "e1b5b7dbca0470fcaf7c1",
       "catalogCount": 2,
       "catalogCountSource": "https://music.bugs.co.kr/album/450551",
-      "editionNote": "该指定发行的实际音频曲数及曲序已与来源核对；非全生涯。"
+      "editionNote": "该指定发行的实际音频曲数及曲序已与来源核对；非全生涯。",
+      "cover": {
+        "provider": "Apple Music",
+        "source": "https://music.apple.com/us/album/%EB%82%A8%EC%A3%BC%EA%B8%B4-%EC%95%84%EA%B9%8C%EC%9B%8C-single/918403885?uo=4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c5/9d/7e/c59d7efd-5cf8-669e-df41-5cb2f1f54e9b/asset.jpg/600x600bb.jpg",
+        "title": "남주긴 아까워? - Single",
+        "editionSource": "https://music.bugs.co.kr/album/450551",
+        "sourceAlbumId": "918403885",
+        "sourcePageSha256": "d6b76220e3c479284c822575f89c48c456a391498121d1b71ba78a2885eced7a",
+        "editionAssociation": {
+          "method": "iTunes官方同日发行、艺人、完整曲数与逐项双语曲名及版本比对一致；4和18等曲数/身份冲突排除。",
+          "actualAppleDate": "2014-09-12T07:00:00Z",
+          "actualAppleTracks": [
+            {
+              "trackId": 918403897,
+              "trackName": "Give Your Love?",
+              "artistName": "SPICA.S",
+              "discNumber": 1,
+              "trackNumber": 1,
+              "collectionId": 918403885,
+              "trackViewUrl": "https://music.apple.com/us/album/give-your-love/918403885?i=918403897&uo=4"
+            },
+            {
+              "trackId": 918403898,
+              "trackName": "Give Your Love? (inst.)",
+              "artistName": "SPICA.S",
+              "discNumber": 1,
+              "trackNumber": 2,
+              "collectionId": 918403885,
+              "trackViewUrl": "https://music.apple.com/us/album/give-your-love-inst/918403885?i=918403898&uo=4"
+            }
+          ],
+          "originalBugsTracks": [
+            "남주긴 아까워?",
+            "남주긴 아까워? (Inst.)"
+          ],
+          "lookupUrl": "https://itunes.apple.com/lookup?id=918403885&entity=song&country=us&limit=200"
+        },
+        "note": "保留准确官方发行及图片链接，实际原图和小图对照，不复制版权封面。",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c5/9d/7e/c59d7efd-5cf8-669e-df41-5cb2f1f54e9b/asset.jpg/100x100bb.jpg",
+          "referenceSha256": "8a0660d7f76399099a9c4f60a7ab06391821222dd93aef51c62077af3524105e",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.433,
+          "detailGain": 4.674
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c5/9d/7e/c59d7efd-5cf8-669e-df41-5cb2f1f54e9b/asset.jpg/100x100bb.jpg"
+        ],
+        "w": 600,
+        "h": 600,
+        "sha256": "7c6d91e3adf71f58dfc34cf49d33853db924c9a3e4e791f832433d848c1205ca",
+        "pixelSha256": "1b3d9fdfb484498f01a12b9d973ef8a9b5a8c7c6c0e2d8b408a76bc5bca53c6d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7c6d91e3adf71f58dfc34cf49d33853db924c9a3e4e791f832433d848c1205ca",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     }
   ],
   "routeHistory": [

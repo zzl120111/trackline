@@ -117,7 +117,16 @@
         "w": 600,
         "h": 600,
         "title": "Victoria",
-        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。"
+        "note": "同版Apple发行ID与题名一致；官方原资源大图实解码及真实细节核验。",
+        "sha256": "c03aa2c9f9675facff4109aa89d0dcb4edef4795ff7f5458e482fa87bab890f1",
+        "pixelSha256": "32c015272fb25846bdccf23a50d71cc80e37eb06d1774efcca509850bd4be740",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "c03aa2c9f9675facff4109aa89d0dcb4edef4795ff7f5458e482fa87bab890f1",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -211,7 +220,16 @@
         "w": 600,
         "h": 600,
         "title": "桃花源 (遊戲《桃花源記2 》主題曲) - Single",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
+        "sha256": "4377bc015a7c168eed0915e884ece3cc9b65942698d21c5e19e3195e3b21aad2",
+        "pixelSha256": "ca95c9ecd560256fe04570636a978a1582f563121f54f3e3e3498334624a312b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "4377bc015a7c168eed0915e884ece3cc9b65942698d21c5e19e3195e3b21aad2",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -277,7 +295,16 @@
         "w": 600,
         "h": 600,
         "title": "飞鸟 - Single",
-        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。"
+        "note": "保留既有精确发行图源资产；Apple Music同一资产更大规格实际解码，非截图、非人工放大；没有已核更佳Spotify原图时保留此备选。浏览器缓存。",
+        "sha256": "7af6429bcf3d98ce745f64e32085580332933de175024406c1f0cbbe5dd1bb8b",
+        "pixelSha256": "2fb82ac486835c8fc7baa31cf3de84528abbeacef1a91138dc2147c126caeb97",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "7af6429bcf3d98ce745f64e32085580332933de175024406c1f0cbbe5dd1bb8b",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       }
     },
     {
@@ -432,20 +459,45 @@
       },
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/40/0f/25400f76-f2c4-3ac8-8b9e-44a1ce8b87f8/4711508070872.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/40/0f/25400f76-f2c4-3ac8-8b9e-44a1ce8b87f8/4711508070872.jpg/1600x1600bb.jpg",
         "source": "https://music.apple.com/us/album/%E9%9B%BB%E8%A6%96%E5%8A%87-%E5%B1%B1%E6%9C%88%E4%B8%8D%E7%9F%A5%E5%BF%83%E5%BA%95%E4%BA%8B-%E5%8E%9F%E8%81%B2%E5%B8%B6-ep/1743914410?uo=4",
-        "w": 100,
-        "h": 100,
+        "w": 1600,
+        "h": 1600,
         "title": "電視劇《山月不知心底事》原聲帶 - EP",
         "note": "准确发行来源原图，实际HTTP图像解码；浏览器缓存，不将版权封面永久复制到公开仓。",
         "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
-        "sha256": "f50794cbd86fa283a117eff5f8effb5b7acf106533385007730d8ba6d6ef31c3",
-        "clarityReview": {
+        "sha256": "f6bfed29bcdf3931b7e200c1908d288c186aaaf10af0971f026c1b1e3a8dea6e",
+        "sourcePageSha256": "ab613b1bc447c83d48fe434df37f16fe6721e07fcca8aba2264d90671e342fa0",
+        "nativeArtworkSize": {
+          "width": 4000,
+          "height": 4000
+        },
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/40/0f/25400f76-f2c4-3ac8-8b9e-44a1ce8b87f8/4711508070872.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/40/0f/25400f76-f2c4-3ac8-8b9e-44a1ce8b87f8/4711508070872.jpg/100x100bb.jpg",
+          "referenceSha256": "00c63ff0809603bce746b3bd9d753e18353db9cf06ccb9aba66d83b0d97a5f9b",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 3.556,
+          "detailGain": 2.001
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/40/0f/25400f76-f2c4-3ac8-8b9e-44a1ce8b87f8/4711508070872.jpg/100x100bb.jpg"
+        ],
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "f50794cbd86fa283a117eff5f8effb5b7acf106533385007730d8ba6d6ef31c3",
           "verdict": "unclear",
           "reason": "实际原图100×100；手写标题、人物轮廓模糊。",
           "checkedAt": "2026-12-28T16:25:00+08:00"
+        },
+        "pixelSha256": "0fd0c871f3a1c2ed197b9ab4e23aa7cf47fe9578184d7519c609fb88377e140c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "f6bfed29bcdf3931b7e200c1908d288c186aaaf10af0971f026c1b1e3a8dea6e",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "fullEditionLink": {

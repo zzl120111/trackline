@@ -189,12 +189,20 @@
         "title": "Season 2",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unknown",
           "reason": "原生纵版短边不足590，需更大规格，不按高清计。",
           "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
           "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "110884aa5f05d71811fdd4fcfc90facd54d5a2df0a63d7a515bf3f8063da45b5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "f4e3635f2786165f752eb05564785cca7acb76ac7f1b2e1b00224e7365919bc8",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "fullEditionLink": {
@@ -1289,7 +1297,16 @@
         "w": 600,
         "h": 600,
         "title": "Boys And Girls (feat. INFINITE)",
-        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。"
+        "note": "同一既有发行ID、标题、日期、信用署名与源版完整曲位逐位核对；复用既有已核来源高清封面引用（非本地图）。",
+        "sha256": "97460a0d435bb7504798e5b3603d4632f6a0200ec81bd0012b396ee22874c3c3",
+        "pixelSha256": "7ead957cb1cca086a8c71c1bf50fb58cd0552b24e2ccdf162579eeb7fa9685f8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "97460a0d435bb7504798e5b3603d4632f6a0200ec81bd0012b396ee22874c3c3",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/6766729287"

@@ -400,15 +400,22 @@
         "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
         "sha256": "e4092319260d6df7dd8544ddc97263cbc337da44f8ededae7ad72d779e38068c",
         "pixelSha256": "65b5aece37f8f35102f799a20b466e94c6418f4396ef3c833b39d803c7ab8217",
-        "strictHd": false,
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unclear",
           "reason": "主体衣物边缘严重糊化",
           "sha256": "e4092319260d6df7dd8544ddc97263cbc337da44f8ededae7ad72d779e38068c",
           "checkedAt": "2026-12-29"
         },
-        "qualityExcluded": true
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "e4092319260d6df7dd8544ddc97263cbc337da44f8ededae7ad72d779e38068c",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "routeId": "e02a34cbf89efcf9a3c43",
       "catalogCount": 6,
@@ -1556,13 +1563,23 @@
         "title": "Sound-G",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "a8f6bdca19a14b747f02a31e61ad32d1f86e15e1ace2d31563756bce9a89dfce",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "sha256": "a8f6bdca19a14b747f02a31e61ad32d1f86e15e1ace2d31563756bce9a89dfce",
           "verdict": "unclear",
           "reason": "街景与衣服边界明显压缩软糊，低细节",
           "checkedAt": "2026-12-28T18:36:14+08:00"
-        }
+        },
+        "pixelSha256": "a0d4dcaeddd4677a699a841f4f64dbf4e3c45190b8f67cf5e104b16579ea4759",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "a8f6bdca19a14b747f02a31e61ad32d1f86e15e1ace2d31563756bce9a89dfce",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 19,
       "catalogCountSource": "https://open.spotify.com/album/2f7nFkes2RgajKRVzfL84R",

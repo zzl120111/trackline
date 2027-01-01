@@ -38,7 +38,44 @@
       "participationSource": "https://music.bugs.co.kr/album/20299339",
       "editionNote": "发行方正式录音人员名单明确标注The Rose李在亨演奏贝斯；主唱为WAET，不归类为个人演唱。Genie同版独立复核：https://www.genie.co.kr/detail/albumInfo?axnm=81342461",
       "typeSource": "https://music.bugs.co.kr/album/20299339",
-      "routeId": "e19cdd69b672a02351c45"
+      "routeId": "e19cdd69b672a02351c45",
+      "cover": {
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/35nSMO7I52qJPkUir0Haxo",
+        "url": "https://i.scdn.co/image/ab67616d0000b27368b91fa5714b8a5c21154111",
+        "title": "NOT YET",
+        "editionSource": "https://music.bugs.co.kr/album/20299339",
+        "sourceAlbumId": "35nSMO7I52qJPkUir0Haxo",
+        "sourcePageSha256": "1c6941da4833b4deff381caa6bd90ea22c3f8ba8b9f270f8edd54070c88d9996",
+        "editionAssociation": {
+          "actualSpotifyDate": "2020-01-09",
+          "artist": [
+            "WAET"
+          ],
+          "exactMotherOrderedTracks": [
+            "NOT YET"
+          ],
+          "spotifyOrderedTracks": [
+            {
+              "name": "NOT YET",
+              "id": "spotify:track:2njcSDD0v9oxHnc6jrhvK0"
+            }
+          ],
+          "method": "官方完整发行日、艺人、完整曲数和曲序与既有母版相符；部分参与曲目逐项匹配，不扩大曲目层级。"
+        },
+        "note": "仅保留平台展示原始封面链接，真实图像逐项解码和人工检查。",
+        "w": 640,
+        "h": 640,
+        "sha256": "cd58ad817feb8fa2bad925f8b9aa35c1ed7d55a2458d3e389542b717cdd511cb",
+        "pixelSha256": "9608aef20627990f57af1a9bee918a1e72f0fc78d08cb642426d2ed78924857d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "cd58ad817feb8fa2bad925f8b9aa35c1ed7d55a2458d3e389542b717cdd511cb",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
+      }
     }
   ],
   "routeHistory": []

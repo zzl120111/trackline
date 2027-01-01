@@ -1528,12 +1528,20 @@
         "title": "Genie - The Second Mini Album",
         "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
         "sha256": "fb48113a950717495e3b26fc28f6d2f183f67e11e70a521c6602605cec046167",
-        "clarityReview": {
+        "priorClarityReview": {
           "method": "visual-original",
           "verdict": "unknown",
           "reason": "原生封面短边不足590，需更高规格，人物局部清楚。",
           "sha256": "fb48113a950717495e3b26fc28f6d2f183f67e11e70a521c6602605cec046167",
           "checkedAt": "2026-12-29"
+        },
+        "pixelSha256": "08da02dedbb6d04c751b2c0ddbbfaf61abb0f7321915bd6aabdae41bb1523a89",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "fb48113a950717495e3b26fc28f6d2f183f67e11e70a521c6602605cec046167",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
         }
       },
       "catalogCount": 6,
@@ -1640,7 +1648,15 @@
         "h": 600,
         "title": "Make Your Move (Original Motion Picture Soundtrack)",
         "note": "精确 Apple 发行ID同原Artwork链接，实际解码确认尺寸；无其他较清晰来源时备用。",
-        "sha256": "cc26c2951d6c599f074162ca65f653e1a9eb3863058b50e4393a13e6d65a3f23"
+        "sha256": "24772a664a6065f3ec0789f70bcdb052e17157856026fe1d5e0de5839ecce2b7",
+        "pixelSha256": "ff2e0ae4a9a4cbfe790835aebfa335a2e8c0245d1669104519c04689f3b18786",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "真实原比例图主体、字形、服饰或设计纹理细节明确，未见虚放大。",
+          "sha256": "24772a664a6065f3ec0789f70bcdb052e17157856026fe1d5e0de5839ecce2b7",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        }
       },
       "full": false,
       "credit": "Jessica",

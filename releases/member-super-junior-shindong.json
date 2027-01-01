@@ -378,12 +378,40 @@
       "credit": "SUPER JUNIOR",
       "cover": {
         "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/600x600bb.jpg",
         "source": "https://music.apple.com/us/album/854898960",
-        "w": 100,
-        "h": 100,
+        "w": 600,
+        "h": 600,
         "title": "Super Show 3 - The 3rd Asia Tour (Live)",
-        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。"
+        "method": " 同一平台固定发行ID、发行日期、总曲数和发行名称或已核完整母版逐录音曲位一致，复用此前已验同版封面。",
+        "nativeArtworkSize": {
+          "width": 1400,
+          "height": 1400
+        },
+        "sourcePageSha256": "b410960a7629bb29c45436c0132f704ad330bd077a8e6d2608d5928abf656ef1",
+        "artworkTemplate": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/{w}x{h}bb.{f}",
+        "sizeEvidence": {
+          "referenceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg",
+          "referenceSha256": "75ae5b37cfa71b1fc13a8b751c796316112f79ca37167ba46286e18d7babce89",
+          "referenceWidth": 100,
+          "referenceHeight": 100,
+          "geometryMAE": 5.973,
+          "detailGain": 3.907
+        },
+        "previousImageUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg/100x100bb.jpg"
+        ],
+        "sha256": "740c5861c84fc77ef947fb1df9a70e7e67f9950f5166627bdc48bfa50bfbede7",
+        "pixelSha256": "52292a53601e351781f99b5ea3ab4b87b74c9712ead2c6c2dfa6c66ab2ed04b0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "普通展示可接受；原图主体、字形或服饰细节有轻微软化。",
+          "sha256": "740c5861c84fc77ef947fb1df9a70e7e67f9950f5166627bdc48bfa50bfbede7",
+          "checkedAt": "2027-01-01T02:33:53.268671+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 37,
       "catalogCountSource": "https://music.apple.com/us/album/super-show-3-the-3rd-asia-tour-live/854898960?uo=4",
