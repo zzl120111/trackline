@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path');
-function buildWorkIndex(paths,read){
+function buildWorkIndex(paths,read,canonicalSong=null){
  const rows=[], used=new Set();
  const str=s=>typeof s==='string'?s.trim():'';
  const n=s=>str(s).normalize('NFKC').toLowerCase();
@@ -36,6 +36,16 @@ function buildWorkIndex(paths,read){
  }}}
  const chartRows=new Map(rows.filter(r=>r[0]==='song'&&r[3].startsWith('song.html?id=')).map(r=>[r[3],r]));
  for(const {href,titles} of providerTitles.values()){if(titles.size<2)continue;const item=chartRows.get(href);if(!item)continue;item[4]=[...new Set([...item[4],...[...titles].filter(t=>n(t)!==n(item[1]))])];}
+ if(canonicalSong?.resolve){
+  const chartRows=new Map(rows.filter(r=>r[0]==='song'&&r[3].startsWith('song.html?id=')).map(r=>[r[3],r]));
+  const drop=new Set();
+  for(const row of chartRows.values()){
+   const id=row[3].slice('song.html?id='.length),target=canonicalSong.resolve(id);if(target===id)continue;
+   const dest=chartRows.get('song.html?id='+target);if(!dest)continue;
+   dest[4]=[...new Set([...dest[4],row[1],...row[4]])].filter(t=>n(t)!==n(dest[1]));drop.add(row[3]);
+  }
+  return rows.filter(r=>!drop.has(r[3]));
+ }
  return rows;
 }
 const root=process.argv[2]??process.cwd();
@@ -43,7 +53,9 @@ require('./stable-ids.cjs').build(root);
 require('./stable-ids.cjs').build(root);
 require('./stable-ids.cjs').build(root);
 const paths=['entities','history','releases'].flatMap(dir=>fs.readdirSync(path.join(root,dir)).map(p=>dir+'/'+p)).sort();
-const index=buildWorkIndex(paths,p=>fs.readFileSync(path.join(root,p),'utf8'));
+const canonicalPath=path.join(root,'song-canonical-aliases.js');
+const canonicalSong=fs.existsSync(canonicalPath)?require(path.resolve(canonicalPath)):null;
+const index=buildWorkIndex(paths,p=>fs.readFileSync(path.join(root,p),'utf8'),canonicalSong);
 if(!index.length)throw new Error('No indexed work records');
 fs.writeFileSync(path.join(root,'artists','work-index.json'),JSON.stringify(index)+'\n');
 // Keep the complete canonical JSON; only Pages uses the smaller, lossless projection.
