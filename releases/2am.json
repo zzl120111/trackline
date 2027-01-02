@@ -84,25 +84,58 @@
       ],
       "routeId": "e794312e1e542da294f66",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/09/68/9a/09689a16-afa5-a195-2707-9d512a06fd40/8804775030512_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1696907194",
+        "title": "이노래 (This Song)",
+        "provider": "Genie",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=61275450",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/061/275/450/61275450_1404804752085_1_600x600.JPG/dims/resize/Q_80,0",
         "w": 600,
         "h": 600,
-        "title": "이노래 (This Song)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "743f589a2eb46371ee36c16b8a0766d78cf294728d7bda1d5787773da31aefcd",
-        "pixelSha256": "5f04523860b0157a8805e50bc7f151e34e167afdc7e46bd25e57ecbd7e771d93",
+        "sha256": "09c2f8ea763e8d85723b0ceae177e04e1b8975c3f6b06abe1cbebd0bdc80a8ff",
+        "pixelSha256": "20574cda6248129152bef3c12f6f0b8090e55ff49cfc34c819767b4caeadb668",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "743f589a2eb46371ee36c16b8a0766d78cf294728d7bda1d5787773da31aefcd",
-          "verdict": "unclear",
-          "reason": "600人物阴影严重且字形边缘软糊",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "acceptable",
+          "reason": "正式2008年出道原图，画面暗色且内部白色留边；JYP授权在Google Arts与Culture公开的实物图设计完全一致，文字可辨但原摄影细节偏软；普通。",
+          "sha256": "09c2f8ea763e8d85723b0ceae177e04e1b8975c3f6b06abe1cbebd0bdc80a8ff",
+          "checkedAt": "2027-01-02"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://www.genie.co.kr/detail/albumInfo?axnm=61275450",
+          "sourceSha256": "7e8d507ccfb1095fbcae2227fdde778b4ce95792e42218cdc000d785daa50f20",
+          "releaseDate": "2008-07-11",
+          "sourceTracks": [
+            "This Song",
+            "Cuz You Say No",
+            "What Should I Do",
+            "This Song (Instrumental)",
+            "Cuz You Say No (Instrumental)"
+          ],
+          "proof": "Genie 2008-07-11专辑五曲完整顺序（이노래、아니라기에、어떡하죠及两首伴奏）与原英文名一致；JYP授权Google Arts&Culture正式收录同出道单曲封面。",
+          "corroboration": "https://artsandculture.google.com/asset/2am-debut-single-album-%E3%80%8Athis-song%E3%80%8B-jyp-entertainment/vgE7qtrtwAq3yg?hl=ko"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/09/68/9a/09689a16-afa5-a195-2707-9d512a06fd40/8804775030512_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1696907194",
+          "w": 600,
+          "h": 600,
+          "title": "이노래 (This Song)",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+          "sha256": "743f589a2eb46371ee36c16b8a0766d78cf294728d7bda1d5787773da31aefcd",
+          "pixelSha256": "5f04523860b0157a8805e50bc7f151e34e167afdc7e46bd25e57ecbd7e771d93",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "743f589a2eb46371ee36c16b8a0766d78cf294728d7bda1d5787773da31aefcd",
+            "verdict": "unclear",
+            "reason": "600人物阴影严重且字形边缘软糊",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        },
+        "strictHd": false
       },
       "alternateSources": [
         "https://music.apple.com/jp/album/this-song-ep/299805257"
@@ -923,7 +956,54 @@
         }
       ],
       "editionNote": "Exact audio positions 13/13; MusicKorea supplier source exact #6 original mix, corroborated Bugs liner note; Korean distributor listing Nov3 vs retailer Nov5 (preserve Nov3 distributor date).",
-      "routeId": "ec028ecbca7f507b48f9c"
+      "routeId": "ec028ecbca7f507b48f9c",
+      "cover": {
+        "title": "Saint O'Clock [Korea Special Limited CD]",
+        "provider": "Soundwave JYP authorized retail",
+        "source": "https://sound-wave.co.kr/product/2am-1%EC%A7%91-saint-oclock-%EC%8A%A4%ED%8E%98%EC%85%9C-%ED%95%9C%EC%A0%95%ED%8C%90/1172/",
+        "url": "https://sound-wave.co.kr/web/product/big/202312/2002ec3e7d2354807e6c0957a1f6617f.jpg",
+        "w": 1500,
+        "h": 1500,
+        "sha256": "3c8312f72ec1e4870d21e3c72ca28e24410347f5acf907b3411d09bdfec3b33b",
+        "pixelSha256": "af65bce1872710149fac5d27226fd385183a223602025be76a2661ac11fcfbe6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "特殊13曲实体版真实封面，1500px源图但人物细节存在旧图放大软化；版名、构图及人物清楚，非严格高清。",
+          "sha256": "3c8312f72ec1e4870d21e3c72ca28e24410347f5acf907b3411d09bdfec3b33b",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://sound-wave.co.kr/product/2am-1%EC%A7%91-saint-oclock-%EC%8A%A4%ED%8E%98%EC%85%9C-%ED%95%9C%EC%A0%95%ED%8C%90/1172/",
+          "sourceSha256": "5f38dbe1447a8003ce85fe49e20df067347b47128087c1778abd79afa2af90d3",
+          "releaseDate": "2010-11-03",
+          "sourceTracks": [
+            "Intro - Phone",
+            "You Wouldn't Answer My Calls",
+            "Like Crazy",
+            "I'm the One (feat. GLAM)",
+            "Mirage",
+            "The Day I Confessed (Original Mix)",
+            "There Is Nothing More",
+            "Nervousness",
+            "Love U, Hate U (feat. BTS)",
+            "With or Without U",
+            "Can't Say I Love You",
+            "Confession of a Friend",
+            "This Song"
+          ],
+          "proof": "Yes24、韩国AppleMusic零售同版特殊13曲实体发售11月3日；Soundwave JYPK144 / 8809314511446列零售11月4日，实际13曲顺序和限量版包装说明一致。图本身是同实体真实正面，而不是其他日本版。",
+          "dateSources": [
+            "https://www.yes24.com/product/goods/4295261",
+            "https://www.applemusic.co.kr/m/product.html?branduid=19016",
+            "https://sound-wave.co.kr/product/2am-1%EC%A7%91-saint-oclock-%EC%8A%A4%ED%8E%98%EC%85%9C-%ED%95%9C%EC%A0%95%ED%8C%90/1172/"
+          ]
+        },
+        "variantLabel": "韩国Special Limited CD JYPK144",
+        "catalogNumber": "JYPK144",
+        "strictHd": false
+      }
     },
     {
       "title": "Saint O'Clock [Japan Special Edition]",
@@ -1050,7 +1130,51 @@
         }
       ],
       "editionNote": "Exact audio positions 14/14; Sony label 14 positions; numbered original JYP listing reproduced in contemporary Soompi coverage.",
-      "routeId": "e31705c422e88fac43b07"
+      "routeId": "e31705c422e88fac43b07",
+      "cover": {
+        "title": "Saint O'Clock [Japan Special Edition]",
+        "provider": "CDJapan Sony authorized retail",
+        "source": "https://www.cdjapan.co.jp/product/BVCL-275",
+        "url": "https://st.cdjapan.co.jp/pictures/l/14/26/BVCL-275.jpg?v=1",
+        "w": 500,
+        "h": 494,
+        "sha256": "144b9f65d339567cb48ac9c49c2d640b3a71c913e6754a080c662bbb44f1d41a",
+        "pixelSha256": "2a75b75f9934b6d5387191cf497982bc9d93613bf382459580cacd202a19e6a5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "正式实体SKU公开商品照片为独立封面原件，真实解码500×494，构图、题字和人物总体可辨；细节有限，非严格高清。",
+          "sha256": "144b9f65d339567cb48ac9c49c2d640b3a71c913e6754a080c662bbb44f1d41a",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://www.cdjapan.co.jp/product/BVCL-275",
+          "pageSha256": "bf7620570798140243cec04d13af6f349124f9b9137371587551cc058001dc86",
+          "officialReleaseSource": "https://www.sonymusic.co.jp/artist/2am/info/380006",
+          "sourceTracks": [
+            "Intro - Phone",
+            "You Wouldn't Answer My Calls",
+            "Like Crazy",
+            "I'm the One (feat. GLAM)",
+            "Mirage",
+            "The Day I Confessed (Original Mix)",
+            "There Is Nothing More",
+            "Nervousness",
+            "Love U, Hate U (feat. BTS)",
+            "With or Without U",
+            "Can't Say I Love You",
+            "Confession of a Friend",
+            "This Song",
+            "Can't Love You Again"
+          ],
+          "releaseDate": "2011-11-09",
+          "proof": "Sony正式发行信息和日本发售商的准确SKU、日期及完整CD曲序交叉核对；无包装展览图替代。"
+        },
+        "variantLabel": "日本通常盘 BVCL-275",
+        "catalogNumber": "BVCL-275",
+        "strictHd": false
+      }
     },
     {
       "title": "Never let you go〜死んでも離さない〜",
@@ -1197,25 +1321,66 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "e027e1628fbae42391ec7",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c7/da/81/c7da817b-ccb6-2f8b-ab37-136d57fdf4bb/799975600031_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1695695709",
-        "w": 600,
-        "h": 600,
         "title": "F.Scott Fitzgerald's Way Of Love",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "9df805d03b154445dbf67c6f5ed2bdf4bca3534db9fb80103f00b2d86c36de69",
-        "pixelSha256": "bfd99e268a2c5478e1c582e5bad7fdbfeddecef882fb97bbef9d7be85461bcb7",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/1CZPjxxCPflMkO5c1brcPb",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a65b1dcb7d31618823f06ec8",
+        "w": 640,
+        "h": 640,
+        "sha256": "1e3393a8637667148e102dfb4608b4a135ff2560e180364ad670df997a123ffb",
+        "pixelSha256": "25806e818bd6aaa72088570c08e7beec9d28c9f65c612af00d27f2cffb3790de",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "9df805d03b154445dbf67c6f5ed2bdf4bca3534db9fb80103f00b2d86c36de69",
-          "verdict": "unclear",
-          "reason": "金色细线及数字字边明显软糊。",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "1e3393a8637667148e102dfb4608b4a135ff2560e180364ad670df997a123ffb",
+          "checkedAt": "2027-01-02"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/1CZPjxxCPflMkO5c1brcPb",
+          "sourceSha256": "f67b783e7285e0f0d6b8ee0755f0724624c267d9bc0aab66c96e44eba62c6ebb",
+          "releaseDate": "2012-03-12",
+          "sourceTracks": [
+            "You Were Mine",
+            "I Wonder If You Hurt Like Me",
+            "Erase All Our Memories",
+            "One More Second",
+            "How to Break Up Well",
+            "I Love You, I Love You"
+          ],
+          "baselineTracks": [
+            "You Were Mine",
+            "I Wonder If You Hurt Like Me",
+            "Erase All Our Memories",
+            "One More Second",
+            "How to Break Up Well",
+            "I Love You, I Love You"
+          ],
+          "creator": "2AM · EP · 2012 · 6 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c7/da/81/c7da817b-ccb6-2f8b-ab37-136d57fdf4bb/799975600031_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1695695709",
+          "w": 600,
+          "h": 600,
+          "title": "F.Scott Fitzgerald's Way Of Love",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+          "sha256": "9df805d03b154445dbf67c6f5ed2bdf4bca3534db9fb80103f00b2d86c36de69",
+          "pixelSha256": "bfd99e268a2c5478e1c582e5bad7fdbfeddecef882fb97bbef9d7be85461bcb7",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "9df805d03b154445dbf67c6f5ed2bdf4bca3534db9fb80103f00b2d86c36de69",
+            "verdict": "unclear",
+            "reason": "金色细线及数字字边明显软糊。",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        }
       },
       "rights": {
         "name": "℗ 2012 JYP Entertainment",
@@ -1292,7 +1457,42 @@
       "catalogCount": 5,
       "catalogCountSource": "https://www.sonymusic.co.jp/artist/2am/info/392581",
       "intro": "日本发行版除《電話に出ない君に》外，还包含《壊れそう》《瞳をとじて》，并提供前两曲去主唱版本；后者与原演唱版本分开记录。",
-      "introSource": "https://www.sonymusic.co.jp/artist/2am/info/392581"
+      "introSource": "https://www.sonymusic.co.jp/artist/2am/info/392581",
+      "cover": {
+        "title": "電話に出ない君に",
+        "provider": "Neowing Sony authorized retail",
+        "source": "https://www.neowing.co.jp/product/BVCL-325",
+        "url": "https://www.neowing.co.jp/pictures/l/14/20/BVCL-325.jpg?v=1",
+        "w": 500,
+        "h": 496,
+        "sha256": "855dbb0f64c589d82232efa65c503b2daa3284cfc47fa17e196ed34a157da0b6",
+        "pixelSha256": "5371ac711f094c1bb52ebb7527fe4aba5825c01170a06abf4efed68469a10f5d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "正式实体SKU公开商品照片为独立封面原件，真实解码500×496，构图、题字和人物总体可辨；细节有限，非严格高清。",
+          "sha256": "855dbb0f64c589d82232efa65c503b2daa3284cfc47fa17e196ed34a157da0b6",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://www.neowing.co.jp/product/BVCL-325",
+          "pageSha256": "a28c91ac67e5ddee7e04664db6b30ea288ae83f63b696cf784676f9a8e722ace",
+          "officialReleaseSource": "https://www.sonymusic.co.jp/artist/2am/info/392581",
+          "sourceTracks": [
+            "電話に出ない君に",
+            "壊れそう",
+            "瞳をとじて",
+            "電話に出ない君に (without main vocal)",
+            "壊れそう (without main vocal)"
+          ],
+          "releaseDate": "2012-04-11",
+          "proof": "Sony正式发行信息和日本发售商的准确SKU、日期及完整CD曲序交叉核对；无包装展览图替代。"
+        },
+        "variantLabel": "通常盘 BVCL-325",
+        "catalogNumber": "BVCL-325",
+        "strictHd": false
+      }
     },
     {
       "title": "For you 〜君のためにできること〜",
@@ -1801,7 +2001,78 @@
           "routeId": "t898c611347d4b7be589c"
         }
       ],
-      "routeId": "ed2a45010dd92fbe8ff55"
+      "routeId": "ed2a45010dd92fbe8ff55",
+      "cover": {
+        "title": "誰にも渡せないよ（日本初回限定A/B CD5曲版）",
+        "provider": "CDJapan Sony authorized retail",
+        "source": "https://www.cdjapan.co.jp/product/BVCL-464",
+        "url": "https://st.cdjapan.co.jp/pictures/l/14/31/BVCL-464.jpg?v=1",
+        "w": 500,
+        "h": 671,
+        "sha256": "3e5bdd4064fdb49c566d07a4cc3c60a8f3f7a083b7a6a1384030d9c96bb7c39d",
+        "pixelSha256": "70c18231a4cb85eb4add2058b9692f3311bbe291026c7ed83b280e824d763260",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "正式实体SKU公开商品照片为独立封面原件，真实解码500×671，构图、题字和人物总体可辨；细节有限，非严格高清。",
+          "sha256": "3e5bdd4064fdb49c566d07a4cc3c60a8f3f7a083b7a6a1384030d9c96bb7c39d",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://www.cdjapan.co.jp/product/BVCL-464",
+          "pageSha256": "e5ab9b2795e715e818c236d1aaf6fd116bfac488b47c878aed5a5ee4839a5963",
+          "officialReleaseSource": "https://www.cdjapan.co.jp/product/BVCL-464",
+          "sourceTracks": [
+            "誰にも渡せないよ",
+            "Winter gift",
+            "Everything",
+            "誰にも渡せないよ (Instrumental)",
+            "Winter gift (Instrumental)"
+          ],
+          "releaseDate": "2012-12-05",
+          "proof": "Sony正式发行信息和日本发售商的准确SKU、日期及完整CD曲序交叉核对；无包装展览图替代。"
+        },
+        "variantLabel": "A 初回限定 BVCL-464",
+        "catalogNumber": "BVCL-464",
+        "strictHd": false
+      },
+      "coverVariants": [
+        {
+          "title": "誰にも渡せないよ（日本初回限定A/B CD5曲版）",
+          "provider": "CDJapan Sony authorized retail",
+          "source": "https://www.cdjapan.co.jp/product/BVCL-466",
+          "url": "https://st.cdjapan.co.jp/pictures/l/14/33/BVCL-466.jpg?v=1",
+          "w": 500,
+          "h": 671,
+          "sha256": "c9e6e145a366a1252bf7174d46f329a6b8feb689deb189f9d9655431b3181c64",
+          "pixelSha256": "d0ce32aaafeb67b517bb353ea2859af846a5b865072502a878cb8a5f9d8f58a9",
+          "clarityReview": {
+            "method": "visual-original",
+            "verdict": "acceptable",
+            "reason": "独立实体B盘正式封面，真实原图500×671，同A盘不同人物场景和着装；非严格高清。",
+            "sha256": "c9e6e145a366a1252bf7174d46f329a6b8feb689deb189f9d9655431b3181c64",
+            "checkedAt": "2027-01-02"
+          },
+          "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+          "identityEvidence": {
+            "source": "https://www.cdjapan.co.jp/product/BVCL-466",
+            "sourceSha256": "a6cca4179a73039dee7ca54bbb081d47011efdca34e2d626da8e1280c367bb42",
+            "releaseDate": "2012-12-05",
+            "sourceTracks": [
+              "誰にも渡せないよ",
+              "Winter gift",
+              "Everything",
+              "誰にも渡せないよ (Instrumental)",
+              "Winter gift (Instrumental)"
+            ],
+            "proof": "发行方对应日本初回限定B BVCL-466，CD相同5曲按序确认；A版BVCL-464独立设计不同。"
+          },
+          "variantLabel": "初回限定B BVCL-466",
+          "catalogNumber": "BVCL-466",
+          "strictHd": false
+        }
+      ]
     },
     {
       "title": "VOICE",
@@ -2060,7 +2331,49 @@
       "catalogCount": 12,
       "catalogCountSource": "https://www.sonymusic.co.jp/artist/2am/discography/buy/BVCL-478",
       "intro": "日本专辑汇集《For you》《電話に出ない君に》等早前日语单曲和《Winter gift》等专辑曲；此版不含标准CD的追加曲《君も僕のように》。",
-      "introSource": "https://www.sonymusic.co.jp/artist/2am/info/415218"
+      "introSource": "https://www.sonymusic.co.jp/artist/2am/info/415218",
+      "cover": {
+        "title": "VOICE",
+        "provider": "CDJapan Sony authorized retail",
+        "source": "https://www.cdjapan.co.jp/product/BVCL-476",
+        "url": "https://st.cdjapan.co.jp/pictures/l/14/35/BVCL-476.jpg?v=1",
+        "w": 500,
+        "h": 673,
+        "sha256": "20d79ca696c90230b4f033e6421b4ca04b2334c3f78f639550ff8ffdb59c6725",
+        "pixelSha256": "5c514ff7c1117479b86e3ab90c96776e7b6fcd6a6714f432df66a201ab3b78c2",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "正式实体SKU公开商品照片为独立封面原件，真实解码500×673，构图、题字和人物总体可辨；细节有限，非严格高清。",
+          "sha256": "20d79ca696c90230b4f033e6421b4ca04b2334c3f78f639550ff8ffdb59c6725",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://www.cdjapan.co.jp/product/BVCL-476",
+          "pageSha256": "041f6fc23841052158add55e2dd8d075ff4e588f4e1713caf567a821869fa00a",
+          "officialReleaseSource": "https://www.sonymusic.co.jp/artist/2am/info/415218",
+          "sourceTracks": [
+            "For you ～君のためにできること～",
+            "電話に出ない君に",
+            "誰にも渡せないよ",
+            "First Love",
+            "Pretty Girl",
+            "笑ってあげられなくてごめん",
+            "Birthday",
+            "無邪気な笑顔で",
+            "壊れそう",
+            "Winter gift",
+            "Never let you go ～死んでも離さない～",
+            "愛の歌がRadioから"
+          ],
+          "releaseDate": "2013-01-09",
+          "proof": "Sony正式发行信息和日本发售商的准确SKU、日期及完整CD曲序交叉核对；无包装展览图替代。"
+        },
+        "variantLabel": "日本初回限定 A 12曲 BVCL-476",
+        "catalogNumber": "BVCL-476",
+        "strictHd": false
+      }
     },
     {
       "title": "VOICE [Japan Standard 13-song CD]",
@@ -2187,7 +2500,17 @@
         "title": "VOICE [Japan Standard 13-song CD]",
         "w": 480,
         "h": 476,
-        "note": "发行方官网对应的独立版次/数字发行原图，实下载解码并目视核实；仅用于网页引用。"
+        "note": "发行方官网对应的独立版次/数字发行原图，实下载解码并目视核实；仅用于网页引用。",
+        "sha256": "1e8c31ad9893044e56359f523685c7c18554606cb272a5099a786b3f2fb2e1c7",
+        "pixelSha256": "f21fc7085607b3498335d4f792fc073742883faa8815c589e767f5d4a4b7919a",
+        "strictHd": false,
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "Sony日本官网标准13曲实体版正式封面，480×476，肖像轮廓及题字可辨，非严格高清。",
+          "sha256": "1e8c31ad9893044e56359f523685c7c18554606cb272a5099a786b3f2fb2e1c7",
+          "checkedAt": "2027-01-02"
+        }
       }
     },
     {
@@ -2364,25 +2687,73 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "eff0d061eaa369a4f334a",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7a/42/b5/7a42b53a-94c0-8e51-9c4e-40e0f856404f/799975600048_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1695668665",
-        "w": 600,
-        "h": 600,
         "title": "One Spring Day",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "bb08a47e949d8a4b6a560040d5ef8208b577330496c5fab9248ad00408eee41c",
-        "pixelSha256": "2989b98b8a09822f1377f683f4dea72f67270709980dce6724dc65291c6761b2",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/1HsNgkGugONLgKqpqo0AWK",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d1b821deb38c262f9b9b733a",
+        "w": 640,
+        "h": 640,
+        "sha256": "b17e1092e1d5db7efa3b5e0fdc091d56d418148d0f9917125f82150b6e555a4e",
+        "pixelSha256": "53702df12f8f8e593a45c4788f48217ab0a22c0e96a0ae6cffc4d87124244ec0",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "bb08a47e949d8a4b6a560040d5ef8208b577330496c5fab9248ad00408eee41c",
-          "verdict": "unclear",
-          "reason": "中心小字明显软糊且人物脸部模糊。",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "acceptable",
+          "reason": "浅色拼贴原设计，人物脸部和小文字偏柔和，无严重压缩但不达严格清晰。",
+          "sha256": "b17e1092e1d5db7efa3b5e0fdc091d56d418148d0f9917125f82150b6e555a4e",
+          "checkedAt": "2027-01-02"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/1HsNgkGugONLgKqpqo0AWK",
+          "sourceSha256": "e236b7127e826b73070239da648670ab6cf90f95d265865b6ec94bf13492dc1c",
+          "releaseDate": "2013-03-05",
+          "sourceTracks": [
+            "Spring",
+            "너를 읽어보다",
+            "위로",
+            "어느 봄날",
+            "Sunshine",
+            "그때",
+            "그대 잊고",
+            "내게 온다",
+            "어느 봄날 (Instrumental)"
+          ],
+          "baselineTracks": [
+            "Spring",
+            "너를 읽어보다",
+            "위로",
+            "어느 봄날",
+            "Sunshine",
+            "그때",
+            "그대 잊고",
+            "내게 온다",
+            "어느 봄날 (Instrumental)"
+          ],
+          "creator": "2AM · Album · 2013 · 9 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7a/42/b5/7a42b53a-94c0-8e51-9c4e-40e0f856404f/799975600048_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1695668665",
+          "w": 600,
+          "h": 600,
+          "title": "One Spring Day",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+          "sha256": "bb08a47e949d8a4b6a560040d5ef8208b577330496c5fab9248ad00408eee41c",
+          "pixelSha256": "2989b98b8a09822f1377f683f4dea72f67270709980dce6724dc65291c6761b2",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "bb08a47e949d8a4b6a560040d5ef8208b577330496c5fab9248ad00408eee41c",
+            "verdict": "unclear",
+            "reason": "中心小字明显软糊且人物脸部模糊。",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        },
+        "strictHd": false
       },
       "catalogCount": 9,
       "catalogCountSource": "https://music.apple.com/us/album/one-spring-day/1695668665?uo=4"
@@ -2964,13 +3335,46 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "e98405f74ca60b2230904",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/e8/fb/62e8fb30-7b8f-7598-c8a1-2181ac97406f/8809856751782.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1698514413",
-        "w": 600,
-        "h": 600,
         "title": "1second 1minute 1hour (Original Webcomic Soundtrack)",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0kvfmlPE9ZmDt5gazP1jsG",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738f0ae99ffb5b5557b0932f69",
+        "w": 640,
+        "h": 640,
+        "sha256": "5fdbfe2dbec53f98bd9b52c7f2319ee9f6e4d71878829f32aa137d2444957e8a",
+        "pixelSha256": "24a8aaa23e3a1e7c591d5483c6b0a13fc1cc3b9ffea7974317997f5a93e5fbe8",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "5fdbfe2dbec53f98bd9b52c7f2319ee9f6e4d71878829f32aa137d2444957e8a",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/0kvfmlPE9ZmDt5gazP1jsG",
+          "sourceSha256": "45a9de72e13f272fae999e409c427c474e49b7291174a679a27f97c0e39b4f44",
+          "releaseDate": "2022-01-11",
+          "sourceTracks": [
+            "1second 1minute 1hour (Something Between Us X 2am)",
+            "1second 1minute 1hour (Something Between Us X 2am) - Instrumental"
+          ],
+          "baselineTracks": [
+            "1second 1minute 1hour (Something Between Us X 2am)",
+            "1second 1minute 1hour (Something Between Us X 2am) [Instrumental]"
+          ],
+          "creator": "2AM · Single · 2022 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/e8/fb/62e8fb30-7b8f-7598-c8a1-2181ac97406f/8809856751782.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1698514413",
+          "w": 600,
+          "h": 600,
+          "title": "1second 1minute 1hour (Original Webcomic Soundtrack)",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/1second-1minute-1hour-original-webcomic-soundtrack/1698514413?uo=4"
@@ -3025,13 +3429,46 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "ec73d33c883d0e4fea645",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/17/d8/1e/17d81eb8-29d7-f93f-456e-2f2b2c54baf1/190296160080.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1613512526",
-        "w": 600,
-        "h": 600,
         "title": "Though You're Gone",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/1nEda1QLoSyafOPglWAvD5",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c7e444fcacc9324308f18e5d",
+        "w": 640,
+        "h": 640,
+        "sha256": "665156fd8bc728bafc6590009f1da26f2c098b444d16a73b70f240cda5206e05",
+        "pixelSha256": "1e1c96723fc9c4282702f670c9c1366f9bb44513f909520af7c2cc8cd6f47e38",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "665156fd8bc728bafc6590009f1da26f2c098b444d16a73b70f240cda5206e05",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/1nEda1QLoSyafOPglWAvD5",
+          "sourceSha256": "6f652e88e960cb60db791bf419ca234964c171659fcd0b81d4143abf6bb73bbf",
+          "releaseDate": "2022-03-09",
+          "sourceTracks": [
+            "Though You're Gone",
+            "Though You're Gone - Instrumental"
+          ],
+          "baselineTracks": [
+            "Though You're Gone",
+            "Though You're Gone (Instrumental)"
+          ],
+          "creator": "2AM · Single · 2022 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/17/d8/1e/17d81eb8-29d7-f93f-456e-2f2b2c54baf1/190296160080.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1613512526",
+          "w": 600,
+          "h": 600,
+          "title": "Though You're Gone",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/though-youre-gone-single/1613512526?uo=4"
@@ -3078,25 +3515,58 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "e3e3c2c97bae74267ea3d",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/36/71/ed/3671eddc-4d5b-6603-9592-8f1cd2027b4a/cover_KM0016010_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1641684099",
-        "w": 600,
-        "h": 600,
         "title": "Love Lost",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
-        "sha256": "87cb49f12024ae0af8435d93e65b208f0ced98f9596b085eb79df240cb5415d2",
-        "pixelSha256": "7fe4dc2a247c9356caa52a5a397e6ea275c446d4f15b715013a24a55abaf25a7",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/73GcOMMjtWU30MrV9NblhT",
+        "url": "https://i.scdn.co/image/ab67616d0000b27354ea1b4b414baee60c4fc894",
+        "w": 640,
+        "h": 640,
+        "sha256": "39c42d08b8415e92cf99c7903af0025a6c4d84c9e6ea6f872b5160ebcea379ac",
+        "pixelSha256": "24f2abc2ceadc1b54e62fd8309271aad531d595eb988cc781c3296f8e01e6f26",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "87cb49f12024ae0af8435d93e65b208f0ced98f9596b085eb79df240cb5415d2",
-          "verdict": "unclear",
-          "reason": "600舞台群像人脸眼眉和衣纹偏软，真实细节不足",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "39c42d08b8415e92cf99c7903af0025a6c4d84c9e6ea6f872b5160ebcea379ac",
+          "checkedAt": "2027-01-02"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/73GcOMMjtWU30MrV9NblhT",
+          "sourceSha256": "7eebe5ed889bf1c5b35a905746f627c98a83c2a42cd6ad8161333f303c899ed6",
+          "releaseDate": "2022-08-25",
+          "sourceTracks": [
+            "Love Lost",
+            "Love Lost (Inst.)"
+          ],
+          "baselineTracks": [
+            "Love Lost",
+            "Love Lost (Instrumental)"
+          ],
+          "creator": "2AM · Single · 2022 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/36/71/ed/3671eddc-4d5b-6603-9592-8f1cd2027b4a/cover_KM0016010_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1641684099",
+          "w": 600,
+          "h": 600,
+          "title": "Love Lost",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。",
+          "sha256": "87cb49f12024ae0af8435d93e65b208f0ced98f9596b085eb79df240cb5415d2",
+          "pixelSha256": "7fe4dc2a247c9356caa52a5a397e6ea275c446d4f15b715013a24a55abaf25a7",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "87cb49f12024ae0af8435d93e65b208f0ced98f9596b085eb79df240cb5415d2",
+            "verdict": "unclear",
+            "reason": "600舞台群像人脸眼眉和衣纹偏软，真实细节不足",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/love-lost-single/1641684099?uo=4"
@@ -3143,13 +3613,46 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "e4f335b676f36bc1e11b5",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fa/e2/47/fae24792-a669-332b-96c3-0fef33340a32/191953309620.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1711178454",
-        "w": 600,
-        "h": 600,
         "title": "Without you",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/64AlSbEAtd9nW9QIzAphIW",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737e6eb159ce17225088091b17",
+        "w": 640,
+        "h": 640,
+        "sha256": "f2310cf296e8161dcbae33c6971a08395818b74242505732f9f8a88faa55be13",
+        "pixelSha256": "96ed0217050be37786f30fa2cb4267d8c184614edb7d3ab2f45e131e1146f0f5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "f2310cf296e8161dcbae33c6971a08395818b74242505732f9f8a88faa55be13",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/64AlSbEAtd9nW9QIzAphIW",
+          "sourceSha256": "18f2f429b5b7b7c3c6ebf728763b0e279df14fccfc072b2b9c0f226654bc3e4b",
+          "releaseDate": "2023-10-12",
+          "sourceTracks": [
+            "Without you",
+            "Without you - Inst."
+          ],
+          "baselineTracks": [
+            "Without you",
+            "Without you (Inst.)"
+          ],
+          "creator": "2AM · Single · 2023 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fa/e2/47/fae24792-a669-332b-96c3-0fef33340a32/191953309620.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1711178454",
+          "w": 600,
+          "h": 600,
+          "title": "Without you",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/without-you-single/1711178454?uo=4"
@@ -3176,13 +3679,44 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "e2db02d020ef94bd52645",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/59/a6/71/59a671aa-cd67-30c1-391c-e1906310011d/cover_KM0019329_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1723264655",
-        "w": 600,
-        "h": 600,
         "title": "If you change your mind",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3weNRiyxsmegdxmYnH458o",
+        "url": "https://i.scdn.co/image/ab67616d0000b2738dd67c9bd97a0c28d0ce49a4",
+        "w": 640,
+        "h": 640,
+        "sha256": "d2c321e165ae9a22c7bed57c591274e76ba001fa3dad52b31db1b7445388933c",
+        "pixelSha256": "72a7090e16f2d6e3a12e456c4fcb5cf193f5079348400a2943819fe386a3ceb4",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "d2c321e165ae9a22c7bed57c591274e76ba001fa3dad52b31db1b7445388933c",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/3weNRiyxsmegdxmYnH458o",
+          "sourceSha256": "347469a3bc5338bd7933adcc454be82566a5860122942d7cc0c746fa5c0fd406",
+          "releaseDate": "2024-01-02",
+          "sourceTracks": [
+            "If you change your mind"
+          ],
+          "baselineTracks": [
+            "If you change your mind"
+          ],
+          "creator": "2AM · Single · 2024 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/59/a6/71/59a671aa-cd67-30c1-391c-e1906310011d/cover_KM0019329_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1723264655",
+          "w": 600,
+          "h": 600,
+          "title": "If you change your mind",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/if-you-change-your-mind-single/1723264655?uo=4"
@@ -3237,13 +3771,47 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "e5a5f2342de4929522066",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/17/d1/1f/17d11ff2-9968-b85a-1334-bd52b5785aa9/cover_KM0019430_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1727471135",
-        "w": 600,
-        "h": 600,
         "title": "Echoes of Love's Journey",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/47hSjN7XfyMAJVxtoIQ8ra",
+        "url": "https://i.scdn.co/image/ab67616d0000b27392fc127dd25e3ba9adc8f4c0",
+        "w": 640,
+        "h": 640,
+        "sha256": "002c0d9984880e26218872900ce40a95a867b5b6cd238467ba6b7227d4501217",
+        "pixelSha256": "69d552420d3456018161bc59e61da28d29463e853bf896083e90788b9c6786d9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "画面本身使用黑白动态模糊和流动效果，题字及鸟枝轮廓可辨；非严格高清。",
+          "sha256": "002c0d9984880e26218872900ce40a95a867b5b6cd238467ba6b7227d4501217",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/47hSjN7XfyMAJVxtoIQ8ra",
+          "sourceSha256": "d0f61f2dc4627e0f28ae2c0dae2bbdf866e2838d542d4b294b597ad37cc686ee",
+          "releaseDate": "2024-01-30",
+          "sourceTracks": [
+            "Echoes of Love's Journey",
+            "Echoes of Love's Journey (Inst.)"
+          ],
+          "baselineTracks": [
+            "Echoes of Love's Journey",
+            "Echoes of Love's Journey (Instrumental)"
+          ],
+          "creator": "2AM · Single · 2024 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/17/d1/1f/17d11ff2-9968-b85a-1334-bd52b5785aa9/cover_KM0019430_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1727471135",
+          "w": 600,
+          "h": 600,
+          "title": "Echoes of Love's Journey",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        },
+        "strictHd": false
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/echoes-of-loves-journey-single/1727471135?uo=4"
@@ -3274,13 +3842,44 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "eb4b21165adce688eef1d",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/63/3c/4d633c3e-6920-c30a-218b-b19e96bcc4d7/cover_KM0020539_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1777219781",
-        "w": 600,
-        "h": 600,
         "title": "Propose",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/12paxeowrYyokAzpPMick5",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ec51a6e77171006b0d128f2f",
+        "w": 640,
+        "h": 640,
+        "sha256": "150ecca6ccce79b0dab736af7f1331e42f23aef6b3d14968c1c186b7bf44c7ca",
+        "pixelSha256": "3d6e227808cbb1f78ddabeab3c1b6162a857833d0bbb973bf04b5ad2bcc3b883",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "150ecca6ccce79b0dab736af7f1331e42f23aef6b3d14968c1c186b7bf44c7ca",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/12paxeowrYyokAzpPMick5",
+          "sourceSha256": "f1cef00f7be1c45f8da2979fcb82c4915af635541ed3b6c895a816d732019f43",
+          "releaseDate": "2024-11-08",
+          "sourceTracks": [
+            "Propose"
+          ],
+          "baselineTracks": [
+            "Propose"
+          ],
+          "creator": "2AM · Single · 2024 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/63/3c/4d633c3e-6920-c30a-218b-b19e96bcc4d7/cover_KM0020539_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1777219781",
+          "w": 600,
+          "h": 600,
+          "title": "Propose",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/propose-single/1777219781?uo=4"
@@ -3335,13 +3934,46 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "e2b8981c353aff245496e",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/cd/2d/cccd2d57-9559-e145-45cd-ca0ed7992391/888272150674.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1804500729",
-        "w": 600,
-        "h": 600,
         "title": "Moment",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2q3PlEyPPjONpuZPh83XWz",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734fd92d45142e0c6e4545c58f",
+        "w": 640,
+        "h": 640,
+        "sha256": "f03e887ee75f459ab17bcb65758e8f95bcfc4c510d2a207ef10278dbfd267fea",
+        "pixelSha256": "796817f4759a61124623a7ffe9d272cdb54d175e9cb897c4f14bafc6fb5899b5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "f03e887ee75f459ab17bcb65758e8f95bcfc4c510d2a207ef10278dbfd267fea",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/2q3PlEyPPjONpuZPh83XWz",
+          "sourceSha256": "3fb873d59239b6760e996e714f935ba45b49f9b94d0c09dd110673689519cca3",
+          "releaseDate": "2025-03-30",
+          "sourceTracks": [
+            "Moment",
+            "Moment - Instrumental"
+          ],
+          "baselineTracks": [
+            "Moment",
+            "Moment (Instrumental)"
+          ],
+          "creator": "2AM · Single · 2025 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/cd/2d/cccd2d57-9559-e145-45cd-ca0ed7992391/888272150674.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1804500729",
+          "w": 600,
+          "h": 600,
+          "title": "Moment",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        }
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/moment-single/1804500729?uo=4"
@@ -3388,13 +4020,47 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "ec46d363eaeeeb3cf6c82",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/eb/f9/94ebf954-75a2-f387-ad8a-acf45fdc8c92/cover_KM0022859_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1815181065",
-        "w": 600,
-        "h": 600,
         "title": "Beautiful Days",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5e09GzU4VA4DPxTLwJQ5T5",
+        "url": "https://i.scdn.co/image/ab67616d0000b27309ca45efb20765a34221fdb2",
+        "w": 640,
+        "h": 640,
+        "sha256": "1c2ac3c5d84244abc45220540bbd463cce37c10c11147bfb8d9b46de269479d3",
+        "pixelSha256": "0667fbbbdc2895f691f33d11cfc04105f3e0dc6a793056d6948cf6403c15abf0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实原设计是运动鸟群构图，部分飞鸟轮廓刻意模糊，题字可辨；非严格高清。",
+          "sha256": "1c2ac3c5d84244abc45220540bbd463cce37c10c11147bfb8d9b46de269479d3",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/5e09GzU4VA4DPxTLwJQ5T5",
+          "sourceSha256": "30519c9b12ff0ec3217b3f0e6b9fa9bce7d8e421876d1e200a1c5d9f30604496",
+          "releaseDate": "2025-05-18",
+          "sourceTracks": [
+            "Beautiful Days",
+            "Beautiful Days (Inst.)"
+          ],
+          "baselineTracks": [
+            "Beautiful Days",
+            "Beautiful Days (Instrumental)"
+          ],
+          "creator": "2AM · Single · 2025 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/eb/f9/94ebf954-75a2-f387-ad8a-acf45fdc8c92/cover_KM0022859_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1815181065",
+          "w": 600,
+          "h": 600,
+          "title": "Beautiful Days",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        },
+        "strictHd": false
       },
       "catalogCount": 2,
       "catalogCountSource": "https://music.apple.com/us/album/beautiful-days-single/1815181065?uo=4"
@@ -3421,13 +4087,44 @@
       "editionNote": "Apple Music 美国公开数字版日期及曲序；其他地区、实体版另核。",
       "routeId": "e130c3f52089b26529759",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/27/03/7b2703a5-17a5-da5c-fb67-912ee4049a2a/8804775410406.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/6773984214",
-        "w": 600,
-        "h": 600,
         "title": "Like a Movie",
-        "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/1PHSqDeBsBadv3v7KzlQUc",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739f14d842818cb26341bf5a44",
+        "w": 640,
+        "h": 640,
+        "sha256": "6aa2f4922ab181c07f049787d43394fc518fb04838e3b923f46914f479e533a2",
+        "pixelSha256": "034eaeaf25276ca15689d11da0f5e55955dd1ce1dd4e57418cc1e24ccabe9151",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "6aa2f4922ab181c07f049787d43394fc518fb04838e3b923f46914f479e533a2",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/1PHSqDeBsBadv3v7KzlQUc",
+          "sourceSha256": "8ce60d9ccb82298d883b0a013b20d386b0b681575880d9b99ecc703a2dae40fe",
+          "releaseDate": "2026-06-04",
+          "sourceTracks": [
+            "Like a Movie"
+          ],
+          "baselineTracks": [
+            "Like a Movie"
+          ],
+          "creator": "2AM · Single · 2026 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/27/03/7b2703a5-17a5-da5c-fb67-912ee4049a2a/8804775410406.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/6773984214",
+          "w": 600,
+          "h": 600,
+          "title": "Like a Movie",
+          "note": "同一发行、同一原始封面资源；实解码和旧图一致性、细节残差核验。浏览器展示引用。"
+        }
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/like-a-movie-single/6773984214?uo=4"
@@ -3557,7 +4254,49 @@
       "format": "CD+DVD",
       "routeId": "e1adc3fc59a75c09d103c",
       "intro": "初回限定B音频部分保留《For you》《電話に出ない君に》《Winter gift》等曲，但不含通常版的追加曲《君も僕のように》。",
-      "introSource": "https://www.sonymusic.co.jp/artist/2am/discography/buy/BVCL-478"
+      "introSource": "https://www.sonymusic.co.jp/artist/2am/discography/buy/BVCL-478",
+      "cover": {
+        "title": "VOICE (Japan 初回生産限定B)",
+        "provider": "CDJapan Sony authorized retail",
+        "source": "https://www.cdjapan.co.jp/product/BVCL-478",
+        "url": "https://st.cdjapan.co.jp/pictures/l/14/37/BVCL-478.jpg?v=1",
+        "w": 500,
+        "h": 669,
+        "sha256": "cdb562eb8dc033b429cb3022e4ef4b16b390ff8f2d255c5da94fb6c5263aba75",
+        "pixelSha256": "868c0627542464e58d54d2a662942c72da277339166f4318c3df93e9097187a5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "正式实体SKU公开商品照片为独立封面原件，真实解码500×669，构图、题字和人物总体可辨；细节有限，非严格高清。",
+          "sha256": "cdb562eb8dc033b429cb3022e4ef4b16b390ff8f2d255c5da94fb6c5263aba75",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://www.cdjapan.co.jp/product/BVCL-478",
+          "pageSha256": "0f4e020c12591243d4810f277c1fe2e6fd5caf994e794b8b7571c811a6f3a43e",
+          "officialReleaseSource": "https://www.sonymusic.co.jp/artist/2am/info/415218",
+          "sourceTracks": [
+            "For you ～君のためにできること～",
+            "電話に出ない君に",
+            "誰にも渡せないよ",
+            "First Love",
+            "Pretty Girl",
+            "笑ってあげられなくてごめん",
+            "Birthday",
+            "無邪気な笑顔で",
+            "壊れそう",
+            "Winter gift",
+            "Never let you go ～死んでも離さない～",
+            "愛の歌がRadioから"
+          ],
+          "releaseDate": "2013-01-09",
+          "proof": "Sony正式发行信息和日本发售商的准确SKU、日期及完整CD曲序交叉核对；无包装展览图替代。"
+        },
+        "variantLabel": "日本初回限定 B 12曲 BVCL-478",
+        "catalogNumber": "BVCL-478",
+        "strictHd": false
+      }
     }
   ],
   "routeHistory": [

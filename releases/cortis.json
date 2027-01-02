@@ -429,7 +429,19 @@
         "w": 640,
         "h": 640,
         "title": "MOTION (feat. Juicy J)",
-        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。"
+        "note": "同发行及同原Artwork标识；Spotify官网明确大图URL，实解码、尺寸与细节验证。浏览器展示引用。",
+        "sha256": "3a24734b796082247767bd4bee3991d2854638426d3c33fe91e6adeab583d5c3",
+        "pixelSha256": "e1f704cb8e42b41bea6e911e25021ce938e1daf8806442be017a22f61058f17d",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "3a24734b796082247767bd4bee3991d2854638426d3c33fe91e6adeab583d5c3",
+          "reason": "故意运动模糊画面，普通可辨",
+          "checkedAt": "2027-01-02T03:12:00+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "rights": {
         "name": "℗ 2026 BIGHIT MUSIC",
@@ -651,7 +663,18 @@
         "title": "REDRED (Conceptual Performance Film)",
         "w": 640,
         "h": 360,
-        "method": "Spotify同一专辑ID的oEmbed原封面，尺寸已实际读取；仅通过浏览器临时缓存显示，不将受限原图写入公开Git历史。"
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "sha256": "254ff5ae7e87ef2de812298808a78885aedf33800a2690b09c9807082d289336",
+        "pixelSha256": "57b51c2efa78e1b6086f8d2ff5896941d036cc84d499f85c0c176865f9bf2d37",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "254ff5ae7e87ef2de812298808a78885aedf33800a2690b09c9807082d289336",
+          "reason": "真实官方场景图，人物细节有柔焦，普通",
+          "checkedAt": "2027-01-02T03:12:00+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://open.spotify.com/album/7JCDz05dMWeVTZV4J7USnk"

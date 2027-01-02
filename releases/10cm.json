@@ -115,13 +115,66 @@
       },
       "routeId": "ea3d2c35b8ba91284a428",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/8f/f7/ae8ff722-b0ab-4540-aee6-9b6c952db1de/5055946702438.png/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/1809385483",
-        "w": 600,
-        "h": 600,
         "title": "1.0",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/12ubeUaBlWdb0cWZfmvtj2",
+        "url": "https://i.scdn.co/image/ab67616d0000b273649e2fd980847817fb82923c",
+        "w": 640,
+        "h": 640,
+        "sha256": "e13f3b3b9605c41e7b8aca82b7c108bffb9a54d279aeeb631c06d3b575f335b5",
+        "pixelSha256": "a21df64f9040902595ed9098ae65a94c14741debbd1fb3d7b086839e7780b72b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "e13f3b3b9605c41e7b8aca82b7c108bffb9a54d279aeeb631c06d3b575f335b5",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/12ubeUaBlWdb0cWZfmvtj2",
+          "sourceSha256": "f679d1b4a485e01126c1d8fca040403be919db1f786676cefc5d607654414919",
+          "releaseDate": "2011-02-10",
+          "sourceTracks": [
+            "Kingstar",
+            "Friendship, About That Bitterness",
+            "That's Not…",
+            "Talk",
+            "Love in the Milky Way Cafe",
+            "Beautiful",
+            "It's So Nice (1.0 Re-recording Version)",
+            "Softness",
+            "Curly Hair",
+            "Rebirth",
+            "Hey Billy",
+            "Beautiful Moon"
+          ],
+          "baselineTracks": [
+            "Kingstar",
+            "Friendship, About That Bitterness",
+            "That's Not…",
+            "Talk",
+            "Love in the Milky Way Cafe",
+            "Beautiful",
+            "It's so Nice (1.0 Re - Recording Version)",
+            "Softness",
+            "Curly Hair",
+            "Rebirth",
+            "Hey Billy",
+            "Beautiful Moon"
+          ],
+          "creator": "10CM · Album · 2011 · 12 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/8f/f7/ae8ff722-b0ab-4540-aee6-9b6c952db1de/5055946702438.png/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/1809385483",
+          "w": 600,
+          "h": 600,
+          "title": "1.0",
+          "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        }
       },
       "catalogCount": 12,
       "catalogCountSource": "https://music.apple.com/us/album/1-0/1809385483?uo=4"
@@ -165,13 +218,42 @@
       "typeSource": "https://music.apple.com/us/album/lovely-runner-original-television-soundtrack-pt-8-single/1745664123",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/e6/e8/13e6e889-c2a5-95f0-2936-5c3994fb306e/888272134100_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/lovely-runner-original-television-soundtrack-pt-8-single/1745664123",
+        "title": "Lovely Runner (Original Television Soundtrack), Pt. 8",
+        "provider": "Genie",
+        "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/085/141/743/85141743_1715587978264_1_600x600.JPG/dims/resize/Q_80,0",
         "w": 600,
         "h": 600,
-        "title": "Lovely Runner (Original Television Soundtrack), Pt. 8",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "sha256": "ee65564e81c52c2eb930c18e705728063d2752a14e1edd96b1d9745d8db81098",
+        "pixelSha256": "ce69082bdd2ea4d110260c475f4898eadf5deed356a536303b6d712a71b7365e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "正式两曲OST图原解码600×600，标题、人物脸部、衣领与边框清楚。",
+          "sha256": "ee65564e81c52c2eb930c18e705728063d2752a14e1edd96b1d9745d8db81098",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+          "sourceSha256": "852bdf49afd2484960254891faa517a5c2b5cd1404eeb800b31cd4b0f1ad7638",
+          "releaseDate": "2024-05-14",
+          "sourceTracks": [
+            "Spring Snow",
+            "Spring Snow (Instrumental)"
+          ],
+          "proof": "2024-05-14 10CM，봄눈及其伴奏，完整2曲；Genie及Melon官方同日期。",
+          "corroboration": "https://www.melon.com/album/detail.htm?albumId=11487566"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/e6/e8/13e6e889-c2a5-95f0-2936-5c3994fb306e/888272134100_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/lovely-runner-original-television-soundtrack-pt-8-single/1745664123",
+          "w": 600,
+          "h": 600,
+          "title": "Lovely Runner (Original Television Soundtrack), Pt. 8",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "e1a0d9329c487c12806a7",
       "catalogCount": 2,
@@ -1517,13 +1599,46 @@
       "typeSource": "https://music.apple.com/us/album/do-you-think-of-me-single/1475601843",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/80/60/0d/80600dab-4797-ab2a-3849-25fbc1b01b19/191953043241.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/do-you-think-of-me-single/1475601843",
-        "w": 600,
-        "h": 600,
         "title": "Do You Think of Me?",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7pOrzU2NCcOT1QxvBX70Fe",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734af22914c24487050cf85a7a",
+        "w": 640,
+        "h": 640,
+        "sha256": "996b6fdf90e2bcba60399db5da2cdb2605f7058c14cabae7701175dda60f8add",
+        "pixelSha256": "7e2450ce478fcc5a639ccb2a03d845b6af857fdb84dcad1dbd6c237861659479",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "996b6fdf90e2bcba60399db5da2cdb2605f7058c14cabae7701175dda60f8add",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/7pOrzU2NCcOT1QxvBX70Fe",
+          "sourceSha256": "7793c83117bc381ca9cd81cd9cb6e57267b99f51b649b9908be0220f99dc4f61",
+          "releaseDate": "2019-08-06",
+          "sourceTracks": [
+            "Do You Think Of Me?",
+            "Do You Think Of Me? - Instrumental"
+          ],
+          "baselineTracks": [
+            "Do You Think of Me?",
+            "Do You Think of Me? (Instrumental)"
+          ],
+          "creator": "10CM · Single · 2019 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/80/60/0d/80600dab-4797-ab2a-3849-25fbc1b01b19/191953043241.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/do-you-think-of-me-single/1475601843",
+          "w": 600,
+          "h": 600,
+          "title": "Do You Think of Me?",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "eb6cd21322c402728c307",
       "catalogCount": 2,
@@ -1658,13 +1773,46 @@
       "typeSource": "https://music.apple.com/us/album/start-up-original-television-soundtrack-pt-6-single/1538114881",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/47/b2/2e/47b22e7d-1ab7-ff30-405d-328cfedec0b3/8809764924957.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/start-up-original-television-soundtrack-pt-6-single/1538114881",
-        "w": 600,
-        "h": 600,
         "title": "START-UP (Original Television Soundtrack), Pt. 6",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7wzFqr0yCbjdcjjKpfBi1B",
+        "url": "https://i.scdn.co/image/ab67616d0000b2737a0670b0417c230d6465505b",
+        "w": 640,
+        "h": 640,
+        "sha256": "f06e9ff526a40f3a3b0b890169abdbc7d871cbc4cb66cb6c15f3da47f87d95af",
+        "pixelSha256": "c2ec864e68b95aec287a820fdbd83283ad1d9791432d6106e5559935f7f34d1b",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "f06e9ff526a40f3a3b0b890169abdbc7d871cbc4cb66cb6c15f3da47f87d95af",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/7wzFqr0yCbjdcjjKpfBi1B",
+          "sourceSha256": "c0b481910e966cbc65a132d7295f9900c630e621c451c30efd3b2d823c16095a",
+          "releaseDate": "2020-10-31",
+          "sourceTracks": [
+            "Where Is Dream",
+            "Where Is Dream - Instrumental"
+          ],
+          "baselineTracks": [
+            "Where Is Dream",
+            "Where Is Dream (Instrumental)"
+          ],
+          "creator": "10CM · Single · 2020 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/47/b2/2e/47b22e7d-1ab7-ff30-405d-328cfedec0b3/8809764924957.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/start-up-original-television-soundtrack-pt-6-single/1538114881",
+          "w": 600,
+          "h": 600,
+          "title": "START-UP (Original Television Soundtrack), Pt. 6",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "e88bfde17c2f49fe3149f",
       "catalogCount": 2,
@@ -1719,13 +1867,42 @@
       "typeSource": "https://music.apple.com/us/album/tight-single/1532837578",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d6/2b/06/d62b0612-3796-888c-ec50-b03a348c240a/8809712287929.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/tight-single/1532837578",
-        "w": 600,
-        "h": 600,
         "title": "Tight",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "POCLANOS official distributor",
+        "source": "https://poclanos.com/album/tight/",
+        "url": "https://poclanos.com/drmvsn/wp-content/uploads/2020/09/0922_18_1.jpg",
+        "w": 1000,
+        "h": 1000,
+        "sha256": "b4e3167413aad36ff13f219664cc30a3662b7bc6cd88ffba240c3376d73be6bc",
+        "pixelSha256": "6d1d170aa9269d4918aca06e764172f9bdf310f632dff694eccd8f6fdfdbd870",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "发行方原始1000×1000，渐变球体美术原设计低对比但绿色题字与真实图像颗粒可辨。",
+          "sha256": "b4e3167413aad36ff13f219664cc30a3662b7bc6cd88ffba240c3376d73be6bc",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://poclanos.com/album/tight/",
+          "sourceSha256": "b684ef48080d5bbb8c359d091664e7d8f041fb5f70f68364834e3fc45661b8d8",
+          "releaseDate": "2020-09-22",
+          "sourceTracks": [
+            "Tight",
+            "Tight (Instrumental)"
+          ],
+          "proof": "发行方2020-09-22《4.5》/Tight 2曲，本版明确Tight与Tight(Inst.)，Apple国际区简化专辑名Tight。",
+          "corroboration": "https://www.genie.co.kr/detail/albumInfo?axnm=81599347"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d6/2b/06/d62b0612-3796-888c-ec50-b03a348c240a/8809712287929.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/tight-single/1532837578",
+          "w": 600,
+          "h": 600,
+          "title": "Tight",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "ef70ddb503ee9e3dec890",
       "catalogCount": 2,
@@ -1780,13 +1957,47 @@
       "typeSource": "https://music.apple.com/us/album/tell-me-that-you-love-me-pt-3-original-soundtrack-single/1720340197",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/46/b8/7d/46b87dbd-f023-0c06-9303-e047a66e743e/888272127270_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/tell-me-that-you-love-me-pt-3-original-soundtrack-single/1720340197",
-        "w": 600,
-        "h": 600,
         "title": "Tell Me That You Love Me, Pt. 3 (Original Soundtrack)",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2tsokRNZin7HIUBQ8xyRmL",
+        "url": "https://i.scdn.co/image/ab67616d0000b273b7eccd5069bb016461657902",
+        "w": 640,
+        "h": 640,
+        "sha256": "b17642630a22e139ea0f582e7a20ff726939a92efd2f8ee8af9b1390bcea656a",
+        "pixelSha256": "e767d1997e703907ecf72d92543e596bcf034a3a620ee43e7439203e6da4dcd3",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "原封面剧照有人工光晕、景深与低对比，标题可辨；真实平台640像素，非严格高清。",
+          "sha256": "b17642630a22e139ea0f582e7a20ff726939a92efd2f8ee8af9b1390bcea656a",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/2tsokRNZin7HIUBQ8xyRmL",
+          "sourceSha256": "0c83e08c5e91269eb55ebff19884a4b6fe9ff7704a506fd8f5479cc99cd61533",
+          "releaseDate": "2023-12-12",
+          "sourceTracks": [
+            "try not to cry",
+            "try not to cry - Instrumental"
+          ],
+          "baselineTracks": [
+            "try not to cry",
+            "try not to cry (Instrumental)"
+          ],
+          "creator": "10CM · Single · 2023 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/46/b8/7d/46b87dbd-f023-0c06-9303-e047a66e743e/888272127270_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/tell-me-that-you-love-me-pt-3-original-soundtrack-single/1720340197",
+          "w": 600,
+          "h": 600,
+          "title": "Tell Me That You Love Me, Pt. 3 (Original Soundtrack)",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        },
+        "strictHd": false
       },
       "routeId": "e1e32c3af9a5ad54f18b0",
       "catalogCount": 2,
@@ -1980,13 +2191,47 @@
       "typeSource": "https://music.apple.com/us/album/our-unwritten-seoul-original-soundtrack-part-2-single/1818092008",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/20/87/bb20879d-e642-e490-f589-bc3c683d5aeb/191953451039.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/our-unwritten-seoul-original-soundtrack-part-2-single/1818092008",
-        "w": 600,
-        "h": 600,
         "title": "Our Unwritten Seoul (Original Soundtrack) Part.2",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7cA84FXgZmBkrC2QWGXzm2",
+        "url": "https://i.scdn.co/image/ab67616d0000b273cae7acc460d5db64c7d72e0c",
+        "w": 640,
+        "h": 640,
+        "sha256": "f1254dd656909f8db36db01733b09a11fe6695180bc825ca7d6426c5409e63e5",
+        "pixelSha256": "fbfc2f0730ddfa7bacc5d81c31d4f4bf2d820f1d8fcaf004c3b5b66479829378",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "光晕与逆光雾化是正式剧照原设计，轮廓和文字可辨但细节有限；非严格高清。",
+          "sha256": "f1254dd656909f8db36db01733b09a11fe6695180bc825ca7d6426c5409e63e5",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/7cA84FXgZmBkrC2QWGXzm2",
+          "sourceSha256": "ad2736be70311bc8cb15f3b6c446ecac96ec19e8f2ac1f8481062db3659fa42b",
+          "releaseDate": "2025-06-07",
+          "sourceTracks": [
+            "Hush of Sunset",
+            "Hush of Sunset - Inst."
+          ],
+          "baselineTracks": [
+            "Hush of Sunset",
+            "Hush of Sunset (Inst.)"
+          ],
+          "creator": "10CM · Single · 2025 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/20/87/bb20879d-e642-e490-f589-bc3c683d5aeb/191953451039.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/our-unwritten-seoul-original-soundtrack-part-2-single/1818092008",
+          "w": 600,
+          "h": 600,
+          "title": "Our Unwritten Seoul (Original Soundtrack) Part.2",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        },
+        "strictHd": false
       },
       "routeId": "e4a484ce1ec01e9b6e568",
       "catalogCount": 2,
@@ -2358,13 +2603,53 @@
       "typeSource": "https://music.apple.com/us/album/americano-single/1809805020",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/20/9f/c0209f9e-e43d-504f-f542-a09b04b0885e/5055946702452.png/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/americano-single/1809805020",
-        "w": 600,
-        "h": 600,
         "title": "Americano",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3KvRFnETMbQ8O84vLeL6LP",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c864ccd04f6bf618c139186d",
+        "w": 640,
+        "h": 640,
+        "sha256": "eeaeb4e3be924838dbeb04501a337ed7d087495f195ae35e7e64d0693ea54291",
+        "pixelSha256": "fea7caccc3d10d543596c97ad8556e210062bc33f196d6f31f664f80e1ff35c5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "真实官网2400px与Spotify640同设计；官网1:1标题边缘显著柔化和放大迹象，因此保留较轻的Spotify真图普通展示，不能把2400名义尺寸计高清。",
+          "sha256": "eeaeb4e3be924838dbeb04501a337ed7d087495f195ae35e7e64d0693ea54291",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/3KvRFnETMbQ8O84vLeL6LP",
+          "sourceSha256": "37becc91c62071a993c1b93217a297fa0b33363430d459adbaafa813d1ac2968",
+          "releaseDate": "2010-08-04",
+          "sourceTracks": [
+            "Americano"
+          ],
+          "baselineTracks": [
+            "Americano"
+          ],
+          "creator": "10CM · Single · 2010 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。",
+          "officialArtEvidence": {
+            "source": "https://poclanos.com/album/americano/",
+            "url": "https://poclanos.com/drmvsn/wp-content/uploads/2016/11/Americano_cover.jpg",
+            "w": 2400,
+            "h": 2400,
+            "sha256": "4a9d70a708a71825583c48e8c2ff179bef61b0e14ad9d71c31b2df891b36b0d3",
+            "verdict": "ordinary soft-resampled"
+          }
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/20/9f/c0209f9e-e43d-504f-f542-a09b04b0885e/5055946702452.png/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/americano-single/1809805020",
+          "w": 600,
+          "h": 600,
+          "title": "Americano",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        },
+        "strictHd": false
       },
       "routeId": "e53ffc2849da6b2c727bb",
       "catalogCount": 1,
@@ -2618,13 +2903,46 @@
       "typeSource": "https://music.apple.com/us/album/isle-of-me-from-sold-out-on-you-original-soundtrack/1894806052",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/98/4f/08984fd5-4e1b-8291-1bbf-80fe4c8588aa/191953537191.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/isle-of-me-from-sold-out-on-you-original-soundtrack/1894806052",
-        "w": 600,
-        "h": 600,
         "title": "Isle of Me (from Sold Out On You (Original Soundtrack) part 2)",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4s2GLhmj4bOfhQWs71kG5L",
+        "url": "https://i.scdn.co/image/ab67616d0000b27322f390f77aff2138fdaee678",
+        "w": 640,
+        "h": 640,
+        "sha256": "08e685352abeb90503e842d39bb42aa9192aaf99475931e1d256d5291eeee066",
+        "pixelSha256": "42221a19fb5a8da3d91534e30e70184c043ca6c9b1f4059bed26ce3a0b7a401e",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "08e685352abeb90503e842d39bb42aa9192aaf99475931e1d256d5291eeee066",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/4s2GLhmj4bOfhQWs71kG5L",
+          "sourceSha256": "aa2c204ed8dd985f1e130b7ec91515f1de9c6b3ab46622adf92f0dd1dc4df38c",
+          "releaseDate": "2026-04-23",
+          "sourceTracks": [
+            "Isle of Me",
+            "Isle of Me - Inst."
+          ],
+          "baselineTracks": [
+            "Isle of Me",
+            "Isle of Me (Inst.)"
+          ],
+          "creator": "10CM · Single · 2026 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/98/4f/08984fd5-4e1b-8291-1bbf-80fe4c8588aa/191953537191.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/isle-of-me-from-sold-out-on-you-original-soundtrack/1894806052",
+          "w": 600,
+          "h": 600,
+          "title": "Isle of Me (from Sold Out On You (Original Soundtrack) part 2)",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "e644bb22af6503b533c4a",
       "catalogCount": 2,
@@ -2842,13 +3160,42 @@
       "typeSource": "https://music.apple.com/us/album/tiramisu-cake-from-the-last-10-years-single/1739554160",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/4e/88/e34e8815-98ba-411c-524f-168ff85fb148/cover_KM0019701_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/tiramisu-cake-from-the-last-10-years-single/1739554160",
-        "w": 600,
-        "h": 600,
         "title": "Tiramisu Cake (From \"The Last 10 Years\")",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "OTOTOY Universal Music licensed digital retailer",
+        "source": "https://ototoy.jp/_/default/p/2100855",
+        "url": "https://imgs.ototoy.jp/imgs/jacket/2100/00000003.1714016036.6561orig.jpg",
+        "w": 1500,
+        "h": 1500,
+        "sha256": "41a73fdf98be704194e904822097b6fccc0ebe29762fa54625e5a9533d0ad244",
+        "pixelSha256": "5aa3d5dc18db017d0e4af2f8260cc88f0421c66d579ac6bb99ff0649bf859444",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原图1500×1500，1:1毛发、衣物材质和人物脸部细节真实锐利，未永久复制受保护封面。",
+          "sha256": "41a73fdf98be704194e904822097b6fccc0ebe29762fa54625e5a9533d0ad244",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://ototoy.jp/_/default/p/2100855",
+          "sourceSha256": "872bb7195f15ede0db27fdc0f723206193ed92c1023e3bf5901055e5c3b86960",
+          "originalReleaseDate": "2024-04-05",
+          "retailerMarketDate": "2024-05-08",
+          "tracks": [
+            "Tiramisu Cake",
+            "Tiramisu Cake (Instrumental)"
+          ],
+          "proof": "授权音源零售页明确列原发行日和日本上架日，曲数、完整曲目及艺人均与原档一致，图为公开独立正式封面。内容仅作公开图源引用，不访问地区限制音频。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/4e/88/e34e8815-98ba-411c-524f-168ff85fb148/cover_KM0019701_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/tiramisu-cake-from-the-last-10-years-single/1739554160",
+          "w": 600,
+          "h": 600,
+          "title": "Tiramisu Cake (From \"The Last 10 Years\")",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "eddc3dc387ad0308f532b",
       "catalogCount": 2,
@@ -3057,13 +3404,55 @@
       "typeSource": "https://music.apple.com/us/album/2-0/1811974452",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/85/b6/ae85b67a-f05b-982d-b472-118d6b7c4025/5055946702445.png/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/2-0/1811974452",
-        "w": 600,
-        "h": 600,
         "title": "2.0",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        "provider": "POCLANOS official distributor",
+        "source": "https://poclanos.com/album/2-0/",
+        "url": "https://poclanos.com/drmvsn/wp-content/uploads/2016/11/2_cover.jpg",
+        "w": 2400,
+        "h": 2400,
+        "sha256": "09824d777f0fe7fd829c01da96bd48b6a63d92e414d898c3972a95e6a4bbdd1e",
+        "pixelSha256": "484be7cd4d0f2836c1c8f4c54bc97a10baf421fa25f25ec2f7f234cc94a11372",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "发行授权公司原始2400×2400，1:1文字锐利，小字清楚，非简单放大。",
+          "sha256": "09824d777f0fe7fd829c01da96bd48b6a63d92e414d898c3972a95e6a4bbdd1e",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://poclanos.com/album/2-0/",
+          "sourceSha256": "de729b8fdc307a26af3f96e48f1f4ea911634dfbcdf4fb969f4dd9893d030f60",
+          "releaseDate": "2012-10-10",
+          "sourceTracks": [
+            "You and Me",
+            "Fine Thank You and You?",
+            "The Han's Farewell",
+            "Smelly Girl",
+            "Your Flowers",
+            "Red Dragonfly",
+            "Tonight",
+            "So…",
+            "Mind",
+            "Now Here's Enough",
+            "Corona",
+            "Tonight"
+          ],
+          "proof": "发行方同2012-10-10、完整12曲，其中第7 Tonight与第12 Tonight Clean Ver.明确区分；现有Apple曲位第12题名省略Clean Version，原字段保留，不擅自改题名。",
+          "corroboration": [
+            "https://www.genie.co.kr/detail/albumInfo?axnm=80317774",
+            "https://open.spotify.com/album/722gji1UGb8wztZttIs7qW"
+          ]
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/85/b6/ae85b67a-f05b-982d-b472-118d6b7c4025/5055946702445.png/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/2-0/1811974452",
+          "w": 600,
+          "h": 600,
+          "title": "2.0",
+          "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。"
+        }
       },
       "routeId": "ee5243ca541a7e7d85da4",
       "catalogCount": 12,
@@ -3685,13 +4074,44 @@
       "typeSource": "https://music.apple.com/us/album/follow-your-steps-feat-bibi-single/1828335202",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/7f/ba/1f7fba0f-96db-8262-cf97-45ff1ce659e4/cover_KM0023239_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/follow-your-steps-feat-bibi-single/1828335202",
-        "w": 600,
-        "h": 600,
         "title": "Follow Your Steps (feat. BIBI)",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7z9DTlk05LOOhdU9jQKZUg",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730af732e9cca6f814bd06e972",
+        "w": 640,
+        "h": 640,
+        "sha256": "1d2726b21b19c9b425bfd554c250581491f6c3dca1298c69038d929d804b3d59",
+        "pixelSha256": "cb20021eb945a3739b021d0daac5245f0189ed2d12df121ca58adbca06509536",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "1d2726b21b19c9b425bfd554c250581491f6c3dca1298c69038d929d804b3d59",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/7z9DTlk05LOOhdU9jQKZUg",
+          "sourceSha256": "76dcd413da4a6c0da9ce81eed094769b4e1ebbbb56cf3462db1d8b42f881d289",
+          "releaseDate": "2025-07-24",
+          "sourceTracks": [
+            "Follow Your Steps (Feat. BIBI)"
+          ],
+          "baselineTracks": [
+            "Follow Your Steps (feat. BIBI)"
+          ],
+          "creator": "10CM · Single · 2025 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/7f/ba/1f7fba0f-96db-8262-cf97-45ff1ce659e4/cover_KM0023239_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/follow-your-steps-feat-bibi-single/1828335202",
+          "w": 600,
+          "h": 600,
+          "title": "Follow Your Steps (feat. BIBI)",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "e5371fd1dde0191fb5ff0",
       "catalogCount": 1,
@@ -3746,13 +4166,47 @@
       "typeSource": "https://music.apple.com/us/album/%EB%A1%9C%EB%A7%A8%EC%8A%A4%EA%B0%80-%ED%95%84%EC%9A%94%ED%95%B4-2012-part1-single/1748734831",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/bf/2e/b1bf2e56-c916-bbfa-4810-386e0cef8a12/8809640913327_cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/%EB%A1%9C%EB%A7%A8%EC%8A%A4%EA%B0%80-%ED%95%84%EC%9A%94%ED%95%B4-2012-part1-single/1748734831",
-        "w": 600,
-        "h": 600,
         "title": "로맨스가 필요해 2012 PART1",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4HScwDK5rl07h70tK7gAG1",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730f2f8e2a38c2cacab9724e23",
+        "w": 640,
+        "h": 640,
+        "sha256": "540cfdba3556f3b02303b3993a908f6d8a1698058d09700dfb2aa132ad284942",
+        "pixelSha256": "781d8d7eb6172e0f391245df194b9e690f5f1d940c499a0acfaaaa701d1b26a0",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "早期剧照封面文字、人物轮廓可辨，细小面部与花枝较柔和；非严格高清。",
+          "sha256": "540cfdba3556f3b02303b3993a908f6d8a1698058d09700dfb2aa132ad284942",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/4HScwDK5rl07h70tK7gAG1",
+          "sourceSha256": "07afcec66f5a09e6a4094b127b7129668978d2ad1942279cf3fe5c31152aab06",
+          "releaseDate": "2012-06-18",
+          "sourceTracks": [
+            "Only U",
+            "Only U(inst)"
+          ],
+          "baselineTracks": [
+            "Only U",
+            "Only U(inst)"
+          ],
+          "creator": "10CM · Single · 2012 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/bf/2e/b1bf2e56-c916-bbfa-4810-386e0cef8a12/8809640913327_cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/%EB%A1%9C%EB%A7%A8%EC%8A%A4%EA%B0%80-%ED%95%84%EC%9A%94%ED%95%B4-2012-part1-single/1748734831",
+          "w": 600,
+          "h": 600,
+          "title": "로맨스가 필요해 2012 PART1",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        },
+        "strictHd": false
       },
       "routeId": "eacd08ef4ab8b42d6d8e0",
       "catalogCount": 2,
@@ -3789,13 +4243,47 @@
       "typeSource": "https://music.apple.com/us/album/%EC%9C%A4%EC%9D%BC%EC%83%81-%EC%9E%91%EA%B3%A1%EA%B0%80-21%EC%A3%BC%EB%85%84-%EA%B8%B0%EB%85%90-%EC%95%A8%EB%B2%94-im-21-pt-1-single/1547798768",
       "editionNote": "同版母版2曲；此处仅列对应艺人参与/署名曲位：第1曲 애상（10CM）。不代表个人整碟。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/43/4e/85434e53-821f-a49b-99bb-0fb72d74fc59/191953099767.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/%EC%9C%A4%EC%9D%BC%EC%83%81-%EC%9E%91%EA%B3%A1%EA%B0%80-21%EC%A3%BC%EB%85%84-%EA%B8%B0%EB%85%90-%EC%95%A8%EB%B2%94-im-21-pt-1-single/1547798768",
-        "w": 600,
-        "h": 600,
         "title": "윤일상 작곡가 21주년 기념 앨범 I'm 21, Pt.1",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/1m9YpaP1sniECJdfws6U4d",
+        "url": "https://i.scdn.co/image/ab67616d0000b2736ef45ebf3d55567ebdece7f0",
+        "w": 640,
+        "h": 640,
+        "sha256": "86c4b3dbe5ffad4880dd01f976bfb34cbba0c3a824894dd21b60fc847833027e",
+        "pixelSha256": "e0cd76e91f07fe8a45e031b09e2654ea1c7a4f74e57abf3d43d00e472d651349",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "正式640×640，完整图及1:1局部细节清晰。旧Apple图不能解码，不宣称新旧视觉升级。",
+          "sha256": "86c4b3dbe5ffad4880dd01f976bfb34cbba0c3a824894dd21b60fc847833027e",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/1m9YpaP1sniECJdfws6U4d",
+          "sourceSha256": "0c8ac9f83ee04e02ebc73f4f264a1802390189d50162e387a57a9abcaae1084c",
+          "releaseDate": "2012-01-05",
+          "sourceTracks": [
+            "애상",
+            "I'm missing you"
+          ],
+          "baselineTracks": [
+            "애상"
+          ],
+          "creator": "10CM · Single · 2012 · 2 songs",
+          "proof": "原档是本人参与1/2，Spotify和Apple均同日10CM与Paul Potts两首；作曲家官网确认爱上/想你两位歌手的项目身份。仅更新母版封面。",
+          "corroboration": "https://www.ilsang.com/about/history.php"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/43/4e/85434e53-821f-a49b-99bb-0fb72d74fc59/191953099767.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/%EC%9C%A4%EC%9D%BC%EC%83%81-%EC%9E%91%EA%B3%A1%EA%B0%80-21%EC%A3%BC%EB%85%84-%EA%B8%B0%EB%85%90-%EC%95%A8%EB%B2%94-im-21-pt-1-single/1547798768",
+          "w": 600,
+          "h": 600,
+          "title": "윤일상 작곡가 21주년 기념 앨범 I'm 21, Pt.1",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        },
+        "variantLabel": "同一母版封面（本人参与视角）"
       },
       "routeId": "ed3cad50e9f546e4eed3e",
       "catalogCount": 2,
@@ -3842,13 +4330,41 @@
       "typeSource": "https://music.apple.com/us/album/first-date-2026-ver-single/1889712517",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/be/c0/9ebec0a4-94d9-64d7-3065-be8e060aa38c/cover_KM0024444_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/first-date-2026-ver-single/1889712517",
-        "w": 600,
-        "h": 600,
         "title": "First Date (2026 ver.)",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "OTOTOY Universal Music licensed digital retailer",
+        "source": "https://ototoy.jp/_/default/p/3655687",
+        "url": "https://imgs.ototoy.jp/imgs/jacket/3655/00000003.3655687.1777558945.1325orig.jpg",
+        "w": 1500,
+        "h": 1500,
+        "sha256": "d0501e6d1964e15c757fc265b00f7b8518ef7285703703c5a29d359036763c17",
+        "pixelSha256": "123be831770783ec9e2cbb7fc14fb94c2948c1d9849aebc75ae0e0b3ea5f27a9",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "实际原图1500×1500，1:1毛发、衣物材质和人物脸部细节真实锐利，未永久复制受保护封面。",
+          "sha256": "d0501e6d1964e15c757fc265b00f7b8518ef7285703703c5a29d359036763c17",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://ototoy.jp/_/default/p/3655687",
+          "sourceSha256": "102f15d5d713f5d0144252bf112e633ebeab4eb129f5b9934336b579ab03a143",
+          "originalReleaseDate": "2026-04-02",
+          "retailerMarketDate": "2026-04-29",
+          "tracks": [
+            "First Date (2026 ver.)"
+          ],
+          "proof": "授权音源零售页明确列原发行日和日本上架日，曲数、完整曲目及艺人均与原档一致，图为公开独立正式封面。内容仅作公开图源引用，不访问地区限制音频。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/be/c0/9ebec0a4-94d9-64d7-3065-be8e060aa38c/cover_KM0024444_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/first-date-2026-ver-single/1889712517",
+          "w": 600,
+          "h": 600,
+          "title": "First Date (2026 ver.)",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "e5169cda7b8a1f4d04b07",
       "catalogCount": 1,
@@ -3903,13 +4419,46 @@
       "typeSource": "https://music.apple.com/us/album/5-4-my-ultimate-first-love-single/1823638245",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/6a/9a/b26a9ab6-3225-da0c-318e-857cdbbb11e5/8804775326455.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/5-4-my-ultimate-first-love-single/1823638245",
-        "w": 600,
-        "h": 600,
         "title": "5.4 [My Ultimate First Love]",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0vl9JCxLSDqJRKGzlIZj0i",
+        "url": "https://i.scdn.co/image/ab67616d0000b273317981e8bbf3bfc3c4988997",
+        "w": 640,
+        "h": 640,
+        "sha256": "9768ef2ef0203b5e7f13f490e7c11948e5d7b82d86d5271c2cd912313d9b0b38",
+        "pixelSha256": "d1452a0800cb0da0db3f3b343102f84d57252bbecf8050d0575f39d43189386a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "9768ef2ef0203b5e7f13f490e7c11948e5d7b82d86d5271c2cd912313d9b0b38",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/0vl9JCxLSDqJRKGzlIZj0i",
+          "sourceSha256": "1c9794805810b5bfce35e53b7de01dbe892e15f64e4a4a8472f3a0d0c404d6e7",
+          "releaseDate": "2023-05-14",
+          "sourceTracks": [
+            "My Ultimate First Love",
+            "My Ultimate First Love - Inst."
+          ],
+          "baselineTracks": [
+            "My Ultimate First Love",
+            "My Ultimate First Love (Inst.)"
+          ],
+          "creator": "10CM · Single · 2023 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/6a/9a/b26a9ab6-3225-da0c-318e-857cdbbb11e5/8804775326455.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/5-4-my-ultimate-first-love-single/1823638245",
+          "w": 600,
+          "h": 600,
+          "title": "5.4 [My Ultimate First Love]",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "eda9d76365545a607a4e9",
       "catalogCount": 2,
@@ -3964,13 +4513,46 @@
       "typeSource": "https://music.apple.com/us/album/hotel-del-luna-original-television-soundtrack-pt-2-single/1804697281",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/82/6a/2d826a98-8145-4a99-0426-32544b36a4d1/cover_KM0008760_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/hotel-del-luna-original-television-soundtrack-pt-2-single/1804697281",
-        "w": 600,
-        "h": 600,
         "title": "Hotel del Luna (Original Television Soundtrack), Pt. 2",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2nfqz6DBYZATlJKYHThunP",
+        "url": "https://i.scdn.co/image/ab67616d0000b273aec6da706b6f3e343ae6bc77",
+        "w": 640,
+        "h": 640,
+        "sha256": "3e7b23dfd7c8a196cee875c24ab2fda58da4e367c06820f3c1e84ad086b8dfbb",
+        "pixelSha256": "4b6ccdafc2c24d17ef42dbf387fe53f9a1630dc0b9381a53bf9a672b5664dec6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "3e7b23dfd7c8a196cee875c24ab2fda58da4e367c06820f3c1e84ad086b8dfbb",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/2nfqz6DBYZATlJKYHThunP",
+          "sourceSha256": "a8725ca360b10c9965258531951c8c254acf9da5cf5ea2de6a8f5dba6f409bc0",
+          "releaseDate": "2019-07-20",
+          "sourceTracks": [
+            "나의 어깨에 기대어요",
+            "나의 어깨에 기대어요 (Instrumental) (Instrumental)"
+          ],
+          "baselineTracks": [
+            "나의 어깨에 기대어요",
+            "나의 어깨에 기대어요 (Instrumental)"
+          ],
+          "creator": "10CM · Single · 2019 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/82/6a/2d826a98-8145-4a99-0426-32544b36a4d1/cover_KM0008760_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/hotel-del-luna-original-television-soundtrack-pt-2-single/1804697281",
+          "w": 600,
+          "h": 600,
+          "title": "Hotel del Luna (Original Television Soundtrack), Pt. 2",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "e5e8c1a7761ba390d5a7f",
       "catalogCount": 2,
@@ -4025,13 +4607,46 @@
       "typeSource": "https://music.apple.com/us/album/%EC%A7%81%EC%9E%A5%EC%9D%98-%EC%8B%A0-original-television-soundtrack-pt-1-single/1541594317",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/87/65/9d8765b4-7450-efe3-2145-dbc776e388fe/8806384597653.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/%EC%A7%81%EC%9E%A5%EC%9D%98-%EC%8B%A0-original-television-soundtrack-pt-1-single/1541594317",
-        "w": 600,
-        "h": 600,
         "title": "직장의 신 (Original Television Soundtrack), Pt. 1",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7o3YEuooi0ouVVJKS4DUF4",
+        "url": "https://i.scdn.co/image/ab67616d0000b273a39a257ea45ca3b0d5a77f28",
+        "w": 640,
+        "h": 640,
+        "sha256": "088f412608ae5bf85a1651a9cadbaf9a32842be0d8ef7b104b677693aaf17396",
+        "pixelSha256": "43846c82667f983aacc98234335f43ea6b055d2a0629a435f9ecec6fd3569704",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "088f412608ae5bf85a1651a9cadbaf9a32842be0d8ef7b104b677693aaf17396",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/7o3YEuooi0ouVVJKS4DUF4",
+          "sourceSha256": "eaa6a2b601b28a5e3d60558755ddf56af1830fe1d6dc205a4432a2d0ab2d6e54",
+          "releaseDate": "2013-04-01",
+          "sourceTracks": [
+            "아마도",
+            "아마도 Instrumental"
+          ],
+          "baselineTracks": [
+            "아마도",
+            "아마도 (Instrumental)"
+          ],
+          "creator": "10CM · Single · 2013 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/87/65/9d8765b4-7450-efe3-2145-dbc776e388fe/8806384597653.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/%EC%A7%81%EC%9E%A5%EC%9D%98-%EC%8B%A0-original-television-soundtrack-pt-1-single/1541594317",
+          "w": 600,
+          "h": 600,
+          "title": "직장의 신 (Original Television Soundtrack), Pt. 1",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "ea37d05cda0511c623863",
       "catalogCount": 2,
@@ -4067,13 +4682,41 @@
       "typeSource": "https://music.apple.com/us/album/have-we-started-from-blossom-with-love-pt-1-original/1709052455",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/fe/18/38fe1855-5317-810e-81e7-1ee42fecb737/888272124194_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/have-we-started-from-blossom-with-love-pt-1-original/1709052455",
+        "title": "Have we started? (From \"Blossom with Love\"), Pt. 1 (Original Soundtrack)",
+        "provider": "Genie",
+        "source": "https://genie.co.kr/detail/albumInfo?axnm=84305351",
+        "url": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/084/305/351/84305351_1695791752634_1_600x600.JPG/dims/resize/Q_80,0",
         "w": 600,
         "h": 600,
-        "title": "Have we started? (From \"Blossom with Love\"), Pt. 1 (Original Soundtrack)",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "sha256": "3e2f232a094c5b3eafd474e59fbf3fa1e8a5c2f09c614de9af5c594f1a745a68",
+        "pixelSha256": "3603355ca14fc895f749633c0e6a4ee6109c90c97dfd4f3e489ff524817cd5c6",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "正式600×600原图，拍立得主体本身属于复古软焦，签名字标可辨，普通非严格。",
+          "sha256": "3e2f232a094c5b3eafd474e59fbf3fa1e8a5c2f09c614de9af5c594f1a745a68",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://genie.co.kr/detail/albumInfo?axnm=84305351",
+          "sourceSha256": "91f5b184617fe88e8527f1130b79ce4daf12a06bef600d08983439db6f3bdfe9",
+          "releaseDate": "2023-10-03",
+          "sourceTracks": [
+            "Have we started? (From \"Blossom with Love\"), Pt. 1 (Original Soundtrack)"
+          ],
+          "proof": "2023-10-03《소년 소녀 연애하다 OST Part 1》，唯一曲目 시작된 걸까 (Prod. by My Aunt Mary)，10CM;平台节目标题英语Have We Started的对应译名，原发行方署名及曲数日期一致。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/fe/18/38fe1855-5317-810e-81e7-1ee42fecb737/888272124194_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/have-we-started-from-blossom-with-love-pt-1-original/1709052455",
+          "w": 600,
+          "h": 600,
+          "title": "Have we started? (From \"Blossom with Love\"), Pt. 1 (Original Soundtrack)",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        },
+        "strictHd": false
       },
       "routeId": "e87426f5673d9813adf3e",
       "catalogCount": 1,
@@ -4192,13 +4835,44 @@
       "typeSource": "https://music.apple.com/us/album/that-5-minutes-single/1747780619",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/89/a4/ec89a4da-79a7-949b-cd90-64b9a13fd90e/5056124605756.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/that-5-minutes-single/1747780619",
-        "w": 600,
-        "h": 600,
         "title": "That 5 Minutes",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/09u1pmADUh4G115baFV7Dx",
+        "url": "https://i.scdn.co/image/ab67616d0000b273d2350055d4dfd401596295c1",
+        "w": 640,
+        "h": 640,
+        "sha256": "5fe2492b855ce65c067141593ab9d55f6aaf5da0d33e31afc8ecfa0a1b2077c2",
+        "pixelSha256": "04c663874a2ad190eb305be721390bd0d628eebe2ecf18cf006acba3c7bc8243",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "5fe2492b855ce65c067141593ab9d55f6aaf5da0d33e31afc8ecfa0a1b2077c2",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/09u1pmADUh4G115baFV7Dx",
+          "sourceSha256": "1b4bb0b28d7f54728fb17cd374063cbcb903bd29161d7aaf418875b7b218cd29",
+          "releaseDate": "2016-10-11",
+          "sourceTracks": [
+            "That 5 Minutes"
+          ],
+          "baselineTracks": [
+            "That 5 Minutes"
+          ],
+          "creator": "10CM · Single · 2016 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/89/a4/ec89a4da-79a7-949b-cd90-64b9a13fd90e/5056124605756.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/that-5-minutes-single/1747780619",
+          "w": 600,
+          "h": 600,
+          "title": "That 5 Minutes",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "e8c76ed97179186411ea8",
       "catalogCount": 1,
@@ -4366,13 +5040,46 @@
       "typeSource": "https://music.apple.com/us/album/crushed-single/6785437336",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/22/b8/7422b805-07e0-cfcc-f147-ea892f180840/cover_KM0024872_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/crushed-single/6785437336",
-        "w": 600,
-        "h": 600,
         "title": "Crushed",
-        "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0sXjgH2vb0I2ifgstdSztt",
+        "url": "https://i.scdn.co/image/ab67616d0000b2731a31d127670fb60bb11e5b67",
+        "w": 640,
+        "h": 640,
+        "sha256": "71610b725349b5eebc7192ea0b0176f773905cfcdccc293100911055c71175f6",
+        "pixelSha256": "35d82c3c1afe85384213e27500881303d9aa390182bfadbb1594276953cf5280",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "71610b725349b5eebc7192ea0b0176f773905cfcdccc293100911055c71175f6",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/0sXjgH2vb0I2ifgstdSztt",
+          "sourceSha256": "906984c1aaa800a87c16d0a96520d7d01c90da8af15cada21d47694b75e815bf",
+          "releaseDate": "2026-07-02",
+          "sourceTracks": [
+            "Crushed",
+            "Crushed (Inst.)"
+          ],
+          "baselineTracks": [
+            "Crushed",
+            "Crushed (Instrumental)"
+          ],
+          "creator": "10CM · Single · 2026 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/22/b8/7422b805-07e0-cfcc-f147-ea892f180840/cover_KM0024872_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/crushed-single/6785437336",
+          "w": 600,
+          "h": 600,
+          "title": "Crushed",
+          "method": "已有Apple Music准确发行原封面文件路径同一图，平台600像素真实解码版本；保留原出处，仅尺寸升级，未确认更清晰Spotify同版时备选。"
+        }
       },
       "routeId": "e3549f50d004c3684cfd9",
       "catalogCount": 2,
@@ -4617,13 +5324,44 @@
       },
       "routeId": "e07d8a715e4a45ea7b32c",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/36/3f/50363fea-e9fe-e0bb-f310-b3d1f796b608/191953012674.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/stuck-on-you-with-10cm-single/1410627182?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Stuck On You (with 10cm) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Stuck On You (with 10cm)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4FjyUFBpoMZU0RZkcuxHq0",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e650b4a584e35074ddc60f4d",
+        "w": 640,
+        "h": 640,
+        "sha256": "596531ad3d329e9266d9a33a1e385e563a8a4cfd52b17b3f8ac622bd683f5793",
+        "pixelSha256": "8aaf4794be95b1283dbf58d0c294f66860d3f0a738d75dd92fa6ac8b55600c2f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "596531ad3d329e9266d9a33a1e385e563a8a4cfd52b17b3f8ac622bd683f5793",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/4FjyUFBpoMZU0RZkcuxHq0",
+          "sourceSha256": "2dac0ed229735aa3e1825c379221687a238923d382946eb71b1e992ff484a470",
+          "releaseDate": "2012-03-27",
+          "sourceTracks": [
+            "Stuck On You (with 10cm)"
+          ],
+          "baselineTracks": [
+            "Stuck On You (with 10cm)"
+          ],
+          "creator": "SORAN · Single · 2012 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/36/3f/50363fea-e9fe-e0bb-f310-b3d1f796b608/191953012674.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/stuck-on-you-with-10cm-single/1410627182?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Stuck On You (with 10cm) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -4653,13 +5391,45 @@
       },
       "routeId": "ee9ff9b59d2fff7f6a41a",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a2/ff/bd/a2ffbd5f-4fd5-192a-b082-7f6c50770a7e/8809887750846.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/%EB%B9%A8%EA%B0%84%ED%92%8D%EC%84%A0-feat-10cm-single/1637919437?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "빨간풍선 (feat. 10cm) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "빨간풍선 (feat. 10cm)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/19dxX91qRbLVhVIeffIQnR",
+        "url": "https://i.scdn.co/image/ab67616d0000b273626728bd882a4e6705e277e3",
+        "w": 640,
+        "h": 640,
+        "sha256": "e76f8e14f89183de17380a6c168d171207a21766e31d5bf4194ba3c5e4f63576",
+        "pixelSha256": "3e62fa27a99f88896ea55b68d1db4b6d33718749bac5a3963c95ca9b5785bfcd",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "正式640×640，完整图及1:1局部细节清晰。旧Apple图不能解码，不宣称新旧视觉升级。",
+          "sha256": "e76f8e14f89183de17380a6c168d171207a21766e31d5bf4194ba3c5e4f63576",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/19dxX91qRbLVhVIeffIQnR",
+          "sourceSha256": "35bc9a40d96d90c6a58609cf20bce1e483b5635af104038a8a335e7fbefe7b2b",
+          "releaseDate": "2013-04-29",
+          "sourceTracks": [
+            "빨간풍선 (feat. 10CM)"
+          ],
+          "baselineTracks": [
+            "빨간풍선 (feat. 10cm)"
+          ],
+          "creator": "La Ventana · Single · 2013 · 1 song",
+          "proof": "精确日期、完整按序曲目、原唱及题名匹配；仅英文大小写与Inst.标点差异。",
+          "corroboration": null
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a2/ff/bd/a2ffbd5f-4fd5-192a-b082-7f6c50770a7e/8809887750846.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/%EB%B9%A8%EA%B0%84%ED%92%8D%EC%84%A0-feat-10cm-single/1637919437?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "빨간풍선 (feat. 10cm) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -4708,13 +5478,46 @@
       },
       "routeId": "e840783d5c2c66ce37052",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/20/47/fd/2047fdc3-fffe-f3a2-4538-e931fa5a209b/KM0002090-re_code_Episode_IV_DS_10cm_-0510.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/re-code-episode-iv-single/647013065?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "re;code Episode IV - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "re;code Episode IV",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7eV17afvKsvwphyJAmWh7S",
+        "url": "https://i.scdn.co/image/ab67616d0000b2735109250fc72c18999f1088bd",
+        "w": 640,
+        "h": 640,
+        "sha256": "3c611e7b2ec7d6b0a88b81cc0135e3eecdc2b7311d704c5a7788f422d7468df3",
+        "pixelSha256": "10a6ddd09e0e2696dc532992efdf6cf0260fbebcd1b4990efeefe05ad87885ea",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "3c611e7b2ec7d6b0a88b81cc0135e3eecdc2b7311d704c5a7788f422d7468df3",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/7eV17afvKsvwphyJAmWh7S",
+          "sourceSha256": "45eac61a6a1c3d22b1c0a95eb2c151d871dd7d9a1a231bdfd879eddb5c81750a",
+          "releaseDate": "2013-05-10",
+          "sourceTracks": [
+            "Hug Song",
+            "Hug Song (Inst.)"
+          ],
+          "baselineTracks": [
+            "Hug Song",
+            "Hug Song (Instrumental)"
+          ],
+          "creator": "Orange Caramel · Single · 2013 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/20/47/fd/2047fdc3-fffe-f3a2-4538-e931fa5a209b/KM0002090-re_code_Episode_IV_DS_10cm_-0510.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/re-code-episode-iv-single/647013065?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "re;code Episode IV - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -4744,13 +5547,45 @@
       },
       "routeId": "e147028946929f6fe157e",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/c8/45/1fc84516-347d-7f13-9a34-4c8937697e12/888272020984.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/beautiful-girl-feat-10cm-single/975090689?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Beautiful Girl (feat. 10CM) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Beautiful Girl (feat. 10CM)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5g85ufxNDqclVHcvE0PECZ",
+        "url": "https://i.scdn.co/image/ab67616d0000b27308fb98c1ab29bcb5e5481233",
+        "w": 640,
+        "h": 640,
+        "sha256": "42552aaa73a91a2a55f41423b197d34128759056b2f3e322b2e940dc041e573a",
+        "pixelSha256": "064e53127638c6b9d5ed6e69722f51b9e172f89373c9ecca5174eb61220e65ac",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "正式640×640，完整图及1:1局部细节清晰。旧Apple图不能解码，不宣称新旧视觉升级。",
+          "sha256": "42552aaa73a91a2a55f41423b197d34128759056b2f3e322b2e940dc041e573a",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/5g85ufxNDqclVHcvE0PECZ",
+          "sourceSha256": "adfdb14c28eb267d2b3ace6d2c82184ae05badc2835ddf7f20833e33ac58594b",
+          "releaseDate": "2015-03-13",
+          "sourceTracks": [
+            "Beautiful Girl (feat. Kwon Jeong Yeol)"
+          ],
+          "baselineTracks": [
+            "Beautiful Girl (feat. 10CM)"
+          ],
+          "creator": "SKULL&HAHA · Single · 2015 · 1 song",
+          "proof": "权正烈就是10CM实际演唱者，发行方官方MV公开标题注明权正烈 of 10cm。",
+          "corroboration": "https://www.youtube.com/watch?v=Ope8MY5zjGA"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/c8/45/1fc84516-347d-7f13-9a34-4c8937697e12/888272020984.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/beautiful-girl-feat-10cm-single/975090689?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Beautiful Girl (feat. 10CM) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -4887,13 +5722,44 @@
       },
       "routeId": "e344e61c84c233c5fc5ab",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/05/bc/b1/05bcb1f2-dae6-5c90-dcbb-38fe331f8fa6/falling_in_love.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/falling-in-love-feat-10cm-single/1411285512?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Falling In Love (feat. 10cm) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Falling In Love (feat. 10cm)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3fOxBYNfAD0zggq3GqBgr9",
+        "url": "https://i.scdn.co/image/ab67616d0000b27328df7131f56b1e01242de784",
+        "w": 640,
+        "h": 640,
+        "sha256": "e90ec4d546500b811bb982e7cde241f0ccff74f7e495d23433d94293f40c9dd8",
+        "pixelSha256": "278c2f4f78bcef39f135f6d1fa4493b4cde00bd1fcfa7947ee32e3f94d7a572a",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "e90ec4d546500b811bb982e7cde241f0ccff74f7e495d23433d94293f40c9dd8",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/3fOxBYNfAD0zggq3GqBgr9",
+          "sourceSha256": "c39c23d2f71184f5f68d7a75a47e454b997d03063af9fe0ba32dacb07beb5a95",
+          "releaseDate": "2016-09-22",
+          "sourceTracks": [
+            "Falling In Love (feat. 10cm)"
+          ],
+          "baselineTracks": [
+            "Falling In Love (feat. 10cm)"
+          ],
+          "creator": "SORAN · Single · 2016 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/05/bc/b1/05bcb1f2-dae6-5c90-dcbb-38fe331f8fa6/falling_in_love.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/falling-in-love-feat-10cm-single/1411285512?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Falling In Love (feat. 10cm) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -4966,13 +5832,46 @@
       },
       "routeId": "efe4a7cc78ec4d00a6170",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/b5/bb/74b5bbc8-8c14-8884-9057-d5b605634e30/8804775089688_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/sudden-shower-feat-10cm-single/1842801601?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Sudden Shower (feat. 10CM) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Sudden Shower (feat. 10CM)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/7IghyTifZHaWi8W9AgsfUF",
+        "url": "https://i.scdn.co/image/ab67616d0000b273122812f59f9048ea123319f1",
+        "w": 640,
+        "h": 640,
+        "sha256": "1683a037c264fbf22d38dea9982979ef524dd3e1b378575ce33f70c16e254e99",
+        "pixelSha256": "6ad074e68998de3531107f6876d523b490bfb5157cc8b3c555003ca1f65d436d",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "夜景人像和雨粒有原画颗粒与弱光模糊，侧脸及标题可辨；普通展示。",
+          "sha256": "1683a037c264fbf22d38dea9982979ef524dd3e1b378575ce33f70c16e254e99",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/7IghyTifZHaWi8W9AgsfUF",
+          "sourceSha256": "9c904f008b039f0b1ca079a82918d677e1c400440d37cccaf16d38ce1b9eb58a",
+          "releaseDate": "2018-03-22",
+          "sourceTracks": [
+            "Sudden Shower (Feat. 10cm)"
+          ],
+          "baselineTracks": [
+            "Sudden Shower (feat. 10CM)"
+          ],
+          "creator": "Yong Jun Hyung · Single · 2018 · 1 song",
+          "proof": "精确日期、完整按序曲目、原唱及题名匹配；仅英文大小写与Inst.标点差异。",
+          "corroboration": null
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/b5/bb/74b5bbc8-8c14-8884-9057-d5b605634e30/8804775089688_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/sudden-shower-feat-10cm-single/1842801601?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Sudden Shower (feat. 10CM) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        },
+        "strictHd": false
       }
     },
     {
@@ -5021,13 +5920,47 @@
       },
       "routeId": "e1130fc6ca6c092f3b895",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d2/2b/30/d22b30d6-ce8b-bdd1-774c-80e12f78d731/81086603.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/expected-farewell-single/1442485670?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Expected Farewell - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Expected Farewell",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/6TGLvOpM9Nmt6X6OHOrbKg",
+        "url": "https://i.scdn.co/image/ab67616d0000b273bfc1e5713807d7fe6213179d",
+        "w": 640,
+        "h": 640,
+        "sha256": "39e6e0c22f289c5c9ff03d2d38a7b223332f01293b9847059332cd1a6eb90165",
+        "pixelSha256": "3689b4a0b075b7f4c935aa827216d7d7288db176a3f4c283c8e6f08897c24c6c",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "正式640×640，完整图及1:1局部细节清晰。旧Apple图不能解码，不宣称新旧视觉升级。",
+          "sha256": "39e6e0c22f289c5c9ff03d2d38a7b223332f01293b9847059332cd1a6eb90165",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/6TGLvOpM9Nmt6X6OHOrbKg",
+          "sourceSha256": "960b2e91ebe2a3c2a4668784205c70a52c38c770c408014ad0b80c10c81a09b6",
+          "releaseDate": "2018-11-16",
+          "sourceTracks": [
+            "expected farewell",
+            "expected farewell - Instrumental"
+          ],
+          "baselineTracks": [
+            "Expected Farewell",
+            "Expected Farewell (Instrumental)"
+          ],
+          "creator": "Ha Sang Wook · Single · 2018 · 2 songs",
+          "proof": "精确日期、完整按序曲目、原唱及题名匹配；仅英文大小写与Inst.标点差异。",
+          "corroboration": null
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d2/2b/30/d22b30d6-ce8b-bdd1-774c-80e12f78d731/81086603.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/expected-farewell-single/1442485670?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Expected Farewell - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -5057,25 +5990,58 @@
       },
       "routeId": "e0959336b0658e400fa09",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/ed/4d/36ed4d31-823a-2142-9f1d-81f5d2313872/cover-_DS.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/be-with-me-feat-10cm-single/1462032135?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Be with Me (feat. 10cm) - Single",
-        "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。",
-        "sha256": "ff89c0ff5c3a267348a824e070079daf6d44757b3fe498da634e7f2991afc33b",
-        "pixelSha256": "11bc22ba8aa07fc573bfb3a9ae8035fc8f4cf18e8e27c891f174080a195f87b8",
+        "title": "Be with Me (feat. 10cm)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/0ly98tyVLAitL5zpHF8SAF",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c21cc47acd2727241b5c0ad6",
+        "w": 640,
+        "h": 640,
+        "sha256": "c9f9cd68d0fa839bd9a8cd6223d9eb01c458add103db6fe49f90be336f55430f",
+        "pixelSha256": "57ce5b0a80132798b8380742f512ab11bdb087ab5e6a7d2fb4043b912d44af34",
         "clarityReview": {
           "method": "visual-original",
-          "sha256": "ff89c0ff5c3a267348a824e070079daf6d44757b3fe498da634e7f2991afc33b",
-          "verdict": "unclear",
-          "reason": "600老日光照片过曝且人像眼眉明显柔糊",
-          "checkedAt": "2026-12-30T02:57:32+08:00"
+          "verdict": "acceptable",
+          "reason": "原图逆光场景造成柔化，人物与标题可辨；非严格高清。",
+          "sha256": "c9f9cd68d0fa839bd9a8cd6223d9eb01c458add103db6fe49f90be336f55430f",
+          "checkedAt": "2027-01-02"
         },
-        "qualityExcluded": true,
-        "strictHd": false,
-        "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/0ly98tyVLAitL5zpHF8SAF",
+          "sourceSha256": "75c4dc2edc8935cf1f921d236795613eb0462fba4d55503d03d3df89045bf66d",
+          "releaseDate": "2019-04-30",
+          "sourceTracks": [
+            "Be With Me (Duet. 10cm)"
+          ],
+          "baselineTracks": [
+            "Be with Me (feat. 10cm)"
+          ],
+          "creator": "JEONG EUN JI · Single · 2019 · 1 song",
+          "proof": "Duet. 10CM和Feat.10cm为同合作单曲平台题名差异，发行日期及单曲完整身份一致。",
+          "corroboration": "https://open.spotify.com/album/0ly98tyVLAitL5zpHF8SAF"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/ed/4d/36ed4d31-823a-2142-9f1d-81f5d2313872/cover-_DS.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/be-with-me-feat-10cm-single/1462032135?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Be with Me (feat. 10cm) - Single",
+          "note": "同一Apple Music发行ID、正式名称、日期、精确母版曲数一致；原图实际解码尺寸，使用来源引用而非永久复制。 本轮同发行ID、实际日期、母版曲数及共同曲位复核；复用已核图像，不重复计新下载。",
+          "sha256": "ff89c0ff5c3a267348a824e070079daf6d44757b3fe498da634e7f2991afc33b",
+          "pixelSha256": "11bc22ba8aa07fc573bfb3a9ae8035fc8f4cf18e8e27c891f174080a195f87b8",
+          "clarityReview": {
+            "method": "visual-original",
+            "sha256": "ff89c0ff5c3a267348a824e070079daf6d44757b3fe498da634e7f2991afc33b",
+            "verdict": "unclear",
+            "reason": "600老日光照片过曝且人像眼眉明显柔糊",
+            "checkedAt": "2026-12-30T02:57:32+08:00"
+          },
+          "qualityExcluded": true,
+          "strictHd": false,
+          "qualityExclusionReason": "同一原像素SHA真实目视不清晰，不作严格高清"
+        },
+        "strictHd": false
       }
     },
     {
@@ -5105,13 +6071,45 @@
       },
       "routeId": "e20169f382178ab2549b9",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/26/21/e4/2621e460-14b5-ba90-b132-8730f8656330/Album_Cover_Telephone_Feat._10CM_EXO-SC.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/telephone-feat-10cm-single/1521963496?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Telephone (feat. 10cm) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Telephone (feat. 10cm)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5JnLq1VkujMPrkSpqEc8UJ",
+        "url": "https://i.scdn.co/image/ab67616d0000b273ffed67a2677808074c9a5ed5",
+        "w": 640,
+        "h": 640,
+        "sha256": "c8b01824ac1b20f80878f8c61d5c77ef74a55aba6d8fec598db7582b4b61fd68",
+        "pixelSha256": "11c338d80dce9c0252bff14ca1719e2d5cab0afecc5fa07a7ae124c6401ae3de",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "正式640×640，完整图及1:1局部细节清晰。旧Apple图不能解码，不宣称新旧视觉升级。",
+          "sha256": "c8b01824ac1b20f80878f8c61d5c77ef74a55aba6d8fec598db7582b4b61fd68",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/5JnLq1VkujMPrkSpqEc8UJ",
+          "sourceSha256": "32ee3d1c3c896e423fc4d8dbab5edc2c4ce21d01feb685a1c8b2e34298c0fb32",
+          "releaseDate": "2020-07-07",
+          "sourceTracks": [
+            "Telephone"
+          ],
+          "baselineTracks": [
+            "Telephone (feat. 10cm)"
+          ],
+          "creator": "EXO-SC · Single · 2020 · 1 song",
+          "proof": "SM 2020-07-07独立同名单曲一曲，而非后续全长专辑；Apple Music官方单曲与发行方同日官方视频说明10cm参与。",
+          "corroboration": "https://music.apple.com/us/album/telephone-feat-10cm-single/1521963496"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/26/21/e4/2621e460-14b5-ba90-b132-8730f8656330/Album_Cover_Telephone_Feat._10CM_EXO-SC.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/telephone-feat-10cm-single/1521963496?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Telephone (feat. 10cm) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -5257,13 +6255,46 @@
       },
       "routeId": "e288a32acbed27c8f9825",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/e2/68/35e2687e-77e8-182d-0811-75c7ac94e881/cover_KM0021224_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/im-not-myself-when-im-around-you-feat-10cm-single/1804650308?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "I’m not myself when I’m around you (feat. 10CM) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "I’m not myself when I’m around you (feat. 10CM)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/4qrbQp86vkcPjKeS0ghyuI",
+        "url": "https://i.scdn.co/image/ab67616d0000b27310b4a36ebe7c408b3d0bedbf",
+        "w": 640,
+        "h": 640,
+        "sha256": "8addc84bf70f25363ac181ecb5c16e78585a9663f93db0def4a3c08326b82ea7",
+        "pixelSha256": "dfac2b350d0ef54a6ba4b0c48987bf2fd4759dc1b8db5b54d7b460e838457e70",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "原图采用复古色散、像素柔化的动画美术，人物及标题可辨；非严格高清。",
+          "sha256": "8addc84bf70f25363ac181ecb5c16e78585a9663f93db0def4a3c08326b82ea7",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/4qrbQp86vkcPjKeS0ghyuI",
+          "sourceSha256": "b3cc7b684b15adc7afd2fd45899f5f3f36c28fcd95ac19798c4a934f14edbf48",
+          "releaseDate": "2021-10-14",
+          "sourceTracks": [
+            "I’m not myself when I’m around you (Feat. 10CM)"
+          ],
+          "baselineTracks": [
+            "I’m not myself when I’m around you (feat. 10CM)"
+          ],
+          "creator": "DINDIN · Single · 2021 · 1 song",
+          "proof": "精确日期、完整按序曲目、原唱及题名匹配；仅英文大小写与Inst.标点差异。",
+          "corroboration": null
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/e2/68/35e2687e-77e8-182d-0811-75c7ac94e881/cover_KM0021224_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/im-not-myself-when-im-around-you-feat-10cm-single/1804650308?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "I’m not myself when I’m around you (feat. 10CM) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        },
+        "strictHd": false
       }
     },
     {
@@ -5293,13 +6324,45 @@
       },
       "routeId": "e0c06aa7572609cf8c47b",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fb/67/41/fb6741e8-9af2-23a4-24a0-ca564fa183fb/888272096507_Cover.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/tea-time-feat-10cm-single/1615493588?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Tea time (feat. 10cm) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Tea time (feat. 10cm)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5idRelwCZTM8zSus1bPGRH",
+        "url": "https://i.scdn.co/image/ab67616d0000b2733c1baece29962bc6f456153c",
+        "w": 640,
+        "h": 640,
+        "sha256": "299fa2681c476a4be5ba29e42ed39321ddee2968e8ba79b8c5dc5cecf4d141ce",
+        "pixelSha256": "0247c75c5b5eee532288a3746f9937e1543be24dab2761bc9ee4980f9c07cfbe",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "正式640×640，完整图及1:1局部细节清晰。旧Apple图不能解码，不宣称新旧视觉升级。",
+          "sha256": "299fa2681c476a4be5ba29e42ed39321ddee2968e8ba79b8c5dc5cecf4d141ce",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/5idRelwCZTM8zSus1bPGRH",
+          "sourceSha256": "6f271ccb71a41e18852f0a4c1836af8378818b50da02c4594070d06ded180b3e",
+          "releaseDate": "2022-03-23",
+          "sourceTracks": [
+            "Tea time (Feat. 10CM)"
+          ],
+          "baselineTracks": [
+            "Tea time (feat. 10cm)"
+          ],
+          "creator": "MEENOI · Single · 2022 · 1 song",
+          "proof": "精确日期、完整按序曲目、原唱及题名匹配；仅英文大小写与Inst.标点差异。",
+          "corroboration": null
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fb/67/41/fb6741e8-9af2-23a4-24a0-ca564fa183fb/888272096507_Cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/tea-time-feat-10cm-single/1615493588?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Tea time (feat. 10cm) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -5329,13 +6392,45 @@
       },
       "routeId": "ee9718ca0f05ee2ed659d",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/58/af/da/58afdace-2164-0453-07ac-c51d3d235d26/cover_KM0015085_1.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/beyond-love-feat-10cm-single/1619757891?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Beyond Love (feat. 10cm) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Beyond Love (feat. 10cm)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/5Gp70tE4qrzx93UkoqP5QA",
+        "url": "https://i.scdn.co/image/ab67616d0000b2734ed336d1298bd24caa4a7b0e",
+        "w": 640,
+        "h": 640,
+        "sha256": "87cff57c232b848d5def52e743a64558fac84e7475c3aae78a508c303e87d1e9",
+        "pixelSha256": "825a3cd561ebd2ec399124063455887ecb3de09c26051122cc28c5b43f858c92",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "正式640×640，完整图及1:1局部细节清晰。旧Apple图不能解码，不宣称新旧视觉升级。",
+          "sha256": "87cff57c232b848d5def52e743a64558fac84e7475c3aae78a508c303e87d1e9",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/5Gp70tE4qrzx93UkoqP5QA",
+          "sourceSha256": "f5fb6f3dd393211cf2aee52b4e250f80e9802cb101c054f75148f9a16c0be3f0",
+          "releaseDate": "2022-04-20",
+          "sourceTracks": [
+            "Beyond Love (Feat. 10CM)"
+          ],
+          "baselineTracks": [
+            "Beyond Love (feat. 10cm)"
+          ],
+          "creator": "BIG Naughty · Single · 2022 · 1 song",
+          "proof": "精确日期、完整按序曲目、原唱及题名匹配；仅英文大小写与Inst.标点差异。",
+          "corroboration": null
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/58/af/da/58afdace-2164-0453-07ac-c51d3d235d26/cover_KM0015085_1.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/beyond-love-feat-10cm-single/1619757891?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Beyond Love (feat. 10cm) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -5365,13 +6460,45 @@
       },
       "routeId": "e6f26e4f7de77acad7986",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/aa/71/ddaa7190-412e-15f6-12e8-37760087d378/8800242665102.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/medicine-feat-10cm-single/1753673367?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Medicine (feat. 10cm) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Medicine (feat. 10cm)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/2WoDp3yDQZOoCH9qVQlKFn",
+        "url": "https://i.scdn.co/image/ab67616d0000b27307e5f7db506d30d3918e08c9",
+        "w": 640,
+        "h": 640,
+        "sha256": "a9fb395899d03c1907f4e88688e47092780c3ca416d81fde94f2dcef0d778968",
+        "pixelSha256": "f9274a333b59a5867a039099b5f758032ae01039d8961d0d9adad251db25b6d5",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "原封面特意采用水中浮游物的景深和低照度色块，细部有限；非严格高清。",
+          "sha256": "a9fb395899d03c1907f4e88688e47092780c3ca416d81fde94f2dcef0d778968",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/2WoDp3yDQZOoCH9qVQlKFn",
+          "sourceSha256": "eab6f652e2ec19ee08e793c5229f02cfd49b94a31e92601aab08a55a348678fc",
+          "releaseDate": "2024-06-29",
+          "sourceTracks": [
+            "Medicine (feat. 10CM)"
+          ],
+          "baselineTracks": [
+            "Medicine (Feat. 10cm)"
+          ],
+          "creator": "KYUL · Single · 2024 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/aa/71/ddaa7190-412e-15f6-12e8-37760087d378/8800242665102.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/medicine-feat-10cm-single/1753673367?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Medicine (feat. 10cm) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        },
+        "strictHd": false
       }
     },
     {
@@ -5408,13 +6535,47 @@
         "catalogCount": 2
       },
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/ca/3c/83ca3ceb-faa0-7710-dbcd-82f1f8115794/24UMGIM90519.rgb.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/seasons-of-love-0-1-feat-10cm-b-i-single/1764204326?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Seasons of love 0.1 (feat. 10CM & B.I) - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Seasons of love 0.1 (feat. 10CM & B.I)",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/3VT8adRz2fBItMRZ6nkfZt",
+        "url": "https://i.scdn.co/image/ab67616d0000b273600988cf705cbf0e1aec679f",
+        "w": 640,
+        "h": 640,
+        "sha256": "4b3b1609258b0337a5126587bb53b887c5d7bd2244325eecb7c2e215886d63b1",
+        "pixelSha256": "4fda49ad51e057c726f19d5651ad19775627287ec06ae6ace2085153b4a1607f",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "正式640×640，完整图及1:1局部细节清晰。旧Apple图不能解码，不宣称新旧视觉升级。",
+          "sha256": "4b3b1609258b0337a5126587bb53b887c5d7bd2244325eecb7c2e215886d63b1",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/3VT8adRz2fBItMRZ6nkfZt",
+          "sourceSha256": "f9c3e2e569c0074e15aeec0d199781c13bfd602be5dbd5457908f4b580537c70",
+          "releaseDate": "2024-08-28",
+          "sourceTracks": [
+            "사랑이 죄야?",
+            "사랑이 죄야? - Instrumental"
+          ],
+          "baselineTracks": [
+            "사랑이 죄야? (feat. 10CM & B.I)"
+          ],
+          "creator": "JUNE · Single · 2024 · 2 songs",
+          "proof": "原档是本人参与1/2，母版第二首为Inst.，Spotify和Apple确认为JUNE、10CM、B.I同日两曲数字单曲；Melon明确演唱者及原曲。仅更新母版封面，不补或换曲位。",
+          "corroboration": "https://www.melon.com/album/detail.htm?albumId=11576503"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/ca/3c/83ca3ceb-faa0-7710-dbcd-82f1f8115794/24UMGIM90519.rgb.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/seasons-of-love-0-1-feat-10cm-b-i-single/1764204326?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Seasons of love 0.1 (feat. 10CM & B.I) - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        },
+        "variantLabel": "同一母版封面（本人参与视角）"
       }
     },
     {
@@ -5444,13 +6605,44 @@
       },
       "routeId": "ec4bdf6d5270fab834a37",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/a6/a7/b4a6a749-181b-b320-3ec8-de2fbceab705/8721215157687.png/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/silver-single/1807947723?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Silver - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Silver",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/50NmyXmki7sJlAmJcIdMMl",
+        "url": "https://i.scdn.co/image/ab67616d0000b2739e8a8cc7dea4a548e85ad649",
+        "w": 640,
+        "h": 640,
+        "sha256": "e0ad18ef8884e914f57a49725e7088b91942f2879e072495bc454cef1b3f391c",
+        "pixelSha256": "2fffd6bf8d11b7e6692f406df28a3da3b467b7a7fcb59b8e81a9953d4ce9b913",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "e0ad18ef8884e914f57a49725e7088b91942f2879e072495bc454cef1b3f391c",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/50NmyXmki7sJlAmJcIdMMl",
+          "sourceSha256": "3e99e8f2fddcaa8f89351455024a8de00a5834a17f287405b5d96b2d4fae0a7f",
+          "releaseDate": "2025-05-08",
+          "sourceTracks": [
+            "Silver"
+          ],
+          "baselineTracks": [
+            "Silver"
+          ],
+          "creator": "TJ Monterde · Single · 2025 · 1 song",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/a6/a7/b4a6a749-181b-b320-3ec8-de2fbceab705/8721215157687.png/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/silver-single/1807947723?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Silver - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {
@@ -5488,13 +6680,46 @@
       },
       "routeId": "e46f62d6b4181769f47e8",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/7d/84/357d8439-1ebb-f2b3-c2e5-6d5537b43fb9/8721215207207.png/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/acoustic-romantics-single/1810241852?uo=4",
-        "w": 600,
-        "h": 600,
-        "title": "Acoustic Romantics - Single",
-        "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        "title": "Acoustic Romantics",
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/6rUpTn5A0sCI8AB1CJBvx4",
+        "url": "https://i.scdn.co/image/ab67616d0000b273e446a47da117b6863cff696d",
+        "w": 640,
+        "h": 640,
+        "sha256": "4606221d0be3d5af35d61dd8223fa5426da2a5573d5eb3929e288b378d56abd7",
+        "pixelSha256": "92558aaff4d5de454eacaee5f02c91cdfb3c0be3dec258587794fbb11f0e5365",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "clear",
+          "reason": "Spotify正式640×640原图，完整图与实际1:1局部核对，文字/轮廓/画面细节清楚。旧Apple图此环境不可解码，不宣称新旧视觉改善。",
+          "sha256": "4606221d0be3d5af35d61dd8223fa5426da2a5573d5eb3929e288b378d56abd7",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/6rUpTn5A0sCI8AB1CJBvx4",
+          "sourceSha256": "1a34eb94864b8dbea9b7f00655917c48e3b77fd74804584766d27bddbafdfd67",
+          "releaseDate": "2025-05-14",
+          "sourceTracks": [
+            "Silver",
+            "After 3"
+          ],
+          "baselineTracks": [
+            "Silver",
+            "After 3"
+          ],
+          "creator": "TJ Monterde · Single · 2025 · 2 songs",
+          "proof": "Spotify公开发行页标题、艺人、发行日期及完整按序曲目数、名称规范化后逐项一致；仅标题标点与Inst/Instrumental缩写差异。"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/7d/84/357d8439-1ebb-f2b3-c2e5-6d5537b43fb9/8721215207207.png/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/acoustic-romantics-single/1810241852?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "Acoustic Romantics - Single",
+          "method": "实时 Apple Music 精确发行ID、日期、曲数、曲位和录音名/艺人或录音ID核对，缺图且未见已核Spotify同版图，600像素原图实际解码。"
+        }
       }
     },
     {

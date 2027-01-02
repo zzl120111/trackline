@@ -362,7 +362,19 @@
         "w": 640,
         "h": 640,
         "title": "Ghost",
-        "note": "准确发行源官方页面原封面URL，实际原图解码，非截图、非插值放大；使用浏览器临时缓存。"
+        "note": "准确发行源官方页面原封面URL，实际原图解码，非截图、非插值放大；使用浏览器临时缓存。",
+        "sha256": "3ff17c5c2a9459201934741a8e040f57ef36778db6c35c82a87dd22ac8e328cb",
+        "pixelSha256": "36feea5e1aef7642867e296fbabc87ba9a073dbd1d61ba0b5bf4dac3fef7a5dd",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "3ff17c5c2a9459201934741a8e040f57ef36778db6c35c82a87dd22ac8e328cb",
+          "reason": "动态发光图案有故意柔焦，普通",
+          "checkedAt": "2027-01-02T03:12:00+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "rights": {
         "name": "℗ 2025 YG ENTERTAINMENT / Sony Music Labels Inc.",
@@ -503,7 +515,19 @@
         "w": 640,
         "h": 640,
         "title": "DESERVE",
-        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。"
+        "note": "同一Spotify发行ID官方页面原图OG来源；实际解码核验。浏览器缓存。",
+        "sha256": "7ba4060d31f0c81ec55bb510aa64364076b41cec941ebe3c863a868e069b7df3",
+        "pixelSha256": "3402ce6be118a7493a6bee8c8b096304795583ff44dadffc9030ed5ea3bb4f3a",
+        "method": "同一已关联发行封面URL实际HTTP 200、图像解码及目视核验。；全幅及原生像素局部目视核验，版权归权利方，保留合法公开原图源引用，不存无授权封面。",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "sha256": "7ba4060d31f0c81ec55bb510aa64364076b41cec941ebe3c863a868e069b7df3",
+          "reason": "艺术性失焦文字排版，可辨而非真高清",
+          "checkedAt": "2027-01-02T03:12:00+08:00"
+        },
+        "strictHd": false,
+        "displayQuality": "acceptable-standard"
       },
       "catalogCount": 1,
       "catalogCountSource": "https://music.apple.com/us/album/deserve-single/6823611519"

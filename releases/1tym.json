@@ -713,13 +713,66 @@
       "typeSource": "https://music.apple.com/us/album/2nd-round/1617077829",
       "editionNote": "公开发行平台该版曲序已核；地区／实体版与完整生涯范围仍需交叉核查。",
       "cover": {
-        "provider": "Apple Music",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bc/16/d2/bc16d289-d89f-90f1-1b01-851fc28bc46e/8809856786890.jpg/600x600bb.jpg",
-        "source": "https://music.apple.com/us/album/2nd-round/1617077829?uo=4",
-        "w": 600,
-        "h": 600,
         "title": "2nd Round",
-        "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        "provider": "Spotify",
+        "source": "https://open.spotify.com/album/1enEExKcyVQqF5jyoRhs4Y",
+        "url": "https://i.scdn.co/image/ab67616d0000b273c826548b15620deccdd179ad",
+        "w": 640,
+        "h": 640,
+        "sha256": "f79bc40a28f95c1c24c96f1667d98d056526fc423ab30e9a6be5dd7e1dc87d3c",
+        "pixelSha256": "7e725d69d6c08a0f7a865385db2d9fff9e8c55ba34101e9df970ef781336ddba",
+        "clarityReview": {
+          "method": "visual-original",
+          "verdict": "acceptable",
+          "reason": "2000年原版合成摄影的身体轮廓、方格墙与原标志可辨，细节颗粒及软焦明显；普通。",
+          "sha256": "f79bc40a28f95c1c24c96f1667d98d056526fc423ab30e9a6be5dd7e1dc87d3c",
+          "checkedAt": "2027-01-02"
+        },
+        "note": "真实原图解码及目视核验，精确发行版次图源展示引用，不永久复制受保护图。",
+        "identityEvidence": {
+          "source": "https://open.spotify.com/album/1enEExKcyVQqF5jyoRhs4Y",
+          "sourceSha256": "df05b3bb2f9a4cc7cb401e4c72db752cfc6334ca03740a586cbdded8e120f568",
+          "releaseDate": "2000-04-01",
+          "sourceTracks": [
+            "악",
+            "흑과백(Interlude)",
+            "Ready Or Not Yo! - Korean Version",
+            "쾌지나 칭칭",
+            "구제불능",
+            "One Love",
+            "21세기란게 뭐야",
+            "1TYMillenium",
+            "향해가",
+            "너와 나 우리 영원히 또 하나!",
+            "Ready Or Not Yo! - English Version"
+          ],
+          "baselineTracks": [
+            "악(惡)",
+            "흑과백(Interlude)",
+            "Ready Or Not Yo! (feat. Swi.T) [Korean Version]",
+            "쾌지나 칭칭",
+            "구제불능",
+            "One Love",
+            "21세기란게 뭐야",
+            "1TYMillenium",
+            "향해가",
+            "너와 나 우리 영원히 또 하나!",
+            "Ready Or Not Yo! (feat. JINUSEAN & 페리) [English Version]"
+          ],
+          "creator": "1TYM · Album · 2000 · 11 songs",
+          "proof": "Melon母版2000-04-01共11首，明确韩语、英语各合作版曲目顺序与署名；Spotify仅省略合作名括注、恶汉字注记，核同一曲序，不修改原署名。",
+          "corroboration": "https://www.melon.com/album/detail.htm?albumId=3493"
+        },
+        "previousCoverSource": {
+          "provider": "Apple Music",
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bc/16/d2/bc16d289-d89f-90f1-1b01-851fc28bc46e/8809856786890.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/us/album/2nd-round/1617077829?uo=4",
+          "w": 600,
+          "h": 600,
+          "title": "2nd Round",
+          "note": "同一官方发行ID、日期、曲数及曲位身份核实，官方大尺寸封面原图实际解码；浏览器展示引用，非本地图。"
+        },
+        "strictHd": false
       },
       "routeId": "e0ceedeb149cc36d2ab1b",
       "catalogCount": 11,
